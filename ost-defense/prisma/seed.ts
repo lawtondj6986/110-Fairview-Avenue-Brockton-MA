@@ -16,7 +16,7 @@ import bcrypt from "bcryptjs";
 import { PrismaClient, type Prisma } from "../src/generated/prisma/client";
 import { DEFAULT_CONTENT } from "../src/lib/content-defaults";
 
-const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL }) });
+const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL ?? process.env.STORAGE_DATABASE_URL ?? process.env.STORAGE_URL }) });
 const days = (n: number) => new Date(Date.now() + n * 86_400_000);
 
 async function ensureUser(email: string, name: string, role: "ADMIN" | "STAFF" | "CUSTOMER", password: string) {
