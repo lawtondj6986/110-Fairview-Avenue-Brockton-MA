@@ -9,6 +9,7 @@ export default defineConfig({
   },
   datasource: {
     // Fallback keeps `prisma generate` working at install time before .env exists.
-    url: process.env.DATABASE_URL ?? "postgresql://placeholder:placeholder@localhost:5432/placeholder",
+    // Migrations prefer a direct (unpooled) connection when the host provides one, e.g. Neon on Vercel.
+    url: process.env.DATABASE_URL_UNPOOLED ?? process.env.DATABASE_URL ?? "postgresql://placeholder:placeholder@localhost:5432/placeholder",
   },
 });

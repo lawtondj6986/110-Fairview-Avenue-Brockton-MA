@@ -27,7 +27,9 @@ export const ADDRESS_ONE_LINE = `${SITE.address.street}, ${SITE.address.city}, $
 
 export const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS_ONE_LINE)}`;
 
+/** Public origin. APP_URL wins; on Vercel it falls back to the deployment's own URL. */
 export function appUrl(path = ""): string {
-  const base = (process.env.APP_URL ?? "http://localhost:3000").replace(/\/$/, "");
+  const vercel = process.env.VERCEL_ENV === "production" ? process.env.VERCEL_PROJECT_PRODUCTION_URL : (process.env.VERCEL_BRANCH_URL ?? process.env.VERCEL_URL);
+  const base = (process.env.APP_URL || (vercel ? `https://${vercel}` : "http://localhost:3000")).replace(/\/$/, "");
   return `${base}${path}`;
 }

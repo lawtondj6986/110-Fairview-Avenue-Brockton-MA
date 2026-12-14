@@ -66,6 +66,15 @@ to the server console and to **Command Center → Outbox**, so the whole workflo
 | `S3_BUCKET`, `S3_REGION`, `S3_ENDPOINT`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY` | with `s3` | AWS S3, Cloudflare R2 or MinIO. The bucket stays private |
 | `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD`, `SEED_DEMO_PASSWORD` | seed only | If no admin password is given, one is generated and printed once |
 
+## Deploying to Vercel
+
+1. Create a Vercel project from this repository with **Root Directory** set to `ost-defense`.
+2. Add a Postgres database from the project's **Storage** tab (Neon). It injects `DATABASE_URL` and `DATABASE_URL_UNPOOLED`.
+3. Set `AUTH_SECRET`, and for the first deploy `SEED_ADMIN_PASSWORD` and `SEED_ON_DEPLOY=1`.
+4. Deploy. The build (`npm run vercel-build`) applies migrations and, while `SEED_ON_DEPLOY=1`, runs the idempotent seed. Remove that variable once seeded.
+
+`APP_URL` is optional on Vercel (the deployment URL is used). Uploads need `STORAGE_DRIVER=s3`; the local driver cannot write on Vercel.
+
 ## What is in it
 
 **Public site** — homepage, catalog with search and filters, product pages with compliance
