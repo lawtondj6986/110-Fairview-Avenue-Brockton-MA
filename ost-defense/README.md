@@ -71,7 +71,8 @@ to the server console and to **Command Center → Outbox**, so the whole workflo
 1. Create a Vercel project from this repository with **Root Directory** set to `ost-defense`.
 2. Add a Postgres database from the project's **Storage** tab (Neon). It injects `DATABASE_URL` and `DATABASE_URL_UNPOOLED`.
 3. Set `AUTH_SECRET`, and for the first deploy `SEED_ADMIN_PASSWORD` and `SEED_ON_DEPLOY=1`.
-4. Deploy. The build (`npm run vercel-build`) applies migrations and, while `SEED_ON_DEPLOY=1`, runs the idempotent seed. Remove that variable once seeded.
+4. If the app is not on the default branch yet, set the project's Production Branch to the branch that contains it.
+5. Deploy. The build (`npm run vercel-build`) applies migrations and, while `SEED_ON_DEPLOY=1`, runs the idempotent seed. Remove that variable once seeded.
 
 `APP_URL` is optional on Vercel (the deployment URL is used). Uploads need `STORAGE_DRIVER=s3`; the local driver cannot write on Vercel.
 
