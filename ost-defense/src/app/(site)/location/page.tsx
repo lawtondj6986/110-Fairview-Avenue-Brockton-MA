@@ -1,0 +1,56 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { getSettings } from "@/lib/settings";
+import { ADDRESS_ONE_LINE, MAPS_URL, SITE } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Location & Hours",
+  description: `OST Defense is located at ${ADDRESS_ONE_LINE}.`,
+  alternates: { canonical: "/location" },
+};
+
+export default async function LocationPage() {
+  const settings = await getSettings();
+  const phoneHref = `tel:+1${settings.phone.replace(/\D/g, "").slice(-10)}`;
+  return (
+    <div className="container-x py-12">
+      <p className="eyebrow">Licensed premises</p>
+      <h1 className="display mt-2 text-5xl">Location &amp; hours</h1>
+      <div className="rule-red mt-5" />
+      <div className="mt-10 grid gap-px border border-line bg-line lg:grid-cols-3">
+        <section className="bg-panel p-6">
+          <h2 className="eyebrow text-xs">Address</h2>
+          <address className="display mt-3 text-3xl not-italic leading-tight">
+            {SITE.address.street}
+            <br />
+            {SITE.address.city}, {SITE.address.state} {SITE.address.zip}
+          </address>
+          <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary mt-6">Open in Maps</a>
+        </section>
+        <section className="bg-panel p-6">
+          <h2 className="eyebrow text-xs">Hours</h2>
+          <p className="mt-3 whitespace-pre-line text-lg text-khaki">{settings.hours}</p>
+          <p className="mt-4 text-sm text-muted">Call ahead to confirm a specific item is available or to schedule a transfer.</p>
+        </section>
+        <section className="bg-panel p-6">
+          <h2 className="eyebrow text-xs">Contact</h2>
+          <p className="display mt-3 text-3xl"><a href={phoneHref} className="hover:text-white">{settings.phone}</a></p>
+          {settings.publicEmail && <p className="mt-2"><a href={`mailto:${settings.publicEmail}`} className="link">{settings.publicEmail}</a></p>}
+          <Link href="/contact" className="btn btn-outline mt-6">Send a message</Link>
+        </section>
+      </div>
+      <section className="mt-10 max-w-3xl">
+        <h2 className="eyebrow">Before you visit</h2>
+        <ul className="prose-ost mt-4">
+          <li>Bring your valid Massachusetts LTC or FID card. We cannot show or transfer regulated items without it.</li>
+          <li>Do not bring loaded firearms into the shop. Firearms brought in for transfer or service must be unloaded and cased.</li>
+          <li>Transfers include federal and state paperwork and a background check. Allow time for this.</li>
+        </ul>
+        <dl className="mt-8 grid gap-4 border-t border-line pt-6 text-sm sm:grid-cols-2">
+          <div><dt className="eyebrow text-xs">Federal license</dt><dd className="mt-1 text-khaki-dim">{SITE.fflType}</dd></div>
+          <div><dt className="eyebrow text-xs">FFL</dt><dd className="mt-1 font-mono text-khaki-dim">{SITE.fflNumberMasked}</dd></div>
+        </dl>
+      </section>
+    </div>
+  );
+}

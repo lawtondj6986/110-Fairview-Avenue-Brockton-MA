@@ -1,0 +1,165 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { cache } from "react";
+import { ComplianceBadges, StockBadge } from "@/components/badges";
+import { Gallery } from "@/components/gallery";
+import { LeadForm } from "@/components/lead-form";
+import { ImagePending } from "@/components/product-card";
+import { publicWhere } from "@/lib/catalog";
+import { isRegulated, productHoldable, transferNotice } from "@/lib/compliance";
+import { db } from "@/lib/db";
+import { formatMoney } from "@/lib/format";
+import { getCurrentUser } from "@/lib/session";
+import { getSettings } from "@/lib/settings";
+import { appUrl } from "@/lib/site";
+
+const getProduct = cache((slug: string) =>
+  db.product.findFirst({
+    where: { ...publicWhere, slug },
+    include: { category: true, images: { orderBy: { sortOrder: "asc" } } },
+  }),
+);
+
+type Props = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const product = await getProduct((await params).slug);
+  if (!product) return { title: "Not found" };
+  const title = `${product.manufacturer} ${product.name}`;
+  return {
+    title,
+    description: product.summary ?? `${title} at OST Defense, Woburn MA. In-person transfer only.`,
+    alternates: { canonical: `/catalog/${product.slug}` },
+    openGraph: { title, images: product.images[0] ? [`/media/${product.images[0].storageKey}`] : undefined },
+  };
+}
+
+export default async function ProductPage({ params }: Props) {
+  const product = await getProduct((await params).slug);
+  if (!product) notFound();
+  const [user, settings] = await Promise.all([getCurrentUser(), getSettings()]);
+  const customer = user?.emailVerifiedAt ? await db.customer.findUnique({ where: { userId: user.id } }) : null;
+
+  const available = product.quantityOnHand - product.quantityReserved;
+  const regulated = isRegulated(product.itemClass);
+  const notice = transferNotice(product.itemClass);
+  const hold = productHoldable({ ...product, available, active: true });
+  const fullName = `${product.manufacturer} ${product.name}`;
+
+  const specRows: [string, string][] = [
+    ["Manufacturer", product.manufacturer],
+    ["Model", product.model ?? ""],
+    ["Caliber / Gauge", product.caliber ?? ""],
+    ["Action", product.action ?? ""],
+    ["Barrel length", product.barrelLength ?? ""],
+    ["Capacity", product.capacity ?? ""],
+    ["Weight", product.weight ?? ""],
+    ["Finish", product.finish ?? ""],
+    ["Condition", product.condition],
+    ...((Array.isArray(product.specs) ? product.specs : []) as { label?: string; value?: string }[]).map(
+      (s): [string, string] => [String(s.label ?? ""), String(s.value ?? "")],
+    ),
+    ["SKU", product.sku],
+    ["UPC", product.upc ?? ""],
+  ].filter((r): r is [string, string] => Boolean(r[0] && r[1]));
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: fullName,
+    sku: product.sku,
+    brand: { "@type": "Brand", name: product.manufacturer },
+    description: product.summary ?? undefined,
+    image: product.images.map((i) => appUrl(`/media/${i.storageKey}`)),
+    ...(product.priceCents != null
+      ? {
+          offers: {
+            "@type": "Offer",
+            price: (product.priceCents / 100).toFixed(2),
+            priceCurrency: "USD",
+            availability: available > 0 ? "https://schema.org/InStoreOnly" : "https://schema.org/OutOfStock",
+            url: appUrl(`/catalog/${product.slug}`),
+          },
+        }
+      : {}),
+  };
+
+  return (
+    <div className="container-x py-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <nav aria-label="Breadcrumb" className="text-sm text-muted">
+        <Link href="/catalog" className="hover:text-khaki">Catalog</Link>
+        <span className="mx-2 text-line-2">/</span>
+        <Link href={`/catalog?category=${product.category.slug}`} className="hover:text-khaki">{product.category.name}</Link>
+      </nav>
+
+      <div className="mt-6 grid gap-x-10 gap-y-8 lg:grid-cols-[1.2fr_1fr] lg:grid-rows-[auto_1fr]">
+        <div className="lg:col-start-1 lg:row-start-1">
+          {product.images.length > 0 ? (
+            <Gallery images={product.images} name={fullName} />
+          ) : (
+            <div className="aspect-[4/3] border border-line"><ImagePending label="Photo pending — ask for images" /></div>
+          )}
+        </div>
+
+        <div className="lg:col-start-1 lg:row-start-2">
+          <section aria-labelledby="desc-h">
+            <h2 id="desc-h" className="eyebrow">Description</h2>
+            <div className="mt-3 space-y-4 whitespace-pre-line text-khaki-dim">{product.description || product.summary}</div>
+          </section>
+
+          <section className="mt-10" aria-labelledby="spec-h">
+            <h2 id="spec-h" className="eyebrow">Specifications</h2>
+            <dl className="mt-3 border-t border-line">
+              {specRows.map(([label, value]) => (
+                <div key={label} className="grid grid-cols-[10rem_1fr] gap-4 border-b border-line py-2.5 text-sm sm:grid-cols-[14rem_1fr]">
+                  <dt className="font-display font-semibold uppercase tracking-[0.12em] text-muted">{label}</dt>
+                  <dd className={label === "SKU" || label === "UPC" ? "font-mono" : ""}>{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        </div>
+
+        <div className="space-y-6 lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-start">
+          <div>
+            <p className="eyebrow">{product.manufacturer}</p>
+            <h1 className="display mt-2 text-4xl sm:text-5xl">{product.name}</h1>
+            <div className="rule-red mt-4" />
+            {product.summary && <p className="mt-4 text-khaki-dim">{product.summary}</p>}
+          </div>
+          <div className="flex flex-wrap items-center justify-between gap-3 border-y border-line py-4">
+            <div>
+              <p className={`display ${product.priceCents == null ? "text-2xl text-khaki-dim" : "text-4xl"}`}>{formatMoney(product.priceCents)}</p>
+              {product.priceCents == null && (
+                <p className="mt-1 text-sm text-muted">Call <a className="link" href={`tel:+1${settings.phone.replace(/\D/g, "").slice(-10)}`}>{settings.phone}</a></p>
+              )}
+            </div>
+            <StockBadge available={available} />
+          </div>
+
+          <section aria-labelledby="comp-h" className="panel p-4">
+            <h2 id="comp-h" className="eyebrow text-xs">Compliance</h2>
+            <div className="mt-3"><ComplianceBadges product={product} /></div>
+            {product.complianceNotes && <p className="mt-3 text-sm text-khaki-dim">{product.complianceNotes}</p>}
+            <div className="mt-4 border-l-2 border-signal bg-panel-2 px-3 py-3">
+              <p className="font-display text-lg font-bold uppercase tracking-[0.12em] text-khaki">{notice.heading}</p>
+              <p className="mt-1 text-sm text-khaki-dim">{notice.body}</p>
+              <Link href="/transfers" className="link mt-2 inline-block text-sm">Transfer requirements</Link>
+            </div>
+          </section>
+
+          <LeadForm
+            productId={product.id}
+            regulated={regulated}
+            firearm={product.itemClass === "FIREARM"}
+            hold={hold.allowed ? { allowed: true } : { allowed: false, reason: hold.reason }}
+            defaults={{ name: user?.name ?? "", email: user?.email ?? "", phone: customer?.phone ?? "" }}
+            emailLocked={Boolean(user?.emailVerifiedAt)}
+          />
+        </div>
+      </div>
+    </div>
+  );
+}

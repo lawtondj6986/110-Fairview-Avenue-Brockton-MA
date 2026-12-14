@@ -1,0 +1,424 @@
+// OST Defense — data model
+// PostgreSQL. Money is stored in integer cents. All timestamps are UTC.
+//
+// Scope note: this system manages leads, holds, customer communication and
+// inventory presentation. It is NOT the ATF acquisition & disposition record
+// (bound book) and does not store Form 4473 data. Those records are kept in
+// the licensee's ATF-compliant system of record.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ───────────────────────── Enums ─────────────────────────
+
+enum Role {
+  CUSTOMER
+  STAFF
+  ADMIN
+}
+
+/// Regulatory class of an item. Drives shipping / transfer rules site-wide.
+enum ItemClass {
+  FIREARM
+  AMMUNITION
+  MAGAZINE
+  ACCESSORY
+}
+
+enum FirearmType {
+  HANDGUN
+  RIFLE
+  SHOTGUN
+  RECEIVER
+  OTHER
+}
+
+enum ProductStatus {
+  DRAFT
+  ACTIVE
+  HIDDEN
+}
+
+/// Massachusetts consumer-transfer status as determined by staff.
+enum MaStatus {
+  COMPLIANT /// May be transferred to a properly licensed MA resident
+  RESTRICTED /// Not transferable to MA consumers (LE / dealer / out-of-state only)
+  UNVERIFIED /// Staff has not completed the compliance review
+  NOT_APPLICABLE /// Unregulated accessory
+}
+
+enum LicenseRequirement {
+  NONE
+  FID
+  LTC
+}
+
+/// Self-declared by the customer on a request. Verified in person, never here.
+enum LicenseType {
+  LTC
+  FID
+  NONE
+  OUT_OF_STATE
+  LAW_ENFORCEMENT
+}
+
+enum LeadType {
+  HOLD
+  INQUIRY
+  CONTACT
+}
+
+enum LeadStatus {
+  NEW
+  CONTACTED
+  HOLD_CONFIRMED
+  READY_FOR_PICKUP
+  COMPLETED
+  DECLINED
+  CANCELLED
+}
+
+enum MessageAuthor {
+  CUSTOMER
+  STAFF
+  SYSTEM
+}
+
+enum MessageVisibility {
+  CUSTOMER /// Part of the conversation the customer can see
+  INTERNAL /// Staff-only note
+}
+
+enum TokenType {
+  EMAIL_VERIFY
+  PASSWORD_RESET
+}
+
+// ───────────────────────── Identity ─────────────────────────
+
+model User {
+  id               String    @id @default(cuid())
+  email            String    @unique
+  name             String
+  passwordHash     String
+  role             Role      @default(CUSTOMER)
+  active           Boolean   @default(true)
+  emailVerifiedAt  DateTime?
+  /// Incremented to invalidate every outstanding session for this user.
+  sessionVersion   Int       @default(0)
+  failedLogins     Int       @default(0)
+  lockedUntil      DateTime?
+  lastLoginAt      DateTime?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  customer        Customer?
+  tokens          AuthToken[]
+  assignedLeads   Lead[]         @relation("LeadAssignee")
+  messages        LeadMessage[]
+  statusEvents    LeadStatusEvent[]
+  customerNotes   CustomerNote[]
+  attachments     LeadAttachment[]
+  auditLogs       AuditLog[]
+
+  @@index([role, active])
+}
+
+model AuthToken {
+  id        String    @id @default(cuid())
+  userId    String
+  type      TokenType
+  /// SHA-256 of the token. The raw token only ever exists in the emailed link.
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, type])
+}
+
+// ───────────────────────── CRM ─────────────────────────
+
+/// A person who has contacted the shop. Exists independently of a login:
+/// most leads come from guests. Linked to a User once that user has
+/// verified ownership of the email address.
+model Customer {
+  id          String       @id @default(cuid())
+  email       String       @unique
+  name        String
+  phone       String?
+  licenseType LicenseType?
+  userId      String?      @unique
+  /// Set by the retention job when PII has been scrubbed.
+  anonymizedAt DateTime?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+
+  user  User?          @relation(fields: [userId], references: [id], onDelete: SetNull)
+  leads Lead[]
+  notes CustomerNote[]
+
+  @@index([name])
+}
+
+model CustomerNote {
+  id         String   @id @default(cuid())
+  customerId String
+  authorId   String?
+  body       String
+  createdAt  DateTime @default(now())
+
+  customer Customer @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  author   User?    @relation(fields: [authorId], references: [id], onDelete: SetNull)
+
+  @@index([customerId, createdAt])
+}
+
+// ───────────────────────── Catalog ─────────────────────────
+
+model Category {
+  id          String    @id @default(cuid())
+  name        String
+  slug        String    @unique
+  description String?
+  itemClass   ItemClass
+  sortOrder   Int       @default(0)
+  visible     Boolean   @default(true)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  products Product[]
+}
+
+model Product {
+  id           String        @id @default(cuid())
+  sku          String        @unique
+  slug         String        @unique
+  name         String
+  manufacturer String
+  model        String?
+  upc          String?
+  categoryId   String
+  itemClass    ItemClass
+  firearmType  FirearmType?
+  status       ProductStatus @default(DRAFT)
+  featured     Boolean       @default(false)
+  condition    String        @default("New")
+  summary      String?
+  description  String        @default("")
+
+  /// Null means "Call for pricing".
+  priceCents       Int?
+  quantityOnHand   Int @default(0)
+  /// Units committed to confirmed holds. Available = onHand - reserved.
+  quantityReserved Int @default(0)
+
+  // Specifications
+  caliber      String?
+  action       String?
+  barrelLength String?
+  capacity     String?
+  weight       String?
+  finish       String?
+  /// Additional ordered spec rows: [{ "label": "...", "value": "..." }]
+  specs        Json    @default("[]")
+
+  // Compliance — set by staff, shown to the public
+  maStatus           MaStatus           @default(UNVERIFIED)
+  onMaRoster         Boolean            @default(false)
+  licenseRequirement LicenseRequirement @default(NONE)
+  nfaItem            Boolean            @default(false)
+  largeCapacity      Boolean            @default(false)
+  leOnly             Boolean            @default(false)
+  complianceNotes    String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  category Category       @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  images   ProductImage[]
+  leads    Lead[]
+
+  @@index([status, itemClass])
+  @@index([categoryId])
+  @@index([featured])
+}
+
+model ProductImage {
+  id         String   @id @default(cuid())
+  productId  String
+  storageKey String   @unique
+  alt        String   @default("")
+  sortOrder  Int      @default(0)
+  createdAt  DateTime @default(now())
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId, sortOrder])
+}
+
+// ───────────────────────── Leads ─────────────────────────
+
+model Lead {
+  id         String     @id @default(cuid())
+  /// Human-friendly reference quoted to customers, e.g. OST-7K3M9Q.
+  reference  String     @unique
+  type       LeadType
+  status     LeadStatus @default(NEW)
+  customerId String
+  productId  String?
+  /// Snapshot so the record still reads correctly if the product changes.
+  productName      String?
+  productSku       String?
+  quotedPriceCents Int?
+  quantity         Int      @default(1)
+  subject          String?
+
+  declaredLicense    LicenseType?
+  preferredContact   String       @default("email")
+  /// Customer attestations captured at submission.
+  attestedAge        Boolean      @default(false)
+  attestedInPerson   Boolean      @default(false)
+
+  assignedToId  String?
+  holdExpiresAt DateTime?
+  /// Unread by staff: set on creation and on each inbound customer message.
+  needsAttention Boolean  @default(true)
+  lastActivityAt DateTime @default(now())
+  closedAt       DateTime?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  customer     Customer          @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  product      Product?          @relation(fields: [productId], references: [id], onDelete: SetNull)
+  assignedTo   User?             @relation("LeadAssignee", fields: [assignedToId], references: [id], onDelete: SetNull)
+  messages     LeadMessage[]
+  statusEvents LeadStatusEvent[]
+  attachments  LeadAttachment[]
+
+  @@index([status, lastActivityAt])
+  @@index([customerId])
+  @@index([productId])
+  @@index([assignedToId])
+  @@index([createdAt])
+}
+
+model LeadMessage {
+  id         String            @id @default(cuid())
+  leadId     String
+  author     MessageAuthor
+  visibility MessageVisibility @default(CUSTOMER)
+  authorId   String?
+  body       String
+  /// True when an email notification was dispatched for this message.
+  emailed    Boolean           @default(false)
+  createdAt  DateTime          @default(now())
+
+  lead       Lead  @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  authorUser User? @relation(fields: [authorId], references: [id], onDelete: SetNull)
+
+  @@index([leadId, createdAt])
+}
+
+model LeadStatusEvent {
+  id         String      @id @default(cuid())
+  leadId     String
+  fromStatus LeadStatus?
+  toStatus   LeadStatus
+  actorId    String?
+  note       String?
+  createdAt  DateTime    @default(now())
+
+  lead  Lead  @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  actor User? @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([leadId, createdAt])
+}
+
+/// Staff-only documents attached to a lead. Never publicly addressable.
+model LeadAttachment {
+  id           String   @id @default(cuid())
+  leadId       String
+  storageKey   String   @unique
+  filename     String
+  contentType  String
+  sizeBytes    Int
+  uploadedById String?
+  createdAt    DateTime @default(now())
+
+  lead       Lead  @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  uploadedBy User? @relation(fields: [uploadedById], references: [id], onDelete: SetNull)
+
+  @@index([leadId])
+}
+
+// ───────────────────────── System ─────────────────────────
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?
+  /// Denormalised so the trail survives user deletion.
+  actorEmail String?
+  action     String
+  entityType String?
+  entityId   String?
+  summary    String?
+  metadata   Json?
+  ip         String?
+  createdAt  DateTime @default(now())
+
+  actor User? @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([createdAt])
+  @@index([entityType, entityId])
+  @@index([actorId])
+  @@index([action])
+}
+
+model Setting {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt
+}
+
+/// Admin-editable page copy (About, legal pages, transfer guide…).
+model ContentPage {
+  slug      String   @id
+  title     String
+  /// Lightweight markdown subset: ## headings, - lists, **bold**, paragraphs.
+  body      String
+  updatedAt DateTime @updatedAt
+}
+
+model EmailLog {
+  id        String   @id @default(cuid())
+  toAddress String
+  subject   String
+  body      String
+  provider  String
+  status    String
+  error     String?
+  leadId    String?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([leadId])
+}
+
+/// Fixed-window counters for the database-backed rate limiter.
+model RateLimit {
+  key         String
+  windowStart DateTime
+  count       Int      @default(1)
+
+  @@id([key, windowStart])
+  @@index([windowStart])
+}
