@@ -47,7 +47,7 @@ const FAQ = [
 ];
 
 export default async function HomePage() {
-  const [settings, featured, categories] = await Promise.all([
+  const [settings, featured, categories, arrivals, brands] = await Promise.all([
     getSettings(),
     db.product.findMany({
       where: { ...publicWhere, featured: true },
@@ -60,6 +60,8 @@ export default async function HomePage() {
       orderBy: { sortOrder: "asc" },
       include: { _count: { select: { products: { where: { status: "ACTIVE" } } } } },
     }),
+    db.product.findMany({ where: { ...publicWhere, featured: false }, select: cardSelect, orderBy: { createdAt: "desc" }, take: 4 }),
+    db.product.groupBy({ by: ["manufacturer"], where: publicWhere, _count: { _all: true }, orderBy: { manufacturer: "asc" } }),
   ]);
 
   const jsonLd = {
@@ -190,6 +192,40 @@ export default async function HomePage() {
               <div key={p.id} className="reveal flex">
                 <div className="flex w-full [&>article]:w-full"><ProductCard product={p} /></div>
               </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* ── Brands ───────────────────────────────────────────────────── */}
+      {brands.length > 1 && (
+        <section className="container-x pb-14 sm:pb-16" aria-labelledby="brands-h">
+          <h2 id="brands-h" className="eyebrow">Shop by manufacturer</h2>
+          <ul className="mt-4 flex flex-wrap gap-2">
+            {brands.map((b) => (
+              <li key={b.manufacturer}>
+                <Link href={`/catalog?q=${encodeURIComponent(b.manufacturer)}`} className="chip">
+                  {b.manufacturer} <span className="chip-count">{b._count._all}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* ── New arrivals ─────────────────────────────────────────────── */}
+      {arrivals.length > 0 && (
+        <section className="container-x pb-14 sm:pb-16" aria-labelledby="new-h">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="eyebrow">Just listed</p>
+              <h2 id="new-h" className="display mt-2 text-4xl sm:text-5xl">New arrivals</h2>
+            </div>
+            <Link href="/catalog?sort=new" className="btn btn-outline btn-sm btn-arrow">Newest first</Link>
+          </div>
+          <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-4">
+            {arrivals.map((p) => (
+              <div key={p.id} className="reveal flex [&>article]:w-full"><ProductCard product={p} /></div>
             ))}
           </div>
         </section>

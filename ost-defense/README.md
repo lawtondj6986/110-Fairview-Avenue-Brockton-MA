@@ -137,7 +137,7 @@ location, privacy and terms, age acknowledgement, customer accounts (requests, r
 - **The age gate is an acknowledgement**, not identity verification.
 - **The public site shows the FFL number masked** (`6-04-XXX-XX-XX-16813`). The full number is visible to admins in Settings. Change in `src/lib/site.ts` if you prefer otherwise.
 - **Stock counts are listing counts.** Inventory moves automatically only through confirmed holds; counter sales are entered as stock adjustments.
-- **Local file storage does not work on serverless hosts** (read-only disk). Use `STORAGE_DRIVER=s3` there. The S3 driver was not exercised in development; test an upload after configuring it.
+- **File storage on serverless hosts.** Local disk is read-only there, so on Vercel uploads default to the `db` driver, which stores file bytes in Postgres (`StoredFile` table). That suits a shop-sized catalog; product photos are downscaled in the browser before upload. Set `STORAGE_DRIVER=s3` when media outgrows the database. The S3 driver was not exercised in development; test an upload after configuring it.
 - **Retention is a button, not a schedule.** Run it periodically or call the action from a cron job.
 - **Email verification and reset links are not shown in the Outbox** (they are single-use secrets). In development, read them from the server console.
 - **No map embed.** The location page links out to maps rather than loading a third-party tracker.

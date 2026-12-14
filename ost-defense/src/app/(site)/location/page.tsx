@@ -39,6 +39,21 @@ export default async function LocationPage() {
           <Link href="/contact" className="btn btn-outline mt-6">Send a message</Link>
         </section>
       </div>
+      <section className="mt-10" aria-labelledby="map-h">
+        <h2 id="map-h" className="sr-only">Map</h2>
+        <div className="panel relative aspect-[4/3] overflow-hidden sm:aspect-[21/9]">
+          <iframe
+            title={`Map showing ${ADDRESS_ONE_LINE}`}
+            src={`https://www.google.com/maps?q=${encodeURIComponent(ADDRESS_ONE_LINE)}&z=15&output=embed`}
+            loading="lazy"
+            referrerPolicy="no-referrer"
+            className="absolute inset-0 h-full w-full border-0 grayscale-[0.6] invert-[0.92] hue-rotate-180 contrast-[0.9]"
+          />
+        </div>
+        <p className="mt-2 text-sm text-muted">
+          Map not loading? <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="link">Open directions in Google Maps</a>.
+        </p>
+      </section>
       <section className="mt-10 max-w-3xl">
         <h2 className="eyebrow">Before you visit</h2>
         <ul className="prose-ost mt-4">

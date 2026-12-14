@@ -9,6 +9,7 @@ import { ProductFields } from "@/components/product-form";
 import { db } from "@/lib/db";
 import { formatDateTime } from "@/lib/format";
 import { requireStaff } from "@/lib/session";
+import { ImageInput } from "@/components/image-input";
 import { adjustStockAction, deleteProductAction, productImageAction, saveProductAction, uploadProductImagesAction } from "../../actions";
 
 export const metadata: Metadata = { title: "Edit product" };
@@ -95,10 +96,10 @@ export default async function EditProductPage({ params, searchParams }: { params
               </ul>
             )}
             <ActionForm action={uploadProductImagesAction.bind(null, product.id)} resetOnSuccess className="space-y-3">
-              <input type="file" name="images" multiple required accept="image/jpeg,image/png,image/webp" aria-label="Product images" className="block w-full text-sm text-khaki-dim file:mr-3 file:border file:border-line-2 file:bg-carbon file:px-3 file:py-2 file:text-khaki" />
+              <ImageInput name="images" multiple required accept="image/jpeg,image/png,image/webp" aria-label="Product images" className="block w-full text-sm text-khaki-dim file:mr-3 file:border file:border-line-2 file:bg-carbon file:px-3 file:py-2 file:text-khaki" />
               <button type="submit" className="btn btn-outline btn-sm">Upload</button>
             </ActionForm>
-            <p className="mt-2 text-xs text-muted">JPEG, PNG or WebP, up to 8 MB each; keep a batch under 11 MB.</p>
+            <p className="mt-2 text-xs text-muted">JPEG, PNG or WebP. Large photos are resized automatically before upload.</p>
           </Card>
 
           <Card title={`Open requests (${product.leads.length})`}>

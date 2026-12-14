@@ -28,6 +28,25 @@ export function SiteHeader({ lockup, phone, phoneHref, account, staff }: Props) 
   const open = panel?.on === pathname ? panel.kind : null;
   const toggle = (kind: "menu" | "search") => setPanel(open === kind ? null : { kind, on: pathname });
   const searchRef = useRef<HTMLInputElement>(null);
+  const [term, setTerm] = useState("");
+  const [hits, setHits] = useState<{ slug: string; name: string; manufacturer: string; category: string; price: string }[]>([]);
+
+  useEffect(() => {
+    const q = term.trim();
+    if (q.length < 2) return;
+    const ctrl = new AbortController();
+    const t = setTimeout(() => {
+      fetch(`/api/search?q=${encodeURIComponent(q)}`, { signal: ctrl.signal })
+        .then((r) => (r.ok ? r.json() : { results: [] }))
+        .then((d) => setHits(d.results ?? []))
+        .catch(() => undefined);
+    }, 180);
+    return () => {
+      clearTimeout(t);
+      ctrl.abort();
+    };
+  }, [term]);
+  const suggestions = term.trim().length >= 2 ? hits : [];
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -90,10 +109,25 @@ export function SiteHeader({ lockup, phone, phoneHref, account, staff }: Props) 
             <label htmlFor="hs-q" className="sr-only">Search the catalog</label>
             <div className="relative flex-1">
               <IconSearch className="pointer-events-none absolute top-1/2 left-3 size-5 -translate-y-1/2 text-muted" />
-              <input ref={searchRef} id="hs-q" name="q" type="search" className="input min-h-12 pl-11 text-lg" placeholder="Search make, model, caliber or SKU" maxLength={80} autoComplete="off" />
+              <input ref={searchRef} id="hs-q" name="q" type="search" className="input min-h-12 pl-11 text-lg" placeholder="Search make, model, caliber or SKU" maxLength={80} autoComplete="off" value={term} onChange={(e) => setTerm(e.target.value)} />
             </div>
             <button type="submit" className="btn btn-primary min-h-12">Search</button>
           </form>
+          {suggestions.length > 0 && (
+            <ul className="container-x pb-3" aria-label="Suggestions">
+              {suggestions.map((h) => (
+                <li key={h.slug} className="border-t border-line">
+                  <Link href={`/catalog/${h.slug}`} className="group flex items-center justify-between gap-4 py-2.5 hover:bg-panel-2 sm:px-3">
+                    <span className="min-w-0">
+                      <span className="eyebrow block text-[0.7rem]">{h.manufacturer} · {h.category}</span>
+                      <span className="display block truncate text-lg group-hover:text-white">{h.name}</span>
+                    </span>
+                    <span className="display shrink-0 text-lg text-khaki-dim">{h.price}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       )}
 

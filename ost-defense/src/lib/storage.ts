@@ -5,7 +5,7 @@ import path from "node:path";
 /**
  * Storage abstraction. Objects are always private at the storage layer and
  * served through /media (which enforces access rules), so the same code path
- * works for local disk in development and S3 / R2 in production.
+ * works for local disk in development and Postgres or S3 / R2 in production.
  *
  * Key namespaces:
  *   products/…  public catalog imagery
@@ -91,9 +91,44 @@ class S3Driver implements StorageDriver {
   }
 }
 
+/** Stores bytes in Postgres. Fine for a shop-sized catalog; move to S3 / R2 when media grows. */
+class DbDriver implements StorageDriver {
+  async put(key: string, body: Buffer, contentType: string) {
+    if (!isValidStorageKey(key)) throw new Error("Invalid storage key");
+    const { db } = await import("./db");
+    const data = new Uint8Array(body);
+    await db.storedFile.upsert({
+      where: { key },
+      create: { key, contentType, size: body.length, data },
+      update: { contentType, size: body.length, data },
+    });
+  }
+  async get(key: string) {
+    if (!isValidStorageKey(key)) return null;
+    const { db } = await import("./db");
+    const row = await db.storedFile.findUnique({ where: { key }, select: { data: true } });
+    return row ? Buffer.from(row.data) : null;
+  }
+  async delete(key: string) {
+    if (!isValidStorageKey(key)) return;
+    const { db } = await import("./db");
+    await db.storedFile.deleteMany({ where: { key } });
+  }
+}
+
+/** Explicit STORAGE_DRIVER wins. Otherwise: database on Vercel (its disk is read-only), local disk elsewhere. */
+export function storageDriverName(): "s3" | "db" | "local" {
+  const explicit = process.env.STORAGE_DRIVER;
+  if (explicit === "s3" || explicit === "db" || explicit === "local") return explicit;
+  return process.env.VERCEL ? "db" : "local";
+}
+
 let driver: StorageDriver | null = null;
 export function storage(): StorageDriver {
-  driver ??= process.env.STORAGE_DRIVER === "s3" ? new S3Driver() : new LocalDriver();
+  if (!driver) {
+    const name = storageDriverName();
+    driver = name === "s3" ? new S3Driver() : name === "db" ? new DbDriver() : new LocalDriver();
+  }
   return driver;
 }
 

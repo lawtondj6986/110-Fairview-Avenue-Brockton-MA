@@ -422,3 +422,13 @@ model RateLimit {
   @@id([key, windowStart])
   @@index([windowStart])
 }
+
+/// File bytes for the "db" storage driver: lets uploads work on hosts with a
+/// read-only filesystem (e.g. Vercel) without a separate object store.
+model StoredFile {
+  key         String   @id
+  contentType String
+  size        Int
+  data        Bytes
+  createdAt   DateTime @default(now())
+}
