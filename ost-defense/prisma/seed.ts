@@ -41,6 +41,17 @@ async function main() {
   const staff = await ensureUser("staff@ostdefense.local", "Counter Staff (sample)", "STAFF", demoPassword);
   const cust = await ensureUser("customer@example.com", "Jordan Reyes (sample)", "CUSTOMER", demoPassword);
 
+  // Once a real admin address is configured, the placeholder staff logins are switched off
+  // (and signed out) so the seed password no longer opens the Command Center.
+  let retired = 0;
+  if (!adminEmail.endsWith("@ostdefense.local") && admin.user.active && admin.user.role === "ADMIN") {
+    const res = await db.user.updateMany({
+      where: { email: { in: ["admin@ostdefense.local", "staff@ostdefense.local"] }, active: true },
+      data: { active: false, sessionVersion: { increment: 1 } },
+    });
+    retired = res.count;
+  }
+
   // ── Settings & content ─────────────────────────────────────────────────
   await db.setting.upsert({ where: { key: "site" }, create: { key: "site", value: {} }, update: {} });
   for (const [slug, page] of Object.entries(DEFAULT_CONTENT)) {
@@ -161,6 +172,7 @@ async function main() {
   }
 
   console.log("\nSeed complete.");
+  if (retired) console.log(`  Deactivated ${retired} placeholder @ostdefense.local account(s).`);
   if (admin.created) {
     console.log(`  Admin:    ${adminEmail}`);
     console.log(`  Password: ${generated ? adminPassword + "   (generated — shown once, change it after signing in)" : "(from SEED_ADMIN_PASSWORD)"}`);
