@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
 import { cache } from "react";
 import { ComplianceBadges, StockBadge } from "@/components/badges";
@@ -7,7 +8,9 @@ import { Gallery } from "@/components/gallery";
 import { LeadForm } from "@/components/lead-form";
 import { IconCheck } from "@/components/icons";
 import { ImagePending, ProductCard } from "@/components/product-card";
+import { SaveButton, ShareButton, TrackView } from "@/components/saved";
 import { cardSelect, publicWhere } from "@/lib/catalog";
+import { RECENT_COOKIE, parseList } from "@/lib/lists";
 import { isRegulated, productHoldable, transferNotice } from "@/lib/compliance";
 import { db } from "@/lib/db";
 import { formatMoney } from "@/lib/format";
@@ -50,6 +53,12 @@ export default async function ProductPage({ params }: Props) {
     }),
   ]);
   const customer = user?.emailVerifiedAt ? await db.customer.findUnique({ where: { userId: user.id } }) : null;
+
+  const recentSlugs = parseList((await cookies()).get(RECENT_COOKIE)?.value).filter((s) => s !== product.slug).slice(0, 4);
+  const recentRows = recentSlugs.length
+    ? await db.product.findMany({ where: { ...publicWhere, slug: { in: recentSlugs } }, select: cardSelect })
+    : [];
+  const recent = recentSlugs.map((s) => recentRows.find((r) => r.slug === s)).filter((r) => r !== undefined);
 
   const available = product.quantityOnHand - product.quantityReserved;
   const regulated = isRegulated(product.itemClass);
@@ -140,6 +149,10 @@ export default async function ProductPage({ params }: Props) {
             <h1 className="display mt-2 text-4xl sm:text-5xl">{product.name}</h1>
             <div className="rule-red mt-4" />
             {product.summary && <p className="mt-4 text-khaki-dim">{product.summary}</p>}
+            <div className="mt-4 flex flex-wrap gap-2">
+              <SaveButton slug={product.slug} name={fullName} variant="full" />
+              <ShareButton title={`${fullName} — OST Defense`} />
+            </div>
           </div>
           <div className="flex flex-wrap items-center justify-between gap-3 border-y border-line py-4">
             <div>
@@ -196,6 +209,18 @@ export default async function ProductPage({ params }: Props) {
           </div>
         </section>
       )}
+
+      {recent.length > 0 && (
+        <section className="mt-14 border-t border-line pt-10" aria-labelledby="recent-h">
+          <h2 id="recent-h" className="display text-3xl sm:text-4xl">Recently viewed</h2>
+          <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-4">
+            {recent.map((p) => (
+              <ProductCard key={p.id} product={p} />
+            ))}
+          </div>
+        </section>
+      )}
+      <TrackView slug={product.slug} />
     </div>
   );
 }

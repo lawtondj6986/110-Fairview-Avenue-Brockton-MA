@@ -4,6 +4,7 @@ import type { ProductCardData } from "@/lib/catalog";
 import { formatMoney } from "@/lib/format";
 import { ComplianceBadges, StockBadge } from "./badges";
 import { ItemGlyph } from "./icons";
+import { SaveButton } from "./saved";
 
 export function ImagePending({ label = "Photo on request", slug = "" }: { label?: string; slug?: string }) {
   return (
@@ -34,6 +35,9 @@ export function ProductCard({ product }: { product: ProductCardData }) {
         )}
         <div className="absolute top-2 left-2">
           <StockBadge available={available} compact />
+        </div>
+        <div className="absolute top-2 right-2">
+          <SaveButton slug={product.slug} name={`${product.manufacturer} ${product.name}`} />
         </div>
       </div>
       <div className="flex flex-1 flex-col gap-2.5 p-3 sm:gap-3 sm:p-4">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ActionForm } from "@/components/action-form";
+import { PageHero } from "@/components/page-hero";
 import { db } from "@/lib/db";
 import { getCurrentUser } from "@/lib/session";
 import { getSettings } from "@/lib/settings";
@@ -12,17 +13,16 @@ export default async function ContactPage() {
   const [user, settings] = await Promise.all([getCurrentUser(), getSettings()]);
   const customer = user?.emailVerifiedAt ? await db.customer.findUnique({ where: { userId: user.id } }) : null;
   return (
-    <div className="container-x grid gap-12 py-12 lg:grid-cols-[1fr_1.2fr]">
+    <>
+    <PageHero
+      eyebrow="Contact"
+      title="Talk to the counter"
+      lead="Questions about an item, a transfer, or whether something is legal to own in Massachusetts — ask. Messages are read by our staff and answered during business hours."
+    />
+    <div className="container-x grid gap-10 py-10 sm:py-12 lg:grid-cols-[1fr_1.2fr]">
       <div>
-        <p className="eyebrow">Contact</p>
-        <h1 className="display mt-2 text-5xl">Talk to the counter</h1>
-        <div className="rule-red mt-5" />
-        <p className="mt-6 text-khaki-dim">
-          Questions about an item, a transfer, or whether something is legal to own in Massachusetts — ask. Messages are
-          read by our staff and answered during business hours.
-        </p>
-        <dl className="mt-8 space-y-5 border-t border-line pt-6">
-          <div><dt className="eyebrow text-xs">Phone</dt><dd className="display mt-1 text-3xl">{settings.phone}</dd></div>
+        <dl className="space-y-5">
+          <div><dt className="eyebrow text-xs">Phone</dt><dd className="display mt-1 text-3xl"><a href={`tel:+1${settings.phone.replace(/\D/g, "").slice(-10)}`} className="hover:text-white">{settings.phone}</a></dd></div>
           <div><dt className="eyebrow text-xs">Address</dt><dd className="mt-1 text-khaki-dim">{ADDRESS_ONE_LINE}</dd></div>
           <div><dt className="eyebrow text-xs">Hours</dt><dd className="mt-1 whitespace-pre-line text-khaki-dim">{settings.hours}</dd></div>
         </dl>
@@ -60,5 +60,6 @@ export default async function ContactPage() {
         </ActionForm>
       </div>
     </div>
+    </>
   );
 }

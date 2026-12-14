@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { SavedLink } from "./saved";
 import { IconClose, IconMenu, IconPhone, IconSearch } from "./icons";
 
 const NAV = [
@@ -89,6 +90,7 @@ export function SiteHeader({ lockup, phone, phoneHref, account, staff }: Props) 
           <button type="button" className={iconBtn} aria-label="Search the catalog" aria-expanded={open === "search"} aria-controls="header-search" onClick={() => toggle("search")}>
             {open === "search" ? <IconClose /> : <IconSearch />}
           </button>
+          <SavedLink className={iconBtn.replace("inline-flex", "hidden sm:inline-flex")} />
           {staff && (
             <Link href="/command" className="btn btn-sm btn-primary hidden min-h-11 lg:inline-flex">
               Command

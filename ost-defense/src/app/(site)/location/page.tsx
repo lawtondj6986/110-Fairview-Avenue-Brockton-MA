@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageHero } from "@/components/page-hero";
 import { getSettings } from "@/lib/settings";
 import { ADDRESS_ONE_LINE, MAPS_URL, SITE } from "@/lib/site";
 
@@ -13,11 +14,10 @@ export default async function LocationPage() {
   const settings = await getSettings();
   const phoneHref = `tel:+1${settings.phone.replace(/\D/g, "").slice(-10)}`;
   return (
-    <div className="container-x py-12">
-      <p className="eyebrow">Licensed premises</p>
-      <h1 className="display mt-2 text-5xl">Location &amp; hours</h1>
-      <div className="rule-red mt-5" />
-      <div className="mt-10 grid gap-px border border-line bg-line lg:grid-cols-3">
+    <>
+    <PageHero eyebrow="Licensed premises" title="Location &amp; hours" lead={ADDRESS_ONE_LINE} />
+    <div className="container-x py-10 sm:py-12">
+      <div className="grid gap-px border border-line bg-line lg:grid-cols-3">
         <section className="bg-panel p-6">
           <h2 className="eyebrow text-xs">Address</h2>
           <address className="display mt-3 text-3xl not-italic leading-tight">
@@ -67,5 +67,6 @@ export default async function LocationPage() {
         </dl>
       </section>
     </div>
+    </>
   );
 }
