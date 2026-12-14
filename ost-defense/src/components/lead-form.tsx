@@ -41,7 +41,7 @@ export function LeadForm({ productId, regulated, firearm, hold, defaults, emailL
   );
 
   return (
-    <div className="panel" id="request">
+    <div className="panel scroll-mt-24" id="request">
       <div role="tablist" aria-label="Request type" className="flex">
         {tab("HOLD", regulated ? "Request Hold" : "Reserve for Pickup", !hold.allowed)}
         {tab("INQUIRY", "Inquire")}

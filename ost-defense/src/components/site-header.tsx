@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { IconClose, IconMenu, IconPhone, IconSearch } from "./icons";
 
 const NAV = [
   { href: "/catalog", label: "Catalog" },
-  { href: "/transfers", label: "Transfers & Compliance" },
+  { href: "/transfers", label: "Transfers" },
   { href: "/about", label: "About" },
   { href: "/location", label: "Location" },
   { href: "/contact", label: "Contact" },
@@ -22,17 +23,37 @@ type Props = {
 
 export function SiteHeader({ lockup, phone, phoneHref, account, staff }: Props) {
   const pathname = usePathname();
-  const [openOn, setOpenOn] = useState<string | null>(null);
-  const open = openOn === pathname; // closes automatically on navigation
+  // Panels are keyed to the path they were opened on, so they close on navigation.
+  const [panel, setPanel] = useState<{ kind: "menu" | "search"; on: string } | null>(null);
+  const open = panel?.on === pathname ? panel.kind : null;
+  const toggle = (kind: "menu" | "search") => setPanel(open === kind ? null : { kind, on: pathname });
+  const searchRef = useRef<HTMLInputElement>(null);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    if (open === "search") searchRef.current?.focus();
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setPanel(null);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
 
   const linkClass = (href: string) =>
-    `font-display text-[1.05rem] font-semibold uppercase tracking-[0.14em] transition-colors hover:text-white ${
-      pathname.startsWith(href) ? "text-khaki" : "text-khaki-dim"
+    `relative font-display text-[1.05rem] font-semibold uppercase tracking-[0.14em] transition-colors hover:text-white after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:bg-signal after:transition-all after:duration-200 hover:after:w-full ${
+      pathname.startsWith(href) ? "text-khaki after:w-full" : "text-khaki-dim after:w-0"
     }`;
+  const iconBtn = "inline-flex size-11 items-center justify-center border border-line-2 text-khaki-dim transition-colors hover:border-olive hover:text-white";
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-ink/95 backdrop-blur">
-      <div className="container-x flex h-[4.5rem] items-center justify-between gap-6">
+    <header className={`sticky top-0 z-40 border-b bg-ink/90 backdrop-blur-md transition-shadow duration-300 ${scrolled ? "border-line-2 shadow-[0_10px_30px_-12px_rgba(0,0,0,0.9)]" : "border-line"}`}>
+      <div className="container-x flex h-[4.5rem] items-center justify-between gap-4">
         {lockup}
         <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
           {NAV.map((n) => (
@@ -41,48 +62,61 @@ export function SiteHeader({ lockup, phone, phoneHref, account, staff }: Props) 
             </Link>
           ))}
         </nav>
-        <div className="hidden items-center gap-4 lg:flex">
-          <a href={phoneHref} className="font-display text-lg font-semibold tracking-wider text-olive hover:text-khaki">
+        <div className="flex items-center gap-2 lg:gap-3">
+          <a href={phoneHref} className="hidden items-center gap-2 font-display text-lg font-semibold tracking-wider text-olive hover:text-khaki xl:inline-flex">
+            <IconPhone className="size-4" />
             {phone}
           </a>
+          <button type="button" className={iconBtn} aria-label="Search the catalog" aria-expanded={open === "search"} aria-controls="header-search" onClick={() => toggle("search")}>
+            {open === "search" ? <IconClose /> : <IconSearch />}
+          </button>
           {staff && (
-            <Link href="/command" className="btn btn-sm btn-primary">
+            <Link href="/command" className="btn btn-sm btn-primary hidden min-h-11 lg:inline-flex">
               Command
             </Link>
           )}
-          <Link href={account.href} className="btn btn-sm btn-outline">
+          <Link href={account.href} className="btn btn-sm btn-outline hidden min-h-11 lg:inline-flex">
             {account.label}
           </Link>
+          <button type="button" className={`${iconBtn} lg:hidden`} aria-label={open === "menu" ? "Close menu" : "Open menu"} aria-expanded={open === "menu"} aria-controls="mobile-nav" onClick={() => toggle("menu")}>
+            {open === "menu" ? <IconClose /> : <IconMenu />}
+          </button>
         </div>
-        <button
-          type="button"
-          className="btn btn-sm btn-outline lg:hidden"
-          aria-expanded={open}
-          aria-controls="mobile-nav"
-          onClick={() => setOpenOn(open ? null : pathname)}
-        >
-          {open ? "Close" : "Menu"}
-        </button>
       </div>
-      {open && (
-        <nav id="mobile-nav" aria-label="Mobile" className="border-t border-line bg-carbon lg:hidden">
+
+      {open === "search" && (
+        <div id="header-search" className="rise border-t border-line bg-carbon">
+          <form action="/catalog" method="get" role="search" className="container-x flex gap-2 py-3">
+            <label htmlFor="hs-q" className="sr-only">Search the catalog</label>
+            <div className="relative flex-1">
+              <IconSearch className="pointer-events-none absolute top-1/2 left-3 size-5 -translate-y-1/2 text-muted" />
+              <input ref={searchRef} id="hs-q" name="q" type="search" className="input min-h-12 pl-11 text-lg" placeholder="Search make, model, caliber or SKU" maxLength={80} autoComplete="off" />
+            </div>
+            <button type="submit" className="btn btn-primary min-h-12">Search</button>
+          </form>
+        </div>
+      )}
+
+      {open === "menu" && (
+        <nav id="mobile-nav" aria-label="Mobile" className="rise border-t border-line bg-carbon lg:hidden">
           <ul className="container-x flex flex-col py-2">
             {NAV.map((n) => (
               <li key={n.href} className="border-b border-line">
-                <Link href={n.href} className={`block py-3 ${linkClass(n.href)}`}>
+                <Link href={n.href} className="flex items-center justify-between py-3.5 font-display text-xl font-semibold uppercase tracking-[0.14em] text-khaki">
                   {n.label}
+                  <span className="text-olive" aria-hidden>→</span>
                 </Link>
               </li>
             ))}
-            <li className="flex flex-wrap items-center gap-3 py-4">
-              <a href={phoneHref} className="btn btn-sm btn-primary">
-                Call {phone}
+            <li className="grid grid-cols-2 gap-3 py-4">
+              <a href={phoneHref} className="btn btn-primary">
+                <IconPhone className="size-4" /> Call
               </a>
-              <Link href={account.href} className="btn btn-sm btn-outline">
+              <Link href={account.href} className="btn btn-outline">
                 {account.label}
               </Link>
               {staff && (
-                <Link href="/command" className="btn btn-sm btn-outline">
+                <Link href="/command" className="btn btn-outline col-span-2">
                   Command Center
                 </Link>
               )}

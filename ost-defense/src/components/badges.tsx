@@ -35,8 +35,14 @@ export function TypeBadge({ type }: { type: LeadType }) {
   return <span className="tag tag-neutral">{TYPE_LABELS[type]}</span>;
 }
 
-export function StockBadge({ available }: { available: number }) {
-  if (available <= 0) return <span className="tag tag-neutral">Out of stock</span>;
-  if (available <= 2) return <span className="tag tag-warn">Limited — {available} available</span>;
-  return <span className="tag tag-ok">In stock</span>;
+export function StockBadge({ available, compact = false }: { available: number; compact?: boolean }) {
+  const solid = compact ? " bg-ink/85 backdrop-blur" : "";
+  if (available <= 0) return <span className={`tag tag-neutral${solid}`}>Out of stock</span>;
+  if (available <= 2) return <span className={`tag tag-warn${solid}`}>{compact ? `Only ${available} left` : `Limited — ${available} available`}</span>;
+  return (
+    <span className={`tag tag-ok gap-1.5${solid}`}>
+      <span className="pulse-dot size-1.5 rounded-full bg-ok" aria-hidden />
+      In stock
+    </span>
+  );
 }

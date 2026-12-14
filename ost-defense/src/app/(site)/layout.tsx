@@ -2,6 +2,7 @@ import { cookies } from "next/headers";
 import Link from "next/link";
 import { AgeGate } from "@/components/age-gate";
 import { Lockup, ShieldMark } from "@/components/brand";
+import { MobileBar } from "@/components/mobile-bar";
 import { SiteHeader } from "@/components/site-header";
 import { getCurrentUser, isStaff } from "@/lib/session";
 import { getSettings } from "@/lib/settings";
@@ -19,7 +20,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       </a>
       <div className="border-b border-line bg-carbon">
         <div className="container-x flex min-h-9 flex-wrap items-center justify-between gap-x-6 gap-y-1 py-1.5 text-xs tracking-wide text-muted">
-          <p>
+          <p className="hidden sm:block">
             <span className="text-olive">FFL Type 07</span> · Woburn, Massachusetts
           </p>
           <p className="text-khaki-dim">
@@ -43,7 +44,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <main id="main" className="flex-1">
         {children}
       </main>
-      <footer className="mt-20 border-t border-line bg-carbon">
+      <footer className="mt-20 border-t border-line bg-carbon pb-16 lg:pb-0">
         <div className="container-x grid gap-10 py-12 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <div className="flex items-center gap-3">
@@ -117,6 +118,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
           </div>
         </div>
       </footer>
+      <MobileBar phoneHref={phoneHref} mapsUrl={MAPS_URL} accountHref={user ? "/account" : "/login"} />
       {!ageConfirmed && <AgeGate />}
     </>
   );

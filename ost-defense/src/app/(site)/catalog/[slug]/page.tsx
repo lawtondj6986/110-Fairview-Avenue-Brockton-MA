@@ -5,8 +5,9 @@ import { cache } from "react";
 import { ComplianceBadges, StockBadge } from "@/components/badges";
 import { Gallery } from "@/components/gallery";
 import { LeadForm } from "@/components/lead-form";
-import { ImagePending } from "@/components/product-card";
-import { publicWhere } from "@/lib/catalog";
+import { IconCheck } from "@/components/icons";
+import { ImagePending, ProductCard } from "@/components/product-card";
+import { cardSelect, publicWhere } from "@/lib/catalog";
 import { isRegulated, productHoldable, transferNotice } from "@/lib/compliance";
 import { db } from "@/lib/db";
 import { formatMoney } from "@/lib/format";
@@ -38,7 +39,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ProductPage({ params }: Props) {
   const product = await getProduct((await params).slug);
   if (!product) notFound();
-  const [user, settings] = await Promise.all([getCurrentUser(), getSettings()]);
+  const [user, settings, related] = await Promise.all([
+    getCurrentUser(),
+    getSettings(),
+    db.product.findMany({
+      where: { ...publicWhere, categoryId: product.categoryId, id: { not: product.id } },
+      select: cardSelect,
+      orderBy: [{ featured: "desc" }, { updatedAt: "desc" }],
+      take: 4,
+    }),
+  ]);
   const customer = user?.emailVerifiedAt ? await db.customer.findUnique({ where: { userId: user.id } }) : null;
 
   const available = product.quantityOnHand - product.quantityReserved;
@@ -92,18 +102,20 @@ export default async function ProductPage({ params }: Props) {
         <Link href="/catalog" className="hover:text-khaki">Catalog</Link>
         <span className="mx-2 text-line-2">/</span>
         <Link href={`/catalog?category=${product.category.slug}`} className="hover:text-khaki">{product.category.name}</Link>
+        <span className="mx-2 text-line-2">/</span>
+        <span className="text-khaki-dim" aria-current="page">{product.name}</span>
       </nav>
 
       <div className="mt-6 grid gap-x-10 gap-y-8 lg:grid-cols-[1.2fr_1fr] lg:grid-rows-[auto_1fr]">
-        <div className="lg:col-start-1 lg:row-start-1">
+        <div className="order-1 lg:col-start-1 lg:row-start-1">
           {product.images.length > 0 ? (
             <Gallery images={product.images} name={fullName} />
           ) : (
-            <div className="aspect-[4/3] border border-line"><ImagePending label="Photo pending — ask for images" /></div>
+            <div className="group aspect-[4/3] border border-line"><ImagePending label="Photo on request — ask for images" slug={product.category.slug} /></div>
           )}
         </div>
 
-        <div className="lg:col-start-1 lg:row-start-2">
+        <div className="order-3 lg:col-start-1 lg:row-start-2">
           <section aria-labelledby="desc-h">
             <h2 id="desc-h" className="eyebrow">Description</h2>
             <div className="mt-3 space-y-4 whitespace-pre-line text-khaki-dim">{product.description || product.summary}</div>
@@ -122,7 +134,7 @@ export default async function ProductPage({ params }: Props) {
           </section>
         </div>
 
-        <div className="space-y-6 lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-start">
+        <div className="order-2 space-y-6 lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-start">
           <div>
             <p className="eyebrow">{product.manufacturer}</p>
             <h1 className="display mt-2 text-4xl sm:text-5xl">{product.name}</h1>
@@ -138,6 +150,10 @@ export default async function ProductPage({ params }: Props) {
             </div>
             <StockBadge available={available} />
           </div>
+
+          <a href="#request" className="btn btn-primary btn-lg w-full lg:hidden">
+            {hold.allowed ? (regulated ? "Request a hold" : "Reserve for pickup") : "Ask about this item"} ↓
+          </a>
 
           <section aria-labelledby="comp-h" className="panel p-4">
             <h2 id="comp-h" className="eyebrow text-xs">Compliance</h2>
@@ -158,8 +174,28 @@ export default async function ProductPage({ params }: Props) {
             defaults={{ name: user?.name ?? "", email: user?.email ?? "", phone: customer?.phone ?? "" }}
             emailLocked={Boolean(user?.emailVerifiedAt)}
           />
+
+          <ul className="space-y-2 text-sm text-khaki-dim">
+            {["No payment is taken online", "Staff confirms every request before anything is set aside", "Pick up in person in Woburn, MA"].map((t) => (
+              <li key={t} className="flex items-start gap-2"><IconCheck className="mt-0.5 size-4 shrink-0 text-ok" />{t}</li>
+            ))}
+          </ul>
         </div>
       </div>
+
+      {related.length > 0 && (
+        <section className="mt-16 border-t border-line pt-10" aria-labelledby="rel-h">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 id="rel-h" className="display text-3xl sm:text-4xl">More {product.category.name.toLowerCase()}</h2>
+            <Link href={`/catalog?category=${product.category.slug}`} className="btn btn-outline btn-sm btn-arrow">View all</Link>
+          </div>
+          <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-4">
+            {related.map((p) => (
+              <ProductCard key={p.id} product={p} />
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

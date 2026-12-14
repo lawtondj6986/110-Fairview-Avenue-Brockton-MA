@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AutoSubmitSelect } from "@/components/auto-submit";
+import { IconClose, IconSearch } from "@/components/icons";
 import { ProductCard } from "@/components/product-card";
 import { type CatalogQuery, searchCatalog } from "@/lib/catalog";
 import { db } from "@/lib/db";
@@ -10,111 +12,140 @@ export const metadata: Metadata = {
   alternates: { canonical: "/catalog" },
 };
 
-const CLASS_OPTIONS = [
-  ["", "All items"],
-  ["FIREARM", "Firearms"],
-  ["AMMUNITION", "Ammunition"],
-  ["MAGAZINE", "Magazines"],
-  ["ACCESSORY", "Accessories"],
+const CLASS_LABELS: Record<string, string> = { FIREARM: "Firearms", AMMUNITION: "Ammunition", MAGAZINE: "Magazines", ACCESSORY: "Accessories" };
+const SORT_LABELS: [string, string][] = [
+  ["", "Featured"],
+  ["new", "Newest"],
+  ["price-asc", "Price: low to high"],
+  ["price-desc", "Price: high to low"],
 ];
 
 export default async function CatalogPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
-  const one = (k: string) => (typeof sp[k] === "string" ? (sp[k] as string) : undefined);
+  const one = (k: string) => (typeof sp[k] === "string" && sp[k] ? (sp[k] as string) : undefined);
   const query: CatalogQuery = { q: one("q"), category: one("category"), cls: one("cls"), ma: one("ma"), stock: one("stock"), sort: one("sort") };
 
   const [products, categories] = await Promise.all([
     searchCatalog(query),
-    db.category.findMany({ where: { visible: true }, orderBy: { sortOrder: "asc" } }),
+    db.category.findMany({
+      where: { visible: true },
+      orderBy: { sortOrder: "asc" },
+      include: { _count: { select: { products: { where: { status: "ACTIVE" } } } } },
+    }),
   ]);
   const activeCategory = categories.find((c) => c.slug === query.category);
-  const filtered = Object.values(query).some(Boolean);
+  const total = categories.reduce((n, c) => n + c._count.products, 0);
+
+  /** Link to the catalog with some filters changed; undefined removes a filter. */
+  const href = (patch: Partial<CatalogQuery>) => {
+    const next = { ...query, ...patch };
+    const params = new URLSearchParams();
+    for (const [k, v] of Object.entries(next)) if (v) params.set(k, v);
+    const qs = params.toString();
+    return qs ? `/catalog?${qs}` : "/catalog";
+  };
+
+  const active: { label: string; clear: Partial<CatalogQuery> }[] = [
+    ...(query.q ? [{ label: `“${query.q}”`, clear: { q: undefined } }] : []),
+    ...(activeCategory ? [{ label: activeCategory.name, clear: { category: undefined } }] : []),
+    ...(query.cls && CLASS_LABELS[query.cls] ? [{ label: CLASS_LABELS[query.cls]!, clear: { cls: undefined } }] : []),
+    ...(query.ma === "1" ? [{ label: "MA compliant", clear: { ma: undefined } }] : []),
+    ...(query.stock === "1" ? [{ label: "In stock", clear: { stock: undefined } }] : []),
+  ];
 
   return (
-    <div className="container-x py-10">
-      <header>
-        <p className="eyebrow">Inventory</p>
-        <h1 className="display mt-2 text-5xl">{activeCategory?.name ?? "Catalog"}</h1>
-        <div className="rule-red mt-4" />
-        <p className="mt-4 max-w-3xl text-sm text-khaki-dim">
-          Listings are subject to prior sale. Firearms, ammunition and feeding devices are never shipped — transfers are
-          completed in person in Woburn, MA to properly licensed customers.{" "}
+    <div className="container-x py-8 sm:py-10">
+      <header className="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p className="eyebrow">Inventory</p>
+          <h1 className="display mt-2 text-5xl sm:text-6xl">{activeCategory?.name ?? "Catalog"}</h1>
+          <div className="rule-red mt-4" />
+        </div>
+        <p className="max-w-md text-sm text-muted">
+          Subject to prior sale. Regulated items are never shipped — transfers are completed in person in Woburn.{" "}
           <Link href="/transfers" className="link">How it works</Link>
         </p>
       </header>
 
-      <div className="mt-8 grid gap-8 lg:grid-cols-[17rem_1fr]">
-        <aside>
-          <form method="get" action="/catalog" className="panel space-y-5 p-4" role="search" aria-label="Filter catalog">
-            <div>
-              <label className="label" htmlFor="f-q">Search</label>
-              <input id="f-q" name="q" type="search" className="input" defaultValue={query.q} placeholder="Make, model, caliber, SKU" maxLength={80} />
-            </div>
-            <div>
-              <label className="label" htmlFor="f-cat">Category</label>
-              <select id="f-cat" name="category" className="input" defaultValue={query.category ?? ""}>
-                <option value="">All categories</option>
-                {categories.map((c) => (
-                  <option key={c.id} value={c.slug}>{c.name}</option>
-                ))}
-              </select>
-            </div>
-            <div>
-              <label className="label" htmlFor="f-cls">Item type</label>
-              <select id="f-cls" name="cls" className="input" defaultValue={query.cls ?? ""}>
-                {CLASS_OPTIONS.map(([v, l]) => (
-                  <option key={v} value={v}>{l}</option>
-                ))}
-              </select>
-            </div>
-            <fieldset className="space-y-2">
-              <legend className="label">Show only</legend>
-              <label className="flex items-center gap-3 text-sm text-khaki-dim">
-                <input type="checkbox" name="ma" value="1" defaultChecked={query.ma === "1"} className="check mt-0" />
-                Massachusetts compliant
-              </label>
-              <label className="flex items-center gap-3 text-sm text-khaki-dim">
-                <input type="checkbox" name="stock" value="1" defaultChecked={query.stock === "1"} className="check mt-0" />
-                In stock
-              </label>
-            </fieldset>
-            <div>
-              <label className="label" htmlFor="f-sort">Sort</label>
-              <select id="f-sort" name="sort" className="input" defaultValue={query.sort ?? ""}>
-                <option value="">Featured</option>
-                <option value="new">Newest</option>
-                <option value="price-asc">Price: low to high</option>
-                <option value="price-desc">Price: high to low</option>
-              </select>
-            </div>
-            <div className="flex gap-2">
-              <button type="submit" className="btn btn-primary btn-sm flex-1">Apply</button>
-              {filtered && <Link href="/catalog" className="btn btn-outline btn-sm">Reset</Link>}
-            </div>
-          </form>
-        </aside>
+      {/* Search + sort. Hidden inputs carry the other filters through a submit. */}
+      <form method="get" action="/catalog" role="search" aria-label="Search catalog" className="mt-6 flex flex-col gap-2 sm:flex-row">
+        {(["category", "cls", "ma", "stock"] as const).map((k) => query[k] && <input key={k} type="hidden" name={k} value={query[k]} />)}
+        <label htmlFor="f-q" className="sr-only">Search</label>
+        <div className="relative flex-1">
+          <IconSearch className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted" />
+          <input id="f-q" name="q" type="search" className="input min-h-13 pl-12 text-lg" defaultValue={query.q} placeholder="Search make, model, caliber or SKU" maxLength={80} autoComplete="off" />
+        </div>
+        <div className="flex gap-2">
+          <label htmlFor="f-sort" className="sr-only">Sort</label>
+          <AutoSubmitSelect id="f-sort" name="sort" className="input min-h-13 flex-1 sm:w-56" defaultValue={query.sort ?? ""}>
+            {SORT_LABELS.map(([v, l]) => (
+              <option key={v} value={v}>{v ? l : `Sort: ${l}`}</option>
+            ))}
+          </AutoSubmitSelect>
+          <button type="submit" className="btn btn-primary min-h-13">Search</button>
+        </div>
+      </form>
 
-        <section aria-label="Results">
-          <p className="mb-4 text-sm text-muted" role="status">
-            {products.length} {products.length === 1 ? "item" : "items"}
-          </p>
-          {products.length === 0 ? (
-            <div className="panel p-10 text-center">
-              <p className="display text-2xl">Nothing matches those filters</p>
-              <p className="mt-2 text-khaki-dim">
-                Inventory changes daily and not everything is listed. <Link href="/contact" className="link">Ask us</Link> — we
-                may have it or be able to source it.
-              </p>
-            </div>
-          ) : (
-            <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
-              {products.map((p) => (
-                <ProductCard key={p.id} product={p} />
-              ))}
-            </div>
-          )}
-        </section>
+      {/* One-tap filters */}
+      <nav aria-label="Categories" className="no-scrollbar -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
+        <Link href={href({ category: undefined })} className={`chip ${!activeCategory ? "chip-on" : ""}`} aria-current={!activeCategory ? "true" : undefined}>
+          All <span className="chip-count">{total}</span>
+        </Link>
+        {categories.map((c) => (
+          <Link key={c.id} href={href({ category: c.slug })} className={`chip ${activeCategory?.id === c.id ? "chip-on" : ""}`} aria-current={activeCategory?.id === c.id ? "true" : undefined}>
+            {c.name} <span className="chip-count">{c._count.products}</span>
+          </Link>
+        ))}
+      </nav>
+      <div className="no-scrollbar -mx-4 mt-2 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Show only">
+        {(
+          [
+            ["Massachusetts compliant", "ma"],
+            ["In stock", "stock"],
+          ] as const
+        ).map(([label, key]) => {
+          const on = query[key] === "1";
+          return (
+            <Link key={key} href={href({ [key]: on ? undefined : "1" })} className={`chip ${on ? "chip-on" : ""}`} role="switch" aria-checked={on}>
+              <span className={`size-3 border ${on ? "border-ink bg-ink" : "border-khaki-dim"}`} aria-hidden />
+              {label}
+            </Link>
+          );
+        })}
       </div>
+
+      <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-line pt-4">
+        <p className="font-display text-lg font-semibold uppercase tracking-[0.14em] text-khaki" role="status">
+          {products.length} {products.length === 1 ? "item" : "items"}
+        </p>
+        {active.map((a) => (
+          <Link key={a.label} href={href(a.clear)} className="tag tag-neutral gap-1.5 py-1 hover:border-signal hover:text-white" aria-label={`Remove filter ${a.label}`}>
+            {a.label} <IconClose className="size-3" />
+          </Link>
+        ))}
+        {active.length > 0 && <Link href="/catalog" className="link text-sm">Clear all</Link>}
+      </div>
+
+      <section aria-label="Results" className="mt-5">
+        {products.length === 0 ? (
+          <div className="panel p-10 text-center">
+            <p className="display text-3xl">Nothing matches those filters</p>
+            <p className="mx-auto mt-3 max-w-lg text-khaki-dim">
+              Inventory changes daily and not everything is listed. We may have it or be able to source it.
+            </p>
+            <div className="mt-6 flex flex-wrap justify-center gap-3">
+              <Link href="/catalog" className="btn btn-primary">Clear filters</Link>
+              <Link href="/contact" className="btn btn-outline">Ask us</Link>
+            </div>
+          </div>
+        ) : (
+          <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
+            {products.map((p) => (
+              <ProductCard key={p.id} product={p} />
+            ))}
+          </div>
+        )}
+      </section>
     </div>
   );
 }
