@@ -70,7 +70,7 @@ async function main() {
   let retired = 0;
   if (!adminEmail.endsWith("@ostdefense.local") && admin.user.active && admin.user.role === "ADMIN") {
     const res = await db.user.updateMany({
-      where: { email: { in: ["admin@ostdefense.local", "staff@ostdefense.local"] }, active: true },
+      where: { email: { in: ["admin@ostdefense.local", "staff@ostdefense.local", "customer@example.com"] }, active: true },
       data: { active: false, sessionVersion: { increment: 1 } },
     });
     retired = res.count;

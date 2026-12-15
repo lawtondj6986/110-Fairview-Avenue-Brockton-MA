@@ -600,3 +600,28 @@ export async function heroImageAction(mode: "upload" | "remove", fd: FormData): 
     return { ok: true, message: mode === "upload" ? "Homepage photo updated." : "Homepage photo removed." };
   });
 }
+
+/** Clears the demonstration content loaded at setup: hides sample listings and removes sample leads and customers. */
+export async function clearSampleDataAction(): Promise<FormState> {
+  return guard(async () => {
+    const actor = await assertAdmin();
+    const result = await db.$transaction(async (tx) => {
+      const sampleCustomers = await tx.customer.findMany({
+        where: { email: { endsWith: "@example.com" }, name: { contains: "(sample)" } },
+        select: { id: true },
+      });
+      const ids = sampleCustomers.map((c) => c.id);
+      const leads = await tx.lead.deleteMany({ where: { customerId: { in: ids } } });
+      const customers = await tx.customer.deleteMany({ where: { id: { in: ids } } });
+      // Listings are hidden, not deleted, so one can be reused as a template.
+      const products = await tx.product.updateMany({
+        where: { description: { startsWith: "Sample listing" }, status: "ACTIVE" },
+        data: { status: "HIDDEN", featured: false, quantityReserved: 0 },
+      });
+      return { leads: leads.count, customers: customers.count, products: products.count };
+    });
+    await audit({ actor, action: "system.sample_data_cleared", summary: `${result.products} listing(s) hidden, ${result.leads} lead(s) and ${result.customers} customer(s) removed` });
+    revalidatePath("/", "layout");
+    return { ok: true, message: `Done: ${result.products} sample listing(s) hidden, ${result.leads} sample lead(s) and ${result.customers} sample customer(s) removed.` };
+  });
+}

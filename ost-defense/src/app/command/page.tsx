@@ -2,6 +2,7 @@ import Link from "next/link";
 import { AutoRefresh } from "@/components/auto-refresh";
 import { StatusBadge, TypeBadge } from "@/components/badges";
 import { Card, Empty, PageHeader } from "@/components/command-ui";
+import { SetupChecklist } from "@/components/setup-checklist";
 import { db } from "@/lib/db";
 import { formatDate, formatDateTime, timeAgo } from "@/lib/format";
 import { OPEN_STATUSES } from "@/lib/leads";
@@ -67,7 +68,9 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       </ul>
       <p className="mt-2 text-xs text-muted">{new24h} new request{new24h === 1 ? "" : "s"} in the last 24 hours.</p>
 
-      <div className="mt-6 grid gap-6 xl:grid-cols-[1.6fr_1fr]">
+      <SetupChecklist isAdmin={user.role === "ADMIN"} />
+
+      <div className="mt-6 grid grid-cols-1 gap-6 xl:grid-cols-[1.6fr_1fr]">
         <Card title="Work queue — oldest waiting first" action={<Link href="/command/leads" className="link text-xs">All leads</Link>}>
           {queue.length === 0 ? (
             <Empty>Queue is clear. Nothing is waiting on staff.</Empty>
@@ -76,12 +79,12 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
               {queue.map((l) => (
                 <li key={l.id} className="relative flex flex-wrap items-center gap-x-4 gap-y-1 px-4 py-3 hover:bg-panel-2">
                   <span className="font-mono text-xs tracking-widest text-olive">{l.reference}</span>
-                  <Link href={`/command/leads/${l.id}`} className="min-w-0 flex-1 truncate font-medium text-khaki after:absolute after:inset-0">
+                  <Link href={`/command/leads/${l.id}`} className="order-last min-w-0 basis-full truncate font-medium text-khaki after:absolute after:inset-0 sm:order-none sm:flex-1 sm:basis-0">
                     {l.customer.name} <span className="text-muted">— {l.productName ?? l.subject ?? "General message"}</span>
                   </Link>
                   <TypeBadge type={l.type} />
                   <StatusBadge status={l.status} />
-                  <span className="w-20 text-right text-xs text-muted">{timeAgo(l.lastActivityAt)}</span>
+                  <span className="ml-auto w-20 text-right text-xs text-muted sm:ml-0">{timeAgo(l.lastActivityAt)}</span>
                 </li>
               ))}
             </ul>
@@ -129,10 +132,10 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       <Card title="Recent activity" className="mt-6" action={<Link href="/command/audit" className="link text-xs">Audit log</Link>}>
         <ul className="space-y-2 text-sm">
           {activity.map((a) => (
-            <li key={a.id} className="flex flex-wrap gap-x-3">
+            <li key={a.id} className="flex flex-wrap gap-x-3 border-b border-line pb-2 last:border-0 sm:border-0 sm:pb-0">
               <span className="w-40 shrink-0 text-xs leading-6 text-muted">{formatDateTime(a.createdAt)}</span>
               <span className="font-mono text-xs leading-6 text-olive">{a.action}</span>
-              <span className="min-w-0 flex-1 truncate text-khaki-dim">{a.summary ?? ""}</span>
+              <span className="min-w-0 basis-full truncate text-khaki-dim sm:flex-1 sm:basis-0">{a.summary ?? ""}</span>
               <span className="text-xs leading-6 text-muted">{a.actorEmail ?? "public"}</span>
             </li>
           ))}
