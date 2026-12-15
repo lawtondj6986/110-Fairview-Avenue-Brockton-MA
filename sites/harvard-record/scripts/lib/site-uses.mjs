@@ -30,7 +30,7 @@ export function usesInPage(body, page) {
 }
 
 /** Returns { sourceId: [{ where, text }] } for the whole site. */
-export function collectUses(root, { ped, hms, comparison }) {
+export function collectUses(root, { ped, hms, comparison, reviews = [], before2008 = [] }) {
   const uses = {};
   const push = (id, where, text) => {
     uses[id] ??= [];
@@ -42,7 +42,7 @@ export function collectUses(root, { ped, hms, comparison }) {
     const page = f === 'index.astro' ? '/' : `/${f.replace('.astro', '')}/`;
     for (const u of usesInPage(body, page)) push(u.id, u.where, u.text);
   }
-  for (const [events, page] of [[ped, '/program-for-evolutionary-dynamics/'], [hms, '/harvard-medical-school/']]) {
+  for (const [events, page] of [[ped, '/program-for-evolutionary-dynamics/'], [hms, '/harvard-medical-school/'], [reviews, '/harvard-reviews/'], [before2008, '/before-2008/']]) {
     for (const e of events) for (const c of e.cites) push(c.id, `${page} (Timeline: ${e.date})`, `${e.title}. ${stripMarkup(e.body)}`);
   }
   for (const row of comparison.rows) {

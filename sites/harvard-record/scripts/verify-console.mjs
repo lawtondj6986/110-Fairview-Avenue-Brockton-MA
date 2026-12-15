@@ -24,11 +24,11 @@ import { collectUses, statementKey } from './lib/site-uses.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const { sources } = await import('../src/data/sources.ts');
 const { claims } = await import('../src/data/claims.ts');
-const { ped, hms } = await import('../src/data/timelines.ts');
+const { ped, hms, reviews, before2008 } = await import('../src/data/timelines.ts');
 const { comparison } = await import('../src/data/comparison.ts');
 const { named } = await import('../src/data/named.ts');
 
-const uses = collectUses(root, { ped, hms, comparison });
+const uses = collectUses(root, { ped, hms, comparison, reviews, before2008 });
 const stateLabel = { intent: 'Stated intent', activity: 'Documented activity', verified: 'Verified implementation', none: 'Nothing on record' };
 const peopleNames = named.filter((n) => n.role !== 'institution').flatMap((n) => n.name.split(' and ')).map((n) => n.trim().split(' ').pop());
 

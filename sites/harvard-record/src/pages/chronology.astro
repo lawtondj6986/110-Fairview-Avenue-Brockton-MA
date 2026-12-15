@@ -14,8 +14,8 @@ import type { TimelineEvent } from '../data/timelines';
 const tracks: [string, string, TimelineEvent[]][] = [
   ['Program for Evolutionary Dynamics', '/program-for-evolutionary-dynamics/', T.ped],
   ['Harvard Medical School', '/harvard-medical-school/', T.hms],
-  ...(('reviews' in T) ? [['Harvard’s reviews', '/harvard-reviews/', (T as any).reviews] as [string, string, TimelineEvent[]]] : []),
-  ...(('mit' in T) ? [['MIT', '/donor-pathways/#mit', (T as any).mit] as [string, string, TimelineEvent[]]] : []),
+  ['Before 2008', '/before-2008/', T.before2008],
+  ['Harvard’s reviews', '/harvard-reviews/', T.reviews],
 ];
 const kinds = { funding: 'Funding', access: 'Access', response: 'Institutional response', record: 'Record release' } as const;
 

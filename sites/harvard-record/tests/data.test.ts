@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { sources } from '../src/data/sources.ts';
 import { claims } from '../src/data/claims.ts';
-import { ped, hms } from '../src/data/timelines.ts';
+import { ped, hms, reviews, before2008 } from '../src/data/timelines.ts';
 import { comparison } from '../src/data/comparison.ts';
 import { grades, states } from '../src/data/grades.ts';
 import { updates } from '../src/data/updates.ts';
@@ -74,7 +74,7 @@ test('B2 sources and sources of allegations carry an explanatory note', () => {
 });
 
 test('timeline events are well-formed and cite known sources', () => {
-  for (const [name, events] of Object.entries({ ped, hms })) {
+  for (const [name, events] of Object.entries({ ped, hms, reviews, before2008 })) {
     assert.ok(events.length > 0, name);
     for (const e of events) {
       assert.match(e.iso, ISO, `${name}: "${e.title}" iso`);
@@ -167,7 +167,7 @@ test('every source in the register is used somewhere', () => {
   for (const f of readdirSync(dir).filter((f) => f.endsWith('.astro'))) {
     for (const m of readFileSync(new URL(f, dir), 'utf8').matchAll(/<Cite\s+id="([^"]+)"/g)) used.add(m[1]);
   }
-  [...ped, ...hms].forEach((e) => e.cites.forEach((c) => used.add(c.id)));
+  [...ped, ...hms, ...reviews, ...before2008].forEach((e) => e.cites.forEach((c) => used.add(c.id)));
   comparison.rows.forEach((r) => r.cells.forEach((c) => c.cites.forEach((id) => used.add(id))));
   claims.forEach((c) => c.sources.forEach((id) => used.add(id)));
   const unused = ids.filter((id) => !used.has(id));

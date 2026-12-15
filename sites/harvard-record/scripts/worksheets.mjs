@@ -17,10 +17,10 @@ const outDir = join(root, 'docs', 'verification');
 
 const { sources } = await import('../src/data/sources.ts');
 const { claims } = await import('../src/data/claims.ts');
-const { ped, hms } = await import('../src/data/timelines.ts');
+const { ped, hms, reviews, before2008 } = await import('../src/data/timelines.ts');
 const { comparison } = await import('../src/data/comparison.ts');
 
-const uses = collectUses(root, { ped, hms, comparison });
+const uses = collectUses(root, { ped, hms, comparison, reviews, before2008 });
 
 if (existsSync(outDir)) rmSync(outDir, { recursive: true });
 mkdirSync(outDir, { recursive: true });

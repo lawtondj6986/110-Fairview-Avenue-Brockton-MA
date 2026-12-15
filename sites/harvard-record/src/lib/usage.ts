@@ -2,7 +2,7 @@
  * Works out, at build time, which pages cite which source.
  * Page files are read as raw text; data files are mapped to the page that renders them.
  */
-import { ped, hms } from '../data/timelines';
+import { ped, hms, reviews, before2008 } from '../data/timelines';
 import { comparison } from '../data/comparison';
 
 const pageFiles = import.meta.glob('../pages/*.astro', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
@@ -15,6 +15,10 @@ const titles: Record<string, string> = {
   '/dna-genetics/': 'The DNA and genetics record',
   '/campus-safety/': 'Campus safety and sexual misconduct',
   '/comparison/': 'Cross-institutional comparison',
+  '/harvard-reviews/': 'Harvard’s reviews of its Epstein connections',
+  '/before-2008/': 'Before the conviction: 1992 to 2008',
+  '/document-releases/': 'The 2025–26 document releases',
+  '/donors-and-community/': 'Donors named, and the community response',
 };
 
 export interface Usage { path: string; title: string; count: number }
@@ -33,6 +37,8 @@ export function buildUsage(): Record<string, Usage[]> {
   }
   ped.forEach((e) => e.cites.forEach((c) => add(c.id, '/program-for-evolutionary-dynamics/')));
   hms.forEach((e) => e.cites.forEach((c) => add(c.id, '/harvard-medical-school/')));
+  reviews.forEach((e) => e.cites.forEach((c) => add(c.id, '/harvard-reviews/')));
+  before2008.forEach((e) => e.cites.forEach((c) => add(c.id, '/before-2008/')));
   comparison.rows.forEach((r) => r.cells.forEach((c) => c.cites.forEach((id) => add(id, '/comparison/'))));
 
   return Object.fromEntries(

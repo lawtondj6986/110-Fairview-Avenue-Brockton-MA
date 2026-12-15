@@ -23,6 +23,8 @@ export const nav = [
   { href: '/program-for-evolutionary-dynamics/', label: 'PED', long: 'Program for Evolutionary Dynamics' },
   { href: '/harvard-medical-school/', label: 'HMS', long: 'Harvard Medical School, Church and Thakuria' },
   { href: '/donor-pathways/', label: 'Donor pathways', long: 'Donor influence and introduced funding' },
+  { href: '/harvard-reviews/', label: 'Reviews', long: 'Harvard’s reviews of its Epstein connections' },
+  { href: '/document-releases/', label: '2025–26 releases', long: 'The 2025–26 document releases: affiliates named and responses' },
   { href: '/dna-genetics/', label: 'DNA record', long: 'DNA and genetics continuum' },
   { href: '/campus-safety/', label: 'Campus safety', long: 'Campus safety and sexual misconduct record' },
   { href: '/comparison/', label: 'Comparison', long: 'Cross-institutional comparison' },

@@ -16,7 +16,7 @@ const args = new Set(process.argv.slice(2));
 
 const { sources } = await import('../src/data/sources.ts');
 const { claims } = await import('../src/data/claims.ts');
-const { ped, hms } = await import('../src/data/timelines.ts');
+const { ped, hms, reviews, before2008 } = await import('../src/data/timelines.ts');
 const { comparison } = await import('../src/data/comparison.ts');
 
 // ---- Where each source is cited
@@ -33,6 +33,8 @@ for (const f of readdirSync(pagesDir).filter((f) => f.endsWith('.astro'))) {
 }
 ped.forEach((e) => e.cites.forEach((c) => bump(c.id, 'timeline:ped')));
 hms.forEach((e) => e.cites.forEach((c) => bump(c.id, 'timeline:hms')));
+reviews.forEach((e) => e.cites.forEach((c) => bump(c.id, 'timeline:reviews')));
+before2008.forEach((e) => e.cites.forEach((c) => bump(c.id, 'timeline:before2008')));
 comparison.rows.forEach((r) => r.cells.forEach((c) => c.cites.forEach((id) => bump(id, 'comparison'))));
 
 const ids = Object.keys(sources);

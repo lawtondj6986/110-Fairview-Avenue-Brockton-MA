@@ -13,7 +13,7 @@ import type { EvidenceState, Grade } from './grades';
 export interface Claim {
   id: string;
   page: string; // path of the page that makes the claim
-  topic: 'Funding' | 'Access' | 'Institutional response' | 'Introduced donors' | 'Genetics' | 'U.S. Virgin Islands' | 'MIT' | 'Campus safety' | 'Law';
+  topic: 'Funding' | 'Access' | 'Institutional response' | 'Harvard reviews' | 'Before 2008' | 'Document releases' | 'Introduced donors' | 'Genetics' | 'U.S. Virgin Islands' | 'MIT' | 'Campus safety' | 'Law';
   claim: string;
   state: EvidenceState;
   grade: Grade;
