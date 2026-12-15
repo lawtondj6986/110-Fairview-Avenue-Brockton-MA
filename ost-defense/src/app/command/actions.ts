@@ -175,7 +175,7 @@ const productSchema = z
     upc: z.string().trim().max(20),
     categoryId: z.string().min(1, "Choose a category."),
     firearmType: z.enum(["HANDGUN", "RIFLE", "SHOTGUN", "RECEIVER", "OTHER"]).nullable(),
-    status: z.enum(["DRAFT", "ACTIVE", "HIDDEN"]),
+    status: z.enum(["DRAFT", "ACTIVE", "HIDDEN", "SOLD"]),
     condition: z.string().trim().min(1).max(40),
     summary: z.string().trim().max(300),
     description: z.string().trim().max(8000),
@@ -265,7 +265,7 @@ export async function saveProductAction(productId: string | null, fd: FormData):
     const data = {
       name: v.name, manufacturer: v.manufacturer, sku: v.sku, slug, model: v.model || null, upc: v.upc || null,
       categoryId: v.categoryId, itemClass, firearmType: itemClass === "FIREARM" ? v.firearmType : null,
-      status: v.status, condition: v.condition, summary: v.summary || null, description: v.description,
+      status: v.status, soldAt: v.status === "SOLD" ? (existing?.soldAt ?? new Date()) : null, condition: v.condition, summary: v.summary || null, description: v.description,
       priceCents, quantityOnHand: v.quantityOnHand,
       caliber: v.caliber || null, action: v.action || null, barrelLength: v.barrelLength || null, capacity: v.capacity || null,
       weight: v.weight || null, finish: v.finish || null, specs: parseSpecs(v.specs),

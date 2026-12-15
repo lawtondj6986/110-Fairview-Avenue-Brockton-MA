@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { ProductCardData } from "@/lib/catalog";
+import type { ProductCardData, SoldCardData } from "@/lib/catalog";
 import { formatMoney } from "@/lib/format";
 import { ComplianceBadges, StockBadge } from "./badges";
 import { ItemGlyph } from "./icons";
@@ -64,6 +64,35 @@ export function ProductCard({ product }: { product: ProductCardData }) {
             View →
           </span>
         </div>
+      </div>
+    </article>
+  );
+}
+
+/** Archive card for a sold piece: no price, no hold. The whole card asks us to find another. */
+export function SoldCard({ product }: { product: SoldCardData }) {
+  const image = product.images[0];
+  const q = new URLSearchParams({ make: product.manufacturer, model: product.model || product.name, ...(product.caliber ? { caliber: product.caliber } : {}) });
+  return (
+    <article className="group panel lift relative flex w-full flex-col hover:border-olive-dim">
+      <div className="relative aspect-[4/3] overflow-hidden border-b border-line bg-carbon">
+        {image ? (
+          <Image src={`/media/${image.storageKey}`} alt={image.alt || `${product.manufacturer} ${product.name}`} fill sizes="(min-width:1280px) 300px, (min-width:640px) 45vw, 50vw" className="object-contain p-3 opacity-80 grayscale-[35%] transition duration-500 group-hover:opacity-100 group-hover:grayscale-0" />
+        ) : (
+          <ImagePending slug={product.category.slug} label="Sold" />
+        )}
+        <span className="tag tag-stop absolute top-2 left-2 bg-ink/80">Sold</span>
+      </div>
+      <div className="flex flex-1 flex-col gap-2 p-3 sm:p-4">
+        <p className="eyebrow flex flex-wrap items-center gap-2 text-[0.7rem] sm:text-xs">
+          {product.manufacturer}
+          {product.premium && <span className="tag tag-solid px-1.5 py-0 text-[0.65rem]">Select</span>}
+        </p>
+        <h3 className="display text-lg leading-tight sm:text-xl">{product.name}</h3>
+        <p className="text-xs text-muted sm:text-sm">{[product.caliber, product.category.name].filter(Boolean).join(" · ")}</p>
+        <Link href={`/services/special-order?${q}`} className="mt-auto border-t border-line pt-3 font-display text-sm font-semibold tracking-[0.14em] text-olive uppercase after:absolute after:inset-0 group-hover:text-khaki">
+          Find me one like it <span aria-hidden>→</span>
+        </Link>
       </div>
     </article>
   );

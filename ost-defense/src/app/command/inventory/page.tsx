@@ -11,14 +11,14 @@ import { requireStaff } from "@/lib/session";
 
 export const metadata: Metadata = { title: "Inventory" };
 
-const STATUS_TONE: Record<ProductStatus, string> = { ACTIVE: "tag-ok", DRAFT: "tag-warn", HIDDEN: "tag-neutral" };
+const STATUS_TONE: Record<ProductStatus, string> = { ACTIVE: "tag-ok", DRAFT: "tag-warn", HIDDEN: "tag-neutral", SOLD: "tag-solid" };
 
 export default async function InventoryPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   await requireStaff();
   const sp = await searchParams;
   const q = sp.q?.trim().slice(0, 80);
   const where: Prisma.ProductWhereInput = {};
-  if (sp.status && ["ACTIVE", "DRAFT", "HIDDEN"].includes(sp.status)) where.status = sp.status as ProductStatus;
+  if (sp.status && ["ACTIVE", "DRAFT", "HIDDEN", "SOLD"].includes(sp.status)) where.status = sp.status as ProductStatus;
   if (sp.cls && sp.cls in ITEM_CLASS_LABELS) where.itemClass = sp.cls as ItemClass;
   if (sp.ma === "UNVERIFIED") where.maStatus = "UNVERIFIED";
   if (q) where.OR = ["name", "manufacturer", "sku", "model", "upc"].map((f) => ({ [f]: { contains: q, mode: "insensitive" } }));
@@ -34,7 +34,7 @@ export default async function InventoryPage({ searchParams }: { searchParams: Pr
       <form method="get" className="panel mb-4 grid gap-3 p-3 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr_auto]">
         <input name="q" type="search" className="input" placeholder="Name, manufacturer, SKU, UPC" defaultValue={q} aria-label="Search inventory" />
         <select name="status" className="input" defaultValue={sp.status ?? ""} aria-label="Status">
-          <option value="">Any status</option><option value="ACTIVE">Active</option><option value="DRAFT">Draft</option><option value="HIDDEN">Hidden</option>
+          <option value="">Any status</option><option value="ACTIVE">Active</option><option value="DRAFT">Draft</option><option value="HIDDEN">Hidden</option><option value="SOLD">Sold</option>
         </select>
         <select name="cls" className="input" defaultValue={sp.cls ?? ""} aria-label="Item class">
           <option value="">Any class</option>

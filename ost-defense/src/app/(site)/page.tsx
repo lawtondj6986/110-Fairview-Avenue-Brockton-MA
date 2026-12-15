@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { ShieldMark } from "@/components/brand";
 import { IconCheck, IconClock, IconPhone, IconPin, IconSearch, IconShield, ItemGlyph } from "@/components/icons";
-import { ProductCard } from "@/components/product-card";
-import { cardSelect, publicWhere } from "@/lib/catalog";
+import { ProductCard, SoldCard } from "@/components/product-card";
+import { cardSelect, publicWhere, soldSelect, soldWhere } from "@/lib/catalog";
 import { db } from "@/lib/db";
 import { VideoEmbed } from "@/components/video-embed";
 import { slugify } from "@/lib/format";
@@ -65,7 +65,7 @@ const FAQ = [
 ];
 
 export default async function HomePage() {
-  const [settings, heroKey, featured, categories, arrivals, select, brands] = await Promise.all([
+  const [settings, heroKey, featured, categories, arrivals, select, brands, sold] = await Promise.all([
     getSettings(),
     getHeroImageKey(),
     db.product.findMany({
@@ -82,6 +82,7 @@ export default async function HomePage() {
     db.product.findMany({ where: { ...publicWhere, featured: false, premium: false }, select: cardSelect, orderBy: { createdAt: "desc" }, take: 4 }),
     db.product.findMany({ where: { ...publicWhere, premium: true }, select: cardSelect, orderBy: [{ priceCents: { sort: "desc", nulls: "first" } }], take: 4 }),
     db.product.groupBy({ by: ["manufacturer"], where: publicWhere, _count: { _all: true }, orderBy: { manufacturer: "asc" } }),
+    db.product.findMany({ where: soldWhere, select: soldSelect, orderBy: { soldAt: "desc" }, take: 4 }),
   ]);
 
   const jsonLd = {
@@ -296,6 +297,24 @@ export default async function HomePage() {
           <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-4">
             {arrivals.map((p) => (
               <div key={p.id} className="reveal flex [&>article]:w-full"><ProductCard product={p} /></div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* ── Recently sold ────────────────────────────────────────────── */}
+      {sold.length > 0 && (
+        <section className="container-x pb-14 sm:pb-16" aria-labelledby="sold-h">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="eyebrow">Through the counter</p>
+              <h2 id="sold-h" className="display mt-2 text-4xl sm:text-5xl">Recently sold</h2>
+            </div>
+            <Link href="/sold" className="btn btn-outline btn-sm btn-arrow">See the archive</Link>
+          </div>
+          <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-4">
+            {sold.map((p) => (
+              <div key={p.id} className="reveal flex"><SoldCard product={p} /></div>
             ))}
           </div>
         </section>

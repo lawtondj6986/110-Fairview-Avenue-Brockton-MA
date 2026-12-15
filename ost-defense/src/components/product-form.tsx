@@ -84,6 +84,7 @@ export function ProductFields({ product, categories }: { product?: ProductValues
               <option value="DRAFT">Draft — not visible</option>
               <option value="ACTIVE">Active — listed publicly</option>
               <option value="HIDDEN">Hidden — kept, not listed</option>
+              <option value="SOLD">Sold — moves to the public “Recently sold” archive</option>
             </select>
           </div>
         </div>

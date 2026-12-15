@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cookies } from "next/headers";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { cache } from "react";
 import { ComplianceBadges, StockBadge } from "@/components/badges";
 import { Gallery } from "@/components/gallery";
@@ -10,7 +10,7 @@ import { IconCheck } from "@/components/icons";
 import { ImagePending, ProductCard } from "@/components/product-card";
 import { SaveButton, ShareButton, TrackView } from "@/components/saved";
 import { VideoEmbed } from "@/components/video-embed";
-import { cardSelect, publicWhere } from "@/lib/catalog";
+import { cardSelect, publicWhere, soldWhere } from "@/lib/catalog";
 import { RECENT_COOKIE, parseList } from "@/lib/lists";
 import { isRegulated, productHoldable, transferNotice } from "@/lib/compliance";
 import { db } from "@/lib/db";
@@ -42,7 +42,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ProductPage({ params }: Props) {
   const product = await getProduct((await params).slug);
-  if (!product) notFound();
+  if (!product) {
+    // A sold piece keeps its old link alive by sending visitors to the archive.
+    const sold = await db.product.findFirst({ where: { ...soldWhere, slug: (await params).slug }, select: { id: true } });
+    if (sold) redirect("/sold");
+    notFound();
+  }
   const [user, settings, related] = await Promise.all([
     getCurrentUser(),
     getSettings(),

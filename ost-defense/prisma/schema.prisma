@@ -43,6 +43,7 @@ enum ProductStatus {
   DRAFT
   ACTIVE
   HIDDEN
+  SOLD /// No longer available; shown in the public "Recently sold" archive
 }
 
 /// Massachusetts consumer-transfer status as determined by staff.
@@ -219,6 +220,8 @@ model Product {
   /// Optional YouTube / Vimeo link shown on the product page.
   videoUrl     String?
   condition    String        @default("New")
+  /// Set when the listing is marked Sold; orders the public archive.
+  soldAt       DateTime?
   summary      String?
   description  String        @default("")
 

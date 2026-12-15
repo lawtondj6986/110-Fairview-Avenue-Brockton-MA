@@ -51,6 +51,22 @@ const CLASSES: ItemClass[] = ["FIREARM", "AMMUNITION", "MAGAZINE", "ACCESSORY"];
 /** Only ACTIVE products in visible categories are ever exposed publicly. */
 export const publicWhere: Prisma.ProductWhereInput = { status: "ACTIVE", category: { visible: true } };
 
+/** Listings staff marked as sold, newest sale first. Shown without price or hold controls. */
+export const soldWhere: Prisma.ProductWhereInput = { status: "SOLD", category: { visible: true } };
+export const soldSelect = {
+  id: true,
+  slug: true,
+  name: true,
+  manufacturer: true,
+  model: true,
+  caliber: true,
+  premium: true,
+  soldAt: true,
+  category: { select: { name: true, slug: true } },
+  images: { orderBy: { sortOrder: "asc" as const }, take: 1, select: { storageKey: true, alt: true } },
+} satisfies Prisma.ProductSelect;
+export type SoldCardData = Prisma.ProductGetPayload<{ select: typeof soldSelect }>;
+
 export async function searchCatalog(query: CatalogQuery): Promise<ProductCardData[]> {
   const and: Prisma.ProductWhereInput[] = [publicWhere];
   const q = query.q?.trim().slice(0, 80);
