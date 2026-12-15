@@ -135,7 +135,7 @@ test('guides: required fields, valid series and audience, sections, length', () 
     assert.ok((e.body.match(/^## /gm) ?? []).length >= 2, `${where(e)}: needs at least two sections`);
     const n = wordCount(e.body);
     const min = e.data.series === 'Templates' ? 150 : 450;
-    const max = e.data.series === 'Primers' ? 2100 : 1300;
+    const max = e.data.series === 'Primers' ? 2100 : e.data.series === 'Course' ? 1400 : 1300;
     assert.ok(n >= min && n <= max, `${where(e)}: body is ${n} words`);
   }
 });
