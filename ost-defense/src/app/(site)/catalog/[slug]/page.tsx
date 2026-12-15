@@ -9,6 +9,7 @@ import { LeadForm } from "@/components/lead-form";
 import { IconCheck } from "@/components/icons";
 import { ImagePending, ProductCard } from "@/components/product-card";
 import { SaveButton, ShareButton, TrackView } from "@/components/saved";
+import { VideoEmbed } from "@/components/video-embed";
 import { cardSelect, publicWhere } from "@/lib/catalog";
 import { RECENT_COOKIE, parseList } from "@/lib/lists";
 import { isRegulated, productHoldable, transferNotice } from "@/lib/compliance";
@@ -125,6 +126,12 @@ export default async function ProductPage({ params }: Props) {
         </div>
 
         <div className="order-3 lg:col-start-1 lg:row-start-2">
+          {product.videoUrl && (
+            <section aria-labelledby="video-h" className="mb-10">
+              <h2 id="video-h" className="eyebrow">Video</h2>
+              <div className="mt-3"><VideoEmbed url={product.videoUrl} title={`${fullName} video`} /></div>
+            </section>
+          )}
           <section aria-labelledby="desc-h">
             <h2 id="desc-h" className="eyebrow">Description</h2>
             <div className="mt-3 space-y-4 whitespace-pre-line text-khaki-dim">{product.description || product.summary}</div>
@@ -145,7 +152,10 @@ export default async function ProductPage({ params }: Props) {
 
         <div className="order-2 space-y-6 lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-start">
           <div>
-            <p className="eyebrow">{product.manufacturer}</p>
+            <p className="eyebrow flex flex-wrap items-center gap-2">
+              {product.manufacturer}
+              {product.premium && <Link href="/catalog?sel=1" className="tag tag-solid">Select collection</Link>}
+            </p>
             <h1 className="display mt-2 text-4xl sm:text-5xl">{product.name}</h1>
             <div className="rule-red mt-4" />
             {product.summary && <p className="mt-4 text-khaki-dim">{product.summary}</p>}

@@ -213,6 +213,10 @@ model Product {
   firearmType  FirearmType?
   status       ProductStatus @default(DRAFT)
   featured     Boolean       @default(false)
+  /// Part of the curated high-end "Select" collection.
+  premium      Boolean       @default(false)
+  /// Optional YouTube / Vimeo link shown on the product page.
+  videoUrl     String?
   condition    String        @default("New")
   summary      String?
   description  String        @default("")
@@ -252,6 +256,7 @@ model Product {
   @@index([status, itemClass])
   @@index([categoryId])
   @@index([featured])
+  @@index([premium])
 }
 
 model ProductImage {

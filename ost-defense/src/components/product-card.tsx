@@ -20,7 +20,7 @@ export function ProductCard({ product }: { product: ProductCardData }) {
   const image = product.images[0];
   const available = product.quantityOnHand - product.quantityReserved;
   return (
-    <article className="group panel brackets lift relative flex flex-col hover:border-olive-dim">
+    <article className={`group panel brackets lift relative flex flex-col hover:border-olive-dim ${product.premium ? "border-olive-deep" : ""}`}>
       <div className="relative aspect-[4/3] overflow-hidden border-b border-line bg-carbon">
         {image ? (
           <Image
@@ -42,7 +42,10 @@ export function ProductCard({ product }: { product: ProductCardData }) {
       </div>
       <div className="flex flex-1 flex-col gap-2.5 p-3 sm:gap-3 sm:p-4">
         <div>
-          <p className="eyebrow text-[0.7rem] sm:text-xs">{product.manufacturer}</p>
+          <p className="eyebrow flex flex-wrap items-center gap-2 text-[0.7rem] sm:text-xs">
+            {product.manufacturer}
+            {product.premium && <span className="tag tag-solid px-1.5 py-0 text-[0.65rem]">Select</span>}
+          </p>
           <h3 className="display mt-1 text-lg leading-tight sm:text-xl">
             <Link href={`/catalog/${product.slug}`} className="after:absolute after:inset-0 group-hover:text-white">
               {product.name}

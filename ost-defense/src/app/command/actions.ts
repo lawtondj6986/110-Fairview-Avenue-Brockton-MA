@@ -14,6 +14,7 @@ import { hashPassword } from "@/lib/password";
 import { AuthzError, assertAdmin, assertStaff } from "@/lib/session";
 import { getSettings, saveSettings, settingsSchema } from "@/lib/settings";
 import { SITE, appUrl } from "@/lib/site";
+import { videoEmbedUrl } from "@/lib/video";
 import { MAX_ATTACHMENT_BYTES, MAX_IMAGE_BYTES, UploadError, storage, storeUpload } from "@/lib/storage";
 import { type FormState, emailSchema, fieldErrors, licenseTypeSchema, nameSchema, passwordSchema, phoneSchema } from "@/lib/validation";
 
@@ -190,6 +191,11 @@ const productSchema = z
     maStatus: z.enum(["COMPLIANT", "RESTRICTED", "UNVERIFIED", "NOT_APPLICABLE"]),
     licenseRequirement: z.enum(["NONE", "FID", "LTC"]),
     complianceNotes: z.string().trim().max(1000),
+    videoUrl: z
+      .string()
+      .trim()
+      .max(300)
+      .refine((v) => v === "" || videoEmbedUrl(v) !== null, "Enter a YouTube or Vimeo link, or leave blank."),
   })
   .strict();
 
@@ -215,11 +221,11 @@ export async function saveProductAction(productId: string | null, fd: FormData):
       quantityOnHand: text(fd, "quantityOnHand") || "0", caliber: text(fd, "caliber"), action: text(fd, "action"),
       barrelLength: text(fd, "barrelLength"), capacity: text(fd, "capacity"), weight: text(fd, "weight"), finish: text(fd, "finish"),
       specs: String(fd.get("specs") ?? ""), maStatus: text(fd, "maStatus"), licenseRequirement: text(fd, "licenseRequirement"),
-      complianceNotes: text(fd, "complianceNotes"),
+      complianceNotes: text(fd, "complianceNotes"), videoUrl: text(fd, "videoUrl"),
     });
     if (!parsed.success) return { ok: false, message: "Please correct the following:", errors: fieldErrors(parsed.error) };
     const v = parsed.data;
-    const flags = { onMaRoster: bool(fd, "onMaRoster"), nfaItem: bool(fd, "nfaItem"), largeCapacity: bool(fd, "largeCapacity"), leOnly: bool(fd, "leOnly"), featured: bool(fd, "featured") };
+    const flags = { onMaRoster: bool(fd, "onMaRoster"), nfaItem: bool(fd, "nfaItem"), largeCapacity: bool(fd, "largeCapacity"), leOnly: bool(fd, "leOnly"), featured: bool(fd, "featured"), premium: bool(fd, "premium") };
 
     const category = await db.category.findUnique({ where: { id: v.categoryId } });
     if (!category) return { ok: false, message: "Category not found." };
@@ -263,7 +269,7 @@ export async function saveProductAction(productId: string | null, fd: FormData):
       priceCents, quantityOnHand: v.quantityOnHand,
       caliber: v.caliber || null, action: v.action || null, barrelLength: v.barrelLength || null, capacity: v.capacity || null,
       weight: v.weight || null, finish: v.finish || null, specs: parseSpecs(v.specs),
-      maStatus: v.maStatus, licenseRequirement: v.licenseRequirement, complianceNotes: v.complianceNotes || null, ...flags,
+      maStatus: v.maStatus, licenseRequirement: v.licenseRequirement, complianceNotes: v.complianceNotes || null, videoUrl: v.videoUrl || null, ...flags,
     } satisfies Prisma.ProductUncheckedCreateInput;
 
     const saved = productId ? await db.product.update({ where: { id: productId }, data }) : await db.product.create({ data });

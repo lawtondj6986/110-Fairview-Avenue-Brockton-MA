@@ -2,6 +2,7 @@ import { cache } from "react";
 import { z } from "zod";
 import { db } from "./db";
 import { SITE } from "./site";
+import { videoEmbedUrl } from "./video";
 
 export const settingsSchema = z.object({
   phone: z.string().trim().min(7).max(30),
@@ -13,6 +14,12 @@ export const settingsSchema = z.object({
   retentionMonths: z.coerce.number().int().min(6).max(120),
   heroHeadline: z.string().trim().min(3).max(120),
   heroSubhead: z.string().trim().max(400),
+  /** Optional YouTube / Vimeo link shown on the homepage. */
+  featureVideoUrl: z
+    .string()
+    .trim()
+    .max(300)
+    .refine((v) => v === "" || videoEmbedUrl(v) !== null, "Enter a YouTube or Vimeo link."),
 });
 
 export type SiteSettings = z.infer<typeof settingsSchema>;
@@ -28,6 +35,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   heroHeadline: "Built to specification. Transferred by the book.",
   heroSubhead:
     "Licensed firearms manufacturer and dealer in Woburn, Massachusetts. Curated inventory, straight answers, and compliant in-person transfers.",
+  featureVideoUrl: "",
 };
 
 export const getSettings = cache(async (): Promise<SiteSettings> => {

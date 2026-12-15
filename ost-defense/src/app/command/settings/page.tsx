@@ -26,6 +26,7 @@ export default async function SettingsPage() {
             <div><label className="label" htmlFor="announcement">Site-wide announcement (blank = none)</label><input id="announcement" name="announcement" className="input" defaultValue={s.announcement} maxLength={300} /></div>
             <div><label className="label" htmlFor="heroHeadline">Homepage headline</label><input id="heroHeadline" name="heroHeadline" className="input" required defaultValue={s.heroHeadline} maxLength={120} /></div>
             <div><label className="label" htmlFor="heroSubhead">Homepage sub-headline</label><textarea id="heroSubhead" name="heroSubhead" className="input min-h-20" defaultValue={s.heroSubhead} maxLength={400} /></div>
+            <div><label className="label" htmlFor="featureVideoUrl">Homepage video (YouTube or Vimeo link, blank = none)</label><input id="featureVideoUrl" name="featureVideoUrl" type="url" className="input" defaultValue={s.featureVideoUrl} maxLength={300} placeholder="https://youtu.be/…" /></div>
             <div className="grid gap-4 md:grid-cols-2">
               <div><label className="label" htmlFor="holdDays">Default hold length (days)</label><input id="holdDays" name="holdDays" type="number" min={1} max={90} className="input" required defaultValue={s.holdDays} /></div>
               <div><label className="label" htmlFor="retentionMonths">Retention period (months)</label><input id="retentionMonths" name="retentionMonths" type="number" min={6} max={120} className="input" required defaultValue={s.retentionMonths} /></div>

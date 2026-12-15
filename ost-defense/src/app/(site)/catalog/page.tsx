@@ -3,7 +3,7 @@ import Link from "next/link";
 import { AutoSubmitSelect } from "@/components/auto-submit";
 import { IconClose, IconSearch } from "@/components/icons";
 import { ProductCard } from "@/components/product-card";
-import { type CatalogQuery, searchCatalog } from "@/lib/catalog";
+import { type CatalogQuery, PRICE_BANDS, publicWhere, searchCatalog } from "@/lib/catalog";
 import { db } from "@/lib/db";
 
 export const metadata: Metadata = {
@@ -23,10 +23,11 @@ const SORT_LABELS: [string, string][] = [
 export default async function CatalogPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
   const one = (k: string) => (typeof sp[k] === "string" && sp[k] ? (sp[k] as string) : undefined);
-  const query: CatalogQuery = { q: one("q"), category: one("category"), cls: one("cls"), ma: one("ma"), stock: one("stock"), sort: one("sort") };
+  const query: CatalogQuery = { q: one("q"), category: one("category"), cls: one("cls"), ma: one("ma"), stock: one("stock"), sort: one("sort"), price: one("price"), cal: one("cal"), sel: one("sel") };
 
-  const [products, categories] = await Promise.all([
+  const [products, calibers, categories] = await Promise.all([
     searchCatalog(query),
+    db.product.groupBy({ by: ["caliber"], where: { ...publicWhere, caliber: { not: null } }, orderBy: { caliber: "asc" } }),
     db.category.findMany({
       where: { visible: true },
       orderBy: { sortOrder: "asc" },
@@ -49,6 +50,9 @@ export default async function CatalogPage({ searchParams }: { searchParams: Prom
     ...(query.q ? [{ label: `“${query.q}”`, clear: { q: undefined } }] : []),
     ...(activeCategory ? [{ label: activeCategory.name, clear: { category: undefined } }] : []),
     ...(query.cls && CLASS_LABELS[query.cls] ? [{ label: CLASS_LABELS[query.cls]!, clear: { cls: undefined } }] : []),
+    ...(query.sel === "1" ? [{ label: "Select collection", clear: { sel: undefined } }] : []),
+    ...(PRICE_BANDS.some((b) => b[0] === query.price) ? [{ label: PRICE_BANDS.find((b) => b[0] === query.price)![1], clear: { price: undefined } }] : []),
+    ...(query.cal ? [{ label: query.cal, clear: { cal: undefined } }] : []),
     ...(query.ma === "1" ? [{ label: "MA compliant", clear: { ma: undefined } }] : []),
     ...(query.stock === "1" ? [{ label: "In stock", clear: { stock: undefined } }] : []),
   ];
@@ -68,21 +72,35 @@ export default async function CatalogPage({ searchParams }: { searchParams: Prom
       </header>
 
       {/* Search + sort. Hidden inputs carry the other filters through a submit. */}
-      <form method="get" action="/catalog" role="search" aria-label="Search catalog" className="mt-6 flex flex-col gap-2 sm:flex-row">
-        {(["category", "cls", "ma", "stock"] as const).map((k) => query[k] && <input key={k} type="hidden" name={k} value={query[k]} />)}
+      <form method="get" action="/catalog" role="search" aria-label="Search catalog" className="mt-6 flex flex-col gap-2">
+        <div className="flex gap-2">
+        {(["category", "cls", "ma", "stock", "sel"] as const).map((k) => query[k] && <input key={k} type="hidden" name={k} value={query[k]} />)}
         <label htmlFor="f-q" className="sr-only">Search</label>
         <div className="relative flex-1">
           <IconSearch className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted" />
           <input id="f-q" name="q" type="search" className="input min-h-13 pl-12 text-lg" defaultValue={query.q} placeholder="Search make, model, caliber or SKU" maxLength={80} autoComplete="off" />
         </div>
-        <div className="flex gap-2">
+          <button type="submit" className="btn btn-primary min-h-13">Search</button>
+        </div>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          <label htmlFor="f-price" className="sr-only">Price</label>
+          <AutoSubmitSelect id="f-price" name="price" className="input" defaultValue={query.price ?? ""}>
+            <option value="">Any price</option>
+            {PRICE_BANDS.map(([v, l]) => (
+              <option key={v} value={v}>{l}</option>
+            ))}
+          </AutoSubmitSelect>
+          <label htmlFor="f-cal" className="sr-only">Caliber</label>
+          <AutoSubmitSelect id="f-cal" name="cal" className="input" defaultValue={query.cal ?? ""}>
+            <option value="">Any caliber</option>
+            {calibers.map((c) => c.caliber && <option key={c.caliber} value={c.caliber}>{c.caliber}</option>)}
+          </AutoSubmitSelect>
           <label htmlFor="f-sort" className="sr-only">Sort</label>
-          <AutoSubmitSelect id="f-sort" name="sort" className="input min-h-13 flex-1 sm:w-56" defaultValue={query.sort ?? ""}>
+          <AutoSubmitSelect id="f-sort" name="sort" className="input col-span-2 sm:col-span-1" defaultValue={query.sort ?? ""}>
             {SORT_LABELS.map(([v, l]) => (
               <option key={v} value={v}>{v ? l : `Sort: ${l}`}</option>
             ))}
           </AutoSubmitSelect>
-          <button type="submit" className="btn btn-primary min-h-13">Search</button>
         </div>
       </form>
 
@@ -100,6 +118,7 @@ export default async function CatalogPage({ searchParams }: { searchParams: Prom
       <div className="no-scrollbar -mx-4 mt-2 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Show only">
         {(
           [
+            ["Select collection", "sel"],
             ["Massachusetts compliant", "ma"],
             ["In stock", "stock"],
           ] as const

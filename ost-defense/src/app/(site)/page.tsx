@@ -4,6 +4,7 @@ import { IconCheck, IconClock, IconPhone, IconPin, IconSearch, IconShield, ItemG
 import { ProductCard } from "@/components/product-card";
 import { cardSelect, publicWhere } from "@/lib/catalog";
 import { db } from "@/lib/db";
+import { VideoEmbed } from "@/components/video-embed";
 import { SERVICES } from "@/lib/services";
 import { getSettings } from "@/lib/settings";
 import { ADDRESS_ONE_LINE, MAPS_URL, SITE, appUrl } from "@/lib/site";
@@ -48,7 +49,7 @@ const FAQ = [
 ];
 
 export default async function HomePage() {
-  const [settings, featured, categories, arrivals, brands] = await Promise.all([
+  const [settings, featured, categories, arrivals, select, brands] = await Promise.all([
     getSettings(),
     db.product.findMany({
       where: { ...publicWhere, featured: true },
@@ -61,7 +62,8 @@ export default async function HomePage() {
       orderBy: { sortOrder: "asc" },
       include: { _count: { select: { products: { where: { status: "ACTIVE" } } } } },
     }),
-    db.product.findMany({ where: { ...publicWhere, featured: false }, select: cardSelect, orderBy: { createdAt: "desc" }, take: 4 }),
+    db.product.findMany({ where: { ...publicWhere, featured: false, premium: false }, select: cardSelect, orderBy: { createdAt: "desc" }, take: 4 }),
+    db.product.findMany({ where: { ...publicWhere, premium: true }, select: cardSelect, orderBy: [{ priceCents: { sort: "desc", nulls: "first" } }], take: 4 }),
     db.product.groupBy({ by: ["manufacturer"], where: publicWhere, _count: { _all: true }, orderBy: { manufacturer: "asc" } }),
   ]);
 
@@ -156,6 +158,31 @@ export default async function HomePage() {
         </ul>
       </div>
 
+      {/* ── Select collection ────────────────────────────────────────── */}
+      {select.length > 0 && (
+        <section className="relative overflow-hidden border-b border-line bg-carbon" aria-labelledby="select-h">
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_20%_0%,#23261b_0%,transparent_55%)]" aria-hidden />
+          <div className="container-x relative py-14 sm:py-16">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <p className="eyebrow flex items-center gap-3"><span className="inline-block h-px w-8 bg-signal" aria-hidden />Hand-picked by the counter</p>
+                <h2 id="select-h" className="display mt-2 text-4xl sm:text-6xl">The Select <span className="text-olive">collection</span></h2>
+                <p className="mt-3 max-w-xl text-khaki-dim">The finest pieces in the shop right now. Best seen in person.</p>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                <Link href="/catalog?sel=1" className="btn btn-primary btn-arrow">View the collection</Link>
+                <Link href="/services/appointment" className="btn btn-outline">Book a private visit</Link>
+              </div>
+            </div>
+            <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-4">
+              {select.map((p) => (
+                <div key={p.id} className="reveal flex [&>article]:w-full"><ProductCard product={p} /></div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* ── Categories ───────────────────────────────────────────────── */}
       <section className="container-x pt-14 sm:pt-16" aria-labelledby="cat-h">
         <div className="flex flex-wrap items-end justify-between gap-4">
@@ -235,6 +262,15 @@ export default async function HomePage() {
               <div key={p.id} className="reveal flex [&>article]:w-full"><ProductCard product={p} /></div>
             ))}
           </div>
+        </section>
+      )}
+
+      {/* ── Video ────────────────────────────────────────────────────── */}
+      {settings.featureVideoUrl && (
+        <section className="container-x pb-14 sm:pb-16" aria-labelledby="video-h">
+          <p className="eyebrow">From the shop</p>
+          <h2 id="video-h" className="display mt-2 text-4xl sm:text-5xl">See it for yourself</h2>
+          <div className="mt-8 max-w-5xl"><VideoEmbed url={settings.featureVideoUrl} title="OST Defense video" /></div>
         </section>
       )}
 

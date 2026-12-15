@@ -3,7 +3,7 @@ import { ITEM_CLASS_LABELS, MA_STATUS_LABELS } from "@/lib/compliance";
 type Category = { id: string; name: string; itemClass: keyof typeof ITEM_CLASS_LABELS };
 type ProductValues = {
   name: string; manufacturer: string; sku: string; slug: string; model: string | null; upc: string | null; categoryId: string;
-  firearmType: string | null; status: string; featured: boolean; condition: string; summary: string | null; description: string;
+  firearmType: string | null; status: string; featured: boolean; premium: boolean; videoUrl: string | null; condition: string; summary: string | null; description: string;
   priceCents: number | null; quantityOnHand: number; caliber: string | null; action: string | null; barrelLength: string | null;
   capacity: string | null; weight: string | null; finish: string | null; specs: unknown; maStatus: string; onMaRoster: boolean;
   licenseRequirement: string; nfaItem: boolean; largeCapacity: boolean; leOnly: boolean; complianceNotes: string | null;
@@ -66,6 +66,7 @@ export function ProductFields({ product, categories }: { product?: ProductValues
           <Field label="Condition" name="condition" defaultValue={product?.condition ?? "New"} maxLength={40} />
         </div>
         <Field label="Summary (one line, shown on cards and in search results)" name="summary" defaultValue={product?.summary} maxLength={300} />
+        <Field label="Video link (YouTube or Vimeo, optional)" name="videoUrl" type="url" defaultValue={product?.videoUrl} maxLength={300} placeholder="https://youtu.be/…" />
         <div>
           <label className="label" htmlFor="pf-description">Description</label>
           <textarea id="pf-description" name="description" className="input min-h-40" defaultValue={product?.description} maxLength={8000} />
@@ -87,6 +88,7 @@ export function ProductFields({ product, categories }: { product?: ProductValues
           </div>
         </div>
         <Check label="Featured on the homepage" name="featured" checked={product?.featured} />
+        <Check label="Select collection — curated high-end piece (gets its own homepage section and catalog filter)" name="premium" checked={product?.premium} />
       </fieldset>
 
       <fieldset className="panel space-y-4 border-signal-dim p-4">
