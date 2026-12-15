@@ -1,0 +1,82 @@
+---
+/**
+ * Master chronology: every dated event from every timeline on the site, in
+ * one list, grouped by year. It adds nothing of its own; each entry comes
+ * from src/data/timelines.ts and keeps its citations and evidence state.
+ */
+import Base from '../layouts/Base.astro';
+import Cite from '../components/Cite.astro';
+import State from '../components/State.astro';
+import Callout from '../components/Callout.astro';
+import * as T from '../data/timelines';
+import type { TimelineEvent } from '../data/timelines';
+
+const tracks: [string, string, TimelineEvent[]][] = [
+  ['Program for Evolutionary Dynamics', '/program-for-evolutionary-dynamics/', T.ped],
+  ['Harvard Medical School', '/harvard-medical-school/', T.hms],
+  ...(('reviews' in T) ? [['Harvard’s reviews', '/harvard-reviews/', (T as any).reviews] as [string, string, TimelineEvent[]]] : []),
+  ...(('mit' in T) ? [['MIT', '/donor-pathways/#mit', (T as any).mit] as [string, string, TimelineEvent[]]] : []),
+];
+const kinds = { funding: 'Funding', access: 'Access', response: 'Institutional response', record: 'Record release' } as const;
+
+// De-duplicate events that appear on more than one track (same date and title).
+const seen = new Set<string>();
+const all = tracks
+  .flatMap(([track, href, events]) => events.map((e) => ({ ...e, track, href })))
+  .filter((e) => { const k = `${e.iso}|${e.title}`; if (seen.has(k)) return false; seen.add(k); return true; })
+  .sort((a, b) => a.iso.localeCompare(b.iso));
+const years = [...new Set(all.map((e) => e.iso.slice(0, 4)))];
+---
+<Base
+  title="Chronology"
+  description="Every dated event on the site in one list, from the first gifts in 1998 to the most recent institutional response, each with its sources and evidence state."
+  eyebrow="Overview"
+  lede={`${all.length} dated events from across the site in a single list. Each keeps its sources and its evidence state.`}
+  reviewed="2026-12-15"
+  terms
+>
+  <Callout title="How to read the dates" plain>
+    <p>
+      A period such as “2010 to 2018” is placed in the year it began. An event is dated as precisely as its
+      source allows and no more precisely. The track shows which page carries the detail.
+    </p>
+  </Callout>
+  <p class="sans small full" data-chron-filter hidden>
+    <label for="chron-kind" style="font-weight:600">Show</label>
+    <select id="chron-kind" class="filter-input" style="max-width:16rem;display:inline-block;margin-left:.5rem">
+      <option value="">All events</option>
+      {Object.entries(kinds).map(([k, v]) => <option value={k}>{v}</option>)}
+    </select>
+  </p>
+
+  {years.map((y) => (
+    <section data-year>
+      <h2 id={`y${y}`}>{y}</h2>
+      <ol class="timeline">
+        {all.filter((e) => e.iso.startsWith(y)).map((e) => (
+          <li data-kind={e.kind}>
+            <time datetime={e.iso}>{e.date}</time>
+            <h3>{e.title}</h3>
+            <p><Fragment set:html={e.body} />{e.cites.map((c) => <Cite id={c.id} loc={c.loc} />)}</p>
+            <div class="tl-tags">
+              <span class="tl-kind">{kinds[e.kind]}</span>
+              {e.state && <State s={e.state} />}
+              <a href={e.href}>{e.track}</a>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+  <script>
+    const wrap = document.querySelector<HTMLElement>('[data-chron-filter]');
+    const sel = document.querySelector<HTMLSelectElement>('#chron-kind');
+    if (wrap && sel) {
+      wrap.hidden = false;
+      sel.addEventListener('change', () => {
+        document.querySelectorAll<HTMLElement>('.timeline > li').forEach((li) => { li.hidden = Boolean(sel.value) && li.dataset.kind !== sel.value; });
+        document.querySelectorAll<HTMLElement>('[data-year]').forEach((s) => { s.hidden = !s.querySelector('.timeline > li:not([hidden])'); });
+      });
+    }
+  </script>
+</Base>
