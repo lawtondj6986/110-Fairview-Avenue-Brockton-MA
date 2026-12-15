@@ -61,6 +61,7 @@ to the server console and to **Command Center → Outbox**, so the whole workflo
 | `RESEND_API_KEY` | production | Transactional email via Resend. Empty = Outbox only |
 | `EMAIL_FROM` | production | Verified sender, e.g. `OST Defense <no-reply@yourdomain>` |
 | `LEAD_NOTIFY_TO` | no | Fallback staff recipients; normally set in Settings |
+| `SEED_ADMIN_RESET` | no | Set to `1` for one deploy (with `SEED_ON_DEPLOY=1`) to reset a forgotten admin password from `SEED_ADMIN_PASSWORD`, then remove it |
 | `STORAGE_DRIVER` | no | `local`, `db` or `s3`. Unset: `db` on Vercel, `local` elsewhere |
 | `STORAGE_LOCAL_DIR` | no | Local upload directory, default `./storage` |
 | `S3_BUCKET`, `S3_REGION`, `S3_ENDPOINT`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY` | with `s3` | AWS S3, Cloudflare R2 or MinIO. The bucket stays private |

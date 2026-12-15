@@ -38,6 +38,29 @@ async function main() {
   const demoPassword = process.env.SEED_DEMO_PASSWORD || adminPassword;
 
   const admin = await ensureUser(adminEmail, "Site Administrator", "ADMIN", adminPassword);
+
+  // Recovery: with SEED_ADMIN_RESET=1 the admin's password is set again from SEED_ADMIN_PASSWORD,
+  // the account is unlocked and reactivated, and existing sessions are signed out.
+  let reset = false;
+  if (process.env.SEED_ADMIN_RESET === "1" && !admin.created) {
+    if (!process.env.SEED_ADMIN_PASSWORD || process.env.SEED_ADMIN_PASSWORD.length < 12) {
+      console.warn("  SEED_ADMIN_RESET ignored: SEED_ADMIN_PASSWORD must be set and at least 12 characters.");
+    } else {
+      admin.user = await db.user.update({
+        where: { id: admin.user.id },
+        data: {
+          passwordHash: await bcrypt.hash(process.env.SEED_ADMIN_PASSWORD, 12),
+          role: "ADMIN",
+          active: true,
+          failedLogins: 0,
+          lockedUntil: null,
+          emailVerifiedAt: admin.user.emailVerifiedAt ?? new Date(),
+          sessionVersion: { increment: 1 },
+        },
+      });
+      reset = true;
+    }
+  }
   const staff = await ensureUser("staff@ostdefense.local", "Counter Staff (sample)", "STAFF", demoPassword);
   const cust = await ensureUser("customer@example.com", "Jordan Reyes (sample)", "CUSTOMER", demoPassword);
 
@@ -178,6 +201,8 @@ async function main() {
     console.log(`  Password: ${generated ? adminPassword + "   (generated — shown once, change it after signing in)" : "(from SEED_ADMIN_PASSWORD)"}`);
     console.log("  Sample staff: staff@ostdefense.local · sample customer: customer@example.com (same password unless SEED_DEMO_PASSWORD is set)");
     console.log("  Deactivate or delete the sample accounts before going live.\n");
+  } else if (reset) {
+    console.log(`  Admin password for ${adminEmail} was reset from SEED_ADMIN_PASSWORD. Remove SEED_ADMIN_RESET now.\n`);
   } else {
     console.log("  Admin already existed; password unchanged.\n");
   }
