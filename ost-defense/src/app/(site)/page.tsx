@@ -18,6 +18,19 @@ const STEPS = [
   ["04", "Transfer", "Form 4473, NICS and the state transaction record. Then, and only then, it is yours."],
 ];
 
+const CREDENTIALS: [string, string][] = [
+  ["07", "Licensed manufacturer and dealer"],
+  ["1 : 1", "Private appointments at the counter"],
+  ["MA", "Compliance checked on every listing"],
+  ["0", "Firearms shipped to individuals"],
+];
+
+const STANDARD: [string, string][] = [
+  ["Chosen, not stocked", "We would rather show you a short case of pieces we stand behind than a long wall of whatever shipped."],
+  ["Straight answers", "What is lawful for you in Massachusetts, what it costs and how long it takes. Before you drive here, not after."],
+  ["Done by the book", "Every firearm is transferred in person with the paperwork and background check the law requires. No exceptions."],
+];
+
 const TICKER = [
   "FFL Type 07 manufacturer & dealer",
   "In-person transfers only",
@@ -113,7 +126,7 @@ export default async function HomePage() {
           </>
         ) : (
           <>
-            <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_72%_35%,#20241a_0%,transparent_62%)]" aria-hidden />
+            <div className="keylight pointer-events-none absolute inset-0" aria-hidden />
             <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden />
           </>
         )}
@@ -124,9 +137,9 @@ export default async function HomePage() {
               <span className="pulse-dot size-2 rounded-full bg-signal" aria-hidden />
               Licensed manufacturer &amp; dealer · Woburn, MA
             </p>
-            <h1 className="rise display mt-5 text-[2.9rem] leading-[0.95] sm:text-7xl lg:text-[5.25rem]" style={{ "--i": 1 } as React.CSSProperties}>
-              {lead}
-              {accent && <span className="block text-olive">{accent}</span>}
+            <h1 className="rise display mt-5 text-[2.9rem] leading-[0.95] sm:text-7xl lg:text-[5.25rem] xl:text-[6rem]" style={{ "--i": 1 } as React.CSSProperties}>
+              <span className="metal block">{lead}</span>
+              {accent && <span className="metal-olive block">{accent}</span>}
             </h1>
             <div className="rise rule-red mt-7 w-24" style={{ "--i": 2 } as React.CSSProperties} />
             <p className="rise mt-6 max-w-xl text-lg text-khaki-dim sm:text-xl" style={{ "--i": 2 } as React.CSSProperties}>{settings.heroSubhead}</p>
@@ -144,6 +157,15 @@ export default async function HomePage() {
               <Link href="/catalog" className="btn btn-outline btn-arrow">Browse all {inStock > 0 ? `${inStock} items` : "inventory"}</Link>
               <Link href="/services/appointment" className="btn btn-outline">Book a private visit</Link>
             </div>
+
+            <dl className="rise mt-10 grid max-w-xl grid-cols-2 border-t border-line sm:grid-cols-4" style={{ "--i": 5 } as React.CSSProperties}>
+              {CREDENTIALS.map(([k, v]) => (
+                <div key={v} className="border-line py-4 pr-4 sm:border-l sm:pl-4 sm:first:border-l-0 sm:first:pl-0">
+                  <dd className="display text-3xl text-khaki">{k}</dd>
+                  <dt className="mt-1 text-xs leading-snug text-muted">{v}</dt>
+                </div>
+              ))}
+            </dl>
           </div>
 
           <div className={`rise relative hidden justify-center ${heroKey ? "" : "lg:flex"}`} style={{ "--i": 3 } as React.CSSProperties} aria-hidden>
@@ -286,6 +308,26 @@ export default async function HomePage() {
           <div className="mt-8 max-w-5xl"><VideoEmbed url={settings.featureVideoUrl} title="OST Defense video" /></div>
         </section>
       )}
+
+      {/* ── Statement ────────────────────────────────────────────────── */}
+      <section className="relative overflow-hidden border-t border-line" aria-labelledby="stmt-h">
+        <div className="keylight pointer-events-none absolute inset-0 -scale-x-100 opacity-70" aria-hidden />
+        <div className="container-x relative py-16 sm:py-24">
+          <p className="eyebrow flex items-center gap-3"><span className="inline-block h-px w-8 bg-signal" aria-hidden />The standard here</p>
+          <h2 id="stmt-h" className="reveal display mt-5 max-w-5xl text-4xl leading-[0.98] sm:text-6xl lg:text-7xl">
+            <span className="metal">Not a checkout page.</span>{" "}
+            <span className="metal-olive">A counter, a conversation and a firearm you are certain about.</span>
+          </h2>
+          <div className="mt-10 grid gap-8 border-t border-line pt-8 sm:grid-cols-3">
+            {STANDARD.map(([t, b]) => (
+              <div key={t} className="reveal">
+                <h3 className="display text-xl">{t}</h3>
+                <p className="mt-2 text-sm text-khaki-dim">{b}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* ── Services ─────────────────────────────────────────────────── */}
       <section className="border-t border-line" aria-labelledby="svc-h">

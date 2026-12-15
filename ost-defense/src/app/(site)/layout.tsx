@@ -1,4 +1,5 @@
 import { cookies } from "next/headers";
+import { Spotlight } from "@/components/spotlight";
 import Link from "next/link";
 import { AgeGate } from "@/components/age-gate";
 import { Lockup, ShieldMark } from "@/components/brand";
@@ -44,7 +45,8 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <main id="main" className="flex-1">
         {children}
       </main>
-      <footer className="mt-20 border-t border-line bg-carbon pb-16 lg:pb-0">
+      <footer className="relative mt-20 overflow-hidden border-t border-line bg-carbon pb-16 lg:pb-0">
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-signal/60 to-transparent" aria-hidden />
         <div className="container-x grid gap-10 py-12 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <div className="flex items-center gap-3">
@@ -122,7 +124,12 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
             </p>
           </div>
         </div>
+        <p className="outline-text sheen pointer-events-none -mb-[0.1em] text-center font-display text-[16.5vw] leading-[0.85] font-bold tracking-wide whitespace-nowrap uppercase select-none" aria-hidden>
+          OST Defense
+        </p>
       </footer>
+      <div className="scroll-progress" aria-hidden />
+      <Spotlight />
       <MobileBar phoneHref={phoneHref} mapsUrl={MAPS_URL} accountHref={user ? "/account" : "/login"} />
       {!ageConfirmed && <AgeGate />}
     </>
