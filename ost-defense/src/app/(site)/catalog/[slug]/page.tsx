@@ -188,6 +188,14 @@ export default async function ProductPage({ params }: Props) {
             emailLocked={Boolean(user?.emailVerifiedAt)}
           />
 
+          <Link href={`/services/appointment?item=${product.slug}`} className="panel lift flex items-center justify-between gap-4 p-4 hover:border-olive-dim">
+            <span>
+              <span className="display block text-xl">See it in person first</span>
+              <span className="mt-1 block text-sm text-khaki-dim">Request a private appointment and we will have it out for you.</span>
+            </span>
+            <span className="font-display text-2xl text-olive" aria-hidden>→</span>
+          </Link>
+
           <ul className="space-y-2 text-sm text-khaki-dim">
             {["No payment is taken online", "Staff confirms every request before anything is set aside", "Pick up in person in Woburn, MA"].map((t) => (
               <li key={t} className="flex items-start gap-2"><IconCheck className="mt-0.5 size-4 shrink-0 text-ok" />{t}</li>

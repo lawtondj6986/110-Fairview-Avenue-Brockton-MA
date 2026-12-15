@@ -4,6 +4,7 @@ import { IconCheck, IconClock, IconPhone, IconPin, IconSearch, IconShield, ItemG
 import { ProductCard } from "@/components/product-card";
 import { cardSelect, publicWhere } from "@/lib/catalog";
 import { db } from "@/lib/db";
+import { SERVICES } from "@/lib/services";
 import { getSettings } from "@/lib/settings";
 import { ADDRESS_ONE_LINE, MAPS_URL, SITE, appUrl } from "@/lib/site";
 
@@ -82,6 +83,11 @@ export default async function HomePage() {
   };
 
   const phoneHref = `tel:+1${settings.phone.replace(/\D/g, "").slice(-10)}`;
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+  };
   const sentences = settings.heroHeadline.split(/(?<=[.!?])\s+/);
   const lead = sentences.length > 1 ? sentences.slice(0, -1).join(" ") : settings.heroHeadline;
   const accent = sentences.length > 1 ? sentences.at(-1) : null;
@@ -89,6 +95,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
       {/* ── Hero ─────────────────────────────────────────────────────── */}
@@ -120,7 +127,7 @@ export default async function HomePage() {
 
             <div className="rise mt-5 flex flex-wrap gap-3" style={{ "--i": 4 } as React.CSSProperties}>
               <Link href="/catalog" className="btn btn-outline btn-arrow">Browse all {inStock > 0 ? `${inStock} items` : "inventory"}</Link>
-              <Link href="/transfers" className="btn btn-outline">How transfers work</Link>
+              <Link href="/services/appointment" className="btn btn-outline">Book a private visit</Link>
             </div>
           </div>
 
@@ -230,6 +237,31 @@ export default async function HomePage() {
           </div>
         </section>
       )}
+
+      {/* ── Services ─────────────────────────────────────────────────── */}
+      <section className="border-t border-line" aria-labelledby="svc-h">
+        <div className="container-x py-14 sm:py-16">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="eyebrow">Beyond the case</p>
+              <h2 id="svc-h" className="display mt-2 text-4xl sm:text-5xl">Service for serious buyers</h2>
+            </div>
+            <Link href="/services" className="btn btn-outline btn-sm btn-arrow">All services</Link>
+          </div>
+          <ul className="mt-8 grid gap-4 lg:grid-cols-3">
+            {SERVICES.map((s) => (
+              <li key={s.slug} className="reveal">
+                <Link href={s.href} className="group panel brackets lift flex h-full flex-col p-6 hover:border-olive-dim hover:bg-panel-2">
+                  <span className="eyebrow text-xs">{s.eyebrow}</span>
+                  <span className="display mt-3 text-3xl group-hover:text-white">{s.title}</span>
+                  <span className="mt-3 text-sm text-khaki-dim">{s.blurb}</span>
+                  <span className="mt-5 font-display text-sm font-semibold uppercase tracking-[0.16em] text-olive transition-transform group-hover:translate-x-1">{s.cta} →</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       {/* ── Process ──────────────────────────────────────────────────── */}
       <section className="border-y border-line bg-carbon" aria-labelledby="process-h">

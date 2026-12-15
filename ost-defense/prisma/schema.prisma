@@ -72,6 +72,8 @@ enum LeadType {
   HOLD
   INQUIRY
   CONTACT
+  APPOINTMENT
+  SPECIAL_ORDER
 }
 
 enum LeadStatus {

@@ -10,6 +10,20 @@ import { getCurrentUser } from "@/lib/session";
 import { getSettings } from "@/lib/settings";
 import { type FormState, fieldErrors, leadFormSchema } from "@/lib/validation";
 
+/** Extra answers accepted from the service forms: [form field, label shown to staff]. */
+const DETAIL_FIELDS: [string, string][] = [
+  ["d_purpose", "Purpose"],
+  ["d_date", "Preferred day"],
+  ["d_time", "Preferred time"],
+  ["d_kind", "Request type"],
+  ["d_make", "Make"],
+  ["d_model", "Model"],
+  ["d_caliber", "Caliber / gauge"],
+  ["d_condition", "Condition"],
+  ["d_budget", "Budget"],
+  ["d_timeline", "Timeline"],
+];
+
 export async function submitLead(formData: FormData): Promise<FormState> {
   // Honeypot: real users never see or fill this field. Bots get a fake success.
   if (String(formData.get("website") ?? "") !== "") return { ok: true, message: "Thank you." };
@@ -19,6 +33,11 @@ export async function submitLead(formData: FormData): Promise<FormState> {
   if (!limit.ok) return { ok: false, message: "Too many requests from your connection. Please call us or try again later." };
 
   const str = (k: string) => String(formData.get(k) ?? "");
+
+  // Service forms send a few structured answers; fold them into the message so staff see one readable request.
+  const details = DETAIL_FIELDS.map(([key, label]) => [label, str(key).replace(/\s+/g, " ").trim().slice(0, 160)] as const).filter(([, v]) => v);
+  const detailBlock = details.map(([label, v]) => `${label}: ${v}`).join("\n");
+  const composedMessage = [detailBlock, str("message").trim()].filter(Boolean).join("\n\n");
   const parsed = leadFormSchema.safeParse({
     type: str("type"),
     productId: str("productId") || undefined,
@@ -28,7 +47,7 @@ export async function submitLead(formData: FormData): Promise<FormState> {
     declaredLicense: str("declaredLicense") || undefined,
     preferredContact: str("preferredContact") || "email",
     subject: str("subject") || undefined,
-    message: str("message"),
+    message: composedMessage,
     attestedAge: formData.get("attestedAge") === "on",
     attestedInPerson: formData.get("attestedInPerson") === "on",
   });
@@ -38,6 +57,16 @@ export async function submitLead(formData: FormData): Promise<FormState> {
 
   if (input.type === "CONTACT") {
     if (input.message.length < 10) errors.message = "Please tell us how we can help.";
+  } else if (input.type === "APPOINTMENT" || input.type === "SPECIAL_ORDER") {
+    if (!input.phone) errors.phone = "A phone number is required so we can confirm with you.";
+    if (!input.attestedAge) errors.attestedAge = "Please confirm the age statement.";
+    if (input.type === "APPOINTMENT" && !str("d_date")) errors.d_date = "Choose a preferred day.";
+    if (input.type === "SPECIAL_ORDER" && input.message.length < 10) errors.message = "Tell us what you are looking for.";
+    if (input.productId) {
+      // Optional: the item a visitor wants to see. Ignore it quietly if it is no longer listed.
+      const item = await db.product.findFirst({ where: { id: input.productId, status: "ACTIVE", category: { visible: true } }, select: { id: true } });
+      if (!item) input.productId = undefined;
+    }
   } else {
     if (!input.productId) return { ok: false, message: "No item was selected." };
     const product = await db.product.findUnique({ where: { id: input.productId }, include: { category: true } });
@@ -78,7 +107,11 @@ export async function submitLead(formData: FormData): Promise<FormState> {
       message:
         input.type === "HOLD"
           ? `Your hold request has been received. It is not confirmed until our staff contacts you. Questions: ${settings.phone}.`
-          : `Your message has been received. We will reply during business hours. Urgent: ${settings.phone}.`,
+          : input.type === "APPOINTMENT"
+            ? `Your appointment request has been received. The time is not confirmed until our staff contacts you. Questions: ${settings.phone}.`
+            : input.type === "SPECIAL_ORDER"
+              ? `Your request has been received. We will tell you what we can lawfully source or build for you, and what it would cost, before anything is ordered. Questions: ${settings.phone}.`
+              : `Your message has been received. We will reply during business hours. Urgent: ${settings.phone}.`,
     };
   } catch (err) {
     if (err instanceof LeadError) return { ok: false, message: err.message };

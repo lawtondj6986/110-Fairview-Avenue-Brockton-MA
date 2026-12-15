@@ -135,7 +135,7 @@ export default async function CatalogPage({ searchParams }: { searchParams: Prom
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <Link href="/catalog" className="btn btn-primary">Clear filters</Link>
-              <Link href="/contact" className="btn btn-outline">Ask us</Link>
+              <Link href="/services/special-order" className="btn btn-outline">Ask us to find it</Link>
             </div>
           </div>
         ) : (
@@ -146,6 +146,21 @@ export default async function CatalogPage({ searchParams }: { searchParams: Prom
           </div>
         )}
       </section>
+
+      <aside className="panel relative mt-12 overflow-hidden" aria-labelledby="find-h">
+        <div className="bg-grid pointer-events-none absolute inset-0 opacity-60" aria-hidden />
+        <div className="absolute inset-y-0 left-0 w-1 bg-signal" aria-hidden />
+        <div className="relative flex flex-wrap items-center justify-between gap-6 p-6 sm:p-8">
+          <div className="max-w-2xl">
+            <h2 id="find-h" className="display text-3xl sm:text-4xl">Not in the case? <span className="text-olive">We will find it.</span></h2>
+            <p className="mt-2 text-khaki-dim">Tell us the make, model and configuration. We check it can lawfully be transferred to you, then quote it.</p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Link href="/services/special-order" className="btn btn-primary btn-arrow">Special order</Link>
+            <Link href="/services/appointment" className="btn btn-outline">Book a visit</Link>
+          </div>
+        </div>
+      </aside>
     </div>
   );
 }

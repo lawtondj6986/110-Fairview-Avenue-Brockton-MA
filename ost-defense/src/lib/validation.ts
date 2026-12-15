@@ -24,7 +24,7 @@ export const passwordSchema = z
 export const licenseTypeSchema = z.enum(["LTC", "FID", "NONE", "OUT_OF_STATE", "LAW_ENFORCEMENT"]);
 
 export const leadFormSchema = z.object({
-  type: z.enum(["HOLD", "INQUIRY", "CONTACT"]),
+  type: z.enum(["HOLD", "INQUIRY", "CONTACT", "APPOINTMENT", "SPECIAL_ORDER"]),
   productId: z.string().max(40).optional(),
   name: nameSchema,
   email: emailSchema,

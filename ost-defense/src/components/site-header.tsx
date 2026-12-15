@@ -8,8 +8,8 @@ import { IconClose, IconMenu, IconPhone, IconSearch } from "./icons";
 
 const NAV = [
   { href: "/catalog", label: "Catalog" },
+  { href: "/services", label: "Services" },
   { href: "/transfers", label: "Transfers" },
-  { href: "/about", label: "About" },
   { href: "/location", label: "Location" },
   { href: "/contact", label: "Contact" },
 ];
@@ -83,10 +83,13 @@ export function SiteHeader({ lockup, phone, phoneHref, account, staff }: Props) 
           ))}
         </nav>
         <div className="flex items-center gap-2 lg:gap-3">
-          <a href={phoneHref} className="hidden items-center gap-2 font-display text-lg font-semibold tracking-wider text-olive hover:text-khaki xl:inline-flex">
+          <a href={phoneHref} className="hidden items-center gap-2 font-display text-lg font-semibold tracking-wider text-olive hover:text-khaki 2xl:inline-flex">
             <IconPhone className="size-4" />
             {phone}
           </a>
+          <Link href="/services/appointment" className="btn btn-sm btn-primary hidden min-h-11 xl:inline-flex">
+            Book a visit
+          </Link>
           <button type="button" className={iconBtn} aria-label="Search the catalog" aria-expanded={open === "search"} aria-controls="header-search" onClick={() => toggle("search")}>
             {open === "search" ? <IconClose /> : <IconSearch />}
           </button>
@@ -144,8 +147,15 @@ export function SiteHeader({ lockup, phone, phoneHref, account, staff }: Props) 
                 </Link>
               </li>
             ))}
+            <li className="border-b border-line">
+              <Link href="/about" className="flex items-center justify-between py-3.5 font-display text-xl font-semibold uppercase tracking-[0.14em] text-khaki">
+                About
+                <span className="text-olive" aria-hidden>→</span>
+              </Link>
+            </li>
             <li className="grid grid-cols-2 gap-3 py-4">
-              <a href={phoneHref} className="btn btn-primary">
+              <Link href="/services/appointment" className="btn btn-primary col-span-2">Book a visit</Link>
+              <a href={phoneHref} className="btn btn-outline">
                 <IconPhone className="size-4" /> Call
               </a>
               <Link href={account.href} className="btn btn-outline">
