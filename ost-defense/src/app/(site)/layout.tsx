@@ -80,6 +80,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
             <ul className="mt-3 space-y-2 text-sm text-khaki-dim">
               {[
                 ["/catalog", "Catalog"],
+                ["/brands", "Brands"],
                 ["/services", "Services"],
                 ["/services/appointment", "Book an appointment"],
                 ["/services/special-order", "Special orders"],

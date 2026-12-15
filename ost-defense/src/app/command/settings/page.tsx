@@ -2,15 +2,17 @@ import type { Metadata } from "next";
 import { ActionForm } from "@/components/action-form";
 import { Card, PageHeader } from "@/components/command-ui";
 import { requireAdmin } from "@/lib/session";
-import { getSettings } from "@/lib/settings";
+import Image from "next/image";
+import { ImageInput } from "@/components/image-input";
+import { getHeroImageKey, getSettings } from "@/lib/settings";
 import { ADDRESS_ONE_LINE, SITE } from "@/lib/site";
-import { runRetentionAction, saveSettingsAction } from "../actions";
+import { heroImageAction, runRetentionAction, saveSettingsAction } from "../actions";
 
 export const metadata: Metadata = { title: "Settings" };
 
 export default async function SettingsPage() {
   await requireAdmin();
-  const s = await getSettings();
+  const [s, heroKey] = await Promise.all([getSettings(), getHeroImageKey()]);
   const emailLive = Boolean(process.env.RESEND_API_KEY);
   return (
     <>
@@ -40,6 +42,25 @@ export default async function SettingsPage() {
           </ActionForm>
         </Card>
         <div className="space-y-6">
+          <Card title="Homepage hero photo">
+            {heroKey ? (
+              <div className="relative aspect-[16/7] overflow-hidden border border-line">
+                <Image src={`/media/${heroKey}`} alt="Current homepage photo" fill sizes="480px" className="object-cover" />
+              </div>
+            ) : (
+              <p className="text-sm text-khaki-dim">No photo set. The homepage shows the shield emblem.</p>
+            )}
+            <ActionForm action={heroImageAction.bind(null, "upload")} resetOnSuccess className="mt-3 space-y-3">
+              <ImageInput name="image" required accept="image/jpeg,image/png,image/webp" aria-label="Homepage photo" className="block w-full text-sm text-khaki-dim file:mr-3 file:border file:border-line-2 file:bg-carbon file:px-3 file:py-2 file:text-khaki" />
+              <button type="submit" className="btn btn-outline btn-sm">{heroKey ? "Replace photo" : "Upload photo"}</button>
+            </ActionForm>
+            {heroKey && (
+              <ActionForm action={heroImageAction.bind(null, "remove")} confirm="Remove the homepage photo?" className="mt-2">
+                <button type="submit" className="btn btn-sm btn-danger">Remove</button>
+              </ActionForm>
+            )}
+            <p className="mt-3 text-xs text-muted">A wide, dark photo works best: it fills the top of the homepage behind the headline, darkened on the left so the text stays readable.</p>
+          </Card>
           <Card title="Licensee (fixed in code)">
             <dl className="space-y-2 text-sm">
               <div><dt className="eyebrow text-xs">Business</dt><dd>{SITE.legalName}</dd></div>

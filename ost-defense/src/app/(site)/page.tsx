@@ -5,8 +5,10 @@ import { ProductCard } from "@/components/product-card";
 import { cardSelect, publicWhere } from "@/lib/catalog";
 import { db } from "@/lib/db";
 import { VideoEmbed } from "@/components/video-embed";
+import { slugify } from "@/lib/format";
 import { SERVICES } from "@/lib/services";
-import { getSettings } from "@/lib/settings";
+import Image from "next/image";
+import { getHeroImageKey, getSettings } from "@/lib/settings";
 import { ADDRESS_ONE_LINE, MAPS_URL, SITE, appUrl } from "@/lib/site";
 
 const STEPS = [
@@ -49,8 +51,9 @@ const FAQ = [
 ];
 
 export default async function HomePage() {
-  const [settings, featured, categories, arrivals, select, brands] = await Promise.all([
+  const [settings, heroKey, featured, categories, arrivals, select, brands] = await Promise.all([
     getSettings(),
+    getHeroImageKey(),
     db.product.findMany({
       where: { ...publicWhere, featured: true },
       select: cardSelect,
@@ -102,8 +105,18 @@ export default async function HomePage() {
 
       {/* ── Hero ─────────────────────────────────────────────────────── */}
       <section className="relative overflow-hidden border-b border-line">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_72%_35%,#20241a_0%,transparent_62%)]" aria-hidden />
-        <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden />
+        {heroKey ? (
+          <>
+            <Image src={`/media/${heroKey}`} alt="" fill priority sizes="100vw" className="object-cover" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/25" aria-hidden />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink via-transparent to-ink/40" aria-hidden />
+          </>
+        ) : (
+          <>
+            <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_72%_35%,#20241a_0%,transparent_62%)]" aria-hidden />
+            <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden />
+          </>
+        )}
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-signal/70 to-transparent" aria-hidden />
         <div className="container-x relative grid items-center gap-10 py-14 sm:py-20 lg:grid-cols-[1.35fr_1fr] lg:py-24">
           <div>
@@ -133,7 +146,7 @@ export default async function HomePage() {
             </div>
           </div>
 
-          <div className="rise relative hidden justify-center lg:flex" style={{ "--i": 3 } as React.CSSProperties} aria-hidden>
+          <div className={`rise relative hidden justify-center ${heroKey ? "" : "lg:flex"}`} style={{ "--i": 3 } as React.CSSProperties} aria-hidden>
             <svg viewBox="0 0 400 400" className="absolute top-1/2 left-1/2 size-[34rem] -translate-x-1/2 -translate-y-1/2 text-olive-deep">
               <g className="spin-slow" fill="none" stroke="currentColor">
                 <circle cx="200" cy="200" r="190" strokeWidth="1" strokeDasharray="2 10" />
@@ -238,7 +251,7 @@ export default async function HomePage() {
           <ul className="mt-4 flex flex-wrap gap-2">
             {brands.map((b) => (
               <li key={b.manufacturer}>
-                <Link href={`/catalog?q=${encodeURIComponent(b.manufacturer)}`} className="chip">
+                <Link href={`/brands/${slugify(b.manufacturer)}`} className="chip">
                   {b.manufacturer} <span className="chip-count">{b._count._all}</span>
                 </Link>
               </li>

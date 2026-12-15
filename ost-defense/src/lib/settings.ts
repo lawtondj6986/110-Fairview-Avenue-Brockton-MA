@@ -59,3 +59,14 @@ export function notifyRecipients(settings: SiteSettings): string[] {
     .map((s) => s.trim())
     .filter((s) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s));
 }
+
+/** Storage key of the homepage hero photo, kept in its own row so saving the settings form never touches it. */
+export const getHeroImageKey = cache(async (): Promise<string | null> => {
+  const row = await db.setting.findUnique({ where: { key: "heroImage" } });
+  const key = (row?.value as { key?: unknown } | null)?.key;
+  return typeof key === "string" && key ? key : null;
+});
+
+export async function saveHeroImageKey(key: string | null): Promise<void> {
+  await db.setting.upsert({ where: { key: "heroImage" }, create: { key: "heroImage", value: { key } }, update: { value: { key } } });
+}

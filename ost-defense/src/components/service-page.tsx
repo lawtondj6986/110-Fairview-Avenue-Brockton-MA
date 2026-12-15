@@ -16,9 +16,10 @@ type Props = {
   steps: [string, string][];
   itemSlug?: string;
   preset?: string;
+  prefill?: { make?: string; model?: string; caliber?: string };
 };
 
-export async function ServicePage({ kind, eyebrow, title, lead, steps, itemSlug, preset }: Props) {
+export async function ServicePage({ kind, eyebrow, title, lead, steps, itemSlug, preset, prefill }: Props) {
   const [user, settings, item] = await Promise.all([
     getCurrentUser(),
     getSettings(),
@@ -60,6 +61,7 @@ export async function ServicePage({ kind, eyebrow, title, lead, steps, itemSlug,
             defaults={{ name: user?.name ?? "", email: user?.email ?? "", phone: customer?.phone ?? "" }}
             emailLocked={Boolean(user?.emailVerifiedAt)}
             preset={preset}
+            prefill={prefill}
             item={item ? { id: item.id, name: `${item.manufacturer} ${item.name}` } : null}
           />
         </div>

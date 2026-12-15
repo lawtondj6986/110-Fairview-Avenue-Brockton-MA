@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description: product.summary ?? `${title} at OST Defense, Woburn MA. In-person transfer only.`,
     alternates: { canonical: `/catalog/${product.slug}` },
-    openGraph: { title, images: product.images[0] ? [`/media/${product.images[0].storageKey}`] : undefined },
+    openGraph: { title, images: [product.images[0] ? `/media/${product.images[0].storageKey}` : `/og/${product.slug}`] },
   };
 }
 
@@ -83,6 +83,15 @@ export default async function ProductPage({ params }: Props) {
     ["SKU", product.sku],
     ["UPC", product.upc ?? ""],
   ].filter((r): r is [string, string] => Boolean(r[0] && r[1]));
+
+  const keySpecs = (
+    [
+      ["Caliber", product.caliber],
+      ["Barrel", product.barrelLength],
+      ["Capacity", product.capacity],
+      ["Weight", product.weight],
+    ] as [string, string | null][]
+  ).filter((r): r is [string, string] => Boolean(r[1]));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -164,6 +173,16 @@ export default async function ProductPage({ params }: Props) {
               <ShareButton title={`${fullName} — OST Defense`} />
             </div>
           </div>
+          {keySpecs.length > 1 && (
+            <dl className="grid grid-cols-2 gap-px border border-line bg-line sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4">
+              {keySpecs.map(([label, value]) => (
+                <div key={label} className="bg-panel px-3 py-3">
+                  <dt className="eyebrow text-[0.65rem]">{label}</dt>
+                  <dd className="display mt-1 text-lg leading-tight">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
           <div className="flex flex-wrap items-center justify-between gap-3 border-y border-line py-4">
             <div>
               <p className={`display ${product.priceCents == null ? "text-2xl text-khaki-dim" : "text-4xl"}`}>{formatMoney(product.priceCents)}</p>
@@ -188,6 +207,19 @@ export default async function ProductPage({ params }: Props) {
               <Link href="/transfers" className="link mt-2 inline-block text-sm">Transfer requirements</Link>
             </div>
           </section>
+
+          {available <= 0 && (
+            <Link
+              href={`/services/special-order?make=${encodeURIComponent(product.manufacturer)}&model=${encodeURIComponent(product.model || product.name)}${product.caliber ? `&caliber=${encodeURIComponent(product.caliber)}` : ""}`}
+              className="panel lift flex items-center justify-between gap-4 border-warn/40 p-4 hover:border-warn"
+            >
+              <span>
+                <span className="display block text-xl">Out of stock — want us to find one?</span>
+                <span className="mt-1 block text-sm text-khaki-dim">Start a special order with this item already filled in.</span>
+              </span>
+              <span className="font-display text-2xl text-warn" aria-hidden>→</span>
+            </Link>
+          )}
 
           <LeadForm
             productId={product.id}

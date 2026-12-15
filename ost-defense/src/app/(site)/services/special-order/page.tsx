@@ -8,10 +8,13 @@ export const metadata: Metadata = {
 };
 
 export default async function SpecialOrderPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  const custom = (await searchParams).kind === "custom";
+  const sp = await searchParams;
+  const custom = sp.kind === "custom";
+  const one = (k: string) => (typeof sp[k] === "string" ? (sp[k] as string).slice(0, 80) : undefined);
   return (
     <ServicePage
       kind="SPECIAL_ORDER"
+      prefill={{ make: one("make"), model: one("model"), caliber: one("caliber") }}
       preset={custom ? "Custom work or build" : undefined}
       eyebrow="Special order · Locate · Custom work"
       title={<>Tell us <span className="text-olive">exactly what you want.</span></>}

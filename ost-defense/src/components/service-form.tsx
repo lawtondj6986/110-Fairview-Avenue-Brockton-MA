@@ -17,6 +17,8 @@ type Props = {
   item?: { id: string; name: string } | null;
   /** Pre-selected request type. */
   preset?: string;
+  /** Values carried over from the page the visitor came from. */
+  prefill?: { make?: string; model?: string; caliber?: string };
 };
 
 function Select({ id, name, label, options, required, preset = "" }: { id: string; name: string; label: string; options: readonly string[]; required?: boolean; preset?: string }) {
@@ -33,7 +35,7 @@ function Select({ id, name, label, options, required, preset = "" }: { id: strin
   );
 }
 
-export function ServiceForm({ kind, defaults, emailLocked, item, preset }: Props) {
+export function ServiceForm({ kind, defaults, emailLocked, item, preset, prefill }: Props) {
   const appt = kind === "APPOINTMENT";
   const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
   return (
@@ -62,21 +64,21 @@ export function ServiceForm({ kind, defaults, emailLocked, item, preset }: Props
         </>
       ) : (
         <>
-          <Select id="sf-kind" name="d_kind" label="What do you need?" required preset={preset} options={["Locate a specific firearm", "Special order a new item", "Custom work or build", "Optic or accessory"]} />
+          <Select id="sf-kind" name="d_kind" label="What do you need?" required preset={preset ?? (prefill?.model ? "Locate a specific firearm" : undefined)} options={["Locate a specific firearm", "Special order a new item", "Custom work or build", "Optic or accessory"]} />
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
               <label className="label" htmlFor="sf-make">Make</label>
-              <input id="sf-make" name="d_make" className="input" maxLength={80} />
+              <input id="sf-make" name="d_make" className="input" maxLength={80} defaultValue={prefill?.make} />
             </div>
             <div>
               <label className="label" htmlFor="sf-model">Model</label>
-              <input id="sf-model" name="d_model" className="input" maxLength={80} />
+              <input id="sf-model" name="d_model" className="input" maxLength={80} defaultValue={prefill?.model} />
             </div>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
               <label className="label" htmlFor="sf-cal">Caliber / gauge</label>
-              <input id="sf-cal" name="d_caliber" className="input" maxLength={60} />
+              <input id="sf-cal" name="d_caliber" className="input" maxLength={60} defaultValue={prefill?.caliber} />
             </div>
             <Select id="sf-cond" name="d_condition" label="Condition" options={["New only", "Used is fine", "Either"]} />
           </div>

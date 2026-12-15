@@ -12,7 +12,7 @@ import { parsePriceToCents, slugify } from "@/lib/format";
 import { CLOSED_STATUSES, LeadError, OPEN_STATUSES, transitionLead } from "@/lib/leads";
 import { hashPassword } from "@/lib/password";
 import { AuthzError, assertAdmin, assertStaff } from "@/lib/session";
-import { getSettings, saveSettings, settingsSchema } from "@/lib/settings";
+import { getHeroImageKey, getSettings, saveHeroImageKey, saveSettings, settingsSchema } from "@/lib/settings";
 import { SITE, appUrl } from "@/lib/site";
 import { videoEmbedUrl } from "@/lib/video";
 import { MAX_ATTACHMENT_BYTES, MAX_IMAGE_BYTES, UploadError, storage, storeUpload } from "@/lib/storage";
@@ -580,4 +580,23 @@ export async function runRetentionAction(): Promise<FormState> {
 export async function openLeadCountAction(): Promise<number> {
   await assertStaff();
   return db.lead.count({ where: { status: { in: OPEN_STATUSES }, needsAttention: true } });
+}
+
+export async function heroImageAction(mode: "upload" | "remove", fd: FormData): Promise<FormState> {
+  return guard(async () => {
+    const actor = await assertAdmin();
+    const previous = await getHeroImageKey();
+    if (mode === "upload") {
+      const file = fd.get("image");
+      if (!(file instanceof File) || file.size === 0) return { ok: false, message: "Choose a photo." };
+      const stored = await storeUpload(file, { namespace: "products", ownerId: "site", allow: "image", maxBytes: MAX_IMAGE_BYTES });
+      await saveHeroImageKey(stored.key);
+    } else {
+      await saveHeroImageKey(null);
+    }
+    if (previous) await storage().delete(previous);
+    await audit({ actor, action: mode === "upload" ? "settings.hero_image_set" : "settings.hero_image_removed", entityType: "Setting", entityId: "heroImage" });
+    revalidatePath("/", "layout");
+    return { ok: true, message: mode === "upload" ? "Homepage photo updated." : "Homepage photo removed." };
+  });
 }
