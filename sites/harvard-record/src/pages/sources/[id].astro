@@ -33,7 +33,7 @@ const host = s.url ? new URL(s.url).hostname.replace(/^www\./, '') : undefined;
         <tr><th>Date</th><td>{formatDate(s.date) || 'Undated or recurring'}</td></tr>
         <tr><th>Grade</th><td><Grade g={s.grade} /> {grades[s.grade].label}</td></tr>
         <tr><th>Original</th><td>{s.url ? <a href={s.url} rel="noopener external">Open the original at {host}</a> : 'No link recorded'}</td></tr>
-        <tr><th>Verification</th><td>{s.checked ? `Checked against the original on ${formatDate(s.checked)}` : 'Pending check: compiled from published summaries and not yet re-read against the original.'}</td></tr>
+        <tr><th>Verification</th><td>{s.checked ? `Checked against the original on ${formatDate(s.checked)}` : s.unreadable ? `Not yet checked. ${s.unreadable}` : 'Pending check: not yet re-read against the original.'}</td></tr>
       </tbody>
     </table>
   </div>

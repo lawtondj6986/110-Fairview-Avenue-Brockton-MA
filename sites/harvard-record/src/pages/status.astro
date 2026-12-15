@@ -15,6 +15,7 @@ import { sentences, flags } from '../../scripts/lib/factcheck-rules.mjs';
 
 const srcList = Object.entries(sources);
 const srcChecked = srcList.filter(([, s]) => s.checked).length;
+const blocked = srcList.filter(([, s]) => !s.checked && s.unreadable);
 const byGrade = (['A1', 'A2', 'B1', 'B2'] as const).map((g) => {
   const all = srcList.filter(([, s]) => s.grade === g);
   return { g, total: all.length, done: all.filter(([, s]) => s.checked).length };
@@ -80,6 +81,21 @@ const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
       </tbody>
     </table>
   </div>
+
+  {blocked.length > 0 && (
+    <>
+      <h2 id="blocked">Sources that could not be opened</h2>
+      <p>These originals could not be read when checking was attempted. Statements that rest only on them are labelled as not yet checked.</p>
+      <div class="table-wrap full">
+        <table class="stack">
+          <thead><tr><th>Source</th><th>Why</th></tr></thead>
+          <tbody>
+            {blocked.map(([id, s]) => (<tr><th><a href={`/sources/${id}/`}>{s.title}</a></th><td data-label="Why">{s.unreadable}</td></tr>))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  )}
 
   <h2 id="pages">Record pages</h2>
   <p>A page is ready when every claim on it, and every source behind those claims, has been checked.</p>

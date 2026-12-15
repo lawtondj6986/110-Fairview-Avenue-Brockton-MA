@@ -130,7 +130,7 @@ const jsonld = {
                 <h2 id="references">References</h2>
                 <p class="small muted sans">
                   Each source carries a reliability grade. See <a href="/methodology/">how sources are graded</a>.
-                  Entries marked “pending check” were compiled from published summaries and have not yet been re-read against the original page.
+                  Entries marked “pending check” or “not yet checked” have not been re-read against the original; the rest were checked on the date shown in the source register.
                 </p>
                 <ol class="full">
                   {order.map((id, i) => {
@@ -146,7 +146,7 @@ const jsonld = {
                           </span>
                           <span class="src-meta">
                             {[s.author, s.publisher, fmt(s.date)].filter(Boolean).join(' · ')}
-                            {!s.checked && ' · pending check'}
+                            {!s.checked && (s.unreadable ? ' · not yet checked (original could not be opened)' : ' · pending check')}
                           </span>
                           {s.note && <span class="src-note">{s.note}</span>}
                         </span>

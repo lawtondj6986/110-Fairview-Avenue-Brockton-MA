@@ -18,6 +18,8 @@ export interface Source {
   topic: 'Harvard' | 'HMS and genetics' | 'Donors' | 'MIT' | 'U.S. Virgin Islands' | 'Law and background' | 'Campus safety';
   note?: string;
   checked?: string;
+  /** Why the original could not be opened when checking was attempted (paywall, refused automated access, dead link). */
+  unreadable?: string;
 }
 
 export const sources: Record<string, Source> = {
