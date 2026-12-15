@@ -44,7 +44,8 @@ async function main() {
   let reset = false;
   if (process.env.SEED_ADMIN_RESET === "1" && !admin.created) {
     if (!process.env.SEED_ADMIN_PASSWORD || process.env.SEED_ADMIN_PASSWORD.length < 12) {
-      console.warn("  SEED_ADMIN_RESET ignored: SEED_ADMIN_PASSWORD must be set and at least 12 characters.");
+      // Fail loudly: a reset that was asked for but cannot happen should not look like success.
+      throw new Error("SEED_ADMIN_RESET=1 needs SEED_ADMIN_PASSWORD to be set and at least 12 characters.");
     } else {
       admin.user = await db.user.update({
         where: { id: admin.user.id },
