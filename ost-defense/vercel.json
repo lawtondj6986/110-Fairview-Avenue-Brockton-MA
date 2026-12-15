@@ -1,1 +1,1 @@
-{"framework":"nextjs","buildCommand":"SEED_ADMIN_EMAIL=lawtondj@gmail.com SEED_ON_DEPLOY=1 SEED_ADMIN_RESET=1 npm run vercel-build"}
+{"framework":"nextjs","buildCommand":"npm run vercel-build"}
