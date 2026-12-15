@@ -1,0 +1,1 @@
+ALTER TYPE "LeadType" ADD VALUE 'TRADE_IN';

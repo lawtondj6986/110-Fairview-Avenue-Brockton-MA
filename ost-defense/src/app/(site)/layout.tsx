@@ -84,6 +84,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
                 ["/services", "Services"],
                 ["/services/appointment", "Book an appointment"],
                 ["/services/special-order", "Special orders"],
+                ["/services/sell", "Sell, trade or consign"],
                 ["/transfers", "Transfers & Compliance"],
                 ["/about", "About"],
                 ["/location", "Location & Hours"],

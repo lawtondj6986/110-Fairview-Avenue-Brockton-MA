@@ -24,6 +24,7 @@ export const TYPE_LABELS: Record<LeadType, string> = {
   CONTACT: "Message",
   APPOINTMENT: "Appointment Request",
   SPECIAL_ORDER: "Special Order Request",
+  TRADE_IN: "Sell / Trade / Consign",
 };
 
 export const OPEN_STATUSES: LeadStatus[] = ["NEW", "CONTACTED", "HOLD_CONFIRMED", "READY_FOR_PICKUP"];

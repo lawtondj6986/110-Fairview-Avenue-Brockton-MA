@@ -22,6 +22,9 @@ const DETAIL_FIELDS: [string, string][] = [
   ["d_condition", "Condition"],
   ["d_budget", "Budget"],
   ["d_timeline", "Timeline"],
+  ["d_count", "Number of firearms"],
+  ["d_extras", "Box, papers, extras"],
+  ["d_asking", "Hoping to get"],
 ];
 
 export async function submitLead(formData: FormData): Promise<FormState> {
@@ -57,11 +60,12 @@ export async function submitLead(formData: FormData): Promise<FormState> {
 
   if (input.type === "CONTACT") {
     if (input.message.length < 10) errors.message = "Please tell us how we can help.";
-  } else if (input.type === "APPOINTMENT" || input.type === "SPECIAL_ORDER") {
+  } else if (input.type === "APPOINTMENT" || input.type === "SPECIAL_ORDER" || input.type === "TRADE_IN") {
     if (!input.phone) errors.phone = "A phone number is required so we can confirm with you.";
     if (!input.attestedAge) errors.attestedAge = "Please confirm the age statement.";
     if (input.type === "APPOINTMENT" && !str("d_date")) errors.d_date = "Choose a preferred day.";
     if (input.type === "SPECIAL_ORDER" && input.message.length < 10) errors.message = "Tell us what you are looking for.";
+    if (input.type === "TRADE_IN" && input.message.length < 10) errors.message = "Tell us what you have: make, model and condition.";
     if (input.productId) {
       // Optional: the item a visitor wants to see. Ignore it quietly if it is no longer listed.
       const item = await db.product.findFirst({ where: { id: input.productId, status: "ACTIVE", category: { visible: true } }, select: { id: true } });
@@ -109,7 +113,9 @@ export async function submitLead(formData: FormData): Promise<FormState> {
           ? `Your hold request has been received. It is not confirmed until our staff contacts you. Questions: ${settings.phone}.`
           : input.type === "APPOINTMENT"
             ? `Your appointment request has been received. The time is not confirmed until our staff contacts you. Questions: ${settings.phone}.`
-            : input.type === "SPECIAL_ORDER"
+            : input.type === "TRADE_IN"
+              ? `Thank you. We will review what you sent and contact you to arrange a look in person. Please do not bring or ship a firearm until staff has confirmed a time with you. Questions: ${settings.phone}.`
+              : input.type === "SPECIAL_ORDER"
               ? `Your request has been received. We will tell you what we can lawfully source or build for you, and what it would cost, before anything is ordered. Questions: ${settings.phone}.`
               : `Your message has been received. We will reply during business hours. Urgent: ${settings.phone}.`,
     };

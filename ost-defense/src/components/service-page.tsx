@@ -9,7 +9,7 @@ import { PageHero } from "./page-hero";
 import { ServiceForm } from "./service-form";
 
 type Props = {
-  kind: "APPOINTMENT" | "SPECIAL_ORDER";
+  kind: "APPOINTMENT" | "SPECIAL_ORDER" | "TRADE_IN";
   eyebrow: string;
   title: React.ReactNode;
   lead: string;
@@ -44,7 +44,9 @@ export async function ServicePage({ kind, eyebrow, title, lead, steps, itemSlug,
             ))}
           </ol>
           <ul className="space-y-2 border-t border-line pt-6 text-sm text-khaki-dim">
-            {["No payment or deposit is taken online", "Every request is read and answered by staff", "All firearms are transferred in person, never shipped"].map((t) => (
+            {(kind === "TRADE_IN"
+              ? ["No obligation, and no charge for looking", "Every request is read and answered by staff", "All transactions are completed in person and recorded as the law requires"]
+              : ["No payment or deposit is taken online", "Every request is read and answered by staff", "All firearms are transferred in person, never shipped"]).map((t) => (
               <li key={t} className="flex items-start gap-2"><IconCheck className="mt-0.5 size-4 shrink-0 text-ok" />{t}</li>
             ))}
           </ul>

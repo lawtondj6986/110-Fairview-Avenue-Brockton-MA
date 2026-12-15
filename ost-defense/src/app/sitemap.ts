@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const products = await db.product.findMany({ where: publicWhere, select: { slug: true, updatedAt: true } });
-  const fixed = ["", "/catalog", "/services", "/brands", "/services/appointment", "/services/special-order", "/transfers", "/about", "/location", "/contact", "/legal/privacy", "/legal/terms"];
+  const fixed = ["", "/catalog", "/services", "/brands", "/services/appointment", "/services/special-order", "/services/sell", "/transfers", "/about", "/location", "/contact", "/legal/privacy", "/legal/terms"];
   const brands = await db.product.groupBy({ by: ["manufacturer"], where: publicWhere });
   return [
     ...fixed.map((p) => ({ url: appUrl(p), changeFrequency: "weekly" as const })),

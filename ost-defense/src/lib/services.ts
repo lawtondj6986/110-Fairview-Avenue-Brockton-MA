@@ -26,4 +26,13 @@ export const SERVICES = [
     points: ["Specified with you, not picked off a shelf", "Compliance reviewed before any work starts", "Transferred in person like every firearm"],
     cta: "Discuss a build",
   },
+  {
+    slug: "sell",
+    href: "/services/sell",
+    eyebrow: "Sell · Trade · Consign",
+    title: "Sell or trade yours",
+    blurb: "One firearm or a whole collection. Tell us what you have and we will look at it properly, in person, and tell you what we can do.",
+    points: ["Sell outright, trade toward a purchase, or consign", "Collections and estates handled discreetly", "Every transaction recorded as the law requires"],
+    cta: "Tell us what you have",
+  },
 ] as const;

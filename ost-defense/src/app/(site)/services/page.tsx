@@ -22,7 +22,7 @@ export default async function ServicesPage() {
         lead="Buying a serious firearm should not feel like a checkout page. Book time with us, tell us what you are after, and we will do the legwork."
       />
       <div className="container-x py-10 sm:py-14">
-        <ul className="grid gap-4 lg:grid-cols-3">
+        <ul className="grid gap-4 lg:grid-cols-2">
           {SERVICES.map((s) => (
             <li key={s.slug} className="reveal panel brackets lift flex flex-col p-6 hover:border-olive-dim sm:p-8">
               <p className="eyebrow text-xs">{s.eyebrow}</p>

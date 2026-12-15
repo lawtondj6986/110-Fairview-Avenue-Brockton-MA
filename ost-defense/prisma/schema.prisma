@@ -74,6 +74,7 @@ enum LeadType {
   CONTACT
   APPOINTMENT
   SPECIAL_ORDER
+  TRADE_IN
 }
 
 enum LeadStatus {

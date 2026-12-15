@@ -237,6 +237,9 @@ export default async function ProductPage({ params }: Props) {
             </span>
             <span className="font-display text-2xl text-olive" aria-hidden>→</span>
           </Link>
+          <p className="text-sm text-khaki-dim">
+            Have something to trade toward it? <Link href="/services/sell" className="link">Tell us what you have</Link>.
+          </p>
 
           <ul className="space-y-2 text-sm text-khaki-dim">
             {["No payment is taken online", "Staff confirms every request before anything is set aside", "Pick up in person in Woburn, MA"].map((t) => (

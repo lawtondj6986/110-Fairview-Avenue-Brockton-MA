@@ -297,7 +297,7 @@ export default async function HomePage() {
             </div>
             <Link href="/services" className="btn btn-outline btn-sm btn-arrow">All services</Link>
           </div>
-          <ul className="mt-8 grid gap-4 lg:grid-cols-3">
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
             {SERVICES.map((s) => (
               <li key={s.slug} className="reveal">
                 <Link href={s.href} className="group panel brackets lift flex h-full flex-col p-6 hover:border-olive-dim hover:bg-panel-2">
