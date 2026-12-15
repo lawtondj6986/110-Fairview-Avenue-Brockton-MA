@@ -103,7 +103,7 @@ You can ask us to correct or delete the information this website holds about you
 
 ## Cookies
 
-We use a session cookie to keep you signed in and a cookie that remembers you have acknowledged the age notice. If you save items or browse the catalog, two more cookies remember your saved list and recently viewed items on this device; they hold product references only, nothing about you. We do not use advertising or cross-site tracking cookies.`,
+We use a session cookie to keep you signed in and a cookie that remembers you have acknowledged the age notice. If you save items or browse the catalog, two more cookies remember your saved list and recently viewed items on this device; they hold product references only, nothing about you. If you join the First Look list we keep your email address, and your name and interests if you give them, to email you about new arrivals until you unsubscribe. We do not use advertising or cross-site tracking cookies.`,
   },
   terms: {
     title: "Terms of Use",

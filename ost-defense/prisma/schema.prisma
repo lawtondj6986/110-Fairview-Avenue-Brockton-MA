@@ -440,3 +440,18 @@ model StoredFile {
   data        Bytes
   createdAt   DateTime @default(now())
 }
+
+/// People who asked to hear about new arrivals ("First Look" list). Separate from customers:
+/// joining the list is consent to marketing email only and can be withdrawn with the token link.
+model Subscriber {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  name           String?
+  interests      String?
+  token          String    @unique
+  source         String?
+  createdAt      DateTime  @default(now())
+  unsubscribedAt DateTime?
+
+  @@index([unsubscribedAt, createdAt])
+}

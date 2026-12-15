@@ -19,6 +19,7 @@ export default async function CommandLayout({ children }: { children: React.Reac
     { href: "/command/leads", label: "Leads & Holds", badge: attention },
     { href: "/command/inventory", label: "Inventory" },
     { href: "/command/customers", label: "Customers" },
+    { href: "/command/subscribers", label: "First Look" },
     { href: "/command/content", label: "Content" },
     { href: "/command/outbox", label: "Outbox" },
     { href: "/command/audit", label: "Audit Log" },

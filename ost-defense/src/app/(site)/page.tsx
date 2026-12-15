@@ -6,6 +6,7 @@ import { cardSelect, publicWhere } from "@/lib/catalog";
 import { db } from "@/lib/db";
 import { VideoEmbed } from "@/components/video-embed";
 import { slugify } from "@/lib/format";
+import { FirstLook } from "@/components/first-look";
 import { SERVICES } from "@/lib/services";
 import Image from "next/image";
 import { getHeroImageKey, getSettings } from "@/lib/settings";
@@ -432,6 +433,8 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      <FirstLook source="home" />
 
       {/* ── Visit ────────────────────────────────────────────────────── */}
       <section className="container-x py-14 sm:py-16" aria-labelledby="loc-h">
