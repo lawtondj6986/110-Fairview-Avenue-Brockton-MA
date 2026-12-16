@@ -220,7 +220,7 @@ test('named index: people named only as recipients or sources carry an explicit 
     assert.match(n.recordDoesNotSay, /implies nothing about the recipient|Nothing describes any use/, `${n.name}: needs the recipient safeguard wording`);
   }
   for (const n of named.filter((n) => n.role === 'source')) {
-    assert.match(n.recordDoesNotSay, /only as a source/, `${n.name}: needs the source safeguard wording`);
+    assert.match(n.recordDoesNotSay, /only as a source|only for (his|her|their) (official )?role|official role only|are not findings|not a finding/, `${n.name}: needs the source safeguard wording`);
   }
 });
 

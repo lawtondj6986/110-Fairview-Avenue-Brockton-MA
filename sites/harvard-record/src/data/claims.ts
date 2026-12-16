@@ -25,6 +25,64 @@ export interface Claim {
 export const claims: Claim[] = [
   // ------------------------------------------------------------ Funding
   {
+    id: 'B-01', page: '/before-2008/', topic: 'Funding',
+    claim: 'Harvard’s review determined that, before his 2008 conviction, Epstein donated $9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007 that typically ranged from $10,000 to $200,000; the President’s letter gives the total as $9.1 million between 1998 and 2008.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'hm-2020-report'],
+    caveat: 'Read in the General Counsel’s cover letter, not in the report itself. Duplicates F-01 on the Program page; the editor may merge.',
+  },
+  {
+    id: 'B-02', page: '/before-2008/', topic: 'Funding',
+    claim: 'The sources differ on the number and span of the gifts: the Crimson’s 2020 account of the report refers to 22 gifts, a 2026 Crimson article says the report acknowledged 26 gifts between 1997 and 2008, and the General Counsel’s letter dates the gifts 1998 to 2007.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-report', 'crimson-2026-rugby', 'bacow-2020'],
+    caveat: 'Unresolved. The report itself was not read, so the site does not choose between 22 and 26.',
+  },
+  {
+    id: 'B-03', page: '/before-2008/', topic: 'Funding',
+    claim: 'The largest gift, $6.5 million in 2003, helped to create the Program for Evolutionary Dynamics.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+  },
+  {
+    id: 'B-04', page: '/before-2008/', topic: 'Funding',
+    claim: 'Two Crimson articles mention $30 million: one (2019) as donations “pledged” to individual researchers, one (2025) as “a $30 million gift in 2003”. Harvard’s review records $6.5 million received in 2003.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2019-pudding-new', 'crimson-2025-faculty-reax', 'bacow-2020'],
+    caveat: 'A pledge is not a gift. No source read records $30 million as received.',
+  },
+  {
+    id: 'B-05', page: '/before-2008/', topic: 'Funding',
+    claim: 'The Crimson reported, from the review’s report, that Epstein’s gifts include a $736,000 donation made after his 2006 arrest and before the 2008 conviction.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-report'],
+    caveat: 'The sources read do not name the recipient or who approved it. The General Counsel’s letter says only that “the vast majority” of donations came before the arrest.',
+  },
+  {
+    id: 'B-06', page: '/before-2008/', topic: 'Funding',
+    claim: 'The review found that Epstein donated $200,000 between 1998 and 2002 to support the work of Dr Stephen Kosslyn.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020'],
+  },
+  {
+    id: 'B-07', page: '/before-2008/', topic: 'Funding',
+    claim: 'The Crimson reported, from documents it obtained, that in June 2004 Harvard established a $25,000 “Jeffrey E. Epstein Fund for Women’s Athletics” with a preference for women’s rugby, and that President Lawrence Summers wrote to thank Epstein a month later; a Harvard spokesperson confirmed the gift is included in the review’s total.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-rugby', 'crimson-2026-hms-rating'],
+    caveat: 'Mr Summers’s spokesperson said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions.”',
+  },
+  {
+    id: 'B-08', page: '/before-2008/', topic: 'Funding',
+    claim: 'STAT reported that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007; Professor Church apologised for his “poor awareness and judgment”.',
+    state: 'activity', grade: 'A2', sources: ['stat-2019-church'],
+    caveat: 'The source gives no amount. CNN reported in 2026 that Professor Church has not been accused of wrongdoing in relation to Epstein’s crimes.',
+  },
+  {
+    id: 'B-10', page: '/before-2008/', topic: 'Funding',
+    claim: 'In September 2019 Harvard’s interim count was the $6.5 million gift plus about $2.4 million in other gifts, with $186,000 unspent; on 1 May 2020 the President reported $200,937 unspent, divided equally between My Life My Choice and Girls Educational & Mentoring Services.',
+    state: 'verified', grade: 'A1', sources: ['harvard-2019-bacow', 'bacow-2020'],
+    caveat: 'The 2019 figures were interim and were superseded by the 2020 figures.',
+  },
+  {
+    id: 'B-18', page: '/before-2008/', topic: 'Funding',
+    claim: 'The Crimson reported that in August 2004 members of the Mind, Brain, and Behavior advisory committee solicited Epstein for a brain imaging facility, and that in October 2005 Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.”',
+    state: 'intent', grade: 'A2', sources: ['crimson-2026-hms-rating'],
+    caveat: 'A solicitation, not a gift: the article does not say any gift resulted. Both pre-date the arrest. Dr Kosslyn did not respond to the Crimson’s requests for comment.',
+  },
+  {
     id: 'F-01', page: '/program-for-evolutionary-dynamics/', topic: 'Funding',
     claim: 'Harvard’s review determined that Epstein donated $9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007; the President’s letter gives the total as “$9.1 million” between 1998 and 2008.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
@@ -161,8 +219,77 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['cnn-2026-donations', 'globe-2026-spotlight'],
     caveat: 'A bequest is not a payment. CNN states that Professor Nowak has not been accused of any wrongdoing in relation to Epstein’s crimes.',
   },
+  {
+    id: 'B-11', page: '/before-2008/', topic: 'Access',
+    claim: 'The review found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein’s earlier donations were not disclosed in the paperwork; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+    caveat: 'The letter notes that the application process did not ask about conflicts of interest and does not say Dr Kosslyn broke a rule. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.',
+  },
+  {
+    id: 'B-12', page: '/before-2008/', topic: 'Access',
+    claim: 'The Crimson reported that, according to the report, an administrator in the Graduate School of Arts and Sciences had recommended against admitting Epstein as a Visiting Fellow.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-nowak-leave'],
+  },
+  {
+    id: 'B-13', page: '/before-2008/', topic: 'Access',
+    claim: 'Epstein was readmitted as a Visiting Fellow for 2006–07 and withdrew after his arrest, before the academic year began; the Crimson reports that the University asked him to withdraw.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+  },
+  {
+    id: 'B-14', page: '/before-2008/', topic: 'Access',
+    claim: 'The Crimson reported, from Harvard’s development database, that President Neil Rudenstine met Epstein in October 1992 and at least three more times in 1993, including a March 1993 dinner with Henry Rosovsky at which a cultivation strategy for the donor Leslie Wexner was discussed.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-hms-rating'],
+    caveat: 'These meetings pre-date the 2006 arrest by 13 to 14 years. The records were not seen by this site and Harvard declined to comment on them. The article records no response from Mr Rudenstine or Mr Wexner on this point; Mr Rosovsky died in 2022.',
+  },
+  {
+    id: 'B-15', page: '/before-2008/', topic: 'Access',
+    claim: 'The Crimson reported, from contact reports in Harvard’s development database, a lunch, two dinners at the president’s residence, a flight on Epstein’s jet and other contacts between Lawrence Summers and Epstein from September 2003 to November 2005, during Mr Summers’s presidency.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-hms-rating'],
+    caveat: 'All pre-date the 2006 arrest. Mr Summers’s spokesperson said “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” Mr Summers has called the association “a major error of judgement.”',
+  },
+  {
+    id: 'B-16', page: '/before-2008/', topic: 'Access',
+    claim: 'The Crimson reported, from flight logs, that Mr Summers took three flights on Epstein’s aircraft during his presidency and one in 1998; his spokesperson confirmed a visit of less than a day to Epstein’s island in December 2005.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-summers-island'],
+    caveat: 'The spokesperson said the trip “was long before Mr. Epstein was arrested for the first time.” The Crimson notes that police inquiries had begun in March 2005 and that the case first received widespread public attention in July 2006.',
+  },
+  {
+    id: 'B-17', page: '/before-2008/', topic: 'Access',
+    claim: 'The Crimson reported that guests at a 2 December 2003 dinner with Epstein at the president’s residence included then-Provost Steven Hyman, who said he could not recall the dinner and never personally interacted with Epstein.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-hms-rating'],
+    caveat: 'Attendance at a dinner is all that is reported. Dr Hyman said he was not interviewed for the 2020 report.',
+  },
+  {
+    id: 'B-23', page: '/before-2008/', topic: 'Access',
+    claim: 'The Crimson reported that Epstein rented a house on Follen Street, near Harvard Square, in the early 1990s until July 1995.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-cambridge-house'],
+    caveat: 'The Crimson says it is unclear when the rental began. The owner is not named on this site.',
+  },
+  {
+    id: 'B-24', page: '/before-2008/', topic: 'Access',
+    claim: 'No source read for this page says that anyone at Harvard knew of Epstein’s crimes before the allegations became public.',
+    state: 'none', grade: 'A1', sources: ['bacow-2020'],
+    caveat: 'An absence in the sources read, not a finding that no one knew. The 2020 report itself was not read.',
+  },
 
   // ------------------------------------------------------------ Institutional response
+  {
+    id: 'B-20', page: '/before-2008/', topic: 'Institutional response',
+    claim: 'The General Counsel’s letter says that in 2008, shortly after taking office, President Drew Faust was asked to consider a new gift from Epstein and determined that Harvard should no longer accept gifts from him; the Crimson places the decision between 1 July 2007 and November 2008.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+    caveat: 'The letter does not say whether the decision came before or after the June 2008 guilty plea.',
+  },
+  {
+    id: 'B-21', page: '/before-2008/', topic: 'Institutional response',
+    claim: 'Harvard Magazine quotes the 2020 report as saying that no formal record was made of President Faust’s decision, that no documents show Epstein or the faculty he had supported were formally informed, and that the development office “sent mixed signals on the subject.”',
+    state: 'verified', grade: 'A2', sources: ['hm-2026-nowak', 'bacow-2020'],
+    caveat: 'Quoted from Harvard Magazine’s quotation of the report, not from the report.',
+  },
+  {
+    id: 'B-22', page: '/before-2008/', topic: 'Institutional response',
+    claim: 'The Crimson reported in 2019 that when allegations against Epstein arose in 2006, Harvard declined to return the $6.5 million gift, citing “important research” it funded.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2019-bacow-announce'],
+  },
   {
     id: 'D-11', page: '/donor-pathways/', topic: 'Institutional response',
     claim: 'Harvard’s review found that development officers knew about Epstein’s continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.',
@@ -174,6 +301,264 @@ export const claims: Claim[] = [
     claim: 'The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-probe', 'cnn-2026-donations'],
     caveat: 'No finding by Harvard about Church or Thakuria is reported in the sources read.',
+  },
+  {
+    id: 'H-01', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'On 12 September 2019 President Lawrence Bacow told the Harvard community that he had asked two weeks earlier for a review of Epstein’s donations and that the review was continuing.',
+    state: 'verified', grade: 'A1', sources: ['harvard-2019-bacow', 'crimson-2019-bacow-announce'],
+  },
+  {
+    id: 'H-02', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The September 2019 message reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after Epstein’s June 2008 guilty plea, a gift rejected after his conviction, and an unspent balance of $186,000 to be redirected to organizations supporting victims.',
+    state: 'verified', grade: 'A1', sources: ['harvard-2019-bacow'],
+    caveat: 'These were interim figures “based on current information.” The 2020 review gave a total of $9,179,000.',
+  },
+  {
+    id: 'H-03', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The 2020 review was conducted by Harvard’s General Counsel with one attorney from her office and outside counsel, which the Crimson and the Dean of the Faculty of Arts and Sciences identified as Foley Hoag.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report', 'hm-2020-report'],
+  },
+  {
+    id: 'H-04', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The General Counsel’s cover letter says it was not necessary for the Harvard Corporation to engage independent counsel, because no senior official then in office had made decisions about accepting gifts from Epstein.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020'],
+    caveat: 'This is the review’s own explanation of why it was not independent.',
+  },
+  {
+    id: 'H-05', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The 2020 review had three areas of focus (donations, the Visiting Fellow appointment, the Program for Evolutionary Dynamics) and drew on more than 40 interviews and more than 250,000 pages of documents.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020'],
+  },
+  {
+    id: 'H-06', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The 2020 review found that Epstein gave $9,179,000 to Harvard between 1998 and 2007 and that Harvard accepted no donations from him after his 2008 conviction, as a result of deliberate decisions by senior officials.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+  },
+  {
+    id: 'H-07', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The 2020 review found that development officers knew Epstein was encouraging others to donate and did not discourage it, and that no policy was violated because none existed.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020'],
+  },
+  {
+    id: 'H-08', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The 2020 review found that Dr. Stephen Kosslyn, then chair of the Psychology Department, recommended Epstein’s admission as a Visiting Fellow in 2005, that Epstein had given $200,000 to support his work, that the donations were not disclosed in the application paperwork, and that Epstein lacked the usual academic qualifications.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report', 'crimson-2026-hms-rating'],
+    caveat: 'The letter notes the application process did not ask about conflicts of interest. Dr. Kosslyn did not respond to the Crimson in May 2020; he has said he was unaware of Epstein’s sex trafficking.',
+  },
+  {
+    id: 'H-09', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The cover letter says that continued relationships with Epstein and inviting him to campus did not in themselves violate Harvard policies, while aspects of his relationship with the Program for Evolutionary Dynamics “do implicate Harvard policies.”',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020'],
+  },
+  {
+    id: 'H-10', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The 2020 review made four recommendations: on communicating decisions to refuse gifts, on the Gift Policy Committee’s remit, on Visiting Fellow appointments, and on referring the Program’s conduct to the Faculty of Arts and Sciences.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020'],
+  },
+  {
+    id: 'H-11', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee must remain confidential.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2020-gift-guide', 'crimson-2020-gift-letter'],
+    caveat: 'The two Crimson articles differ on the release date (30 June 2020 against late May 2020).',
+  },
+  {
+    id: 'H-12', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, that the 2020 report did not mention a July 2012 Harvard Medical School donor rating for Epstein or annual endowment mailings to him from 2009 to 2018, and did not explicitly discuss 47 contact reports dated 1992 to 2018.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-hms-rating'],
+    caveat: 'Single-outlet reporting. A capacity rating is not a gift. The same article says the records do not show any gift accepted after 2008 and that the 2020 report acknowledged some donor communications after 2008. Harvard declined to comment on the records and pointed to the report’s stated scope.',
+  },
+  {
+    id: 'H-13', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'A Harvard spokesperson declined to comment on those records or to explain why the 2020 report did not discuss them, pointed to the report’s stated scope, and said the current review would include more than 3 million Department of Justice documents.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-hms-rating'],
+  },
+  {
+    id: 'H-14', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The Crimson reported that the 2020 report names Lawrence Summers once and that the contact reports log meetings between him and Epstein in 2003 and 2004; a spokesperson said he was interviewed for the 2020 review and that all his fundraising involving Epstein took place during his presidency, before Epstein’s 2006 arrest.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-hms-rating'],
+    caveat: 'Single-outlet reporting on records logged by development staff. The meetings predate Epstein’s 2006 arrest. Mr. Summers has called his association with Epstein “a major error of judgement.”',
+  },
+  {
+    id: 'H-15', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'On 18 November 2025 Harvard said it was reviewing information concerning individuals at Harvard included in newly released Epstein documents “to evaluate what actions may be warranted.”',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-review', 'hm-2026-probe'],
+    caveat: 'The statement does not allege misconduct by anyone.',
+  },
+  {
+    id: 'H-16', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'On 11 February 2026 a Harvard spokesperson confirmed that the review would expand to include major donors and further professors identified in Department of Justice records released on 30 January 2026, without saying which donors or giving a timeline.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-probe', 'hm-2026-probe'],
+  },
+  {
+    id: 'H-17', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The Boston Globe reported in February 2026 that Harvard had declined to say who is conducting the current review, what its timeline is, or whether any report will be made public.',
+    state: 'verified', grade: 'A2', sources: ['globe-2026-spotlight'],
+  },
+  {
+    id: 'H-18', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted and that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.',
+    state: 'verified', grade: 'A2', sources: ['hm-2026-summers', 'crimson-2026-nowak-leave'],
+    caveat: 'Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”',
+  },
+  {
+    id: 'H-19', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'No source found through 15 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025; the most recent news reports of its status found, dated 12 and 17 June 2026, describe it as ongoing.',
+    state: 'none', grade: 'A2', sources: ['crimson-2026-house-testimony', 'crimson-2026-raskin'],
+    caveat: 'An absence in the sources searched (Crimson and Harvard Magazine coverage through 8 December 2026), not proof that nothing exists. An open review is not a finding about any person.',
+  },
+  {
+    id: 'H-20', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'In a letter of 17 June 2026 the ranking Democrat on the House Judiciary Committee asserted that Harvard’s earlier investigations were incomplete and asked Harvard for seven categories of records, including any review reports, by 1 July 2026.',
+    state: 'activity', grade: 'A1', sources: ['raskin-2026', 'crimson-2026-raskin', 'hjd-2026-universities'],
+    caveat: 'Assertions by the letter’s author, a minority member; not findings and not a subpoena. The letter dates Harvard’s reviews to 2008 and 2019, which differs from Harvard’s account. No report found of whether Harvard provided records.',
+  },
+  {
+    id: 'H-21', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'Harvard confirmed receipt of the letter and said it “is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-raskin'],
+  },
+  {
+    id: 'H-22', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-house-testimony', 'crimson-2026-dershowitz-testimony'],
+    caveat: 'A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found that either man has testified. The Oversight inquiry is not a review of Harvard.',
+  },
+  {
+    id: 'H-23', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'In July 2026 an open letter from 156 Harvard affiliates called for an independent investigation of Harvard’s Epstein connections, and five professors replied that its proposed consequences for faculty were “deeply misguided.”',
+    state: 'activity', grade: 'B1', sources: ['crimson-2026-open-letter', 'crimson-2026-cafh-letter'],
+    caveat: 'Both are opinion pieces stating their writers’ views.',
+  },
+  {
+    id: 'H-24', page: '/harvard-reviews/', topic: 'Institutional response',
+    claim: 'The Crimson reported that a $25,000 gift from Epstein in 2004 for women’s athletics was not described individually in the 2020 report; a Harvard spokesperson confirmed it was included in the report’s total.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-rugby'],
+  },
+  {
+    id: 'N-21', page: '/document-releases/', topic: 'Institutional response',
+    claim: 'Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 12 June 2026.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-review', 'crimson-2026-probe', 'crimson-2026-house-testimony'],
+    caveat: 'No findings from the review appear in the sources checked.',
+  },
+  {
+    id: 'P-01', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'On 11 February 2026 a Harvard spokesperson confirmed that the University’s Epstein review would expand to include major donors identified in the Justice Department records; Harvard did not say which donors are covered.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-probe', 'hm-2026-probe'],
+    caveat: 'The Crimson and Harvard Magazine, not Harvard, name Andrew Farkas, Leslie Wexner and Gerald Chan. Being named is not a statement that Harvard is reviewing that person. No findings published.',
+  },
+  {
+    id: 'P-02', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-100m'],
+    caveat: 'The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment.',
+  },
+  {
+    id: 'P-03', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Crimson reported on 11 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-coconspirator', 'crimson-2026-wexner-100m', 'crimson-2026-wexner-reacts'],
+    caveat: 'The label is wording in an internal government document as reported by the Crimson, not a charge or finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document. Must always travel with his denial and the “limited evidence” email.',
+  },
+  {
+    id: 'P-04', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'Wexner has said he ended his relationship with Epstein in 2007, that Epstein misappropriated funds from him, that he knew nothing of Epstein’s criminal activity and that he was a “victim” of Epstein’s deception.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-denaming-rejected', 'crimson-2026-wexner-reacts'],
+    caveat: 'His own statements. The Crimson reports that lawmakers said after his February 2026 deposition that they remained sceptical.',
+  },
+  {
+    id: 'P-05', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'On 13 March 2026 a group including two Kennedy School professors and several student leaders filed a formal proposal under Harvard’s denaming policy to remove Wexner’s name from the school’s building; earlier that week the Harvard Graduate Council passed a resolution calling for a transparent, time-bound review.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-wexner-denaming-filed'],
+    caveat: 'The Graduate Council resolution did not call directly for removal. Dates derived from the article’s weekdays (published Monday 16 March 2026).',
+  },
+  {
+    id: 'P-06', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'On 17 June 2026 the Kennedy School’s dean announced that Harvard’s Office of the President had determined that “the University’s legal obligations prohibit such a denaming”; the proposal was turned down at the first stage and was not examined by a school committee.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-wexner-denaming-rejected', 'crimson-2026-wexner-100m'],
+    caveat: 'Harvard has not identified the legal obligations. Wexner said Harvard did not contact him and that he had “no idea” what they were.',
+  },
+  {
+    id: 'P-07', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'On 9 November 2026 the Kennedy School’s dean announced a working group to propose ways to contextualise Wexner’s relationship with the school and his past ties to Epstein; the name remained on the building.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-working-group'],
+    caveat: 'A working group proposes options; no decision on them is recorded. The request for an endowed chair had not been addressed.',
+  },
+  {
+    id: 'P-08', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'Andrew Farkas has chaired the Hasty Pudding Institute since 2012, and a theatre was renamed Farkas Hall in 2011 in recognition of his financial support.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-probe', 'crimson-2025-pudding-gratitude'],
+    caveat: 'None.',
+  },
+  {
+    id: 'P-09', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Crimson reported, from Justice Department records, that Farkas and Epstein exchanged nearly 2,000 emails over more than a decade, had a business partnership in a Virgin Islands marina and visited each other’s properties; Farkas said his connections to Epstein were “professional, not personal” and that there has never been any allegation or evidence of wrongdoing by him.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-hpt-resignation', 'crimson-2026-pudding'],
+    caveat: 'Newspaper reporting of released records. Other Crimson articles say “thousands” of emails. He is not accused of a crime. He also wrote: “I regret my association with Mr. Epstein and condemn his crimes.”',
+  },
+  {
+    id: 'P-10', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'In February 2026 Hasty Pudding Theatricals undergraduates petitioned the Institute’s graduate council for Farkas to resign as chair, and separate alumni and department petitions asked Harvard to rename Farkas Hall.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-farkas-petition'],
+    caveat: 'Petitions, not formal denaming requests. No decision on the name and no change of chair is recorded in the sources checked. Farkas and the graduate council did not respond to the Crimson.',
+  },
+  {
+    id: 'P-11', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-pudding', 'crimson-2025-pudding-gratitude', 'crimson-2019-pudding-new'],
+    caveat: 'The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.',
+  },
+  {
+    id: 'P-12', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Crimson reported, from Justice Department emails, that in November 2016 a Harvard mathematics professor introduced Gerald Chan to Epstein about a proposed Boston-area branch of Tsinghua University and that the two arranged a lunch for December 2016; the plans never materialised.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-chan-tsinghua', 'crimson-2026-probe'],
+    caveat: 'The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. Chan did not immediately respond to the Crimson; no later statement was found.',
+  },
+  {
+    id: 'P-13', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Crimson reported, from Justice Department emails, that former leaders of Harvard Hillel solicited donations from Epstein in 2010 and 2011; Hillel’s executive director said it regretted the contact and had since revised its ethics standards.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-hillel'],
+    caveat: 'The article does not report that any gift resulted. Those involved are no longer affiliated with Hillel. Crimson accounts of the 1990s building gift differ ($2 million in 1991; $3.6 million in 1994).',
+  },
+  {
+    id: 'P-14', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Crimson reported that in June 2004 Harvard established a $25,000 “Jeffrey E. Epstein Fund for Women’s Athletics” with a preference for women’s rugby; Harvard confirmed the gift was counted in its 2020 report and that the unspent balance was donated in 2020.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-rugby'],
+    caveat: 'The gift predates Epstein’s 2008 conviction. That players were not told the source rests on a former team president’s account. A spokesperson for Lawrence Summers said his fundraising had the full involvement of the development office and due-diligence functions.',
+  },
+  {
+    id: 'P-15', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'On 23 July 2026 the Crimson published an open letter from 156 Harvard affiliates asking the governing boards for an independent investigation, release of records, accountability with due process, the renaming of the Wexner Building and stronger donor vetting.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-open-letter'],
+    caveat: 'Verified only as to what the letter asks. Its characterisations of individuals and of the 2020 report are its authors’ assertions, not findings. No reply from the governing boards was found.',
+  },
+  {
+    id: 'P-16', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'On 30 July 2026 five professors, co-presidents of the Council on Academic Freedom at Harvard writing in their own names, replied that sanctioning people for “legitimizing” Epstein would threaten freedom of speech and association.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-cafh-letter'],
+    caveat: 'The letter states that it represents the writers’ own views and not necessarily those of the Council.',
+  },
+  {
+    id: 'P-17', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'Harvard released a gift policy guide in 2020 after its Epstein report recommended clearer procedures; the guide says naming recognition may be revoked where a donor’s conduct makes continued use of the name damaging to the University, with norms ordinarily assessed at the time of the gift.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2020-gift-guide', 'crimson-2020-gift-letter'],
+    caveat: 'Quoted from the Crimson’s reports of the guide, not the guide itself. The two Crimson articles date its release differently (30 June and late May 2020).',
+  },
+  {
+    id: 'P-18', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'Seven student groups wrote to Harvard on 13 July 2020 asking for donor vetting and student seats on the Gift Policy Committee; the provost and the vice president for alumni affairs replied on 7 August 2020 that the committee must remain confidential.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2020-gift-letter'],
+    caveat: 'None.',
+  },
+  {
+    id: 'P-19', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'We found no announcement by Harvard, after the 2025 and 2026 document releases, of a new University-wide policy on gift acceptance, donor vetting or naming.',
+    state: 'none', grade: 'A2', sources: ['crimson-2026-wexner-working-group'],
+    caveat: 'An absence in the sources checked (Crimson and Harvard Magazine coverage to November 2026), not proof that no change was made. A 2026–27 College handbook rule on student-group donations exists but the Crimson does not connect it to Epstein and it is not used here.',
+  },
+  {
+    id: 'P-20', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'In March 2020 the Crimson reported that Wexner’s name no longer appeared on the advisory council of the Kennedy School’s Center for Public Leadership; a Center spokesperson said members “often rotate out after a period of time.”',
+    state: 'verified', grade: 'A2', sources: ['crimson-2020-hks-council'],
+    caveat: 'The Center gave rotation as the reason; no other reason is established. Wexner’s spokespeople did not respond.',
   },
   {
     id: 'R-01', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
@@ -248,9 +633,138 @@ export const claims: Claim[] = [
 
 
   // ------------------------------------------------------------ Document releases
-
+  {
+    id: 'N-01', page: '/document-releases/', topic: 'Document releases',
+    claim: 'On 12 November 2025 the House Oversight Committee released documents received from Epstein’s estate; CNN describes the release as an additional 20,000 pages and the Crimson as more than 20,000 documents in one article and 23,000 documents in another.',
+    state: 'verified', grade: 'A2', sources: ['cnn-2025-11-13-estate-documents', 'crimson-2025-summers-emails', 'crimson-2025-summers-steps-back'],
+    caveat: 'The sources differ on the count and the unit (pages or documents). The page does not choose between them.',
+  },
+  {
+    id: 'N-02', page: '/document-releases/', topic: 'Document releases',
+    claim: 'Harvard Magazine dates a Justice Department release of Epstein files to 30 January 2026 and says the Department’s most recent release includes millions of pages; the Boston Globe puts the Department’s release at 3.5 million documents.',
+    state: 'verified', grade: 'A2', sources: ['hm-2026-probe', 'globe-2026-spotlight'],
+    caveat: 'Pages and documents are different units. Earlier Justice Department postings were made on 19 and 22 December 2025 according to the Crimson.',
+  },
+  {
+    id: 'N-03', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Boston Globe reported in February 2026 that authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes; Inside Higher Ed and CNN made similar statements about the academics they named.',
+    state: 'none', grade: 'A2', sources: ['globe-2026-spotlight', 'ihe-2026-names', 'cnn-2026-donations'],
+    caveat: 'These are the outlets’ statements as of February 2026. They are statements of absence, not findings of innocence or guilt by any authority, and later developments may not be reflected.',
+  },
+  {
+    id: 'N-04', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported, from the House release, that it reviewed hundreds of messages between Lawrence Summers and Epstein spanning 2013 to 2019, continuing until 5 July 2019, and that Summers does not appear to reference Epstein’s sex crimes in any of the messages it reviewed.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-summers-emails', 'crimson-2025-summers-steps-back'],
+    caveat: 'This is the Crimson’s description of documents this site has not itself examined. Harvard Magazine reported commentary that the emails did not suggest the commission of a crime.',
+  },
+  {
+    id: 'N-05', page: '/document-releases/', topic: 'Document releases',
+    claim: 'Summers said on 12 November 2025 that his association with Epstein was “a major error of judgement” and on 17 November 2025 that he was “deeply ashamed” and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-summers-emails', 'cnn-2025-11-17-summers-ashamed', 'hm-2025-summers'],
+  },
+  {
+    id: 'N-06', page: '/document-releases/', topic: 'Document releases',
+    claim: 'On 19 November 2025 a spokesperson for Summers said he would not finish the semester’s teaching and would go on leave as director of the Mossavar-Rahmani Center while Harvard undertook its review; a Harvard spokesperson confirmed he had communicated the decision.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-summers-teaching', 'cnn-2025-11-19-harvard-review-summers'],
+  },
+  {
+    id: 'N-07', page: '/document-releases/', topic: 'Document releases',
+    claim: 'In the days after the November 2025 release Summers left or was dropped from outside roles including the OpenAI board, the Center for American Progress, the Yale Budget Lab, Bloomberg News and the New York Times, as reported by the Crimson and by Harvard Magazine citing the New York Times.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-summers-steps-back', 'hm-2025-summers', 'cnn-2025-11-19-harvard-review-summers'],
+    caveat: 'Harvard Magazine’s list is second-hand from the New York Times. The sources do not say in each case whether he resigned or was removed.',
+  },
+  {
+    id: 'N-08', page: '/document-releases/', topic: 'Document releases',
+    claim: 'On 2 December 2025 the American Economic Association accepted Summers’s voluntary resignation and banned him from membership for life, citing conduct reflected in publicly reported communications; the Crimson reported that he did not immediately respond to a request for comment.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-aea'],
+    caveat: 'The Association said it would not comment further on its rationale or process.',
+  },
+  {
+    id: 'N-09', page: '/document-releases/', topic: 'Document releases',
+    claim: 'On 25 February 2026 Harvard announced that Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year, remaining on leave until then; Harvard and Harvard Magazine say “retire”, the Crimson says “resign”.',
+    state: 'verified', grade: 'A2', sources: ['hm-2026-summers', 'crimson-2026-summers-resigns'],
+    caveat: 'Harvard described the step as made in connection with its ongoing review. It is not a finding. No source checked confirms that the retirement took effect.',
+  },
+  {
+    id: 'N-10', page: '/document-releases/', topic: 'Document releases',
+    claim: 'On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named Jason Furman to direct the Mossavar-Rahmani Center.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-nber', 'crimson-2026-furman'],
+    caveat: 'The Crimson reported that Summers did not immediately respond to a request for comment on the Bureau’s decision.',
+  },
+  {
+    id: 'N-11', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported on 22 December 2025 that a will Epstein signed in November 2014, which appeared briefly on the Justice Department’s website, named Summers as a successor executor; his spokesperson said he had no knowledge of it and no involvement in Epstein’s financial matters or estate.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-summers-will'],
+    caveat: 'The Crimson reported that court filings indicate Summers was later removed from Epstein’s estate planning documents. The Justice Department had not confirmed the circumstances in which the document was posted or removed.',
+  },
+  {
+    id: 'N-12', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Boston Globe reported, from the Justice Department files, that starting in 2013 Epstein arranged two international consulting projects for Summers and that one of Epstein’s foundations paid a $14,000 airfare for a 2014 trip; Summers declined to answer the Globe’s questions.',
+    state: 'activity', grade: 'A2', sources: ['globe-2026-spotlight'],
+    caveat: 'The Globe wrote that it is unclear how much Summers stood to make. This rests on one outlet’s reading of documents this site has not examined.',
+  },
+  {
+    id: 'N-13', page: '/document-releases/', topic: 'Document releases',
+    claim: 'On 14 November 2025 the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures including Summers, after the President publicly urged it.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-trump-doj'],
+    caveat: 'A request to investigate is not a finding. The sources checked record no outcome. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.',
+  },
+  {
+    id: 'N-14', page: '/document-releases/', topic: 'Document releases',
+    claim: 'Bill Clinton testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002; the Crimson reported that Summers did not immediately respond to a request for comment.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-clinton-summers'],
+    caveat: 'This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked.',
+  },
+  {
+    id: 'N-15', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported, from the House release, that in a 2014 thread Elisa New and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project and that she wrote it would “absolutely be a Harvard gift”.',
+    state: 'intent', grade: 'A2', sources: ['crimson-2025-summers-emails', 'hm-2025-summers'],
+    caveat: 'The sources checked do not say the $500,000 contribution was made. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016, which Harvard’s 2020 report said was not a gift to Harvard.',
+  },
+  {
+    id: 'N-16', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation and that she did not respond to the Crimson’s requests for comment; a spokesperson said in 2023 that her nonprofit regrets accepting the funding and later gave more than the amount received to a group working against sex trafficking.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-poetry', 'crimson-2023-summers-wsj'],
+    caveat: 'Her statement to the Globe is relayed by the Crimson; the Globe article in which it appeared was not read for this page.',
+  },
+  {
+    id: 'N-17', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported on 12 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-poetry'],
+    caveat: 'The accounts of GBH and of New’s spokesperson differ. The page gives both.',
+  },
+  {
+    id: 'N-18', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported on 1 February 2026, from the Justice Department release, that Professor Lisa Randall’s contact with Epstein spanned nearly a decade and continued after 2008, and that documents indicate a brief visit to his island and a flight on his aircraft on 30 November 2014; she said she deeply regrets maintaining contact.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-randall'],
+    caveat: 'The Crimson noted that her statement did not address the 2014 flight. No source checked records any finding or action by Harvard concerning her, or any accusation of wrongdoing.',
+  },
+  {
+    id: 'N-19', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-dershowitz-emails'],
+    caveat: 'He appears on the page only in his capacity as Epstein’s former lawyer. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any action by Harvard concerning him.',
+  },
+  {
+    id: 'N-20', page: '/document-releases/', topic: 'Document releases',
+    claim: 'On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that the committee was seeking to reschedule.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-dershowitz-comer', 'crimson-2026-dershowitz-testimony'],
+    caveat: 'The Crimson wrote that it was unclear what legal obligations stood in the way. The sources checked do not report that an interview has taken place.',
+  },
+  {
+    id: 'N-22', page: '/document-releases/', topic: 'Document releases',
+    claim: 'No source checked for the document-releases page reports that any authority has accused a current or former Harvard employee of wrongdoing in relation to Epstein’s crimes, or that Harvard has published findings from its 2025–26 review.',
+    state: 'none', grade: 'A2', sources: ['globe-2026-spotlight', 'crimson-2026-house-testimony'],
+    caveat: 'An absence in the sources checked, the latest of which are dated 12 June and 18 July 2026. It is not a statement that nothing exists.',
+  },
 
   // ------------------------------------------------------------ Introduced donors
+  {
+    id: 'B-09', page: '/before-2008/', topic: 'Introduced donors',
+    claim: 'The Crimson reported that in 1991 Epstein arranged a $2 million donation from Leslie Wexner for the construction of Harvard Hillel’s building, that Epstein did not contribute to that donation, and that he later separately donated $50,000 at a fundraising dinner.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-hillel', 'crimson-2019-bacow-announce'],
+    caveat: 'The $50,000 is undated, and the sources do not say whether it is counted in the review’s total.',
+  },
   {
     id: 'D-01', page: '/donor-pathways/', topic: 'Introduced donors',
     claim: 'The Crimson reported, from Harvard’s 2020 report, that donors Epstein had introduced gave $7.5 million to support Martin Nowak’s work.',
@@ -574,6 +1088,12 @@ export const claims: Claim[] = [
   },
 
   // ------------------------------------------------------------ Law
+  {
+    id: 'B-19', page: '/before-2008/', topic: 'Law',
+    claim: 'Epstein was arrested in 2006 and convicted in 2008; the Crimson’s account of the report gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18, and Harvard’s president dated the guilty plea to June 2008.',
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report', 'harvard-2019-bacow'],
+    caveat: 'Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The Crimson dates the arrest to September 2006.',
+  },
   {
     id: 'L-01', page: '/dna-genetics/', topic: 'Law',
     claim: 'Title II of GINA makes it an unlawful employment practice for an employer to discriminate against an employee because of genetic information, or to request, require or purchase genetic information about an employee or family member, subject to listed exceptions.',
