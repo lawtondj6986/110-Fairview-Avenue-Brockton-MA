@@ -1,11 +1,12 @@
 ---
 title: "Adjacency is not coordination: the DNA-related items"
-description: "Why the site presents the DNA-related items one at a time and not as a program, worked through the ledger rows for each item and the tests for a false pattern."
+description: "Why the site presents the DNA-related items one at a time and not as a program, worked through the ledger rows that remain after the source check and the tests for a false pattern."
 audience: "Researchers"
 series: "Worked examples"
 order: 50
 ---
- This worked example applies the guide on [avoiding false
+
+This worked example applies the guide on [avoiding false
 patterns](/guides/method-avoiding-false-patterns/) to the [DNA and genetics record](/dna-genetics/).
 It adds no facts. Each statement restates a row in the [claim ledger](/ledger/), with its caveat.
 The question is simple: several DNA-related items appear in the record, and the site does not
@@ -13,88 +14,102 @@ present them as one undertaking. This example shows why.
 
 ## Step 1: list the items, one row each
 
-Laid out by date, the items are these.
+Laid out by date, the items in the current ledger are these.
 
-- November 2012. Southern Trust Company was described to a U.S. Virgin Islands tax-incentive
-  commission as consulting in "biomedical and financial informatics" (Ledger V-01)
-  [@source-2022-settlement]. Stated intent.
-- 2013. An attempt to prioritize Epstein's tissue sample caused a dispute in George Church's lab,
-  and objections stopped special treatment (Ledger G-01) [@stat-2026-tissue]. Documented activity.
-  Professor Church confirmed the episode and said he had not personally pressed for priority.
-- June 2014. An invoice from Joseph Thakuria listed an initial $2,000 for exome and fibroblast
-  sequencing ([Ledger G-03](/ledger/#G-03)) [@cnn-2026-thakuria]. Documented activity, with the
-  caveat that payment rests on his statement that a $2,000 check was provided. The same invoice
-  priced further work to a total of $193,400 (Ledger G-04). Stated intent, with no record of payment
-  or performance.
-- September 2016 to summer 2017. Emails describe 23andMe consumer kits sent or ordered as gifts
-  (Ledger G-06, G-07, G-08) [@nypost-2026-kits]. Documented activity. The caveats say receiving a
-  kit implies nothing about the recipient.
-- Undated. Epstein told people of a wish to have women inseminated at his New Mexico ranch
-  (Ledger G-09) [@nyt-2019-seed]. Stated intent, graded B2 because the fullest account is
-  second-hand. The newspaper reported no evidence the idea was acted on.
+- By summer 2013. Joseph Thakuria told CNN that Epstein was enrolled in the Personal Genome Project
+  as a research subject, and STAT reported that released documents showed he had been a participant
+  (Ledger G-12) [@cnn-2026-thakuria]. Documented activity.
+- Summer 2013. STAT reported that a push to prioritize his sample set off a crisis in George
+  Church's lab, and that internal pushback stopped any special treatment (Ledger G-01)
+  [@stat-2026-tissue]. Documented activity. The article was read only in part. The visible text does
+  not say who asked for priority and carries no response from Professor Church.
+- 2013. STAT reported that cell lines containing his DNA were created as part of the same study
+  (Ledger G-02) [@stat-2026-mystery]. Documented activity, from one outlet, read only in part.
+- June 2014. An invoice from Dr Thakuria included an initial $2,000 for exome and fibroblast
+  sequencing, and Epstein's staff sent a $2,000 check the same day ([Ledger G-03](/ledger/#G-03))
+  [@cnn-2026-thakuria]. Documented activity. CNN does not say whether results were delivered. The
+  same invoice priced further projects to a total of $193,400, and CNN did not find a record of
+  Epstein paying for them (Ledger G-04). Stated intent.
+- March 2017. SFGate reported that Epstein's former executive assistant ordered several 23andMe kits
+  from Amazon as gifts, and that it is unclear who received them (Ledger G-15) [@sfgate-2026-kits].
+  Documented activity.
+- Summer 2017. SFGate reported that the assistant attempted to order 30 kits for Sultan Ahmed bin
+  Sulayem, and that the company asked about the order and cancelled it around July 2017 ([Ledger
+  G-08](/ledger/#G-08)) [@sfgate-2026-kits]. Documented activity. The stated purpose was ancestry
+  gifts for co-workers.
+- November 2022. The Government of the Virgin Islands, announcing a settlement, said it had alleged
+  that Southern Trust Company made fraudulent misrepresentations about its qualifications for tax
+  benefits (Ledger V-03) [@usvi-2022-settlement]. Stated intent. No court ruled on the allegation.
+- Undated. STAT and CNN describe a 2019 New York Times report that Epstein hoped multiple women
+  would be inseminated with his sperm (Ledger G-09) [@stat-2019-church]. Stated intent, graded B2,
+  because the site has not yet checked the Times article against the original. Professor Church told
+  STAT he never heard anything about it. Neither source reports that anything was done.
 
 ## Step 2: ask what the items share
 
 Set side by side, the items share a subject (DNA, broadly) and one person. That is all the list
 itself shows.
 
-They do not share a date: they spread over about five years. They do not share actors. The kits were
-handled by staff for named recipients. The sequencing involved a hospital physician. The
-lab dispute involved a university laboratory. The informatics description was given to a government
-commission. They do not share an evidence state either. Some are documented activity, some are
-stated intent, and one is a relayed remark graded B2.
+They do not share a date: they spread over about nine years. They do not share actors. The kits were
+ordered by an office assistant. The sequencing involved a hospital physician. The sample dispute
+involved a university laboratory. The allegation was made by a government about a company's tax
+benefits. They do not share an evidence state either. Some are documented activity, some are stated
+intent, and one is a second-hand report graded B2.
 
-## Step 3: look for a document that joins them
+## Step 3: look for a source that joins them
 
-The method's central test is whether any source connects the items. Adjacency in a list is not a
-connection. A source has to say what the connection is.
+The method's central test is whether any source relates the items to one another. Adjacency in a
+list is not a relationship. A source has to say what the relationship is.
 
-[Ledger G-10](/ledger/#G-10) answers the question for this record. No public record shows a shared
-genetic database, a research output or an operational program connecting these items
-[@cnn-2026-thakuria]. Its caveat marks it as a statement of absence across the sources reviewed.
-That is a limit on the search, not a finding that nothing could exist, and it is written that way.
+In one place, sources do. Dr Thakuria told CNN that Epstein was enrolled in the Personal Genome
+Project, and Ledger G-17 records his statement that Professor Church introduced him to Epstein as a
+potential research subject for that project. So the 2013 sample and the 2014 sequencing can be
+described together as parts of one person's participation in one study, because the people involved
+describe them that way. The caveat on G-17 travels with it: this is Dr Thakuria's account, Professor
+Church did not return CNN's request for comment, and CNN states that he has not been accused of any
+wrongdoing related to Epstein.
+
+That is where the joining stops. [Ledger G-10](/ledger/#G-10) records that none of the sources read
+for the page reports a shared genetic database, a research output or an operating program relating
+these items. Its caveat marks it as a statement of absence across the sources read, and adds that
+the sources do not themselves address the question.
 
 The [methodology](/methodology/) turns this into a rule: no inference of coordination. Two facts
-side by side are not presented as connected unless a source connects them.
+side by side are not presented as joined unless a source joins them.
 
-## Step 4: check the strongest-sounding item
+## Step 4: check the strongest-sounding items
 
-The informatics description is the item most likely to be read as a frame for the others. The
-ledger treats it with care. Ledger V-01 is stated intent: it records what the company was described
-as doing. [Ledger V-03](/ledger/#V-03) records that the territory's Attorney General alleged that
-Southern Trust made fraudulent misrepresentations to obtain tax benefits and performed no visible
-informatics services [@usvi-complaint]. The caveat says this is an allegation in a complaint, and
-that the case settled without a ruling.
+Two items are the most likely to be read as a frame for the others.
 
-So the description does not show genetic work, and the allegation against it does not show genetic
-work either. Neither supplies the missing connection.
+The first is the company. The current row, V-03, concerns qualifications for tax benefits. Nothing
+in it describes genetic work. The first edition carried more detail about how the company described
+its business. That detail came from documents the site could not open, and it was removed. A removed
+detail cannot serve as a frame.
 
-## Step 5: calibrate with an outside case
-
-The page offers one outside reference point. Ledger G-11 records that the Repository for Germinal
-Choice opened in 1980 and produced about 215 children [@plotz-2005]. It is graded B1 and its caveat
-says it is background calibration only. Its use here is limited: it reminds the reader how far a
-stated plan can sit from an operational one. It says nothing about any item in this record.
+The second is the test kits. SFGate reports the orders as retail purchases with a stated purpose of
+gifts. The caveat on G-08 notes one loose end that SFGate leaves open: it also reports that the kits
+were flown to Dubai, and does not reconcile that with the cancellation. A loose end is a reason to
+say the account is incomplete. It is not a reason to supply a purpose the source does not give.
 
 ## Writing the items honestly
 
-The [DNA and genetics record](/dna-genetics/) describes each item in its own section, at its own
-state, and closes with an assessment that the items sit side by side and do not connect. A heading
-such as "the DNA program" would assert in four words what no source states. So would verbs such as
-"linked" or "part of," which name a relationship without saying what it is.
+The DNA and genetics record describes each item in its own section, at its own state, and closes
+with an assessment that lists them without joining them. A heading such as "the DNA program" would
+assert in three words what no source states. So would verbs such as "linked" or "part of," which
+name a relationship without saying what it is.
 
 Useful wording keeps each item separate:
 
-- "The record shows one $2,000 sequencing job, according to the physician who sent the invoice."
-- "Staff bought and sent consumer test kits as gifts."
-- "A business description given to a tax commission was later alleged in a complaint to be false.
-  The case settled without a ruling."
+- "CNN reported a $2,000 payment for sequencing. It did not find a record of payment for the further
+  projects on the invoice."
+- "An assistant ordered retail test kits. SFGate says it is unclear who received the first order."
+- "The Government alleged that the company misrepresented its qualifications for tax benefits. The
+  case settled, and no court ruled on the allegation."
 
 ## Fairness to the people in the list
 
 A list of items invites a reader to treat everyone in it as part of one story. The people here
-appear in very different capacities. The reporting states that Dr Thakuria is not accused of
-wrongdoing. Professor Church has said he did not press for special treatment of the sample. The
-people named as recipients of test kits are named only as recipients, and they are not implicated in
-anything. Jaron Lanier, whose account is relayed in the ranch reporting, appears only as a source.
-Keeping the items apart keeps each person in the role the record gives them.
+appear in very different capacities. CNN states that Dr Thakuria is not accused of any wrongdoing.
+CNN says the same of Professor Church. Mr bin Sulayem appears only as the person for whom an order
+was attempted. Being sent or offered a kit implies nothing about the recipient, and no comment from
+him is recorded. Keeping the items apart keeps each person in the role the sources give them.

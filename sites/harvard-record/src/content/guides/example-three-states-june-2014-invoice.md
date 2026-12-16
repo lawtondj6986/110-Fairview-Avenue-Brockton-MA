@@ -7,33 +7,36 @@ order: 10
 ---
 
 This worked example applies the [three-state discipline](/guides/method-three-state-discipline/) to
-one document already in this site's record: an invoice sent in June 2014 and reported from the
-Justice Department release. It adds no facts. Every statement below restates a row in the
-[claim ledger](/ledger/), and each row's caveat travels with it. The invoice is set out line by line
-on the [Harvard Medical School page](/harvard-medical-school/).
+one document already in this site's record: an invoice sent in June 2014 and reported by CNN from
+emails in the Justice Department release. It adds no facts. Every statement below restates a row in
+the [claim ledger](/ledger/), and each row's caveat travels with it. The invoice is set out line by
+line on the [Harvard Medical School page](/harvard-medical-school/).
 
 ## Step 1: identify the document and its author
 
-The invoice came from Joseph Thakuria, then a physician at Massachusetts General Hospital who was
-not directly employed by Harvard (Ledger G-05) [@cnn-2026-thakuria]. That ledger row carries two
-caveats that belong in any paragraph naming him: the hospital says it has no record of approving the
-studies described, and no wrongdoing is alleged.
+The invoice came from Joseph Thakuria. CNN reported that in 2014 he was a senior doctor at
+Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School,
+and that a Harvard representative said he was not directly employed by Harvard or its Wyss Institute
+([Ledger G-05](/ledger/#G-05)) [@cnn-2026-thakuria]. That row carries caveats that belong in any
+paragraph naming him: CNN reports that the hospital has no record of approving him for the studies
+described, a spokesperson said he left in 2022, and he is not accused of any wrongdoing.
 
-Two features of the document matter before any line is sorted. First, the site cites it through
-CNN's reporting, graded A2, because the [methodology](/methodology/) cites documents from the
-release through established reporting until the original can be cited directly. Second, an invoice
-is written by the party asking to be paid. Under the method, a record made by the person proposing
-work is evidence of intent unless something else shows the act.
+Two features of the document matter before any line is sorted. First, the site has not read the
+invoice. It has read CNN's account of it, graded A2, because the [methodology](/methodology/) cites
+documents from the release through established reporting until the original can be linked. Second,
+an invoice is written by the party asking to be paid. Under the method, a record made by the person
+proposing work is evidence of intent unless something else shows the act.
 
 ## Step 2: split the document into separate claims
 
 One invoice, several claims. The method says to split a compound claim and give each part its own
 state. The ledger does this in two rows.
 
-[Ledger G-03](/ledger/#G-03) records that the invoice listed an initial $2,000: $1,000 for exome
-sequencing and $1,000 for fibroblast sequencing [@cnn-2026-thakuria]. [Ledger G-04](/ledger/#G-04)
-records that the same invoice priced further work to a total of $193,400, including a $160,000 item
-called "The Venus Project" [@cnn-2026-thakuria].
+[Ledger G-03](/ledger/#G-03) records that the invoice included an initial $2,000, made up of $1,000
+to sequence the exome and $1,000 to sequence fibroblasts, and that Epstein's staff sent a $2,000
+check the same day [@cnn-2026-thakuria]. [Ledger G-04](/ledger/#G-04) records that the same invoice
+priced further projects to a total of $193,400, including a $160,000 item called "The Venus
+Project," and that CNN did not find a record of Epstein paying for them [@cnn-2026-thakuria].
 
 The ledger does not say whether the $193,400 total includes the initial $2,000. This example
 therefore does not subtract one figure from the other, and it does not describe the difference as an
@@ -41,17 +44,24 @@ amount of anything.
 
 ## Step 3: find the most advanced thing the record shows
 
-Take the two $1,000 lines first. The record shows more than a price for them. Dr Thakuria said a
-$2,000 check was provided for the sequencing. That statement is what places these lines at
-documented activity. The caveat on Ledger G-03 says so in plain terms: payment rests on his
-statement. The activity therefore rests on one person's account, carried by one outlet, and the
-sentence on the page should let the reader see that.
+Take the two $1,000 lines first. The record shows more than a price for them. It shows a payment.
+The caveat on Ledger G-03 says where that rests: CNN reports the check in its own voice, from the
+emails, and Dr Thakuria confirmed it. These lines are documented activity.
 
-Now take everything else. For those lines the record shows a price and nothing after it. Ledger G-04
-is stated intent, and its caveat reads: no record of payment or performance. Dr Thakuria described
-the idea as preliminary and unfunded [@cnn-2026-thakuria]. In his own account, as the site's [index
-of names](/named/) records it, he said the $2,000 check covered sequencing, that Epstein was a
-research subject, and that the larger project was a preliminary idea that never went anywhere.
+The same caveat marks where the record stops. CNN does not say whether results were delivered.
+Ledger G-14 records that emails between Dr Thakuria, Epstein and his assistants continued until at
+least 2015 and that the assistants sought to follow up on the initial work, with the same limit. A
+payment is on the record. An outcome is not.
+
+Now take everything else on the invoice. For those lines the record shows a price and nothing after
+it. Ledger G-04 is stated intent. Its caveat is careful about what CNN's statement covers: it is
+about payment, not performance. The caveat adds Dr Thakuria's own account of the largest item: he
+said the Venus project had no funding and no research.
+
+The proposal that came before the invoice sits at the same level. Ledger G-13 records that in
+February 2014 Dr Thakuria sent Epstein a proposal asking him to fund a private project to sequence
+his patients' genomes. Its caveat carries his statement that early discussions about funding
+research "never materialized."
 
 A priced proposal is not a payment. A $160,000 line on an invoice is a figure someone wrote down. It
 is not $160,000 of work, and it is not evidence that work began.
@@ -62,37 +72,44 @@ Verified implementation needs an official finding or an independent result that 
 activity and what it produced. Apply each half of that test in turn.
 
 - An official finding. None of the ledger rows about the invoice cites one. The hospital's position,
-  recorded in the caveat to Ledger G-05, is that it has no record of approving the studies. That is
-  a statement about the hospital's records. It is not a finding about the work.
-- An independent result. [Ledger G-10](/ledger/#G-10) records that no public record shows a shared
-  genetic database, a research output or an operational program connecting the DNA-related items,
-  and its caveat marks this as a statement of absence across the sources reviewed
-  [@cnn-2026-thakuria].
+  in the caveat to Ledger G-05, is that it has no record of approving him for the studies described.
+  That is a statement about the hospital's records. It is not a finding about the work.
+- An independent result. [Ledger G-10](/ledger/#G-10) records that none of the sources read for the
+  DNA and genetics page reports a shared genetic database, a research output or an operating program
+  relating the DNA-related items [@cnn-2026-thakuria]. Its caveat marks this as a statement of
+  absence across the sources read, and adds that the sources do not themselves address the question.
 
 Neither half is met for any line. The sequencing therefore stops at documented activity, and the
-priced proposals stay at stated intent. No line reaches the third state. That is not a judgement
-that nothing happened. It is a statement of how far the public record goes.
+priced proposals stay at stated intent. No line reaches the third state. That is not a judgment that
+nothing happened. It is a statement of how far the sources read go.
 
 ## Step 5: write each sentence at its own level
 
 The state should be visible in the verb, not only in a label beside the sentence.
 
-- For the sequencing: "Dr Thakuria said a $2,000 check covered exome and fibroblast sequencing."
-  The verb "said" keeps the payment attached to the person who reported it.
-- For the proposals: "The same invoice priced further work to a total of $193,400. We found no
-  record of payment or performance." The verb "priced" describes what the document does.
+- For the sequencing: "CNN reported that Epstein's staff sent a $2,000 check the same day, and Dr
+  Thakuria confirmed a check for that amount. CNN does not say whether results were delivered."
+- For the proposals: "The same invoice priced further projects to a total of $193,400. CNN did not
+  find a record of Epstein paying for them." The verb "priced" describes what the document does.
 - Avoid any sentence that describes the priced items as a project that took place, or that gives
   $193,400 as an amount spent. Both would move a proposal up a state with no source for the move.
+- Avoid the opposite error as well. "The further work was never done" turns CNN's statement about
+  payment into a statement about performance. Only the Venus item has a statement on that point, and
+  it is Dr Thakuria's.
 
-Volume does not change this. Repeating the $193,400 figure in several places does not make it more
-than a price, and the size of the number is not evidence of anything except what was written on the
-page.
+## What changed when the source was checked
+
+The first edition of this example said the payment rested on Dr Thakuria's statement alone. That was
+too weak: CNN reports the check itself, from the emails. The state did not change. The attribution
+did. Checking a source can strengthen a row as well as weaken it, and the wording should follow in
+either direction.
 
 ## What this example does not show
 
 The states describe the record. They say nothing about what anyone intended or why the invoice was
-written, and this example offers no view on that. The reporting states that Dr Thakuria is not
-accused of wrongdoing, and nothing in the ledger rows used here suggests otherwise.
+written, and this example offers no view on that. CNN states that Dr Thakuria is not accused of any
+wrongdoing, and nothing in the ledger rows used here suggests otherwise. He told CNN that Epstein
+was enrolled in the Personal Genome Project as a research subject (Ledger G-12).
 
 For the general method of reading this kind of document, see [how to read an invoice or
 proposal](/guides/read-an-invoice-or-proposal/). For how the invoice sits beside the other

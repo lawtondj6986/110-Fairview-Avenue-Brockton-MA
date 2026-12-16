@@ -41,9 +41,9 @@ export const named: Named[] = [
   {
     name: 'Jeffrey Epstein', sort: 'Epstein', role: 'subject',
     why: 'The donor whose gifts, introductions and campus access are the subject of the institutional reviews summarised here.',
-    recordSays: 'Convicted in Florida in 2008. Gave Harvard about $9.1 million between 1998 and 2008, and kept access to one research program until 2018. Died in August 2019.',
+    recordSays: 'Convicted in Florida in 2008. Harvard’s review counted $9,179,000 in gifts from him, made between 1998 and 2007, and found that he kept access to one research program’s offices until 2018. Died in August 2019.',
     recordDoesNotSay: 'The site makes no claim about his conduct beyond what the cited institutional reports, filings and reporting state.',
-    claims: ['F-01', 'F-02', 'F-03', 'A-01', 'A-02'], pages: ['/program-for-evolutionary-dynamics/', '/donor-pathways/', '/dna-genetics/'],
+    claims: ['F-01', 'F-02', 'F-03', 'A-01', 'A-02'], pages: ['/program-for-evolutionary-dynamics/', '/donor-pathways/', '/dna-genetics/', '/before-2008/', '/harvard-reviews/'],
   },
   {
     name: 'Martin A. Nowak', sort: 'Nowak', role: 'subject',

@@ -1,102 +1,125 @@
 ---
 title: "Grading the sources behind the Program for Evolutionary Dynamics timeline"
-description: "Why the site grades Harvard's 2020 report A1 and the newspaper and magazine accounts A2, worked through the rows of the claim ledger that sit behind one timeline."
+description: "Why a statement read in the General Counsel's cover letter is graded A1 and the same report read through a newspaper or magazine is graded A2, worked through the ledger rows behind one timeline."
 audience: "Researchers"
 series: "Worked examples"
 order: 20
 ---
- This worked example applies the guide on [grading a source](/guides/method-grading-a-source/) to
-the timeline on the [Program for Evolutionary Dynamics page](/program-for-evolutionary-dynamics/).
-It adds no facts. Each statement restates a row in the [claim ledger](/ledger/), with its caveat.
-The aim is to show why two kinds of source on one timeline carry different grades, and what a grade
-does and does not say.
 
-## Step 1: sort the sources by who produced them
+This worked example applies the guide on [grading a source](/guides/method-grading-a-source/) to the
+timeline on the [Program for Evolutionary Dynamics page](/program-for-evolutionary-dynamics/). It
+adds no facts. Each statement restates a row in the [claim ledger](/ledger/), with its caveat. The
+aim is to show why rows about one report carry different grades, and what a grade does and does not
+say.
 
-The timeline draws on two kinds of source.
+## Step 1: say which documents were actually read
 
-The first is official. The General Counsel's report on Epstein's connections to Harvard was
-published on 1 May 2020, and Martin Nowak, the Program's director, was placed on paid administrative
-leave (Ledger R-02) [@harvard-2020-report]. The President's message released the report the same
-day. Both documents speak for the institution in its official role.
+Harvard's General Counsel published a report on Epstein's connections to the University on 1 May
+2020. The site could not download that report for its December 2026 check, and its entry in the
+[source register](/sources/) says it is never cited alone. Statements about the report rest on three
+documents that were read.
 
-The second is reporting: accounts in The Harvard Crimson and Harvard Magazine of what the University
-and its faculty did, and of what later documents contained. These outlets quote or follow records
-and statements. They do not speak for the University.
+- The President's message of 1 May 2020, which reproduces the General Counsel's cover letter in
+  full. This is Harvard speaking for itself.
+- Harvard Magazine's article of the same day, which reproduces the letters and quotes passages of
+  the report.
+- The Harvard Crimson's account of the report, dated 2 May 2020.
 
-## Step 2: grade the institutional report
+A grade attaches to the document read, not to the document one wishes one had read. That single rule
+explains every grade below.
 
-The site's grade A1 means an official document speaking for itself, and an institutional report is
-the first example the definition gives. The report is therefore A1 for what Harvard found and said.
+## Step 2: grade what the cover letter says
 
-Several timeline rows rest on it. [Ledger F-01](/ledger/#F-01) records that Epstein's gifts to
-Harvard totalled about $9.1 million between 1998 and 2008, a University-wide total [@bacow-2020].
-[Ledger A-01](/ledger/#A-01) records that he visited the Program's offices more than 40 times
-between 2010 and 2018 [@harvard-2020-report]. Ledger A-02 records that he held a visitor key card,
-the door passcode and a key to an office.
+The site's grade A1 means an official document speaking for itself. The President's message and the
+cover letter inside it meet that definition.
 
-An A1 grade does not strip a row of its limits. The caveat on A-01 says the figure is an estimate,
-and that the report says the records do not allow a precise count. The caveat on Ledger A-03 adds
-the response of the Program's director, who told reviewers that other visitors also used the room
-called "Jeffrey's Office." The grade describes the kind of document. The caveats describe what the
-document itself says about its reach.
+[Ledger F-01](/ledger/#F-01) records that Harvard's review determined that Epstein donated
+$9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007, and that
+the President's letter gives the total as "$9.1 million" between 1998 and 2008 [@bacow-2020]. The
+row is A1. Its caveat says the total is University-wide, not the Program's, and that it was read in
+the cover letter, not in the report itself.
 
-The method adds one more check: an institution's report about itself is still its own account. A
-reader should note who commissioned it and what it was asked to examine. The grade records the
-source's standing as a record of the institution's findings. It does not settle questions the report
-did not address.
+[Ledger A-01](/ledger/#A-01) records that the review understood that Epstein visited the Program's
+offices in Harvard Square more than 40 times between 2010 and 2018 [@bacow-2020]. It is also A1, and
+its caveat keeps the limits: the figure is an estimate, the review could not determine a precise
+number, and, as the Crimson reported, it lacked records for 2003 to 2009.
 
-## Step 3: grade the news accounts
+An A1 grade does not strip a row of its limits. The grade describes the kind of document. The caveat
+describes how far the document reaches.
 
-The site's grade A2 means reporting by an established outlet that quotes or closely follows primary
-documents, or records an on-the-record statement. That fits the Crimson and Harvard Magazine items
-on the timeline.
+## Step 3: grade what only the reporting carries
 
-[Ledger R-03](/ledger/#R-03) records that in March 2021 the Faculty of Arts and Sciences found
-policy violations, imposed two-year restrictions and closed the Program [@crimson-2021-nowak]. The
-finding belongs to a Faculty of the University, but the ledger cites it through two news accounts,
-so the row carries A2. The ledger grade is the grade of the strongest source that directly supports
-the claim, not the standing of the body whose decision is described. If the Faculty's own
-announcement were added to the register, the row could be regraded.
+Some details of the report are not in the cover letter. The site has them only through reporting, so
+those rows are A2 even though the underlying document is official.
 
-Ledger R-04 shows why the distinction matters. It records that the restrictions were lifted in
-March 2023, reported by the student newspaper, with the caveat that no formal University
-announcement was located [@crimson-2023-nowak]. The site has a single news account and nothing
-official, so the row stays at A2 and its evidence state stays at documented activity.
+Ledger A-02 records that, before 2017, Martin Nowak, the Program's director, had authorized the
+Program to give Epstein and his assistants proximity cards, and that the Program also gave them the
+keypad code and a key to an individual office [@hm-2020-report]. The caveat says the passage is
+quoted from the report by Harvard Magazine, and that the report framed this as an apparent
+circumvention of access rules for the Faculty to assess.
 
-Ledger R-06 records that Professor Nowak was placed on paid administrative leave a second time in
-late February 2026 [@crimson-2026-nowak-leave]. Its caveat carries three limits: he is not accused
-of a crime, sources differ by a day on the date, and the outcome has not been published. He has said
-he had no knowledge of Epstein's crimes and regrets the connection. The grade does not alter any of
-that.
+Ledger A-03 records that the Program referred to one office as "Jeffrey's Office"
+[@crimson-2020-report]. The row is A2 and holds two accounts that must travel together. Professor
+Nowak told the review the office was only nominally Epstein's and was a visitor's office. The report
+records that others who worked at the Program believed it was reserved for Epstein's use.
 
-## Step 4: keep grade and state apart
+A quotation inside an article inherits the article's grade. If the report can later be read
+directly, these rows can be regraded.
+
+## Step 4: grade decisions the site knows through news accounts
+
+[Ledger R-03](/ledger/#R-03) records that on 25 March 2021 Dean Claudine Gay announced that
+Professor Nowak's actions had been found to violate several Faculty and Harvard policies, imposed
+two-year restrictions on his research and advising, and said the Program would be shut down
+[@hm-2021-nowak] [@crimson-2021-nowak]. The finding belongs to a Faculty of the University, and its
+state is verified. The row is still A2, because the site read two news accounts and not the
+announcement. The caveat adds that he had the opportunity to participate in the review, kept his
+appointments, continued to teach, and did not respond to the Crimson's request for comment.
+
+Ledger R-04 shows why the distinction matters. The Crimson reported in May 2023 that a department
+chair had confirmed that his advising and research privileges were restored in March 2023
+[@crimson-2023-nowak]. The caveat says this rests on a department chair's recollection, that no
+University announcement was found, and that Harvard and Professor Nowak declined to comment. The
+state is documented activity, not verified.
+
+Ledger R-06 records that on 25 February 2026 he was placed on paid administrative leave a second
+time and that Dean Hopi Hoekstra wrote that the Faculty would conduct a formal investigation
+[@crimson-2026-nowak-leave]. The caveat carries the limits: this is an investigation, not a finding,
+he is not accused of a crime, the reasons are undisclosed, and no outcome appears in the sources
+read. Ledger R-10 records his statement to the Boston Globe that he had no knowledge of Epstein's
+crimes. The grade does not alter any of that.
+
+## Step 5: keep grade and state apart
 
 A grade describes the source. An evidence state describes the claim. The timeline has rows where the
 two point in different directions.
 
 [Ledger R-08](/ledger/#R-08) records that on 17 June 2026 the ranking member of the House Judiciary
-Committee wrote to Harvard requesting records from 1998 onward [@raskin-2026]. The letter is a
-primary record, so the row is A1. Its state is documented activity, because what the letter shows is
-that a request was made. The caveat states that the letter's characterizations are assertions by
-its authors. A high grade for the letter is not a high grade for what it asserts.
+Committee wrote to Harvard's President requesting records, and that Harvard confirmed receipt and
+referred to its ongoing review [@raskin-2026]. The letter is a primary record, so the row is A1. Its
+state is documented activity, because what the letter shows is that a request was made. The caveat
+states that the letter's characterizations are assertions by its author, not findings, and that it
+carries no response from anyone it names. A high grade for the letter is not a high grade for what
+it asserts.
 
-Ledger A-07 runs the other way in scale. It records that Professor Nowak's name returns more than
-4,000 results in the Justice Department's released database [@ihe-2026-names]. The source is A2 and
-the state is documented activity, but the caveat limits the claim sharply: it is a count of search
-hits, including duplicates, and not a count of messages.
+Ledger A-07 runs the other way in scale. Inside Higher Ed reported that a search for Professor Nowak
+returns more than 4,000 documents in the Justice Department database, and Harvard Magazine reported
+that his name appears more than 8,000 times in the released files [@ihe-2026-names]. Both sources
+are A2, but the caveat limits the claim sharply: two outlets, two units, and neither gives a number
+of distinct messages or describes content.
 
-## Step 5: check the timeline entry against its row
+## Step 6: grade around an error in a source
 
-A timeline entry can cite more sources than its ledger row lists. The test is the row. Where an
-entry draws on both the report and a news account, the strongest source sets the grade, and the
-weaker one is supporting. Where an entry rests only on reporting, it is A2 however official the
-underlying event was. Where a source relays a weaker account inside a stronger article, the weaker
-grade applies to that account.
+A source can be reliable in general and wrong on one point. The register notes that one 2026 Harvard
+Magazine article misdates the first leave, and that a Crimson photo caption misstates the visit
+count. The site does not downgrade the articles. It declines to use them for those points and says
+so in the register. A grade is a starting presumption about a kind of source. It does not replace
+reading the source.
 
 ## What the grades do not say
 
-A grade is not a verdict on anyone named in a source. The A1 grade on the report says nothing about
-whether its findings were right. A lower grade does not mean an account is wrong. Both say only what
-kind of record the reader is holding. For how to cite each kind, see [citing
+A grade is not a verdict on anyone named in a source. The A1 grade on the cover letter says nothing
+about whether the review's findings were right, and an institution's report about itself is still
+its own account. A lower grade does not mean an account is wrong. Both say only what kind of record
+the reader is holding. For how to cite each kind, see [citing
 sources](/guides/method-citing-sources/).

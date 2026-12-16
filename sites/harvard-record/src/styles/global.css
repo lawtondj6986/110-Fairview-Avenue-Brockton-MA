@@ -137,7 +137,7 @@ small, .small { font-size: 0.875rem; }
 .meta b { color: var(--ink); font-weight: 600; }
 
 /* ---------- Article layout with on-page contents ---------- */
-.layout { display: grid; gap: 2rem; padding-bottom: 4rem; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; padding-bottom: 4rem; }
 @media (min-width: 62rem) {
   .layout.has-toc { grid-template-columns: minmax(0, 1fr) 15rem; gap: 4rem; align-items: start; }
   .toc { position: sticky; top: 1.5rem; order: 2; }

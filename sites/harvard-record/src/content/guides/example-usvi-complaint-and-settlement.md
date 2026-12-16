@@ -1,6 +1,6 @@
 ---
-title: "Reading an allegation as an allegation: the U.S. Virgin Islands complaint and settlement"
-description: "How the site reports the U.S. Virgin Islands case concerning Southern Trust Company: what the complaint alleged, what the settlement records, and why neither is written as a finding."
+title: "Reading an allegation as an allegation: the U.S. Virgin Islands settlement release"
+description: "How the site reports the U.S. Virgin Islands case concerning Southern Trust Company from the one document it has read, the Government's settlement release, and why nothing in it is written as a finding."
 audience: "Researchers"
 series: "Worked examples"
 order: 60
@@ -12,90 +12,110 @@ source](/guides/method-grading-a-source/), to the U.S. Virgin Islands material o
 genetics record](/dna-genetics/). It adds no facts. Each statement restates a row in the [claim
 ledger](/ledger/), with its caveat.
 
-## Step 1: put the documents in order
+The example has changed since the first edition. It used to work through four rows and two
+documents, a complaint and a settlement release. The site has since checked its sources. It could
+open only the release. Two rows that rested on other documents were removed, and the two that remain
+rest on the release alone.
 
-Four ledger rows cover the material. Read them by date, and note what kind of record each rests on.
+## Step 1: say what was read
 
-- [Ledger V-01](/ledger/#V-01). In November 2012 Southern Trust Company was described to a
-  tax-incentive commission as consulting in "biomedical and financial informatics"
-  [@source-2022-settlement]. Graded A2, from local reporting. State: stated intent.
-- Ledger V-02. The company received a ten-year package of tax incentives in 2013
-  [@source-2022-settlement]. Graded A2. State: documented activity.
-- [Ledger V-03](/ledger/#V-03). The territory's Attorney General alleged that Southern Trust made
-  fraudulent misrepresentations to obtain the benefits and performed no visible informatics
-  services [@usvi-complaint]. Graded A1, from the complaint. State: stated intent. Caveat: an
-  allegation in a complaint; the case settled without a ruling.
-- [Ledger V-04](/ledger/#V-04). The case settled in November 2022 for more than $105 million; the
-  government said more than $80 million in tax benefits would be returned [@usvi-2022-settlement].
-  Graded A1, from the government's release. State: verified.
+One document: the press release of 30 November 2022 in which the U.S. Virgin Islands Department of
+Justice announced a settlement with Epstein's estate and co-defendants [@usvi-2022-settlement].
 
-## Step 2: separate the grade of the complaint from the truth of its contents
+The complaint that began the case has not been read. That fact is in the caveat of the row about the
+allegation, and it shapes everything below. The site knows what the Government says it alleged. It
+does not know the wording of the pleading, and it does not quote it.
 
-The complaint is graded A1. That can look like a contradiction: a top-grade source whose contents
-are not treated as established. It is not one. The [methodology](/methodology/) says a primary
-record of an allegation is graded A1 for what it says and is always described as an allegation. The
-source register makes the same point in its note on the complaint: allegations are not findings.
+## Step 2: read the two rows
 
-So the complaint is excellent evidence of one thing: that the Attorney General made these
-allegations in a court filing. It is not evidence that a court accepted them. The ledger records
-this by placing V-03 at stated intent. A complaint is something said, in a formal setting, by a
-party to a case.
+[Ledger V-03](/ledger/#V-03) records that the Government of the Virgin Islands alleged that Southern
+Trust Company made fraudulent misrepresentations to the Economic Development Authority about its
+qualifications for tax benefits [@usvi-2022-settlement]. Graded A1. State: stated intent. Caveat: an
+allegation in a settled case, taken from the Government's press release. No court ruled on it. The
+complaint itself has not been read.
 
-## Step 3: choose the verb
+[Ledger V-04](/ledger/#V-04) records that the settlement announced on 30 November 2022 provides for
+$105 million in cash plus half the proceeds of the sale of Little St. James, and that the release
+says it will also return more than $80 million in tax benefits [@usvi-2022-settlement]. Graded A1.
+State: verified. Caveat: the release does not itemize the $80 million separately from the $105
+million. It records no admission of liability and no statement from the defendants.
 
-The attribution table in the site's style guide gives the wording: "The complaint alleges that ..."
-Never "the lawsuit shows." Applied here, the sentence is: "The Attorney General alleged that
-Southern Trust made fraudulent misrepresentations to obtain the tax benefits." The subject is the
-person who made the allegation. The verb is "alleged." The paragraph then says that the case settled
-without a ruling.
+## Step 3: separate the grade of the release from the truth of the allegation
+
+Both rows are A1, and one of them is only stated intent. That can look like a contradiction. It is
+not one. The [methodology](/methodology/) says a primary record of an allegation is graded A1 for
+what it says and is always described as an allegation.
+
+The release is a government document speaking for itself, so it is strong evidence of two things:
+that the Government announced these settlement terms, and that the Government describes its own case
+in these words. It is not evidence that a court accepted the allegation. A party's account of what
+it alleged is something said. The ledger records that by placing V-03 at stated intent.
+
+The release is also one side's document. It is the plaintiff's announcement of the end of its own
+case. That does not lower the grade, but it belongs in the sentence: "the Government's release
+says."
+
+## Step 4: choose the verb
+
+The attribution table in the site's style guide gives the wording for a claim in a lawsuit: "The
+complaint alleges that ..." Never "the lawsuit shows." Because the site read the release and not the
+complaint, the honest subject is the Government: "The Government alleged that Southern Trust Company
+made fraudulent misrepresentations about its qualifications for the tax benefits." The verb is
+"alleged." The paragraph then says that the case settled and that no court ruled.
 
 Verbs to avoid follow from the same rule. "Found," "established" and "showed" would each turn the
-allegation into a finding. "Admitted" would assert something the ledger does not record.
+allegation into a finding. "Admitted" would assert something the release does not record. The caveat
+on V-04 is explicit that the release records no admission of liability.
 
-## Step 4: read the settlement for what it records
+## Step 5: read the settlement for what it records
 
-V-04 is the only row in this group at the verified state. What it verifies is the settlement: that
-the case ended in November 2022, for more than $105 million, and that the government said more than
-$80 million in tax benefits would be returned. Those are facts about how the case ended, recorded by
-the government that brought it.
+V-04 is the only row here at the verified state. What it verifies is the settlement: the date of the
+announcement, $105 million in cash, and half the proceeds of a property sale. Those are facts about
+how the case ended, recorded by the government that brought it.
 
-The settlement does not convert the complaint into a finding. The caveat on V-03 states that the
-case settled without a ruling, so no court decided whether the allegations were true. A reader
-should be able to see both facts in the same paragraph.
+The settlement does not convert the allegation into a finding. Parties settle for many reasons, and
+this release records no admission. A reader should be able to see the allegation, the settlement and
+the absence of a ruling in the same paragraph.
 
-V-04 carries its own caveat, and it must travel with the figures: whether the $80 million is inside
-or in addition to the $105 million must be confirmed from the release. Until it is, the page gives
-both figures as the release gives them and does not add them. A total of $185 million would be
-arithmetic the record does not support. The guide on [figures that
+## Step 6: do not add the two figures
+
+The release says the settlement will also return more than $80 million in tax benefits. The caveat
+on V-04 says the release does not itemize that sum separately from the $105 million. The site
+therefore gives both figures as the release gives them and does not add them. A total of $185
+million would be arithmetic the document does not support. Nor does the site say the $80 million is
+included in the $105 million. It does not know. The guide on [figures that
 differ](/guides/method-figures-that-differ/) covers this case.
 
-## Step 5: keep the description at stated intent
+## Step 7: leave out what could not be checked
 
-V-01 needs as much care as V-03. A description given to a tax-incentive commission is a statement
-about what a company does. It is not evidence that the company did it. The ledger therefore places
-the "biomedical and financial informatics" description at stated intent, and the later allegation
-that the company performed no visible informatics services does not move it in either direction. It
-remains a description, later alleged to be false, in a case that settled without a ruling.
+The first edition described how the company had presented its business at a hearing, and gave more
+of what the complaint alleged. Those statements came from the complaint and from a local news
+report. Neither could be checked against the original, so the detail was removed, and this example
+does not repeat it. A description that the site cannot source is not kept in softer words. It is cut
+until the original can be read.
 
-The narrow point for the genetics material follows from [Ledger G-10](/ledger/#G-10): no public
-record shows a shared genetic database, a research output or an operational program connecting the
-DNA-related items, a statement of absence across the sources reviewed [@cnn-2026-thakuria]. The word
-"biomedical" in a business description does not supply one.
+One consequence matters for the genetics material. The release does not describe Southern Trust's
+business. The row that remains is about tax benefits. [Ledger G-10](/ledger/#G-10) records that none
+of the sources read for the page reports a shared genetic database, a research output or an
+operating program relating the DNA-related items, a statement of absence across the sources read
+[@cnn-2026-thakuria]. Nothing in V-03 or V-04 changes that.
 
-## Step 6: look for a response
+## Step 8: look for a response
 
 The style guide asks for a denial or response in the same paragraph as the allegation it answers.
-The site's [index of names](/named/) records no published response for Southern Trust Company in the
-sources reviewed, so this example cannot quote one. If a response from the company is
-located, it belongs beside the allegation, and the change is recorded in the update log.
+The release carries no statement from the defendants, and the caveat on V-04 says so. The site's
+[index of names](/named/) lists no response for the company. This example therefore cannot quote
+one. It says that none is recorded in the document read, which is different from saying that none
+was made. If a response is found, it belongs beside the allegation.
 
 ## What the page can say
 
-Put together, a fair paragraph reads like this: "In 2012 Southern Trust Company was described to a
-tax-incentive commission as an informatics consultancy, and in 2013 it received a ten-year package
-of tax incentives. The territory's Attorney General later alleged that the company made fraudulent
-misrepresentations to obtain the benefits. The case settled in November 2022 for more than $105
-million, without a ruling."
+Put together, a fair paragraph reads like this: "On 30 November 2022 the Attorney General of the
+U.S. Virgin Islands announced a settlement of the Government's case against Epstein's estate and
+co-defendants, for $105 million in cash plus half the proceeds of the sale of Little St. James. The
+release says the Government had alleged that Southern Trust Company made fraudulent
+misrepresentations about its qualifications for tax benefits. No court ruled on that allegation, and
+the release records no admission of liability and no statement from the defendants."
 
 Every clause in that paragraph has a ledger row, and none is written above its state. For the
 general approach to these documents, see [how to read a civil

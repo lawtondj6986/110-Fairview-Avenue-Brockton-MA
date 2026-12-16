@@ -1,99 +1,121 @@
 ---
 title: "Stating an absence correctly in the genetics material"
-description: "What the site means when it says no record was found for the DNA-related items, worked through the ledger rows that state an absence and the rows whose caveats carry one."
+description: "What the site means when it says the sources read do not report something about the DNA-related items, worked through four kinds of absence in the claim ledger and how each is worded."
 audience: "Researchers"
 series: "Worked examples"
 order: 40
 ---
 
-This worked example applies the guide on [stating an absence](/guides/method-stating-an-absence/)
-to the genetics material in this site's record. It adds no facts. Each statement restates a row in
-the [claim ledger](/ledger/), with its caveat. The point is narrow: "no record found" is a claim
-about a search, and it has to be written as one.
+This worked example applies the guide on [stating an absence](/guides/method-stating-an-absence/) to
+the genetics material in this site's record. It adds no facts. Each statement restates a row in the
+[claim ledger](/ledger/), with its caveat. The point is narrow: "not found" is a claim about a
+search, and it has to be written as one.
 
 ## Step 1: find the rows that state an absence
 
 The ledger gives an absence its own evidence state, nothing on record, defined on the [methodology
-page](/methodology/) as: we found no public record of this. Absence of a record does not show
-absence of the thing. Two rows on the genetics material carry that state.
+page](/methodology/): we found no public record of this, and the absence of a record does not show
+the absence of the thing. Several rows on the genetics material carry that state. They are not all
+the same kind of absence, and the differences decide the wording.
 
-[Ledger G-10](/ledger/#G-10) records that no public record shows a shared genetic database, a
-research output or an operational program connecting the DNA-related items [@cnn-2026-thakuria].
-Its caveat reads: a statement of absence across the sources reviewed. The row lists two sources,
-CNN's reporting on the June 2014 invoice and the New York Post's reporting on the test-kit emails
-[@nypost-2026-kits].
+## Step 2: the site's own absence, across the sources it read
 
-[Ledger L-03](/ledger/#L-03) records that no source reviewed alleges a violation of the Genetic
-Information Nondiscrimination Act in connection with this material [@gina-statute]. Its caveat is
-two words long: a statement of absence.
+[Ledger G-10](/ledger/#G-10) records that none of the sources read for the [DNA and genetics
+record](/dna-genetics/) reports a shared genetic database, a research output or an operating program
+relating the DNA-related items. The row lists two sources, CNN's reporting on the June 2014 invoice
+and SFGate's reporting on test-kit orders [@cnn-2026-thakuria] [@sfgate-2026-kits].
 
-## Step 2: read the scope that travels with the absence
+Its caveat has two parts. The first is the scope: a statement of absence across the sources read.
+The second matters as much: the sources do not themselves address the question. Neither article says
+"there is no database." The site read them, looked for one, and did not find it. So the subject of
+the sentence has to be the site's reading, not the world and not the articles.
 
-Both caveats limit the claim to the sources reviewed. That limit is the claim. G-10 does not say
-that no database, output or program exists. It says the site looked in the sources it lists and did
-not find one. A reader who has a source the site has not reviewed may know more, and the [correction
-guide](/guides/method-correcting-your-own-work/) explains how to handle that.
+[Ledger L-03](/ledger/#L-03) has the same form. None of the sources read for the page alleges a
+violation of the Genetic Information Nondiscrimination Act in connection with this material, and the
+caveat adds that no source addresses the Act at all.
 
-The wording on the [DNA and genetics record](/dna-genetics/) follows the same form: the record shows
-no shared database, no research output and no operational program. The subject of that sentence is
-"the record," not the world.
+## Step 3: an absence the source itself states
 
-## Step 3: separate three kinds of absence
+Some absences are not the site's. A source reports them, and the site attributes them.
 
-The genetics material contains three different absences. They should not be written the same way.
+[Ledger G-04](/ledger/#G-04) records that the June 2014 invoice priced further projects to a total
+of $193,400, including a $160,000 item called "The Venus Project," and that CNN did not find a
+record of Epstein paying for them [@cnn-2026-thakuria]. The row is stated intent. Its caveat fixes
+the scope of CNN's statement: it is about payment, not performance. The same caveat adds the account
+of Joseph Thakuria, who sent the invoice: he said the Venus project had no funding and no research.
 
-The first is an absence across a body of sources, as in G-10. It answers a question that spans
-several items: does any record join them?
+Ledger G-18 is a second example. CNN found no evidence in the released files that Epstein ultimately
+invested in any of three companies discussed for an investment company. The caveat calls this CNN's
+statement about the released files. The site did not search those files. It reports that CNN did,
+and what CNN said it found.
 
-The second is an absence inside a single documented item. [Ledger G-04](/ledger/#G-04) records that
-the June 2014 invoice priced further work to a total of $193,400, including a $160,000 item called
-"The Venus Project" [@cnn-2026-thakuria]. Its state is stated intent, and its caveat reads: no
-record of payment or performance. The invoice itself is on the record. What is missing is any record
-that the priced work was paid for or carried out. The person who sent the invoice, Joseph Thakuria,
-described the idea as preliminary and unfunded. That statement is his account, and it sits in the
-same row as the absence.
+The wording difference is one of grammar. "We found no record" is for the site's own search. "CNN
+did not find a record" is for CNN's.
 
-The third is an absence of later knowledge about something that is documented.
-[Ledger G-02](/ledger/#G-02) records that cell lines containing Epstein's DNA were created in 2013,
-and that their present whereabouts are unknown [@stat-2026-mystery]. The creation is documented
-activity, from a single outlet. "Unknown" is the reported state of knowledge. It does not mean the
-cells were destroyed, kept or used, and a sentence that implied any of those would add a fact.
+## Step 4: an absence caused by partial reading
 
-## Step 4: notice absences carried in caveats
+Two STAT articles in this material are for subscribers, and the site read only their opening
+paragraphs. That produces a third kind of absence, which is really a limit on the reader.
 
-Some absences are not separate rows. They ride in the caveats of activity rows, and they must be
-repeated wherever the claim is.
+Ledger G-01 records that STAT reported that in summer 2013 a push to prioritize Epstein's Personal
+Genome Project sample set off a crisis in George Church's lab, and that internal pushback stopped
+any special treatment [@stat-2026-tissue]. The caveat reads: article read only in part. The visible
+text does not say who asked for priority and carries no response from Professor Church.
 
-Ledger G-07 records that in April 2017 Karyna Shuliak asked for two 23andMe kits to be sent to Noam
-and Valeria Chomsky, and that two kits bought on Amazon were shipped [@nypost-2026-kits]. Its caveat
-says receiving a kit implies nothing about the recipient, and that no research use is described.
-That second clause is an absence. It limits what the shipment shows: a retail product was sent.
-Nothing in the row describes a sample, a result or an analysis.
+"The visible text does not say" is exact. "STAT does not say" would be a claim about paragraphs the
+site has not read. The same care applies to a person's reply. The absence of a response in six
+paragraphs is not a refusal to respond. The page says that any reply lies in the part that could not
+be read, and gives the statements of Professor Church that other sources carry.
 
-## Step 5: write the absence without suggestion
+[Ledger G-02](/ledger/#G-02) is similar. STAT reported that cell lines containing Epstein's DNA were
+created in 2013 as part of the Personal Genome Project, and a STAT subheading says the whereabouts
+of the cells are a mystery [@stat-2026-mystery]. That is STAT's description of the state of
+knowledge. It does not mean the cells were destroyed, kept or used, and a sentence that implied any
+of those would add a fact.
 
-The method gives a short list of forms that work.
+## Step 5: an absence in the copy that was read
 
-- "We found no public record of a shared genetic database or research output connecting these items,
-  in the sources reviewed."
-- "The invoice priced further work. We found no record of payment or performance."
-- "The present whereabouts of the cell lines are unknown, according to the reporting."
+Ledger L-02 records that the statute text read does not mention life, disability or long-term-care
+insurance [@gina-statute]. The caveat explains that the copy read omits Title I of the Act. The site
+therefore cannot turn this into a statement about what the Act covers. An earlier sentence that did
+so rested on a fact sheet not yet checked, and the page marks that point as not yet checked.
 
-And forms to avoid. "There is no database" overstates the search. "Notably, no output has surfaced"
-adds a hint that the absence is meaningful without saying why. "Nothing was ever done with the
-material" turns an absence into a negative finding the sources do not make.
+The rule is general. A silence in an extract is a fact about the extract.
+
+## Step 6: notice absences carried in caveats
+
+Some absences ride in the caveats of activity rows and must be repeated wherever the claim is.
+
+- Ledger G-03: CNN reports a $2,000 check for sequencing. CNN does not say whether results were
+  delivered.
+- Ledger G-15: SFGate reported that several test kits were ordered in March 2017 as gifts and that
+  it is unclear who received them. No recipient is named in any source read.
+- Ledger F-06: STAT reported a donation of unrestricted funding to Professor Church's laboratory
+  from 2005 to 2007. No source read gives the amount, and a figure in the site's first edition is
+  withdrawn.
+
+Each of these limits what the activity shows. Dropping the caveat would let a reader fill the gap.
+
+## Step 7: write the absence without suggestion
+
+Forms that work:
+
+- "None of the sources read for this page reports a shared genetic database, a research output or an
+  operating program."
+- "The invoice priced further projects. CNN did not find a record of Epstein paying for them."
+- "The visible text does not say who asked for the sample to be prioritized."
+
+Forms to avoid: "There is no database" overstates the search. "Notably, no output has surfaced"
+hints that the absence is meaningful without saying why. "The further work was never done" turns a
+statement about payment into a finding the source does not make.
 
 ## Absence cuts both ways
 
 The same discipline protects the people in the record. An absence of evidence of a research program
 does not show that one existed in secret, and the site does not write as though it might. Equally,
-an absence of a record of payment for the larger proposals does not establish that they were refused
-or abandoned; the row stays at stated intent. The reporting states that Dr Thakuria is not accused
-of wrongdoing, and the recipients of the test kits are not implicated in anything. Where the record
-is silent, the page says it is silent and stops.
-
-## Record it in the ledger
+an absence of a record of payment does not establish that a proposal was refused. CNN states that
+neither Dr Thakuria nor Professor Church has been accused of wrongdoing. Where the sources read are
+silent, the page says they are silent and stops.
 
 Each absence the site relies on has its own row or its own caveat, its own sources and its own
-scope. That way a reader can see exactly which searches the statement rests on and can check it. For
-the template, see the [claim ledger row template](/guides/template-claim-ledger-row/).
+scope. For the template, see the [claim ledger row template](/guides/template-claim-ledger-row/).

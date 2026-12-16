@@ -1,103 +1,124 @@
 ---
-title: "Writing fairly about people named only as recipients: the test-kit emails"
-description: "How the site writes about people who appear in the consumer DNA test-kit emails only as intended recipients, worked through the ledger rows and the site's index of names."
+title: "Removing a claim you can no longer source: the test-kit emails"
+description: "How the site cut statements about named recipients of consumer DNA test kits, and a quotation, when their only source could no longer be opened, and how it restated what one readable article supports."
 audience: "Everyone"
 series: "Worked examples"
 order: 70
 ---
 
-This worked example applies the guide on [writing about named
+This worked example applies the guides on [correcting your own
+work](/guides/method-correcting-your-own-work/) and [writing about named
 people](/guides/method-writing-about-named-people/) to one part of the [DNA and genetics
-record](/dna-genetics/): emails about consumer DNA test kits, quoted in reporting on the Justice
-Department release. It adds no facts. Each statement restates a row in the [claim ledger](/ledger/),
-with its caveat, or an entry in the site's [index of names](/named/), which adds nothing beyond the
-ledger.
+record](/dna-genetics/): reporting on emails about consumer DNA test kits. It adds no facts. Each
+statement about the record restates a row in the [claim ledger](/ledger/), with its caveat.
 
-The people named in these emails as recipients are not implicated in anything. That is the
-conclusion of this example, and it is also the first thing a fair page has to say.
+In its first edition this example explained how to write fairly about people named only as
+recipients of a gift. The site can no longer source most of what that example discussed. So the
+example now teaches something else: what to do when a claim you published loses its source.
 
-## Step 1: read what the rows record
+## Step 1: what the first edition carried
 
-Three rows cover the emails. All are documented activity, graded A2.
+The first edition of the page said that test kits had been sent to several well-known people, whom
+it named. It gave a verbatim quotation from one email. It cited a single syndicated New York Post
+article for all of this. Every statement came with a sentence saying that receiving a kit implies
+nothing about the recipient.
 
-- [Ledger G-06](/ledger/#G-06). In September 2016 Epstein was told 23andMe kits had arrived for
-  delivery to Woody Allen and Soon-Yi Previn [@nypost-2026-kits]. Caveat: receiving a kit implies
-  nothing about the recipient.
-- [Ledger G-07](/ledger/#G-07). In April 2017 Karyna Shuliak asked for two 23andMe kits to be sent
-  to Noam and Valeria Chomsky; two kits bought on Amazon were shipped [@nypost-2026-kits]. Caveat:
-  receiving a kit implies nothing about the recipient, and no research use is described.
-- [Ledger G-08](/ledger/#G-08). In summer 2017 an assistant placed a bulk 23andMe order for Sultan
-  Ahmed bin Sulayem's colleagues, according to the correspondence, which the company queried and
-  cancelled [@sfgate-2026-kits]. Caveat: accounts differ on the number of kits and on what became of
-  them.
+This example does not repeat the names or the quotation. The reason is in step 5.
 
-The activity in each row is a delivery, a shipment or an order. Where the rows name who handled a
-kit, that person was a member of staff or an associate. The people named as recipients did nothing
-the rows describe.
+## Step 2: the check
 
-## Step 2: decide whether to name them at all
+The site's rule is that a source entry is provisional until a maintainer has opened the original and
+checked the cited facts against it. When the maintainers came to this article, the link no longer
+worked. The page could not be opened, so nothing in it could be checked.
 
-The method asks first whether a name is needed. The site's rule, on the [methodology
-page](/methodology/), is that people named only as recipients are named when the cited reporting
-names them, and the text says plainly that no wrongdoing is implied. Each name here appears in the
-reporting the ledger cites.
+A dead link is not evidence that an article was wrong. It is only the end of the site's ability to
+say what the article contained. The guide on [web archives and link
+rot](/guides/method-web-archives-and-link-rot/) covers how to look for a preserved copy. Until one
+is found and read, the article is not a source the site can cite.
 
-One argument for naming rather than withholding is accuracy. An unnamed "public figure" invites
-guessing, and a guess can land on the wrong person. The cost of naming is that a name in a record
-about Epstein can be read as an accusation. The site meets that cost by saying, every time, what the
-name is doing there.
+## Step 3: look for independent support
 
-## Step 3: describe the capacity exactly
+Before removing anything, the maintainers looked at the other articles they could read on the same
+subject. There were two. SFGate's report of 3 February 2026 covers test-kit orders in detail
+[@sfgate-2026-kits]. The Boston Globe's report of 25 February 2026 covers Epstein's dealings with
+Harvard at length. As the DNA and genetics record now states, neither article mentions the removed
+recipients in this connection. The [source register](/sources/) notes that SFGate names no recipient
+other than the one discussed below.
 
-The index of names gives each person a role, and the role for all three entries is the same: named
-only as a recipient. The wording follows from it.
+So the removed statements had one source, and that source was gone. Nothing readable supported them.
 
-For Woody Allen and Soon-Yi Previn, the index records that an email says kits had arrived and would
-be delivered. It records that nothing shows whether the kits were used, that receiving a gift
-implies nothing about the recipient, and that no wrongdoing is alleged or suggested.
+## Step 4: decide between keeping, softening and removing
 
-For Noam and Valeria Chomsky, the index records that two kits were bought on Amazon and shipped, and
-the same three limits.
+Three courses were open.
 
-For Sultan Ahmed bin Sulayem, the index records that he is named in correspondence as the person for
-whose colleagues the bulk order was placed, and that 23andMe queried the order and cancelled it
-under its terms of use. It adds that accounts differ on the size of the order and what became of the
-kits, and that nothing describes any use of results.
+- Keep the statements with a warning. The site's [methodology](/methodology/) rules this out. A
+  factual claim about a named living person needs an A1 or A2 source, and a source nobody can open
+  cannot be graded at all.
+- Soften the statements, for example by dropping the names and keeping "several public figures."
+  This is worse than it looks. An unnamed description invites guessing, and the claim underneath is
+  still unsourced.
+- Remove them. This is what the site did. The rows are gone from the ledger, and the page says so.
 
-Useful verbs are "is named as the intended recipient" and "an email says kits would be delivered
-to." Verbs such as "received DNA testing from" or "took part in" would each add an act the rows do
-not record.
+The quotation needed no debate. A quotation must be exact, and exactness can only be checked against
+the original.
 
-## Step 4: say plainly that they are not implicated
+## Step 5: do not republish the claim in the correction
 
-The sentence should be in the same paragraph as the name, in plain words: they appear only as
-intended recipients of a retail gift, and nothing in the record implicates them in anything. Placing
-that sentence in a footnote, or only on another page, leaves the name without its context.
+A correction that says "we previously stated that X received a kit, and we can no longer support
+that" prints the claim again, with a name attached. For a claim that was wrong, that can be
+necessary. For a claim that is merely unsupported, and that concerns people who did nothing but
+appear in someone else's email, it does harm for no gain.
 
-## Step 5: treat staff by what they did
+The note on the page therefore describes the removal by kind: the first edition named other people
+as recipients of kits, on the strength of an article that can no longer be opened; the other
+articles read do not mention them in this connection; the statements have been removed. A reader
+learns what changed and why. No name is carried forward.
 
-Staff appear in a different capacity. Karyna Shuliak wrote the April 2017 request. The index records
-that the email describes a gift of a retail product and does not describe research, analysis or any
-use of results. An assistant, Lesley Groff, placed the summer 2017 order, and the index records that
-the correspondence concerns purchasing and shipping. These are descriptions of who handled what.
-They carry no suggestion beyond it.
+## Step 6: restate what remains, as the source states it
 
-## Step 6: do not build a list
+Two rows survive, both from SFGate, both documented activity graded A2.
 
-The emails name several people, and it is tempting to set the names out together. The method warns
-against this. A list strips each name of its context and implies a shared status that the documents
-do not show. The DNA and genetics record gives each email its own row, with its own date and its own
-caveat, for that reason. This example does the same.
+[Ledger G-15](/ledger/#G-15) records that SFGate reported that in March 2017 Epstein's former
+executive assistant ordered several 23andMe kits from Amazon with a note that they were "for Jeffrey
+to give as gifts," and that it is unclear who received them [@sfgate-2026-kits]. Its caveat: no
+recipient is named in any source read.
 
-It is equally important not to set the kits beside the other DNA-related items as though they
-formed a whole. [Ledger G-10](/ledger/#G-10) records that no public record shows a shared genetic
-database, a research output or an operational program connecting these items, a statement of
-absence across the sources reviewed [@nypost-2026-kits]. The kits are retail products sent as gifts.
-The guide on [adjacency](/guides/method-avoiding-false-patterns/) covers this in more detail.
+[Ledger G-08](/ledger/#G-08) records that SFGate reported that around summer 2017 the assistant
+attempted to order 30 23andMe kits, at just over $6,000, for Sultan Ahmed bin Sulayem, that the
+company asked about the order, and that it cancelled the order around July 2017 [@sfgate-2026-kits].
+Its caveat has four parts, and all travel with the claim. The stated purpose was ancestry gifts for
+co-workers. SFGate also reports that the kits were flown to Dubai and does not reconcile that with
+the cancellation. Being sent or offered a kit implies nothing about the recipient. No comment from
+him is recorded.
+
+Two details show the difference between restating a source and tidying it. The row says the order
+was "attempted," because that is as far as SFGate's account goes. And the row keeps the unreconciled
+point about the flight. The site does not choose between the two versions or explain them. It
+reports that the source leaves them side by side.
+
+Mr bin Sulayem is named because the article that can be read names him, and the page says plainly
+that he appears only as the person for whom the order was placed.
+
+## Step 7: check what else leaned on the removed source
+
+A removed source can sit under more than one row. [Ledger G-10](/ledger/#G-10) records that none of
+the sources read for the page reports a shared genetic database, a research output or an operating
+program relating the DNA-related items. A statement of absence is only as wide as the sources it
+lists. The row now lists CNN's and SFGate's reporting [@cnn-2026-thakuria], and its caveat says the
+absence is across the sources read.
+
+## What removal does and does not mean
+
+Removal is a statement about the site's sources. It is not a finding that the removed claim was
+false, and it is not a finding that it was true. If the original article, or the underlying emails,
+can later be read, the statements can be assessed again on what those documents say, at the grade
+they earn.
+
+Removal also does not erase the history. The page carries a note that it was rewritten after each
+source was checked against its original. The methodology says corrections are recorded in the
+[update log](/updates/) and are never made silently.
 
 ## A sentence that works
 
-"In April 2017 an email from Karyna Shuliak asked for two 23andMe consumer kits to be sent to Noam
-and Valeria Chomsky, and two kits bought on Amazon were shipped. Nothing shows whether the kits were
-used. The Chomskys are named only as intended recipients of a gift, and nothing in the record
-implicates them in anything."
+"SFGate reported that in March 2017 an assistant ordered several 23andMe kits from Amazon as gifts.
+SFGate says it is unclear who received them, and no recipient is named in any source we have read."
