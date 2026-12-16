@@ -230,7 +230,7 @@ export default async function LeadDetail({ params }: { params: Promise<{ id: str
             </Card>
           )}
 
-          <Card title="Assignment & hold date">
+          <Card title="Assignment & dates">
             <ActionForm action={updateLeadMetaAction.bind(null, lead.id)} className="space-y-3">
               <div>
                 <label className="label" htmlFor="assignedToId">Assigned to</label>
@@ -242,6 +242,11 @@ export default async function LeadDetail({ params }: { params: Promise<{ id: str
               <div>
                 <label className="label" htmlFor="holdExpiresAt">Hold expires</label>
                 <input id="holdExpiresAt" name="holdExpiresAt" type="date" className="input" defaultValue={dateInput(lead.holdExpiresAt)} />
+              </div>
+              <div>
+                <label className="label" htmlFor="followUpAt">Follow up on</label>
+                <input id="followUpAt" name="followUpAt" type="date" className="input" defaultValue={dateInput(lead.followUpAt)} />
+                <p className="mt-1 text-xs text-muted">Shows on the dashboard from that day until you clear it or close the lead.</p>
               </div>
               <button type="submit" className="btn btn-outline btn-sm">Save</button>
             </ActionForm>

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { ActionForm } from "@/components/action-form";
+import { subscribeAction } from "@/app/(site)/subscribe-actions";
 import Link from "next/link";
 import { cookies } from "next/headers";
 import { notFound, redirect } from "next/navigation";
@@ -214,6 +216,8 @@ export default async function ProductPage({ params }: Props) {
           </section>
 
           {available <= 0 && (
+            <>
+            
             <Link
               href={`/services/special-order?make=${encodeURIComponent(product.manufacturer)}&model=${encodeURIComponent(product.model || product.name)}${product.caliber ? `&caliber=${encodeURIComponent(product.caliber)}` : ""}`}
               className="panel lift flex items-center justify-between gap-4 border-warn/40 p-4 hover:border-warn"
@@ -224,6 +228,24 @@ export default async function ProductPage({ params }: Props) {
               </span>
               <span className="font-display text-2xl text-warn" aria-hidden>→</span>
             </Link>
+            <div className="panel p-4">
+              <p className="display text-lg">Or hear when this one is back</p>
+              <ActionForm action={subscribeAction} replaceOnSuccess successTitle="Noted" className="mt-3 space-y-3">
+                <input type="hidden" name="source" value="restock" />
+                <input type="hidden" name="item" value={`${product.manufacturer} ${product.name} (${product.sku})`} />
+                <div className="hidden" aria-hidden><label>Website <input name="website" tabIndex={-1} autoComplete="off" /></label></div>
+                <div className="flex gap-2">
+                  <label htmlFor="rs-email" className="sr-only">Email</label>
+                  <input id="rs-email" name="email" type="email" className="input" required maxLength={200} autoComplete="email" placeholder="Email address" />
+                  <button type="submit" className="btn btn-outline shrink-0">Notify me</button>
+                </div>
+                <label className="flex gap-3 text-xs text-khaki-dim">
+                  <input type="checkbox" name="attestedAge" className="check" required />
+                  <span>I am at least 21 and want OST Defense to email me about this item and notable new arrivals. Unsubscribe any time.</span>
+                </label>
+              </ActionForm>
+            </div>
+            </>
           )}
 
           <LeadForm

@@ -38,6 +38,13 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
     db.auditLog.findMany({ where: { NOT: { action: { startsWith: "auth.login" } } }, orderBy: { createdAt: "desc" }, take: 10 }),
     db.lead.count({ where: { createdAt: { gt: dayAgo } } }),
   ]);
+  const weekOut = new Date(now.getTime() + 7 * 24 * 60 * 60 * 1000);
+  const followUps = await db.lead.findMany({
+    where: { status: { in: OPEN_STATUSES }, followUpAt: { lt: weekOut } },
+    orderBy: { followUpAt: "asc" },
+    take: 8,
+    include: { customer: { select: { name: true } } },
+  });
   const count = (s: string) => byStatus.find((r) => r.status === s)?._count ?? 0;
 
   const tiles = [
@@ -106,6 +113,27 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
                         <span className="block text-xs text-muted no-underline">{l.productName}</span>
                       </Link>
                       <span className={`tag ${expired ? "tag-stop" : "tag-warn"}`}>{expired ? "Expired" : "Expires"} {formatDate(l.holdExpiresAt)}</span>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+          </Card>
+          <Card title="Follow-ups">
+            {followUps.length === 0 ? (
+              <Empty>Nothing to follow up this week. Set a date on any lead.</Empty>
+            ) : (
+              <ul className="space-y-3 text-sm">
+                {followUps.map((l) => {
+                  // Dates are stored at 5 PM Eastern; the follow-up is due from the start of that day.
+                  const due = l.followUpAt!.getTime() - 17 * 60 * 60 * 1000 <= now.getTime();
+                  return (
+                    <li key={l.id} className="flex items-start justify-between gap-3">
+                      <Link href={`/command/leads/${l.id}`} className="link">
+                        {l.reference} · {l.customer.name}
+                        <span className="block text-xs text-muted no-underline">{l.productName ?? l.subject}</span>
+                      </Link>
+                      <span className={`tag ${due ? "tag-stop" : "tag-neutral"}`}>{due ? "Due" : "On"} {formatDate(l.followUpAt)}</span>
                     </li>
                   );
                 })}

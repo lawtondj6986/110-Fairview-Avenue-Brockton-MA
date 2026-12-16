@@ -301,6 +301,8 @@ model Lead {
 
   assignedToId  String?
   holdExpiresAt DateTime?
+  /// Staff reminder: the day to get back to this customer.
+  followUpAt    DateTime?
   /// Unread by staff: set on creation and on each inbound customer message.
   needsAttention Boolean  @default(true)
   lastActivityAt DateTime @default(now())

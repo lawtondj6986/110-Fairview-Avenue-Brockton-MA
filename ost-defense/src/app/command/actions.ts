@@ -115,8 +115,11 @@ export async function updateLeadMetaAction(leadId: string, fd: FormData): Promis
     const holdExpiresAt = /^\d{4}-\d{2}-\d{2}$/.test(expiryRaw) ? new Date(`${expiryRaw}T17:00:00-05:00`) : null;
     if (expiryRaw && !holdExpiresAt) return { ok: false, message: "Invalid date." };
     if (holdExpiresAt && Number.isNaN(holdExpiresAt.getTime())) return { ok: false, message: "Invalid date." };
-    const lead = await db.lead.update({ where: { id: leadId }, data: { assignedToId, holdExpiresAt } });
-    await audit({ actor, action: "lead.updated", entityType: "Lead", entityId: lead.id, summary: `${lead.reference}: assignment / hold date updated` });
+    const followRaw = text(fd, "followUpAt");
+    const followUpAt = /^\d{4}-\d{2}-\d{2}$/.test(followRaw) ? new Date(`${followRaw}T17:00:00-05:00`) : null;
+    if (followRaw && (!followUpAt || Number.isNaN(followUpAt.getTime()))) return { ok: false, message: "Invalid follow-up date." };
+    const lead = await db.lead.update({ where: { id: leadId }, data: { assignedToId, holdExpiresAt, followUpAt } });
+    await audit({ actor, action: "lead.updated", entityType: "Lead", entityId: lead.id, summary: `${lead.reference}: assignment / dates updated` });
     revalidatePath("/command", "layout");
     return { ok: true, message: "Saved." };
   });

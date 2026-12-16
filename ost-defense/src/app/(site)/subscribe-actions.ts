@@ -29,13 +29,18 @@ export async function subscribeAction(formData: FormData): Promise<FormState> {
   if (formData.get("attestedAge") !== "on") return { ok: false, message: "Please confirm the age statement.", errors: { attestedAge: "Required." } };
 
   const chosen = formData.getAll("interest").map(String);
-  const interests = INTERESTS.filter((i) => chosen.includes(i)).join(", ") || null;
   const { email, name, source } = parsed.data;
+  // A "tell me when it is back" request from a product page is recorded as an interest in that item.
+  const item = String(formData.get("item") ?? "").replace(/[\s,]+/g, " ").trim().slice(0, 120);
+  const wanted = [...INTERESTS.filter((i) => chosen.includes(i)), ...(item ? [`Restock: ${item}`] : [])];
+  const prior = await db.subscriber.findUnique({ where: { email }, select: { interests: true } });
+  const merged = [...new Set([...(prior?.interests?.split(", ") ?? []), ...wanted])].filter(Boolean).join(", ").slice(0, 600) || null;
   await db.subscriber.upsert({
     where: { email },
-    create: { email, name, interests, source, token: randomBytes(24).toString("hex") },
-    update: { unsubscribedAt: null, ...(name ? { name } : {}), ...(interests ? { interests } : {}) },
+    create: { email, name, interests: merged, source, token: randomBytes(24).toString("hex") },
+    update: { unsubscribedAt: null, interests: merged, ...(name ? { name } : {}) },
   });
+  if (item) return { ok: true, message: "Noted. We will email you if this one comes back in." };
   return { ok: true, message: "You are on the list. We will write when something worth your time comes in, and not otherwise." };
 }
 
