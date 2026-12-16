@@ -40,7 +40,7 @@ export const before2008: TimelineEvent[] = [
   {
     date: '1998 to 2002', iso: '1998-01',
     title: '$200,000 to support a psychology professor’s work',
-    body: 'The review found that Epstein donated $200,000 between 1998 and 2002 to support the work of Stephen Kosslyn, later chair of the Department of Psychology.',
+    body: 'The review found that Epstein donated $200,000 between 1998 and 2002 to support the work of Stephen Kosslyn, who was chair of the Department of Psychology in 2005.',
     kind: 'funding', state: 'verified',
     cites: [{ id: 'bacow-2020' }],
   },
