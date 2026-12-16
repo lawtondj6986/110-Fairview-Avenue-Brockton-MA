@@ -54,17 +54,26 @@ const primary = ['bacow-2020', 'hm-2020-report', 'crimson-2020-report', 'crimson
     A claim moves up a state only when a source supports the move. A well-documented proposal is still a proposal.
   </p>
 
-  <h2 id="checks">Verification status</h2>
+  <h2 id="checks">How statements are checked</h2>
   <p>
-    Each entry in the <a href="/sources/">source register</a> records the date on which a maintainer last opened the
-    original document and checked the cited facts against it. Entries without a date are labelled “pending check”
-    wherever they are cited. They were compiled from published summaries of the source and should be treated as
-    provisional until checked. Current progress is on the <a href="/status/">verification status</a> page.
+    Every statement on the record pages is checked against the text of the source it cites, in three steps.
   </p>
-  <Callout title="First edition">
+  <ol>
+    <li><strong>The original is fetched</strong> from the publisher’s own address and kept as text. A source that cannot be opened (a paywall, a site that refuses automated access, a dead link) is marked as such in the <a href="/sources/">source register</a>, and nothing is confirmed from it.</li>
+    <li><strong>Each statement is compared with the text.</strong> Figures, dates, names and the strength of the wording must all match. Every ledger claim carries a supporting quotation from each source, and a program confirms that the quotation appears word for word in the fetched text.</li>
+    <li><strong>A second reader repeats the comparison independently.</strong> A source is recorded as checked only when every statement resting on it has passed both readings. A claim is recorded as checked only when every source behind it has been.</li>
+  </ol>
+  <p>
+    The reading is done by an AI system working from the fetched texts, under the rules on this page, and reviewed
+    by the publisher. It is careful, but it is not a substitute for a person opening the documents, and before
+    publication the publisher reads the principal sources directly. Current progress, including the sources that
+    could not be opened, is on the <a href="/status/">verification status</a> page.
+  </p>
+  <Callout title="What “checked” does and does not mean">
     <p>
-      In this first edition most entries are pending check. Figures that differ between outlets are noted in the text
-      where we found them.
+      A check date means the statement matches what the source says. It does not mean the source is right. An
+      accurate summary of an allegation is still an allegation, and an accurate summary of a newspaper report is
+      still that newspaper’s report.
     </p>
   </Callout>
 
