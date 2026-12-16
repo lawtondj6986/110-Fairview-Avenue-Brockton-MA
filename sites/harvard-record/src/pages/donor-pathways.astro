@@ -9,96 +9,261 @@ import FundingChart from '../components/FundingChart.astro';
 <Base
   terms
   title="Donor influence and introduced funding pathways"
-  description="How $9.5 million reached two Harvard faculty members from donors Jeffrey Epstein introduced after Harvard stopped accepting his own gifts, with a comparison to MIT."
+  description="What Harvard’s 2020 review and later reporting record about gifts to Harvard faculty from donors Jeffrey Epstein introduced, what the review found about who knew, and how MIT’s record differs."
   eyebrow="Funding pathways"
-  lede="Harvard refused Epstein’s own money after 2008. Between 2010 and 2015, donors he had introduced gave $9.5 million to the same two faculty members. This page sets out what is documented about that route and what is not."
-  reviewed="2026-11-20"
-  basis="Harvard’s 2020 report; MIT’s 2020 Goodwin Procter report"
+  lede="Harvard’s 2020 review found that the University accepted no gifts from Jeffrey Epstein after his 2008 conviction, and that he continued to interest other donors in supporting research there. This page sets out what the documents read for this site say about those gifts and about who knew, and how the record at MIT differs."
+  reviewed="2026-12-15"
+  basis="The Harvard General Counsel’s cover letter of May 2020; Harvard Magazine and the Crimson on the report; MIT’s January 2020 news release and its Provost’s letter"
 >
+  <Callout title="What this page was written from" plain>
+    <p>
+      Harvard’s 2020 report itself could not be downloaded for this edition. Statements about it rest on three documents
+      that were read: the President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, and the
+      accounts of the report in Harvard Magazine and the Crimson.<Cite id="bacow-2020" /><Cite id="hm-2020-report" /><Cite id="crimson-2020-report" />
+      For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on
+      the Provost’s letter of 18 December 2020.<Cite id="mit-2020-report" /><Cite id="mit-2020-lloyd" />
+    </p>
+  </Callout>
+
   <h2 id="money">Where the documented money went</h2>
   <p>
-    Every figure below comes from an institutional report or reporting on one, and all bars share one scale.
-    The chart shows money that a record documents. It does not show influence, and it does not show that
+    Every figure below comes from an institution’s own statement or from reporting on its report, and all bars share
+    one scale. The chart shows gifts that a record documents. It does not show influence, and it does not show that
     anyone directed a gift.
   </p>
   <FundingChart />
 
-  <h2 id="pattern">The pattern</h2>
-  <p>A gift can reach a university by three routes. Harvard’s rules after 2008 closed only the first.</p>
+  <h2 id="review">What Harvard’s review said about introduced donors</h2>
+  <p>
+    The General Counsel’s cover letter states: “Following his conviction in 2008, Epstein did continue efforts to
+    interest other donors in supporting research at Harvard.” It gives one example: a faculty member in the Faculty of
+    Arts and Sciences and a faculty member at Harvard Medical School “both received funding from donors who were
+    introduced to these scientists by Epstein.”<Cite id="bacow-2020" /> The letter does not name the faculty members or
+    the donors, and it gives no amounts or dates for the gifts.
+  </p>
+  <p>
+    The Crimson’s account of the report supplies the names of the faculty members and the amounts. It reported that
+    the donors “gave $7.5 million and $2 million to support the work of” Professor Martin Nowak and Harvard Medical
+    School Professor George Church, “respectively”, and that the review “did not find evidence that Epstein
+    ‘directed’ those donations.”<Cite id="crimson-2020-report" /> The Crimson’s article gives no dates for the gifts
+    beyond saying that the introductions came after 2008. CNN reported in February 2026 that neither professor “has
+    been accused of any wrongdoing in relation to Epstein’s crimes”, that Professor Church apologised in 2019 for his
+    association with Epstein, and that neither replied to its requests for comment.<Cite id="cnn-2026-donations" />
+  </p>
+  <p>
+    The two figures are stated separately here because the sources state them separately. They went to different
+    faculty members at different schools.
+  </p>
+  <p>
+    On how the gifts were made, the cover letter says: “With respect to one of these donors, we established that
+    Epstein or his associates helped to facilitate the gift transactions, as more fully described in the report.” It
+    then records the donors’ account. Both donors agreed to cooperate with the review and “told us their donations were
+    based on their independent decisions to support the research and that the gifts were made with their own money.”
+    The letter adds: “Our review did not reveal information that would establish anything to the contrary.”<Cite id="bacow-2020" /><Cite id="hm-2020-report" />
+  </p>
   <div class="table-wrap full">
     <table class="stack">
-      <caption>Three routes, and what Harvard’s review found for each</caption>
+      <caption>Three routes, and what the documents read say about each after 2008</caption>
       <thead><tr><th>Route</th><th>After 2008</th><th>Evidence state</th><th>Source</th></tr></thead>
       <tbody>
-        <tr><th>Direct gift from Epstein</th><td data-label="After 2008">None accepted. The total of $9.1 million was all received between 1998 and 2008.</td><td data-label="Evidence state"><State s="verified" /></td><td data-label="Source"><Grade g="A1" /><Cite id="harvard-2020-report" /></td></tr>
-        <tr><th>Gift from a donor he introduced</th><td data-label="After 2008">$7.5 million for Professor Nowak’s work and $2 million for Professor Church’s, 2010 to 2015.</td><td data-label="Evidence state"><State s="verified" /></td><td data-label="Source"><Grade g="A1" /><Cite id="harvard-2020-report" /></td></tr>
-        <tr><th>Non-financial standing</th><td data-label="After 2008">Key card, office use and website presence at one program; meetings with faculty.</td><td data-label="Evidence state"><State s="verified" /></td><td data-label="Source"><Grade g="A1" /><Cite id="harvard-2020-report" /></td></tr>
+        <tr><th>Direct gift from Epstein</th><td data-label="After 2008">None accepted, the review found. It counted $9,179,000 in gifts, made between 1998 and 2007. The President’s letter gives the total as $9.1 million between 1998 and 2008.</td><td data-label="Evidence state"><State s="verified" /></td><td data-label="Source"><Grade g="A1" /><Cite id="bacow-2020" /></td></tr>
+        <tr><th>Gift from a donor he introduced</th><td data-label="After 2008">$7.5 million to support Professor Nowak’s work and $2 million to support Professor Church’s, as the Crimson reported from the report. For one of the two donors, Epstein or his associates helped to facilitate the gift transactions.</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="Source"><Grade g="A2" /><Cite id="crimson-2020-report" /><Cite id="bacow-2020" /></td></tr>
+        <tr><th>Access without a gift</th><td data-label="After 2008">More than 40 visits to one program’s offices between 2010 and 2018, by the review’s estimate. Harvard Magazine quotes the report as saying that he and his assistants had proximity cards, the keypad code and a key to an office there, and that the program posted material about him on its website at his request.</td><td data-label="Evidence state"><State s="verified" /></td><td data-label="Source"><Grade g="A2" /><Cite id="bacow-2020" /><Cite id="hm-2020-report" /></td></tr>
       </tbody>
     </table>
   </div>
+
+  <h2 id="who-knew">What the review found about who knew</h2>
   <p>
-    The review recorded that the introduced donors denied Epstein had directed their gifts, and it found no evidence
-    that he had. It also noted that his staff acted as intermediaries on some of them.<Cite id="harvard-2020-report" /><Cite id="crimson-2020-report" />
-    An introduction is therefore documented. Direction of the money is not.
+    The decision to refuse Epstein’s own gifts was made at the top of the University. The cover letter says that in
+    2008 Harvard’s President, after being briefed on the allegations against him, determined that Harvard should no
+    longer accept gifts from him. In 2013 several faculty members asked Harvard to reconsider, and the then Dean of the
+    Faculty of Arts and Sciences denied the request.<Cite id="bacow-2020" />
+  </p>
+  <p>
+    On gifts from other donors, the letter makes a finding about Harvard’s fundraising staff: “development officers at
+    Harvard knew about Epstein’s continued involvement in encouraging others to donate to Harvard and did not take
+    steps to discourage these efforts despite knowing that gifts would not be welcome from him.” It continues: “No one
+    violated any Harvard policy in this regard, as there is none; a matter we recommend be rectified.”<Cite id="bacow-2020" /><Cite id="hm-2020-report" />
+    The letter does not name any development officer.
+  </p>
+  <p>
+    CNN, describing the report in 2026, said it “concluded that members of the office of development staff were aware
+    that Epstein was still indirectly orchestrating millions of dollars in donations between 2010 and 2015 and continued
+    to invite Epstein to campus events.”<Cite id="cnn-2026-donations" /> The period 2010 to 2015 comes from CNN’s
+    account. It is not in the cover letter. Harvard Magazine reported that Epstein “was apparently extended an
+    invitation to join the launch for The Harvard Campaign (but did not attend).”<Cite id="hm-2020-report" />
+  </p>
+  <p>
+    The review recommended that a decision not to accept gifts from a particular donor be communicated more formally to
+    development officers and to faculty who have received that donor’s support, with “better definition about the
+    nature of the relationship with the individual once the decision is made.” It also recommended that Harvard’s Gift
+    Policy Committee widen the range of gifts and donors it evaluates. The President wrote that he had instructed senior
+    officials to begin implementing the recommendations.<Cite id="bacow-2020" /> The Crimson quoted the reviewers as
+    writing that “even the pressure development staff feel to raise money rather than reject it” can influence
+    judgments “in ways that could be detrimental to Harvard’s interests as an institution.”<Cite id="crimson-2020-report" />
   </p>
 
-  <h2 id="black">The Leon Black pathway</h2>
+  <h2 id="black">The Leon Black gifts</h2>
   <p>
-    The clearest example in the record is the financier Leon Black. Reporting on the 2020 review attributes $7 million
-    in unrestricted gifts for Professor Nowak’s work to Mr Black, his wife and their family foundation between 2011 and
-    2015.<Cite id="axios-2020-black" /> That $7 million sits inside the review’s $7.5 million total for all introduced
-    donors to Professor Nowak. A representative confirmed that Epstein introduced Mr Black to the research and said the
-    funds were not provided by Epstein.<Cite id="axios-2020-black" />
+    The cover letter names no donor. Harvard Magazine, summarising the report on the day it was published, wrote that
+    it “details Epstein’s involvement in securing significant support from Leon and Debra Black (who are significant
+    donors to diverse Harvard schools).”<Cite id="hm-2020-report" /> Leon Black is a co-founder of the private equity
+    firm Apollo Global Management.<Cite id="mit-2020-report" /> Harvard Magazine’s article gives no amount for that
+    support and does not say which faculty member it went to.
+  </p>
+  <p>
+    A letter of 17 June 2026 from the ranking member of the House Judiciary Committee to Harvard’s President goes
+    further. The letter asserts that Epstein “facilitated an additional $7 million between 2011 and 2015 in donations
+    from Leon Black” for Professor Nowak’s program, and that “Harvard’s development staff had full knowledge of Mr.
+    Epstein’s involvement in the donations and encouraged it.”<Cite id="raskin-2026" /> The letter cites Harvard’s 2020
+    report for both statements. This site could not check the $7 million figure or the dates against the report, and
+    no other document read for this page states them. On the second statement, the wording that can be checked is the
+    cover letter’s: development officers knew and “did not take steps to discourage these efforts.” “Encouraged” is
+    the letter’s word. The letter is a request for records from one member of Congress. Its assertions are not
+    findings.
+  </p>
+  <p>
+    A Harvard spokesperson confirmed that the University had received the letter and referred to its continuing review,
+    saying: “Jeffrey Epstein’s crimes were abhorrent and reprehensible, and the University is committed to reviewing
+    the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and
+    standards of conduct.”<Cite id="crimson-2026-raskin" />
+  </p>
+  <p>
+    The documents read for this page contain no statement made by Mr Black himself about gifts to Harvard. What they
+    record is the account in the cover letter, which does not name him: both donors told the review that their gifts
+    were their own independent decisions and were made with their own money, and the review found nothing to the
+    contrary.<Cite id="bacow-2020" /> An earlier edition of this page cited a news report for a statement by a
+    representative of Mr Black. That report could not be read for this edition, and the statement has been removed
+    until it can be.
+  </p>
+  <p>
+    A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House
+    of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money
+    from Mr Black “in a gift that she wrote Epstein helped broker.”<Cite id="crimson-2025-review" /> A later Crimson
+    article said Harvard’s 2020 report did not include that gift. Professor New did not respond to the Crimson’s
+    requests for comment for that article, and neither did a University spokesperson.<Cite id="crimson-2025-poetry" />
+    The articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry
+    in America.
   </p>
   <Callout title="Two figures of $7.5 million that are not the same thing">
     <p>
-      The $7.5 million in Harvard’s review is the sum given by all introduced donors for Professor Nowak’s work.
-      Separately, in 2018 the Debra and Leon Black Family Foundation gave $7.5 million to fund fellowships for veterans
-      and serving military at Harvard Kennedy School and other Harvard schools.<Cite id="hks-2018-black" /> We found no
-      public record connecting the fellowship gift to Epstein, and this site does not treat it as part of the
-      introduced-donor pathway.
+      The $7.5 million in the Crimson’s account of Harvard’s review is the sum given to support Professor Nowak’s work
+      by donors Epstein introduced. Separately, on 18 October 2018 Harvard Kennedy School announced a $7.5 million gift
+      from the Debra and Leon Black Family Foundation for fellowships for U.S. veterans and active duty military
+      members at the Kennedy School, Harvard Business School and Harvard Law School.<Cite id="hks-2018-black" /> The
+      announcement does not mention Epstein. That is all it shows. This site found no source that connects the
+      fellowship gift to him, and does not treat it as one of the gifts described above.
     </p>
   </Callout>
-  <p>
-    Reporting in 2026 from the Justice Department release described further contacts around donations, including a 2014
-    biotechnology investment venture discussed between Epstein and Professor Church.<Cite id="cnn-2026-donations" /><Cite id="globe-2026-spotlight" />
-    A June 2026 letter from the ranking member of the House Judiciary Committee asserts that Harvard development staff
-    knew of and encouraged Epstein’s role in the Black gifts.<Cite id="raskin-2026" /> That is an assertion by the
-    letter’s authors. Harvard has not published a finding on it.
-  </p>
 
-  <h2 id="mit">Comparison: MIT Media Lab</h2>
+  <h2 id="mit">Comparison: MIT</h2>
   <p>
-    MIT’s commissioned review, by the law firm Goodwin Procter, found a different route to a similar end. MIT did take
-    Epstein’s money after his conviction: of ten gifts totalling $850,000 between 2002 and 2017, nine came after 2008,
-    $525,000 to the Media Lab and $225,000 to Professor Seth Lloyd.<Cite id="mit-2020-report" /> Three vice-presidents
-    learned of the gifts in 2013 and allowed them to continue on informal conditions, including
-    anonymity.<Cite id="mit-2020-report" /><Cite id="techreview-2020-mit" /> He visited the campus nine times between
-    2013 and 2017.<Cite id="mit-2020-report" />
+    On 10 January 2020 the Massachusetts Institute of Technology published the findings of a review by the law firm
+    Goodwin Procter. According to MIT’s news release, Epstein made ten gifts to MIT totalling $850,000 between 2002 and
+    2017. The earliest was $100,000 in 2002. The other nine were all made after his 2008 conviction and included
+    $525,000 to the MIT Media Lab and $225,000 to Seth Lloyd, a professor of mechanical engineering.<Cite id="mit-2020-report" />
+    The Media Lab turned down a further $25,000 that Epstein offered in February 2019.<Cite id="mit-2020-report" />
+  </p>
+  <h3>Who knew at MIT</h3>
+  <p>
+    The review concluded that MIT’s president was not aware that the Institute was accepting donations from a convicted
+    sex offender and had no role in approving them. It found that three vice presidents learned in 2013 of Epstein’s
+    donations to the Media Lab and of his status as a convicted sex offender. MIT then had no policy on controversial
+    gifts. The three approved later gifts under an informal framework of their own, which, in the report’s words,
+    required “that such donations remain relatively small and unpublicized.”<Cite id="mit-2020-report" /> MIT
+    Technology Review described the conditions as anonymity and no publicity by Epstein.<Cite id="techreview-2020-mit" />
   </p>
   <p>
-    The Media Lab’s director, Joi Ito, resigned in September 2019. Professor Lloyd was placed on paid leave and later
-    disciplined, and continued to teach.<Cite id="mit-2020-lloyd" /> In 2026, MIT’s student newspaper reported that
-    the newly released emails pointed to donor connections the 2020 review had not covered.<Cite id="tech-2026-mit" />
+    The release quotes two findings about those officials side by side. The first: “We find that no Senior Team member
+    violated any law, breached any MIT policy, or acted in pursuit of personal gain in connection with Epstein’s
+    donations.” The second: “Certain Senior Team members, however, made significant mistakes of judgment in deciding to
+    accept Epstein’s post-conviction donations.” The report says the three vice presidents were “acting in good
+    faith”. It also says that, because MIT had no policy at the time, the decision “cannot be judged to be a policy
+    violation”, and that it “was the result of collective and significant errors in judgment that resulted in serious
+    damage to the MIT community.”<Cite id="mit-2020-report" />
+  </p>
+  <p>
+    Epstein visited MIT nine times between 2013 and 2017. The release says the visits were unknown to any member of
+    MIT’s senior leadership, and that the visits and all the gifts made after the conviction “were driven by either
+    former Media Lab director Joi Ito or professor of mechanical engineering Seth Lloyd, and not by the MIT
+    administration or the Office of Resource Development.”<Cite id="mit-2020-report" />
+  </p>
+  <h3>The Media Lab’s director and Professor Lloyd</h3>
+  <p>
+    Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported.<Cite id="mit-2020-report" /><Cite id="techreview-2020-mit" />
+    The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and
+    pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse.<Cite id="mit-2020-report" />
+  </p>
+  <p>
+    Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he
+    purposefully did not alert MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that
+    he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was
+    placed on paid administrative leave when the findings were published.<Cite id="mit-2020-report" />
+  </p>
+  <p>
+    MIT’s Provost announced the outcome on 18 December 2020. A majority of a five-member faculty panel found that, in
+    connection with the 2012 donations, Professor Lloyd violated MIT’s conflict of interest policy by failing to inform
+    MIT that Epstein was a convicted sex offender, and in doing so violated its policy on faculty misconduct. A
+    minority “could not conclude one way or the other” that the conflict of interest policy was violated. The full
+    panel found that he violated no policy in accepting the 2005–2006 gift or the 2017 donation. It did not find that
+    he tried to circumvent MIT’s vetting process or that he sought to conceal the donor’s name. The Provost imposed
+    five years of restrictions on his compensation, on soliciting donors and foundations, on advising first-year
+    undergraduates and on other faculty privileges, and required him to undergo training on professional conduct
+    “before resuming certain activities on campus, including teaching.” The Provost wrote that Professor Lloyd knew
+    the outcome would be made public and “understands and accepts” that it should be.<Cite id="mit-2020-lloyd" />
+  </p>
+  <h3>Gifts from other donors to MIT</h3>
+  <p>
+    In 2014 Epstein claimed that he had arranged an anonymous $2 million gift to the Media Lab from Bill Gates and an
+    anonymous $5 million gift from Mr Black. According to the release, Goodwin Procter “did not find evidence to
+    support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” It quotes the report:
+    “We did not find any evidence that the money donated by Gates or Black actually was Epstein’s money — that is,
+    there is no evidence that Gates and Black acted to ‘launder’ Epstein’s money.”<Cite id="mit-2020-report" /> MIT
+    Technology Review reported that the investigators repeated a denial by the Gates Foundation and were not able to
+    reach Mr Black’s representatives.<Cite id="techreview-2020-mit" />
+  </p>
+  <p>
+    On 19 February 2026 The Tech, MIT’s student newspaper, reported on emails in the Justice Department’s release. It
+    wrote that they “appear to contradict” the statement by Mr Gates’s representatives, recorded in the 2020 report,
+    that his support for MIT had “always been completely independent of Mr. Epstein”. It also wrote that the documents
+    confirmed an anonymous $5 million donation to the Media Lab from Mr Black’s family foundation and “appeared to
+    confirm Epstein’s involvement” in it. The Tech said the 2020 report “did not conclusively address” whether
+    Epstein’s claim about that gift was true. It also relayed a 2020 statement by a spokesperson for Mr Black that “no
+    one from the investigation” had contacted him and that suggestions he did not cooperate were “categorically
+    false.”<Cite id="tech-2026-mit" /> The article records no new comment from Mr Gates, Mr Black or MIT. It reports
+    on who helped to arrange the gifts. It does not report that the money was Epstein’s.
   </p>
   <div class="table-wrap full">
     <table class="stack">
-      <caption>How the two institutions differed</caption>
+      <caption>How the two records differ, from the documents read</caption>
       <thead><tr><th>Question</th><th>Harvard</th><th>MIT</th></tr></thead>
       <tbody>
-        <tr><th>Direct gifts after 2008?</th><td data-label="Harvard">No</td><td data-label="MIT">Yes, nine gifts</td></tr>
-        <tr><th>Introduced-donor gifts?</th><td data-label="Harvard">$9.5 million documented</td><td data-label="MIT">Outside the 2020 report’s findings; raised in 2026 reporting</td></tr>
-        <tr><th>Who knew?</th><td data-label="Harvard">Review found no evidence that University leadership knew of the Program’s website page about him</td><td data-label="MIT">Three vice-presidents knew from 2013</td></tr>
-        <tr><th>Physical access</th><td data-label="Harvard">Key card and office; more than 40 visits</td><td data-label="MIT">Nine visits, as a guest</td></tr>
+        <tr><th>Epstein’s own gifts after 2008</th><td data-label="Harvard">None accepted, the review found</td><td data-label="MIT">Nine gifts, including $525,000 to the Media Lab and $225,000 to Professor Lloyd</td></tr>
+        <tr><th>Gifts from donors he introduced or claimed to have arranged</th><td data-label="Harvard">$7.5 million and $2 million to support two professors’ work, as the Crimson reported from the review</td><td data-label="MIT">He claimed to have arranged $2 million and $5 million; the 2020 review found no evidence the money was his; 2026 reporting on released emails indicates he helped coordinate the gifts</td></tr>
+        <tr><th>Who knew</th><td data-label="Harvard">Development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it</td><td data-label="MIT">Three vice presidents knew of his gifts and his conviction from 2013; the president was not aware</td></tr>
+        <tr><th>Policy finding</th><td data-label="Harvard">No policy was violated in this regard, because there was none</td><td data-label="MIT">No senior team member violated any law or MIT policy; some made “significant mistakes of judgment”</td></tr>
+        <tr><th>Visits after the conviction</th><td data-label="Harvard">More than 40 to one program’s offices, 2010 to 2018, by the review’s estimate</td><td data-label="MIT">Nine, 2013 to 2017, unknown to senior leadership</td></tr>
       </tbody>
     </table>
   </div>
+  <p class="small muted sans">Sources for this table are the passages cited above and in the <a href="/comparison/">comparison table</a>.</p>
 
-  <h2 id="why">Why this matters to a reader</h2>
+  <h2 id="changes">What each institution said it would change</h2>
   <p>
-    For a prospective student or an alumnus, the useful question is how a university’s controls work in practice. In
-    both cases a central rule or decision existed, and the relationship continued at the level of an individual
-    laboratory. Harvard’s review responded by recommending clearer gift policies and donor vetting.<Cite id="bacow-2020" />
-    Whether those changes are sufficient is a judgement this site leaves to the reader.
+    Both reviews found that no written policy covered the situation, and both recommended one. Harvard’s General Counsel
+    recommended more formal communication of decisions to refuse a donor and a wider remit for the Gift Policy
+    Committee.<Cite id="bacow-2020" /> MIT’s president listed policies and processes for decisions about controversial
+    donors first among five requirements for action.<Cite id="mit-2020-report" /> Whether those changes are sufficient
+    is a judgement this site leaves to the reader.
   </p>
+
+  <h2 id="not-shown">What the record does not show</h2>
+  <ul>
+    <li>The documents read do not show that any gift from an introduced donor was Epstein’s own money. Harvard’s review reported the donors’ statements that the money was theirs and found nothing to the contrary. MIT’s review found no evidence that the Gates or Black gifts were his money.<Cite id="bacow-2020" /><Cite id="mit-2020-report" /></li>
+    <li>The cover letter does not name the introduced donors, state the amounts they gave, or date the gifts. The amounts come from the Crimson’s account of the report. The dates “2010 to 2015” and “2011 to 2015” come from CNN and from the congressional letter.</li>
+    <li>No document read states how much of the $7.5 million came from any one donor.</li>
+    <li>The documents read contain no finding that a development officer encouraged Epstein’s involvement. That word is the congressional letter’s.</li>
+    <li>Harvard’s second review, opened in November 2025 and widened in February 2026 to include donors, had published no findings in the sources read for this page, the latest of which is dated 17 June 2026. Harvard has not said which donors are within it.<Cite id="hm-2026-probe" /><Cite id="crimson-2026-raskin" /></li>
+  </ul>
 </Base>

@@ -8,11 +8,11 @@ import Callout from '../components/Callout.astro';
 <Base
   terms
   title="The DNA and genetics record"
-  description="A claim-by-claim ledger of the DNA-related material in the public record: the 2014 sequencing, 23andMe kits, the Southern Trust informatics claim and the Zorro Ranch account, each marked as stated intent, documented activity or verified implementation."
+  description="A claim-by-claim ledger of the DNA-related material in the sources we have read: the 2014 sequencing invoice, enrolment in the Personal Genome Project, orders of consumer test kits, the Southern Trust allegation and a reported remark, each marked as stated intent, documented activity or verified implementation."
   eyebrow="DNA and genetics continuum"
-  lede="Several DNA-related items appear in the record. Read together without care, they can look like a programme. Read one at a time, they are a small sequencing job, some consumer test kits, a business description later alleged to be false, and a second-hand account of an idea."
-  reviewed="2026-11-20"
-  basis="Justice Department releases as reported; U.S. Virgin Islands filings"
+  lede="Several DNA-related items appear in the record. This page takes them one at a time and says what each source reports: a $2,000 payment for sequencing, enrolment in a research study, orders of consumer test kits, an allegation about a company’s tax benefits, and a remark reported at second hand."
+  reviewed="2026-12-15"
+  basis="CNN, STAT and SFGate reporting on Justice Department releases; a U.S. Virgin Islands Department of Justice press release; the statute text"
 >
   <h2 id="discipline">The three-state discipline</h2>
   <p>Each item on this page is placed in one of three states, and never promoted without a source.</p>
@@ -21,111 +21,160 @@ import Callout from '../components/Callout.astro';
     <li><State s="activity" />: a record shows something was done.</li>
     <li><State s="verified" />: an official finding or independent result confirms the act and its outcome.</li>
   </ul>
-  <p>No DNA-related item in this record reaches the third state.</p>
+  <p>No DNA-related item on this page reaches the third state.</p>
+
+  <Callout title="What changed in this edition" plain>
+    <p>
+      This page was rewritten on 15 December 2026 after each source was checked against its original text. Several
+      items in the first edition rested on sources we could not open: a syndicated New York Post article about test
+      kits sent to named individuals (the link no longer works), the New York Times article of July 2019, a book used
+      for comparison, the U.S. Virgin Islands complaint and a local news report. Statements that depended only on
+      those sources have been removed until the originals can be checked.
+    </p>
+  </Callout>
 
   <h2 id="ledger">Ledger</h2>
   <div class="table-wrap full">
     <table class="stack">
-      <caption>DNA-related items in the public record</caption>
-      <thead><tr><th>Item</th><th>Date</th><th>Evidence state</th><th>What the record supports</th><th>Grade</th></tr></thead>
+      <caption>DNA-related items in the sources read</caption>
+      <thead><tr><th>Item</th><th>Date</th><th>Evidence state</th><th>What the source reports</th><th>Grade</th></tr></thead>
       <tbody>
-        <tr><th>Exome and fibroblast sequencing</th><td data-label="Date">June 2014</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the record supports">A $2,000 initial charge on an invoice from Dr Joseph Thakuria, who says a cheque for that amount was paid.<Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>Stem-cell, gene-editing and “Venus” proposals</th><td data-label="Date">June 2014</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the record supports">Priced on the same invoice, to a total of $193,400. No record of payment or performance.<Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>Cell lines from a tissue sample</th><td data-label="Date">2013</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the record supports">Created within a research study in which he was enrolled as a subject; current whereabouts unknown.<Cite id="stat-2026-mystery" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>23andMe kits for Woody Allen and Soon-Yi Previn</th><td data-label="Date">September 2016</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the record supports">An email says kits arrived and would be delivered. Epstein replied “great.”<Cite id="nypost-2026-kits" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>23andMe kits for Noam and Valeria Chomsky</th><td data-label="Date">April 2017</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the record supports">A request from Karyna Shuliak; two kits bought on Amazon and shipped.<Cite id="nypost-2026-kits" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>Bulk 23andMe order for colleagues of Sultan Ahmed bin Sulayem</th><td data-label="Date">Summer 2017</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the record supports">An order placed by an assistant; the company queried its size and cancelled it under its U.S.-use terms.<Cite id="sfgate-2026-kits" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>Southern Trust “biomedical and financial informatics”</th><td data-label="Date">November 2012</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the record supports">A description given to a tax-incentive commission. The government later alleged the company did no such work.<Cite id="usvi-complaint" /></td><td data-label="Grade"><Grade g="A1" /></td></tr>
-        <tr><th>Zorro Ranch insemination idea</th><td data-label="Date">Early 2000s onward</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the record supports">Reported as something he told people. The fullest account is second-hand. The Times reported no evidence it was acted on.<Cite id="nyt-2019-seed" /></td><td data-label="Grade"><Grade g="B2" /></td></tr>
+        <tr><th>Payment for exome and fibroblast sequencing</th><td data-label="Date">June 2014</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">An initial $2,000 on an invoice from Dr Joseph Thakuria. CNN reports that Epstein’s staff sent a $2,000 cheque the same day, and Dr Thakuria confirmed a cheque for that amount. CNN states that he is not accused of any wrongdoing.<Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
+        <tr><th>Stem-cell, whole-genome, gene-editing and “Venus” proposals</th><td data-label="Date">June 2014</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">Priced on the same invoice, to a total of $193,400. CNN did not find a record of payment for them.<Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
+        <tr><th>Enrolment in the Personal Genome Project</th><td data-label="Date">By summer 2013</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">Dr Thakuria told CNN that Epstein was enrolled as a research subject. STAT reported a dispute over his sample among the project’s staff in summer 2013.<Cite id="cnn-2026-thakuria" /><Cite id="stat-2026-tissue" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
+        <tr><th>Cell lines containing his DNA</th><td data-label="Date">2013</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">STAT reported that documents in the Justice Department release showed the cell lines were created as part of the study. The article is readable only in part.<Cite id="stat-2026-mystery" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
+        <tr><th>23andMe kits ordered from Amazon</th><td data-label="Date">March 2017</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">Ordered by an assistant, with a note that they were “for Jeffrey to give as gifts”. SFGate says it is unclear who received them.<Cite id="sfgate-2026-kits" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
+        <tr><th>Order of 30 23andMe kits for Sultan Ahmed bin Sulayem</th><td data-label="Date">Summer 2017</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">An assistant attempted the order. The company asked about it and cancelled it around July 2017.<Cite id="sfgate-2026-kits" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
+        <tr><th>Southern Trust Company’s tax benefits</th><td data-label="Date">Settled November 2022</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">The Government of the Virgin Islands alleged that the company made fraudulent misrepresentations about its qualifications for the benefits. The case settled. No court ruled on the allegation.<Cite id="usvi-2022-settlement" /></td><td data-label="Grade"><Grade g="A1" /></td></tr>
+        <tr><th>Reported insemination idea</th><td data-label="Date">Early 2000s</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">STAT and CNN describe a 2019 New York Times report. We have not yet checked the Times article against the original.<Cite id="stat-2019-church" /><Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="B2" /></td></tr>
       </tbody>
     </table>
   </div>
 
-  <h2 id="sequencing">Limited personal sequencing</h2>
+  <h2 id="sequencing">Personal sequencing and the research study</h2>
   <p>
-    The only place the record shows genetic analysis of Epstein’s own material is the June 2014 invoice. Two items,
-    $1,000 each, covered sequencing of his exome and of stored fibroblasts.<Cite id="cnn-2026-thakuria" /> The
-    <a href="/harvard-medical-school/#invoice">Harvard Medical School page</a> sets out the full invoice and the
-    statements of those involved.
+    CNN reported, from emails in the Justice Department release, that a June 2014 invoice from Dr Joseph Thakuria,
+    then a senior doctor at Massachusetts General Hospital, included an initial $2,000: $1,000 to sequence the exome
+    and $1,000 to sequence fibroblasts. CNN reports that Epstein’s staff sent a $2,000 cheque the same day. For the
+    further projects on the invoice, CNN says it did not find a record of Epstein paying. It reports that emails
+    continued until at least 2015 and that Epstein’s assistants sought to follow up on the initial work. It does not
+    say whether results were delivered.<Cite id="cnn-2026-thakuria" />
+  </p>
+  <p>
+    Dr Thakuria told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, that a
+    $2,000 cheque was provided to cover DNA sequencing, and that early discussions about Epstein funding research
+    “never materialized”. He said he regrets not having known more at the time about Epstein’s background and the
+    extent of his crimes. CNN states that neither he nor Professor George Church, who leads the project, has been
+    accused of wrongdoing, and that Professor Church did not return its request for comment.<Cite id="cnn-2026-thakuria" />
+    The <a href="/harvard-medical-school/#invoice">Harvard Medical School page</a> sets out the full invoice, the
+    2013 dispute over the sample and the statements of those involved.
   </p>
 
   <h2 id="kits">Commercial test kits</h2>
   <p>
-    The Justice Department release contains emails in which Epstein’s staff buy and send 23andMe consumer kits as gifts.
-    The best known is from April 2017, written by Karyna Shuliak:
-  </p>
-  <blockquote>
-    <p>“Jeffrey would like to send 2 genetic kits from 23 and me to Noam and Valeria Chomsky, please. Could you please arrange that? I believe we have extra kits in the oval room closet, right?”</p>
-    <footer>Email of April 2017, as quoted from the Justice Department release<Cite id="nypost-2026-kits" /></footer>
-  </blockquote>
-  <p>
-    The reply said two kits bought on Amazon had been shipped. An accountant, Bella Klein, asked that Epstein’s email be
-    kept as backup for reimbursement.<Cite id="nypost-2026-kits" />
+    SFGate reported on 3 February 2026, from emails released by the Justice Department, on two orders of 23andMe
+    consumer test kits placed by Epstein’s former executive assistant.<Cite id="sfgate-2026-kits" />
   </p>
   <p>
-    In summer 2017 an assistant, Lesley Groff, placed a much larger order connected to Sultan Ahmed bin Sulayem and
-    explained that he wanted kits for colleagues. 23andMe’s support staff questioned the volume and cancelled the order
-    because its terms required use in the United States. Later correspondence says kits were nonetheless put on a flight
-    to Dubai.<Cite id="sfgate-2026-kits" /> Accounts differ on the size of the order, from “over two dozen” to thirty
-    kits costing a little over $6,000.
+    The first was in March 2017. The assistant ordered several kits from Amazon, with a handwritten note that they
+    were “for Jeffrey to give as gifts”. SFGate says: “It’s unclear who received the tests ordered off Amazon and
+    what they were used for.”<Cite id="sfgate-2026-kits" />
+  </p>
+  <p>
+    The second was around the summer of 2017. The assistant attempted to order 30 Health and Ancestry Service kits,
+    at $199 each and just over $6,000 in all, for Sultan Ahmed bin Sulayem, the chief executive of DP World, to be
+    delivered to Epstein’s New York house. The size of the order prompted a 23andMe representative to ask about its
+    intended use. According to the emails, the reply was that Mr bin Sulayem was interested in his ancestry, had
+    received his own kit from Epstein as a gift, and wanted to give kits to his co-workers “so they too may enjoy
+    investigating their ancestry”. The assistant wrote that the kits were loaded onto an Emirates flight to Dubai
+    because he “did not want to wait any longer”. Around July 2017 the 23andMe employee cancelled the order, saying
+    that under the terms of service the kits had to be used in the United States. SFGate does not explain how these
+    two points fit together.<Cite id="sfgate-2026-kits" />
+  </p>
+  <p>
+    A 23andMe representative told SFGate that a compliance review of large orders is standard protocol, meant to
+    prevent unauthorised reselling. The article records no comment from Mr bin Sulayem or the assistant and does not
+    say whether either was asked.<Cite id="sfgate-2026-kits" />
   </p>
   <Callout title="What the kit emails do and do not show" plain>
     <p>
-      They show staff buying and posting an ordinary retail product. They do not describe a research protocol, the
-      collection or pooling of results, or any link to the 2014 sequencing or to Southern Trust. Nothing in them shows
-      whether a recipient used a kit, and receiving one implies nothing about the recipient.
+      As SFGate reports them, the emails show an office ordering an ordinary retail product, with ancestry gifts as
+      the stated purpose. The article describes no research protocol and no collection of results, and it does not
+      relate the orders to the 2014 sequencing or to anything at Harvard. It does not say whether anyone used a kit.
+      Mr bin Sulayem appears on this page only as the person for whom an order was placed. Being offered or sent a
+      consumer test kit implies nothing about the person who receives it.
+    </p>
+    <p>
+      The first edition of this page named other people as recipients of kits, on the strength of an article we can
+      no longer open. Neither SFGate nor the Boston Globe’s February 2026 report mentions them in this connection.
+      Those statements have been removed.
     </p>
   </Callout>
 
   <h2 id="southern-trust">Southern Trust Company</h2>
   <p>
-    In November 2012 Epstein and his lawyer appeared before the U.S. Virgin Islands Economic Development Commission and
-    described Southern Trust Company as providing consulting in “biomedical and financial informatics.” In 2013 the
-    company received a ten-year package of tax incentives.<Cite id="source-2022-settlement" />
+    On 30 November 2022 the Attorney General of the U.S. Virgin Islands announced a settlement of the Government’s
+    civil enforcement action against Epstein’s estate, its two co-executors and ten entities Epstein created. The
+    press release says the defendants will pay $105 million in cash plus half the proceeds of the sale of Little St.
+    James. It says the settlement “also will return” more than $80 million in economic development tax benefits. The
+    release does not itemise the $80 million separately from the $105 million.<Cite id="usvi-2022-settlement" />
   </p>
   <p>
-    In its lawsuit against the estate, the territory’s Attorney General alleged that Southern Trust made fraudulent
-    misrepresentations to obtain those benefits, and that it appeared to have had no clients and performed no visible
-    informatics services.<Cite id="usvi-complaint" /> The case settled in November 2022 for more than $105 million.
-    The government said the settlement would also return more than $80 million in tax benefits.<Cite id="usvi-2022-settlement" />
+    On Southern Trust the release says: “The Government alleged that Southern Trust Company, an Epstein company, made
+    fraudulent misrepresentations to the Virgin Islands Economic Development Authority regarding its qualifications
+    for EDC tax benefits.”<Cite id="usvi-2022-settlement" /> That is an allegation by the Government in a case that
+    was settled. No court ruled on it. The release is the Government’s own account. It does not say that the
+    defendants admitted liability, and it carries no statement from them.
   </p>
   <p>
-    These are allegations in a complaint that ended in a settlement. No court ruled on them. For present purposes the
-    relevant point is narrower: there is no public output, paper, product or dataset showing that Southern Trust
-    did genetic work of any kind.
+    The release does not describe Southern Trust’s business. The first edition of this page gave further detail about
+    how the company described its work and about what the complaint alleged. That detail came from the complaint and
+    from a local news report, neither of which we have yet been able to check against the original. It has been
+    removed until we can. Nothing in the sources read for this page reports that Southern Trust carried out genetic
+    work.
   </p>
 
-  <h2 id="zorro">The Zorro Ranch account</h2>
+  <h2 id="reported-remark">A reported idea, at second hand</h2>
   <p>
-    In July 2019 the New York Times reported that Epstein had told scientists and others of a wish to have women
-    inseminated at his New Mexico ranch. The most specific version came from the author Jaron Lanier, who was relaying
-    what a scientist had told him at a dinner. He did not hear it from Epstein. The Times reported that there was no
-    evidence the idea came to anything.<Cite id="nyt-2019-seed" />
+    Two of the articles read for this page refer to a July 2019 report in the New York Times. STAT wrote in August
+    2019: “According to the New York Times, Epstein hoped that multiple women would be inseminated with his sperm.”
+    STAT dated this to the early 2000s. Professor Church told STAT that he knew nothing about it: “I never heard
+    anything about it.”<Cite id="stat-2019-church" /> CNN wrote in 2026 that Epstein “reportedly had discussions with
+    scientists where he mulled using his own genes to seed a new human race”.<Cite id="cnn-2026-thakuria" />
   </p>
-  <p>We grade the newspaper’s reporting A2 and the relayed account B2. It is evidence of something said.</p>
-
-  <h2 id="calibration">Outside calibration</h2>
   <p>
-    How much weight should a stated plan carry? One reference point is the Repository for Germinal Choice, a California
-    sperm bank that opened in 1980 with the stated aim of producing gifted children, and to which the Times account
-    compared the ranch idea. The journalist David Plotz traced its history and found that it produced about 215
-    children and did not produce what its founder promised.<Cite id="plotz-2005" /> Even an implemented plan of this
-    kind did not do what its author said it would. An unimplemented one deserves less weight still.
+    We have not yet checked the Times article against the original, so this page gives only what STAT and CNN say
+    about it, and grades the item B2. It is a report of something said. Neither STAT nor CNN reports that anything
+    was done.
   </p>
 
   <h2 id="law">The legal boundary: GINA</h2>
   <p>
-    The Genetic Information Nondiscrimination Act of 2008 bars health insurers and employers with fifteen or more
-    employees from using genetic information in coverage or employment decisions.<Cite id="gina-statute" /> It does not
-    extend to life, disability or long-term-care insurance, and it does not create a general right of privacy in
-    genetic data.<Cite id="nsgc-gina" /> It would bear on the material here only if a covered insurer or employer used
-    someone’s results against them. No source reviewed alleges that.
+    The Genetic Information Nondiscrimination Act of 2008 is described in its long title as an Act “to prohibit
+    discrimination on the basis of genetic information with respect to health insurance and employment”. Title II
+    makes it an unlawful employment practice for an employer to discriminate against an employee because of genetic
+    information, or to “request, require, or purchase” genetic information about an employee or a family member,
+    subject to listed exceptions. It defines “employer” by reference to Title VII of the Civil Rights Act of 1964.
+    It also requires employers and similar bodies that hold genetic information to keep it as a confidential medical
+    record.<Cite id="gina-statute" />
+  </p>
+  <p>
+    The copy of the statute we read is the one published by the Equal Employment Opportunity Commission, which omits
+    Title I, the part on health insurance. That text does not mention life, disability or long-term-care insurance.
+    The first edition of this page said, citing a fact sheet we have not yet checked against the original, that the
+    Act does not extend to those kinds of insurance. Treat that point as not yet checked.<Cite id="gina-statute" />
+  </p>
+  <p>
+    None of the sources read for this page alleges a violation of the Act in connection with the material here.
   </p>
 
   <h2 id="assessment">Assessment</h2>
   <p>
-    The items sit side by side and do not connect. The record shows no shared database, no research output and no
-    operational programme. It shows one $2,000 sequencing job, proposals that went unfunded, retail kits sent as gifts,
-    a business description that drew a fraud allegation, and a reported remark.
+    The sources read for this page do not relate these items to one another, except that CNN and STAT both place the
+    2014 invoice and the 2013 sample within Epstein’s participation in the Personal Genome Project. None of them
+    reports a shared database, a research output or an operating programme. What they report is a $2,000 payment for
+    sequencing, further proposals for which CNN found no record of payment, enrolment in a research study in which
+    cell lines were created, two orders of retail test kits, an allegation about a company’s tax benefits that ended
+    in a settlement, and a remark reported at second hand.
   </p>
 </Base>
