@@ -1,0 +1,333 @@
+---
+import Base from '../layouts/Base.astro';
+import Cite from '../components/Cite.astro';
+import Grade from '../components/Grade.astro';
+import Callout from '../components/Callout.astro';
+import Timeline from '../components/Timeline.astro';
+import { reviews } from '../data/timelines';
+---
+<Base
+  terms
+  termExclude={["sexual-assault-clery"]}
+  title="Harvard’s reviews of its Epstein connections"
+  description="What Harvard has said and published about its own reviews of Jeffrey Epstein’s connections to the University: the September 2019 announcement, the May 2020 General Counsel report, the review opened in November 2025, and the questions raised about each."
+  eyebrow="Harvard · Institutional response"
+  lede="Harvard has reviewed its connections to Jeffrey Epstein twice. The first review reported on 1 May 2020. The second opened in November 2025, was widened in February 2026, and had published no findings in any source we found through 15 December 2026."
+  reviewed="2026-12-15"
+  basis="Harvard’s own statements; reporting by the Harvard Crimson and Harvard Magazine"
+>
+  <Callout title="How this page treats individuals" plain>
+    <p>
+      This page is about the reviews: who ran them, what they covered and what they published. It does not set out
+      the conduct of individual faculty members or donors. Where a person is named, it is because a review or an
+      established news outlet named them, and their response is given in the same paragraph. A review that is still
+      open has made no finding about anyone.
+    </p>
+  </Callout>
+
+  <h2 id="timeline">Timeline</h2>
+  <Timeline events={reviews} id="reviews" label="Timeline of Harvard’s reviews of its Epstein connections" />
+
+  <h2 id="2019">September 2019: the President’s announcement</h2>
+  <p>
+    On 12 September 2019 President Lawrence Bacow wrote to the Harvard community. He said he had asked two weeks
+    earlier for a review of Epstein’s donations, and that the review was continuing. He wrote that Harvard’s
+    decentralization made such a review “more complicated than it would be at some other institutions.”<Cite id="harvard-2019-bacow" />
+  </p>
+  <p>The message reported what the review had found to that date.<Cite id="harvard-2019-bacow" /></p>
+  <ul>
+    <li>Epstein made a number of gifts between 1998 and 2007. The largest was $6.5 million in 2003 for the Program for Evolutionary Dynamics. Other gifts totaled approximately $2.4 million, “based on current information.”</li>
+    <li>Each gift predated his guilty plea in June 2008. The review had found no gift received after the plea, and Harvard had “specifically rejected a gift from Epstein following his conviction in 2008.”</li>
+    <li>One current-use fund and one small endowment in the Faculty of Arts and Sciences held an unspent balance of $186,000. Harvard would redirect it to organizations that support victims of human trafficking and sexual assault.</li>
+    <li>Stephen Kosslyn, a former faculty member who had received support from Epstein, had designated him a Visiting Fellow in the Department of Psychology in 2005. Harvard was seeking to learn more from Dr. Kosslyn, who no longer worked at the University.</li>
+    <li>Gifts made by other donors at Epstein’s suggestion would be looked at as part of the review.</li>
+  </ul>
+  <p>
+    President Bacow also said he would convene a group to review how Harvard vets donors, and that he hoped to work
+    with peer institutions. He wrote: “I profoundly regret Harvard’s past association with him.”<Cite id="harvard-2019-bacow" />
+    The Crimson reported that the message did not say what the gift rejected after 2008 had been.<Cite id="crimson-2019-bacow-announce" />
+  </p>
+  <p>
+    In November 2019 the Crimson reported that Diane Lopez, Harvard’s Vice President and General Counsel, had
+    announced weeks after the President’s message that her office would lead the investigation. President Bacow told
+    the newspaper he would not put “an artificial date” on its completion, and did not say explicitly whether the
+    findings would be made public. He described a separate review of gift policies as “more substantial” than earlier
+    ones.<Cite id="crimson-2019-gift-review" />
+  </p>
+
+  <h2 id="2020">The May 2020 review</h2>
+  <p>
+    Harvard published the report on 1 May 2020, with a message from the President and a cover letter from the General
+    Counsel.<Cite id="bacow-2020" /> The report itself could not be retrieved for this site, so the account below
+    rests on the cover letter, which the President’s message reproduces, and on the Crimson’s and Harvard Magazine’s
+    reports of the same day.
+  </p>
+
+  <h3 id="2020-who">Who conducted it</h3>
+  <p>
+    The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office
+    of the General Counsel.”<Cite id="bacow-2020" /> The Crimson and the Dean of the Faculty of Arts and Sciences
+    identified the outside firm as Foley Hoag.<Cite id="crimson-2020-report" /><Cite id="hm-2020-report" />
+  </p>
+  <p>
+    The review was not independent of the University, and the cover letter addresses that in a footnote. It says:
+    “It was not necessary for the Harvard Corporation to engage independent counsel for this review because none of
+    the officers or other relevant senior officials currently in office made any decisions regarding accepting gifts
+    from Epstein, given the 2008 decision not to accept gifts from him.” The General Counsel added that she had been
+    a line attorney in the office from 1994 to 2011 “with no particular responsibility for advising about gift
+    acceptance.”<Cite id="bacow-2020" />
+  </p>
+
+  <h3 id="2020-scope">Scope and method</h3>
+  <p>
+    The cover letter names “three principal areas of focus”: Epstein’s donations to Harvard, his appointment as a
+    Visiting Fellow, and his relationship with the Program for Evolutionary Dynamics. The reviewers interviewed more
+    than 40 people inside and outside the University and searched more than 250,000 pages of documents, including
+    email. The General Counsel also set up a way for people to give information, by name or anonymously.<Cite id="bacow-2020" />
+  </p>
+
+  <h3 id="2020-findings">Main findings</h3>
+  <ul>
+    <li><strong>Gifts.</strong> Before his 2008 conviction Epstein gave $9,179,000 to support Harvard faculty and programs. The gifts were made between 1998 and 2007. Most were between $10,000 and $200,000, and one, in 2003, was $6.5 million.<Cite id="bacow-2020" /></li>
+    <li><strong>After 2008.</strong> Harvard did not accept donations from Epstein after his conviction. The review found this was “based on deliberate decisions” by senior officials. President Drew Faust decided in 2008 that Harvard should no longer accept his gifts. In 2013 the Dean of the Faculty of Arts and Sciences, Michael D. Smith, denied a request from several faculty members to reconsider.<Cite id="bacow-2020" /></li>
+    <li><strong>Introduced donors.</strong> After 2008 Epstein continued to try to interest other donors in research at Harvard. Two faculty members received funding from donors he had introduced. For one donor, the review established that Epstein or his associates helped to facilitate the gift transactions. Both donors told the review that the decisions and the money were their own, and the review “did not reveal information that would establish anything to the contrary.”<Cite id="bacow-2020" /> The Crimson reported the amounts as $7.5 million for Professor Martin Nowak’s work and $2 million for Professor George Church’s, and that the review did not find evidence that Epstein “directed” the gifts.<Cite id="crimson-2020-report" /></li>
+    <li><strong>Development staff.</strong> Development officers “knew about Epstein’s continued involvement in encouraging others to donate to Harvard and did not take steps to discourage these efforts despite knowing that gifts would not be welcome from him.”<Cite id="bacow-2020" /></li>
+    <li><strong>Visiting Fellow.</strong> In 2005 the chair of the Psychology Department, Dr. Stephen Kosslyn, recommended Epstein’s admission as a Visiting Fellow. Epstein had given $200,000 between 1998 and 2002 to support Dr. Kosslyn’s work. The application process did not ask about conflicts of interest and the donations were not disclosed in the paperwork. The review concluded that Epstein “lacked the academic qualifications Visiting Fellows typically possess.” He was admitted again for 2006–07 and withdrew after his arrest.<Cite id="bacow-2020" /> Dr. Kosslyn did not respond to the Crimson’s request for comment on the day of the report.<Cite id="crimson-2020-report" /> The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.<Cite id="crimson-2026-hms-rating" /></li>
+    <li><strong>Program for Evolutionary Dynamics.</strong> The review could not fix the number of visits but understood that Epstein came to the Program’s offices more than 40 times between 2010 and 2018. It “did not find evidence that Epstein engaged with undergraduate students during these visits (or during his time as a Visiting Fellow).”<Cite id="bacow-2020" /> The detail is on the <a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a> page.</li>
+  </ul>
+
+  <h3 id="2020-policy">What the review said did and did not violate policy</h3>
+  <div class="table-wrap full">
+    <table class="stack">
+      <caption>The General Counsel’s cover letter, 1 May 2020, as reproduced in the President’s message.</caption>
+      <thead><tr><th>Conduct</th><th>What the letter says</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><th>Relationships with Epstein that continued after his conviction</th><td data-label="What the letter says">“These relationships in and of themselves did not violate Harvard policies.”</td><td data-label="Source"><Grade g="A1" /><Cite id="bacow-2020" /></td></tr>
+        <tr><th>Development officers not discouraging his efforts to encourage other donors</th><td data-label="What the letter says">“No one violated any Harvard policy in this regard, as there is none; a matter we recommend be rectified.”</td><td data-label="Source"><Grade g="A1" /><Cite id="bacow-2020" /></td></tr>
+        <tr><th>Inviting Epstein to campus</th><td data-label="What the letter says">“Did not violate any Harvard policies.”</td><td data-label="Source"><Grade g="A1" /><Cite id="bacow-2020" /></td></tr>
+        <tr><th>His access to the Program’s offices, his treatment on its website, and “interactions concerning one grant application”</th><td data-label="What the letter says">These “do implicate Harvard policies.” The letter left the question of violation to the Faculty of Arts and Sciences.</td><td data-label="Source"><Grade g="A1" /><Cite id="bacow-2020" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="2020-recommendations">Recommendations</h3>
+  <p>The cover letter summarizes four.<Cite id="bacow-2020" /></p>
+  <ol>
+    <li>Decisions not to accept a gift, or gifts from a particular donor, need “a more formal communication mechanism,” and development officers and affected faculty need to be told of them and whether they are “irrevocable or time-limited.” The letter notes that Harvard had already created a reporting line between school fundraising officers and the Vice President for Alumni Affairs and Development.</li>
+    <li>The Gift Policy Committee should “expand the universe of gifts and donors to be evaluated” and tell faculty, chairs, deans and development staff the criteria for review.</li>
+    <li>The Faculty of Arts and Sciences should consider further controls on Visiting Fellow appointments, so that conflicts of interest are disclosed and candidates who pose a conflict or lack basic qualifications are independently reviewed.</li>
+    <li>The Faculty should determine whether the actions described concerning the Program “constitute violations of Harvard’s policies, and if so, what further action should be taken.”</li>
+  </ol>
+
+  <h3 id="2020-after">What Harvard did with them</h3>
+  <p>
+    President Bacow wrote that he had told his senior team to begin implementing the recommendations “as soon as
+    possible.” Provost Alan Garber, as chair of the Gift Policy Committee, was to lead work on the review of potential
+    gifts, and Vice President Brian Lee was to carry it into development practice. A separate review had found
+    $200,937 of Epstein’s gifts unspent, and that sum was divided equally between My Life My Choice and Girls
+    Educational &amp; Mentoring Services. The President wrote that the report “describes principled decision-making
+    but also reveals institutional and individual shortcomings that must be addressed.”<Cite id="bacow-2020" />
+  </p>
+  <p>
+    <strong>Gift policy guide.</strong> The Crimson reported on 1 July 2020 that Harvard had released a gift policy
+    guide, which it called the first of its kind. The guide lists priorities that include “upholding academic
+    freedom,” “adhering to institutional values” and “avoiding conflicts of interest.” Provost Garber described it as
+    “a living document” and “a companion to a process,” not a set of rules standing apart from the Gift Policy Committee.<Cite id="crimson-2020-gift-guide" />
+    A later Crimson article dates the six-page guide to late May 2020. The two articles differ on the date, and we
+    have not resolved the difference.<Cite id="crimson-2020-gift-letter" />
+  </p>
+  <p>
+    On 13 July 2020 seven student groups wrote to Provost Garber, Vice President Lee and other administrators. Their
+    letter said there was “a stunning lack of transparency, accountability, and inclusion in Harvard’s gift policies”
+    and asked for student representation on the Gift Policy Committee. Provost Garber and Vice President Lee replied
+    on 7 August 2020 that the committee “must maintain a high level of confidentiality and discretion in order to
+    ensure the integrity of its process,” and pointed to the University’s anonymous reporting hotline for concerns
+    about a gift.<Cite id="crimson-2020-gift-letter" />
+  </p>
+  <p>
+    <strong>Visiting Fellows.</strong> The Crimson reported in November 2025 that, in response to the 2020 report,
+    Harvard had agreed to revise its procedures for appointing visiting fellows.<Cite id="crimson-2025-review" /> We
+    found no source that describes the revised procedures.
+  </p>
+  <p>
+    <strong>The Program.</strong> On the day of the report the Dean of the Faculty of Arts and Sciences placed
+    Professor Nowak on paid administrative leave pending a review, and wrote that he would be “afforded appropriate
+    participation in the FAS process.”<Cite id="hm-2020-report" /> In March 2021 the Dean announced that he had been
+    found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising,
+    and said the Program would be closed.<Cite id="hm-2021-nowak" /> Professor Nowak did not respond to the Crimson’s
+    requests for comment in May 2020 or March 2021.<Cite id="crimson-2020-report" /><Cite id="crimson-2021-nowak" />
+    He told the Boston Globe in 2026: “I had no knowledge of his crimes.”<Cite id="globe-2026-spotlight" /> The
+    sequence is set out on the <a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a> page.
+  </p>
+
+  <h2 id="left-out">May 2026: reporting on what the 2020 review left out</h2>
+  <p>
+    On 1 May 2026 the Crimson published an investigation carried out with the podcast Pablo Torre Finds Out. It is
+    based on the reporters’ review of Harvard’s internal development database. Everything in this section is that
+    reporting. It is not a finding by Harvard.<Cite id="crimson-2026-hms-rating" />
+  </p>
+  <p>The Crimson reported that the 2020 report did not mention, or did not explicitly discuss, the following records.<Cite id="crimson-2026-hms-rating" /></p>
+  <ul>
+    <li><strong>Contact reports.</strong> Forty-seven individual contact reports in the development database, documenting interactions between Epstein and Harvard from 1992 to 2018. The Crimson describes these as interactions logged by development staff between Epstein and people acting in University roles.</li>
+    <li><strong>Annual mailings.</strong> Letters mailed to Epstein each year from December 2009 to November 2018 with “personalized” updates on endowment funds he had established, along with general reports on the endowment’s performance. Several included language thanking him for his support.</li>
+    <li><strong>A 2012 rating.</strong> A donor rating generated by Harvard Medical School in July 2012, which placed Epstein’s giving capacity between $50 million and $99.9 million. The Crimson reported that the development records “do not explain why it was generated.” A capacity rating is an estimate of what a person could give. It is not a gift.</li>
+    <li><strong>A second campaign invitation.</strong> The 2020 report noted that Harvard invited Epstein to the 2013 kickoff of the University’s capital campaign. The Crimson reported that it did not include a separate invitation to the Faculty of Arts and Sciences launch a month later. The newspaper also reported that Harvard mailed him a campaign document in September 2014.</li>
+  </ul>
+  <p>
+    The Crimson also reported what the same records and the report do show. The 2020 report “acknowledged that Harvard
+    accepted more than $9 million from Epstein and that he continued to receive some donor communications after 2008.”
+    The newspaper wrote that the records “do not show that Harvard accepted any new gift from Epstein” after
+    President Faust’s decision.<Cite id="crimson-2026-hms-rating" />
+  </p>
+  <p>
+    <strong>Harvard’s response.</strong> A Harvard spokesperson declined to comment on the records, including the
+    rating, or to explain why they were not discussed in 2020. The spokesperson pointed to the 2020 report’s stated
+    scope, and said the current review would include more than 3 million documents released by the Department of
+    Justice. The spokesperson declined to give a timeline and wrote: “We are not going to speculate on what actions or
+    communications, if any, may be warranted or appropriate in the future in connection with any portion of this
+    review.”<Cite id="crimson-2026-hms-rating" />
+  </p>
+  <p>
+    <strong>People named in that reporting.</strong> The Crimson reported that the 2020 report names former President
+    Lawrence Summers once, in connection with the founding of the Program for Evolutionary Dynamics, and that the
+    contact reports log meetings between him and Epstein in 2003 and 2004, during his presidency. A spokesperson for
+    Mr. Summers confirmed that he was interviewed for the 2020 review and said that “all fundraising by Larry Summers
+    involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson
+    noted that he has previously called his association with Epstein “a major error of judgement.”<Cite id="crimson-2026-hms-rating" />
+    The contacts before 2008 are covered on the <a href="/before-2008/">Before 2008</a> page, and the 2025–26
+    document releases on the <a href="/document-releases/">Document releases</a> page.
+  </p>
+  <p>
+    The Crimson separately reported that a $25,000 gift from Epstein in 2004 for women’s athletics was not described
+    individually in the 2020 report. A Harvard spokesperson confirmed to the newspaper that the gift was included in
+    the report’s total.<Cite id="crimson-2026-rugby" />
+  </p>
+
+  <h2 id="2025">The review opened in November 2025</h2>
+  <h3 id="2025-opening">Opening</h3>
+  <p>
+    On 18 November 2025 a Harvard spokesperson said in a statement that “the University is conducting a review of
+    information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to
+    evaluate what actions may be warranted.”<Cite id="crimson-2025-review" /><Cite id="hm-2026-probe" /> The documents
+    were emails released the previous week by a committee of the U.S. House of Representatives.<Cite id="crimson-2025-review" /><Cite id="hm-2026-probe" />
+    The statement speaks of evaluating what actions may be warranted. It does not allege misconduct by anyone.
+  </p>
+  <h3 id="2025-widening">Widening</h3>
+  <p>
+    The Department of Justice released a further, much larger set of records on 30 January 2026.<Cite id="hm-2026-probe" />
+    On 11 February 2026 a Harvard spokesperson confirmed that the review would expand to include major donors
+    identified in those records, and professors shown in them to have corresponded with Epstein. Until then the
+    University had said the review was focused on Harvard affiliates, including faculty members. The spokesperson did
+    not say which donors would be included or how long the review would continue.<Cite id="crimson-2026-probe" />
+    The people named in the releases are covered on the <a href="/document-releases/">Document releases</a> and
+    <a href="/donors-and-community/">Donors and community</a> pages.
+  </p>
+  <h3 id="2025-scope">Scope and process, as Harvard has stated them</h3>
+  <ul>
+    <li>The subject is “individuals at Harvard” included in the released documents, widened in February 2026 to donors.<Cite id="crimson-2025-review" /><Cite id="crimson-2026-probe" /></li>
+    <li>The review will include the more than 3 million documents released by the Department of Justice.<Cite id="crimson-2026-hms-rating" /></li>
+    <li>The stated purpose is “to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”<Cite id="crimson-2026-raskin" /></li>
+    <li>Harvard has given no timeline.<Cite id="crimson-2026-probe" /><Cite id="crimson-2026-hms-rating" /></li>
+  </ul>
+  <p>
+    The Boston Globe reported in late February 2026 that Harvard “has declined to answer questions about who is
+    conducting the review, the timeline, or whether any report will be made public.”<Cite id="globe-2026-spotlight" />
+  </p>
+  <h3 id="2025-actions">Actions Harvard has connected to the review</h3>
+  <p>
+    On 25 February 2026 a Harvard spokesperson said that, “in connection with the ongoing review,” the Dean of the
+    Harvard Kennedy School had accepted Lawrence Summers’s resignation as co-director of a research center there, and
+    that Mr. Summers would retire from his academic and faculty appointments at the end of the academic year. Mr.
+    Summers called the decision “difficult.” Harvard Magazine reported that he had earlier written that he was “deeply
+    ashamed” of his actions and took “full responsibility for my misguided decision to continue communicating with Mr.
+    Epstein.”<Cite id="hm-2026-summers" />
+  </p>
+  <p>
+    The same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid administrative leave and
+    opened a formal investigation into whether he had violated Faculty or University policies or standards of
+    professional conduct. That is an open investigation, not a finding. Professor Nowak did not immediately respond
+    to the Crimson’s request for comment.<Cite id="crimson-2026-nowak-leave" /> See the
+    <a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a> page.
+  </p>
+  <h3 id="2025-status">Status</h3>
+  <p>
+    The Crimson described the review as ongoing on 12 June 2026 and again on 17 June 2026.<Cite id="crimson-2026-house-testimony" /><Cite id="crimson-2026-raskin" />
+    Those are the most recent news reports of its status that we found. The latest article we read is dated
+    8 December 2026, and the latest that concerns Epstein is dated 16 November 2026. No source we found through
+    15 December 2026 reports a published report, interim findings or a completion date.
+  </p>
+  <p>
+    In July 2026 an open letter from 156 Harvard affiliates, published in the Crimson’s opinion pages, called for an
+    independent investigation and said there was “limited procedural transparency” about who was leading the review.<Cite id="crimson-2026-open-letter" />
+    Five professors replied in a letter to the editor that the open letter’s proposed consequences for faculty were
+    “deeply misguided.”<Cite id="crimson-2026-cafh-letter" /> Both are opinion pieces. They are covered on the
+    <a href="/donors-and-community/">Donors and community</a> page.
+  </p>
+
+  <h2 id="congress">Congressional interest</h2>
+  <h3 id="raskin">The letter of 17 June 2026</h3>
+  <p>
+    On 17 June 2026 Representative Jamie Raskin, the ranking Democrat on the House Judiciary Committee, wrote to
+    Harvard’s president, Alan Garber. The letter is a request from the committee’s minority. It is not a subpoena, and
+    what it says are assertions by its author, not findings.<Cite id="raskin-2026" />
+  </p>
+  <ul>
+    <li>The letter asserts that Harvard “investigated its links to Mr. Epstein twice, first in 2008 and then again in 2019,” and that “both efforts were widely considered failures.”<Cite id="raskin-2026" /> Harvard’s own account is different: it describes a decision in 2008 not to accept gifts, and one review, requested in 2019 and published in May 2020.<Cite id="bacow-2020" /></li>
+    <li>The letter asserts that the results of the later investigation “were at best incomplete, and at worst deliberately misleading,” and that it failed to uncover donations made after 2008, the full extent of Epstein’s relationships with faculty, and his involvement with admissions and research.<Cite id="raskin-2026" /> The 2020 review found that Harvard accepted no gifts from Epstein after his conviction.<Cite id="bacow-2020" /></li>
+    <li>On the current review, the letter states that, other than Professor Nowak’s leave and Mr. Summers’s resignation, “no interim results or actions have been announced.”<Cite id="raskin-2026" /></li>
+    <li>The letter asks Harvard to provide, by 5:00 p.m. on 1 July 2026, seven categories of records from 1998 to the present. They include “all final, interim, or other reports” relating to Harvard’s investigation or review.<Cite id="raskin-2026" /></li>
+  </ul>
+  <p>
+    The committee’s Democrats announced the letter the same day, together with one to Bard College, as an expansion
+    of an inquiry that had begun with letters to two other universities.<Cite id="hjd-2026-universities" />
+  </p>
+  <p>
+    <strong>Harvard’s response.</strong> A Harvard spokesperson confirmed that the University had received the letter
+    and referred to its earlier statements about the review. The spokesperson wrote: “Jeffrey Epstein’s crimes were
+    abhorrent and reprehensible, and the University is committed to reviewing the documents expeditiously to
+    determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”<Cite id="crimson-2026-raskin" />
+    We found no report of whether Harvard provided records by the date requested.
+  </p>
+  <h3 id="oversight">The House Oversight Committee</h3>
+  <p>
+    A separate committee, House Oversight, has been taking testimony about Epstein. Its inquiry is not a review of
+    Harvard. The Crimson reported in June 2026 that the committee’s ranking Democrat, Representative Robert Garcia,
+    said he wanted Lawrence Summers to testify. Mr. Summers declined, through a spokesperson, to comment on whether he
+    had been formally asked.<Cite id="crimson-2026-house-testimony" />
+  </p>
+  <p>
+    The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor
+    emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the
+    Crimson he was eager to testify.<Cite id="crimson-2026-house-testimony" /> In July 2026 the Crimson reported that
+    he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager
+    to do so, and that the committee had asked to reschedule.<Cite id="crimson-2026-dershowitz-testimony" /> We found
+    no report that either man has testified.
+  </p>
+
+  <h2 id="compared">Two reviews compared</h2>
+  <div class="table-wrap full">
+    <table class="stack">
+      <caption>As stated by Harvard or reported by the sources cited. “Not stated” means we found no statement in the sources checked.</caption>
+      <thead><tr><th></th><th>Review of 2019–20</th><th>Review opened in 2025</th></tr></thead>
+      <tbody>
+        <tr><th>Who ran it</th><td data-label="2019–20">Harvard’s General Counsel, one attorney from her office, and outside counsel (Foley Hoag).<Cite id="bacow-2020" /><Cite id="crimson-2020-report" /></td><td data-label="2025–">“The University.” Harvard has not said who is conducting it.<Cite id="crimson-2025-review" /><Cite id="globe-2026-spotlight" /></td></tr>
+        <tr><th>What prompted it</th><td data-label="2019–20">In the President’s words, “the revelations regarding Jeffrey Epstein.” He asked for the review about two weeks before his message of 12 September 2019.<Cite id="harvard-2019-bacow" /></td><td data-label="2025–">A House committee’s release of Epstein emails in November 2025. Widened after the Department of Justice release of 30 January 2026.<Cite id="hm-2026-probe" /></td></tr>
+        <tr><th>Scope</th><td data-label="2019–20">Epstein’s donations, his appointment as a Visiting Fellow, and his relationship with the Program for Evolutionary Dynamics.<Cite id="bacow-2020" /></td><td data-label="2025–">Individuals at Harvard included in the released documents, and from February 2026 major donors identified in them.<Cite id="crimson-2025-review" /><Cite id="crimson-2026-probe" /></td></tr>
+        <tr><th>Material</th><td data-label="2019–20">More than 40 interviews and more than 250,000 pages of documents.<Cite id="bacow-2020" /></td><td data-label="2025–">The released documents, including more than 3 million from the Department of Justice.<Cite id="crimson-2026-hms-rating" /></td></tr>
+        <tr><th>Published output</th><td data-label="2019–20">A report, a cover letter and a message from the President, 1 May 2020.<Cite id="bacow-2020" /></td><td data-label="2025–">None found. Statements by spokespeople only.</td></tr>
+        <tr><th>Status</th><td data-label="2019–20">Complete. A gift policy guide followed in 2020 and Faculty sanctions in 2021.<Cite id="crimson-2020-gift-guide" /><Cite id="hm-2021-nowak" /></td><td data-label="2025–">Described as ongoing on 17 June 2026. No timeline given.<Cite id="crimson-2026-raskin" /></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="limits">What the record does not show</h2>
+  <ul>
+    <li>We could not retrieve the 2020 report itself. Statements here about its contents come from the cover letter and from news reports that quote it.</li>
+    <li>No source we found says who is conducting the review opened in 2025, what its terms are, when it will end, or whether a report will be published.</li>
+    <li>No findings of that review had been published in any source we found through 15 December 2026. An open review is not a finding about any person it covers.</li>
+    <li>The 2026 reporting on records missing from the 2020 report rests on one investigation by the Crimson and Pablo Torre Finds Out. Harvard has not confirmed or disputed the records, and has not explained why they were not discussed.</li>
+    <li>That reporting does not show any gift from Epstein accepted after 2008. The Crimson says so in the same article.<Cite id="crimson-2026-hms-rating" /></li>
+    <li>The assertions in the congressional letter have not been tested. We found no public record of what Harvard sent the committee, if anything.</li>
+    <li>We found no source describing how the Visiting Fellow procedures were changed after 2020, or how the 2020 recommendation on communicating gift decisions was carried out.</li>
+  </ul>
+</Base>

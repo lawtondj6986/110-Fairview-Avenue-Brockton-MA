@@ -1,4 +1,96 @@
 import type { TimelineEvent } from '../timelines.ts';
 
 /** Harvard’s reviews of its Epstein connections, 2019 to the present. */
-export const reviews: TimelineEvent[] = [];
+export const reviews: TimelineEvent[] = [
+  {
+    date: '12 September 2019', iso: '2019-09-12',
+    title: 'The President announces a review of Epstein’s donations',
+    body: 'President Lawrence Bacow wrote that he had asked for the review two weeks earlier and that it was continuing. He reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after the June 2008 guilty plea, and an unspent balance of $186,000 that Harvard would redirect to organizations supporting victims.',
+    kind: 'response', state: 'verified',
+    cites: [{ id: 'harvard-2019-bacow' }, { id: 'crimson-2019-bacow-announce' }],
+  },
+  {
+    date: 'Autumn 2019', iso: '2019-10',
+    title: 'The General Counsel’s office leads the review',
+    body: 'The Crimson reported in November 2019 that Harvard’s General Counsel, Diane Lopez, had announced that her office would lead the investigation. President Bacow gave no completion date.',
+    kind: 'response',
+    cites: [{ id: 'crimson-2019-gift-review' }],
+  },
+  {
+    date: '1 May 2020', iso: '2020-05-01',
+    title: 'Harvard publishes the report',
+    body: 'The General Counsel, working with outside counsel, reported after more than 40 interviews and a search of more than 250,000 pages. The review counted $9,179,000 in gifts before the 2008 conviction and none after it, and made four recommendations. Unspent gifts of $200,937 were divided between two organizations.',
+    kind: 'record', state: 'verified',
+    cites: [{ id: 'bacow-2020' }, { id: 'hm-2020-report' }, { id: 'crimson-2020-report' }],
+  },
+  {
+    date: 'Mid-2020', iso: '2020-06-30',
+    title: 'Gift policy guide released',
+    body: 'Harvard released a gift policy guide. The Crimson reported the release on 1 July 2020; a later Crimson article dates the guide to late May.',
+    kind: 'response', state: 'verified',
+    cites: [{ id: 'crimson-2020-gift-guide' }, { id: 'crimson-2020-gift-letter' }],
+  },
+  {
+    date: '13 July 2020', iso: '2020-07-13',
+    title: 'Student groups ask for more transparency',
+    body: 'Seven student groups wrote to administrators criticizing the guide and asking for student representation on the Gift Policy Committee. The Provost and the Vice President for Alumni Affairs and Development replied on 7 August that the committee must remain confidential.',
+    kind: 'record',
+    cites: [{ id: 'crimson-2020-gift-letter' }],
+  },
+  {
+    date: 'March 2021', iso: '2021-03-25',
+    title: 'Faculty of Arts and Sciences acts on the report',
+    body: 'The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment.',
+    kind: 'response', state: 'verified',
+    cites: [{ id: 'hm-2021-nowak' }, { id: 'crimson-2021-nowak' }],
+  },
+  {
+    date: '18 November 2025', iso: '2025-11-18',
+    title: 'Harvard opens a new review',
+    body: 'After a House committee released Epstein emails, a Harvard spokesperson said the University was reviewing “information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.”',
+    kind: 'response', state: 'verified',
+    cites: [{ id: 'crimson-2025-review' }, { id: 'hm-2026-probe' }],
+  },
+  {
+    date: '11 February 2026', iso: '2026-02-11',
+    title: 'The review is widened to donors',
+    body: 'Following the Department of Justice release of 30 January 2026, a spokesperson confirmed that the review would include major donors and further professors identified in those records. He did not say which donors, or how long the review would continue.',
+    kind: 'response', state: 'verified',
+    cites: [{ id: 'crimson-2026-probe' }, { id: 'hm-2026-probe' }],
+  },
+  {
+    date: '25 February 2026', iso: '2026-02-25',
+    title: 'Two actions connected to the review',
+    body: 'Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted and that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review.',
+    kind: 'response', state: 'verified',
+    cites: [{ id: 'hm-2026-summers' }, { id: 'crimson-2026-nowak-leave' }],
+  },
+  {
+    date: '1 May 2026', iso: '2026-05-01',
+    title: 'Reporting on records the 2020 report did not discuss',
+    body: 'The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, 47 contact reports, annual mailings to Epstein from 2009 to 2018, and a 2012 donor capacity rating, none of them discussed in the 2020 report. The records do not show any gift accepted after 2008. Harvard declined to comment on the records and said the current review would include more than 3 million Department of Justice documents.',
+    kind: 'record', state: 'activity',
+    cites: [{ id: 'crimson-2026-hms-rating' }],
+  },
+  {
+    date: '17 June 2026', iso: '2026-06-17',
+    title: 'Congressional letter requests records',
+    body: 'Representative Jamie Raskin, ranking Democrat on the House Judiciary Committee, wrote to Harvard’s president asserting that its earlier reviews were incomplete and asking for records by 1 July 2026. These are the author’s assertions, not findings. Harvard referred to its ongoing review.',
+    kind: 'record',
+    cites: [{ id: 'raskin-2026' }, { id: 'crimson-2026-raskin' }],
+  },
+  {
+    date: 'July 2026', iso: '2026-07-23',
+    title: 'Open letter and reply',
+    body: 'An open letter from 156 Harvard affiliates called for an independent investigation. Five professors replied that its proposed consequences for faculty were “deeply misguided.” Both appeared in the Crimson’s opinion pages.',
+    kind: 'record',
+    cites: [{ id: 'crimson-2026-open-letter' }, { id: 'crimson-2026-cafh-letter' }],
+  },
+  {
+    date: '15 December 2026', iso: '2026-12-15',
+    title: 'No findings published',
+    body: 'No source we found through this date reports a published report, interim findings or a completion date for the review opened in 2025. The most recent news report of its status that we found is dated 17 June 2026.',
+    kind: 'record', state: 'none',
+    cites: [{ id: 'crimson-2026-raskin' }],
+  },
+];

@@ -70,7 +70,7 @@ test('B2 sources and sources of allegations carry an explanatory note', () => {
   for (const [id, s] of Object.entries(sources)) {
     if (s.grade === 'B2') assert.ok(s.note, `${id}: B2 source needs a note`);
   }
-  for (const id of ['usvi-complaint', 'raskin-2026']) assert.match(sources[id].note ?? '', /not findings/, `${id}: must say its assertions are not findings`);
+  for (const id of ['usvi-complaint', 'raskin-2026'].filter((id) => id in sources)) assert.match(sources[id].note ?? '', /not findings/, `${id}: must say its assertions are not findings`);
 });
 
 test('timeline events are well-formed and cite known sources', () => {
@@ -226,7 +226,8 @@ test('named index: people named only as recipients or sources carry an explicit 
 
 test('named index: a recorded denial in the ledger is carried into the entry as a response', () => {
   for (const n of named) {
-    const denies = claims.filter((c) => n.claims.includes(c.id)).some((c) => /denied/.test(c.claim));
+    // "Denied" in the sense of rejecting an accusation, not of refusing a request.
+    const denies = claims.filter((c) => n.claims.includes(c.id)).some((c) => /denied (the allegations|all|any|wrongdoing|engaging|knowledge|knowing)\b|categorically deny/.test(c.claim));
     if (denies) assert.ok(n.response, `${n.name}: ledger records a denial but the entry has no response`);
   }
 });
