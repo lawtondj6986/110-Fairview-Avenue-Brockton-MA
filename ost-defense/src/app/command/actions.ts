@@ -6,6 +6,7 @@ import { z } from "zod";
 import type { Prisma } from "@/generated/prisma/client";
 import { audit } from "@/lib/audit";
 import { CONTENT_SLUGS } from "@/lib/content";
+import { IMPORT_COLUMNS, parseCsv } from "@/lib/csv";
 import { db } from "@/lib/db";
 import { sendEmail } from "@/lib/email";
 import { parsePriceToCents, slugify } from "@/lib/format";
@@ -623,5 +624,118 @@ export async function clearSampleDataAction(): Promise<FormState> {
     await audit({ actor, action: "system.sample_data_cleared", summary: `${result.products} listing(s) hidden, ${result.leads} lead(s) and ${result.customers} customer(s) removed` });
     revalidatePath("/", "layout");
     return { ok: true, message: `Done: ${result.products} sample listing(s) hidden, ${result.leads} sample lead(s) and ${result.customers} sample customer(s) removed.` };
+  });
+}
+
+// ═════════════════════════ Inventory: duplicate & import ═════════════════════════
+
+async function freeSlug(base: string, fallback: string): Promise<string> {
+  const root = slugify(base) || slugify(fallback);
+  for (let n = 0; n < 50; n++) {
+    const candidate = n === 0 ? root : `${root.slice(0, 74)}-${n + 1}`;
+    if (!(await db.product.findUnique({ where: { slug: candidate }, select: { id: true } }))) return candidate;
+  }
+  return `${root.slice(0, 60)}-${Date.now().toString(36)}`;
+}
+
+/** Copies a listing as a new draft (no photos, no stock) so similar items do not have to be retyped. */
+export async function duplicateProductAction(productId: string): Promise<FormState> {
+  return guard(async () => {
+    const actor = await assertStaff();
+    const src = await db.product.findUnique({ where: { id: productId } });
+    if (!src) return { ok: false, message: "Product not found." };
+    let sku = "";
+    for (let n = 1; n < 100 && !sku; n++) {
+      const candidate = `${src.sku.slice(0, 52)}-COPY${n === 1 ? "" : n}`;
+      if (!(await db.product.findUnique({ where: { sku: candidate }, select: { id: true } }))) sku = candidate;
+    }
+    if (!sku) return { ok: false, message: "Could not find a free SKU for the copy." };
+    const { id: _id, createdAt: _c, updatedAt: _u, soldAt: _s, ...rest } = src;
+    void _id; void _c; void _u; void _s;
+    const copy = await db.product.create({
+      data: { ...rest, specs: rest.specs as Prisma.InputJsonValue, sku, slug: await freeSlug(`${src.slug}-copy`, sku), status: "DRAFT", featured: false, quantityOnHand: 0, quantityReserved: 0 },
+    });
+    await audit({ actor, action: "product.duplicated", entityType: "Product", entityId: copy.id, summary: `${copy.sku} copied from ${src.sku}` });
+    redirect(`/command/inventory/${copy.id}?created=1`);
+  });
+}
+
+const IMPORT_MAX_ROWS = 500;
+const FIREARM_TYPES = ["HANDGUN", "RIFLE", "SHOTGUN", "RECEIVER", "OTHER"] as const;
+
+/**
+ * Bulk-creates listings from a spreadsheet. Every row lands as a Draft with compliance
+ * "Unverified", so nothing is published until staff reviews it and sets the Massachusetts status.
+ */
+export async function importProductsAction(fd: FormData): Promise<FormState> {
+  return guard(async () => {
+    const actor = await assertStaff();
+    const file = fd.get("file");
+    let raw = String(fd.get("csv") ?? "");
+    if (file instanceof File && file.size > 0) {
+      if (file.size > 1_000_000) return { ok: false, message: "That file is over 1 MB. Split it into smaller files." };
+      raw = await file.text();
+    }
+    if (!raw.trim()) return { ok: false, message: "Choose a CSV file or paste rows into the box." };
+
+    const [head, ...rows] = parseCsv(raw);
+    const cols = head.map((h) => IMPORT_COLUMNS[h.toLowerCase().replace(/[^a-z]/g, "")] ?? null);
+    for (const need of ["sku", "name", "manufacturer", "category"]) {
+      if (!cols.includes(need)) return { ok: false, message: `The first row must be column headings, including SKU, Manufacturer, Name and Category. Missing: ${need}.` };
+    }
+    if (rows.length === 0) return { ok: false, message: "No rows found under the headings." };
+    if (rows.length > IMPORT_MAX_ROWS) return { ok: false, message: `That is ${rows.length} rows. Import up to ${IMPORT_MAX_ROWS} at a time.` };
+
+    const categories = await db.category.findMany();
+    const findCategory = (v: string) => categories.find((c) => c.name.toLowerCase() === v.toLowerCase() || c.slug === slugify(v));
+    const existing = new Set((await db.product.findMany({ select: { sku: true } })).map((p) => p.sku.toLowerCase()));
+    const problems: string[] = [];
+    let created = 0;
+
+    for (let i = 0; i < rows.length; i++) {
+      const line = i + 2;
+      const r: Record<string, string> = {};
+      cols.forEach((c, j) => { if (c) r[c] = (rows[i][j] ?? "").trim(); });
+      const fail = (why: string) => problems.push(`Row ${line}${r.sku ? ` (${r.sku.slice(0, 30)})` : ""}: ${why}`);
+
+      if (!r.sku || !/^[A-Za-z0-9._-]{2,60}$/.test(r.sku)) { fail("SKU is missing or has characters other than letters, numbers, dot, dash, underscore."); continue; }
+      if (existing.has(r.sku.toLowerCase())) { fail("SKU already exists. Skipped."); continue; }
+      if (!r.name || r.name.length > 150) { fail("Name is missing or too long."); continue; }
+      if (!r.manufacturer || r.manufacturer.length > 100) { fail("Manufacturer is missing or too long."); continue; }
+      const category = findCategory(r.category ?? "");
+      if (!category) { fail(`Category “${(r.category ?? "").slice(0, 40)}” does not match one of yours (${categories.map((c) => c.name).join(", ")}).`); continue; }
+      let priceCents: number | null = null;
+      try { priceCents = parsePriceToCents((r.price ?? "").replace(/[$,\s]/g, "")); } catch { fail("Price is not a number."); continue; }
+      const qty = r.quantity ? Number(r.quantity) : 0;
+      if (!Number.isInteger(qty) || qty < 0 || qty > 100000) { fail("Quantity must be a whole number."); continue; }
+
+      const itemClass = category.itemClass;
+      let firearmType: (typeof FIREARM_TYPES)[number] | null = null;
+      if (itemClass === "FIREARM") {
+        const hint = `${r.firearmType ?? ""} ${category.slug}`.toUpperCase();
+        firearmType = FIREARM_TYPES.find((t) => (r.firearmType ?? "").toUpperCase() === t) ?? (hint.includes("HANDGUN") || hint.includes("PISTOL") || hint.includes("REVOLVER") ? "HANDGUN" : hint.includes("RIFLE") ? "RIFLE" : hint.includes("SHOTGUN") ? "SHOTGUN" : hint.includes("RECEIVER") ? "RECEIVER" : "OTHER");
+      }
+      const cut = (v: string | undefined, n: number) => (v ? v.slice(0, n) : null);
+      await db.product.create({
+        data: {
+          sku: r.sku, name: r.name, manufacturer: r.manufacturer, slug: await freeSlug(`${r.manufacturer} ${r.name}`, r.sku),
+          model: cut(r.model, 100), upc: cut(r.upc, 20), categoryId: category.id, itemClass, firearmType,
+          status: "DRAFT", condition: cut(r.condition, 40) ?? "New", summary: cut(r.summary, 300), description: (r.description ?? "").slice(0, 8000),
+          priceCents, quantityOnHand: qty,
+          caliber: cut(r.caliber, 60), action: cut(r.action, 60), barrelLength: cut(r.barrelLength, 40), capacity: cut(r.capacity, 40), weight: cut(r.weight, 40), finish: cut(r.finish, 60),
+          // Conservative defaults. Staff must confirm these on each listing before it can be marked compliant.
+          maStatus: itemClass === "ACCESSORY" ? "NOT_APPLICABLE" : "UNVERIFIED",
+          licenseRequirement: itemClass === "ACCESSORY" ? "NONE" : firearmType === "HANDGUN" ? "LTC" : "FID",
+        },
+      });
+      existing.add(r.sku.toLowerCase());
+      created++;
+    }
+
+    await audit({ actor, action: "product.imported", summary: `${created} listing(s) imported as drafts, ${problems.length} row(s) skipped`, metadata: { created, skipped: problems.length } });
+    revalidatePath("/command/inventory");
+    const shown = problems.slice(0, 15).join("\n") + (problems.length > 15 ? `\n…and ${problems.length - 15} more.` : "");
+    if (created === 0) return { ok: false, message: `Nothing was imported.\n${shown}` };
+    return { ok: true, message: `${created} listing(s) imported as drafts. Review each one, set its Massachusetts status and photos, then mark it Active.${problems.length ? `\n\nSkipped ${problems.length}:\n${shown}` : ""}` };
   });
 }

@@ -29,6 +29,7 @@ export default async function InventoryPage({ searchParams }: { searchParams: Pr
     <>
       <PageHeader title="Inventory" eyebrow={`${products.length} product(s)`}>
         <Link href="/command/inventory/categories" className="btn btn-sm btn-outline">Categories</Link>
+        <Link href="/command/inventory/import" className="btn btn-sm btn-outline">Import spreadsheet</Link>
         <Link href="/command/inventory/new" className="btn btn-sm btn-primary">Add product</Link>
       </PageHeader>
       <form method="get" className="panel mb-4 grid gap-3 p-3 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr_auto]">

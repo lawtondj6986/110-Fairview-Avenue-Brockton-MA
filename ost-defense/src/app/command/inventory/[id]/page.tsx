@@ -10,7 +10,7 @@ import { db } from "@/lib/db";
 import { formatDateTime } from "@/lib/format";
 import { requireStaff } from "@/lib/session";
 import { ImageInput } from "@/components/image-input";
-import { adjustStockAction, deleteProductAction, productImageAction, saveProductAction, uploadProductImagesAction } from "../../actions";
+import { adjustStockAction, deleteProductAction, duplicateProductAction, productImageAction, saveProductAction, uploadProductImagesAction } from "../../actions";
 
 export const metadata: Metadata = { title: "Edit product" };
 
@@ -36,6 +36,9 @@ export default async function EditProductPage({ params, searchParams }: { params
     <>
       <PageHeader title={`${product.manufacturer} ${product.name}`} eyebrow={`Inventory · ${product.sku}`}>
         {product.status === "ACTIVE" && <Link href={`/catalog/${product.slug}`} className="btn btn-sm btn-outline" target="_blank">View listing</Link>}
+        <ActionForm action={duplicateProductAction.bind(null, product.id)}>
+          <button type="submit" className="btn btn-sm btn-outline" title="Create a new draft with the same details">Duplicate</button>
+        </ActionForm>
         <Link href="/command/inventory" className="btn btn-sm btn-outline">← Inventory</Link>
       </PageHeader>
       {created && <p role="status" className="mb-4 border border-ok/40 px-3 py-2 text-sm text-ok">Product created. Add images below, then set the status to Active when it is ready to list.</p>}

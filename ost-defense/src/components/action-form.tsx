@@ -80,7 +80,7 @@ export function ActionForm({ action, children, className, resetOnSuccess, replac
           role={state.ok ? "status" : "alert"}
           className={`col-span-full basis-full border px-3 py-2 text-sm ${state.ok ? "border-ok/40 text-ok" : "border-signal/60 text-[#f0a3a6]"}`}
         >
-          {state.message && <p>{state.message}</p>}
+          {state.message && <p className="whitespace-pre-line">{state.message}</p>}
           {!state.ok && errorList.length > 0 && (
             <ul className="mt-1 list-disc pl-5">
               {errorList.map((e, i) => (
