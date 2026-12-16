@@ -1,4 +1,96 @@
 import type { TimelineEvent } from '../timelines.ts';
 
 /** Gifts, appointments and contacts before the 2008 conviction. */
-export const before2008: TimelineEvent[] = [];
+export const before2008: TimelineEvent[] = [
+  {
+    date: '1991', iso: '1991',
+    title: 'A donation for Harvard Hillel’s building',
+    body: 'The Crimson reported that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building. The money was Mr Wexner’s. The Crimson reported in 2019 that Epstein did not contribute to it.',
+    kind: 'funding',
+    cites: [{ id: 'crimson-2026-hillel' }, { id: 'crimson-2019-bacow-announce' }],
+  },
+  {
+    date: 'October 1992', iso: '1992-10',
+    title: 'Earliest contact report in Harvard’s development database',
+    body: 'The Crimson reported, from Harvard’s development database, that President Neil Rudenstine met briefly with Epstein during a four-day “Harvard tour”, and that Epstein also met Henry Rosovsky and several unnamed faculty members. This is 14 years before the arrest.',
+    kind: 'access',
+    cites: [{ id: 'crimson-2026-hms-rating' }],
+  },
+  {
+    date: 'March to October 1993', iso: '1993-03',
+    title: 'Meetings about seeking gifts from another donor',
+    body: 'The same records, as the Crimson reported them, show a March dinner of Mr Rudenstine, Epstein and Mr Rosovsky at which a “cultivation strategy” for Leslie Wexner was discussed, a June lunch about “funding possibilities” involving Mr Wexner, and an October meeting about a draft of priorities for a capital campaign.',
+    kind: 'access',
+    cites: [{ id: 'crimson-2026-hms-rating' }],
+  },
+  {
+    date: '1993 to July 1995', iso: '1993',
+    title: 'A rented house near Harvard Square',
+    body: 'The Crimson reported that Epstein rented a house on Follen Street in Cambridge until July 1995, when its owner sold it. A housekeeper employed there from 1993 to 1995 said he visited about half a dozen times. The Crimson said it is unclear when the rental began.',
+    kind: 'record',
+    cites: [{ id: 'crimson-2026-cambridge-house' }],
+  },
+  {
+    date: '1998 to 2007', iso: '1998',
+    title: 'Gifts to Harvard total $9,179,000',
+    body: 'Harvard’s review determined that Epstein donated $9,179,000 to support Harvard faculty and programs in gifts made between 1998 and 2007, most of them between $10,000 and $200,000. The President’s letter gives the total as $9.1 million between 1998 and 2008.',
+    kind: 'funding', state: 'verified',
+    cites: [{ id: 'bacow-2020' }, { id: 'hm-2020-report' }],
+  },
+  {
+    date: '1998 to 2002', iso: '1998-01',
+    title: '$200,000 to support a psychology professor’s work',
+    body: 'The review found that Epstein donated $200,000 between 1998 and 2002 to support the work of Stephen Kosslyn, later chair of the Department of Psychology.',
+    kind: 'funding', state: 'verified',
+    cites: [{ id: 'bacow-2020' }],
+  },
+  {
+    date: '2003', iso: '2003',
+    title: '$6.5 million for the Program for Evolutionary Dynamics',
+    body: 'The largest gift, $6.5 million, helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak.',
+    kind: 'funding', state: 'verified',
+    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
+  },
+  {
+    date: 'September 2003 to November 2005', iso: '2003-09-17',
+    title: 'Contacts logged during Lawrence Summers’s presidency',
+    body: 'The Crimson reported, from the contact reports, a lunch on 17 September 2003, dinners at the president’s residence in December 2003 and November 2004, a flight on Epstein’s jet on 15 April 2004 and further contacts in 2005. A spokesperson for Mr Summers said all his fundraising involving Epstein “took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.”',
+    kind: 'access',
+    cites: [{ id: 'crimson-2026-hms-rating' }],
+  },
+  {
+    date: 'June 2004', iso: '2004-06',
+    title: 'A $25,000 fund for women’s athletics',
+    body: 'The Crimson reported, from documents it obtained, that Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics”, with a preference for women’s rugby, and that Mr Summers wrote to thank Epstein a month later. A Harvard spokesperson confirmed the gift is counted in the review’s total.',
+    kind: 'funding',
+    cites: [{ id: 'crimson-2026-rugby' }],
+  },
+  {
+    date: '2005 to 2006', iso: '2005',
+    title: 'Visiting Fellow in the Department of Psychology',
+    body: 'Epstein was admitted as a Visiting Fellow on the recommendation of the department’s chair, Dr Kosslyn. The review concluded that he lacked the academic qualifications Visiting Fellows typically possess, and that his earlier donations were not disclosed in the paperwork. He was readmitted for 2006–07 and withdrew after his arrest.',
+    kind: 'access', state: 'verified',
+    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
+  },
+  {
+    date: '2006', iso: '2006',
+    title: 'Arrest in Florida',
+    body: 'The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson’s account of the report says he was first charged in 2006 and dates the arrest to September 2006. The Crimson reported in 2019 that Harvard at that time declined to return the $6.5 million gift, citing “important research”.',
+    kind: 'record',
+    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }, { id: 'crimson-2019-bacow-announce' }],
+  },
+  {
+    date: '2006 to 2008', iso: '2006-10',
+    title: 'One gift after the arrest',
+    body: 'The Crimson reported, from the review, that Epstein’s gifts include a $736,000 donation made after his 2006 arrest and before the 2008 conviction. The sources read for this page do not name its recipient.',
+    kind: 'funding',
+    cites: [{ id: 'crimson-2020-report' }],
+  },
+  {
+    date: '2008', iso: '2008',
+    title: 'Conviction; Harvard decides to accept no further gifts',
+    body: 'Epstein pleaded guilty in June 2008. The General Counsel’s letter says that “In 2008, shortly after taking office as President”, Drew Faust was asked to consider a new gift and determined that Harvard should no longer accept gifts from him. The Crimson places the decision between 1 July 2007 and November 2008. The review found that no gifts were accepted after the conviction.',
+    kind: 'response', state: 'verified',
+    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }, { id: 'harvard-2019-bacow' }],
+  },
+];
