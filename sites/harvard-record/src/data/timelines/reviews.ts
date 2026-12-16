@@ -54,7 +54,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: '11 February 2026', iso: '2026-02-11',
     title: 'The review is widened to donors',
-    body: 'Following the Department of Justice release of 30 January 2026, a spokesperson confirmed that the review would include major donors and further professors identified in those records. He did not say which donors, or how long the review would continue.',
+    body: 'Following the Department of Justice release of 30 January 2026, a spokesperson confirmed that the review would include major donors and further professors identified in those records. The spokesperson did not say which donors, or how long the review would continue.',
     kind: 'response', state: 'verified',
     cites: [{ id: 'crimson-2026-probe' }, { id: 'hm-2026-probe' }],
   },
