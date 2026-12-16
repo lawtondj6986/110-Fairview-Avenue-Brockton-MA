@@ -2,71 +2,84 @@ import type { Grade } from './grades';
 
 interface Cell { text: string; cites: string[]; grade?: Grade }
 
+/**
+ * Each cell restates what a source text says. Harvard's 2020 report and MIT's
+ * Goodwin Procter report were not read directly: cells cite the documents that
+ * quote or summarise them. An uncited cell must say "None on record".
+ */
 export const comparison: { columns: string[]; rows: { element: string; cells: Cell[] }[] } = {
-  columns: ['Harvard: Program for Evolutionary Dynamics', 'MIT: Media Lab', 'Harvard Medical School: Church and Thakuria'],
+  columns: ['Harvard: Program for Evolutionary Dynamics', 'MIT: Media Lab and Professor Lloyd', 'Harvard Medical School: Church and Thakuria'],
   rows: [
     {
-      element: 'Funding before the 2008 conviction',
+      element: 'Epstein’s gifts before the 2008 conviction',
       cells: [
-        { text: '$6.5 million founding gift in 2003, within $9.1 million to Harvard overall.', cites: ['harvard-2020-report'], grade: 'A1' },
-        { text: 'One gift of $100,000 in 2002.', cites: ['mit-2020-report', 'techreview-2020-mit'], grade: 'A1' },
-        { text: 'Foundation support for the Church lab, 2005 to 2007.', cites: ['harvard-2020-report', 'stat-2019-church'], grade: 'A1' },
+        { text: '$6.5 million in 2003 to help create the Program, within $9,179,000 given to Harvard between 1998 and 2007.', cites: ['bacow-2020', 'hm-2020-report'], grade: 'A1' },
+        { text: 'One gift of $100,000 in 2002, the earliest of ten gifts totalling $850,000.', cites: ['mit-2020-report', 'techreview-2020-mit'], grade: 'A1' },
+        { text: 'A donation to Professor George Church’s lab from 2005 to 2007, which STAT described as unrestricted funding. The article gives no amount.', cites: ['stat-2019-church'], grade: 'A2' },
       ],
     },
     {
-      element: 'Direct funding after the conviction',
+      element: 'Epstein’s own money after the conviction',
       cells: [
-        { text: 'None. Harvard accepted no gifts from him after 2008.', cites: ['harvard-2020-report'], grade: 'A1' },
-        { text: 'Nine gifts: $525,000 to the Media Lab and $225,000 to Professor Seth Lloyd.', cites: ['mit-2020-report'], grade: 'A1' },
-        { text: 'None to Harvard. A $2,000 payment for sequencing, by a physician’s account.', cites: ['cnn-2026-thakuria'], grade: 'A2' },
+        { text: 'None. Harvard’s review found that the University accepted no gifts from him after the conviction.', cites: ['bacow-2020'], grade: 'A1' },
+        { text: 'Nine gifts, including $525,000 to the Media Lab and $225,000 to Professor Seth Lloyd. The Media Lab turned down a further $25,000 in February 2019.', cites: ['mit-2020-report'], grade: 'A1' },
+        { text: 'No gifts to Harvard, by the 2020 review. CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.', cites: ['bacow-2020', 'cnn-2026-thakuria', 'stat-2026-tissue'], grade: 'A2' },
       ],
     },
     {
-      element: 'Funding from introduced donors',
+      element: 'Gifts from other donors',
       cells: [
-        { text: '$7.5 million for Professor Nowak’s work, 2010 to 2015.', cites: ['harvard-2020-report'], grade: 'A1' },
-        { text: 'Not addressed in the 2020 report’s findings; raised by 2026 reporting.', cites: ['tech-2026-mit'], grade: 'A2' },
-        { text: '$2 million for Professor Church’s work, 2010 to 2015.', cites: ['harvard-2020-report'], grade: 'A1' },
+        { text: '$7.5 million to support Professor Martin Nowak’s work from donors Epstein introduced, as the Crimson reported from the review. The donors told the review the gifts were their own decisions and their own money.', cites: ['crimson-2020-report', 'bacow-2020'], grade: 'A2' },
+        { text: 'Epstein claimed in 2014 to have arranged gifts of $2 million and $5 million. The 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other.', cites: ['mit-2020-report', 'tech-2026-mit'], grade: 'A2' },
+        { text: '$2 million to support Professor Church’s work from donors Epstein introduced, as the Crimson reported from the review. The donors told the review the gifts were their own decisions and their own money.', cites: ['crimson-2020-report', 'bacow-2020'], grade: 'A2' },
       ],
     },
     {
-      element: 'Access mechanism',
+      element: 'Access',
       cells: [
-        { text: 'Key card, passcode and office key; more than 40 visits, 2010 to 2018.', cites: ['harvard-2020-report'], grade: 'A1' },
-        { text: 'Nine campus visits as a guest, 2013 to 2017.', cites: ['mit-2020-report'], grade: 'A1' },
-        { text: 'Faculty contact and enrolment as a research subject.', cites: ['stat-2026-tissue', 'cnn-2026-thakuria'], grade: 'A2' },
+        { text: 'Proximity cards, the keypad code and a key to an office, as Harvard Magazine quotes the report; more than 40 visits between 2010 and 2018, by the review’s estimate.', cites: ['hm-2020-report', 'bacow-2020'], grade: 'A2' },
+        { text: 'Nine campus visits between 2013 and 2017, driven by the Media Lab’s director or by Professor Lloyd and unknown to MIT’s senior leadership.', cites: ['mit-2020-report'], grade: 'A1' },
+        { text: 'Meetings, calls and email with Professor Church; enrolment in the Personal Genome Project, by the physician’s statement to CNN.', cites: ['stat-2019-church', 'cnn-2026-thakuria'], grade: 'A2' },
       ],
     },
     {
       element: 'DNA activity',
       cells: [
-        { text: 'None on record.', cites: [] },
-        { text: 'None on record.', cites: [] },
-        { text: 'Cell lines derived in 2013; exome and fibroblast sequencing invoiced in 2014. Larger proposals not carried out.', cites: ['stat-2026-mystery', 'cnn-2026-thakuria'], grade: 'A2' },
+        { text: 'None on record in the sources read.', cites: [] },
+        { text: 'None on record in the sources read.', cites: [] },
+        { text: 'STAT reported that cell lines containing his DNA were created in 2013 as part of the Personal Genome Project. CNN reported a June 2014 invoice that included $2,000 for exome and fibroblast sequencing, paid by cheque, and further proposals for which CNN found no record of payment.', cites: ['stat-2026-mystery', 'cnn-2026-thakuria'], grade: 'A2' },
       ],
     },
     {
       element: 'Who inside the institution knew',
       cells: [
-        { text: 'The program’s director. The review found no evidence that University leadership knew of the website page.', cites: ['harvard-2020-report'], grade: 'A1' },
-        { text: 'The lab’s director and, from 2013, three vice-presidents.', cites: ['mit-2020-report'], grade: 'A1' },
-        { text: 'Lab members objected in 2013 when the sample’s source became known.', cites: ['stat-2026-tissue'], grade: 'A2' },
+        { text: 'Development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it. The Crimson reported that the review found no evidence that University or Faculty administrators knew of the website postings about him.', cites: ['bacow-2020', 'crimson-2020-report'], grade: 'A2' },
+        { text: 'Three vice presidents knew of his gifts to the Media Lab and of his conviction from 2013. The review concluded that MIT’s president was not aware.', cites: ['mit-2020-report'], grade: 'A1' },
+        { text: 'STAT reported that a staff member’s discovery of whose sample was in the lab set off a dispute in summer 2013, and that internal pushback stopped any special treatment.', cites: ['stat-2026-tissue'], grade: 'A2' },
+      ],
+    },
+    {
+      element: 'Institutional finding',
+      cells: [
+        { text: 'No policy was violated over the introduced gifts, because there was none. Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies.', cites: ['bacow-2020', 'crimson-2021-nowak'], grade: 'A2' },
+        { text: 'No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. A majority of a faculty panel found that Professor Lloyd violated two policies over the 2012 gifts; a minority could not conclude either way.', cites: ['mit-2020-report', 'mit-2020-lloyd'], grade: 'A1' },
+        { text: 'None on record in the sources read.', cites: [] },
       ],
     },
     {
       element: 'Institutional response',
       cells: [
-        { text: 'Director placed on leave in 2020 and sanctioned in 2021; program closed; sanctions lifted in 2023; second leave in 2026.', cites: ['crimson-2021-nowak', 'crimson-2023-nowak', 'crimson-2026-nowak-leave'], grade: 'A2' },
-        { text: 'Lab director resigned in 2019; Professor Lloyd disciplined in 2020 and continued teaching.', cites: ['mit-2020-lloyd'], grade: 'A1' },
-        { text: 'Public apology by Professor Church in 2019; covered by Harvard’s widened 2026 review; no finding published.', cites: ['stat-2019-church', 'crimson-2026-probe'], grade: 'A2' },
+        { text: 'Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation. He did not respond to the Crimson’s requests for comment.', cites: ['hm-2020-report', 'crimson-2021-nowak', 'crimson-2023-nowak', 'crimson-2026-nowak-leave'], grade: 'A2' },
+        { text: 'The Media Lab’s director resigned on 7 September 2019. Professor Lloyd was placed on paid leave in January 2020; in December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. Both apologised to survivors.', cites: ['mit-2020-report', 'mit-2020-lloyd'], grade: 'A1' },
+        { text: 'Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.', cites: ['stat-2019-church', 'cnn-2026-thakuria', 'crimson-2026-probe', 'hm-2026-probe'], grade: 'A2' },
       ],
     },
     {
-      element: 'Primary source',
+      element: 'What this column rests on',
       cells: [
-        { text: 'Harvard General Counsel report, 2020.', cites: ['harvard-2020-report'], grade: 'A1' },
-        { text: 'Goodwin Procter report for MIT, 2020.', cites: ['mit-2020-report'], grade: 'A1' },
-        { text: 'Justice Department release, as reported by CNN and STAT.', cites: ['cnn-2026-thakuria', 'stat-2026-tissue'], grade: 'A2' },
+        { text: 'Harvard’s 2020 report, read through the President’s message, which reproduces the General Counsel’s cover letter, and through Harvard Magazine and the Crimson.', cites: ['bacow-2020', 'hm-2020-report', 'crimson-2020-report', 'harvard-2020-report'], grade: 'A1' },
+        { text: 'Goodwin Procter’s 2020 report, read through MIT’s news release, and the Provost’s letter of December 2020.', cites: ['mit-2020-report', 'mit-2020-lloyd'], grade: 'A1' },
+        { text: 'The Justice Department’s release, as reported by CNN and in the visible part of two paywalled STAT articles.', cites: ['cnn-2026-thakuria', 'stat-2026-tissue', 'stat-2026-mystery'], grade: 'A2' },
       ],
     },
   ],

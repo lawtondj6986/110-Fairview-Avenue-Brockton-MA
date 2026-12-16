@@ -89,7 +89,7 @@ export const ped: TimelineEvent[] = [
   {
     date: 'March 2023', iso: '2023-03',
     title: 'Restrictions lifted, according to a department chair',
-    body: 'In May 2023 the Crimson reported that a department chair had confirmed that Professor Nowak’s advising and research privileges were restored in March. The chair said: “I don’t remember the details, but essentially all sanctions have been lifted.” Faculty and University spokespeople and Professor Nowak declined to comment. The Crimson later reported that the underlying findings were not overturned.',
+    body: 'In May 2023 the Crimson reported that a department chair had confirmed that Professor Nowak’s advising and research privileges were restored in March. The chair said: “I don’t remember the details, but essentially all sanctions have been lifted”. Faculty and University spokespeople and Professor Nowak declined to comment. The Crimson later reported that the underlying findings were not overturned.',
     kind: 'response', state: 'activity',
     cites: [{ id: 'crimson-2023-nowak' }, { id: 'crimson-2026-nowak-academy' }],
   },
@@ -110,7 +110,7 @@ export const ped: TimelineEvent[] = [
   {
     date: '25 February 2026', iso: '2026-02-25',
     title: 'Nowak placed on paid leave a second time',
-    body: 'Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes.”',
+    body: 'Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”.',
     kind: 'response', state: 'activity',
     cites: [{ id: 'crimson-2026-nowak-leave' }, { id: 'hm-2026-nowak' }, { id: 'globe-2026-spotlight' }],
   },

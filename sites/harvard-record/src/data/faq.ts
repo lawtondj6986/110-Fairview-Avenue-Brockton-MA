@@ -48,7 +48,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Why keep a proposal separate from an act?',
-        a: '<p>Because the record contains several priced proposals and stated plans that were never carried out. Presenting them alongside things that did happen, without marking the difference, would mislead. The <a href="/dna-genetics/">DNA and genetics page</a> shows the method applied item by item.</p>',
+        a: '<p>Because the record contains priced proposals and stated plans for which no record of payment or performance was found. Presenting them alongside things that did happen, without marking the difference, would mislead. The <a href="/dna-genetics/">DNA and genetics page</a> shows the method applied item by item.</p>',
       },
       {
         q: 'What does “pending check” mean?',
@@ -60,7 +60,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Why do some figures differ from what I have read elsewhere?',
-        a: '<p>Outlets round differently, count different periods, or count different things. Where the site found a discrepancy, the page says so and explains which figure it uses. A common example is a university-wide gift total being quoted as if it were the amount given to one program.</p>',
+        a: '<p>Outlets round differently, count different periods, or count different things. Where the site found a discrepancy, the page says so and explains which figure it uses. One example: Harvard’s President wrote that Epstein gave $9.1 million between 1998 and 2008, while the General Counsel’s letter in the same message counts $9,179,000 in gifts made between 1998 and 2007. Another is a university-wide gift total being quoted as if it were the amount given to one program.</p>',
       },
       {
         q: 'Why are unofficial document archives and wikis not cited?',
@@ -73,27 +73,27 @@ export const faq: { section: string; items: Faq[] }[] = [
     items: [
       {
         q: 'Did Harvard take money from Jeffrey Epstein after his 2008 conviction?',
-        a: '<p>Harvard’s own 2020 review found that it did not. The review counted about $9.1 million in gifts, all received between 1998 and 2008. What continued after 2008 was physical access to one research program and gifts from other donors he had introduced. See the <a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a> page.</p>',
+        a: '<p>Harvard’s 2020 review found that it did not. The review counted $9,179,000 in gifts, made between 1998 and 2007; the President’s letter gives the total as $9.1 million between 1998 and 2008. The review also found that Epstein visited one research program’s offices more than 40 times between 2010 and 2018, and that he continued efforts to interest other donors in supporting research at Harvard. See the <a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a> and <a href="/donor-pathways/">donor pathways</a> pages.</p>',
       },
       {
         q: 'What is an “introduced donor”?',
-        a: '<p>A donor who was introduced to a faculty member or program by a third person. Harvard’s review recorded $9.5 million from donors Epstein had introduced. The donors denied that he directed their gifts, and the review found no evidence that he did. See <a href="/donor-pathways/">donor pathways</a>.</p>',
+        a: '<p>A donor who was introduced to a faculty member or program by a third person. The Crimson reported, from Harvard’s 2020 report, that donors Epstein introduced gave $7.5 million to support one professor’s work and $2 million to support another’s. The General Counsel’s letter says both donors told the review the gifts were their own independent decisions and their own money, and that the review found nothing to the contrary. It also says that for one of the two donors, Epstein or his associates helped to facilitate the gift transactions. See <a href="/donor-pathways/">donor pathways</a>.</p>',
       },
       {
         q: 'Does the record show a genetics program?',
-        a: '<p>No. It shows one small sequencing job, some unfunded proposals, consumer test kits sent as gifts, a business description that later drew a fraud allegation, and a second-hand account of something said. The record does not connect these, and it shows no shared database or research output. See the <a href="/dna-genetics/">DNA and genetics record</a>.</p>',
+        a: '<p>No source read for this site shows one. CNN reported a $2,000 cheque in June 2014 for sequencing part of Epstein’s genome, and an invoice listing further proposals for which it found no record of payment. We found no public record of a shared database or a research output connecting the genetics-related items. Each item is set out separately, with its source, on the <a href="/dna-genetics/">DNA and genetics record</a>.</p>',
       },
       {
         q: 'Were people who received a DNA test kit involved in anything?',
-        a: '<p>Nothing in the record suggests so. The emails show staff buying and posting a retail product as a gift. They do not show whether a recipient used a kit, and receiving one implies nothing about the recipient.</p>',
+        a: '<p>No source read for this site says so. SFGate reported, from released emails, that an assistant ordered consumer test kits with a note that they were for Epstein “to give as gifts”, and that it is unclear who received those kits and what they were used for. Receiving a kit implies nothing about the recipient.</p>',
       },
       {
         q: 'Is Harvard’s review finished?',
-        a: '<p>The 2020 review is complete and published. A second review opened in November 2025 and was widened in February 2026. No findings from it had been published when the pages were last reviewed. Each page shows its own “last reviewed” date.</p>',
+        a: '<p>The 2020 review is complete and was published on 1 May 2020. A second review opened in November 2025, after a House committee released a batch of Epstein’s emails, and was widened in February 2026 to include donors, after the Justice Department’s release of 30 January 2026. Harvard has not said which donors or affiliates it covers. The sources read for this site, the latest dated June 2026, report no findings from it. Each page shows its own “last reviewed” date.</p>',
       },
       {
         q: 'How does Harvard compare with MIT?',
-        a: '<p>The patterns differ. MIT accepted gifts directly after the conviction, with the knowledge of senior administrators. Harvard did not accept direct gifts but allowed continued physical access at one program. The <a href="/comparison/">comparison table</a> sets the two side by side.</p>',
+        a: '<p>The records differ. MIT’s 2020 review found that MIT accepted nine gifts from Epstein after his conviction, that three vice presidents knew of his gifts and his conviction from 2013, and that MIT’s president was not aware. It found that no senior team member violated any law or MIT policy, and that some made “significant mistakes of judgment”. Harvard’s review found that Harvard accepted no gifts from him after the conviction, that he continued to visit one program’s offices, and that development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it. The <a href="/comparison/">comparison table</a> sets the records side by side.</p>',
       },
     ],
   },
@@ -110,11 +110,11 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Why does the site name some faculty members in the campus safety section?',
-        a: '<p>Only where the University itself announced a finding or sanction, or a court record exists. Each summary is attributed, and each includes the person’s denial where one was made.</p>',
+        a: '<p>Only where the University itself announced a finding or sanction, or a court record exists. Each summary is attributed, and each includes the person’s response where the sources record one.</p>',
       },
       {
         q: 'Is there a documented link between the donor material and campus safety complaints?',
-        a: '<p>No. Harvard’s 2020 review said it did not find evidence that Epstein engaged with undergraduate students during his visits, and no source reviewed documents a complaint arising from them. The two subjects are presented separately for that reason.</p>',
+        a: '<p>We found none. The cover letter to Harvard’s 2020 review says it did not find evidence that Epstein engaged with undergraduate students during his visits or during his time as a Visiting Fellow, and no source read for this site documents a complaint arising from them. The two subjects are presented separately for that reason.</p>',
       },
       {
         q: 'I need help now. Can this site advise me?',

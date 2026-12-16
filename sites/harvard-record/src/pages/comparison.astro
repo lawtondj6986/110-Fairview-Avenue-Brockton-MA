@@ -7,16 +7,16 @@ import { comparison } from '../data/comparison';
 <Base
   terms
   title="Cross-institutional comparison"
-  description="Harvard’s Program for Evolutionary Dynamics, the MIT Media Lab and Harvard Medical School compared on funding, access, DNA activity and institutional response."
+  description="Harvard’s Program for Evolutionary Dynamics, MIT and Harvard Medical School compared on Epstein’s gifts, gifts from other donors, access, DNA activity, who knew and how each institution responded."
   eyebrow="Comparison"
-  lede="Three places, one donor, three different patterns. The table uses the same questions for each so the differences are visible."
-  reviewed="2026-11-20"
-  basis="Harvard’s 2020 report; MIT’s 2020 report; CNN and STAT"
+  lede="Three places and the same questions asked of each, so that the differences in the record are visible. Every cell says where its statement comes from."
+  reviewed="2026-12-15"
+  basis="The Harvard General Counsel’s cover letter and reporting on Harvard’s 2020 report; MIT’s 2020 news release and Provost’s letter; CNN and STAT"
   toc={false}
 >
   <div class="table-wrap full">
     <table class="stack">
-      <caption>Each cell is sourced. On a phone, the table becomes one card per question.</caption>
+      <caption>Each cell is sourced. Neither institution’s 2020 report was read directly; cells cite the documents that quote or summarise them. On a phone, the table becomes one card per question.</caption>
       <thead>
         <tr><th>Element</th>{comparison.columns.map((c) => <th>{c}</th>)}</tr>
       </thead>
@@ -38,13 +38,19 @@ import { comparison } from '../data/comparison';
 
   <h2 id="reading">Reading the table</h2>
   <ul>
-    <li><strong>Harvard’s program</strong> is the deepest relationship: the largest gift, the most visits, and the only one with standing physical access. It involved no direct money after 2008 and no genetic activity.</li>
-    <li><strong>MIT’s Media Lab</strong> is smaller in every measure but is the only one of the three that accepted his own money after the conviction, with the knowledge of senior administrators.</li>
-    <li><strong>Harvard Medical School</strong> is where the genetics contact sits. The one confirmed sequencing job was invoiced by a hospital physician who was not a Harvard employee.</li>
+    <li><strong>Harvard’s program</strong> has the largest single gift in the table, the most recorded visits, and the only standing access to offices. Harvard’s review found that the University accepted none of Epstein’s own money after his 2008 conviction.<Cite id="bacow-2020" /></li>
+    <li><strong>MIT</strong> is the only one of the three where an institutional review found that Epstein’s own gifts were accepted after the conviction with the knowledge of senior administrators. The same review found that none of them broke a law or an MIT policy, and that some made “significant mistakes of judgment”.<Cite id="mit-2020-report" /></li>
+    <li><strong>Harvard Medical School</strong> is where the genetics contact sits. CNN reported that the physician who invoiced the 2014 sequencing worked at Massachusetts General Hospital and, according to a Harvard representative, was not directly employed by Harvard. CNN wrote that he is not accused of any wrongdoing.<Cite id="cnn-2026-thakuria" /></li>
   </ul>
   <p>
-    Both institutional reports were written before the 2026 document release. Each university has since faced reporting
-    that its review was incomplete, and Harvard’s second review had not reported when this page was last
-    checked.<Cite id="crimson-2026-hms-rating" /><Cite id="tech-2026-mit" />
+    Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026.<Cite id="hm-2026-probe" />
+    The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has
+    reported emails bearing on a question that MIT’s review left open.<Cite id="crimson-2026-raskin" /><Cite id="tech-2026-mit" />
+    Harvard’s second review was still described as ongoing on 17 June 2026, the date of the latest report read for this
+    page.<Cite id="crimson-2026-raskin" />
+  </p>
+  <p>
+    The table compares records, not conduct. A cell that says “None on record” reports what the sources read contain.
+    It is not a finding that nothing happened.
   </p>
 </Base>
