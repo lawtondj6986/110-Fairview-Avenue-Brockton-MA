@@ -57,6 +57,8 @@ export async function postLeadMessageAction(leadId: string, fd: FormData): Promi
     const body = text(fd, "body");
     const internal = fd.get("mode") === "note";
     if (body.length < 1 || body.length > 6000) return { ok: false, message: "Enter a message (up to 6,000 characters)." };
+    const blank = !internal && body.match(/\[[A-Z][A-Z /]{2,}\]/);
+    if (blank) return { ok: false, message: `Fill in ${blank[0]} before sending. Nothing was sent.` };
 
     const lead = await db.lead.findUnique({ where: { id: leadId }, include: { customer: true } });
     if (!lead) return { ok: false, message: "Lead not found." };

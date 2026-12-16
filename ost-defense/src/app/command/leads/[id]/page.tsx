@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { getSettings } from "@/lib/settings";
+import { ReplyComposer } from "@/components/reply-composer";
+import { replyTemplates } from "@/lib/reply-templates";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ActionForm } from "@/components/action-form";
@@ -42,6 +45,7 @@ export default async function LeadDetail({ params }: { params: Promise<{ id: str
     db.user.findMany({ where: { active: true, role: { in: ["STAFF", "ADMIN"] } }, orderBy: { name: "asc" }, select: { id: true, name: true } }),
   ]);
   if (!lead) notFound();
+  const shopPhone = (await getSettings()).phone;
 
   const transitions = allowedTransitions(lead.status, !!lead.productId);
   const anonymised = Boolean(lead.customer.anonymizedAt);
@@ -125,7 +129,7 @@ export default async function LeadDetail({ params }: { params: Promise<{ id: str
                   Internal note <span className="text-muted">(staff only)</span>
                 </label>
               </fieldset>
-              <textarea name="body" className="input min-h-32" required maxLength={6000} aria-label="Message" placeholder="Write a reply or note…" />
+              <ReplyComposer templates={anonymised ? [] : replyTemplates({ type: lead.type, firstName: lead.customer.name.replace(/\s*\(.*?\)\s*/g, " ").trim().split(/\s+/)[0] || "there", item: lead.productName, phone: shopPhone })} />
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <p className="text-xs text-muted">Never request license numbers, DOB or SSN by email. A first reply moves a New lead to Contacted.</p>
                 <button type="submit" className="btn btn-primary">Send</button>
