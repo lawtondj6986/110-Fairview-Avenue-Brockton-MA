@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ShieldMark } from "@/components/brand";
 import { IconCheck, IconClock, IconPhone, IconPin, IconSearch, IconShield, ItemGlyph } from "@/components/icons";
@@ -11,6 +12,8 @@ import { SERVICES } from "@/lib/services";
 import Image from "next/image";
 import { getHeroImageKey, getSettings } from "@/lib/settings";
 import { ADDRESS_ONE_LINE, MAPS_URL, SITE, appUrl } from "@/lib/site";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const STEPS = [
   ["01", "Request", "Find the item and submit a hold request or inquiry. No payment is taken online."],

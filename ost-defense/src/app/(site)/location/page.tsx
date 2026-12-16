@@ -6,7 +6,7 @@ import { ADDRESS_ONE_LINE, MAPS_URL, SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Location & Hours",
-  description: `OST Defense is located at ${ADDRESS_ONE_LINE}.`,
+  description: `Visit OST Defense at ${ADDRESS_ONE_LINE}. Hours, directions, parking and what to bring for an in-person firearm transfer.`,
   alternates: { canonical: "/location" },
 };
 

@@ -7,7 +7,7 @@ import { slugify } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Brands",
-  description: "Manufacturers currently in the case at OST Defense in Woburn, Massachusetts.",
+  description: "Firearm, optics and accessory manufacturers currently in the case at OST Defense in Woburn, Massachusetts. Do not see a brand? Ask us to source it.",
   alternates: { canonical: "/brands" },
 };
 
