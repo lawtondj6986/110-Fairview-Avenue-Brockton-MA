@@ -74,7 +74,7 @@ Also rests on: globe-2026-spotlight, ihe-2026-names
 
 ### D-09 · Documented activity · graded A2
 
-> CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company that Epstein named “Georgarage” and that Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
+> CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
 
 Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18. Moved from /donor-pathways/ to this page.
 
@@ -135,7 +135,7 @@ Caveat that must travel with it: CNN’s statement about the released files. eGe
 
 **5. /harvard-medical-school/**
 
-> Reporting in 2026 on documents released by the Justice Department added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing.
+> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing.
 
 - [ ] Supported by the document as written.
 
@@ -183,7 +183,7 @@ Caveat that must travel with it: CNN’s statement about the released files. eGe
 
 **13. /harvard-medical-school/ (Timeline: July 2014)**
 
-> An investment company is named. CNN reported, from released emails and public records, that Epstein and Professor Church exchanged emails about an investment company, which Epstein named “Georgarage” and his lawyer registered in Delaware. CNN found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed. Professor Church did not reply to CNN’s requests for comment. CNN states that he has not been accused of wrongdoing.
+> An investment company is named. CNN reported, from released emails and public records, that Epstein and Professor Church exchanged emails about an investment company, for which Epstein picked the name “Georgarage” from three Church suggested and which his lawyer registered in Delaware. CNN found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed. Professor Church did not reply to CNN’s requests for comment. CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes.
 
 - [ ] Supported by the document as written.
 

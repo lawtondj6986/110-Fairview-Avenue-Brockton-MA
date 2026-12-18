@@ -3,6 +3,16 @@ export const updates: { date: string; kind: 'Edition' | 'Update' | 'Correction';
   {
     date: '2026-12-18',
     kind: 'Update',
+    text: '92 sources checked against the original documents (92 of 102 now checked). 80 ledger claims confirmed.',
+  },
+  {
+    date: '2026-12-18',
+    kind: 'Update',
+    text: '2 sources checked against the original documents (63 of 102 now checked). 0 ledger claims confirmed.',
+  },
+  {
+    date: '2026-12-18',
+    kind: 'Update',
     text: '61 sources checked against the original documents (61 of 102 now checked). 51 ledger claims confirmed.',
   },
   {

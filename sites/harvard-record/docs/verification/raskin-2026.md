@@ -8,7 +8,7 @@
 **Date:** 2026-06-17  
 **Grade:** A1  
 **Original:** https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** A request from the committee’s ranking minority member, signed by him alone. It is not a subpoena. A primary record of what its author asserts and requests; its assertions are not findings. It dates Harvard’s reviews to 2008 and 2019, which differs from Harvard’s account.
 

@@ -8,7 +8,7 @@
 **Date:** 2020-05-01  
 **Grade:** A1  
 **Original:** https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** The President’s message of 1 May 2020. It reproduces in full the General Counsel’s cover letter, which is the closest text to the report that this site has read.
 

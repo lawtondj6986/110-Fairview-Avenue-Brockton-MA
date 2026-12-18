@@ -8,7 +8,7 @@
 **Date:** 2024-08-15  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2024/8/15/harvard-settles-comaroff-lawsuit  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

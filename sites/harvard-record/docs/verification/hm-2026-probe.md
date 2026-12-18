@@ -8,7 +8,7 @@
 **Date:** 2026-02-12  
 **Grade:** A2  
 **Original:** https://www.harvardmagazine.com/university-news/harvard-epstein-probe-donors  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** Date corrected to 12 February 2026 as printed on the article.
 

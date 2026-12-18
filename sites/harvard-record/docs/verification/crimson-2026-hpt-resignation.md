@@ -8,7 +8,7 @@
 **Date:** 2026-02-21  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/2/21/hpt-graduate-advisory-board-resignation/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

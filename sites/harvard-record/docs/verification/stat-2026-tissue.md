@@ -67,7 +67,7 @@ Also rests on: globe-2026-spotlight
 
 **2. /harvard-medical-school/**
 
-> Reporting in 2026 on documents released by the Justice Department added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing.
+> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing.
 
 - [ ] Supported by the document as written.
 
@@ -79,7 +79,7 @@ Also rests on: globe-2026-spotlight
 
 **4. /harvard-medical-school/**
 
-> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. The visible text gives no amounts and no response from Professor Church. What we can set beside it is this. Harvard’s review, as the Crimson reported it, recorded the $2 million from an introduced donor and did not find evidence that Epstein directed it. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
+> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. The visible text gives no amounts and no response from Professor Church. What we can set beside it is this. Harvard’s review, as the Crimson reported it, recorded $2 million from donors Epstein had introduced and did not find evidence that Epstein “directed” those donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
 
 - [ ] Supported by the document as written.
 

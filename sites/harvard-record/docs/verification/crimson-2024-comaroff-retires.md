@@ -8,7 +8,7 @@
 **Date:** 2024-08-02  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

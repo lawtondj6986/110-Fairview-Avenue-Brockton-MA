@@ -8,7 +8,7 @@
 **Date:** 2020-05-01  
 **Grade:** A2  
 **Original:** https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** Reproduces the President’s letter, the General Counsel’s cover letter and Dean Claudine Gay’s letter, and quotes passages of the report.
 

@@ -7,7 +7,7 @@
 **Date:** 2024-10-21  
 **Grade:** A1  
 **Original:** https://www.harvard.edu/president/news/2024/results-of-student-survey-on-sexual-misconduct-and-awareness  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** The full survey tables are published at hesma.harvard.edu.
 

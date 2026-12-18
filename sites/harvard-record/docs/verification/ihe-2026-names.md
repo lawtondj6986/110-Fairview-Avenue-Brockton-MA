@@ -8,7 +8,7 @@
 **Date:** 2026-02-05  
 **Grade:** A2  
 **Original:** https://www.insidehighered.com/news/faculty/2026/02/05/even-more-higher-ed-names-epstein-files  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

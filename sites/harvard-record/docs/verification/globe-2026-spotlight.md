@@ -120,7 +120,7 @@ Also rests on: crimson-2026-house-testimony
 
 ### D-09 · Documented activity · graded A2
 
-> CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company that Epstein named “Georgarage” and that Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
+> CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
 
 Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18. Moved from /donor-pathways/ to this page.
 
@@ -190,7 +190,7 @@ Also rests on: stat-2026-tissue
 
 **8. /harvard-medical-school/**
 
-> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. The visible text gives no amounts and no response from Professor Church. What we can set beside it is this. Harvard’s review, as the Crimson reported it, recorded the $2 million from an introduced donor and did not find evidence that Epstein directed it. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
+> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. The visible text gives no amounts and no response from Professor Church. What we can set beside it is this. Harvard’s review, as the Crimson reported it, recorded $2 million from donors Epstein had introduced and did not find evidence that Epstein “directed” those donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
 
 - [ ] Supported by the document as written.
 

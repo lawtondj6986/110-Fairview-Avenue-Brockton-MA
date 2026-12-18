@@ -48,7 +48,7 @@ It records this response from you:
    - It adds this caveat: Article date is taken from its URL.
    - Source: Biologist George Church apologizes for contacts with Jeffrey Epstein (STAT, 2019) https://www.statnews.com/2019/08/05/citing-nerd-tunnel-vision-biologist-george-church-apologizes-for-contacts-with-jeffrey-epstein/
 
-3. CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company that Epstein named “Georgarage” and that Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
+3. CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
    - The site classes this as: documented activity.
    - It adds this caveat: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18. Moved from /donor-pathways/ to this page.
    - Sources: How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive; Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/

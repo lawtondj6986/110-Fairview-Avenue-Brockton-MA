@@ -8,7 +8,7 @@
 **Date:** 2015-09-21  
 **Grade:** A2  
 **Original:** https://www.harvardmagazine.com/2015/09/sexual-conduct-at-harvard  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

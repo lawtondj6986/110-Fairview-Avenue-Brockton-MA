@@ -8,7 +8,7 @@
 **Date:** 2026-05-01  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** A joint review of Harvard’s internal development database, including contact reports from 1992 to 2018. Date taken from the URL. A Harvard spokesperson declined to comment on the records.
 

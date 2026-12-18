@@ -8,7 +8,7 @@
 **Date:** 2026-07-18  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

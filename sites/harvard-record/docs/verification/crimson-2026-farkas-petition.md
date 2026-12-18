@@ -8,7 +8,7 @@
 **Date:** 2026-02-18  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/2/18/hasty-pudding-farkas-petition/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

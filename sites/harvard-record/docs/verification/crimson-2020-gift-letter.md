@@ -8,7 +8,7 @@
 **Date:** 2020-08-20  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

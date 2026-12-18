@@ -8,7 +8,7 @@
 **Date:** 2026-06-13  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** Cited only for the committee’s request and Mr Dershowitz’s response. The article also repeats a withdrawn allegation that this site does not report.
 

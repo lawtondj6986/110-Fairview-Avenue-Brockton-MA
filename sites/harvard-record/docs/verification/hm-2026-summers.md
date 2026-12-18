@@ -8,7 +8,7 @@
 **Date:** 2026-02-25  
 **Grade:** A2  
 **Original:** https://www.harvardmagazine.com/university-news/larry-summers-retire-harvard-epstein-probe-kennedy-school  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

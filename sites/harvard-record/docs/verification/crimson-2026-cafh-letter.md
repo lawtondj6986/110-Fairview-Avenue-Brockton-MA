@@ -8,7 +8,7 @@
 **Date:** 2026-07-30  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/7/30/letter-cafh-epstein-freedom-of-association/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** A letter to the editor. It records its five authors’ own views, not those of the Council on Academic Freedom at Harvard.
 

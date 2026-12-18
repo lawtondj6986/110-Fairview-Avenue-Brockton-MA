@@ -14,55 +14,55 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | 23andMe | Institution | [draft](23andme.md) | Statements verified. Ready to review and send. |
 | Lawrence S. Bacow | Institution | [draft](bacow.md) | Statements not yet verified. Do not send. |
 | Sultan Ahmed bin Sulayem | Named only as a recipient | [draft](bin-sulayem.md) | Statements verified. Ready to review and send. |
-| Leon Black | Donor | [draft](black.md) | Statements not yet verified. Do not send. |
-| Gerald Chan | Donor | [draft](chan.md) | Statements not yet verified. Do not send. |
+| Leon Black | Donor | [draft](black.md) | Statements verified. Ready to review and send. |
+| Gerald Chan | Donor | [draft](chan.md) | Statements verified. Ready to review and send. |
 | George M. Church | Faculty or researcher | [draft](church.md) | Statements not yet verified. Do not send. |
-| John Comaroff | Faculty or researcher | [draft](comaroff.md) | Statements not yet verified. Do not send. |
-| James Comer | Relayed account | [draft](comer.md) | Statements not yet verified. Do not send. |
-| Council on Academic Freedom at Harvard | Institution | [draft](council-on-academic-freedom.md) | Statements not yet verified. Do not send. |
+| John Comaroff | Faculty or researcher | [draft](comaroff.md) | Statements verified. Ready to review and send. |
+| James Comer | Relayed account | [draft](comer.md) | Statements verified. Ready to review and send. |
+| Council on Academic Freedom at Harvard | Institution | [draft](council-on-academic-freedom.md) | Statements verified. Ready to review and send. |
 | Debra and Leon Black Family Foundation | Donor | [draft](debra-and-leon-black-family-foundation.md) | Statements verified. Ready to review and send. |
-| Alan M. Dershowitz | Faculty or researcher | [draft](dershowitz.md) | Statements not yet verified. Do not send. |
-| Jorge Domínguez | Faculty or researcher | [draft](dominguez.md) | Statements not yet verified. Do not send. |
+| Alan M. Dershowitz | Faculty or researcher | [draft](dershowitz.md) | Statements verified. Ready to review and send. |
+| Jorge Domínguez | Faculty or researcher | [draft](dominguez.md) | Statements verified. Ready to review and send. |
 | eGenesis | Institution | [draft](egenesis.md) | Statements not yet verified. Do not send. |
 | Jeffrey Epstein | Subject of the record | none | Deceased (2019). No letter is drafted. Consider whether the estate should be offered a reply on the U.S. Virgin Islands material. |
-| Andrew Farkas | Donor | [draft](farkas.md) | Statements not yet verified. Do not send. |
+| Andrew Farkas | Donor | [draft](farkas.md) | Statements verified. Ready to review and send. |
 | Drew G. Faust | Institution | [draft](faust.md) | Statements not yet verified. Do not send. |
 | Foley Hoag | Institution | [draft](foley-hoag.md) | Statements not yet verified. Do not send. |
 | Roland Fryer | Faculty or researcher | [draft](fryer.md) | Statements verified. Ready to review and send. |
-| Alan M. Garber | Institution | [draft](garber.md) | Statements not yet verified. Do not send. |
-| Robert Garcia | Relayed account | [draft](garcia.md) | Statements not yet verified. Do not send. |
-| Bill Gates | Donor | [draft](gates.md) | Statements not yet verified. Do not send. |
+| Alan M. Garber | Institution | [draft](garber.md) | Statements verified. Ready to review and send. |
+| Robert Garcia | Relayed account | [draft](garcia.md) | Statements verified. Ready to review and send. |
+| Bill Gates | Donor | [draft](gates.md) | Statements verified. Ready to review and send. |
 | Claudine Gay | Institution | [draft](gay.md) | Statements not yet verified. Do not send. |
 | Harvard Graduate Council | Institution | [draft](graduate-council.md) | Statements verified. Ready to review and send. |
 | Lesley Groff | Staff or associate | [draft](groff.md) | Statements verified. Ready to review and send. |
 | Harvard University | Institution | [draft](harvard.md) | Statements not yet verified. Do not send. |
-| Hasty Pudding Institute of 1770 | Institution | [draft](hasty-pudding.md) | Statements not yet verified. Do not send. |
+| Hasty Pudding Institute of 1770 | Institution | [draft](hasty-pudding.md) | Statements verified. Ready to review and send. |
 | Harvard Hillel | Institution | [draft](hillel.md) | Statements verified. Ready to review and send. |
 | Hopi E. Hoekstra | Institution | [draft](hoekstra.md) | Statements not yet verified. Do not send. |
-| Steven E. Hyman | Staff or associate | [draft](hyman.md) | Statements not yet verified. Do not send. |
-| Joi Ito | Faculty or researcher | [draft](ito.md) | Statements not yet verified. Do not send. |
-| Harvard Kennedy School | Institution | [draft](kennedy-school.md) | Statements not yet verified. Do not send. |
+| Steven E. Hyman | Staff or associate | [draft](hyman.md) | Statements verified. Ready to review and send. |
+| Joi Ito | Faculty or researcher | [draft](ito.md) | Statements verified. Ready to review and send. |
+| Harvard Kennedy School | Institution | [draft](kennedy-school.md) | Statements verified. Ready to review and send. |
 | Stephen M. Kosslyn | Faculty or researcher | [draft](kosslyn.md) | Statements not yet verified. Do not send. |
 | Jaron Lanier | Relayed account | [draft](lanier.md) | Statements not yet verified. Do not send. |
-| Brian K. Lee | Institution | [draft](lee.md) | Statements not yet verified. Do not send. |
+| Brian K. Lee | Institution | [draft](lee.md) | Statements verified. Ready to review and send. |
 | Lawrence Lessig | Relayed account | [draft](lessig.md) | Statements verified. Ready to review and send. |
-| Seth Lloyd | Faculty or researcher | [draft](lloyd.md) | Statements not yet verified. Do not send. |
+| Seth Lloyd | Faculty or researcher | [draft](lloyd.md) | Statements verified. Ready to review and send. |
 | Diane E. Lopez | Institution | [draft](lopez.md) | Statements not yet verified. Do not send. |
 | Massachusetts General Hospital | Institution | [draft](massachusetts-general-hospital.md) | Statements not yet verified. Do not send. |
-| Massachusetts Institute of Technology | Institution | [draft](massachusetts-institute-of-technology.md) | Statements not yet verified. Do not send. |
-| Elisa F. New | Faculty or researcher | [draft](new.md) | Statements not yet verified. Do not send. |
+| Massachusetts Institute of Technology | Institution | [draft](massachusetts-institute-of-technology.md) | Statements verified. Ready to review and send. |
+| Elisa F. New | Faculty or researcher | [draft](new.md) | Statements verified. Ready to review and send. |
 | Martin A. Nowak | Subject of the record | [draft](nowak.md) | Statements not yet verified. Do not send. |
-| Pablo Torre Finds Out | Relayed account | [draft](pablo-torre-finds-out.md) | Statements not yet verified. Do not send. |
-| Lisa J. Randall | Faculty or researcher | [draft](randall.md) | Statements not yet verified. Do not send. |
-| Jamie Raskin | Relayed account | [draft](raskin.md) | Statements not yet verified. Do not send. |
-| Henry A. Rosovsky | Staff or associate | [draft](rosovsky.md) | Statements not yet verified. Do not send. |
-| Neil L. Rudenstine | Staff or associate | [draft](rudenstine.md) | Statements not yet verified. Do not send. |
+| Pablo Torre Finds Out | Relayed account | [draft](pablo-torre-finds-out.md) | Statements verified. Ready to review and send. |
+| Lisa J. Randall | Faculty or researcher | [draft](randall.md) | Statements verified. Ready to review and send. |
+| Jamie Raskin | Relayed account | [draft](raskin.md) | Statements verified. Ready to review and send. |
+| Henry A. Rosovsky | Staff or associate | [draft](rosovsky.md) | Statements verified. Ready to review and send. |
+| Neil L. Rudenstine | Staff or associate | [draft](rudenstine.md) | Statements verified. Ready to review and send. |
 | Michael D. Smith | Institution | [draft](smith.md) | Statements not yet verified. Do not send. |
 | Southern Trust Company | Institution | [draft](southern-trust.md) | Statements verified. Ready to review and send. |
 | Lawrence H. Summers | Faculty or researcher | [draft](summers.md) | Statements not yet verified. Do not send. |
 | Joseph Thakuria | Faculty or researcher | [draft](thakuria.md) | Statements not yet verified. Do not send. |
-| Leslie H. Wexner | Donor | [draft](wexner.md) | Statements not yet verified. Do not send. |
-| Wexner Foundation | Institution | [draft](wexner-foundation.md) | Statements not yet verified. Do not send. |
+| Leslie H. Wexner | Donor | [draft](wexner.md) | Statements verified. Ready to review and send. |
+| Wexner Foundation | Institution | [draft](wexner-foundation.md) | Statements verified. Ready to review and send. |
 
 ## Decisions not to write
 

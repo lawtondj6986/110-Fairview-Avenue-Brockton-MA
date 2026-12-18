@@ -7,7 +7,7 @@
 **Date:** 2014-12-30  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2014/12/30/law-school-violation-title-ix/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

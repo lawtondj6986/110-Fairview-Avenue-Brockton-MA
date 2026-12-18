@@ -20,7 +20,7 @@ To deploy on Vercel, create a separate project and set its **Root Directory** to
 Nothing here should go live until these are done.
 
 - [ ] **Finish checking the sources.** In December 2026 the main pages were rewritten from the sources and
-      checked twice by automated reading (see `docs/progress/2026-12-18.md`). 61 sources carry a check date.
+      checked twice by automated reading (see `docs/progress/2026-12-18.md`). 91 of 102 sources carry a check date.
       Still to do by hand: open Harvard's 2020 report (its site refuses automated requests) and the other
       sources the status page lists as unreadable, and work through `docs/factcheck/` for the reference content.
 - [ ] **Have a media lawyer read it.** The site names living people. The text keeps to attributed findings and

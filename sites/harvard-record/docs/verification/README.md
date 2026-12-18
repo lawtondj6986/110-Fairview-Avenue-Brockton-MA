@@ -5,27 +5,27 @@
 One sheet per source, ordered by how much of the site rests on it. Work from the top.
 Sources whose claims name people are marked and should be done first within each band.
 
-**Progress:** 61 of 102 sources checked.
+**Progress:** 91 of 102 sources checked.
 
 | # | Source | Grade | Ledger claims | Citing sentences | Names people | Status |
 |---|---|---|---|---|---|---|
-| 1 | [bacow-2020](bacow-2020.md) | A1 | 40 | 120 | yes | pending |
+| 1 | [bacow-2020](bacow-2020.md) | A1 | 40 | 120 | yes | checked 2026-12-18 |
 | 2 | [crimson-2020-report](crimson-2020-report.md) | A2 | 24 | 54 | yes | pending |
-| 3 | [hm-2020-report](hm-2020-report.md) | A2 | 13 | 26 | yes | pending |
-| 4 | [crimson-2026-hms-rating](crimson-2026-hms-rating.md) | A2 | 11 | 30 | yes | pending |
+| 3 | [hm-2020-report](hm-2020-report.md) | A2 | 13 | 26 | yes | checked 2026-12-18 |
+| 4 | [crimson-2026-hms-rating](crimson-2026-hms-rating.md) | A2 | 11 | 30 | yes | checked 2026-12-18 |
 | 5 | [cnn-2026-thakuria](cnn-2026-thakuria.md) | A2 | 10 | 30 | yes | pending |
 | 6 | [globe-2026-spotlight](globe-2026-spotlight.md) | A2 | 10 | 18 | yes | pending |
-| 7 | [mit-2020-report](mit-2020-report.md) | A1 | 7 | 21 | yes | pending |
+| 7 | [mit-2020-report](mit-2020-report.md) | A1 | 7 | 21 | yes | checked 2026-12-18 |
 | 8 | [crimson-2026-probe](crimson-2026-probe.md) | A2 | 7 | 19 | yes | checked 2026-12-18 |
-| 9 | [hm-2026-probe](hm-2026-probe.md) | A2 | 5 | 21 | yes | pending |
+| 9 | [hm-2026-probe](hm-2026-probe.md) | A2 | 5 | 21 | yes | checked 2026-12-18 |
 | 10 | [cnn-2026-donations](cnn-2026-donations.md) | A2 | 7 | 14 | yes | pending |
 | 11 | [hm-2026-nowak](hm-2026-nowak.md) | A2 | 6 | 10 | yes | checked 2026-12-18 |
 | 12 | [crimson-2026-raskin](crimson-2026-raskin.md) | A2 | 5 | 12 | yes | checked 2026-12-18 |
-| 13 | [crimson-2025-review](crimson-2025-review.md) | A2 | 4 | 14 | yes | pending |
+| 13 | [crimson-2025-review](crimson-2025-review.md) | A2 | 4 | 14 | yes | checked 2026-12-18 |
 | 14 | [harvard-2019-bacow](harvard-2019-bacow.md) | A1 | 4 | 11 | yes | checked 2026-12-18 |
-| 15 | [stat-2019-church](stat-2019-church.md) | A2 | 4 | 10 | yes | pending |
-| 16 | [raskin-2026](raskin-2026.md) | A1 | 4 | 9 | yes | pending |
-| 17 | [crimson-2026-rugby](crimson-2026-rugby.md) | A2 | 4 | 9 | yes | pending |
+| 15 | [stat-2019-church](stat-2019-church.md) | A2 | 4 | 10 | yes | checked 2026-12-18 |
+| 16 | [raskin-2026](raskin-2026.md) | A1 | 4 | 9 | yes | checked 2026-12-18 |
+| 17 | [crimson-2026-rugby](crimson-2026-rugby.md) | A2 | 4 | 9 | yes | checked 2026-12-18 |
 | 18 | [stat-2026-tissue](stat-2026-tissue.md) | A2 | 3 | 10 | yes | pending |
 | 19 | [techreview-2020-mit](techreview-2020-mit.md) | A2 | 5 | 4 | yes | checked 2026-12-18 |
 | 20 | [crimson-2026-house-testimony](crimson-2026-house-testimony.md) | A2 | 4 | 6 | yes | checked 2026-12-18 |
@@ -35,11 +35,11 @@ Sources whose claims name people are marked and should be done first within each
 | 24 | [crimson-2026-nowak-leave](crimson-2026-nowak-leave.md) | A2 | 3 | 7 | yes | checked 2026-12-18 |
 | 25 | [crimson-2019-bacow-announce](crimson-2019-bacow-announce.md) | A2 | 3 | 7 | yes | checked 2026-12-18 |
 | 26 | [stat-2026-mystery](stat-2026-mystery.md) | A2 | 3 | 7 | yes | pending |
-| 27 | [crimson-2020-gift-letter](crimson-2020-gift-letter.md) | A2 | 3 | 6 | yes | pending |
+| 27 | [crimson-2020-gift-letter](crimson-2020-gift-letter.md) | A2 | 3 | 6 | yes | checked 2026-12-18 |
 | 28 | [crimson-2025-poetry](crimson-2025-poetry.md) | A2 | 3 | 5 | yes | checked 2026-12-18 |
-| 29 | [crimson-2026-wexner-100m](crimson-2026-wexner-100m.md) | A2 | 3 | 5 | yes | pending |
+| 29 | [crimson-2026-wexner-100m](crimson-2026-wexner-100m.md) | A2 | 3 | 5 | yes | checked 2026-12-18 |
 | 30 | [crimson-2026-nowak-academy](crimson-2026-nowak-academy.md) | A2 | 3 | 4 | yes | checked 2026-12-18 |
-| 31 | [hm-2026-summers](hm-2026-summers.md) | A2 | 2 | 7 | yes | pending |
+| 31 | [hm-2026-summers](hm-2026-summers.md) | A2 | 2 | 7 | yes | checked 2026-12-18 |
 | 32 | [hm-2025-summers](hm-2025-summers.md) | A2 | 2 | 7 | yes | checked 2026-12-18 |
 | 33 | [crimson-2026-hillel](crimson-2026-hillel.md) | A2 | 2 | 7 | yes | checked 2026-12-18 |
 | 34 | [hm-2021-nowak](hm-2021-nowak.md) | A2 | 1 | 9 | yes | checked 2026-12-18 |
@@ -49,43 +49,43 @@ Sources whose claims name people are marked and should be done first within each
 | 38 | [crimson-2023-nowak](crimson-2023-nowak.md) | A2 | 2 | 5 | yes | checked 2026-12-18 |
 | 39 | [crimson-2020-gift-guide](crimson-2020-gift-guide.md) | A2 | 2 | 5 | yes | checked 2026-12-18 |
 | 40 | [crimson-2026-wexner-reacts](crimson-2026-wexner-reacts.md) | A2 | 2 | 5 | yes | checked 2026-12-18 |
-| 41 | [crimson-2025-pudding-gratitude](crimson-2025-pudding-gratitude.md) | A2 | 2 | 5 | yes | pending |
+| 41 | [crimson-2025-pudding-gratitude](crimson-2025-pudding-gratitude.md) | A2 | 2 | 5 | yes | checked 2026-12-18 |
 | 42 | [mit-2020-lloyd](mit-2020-lloyd.md) | A1 | 2 | 5 | yes | checked 2026-12-18 |
-| 43 | [crimson-2026-pudding](crimson-2026-pudding.md) | A2 | 2 | 4 | yes | pending |
+| 43 | [crimson-2026-pudding](crimson-2026-pudding.md) | A2 | 2 | 4 | yes | checked 2026-12-18 |
 | 44 | [crimson-2026-wexner-denaming-rejected](crimson-2026-wexner-denaming-rejected.md) | A2 | 2 | 4 | yes | checked 2026-12-18 |
-| 45 | [ihe-2026-names](ihe-2026-names.md) | A2 | 2 | 3 | yes | pending |
-| 46 | [crimson-2023-summers-wsj](crimson-2023-summers-wsj.md) | A2 | 1 | 6 | yes | pending |
+| 45 | [ihe-2026-names](ihe-2026-names.md) | A2 | 2 | 3 | yes | checked 2026-12-18 |
+| 46 | [crimson-2023-summers-wsj](crimson-2023-summers-wsj.md) | A2 | 1 | 6 | yes | checked 2026-12-18 |
 | 47 | [cnn-2025-11-19-harvard-review-summers](cnn-2025-11-19-harvard-review-summers.md) | A2 | 2 | 3 | yes | checked 2026-12-18 |
 | 48 | [crimson-2026-open-letter](crimson-2026-open-letter.md) | A2 | 2 | 3 | yes | checked 2026-12-18 |
-| 49 | [crimson-2026-cafh-letter](crimson-2026-cafh-letter.md) | A2 | 2 | 3 | yes | pending |
+| 49 | [crimson-2026-cafh-letter](crimson-2026-cafh-letter.md) | A2 | 2 | 3 | yes | checked 2026-12-18 |
 | 50 | [usvi-2022-settlement](usvi-2022-settlement.md) | A1 | 2 | 3 | yes | checked 2026-12-18 |
-| 51 | [crimson-2026-dershowitz-testimony](crimson-2026-dershowitz-testimony.md) | A2 | 2 | 2 | yes | pending |
-| 52 | [crimson-2026-farkas-petition](crimson-2026-farkas-petition.md) | A2 | 1 | 5 | yes | pending |
+| 51 | [crimson-2026-dershowitz-testimony](crimson-2026-dershowitz-testimony.md) | A2 | 2 | 2 | yes | checked 2026-12-18 |
+| 52 | [crimson-2026-farkas-petition](crimson-2026-farkas-petition.md) | A2 | 1 | 5 | yes | checked 2026-12-18 |
 | 53 | [crimson-2026-wexner-working-group](crimson-2026-wexner-working-group.md) | A2 | 2 | 2 | yes | checked 2026-12-18 |
 | 54 | [gina-statute](gina-statute.md) | A1 | 2 | 2 |  | checked 2026-12-18 |
-| 55 | [harvard-2022-statement](harvard-2022-statement.md) | A1 | 2 | 2 | yes | pending |
+| 55 | [harvard-2022-statement](harvard-2022-statement.md) | A1 | 2 | 2 | yes | checked 2026-12-18 |
 | 56 | [crimson-2026-wexner-coconspirator](crimson-2026-wexner-coconspirator.md) | A2 | 1 | 4 | yes | checked 2026-12-18 |
 | 57 | [crimson-2022-recs](crimson-2022-recs.md) | A2 | 2 | 1 | yes | checked 2026-12-18 |
 | 58 | [crimson-2025-summers-island](crimson-2025-summers-island.md) | A2 | 1 | 3 | yes | checked 2026-12-18 |
 | 59 | [crimson-2026-cambridge-house](crimson-2026-cambridge-house.md) | A2 | 1 | 3 | yes | checked 2026-12-18 |
 | 60 | [crimson-2026-chan-tsinghua](crimson-2026-chan-tsinghua.md) | A2 | 1 | 3 | yes | checked 2026-12-18 |
-| 61 | [crimson-2026-hpt-resignation](crimson-2026-hpt-resignation.md) | A2 | 1 | 3 | yes | pending |
+| 61 | [crimson-2026-hpt-resignation](crimson-2026-hpt-resignation.md) | A2 | 1 | 3 | yes | checked 2026-12-18 |
 | 62 | [tech-2026-mit](tech-2026-mit.md) | A2 | 1 | 3 | yes | checked 2026-12-18 |
-| 63 | [hm-2015-aau](hm-2015-aau.md) | A2 | 1 | 3 | yes | pending |
+| 63 | [hm-2015-aau](hm-2015-aau.md) | A2 | 1 | 3 | yes | checked 2026-12-18 |
 | 64 | [crimson-2025-summers-teaching](crimson-2025-summers-teaching.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
 | 65 | [crimson-2025-summers-will](crimson-2025-summers-will.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
 | 66 | [crimson-2025-aea](crimson-2025-aea.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
 | 67 | [crimson-2025-dershowitz-emails](crimson-2025-dershowitz-emails.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
 | 68 | [crimson-2026-randall](crimson-2026-randall.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
-| 69 | [crimson-2026-dershowitz-comer](crimson-2026-dershowitz-comer.md) | A2 | 1 | 2 | yes | pending |
+| 69 | [crimson-2026-dershowitz-comer](crimson-2026-dershowitz-comer.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
 | 70 | [cnn-2025-11-17-summers-ashamed](cnn-2025-11-17-summers-ashamed.md) | A2 | 1 | 2 |  | checked 2026-12-18 |
 | 71 | [crimson-2019-pudding-new](crimson-2019-pudding-new.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
 | 72 | [crimson-2025-faculty-reax](crimson-2025-faculty-reax.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
-| 73 | [crimson-2020-hks-council](crimson-2020-hks-council.md) | A2 | 1 | 2 | yes | pending |
+| 73 | [crimson-2020-hks-council](crimson-2020-hks-council.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
 | 74 | [crimson-2026-wexner-denaming-filed](crimson-2026-wexner-denaming-filed.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
-| 75 | [crimson-2014-ocr](crimson-2014-ocr.md) | A2 | 1 | 2 | yes | pending |
-| 76 | [harvard-2024-hesma](harvard-2024-hesma.md) | A1 | 1 | 2 |  | pending |
-| 77 | [erc-2021](erc-2021.md) | A1 | 1 | 2 | yes | pending |
+| 75 | [crimson-2014-ocr](crimson-2014-ocr.md) | A2 | 1 | 2 | yes | checked 2026-12-18 |
+| 76 | [harvard-2024-hesma](harvard-2024-hesma.md) | A1 | 1 | 2 |  | checked 2026-12-18 |
+| 77 | [erc-2021](erc-2021.md) | A1 | 1 | 2 | yes | checked 2026-12-18 |
 | 78 | [crimson-2025-trump-doj](crimson-2025-trump-doj.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |
 | 79 | [crimson-2026-summers-resigns](crimson-2026-summers-resigns.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |
 | 80 | [crimson-2026-nber](crimson-2026-nber.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |
@@ -99,9 +99,9 @@ Sources whose claims name people are marked and should be done first within each
 | 88 | [crimson-2018-college-ocr](crimson-2018-college-ocr.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |
 | 89 | [crimson-2019-aau](crimson-2019-aau.md) | A2 | 1 | 1 |  | checked 2026-12-18 |
 | 90 | [hm-2019-dominguez](hm-2019-dominguez.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |
-| 91 | [crimson-2022-comaroff](crimson-2022-comaroff.md) | A2 | 1 | 1 | yes | pending |
-| 92 | [crimson-2024-comaroff-suit](crimson-2024-comaroff-suit.md) | A2 | 1 | 1 | yes | pending |
-| 93 | [crimson-2024-comaroff-retires](crimson-2024-comaroff-retires.md) | A2 | 1 | 1 | yes | pending |
+| 91 | [crimson-2022-comaroff](crimson-2022-comaroff.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |
+| 92 | [crimson-2024-comaroff-suit](crimson-2024-comaroff-suit.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |
+| 93 | [crimson-2024-comaroff-retires](crimson-2024-comaroff-retires.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |
 | 94 | [gay-2019-fryer](gay-2019-fryer.md) | A1 | 1 | 1 | yes | checked 2026-12-18 |
 | 95 | [hm-2019-fryer](hm-2019-fryer.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |
 | 96 | [crimson-2021-fryer](crimson-2021-fryer.md) | A2 | 1 | 1 | yes | checked 2026-12-18 |

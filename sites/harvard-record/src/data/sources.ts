@@ -43,6 +43,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Harvard',
     note: 'The President’s message of 1 May 2020. It reproduces in full the General Counsel’s cover letter, which is the closest text to the report that this site has read.',
+    checked: '2026-12-18',
   },
   'hm-2020-report': {
     title: 'Harvard Reports Jeffrey Epstein Gifts',
@@ -53,6 +54,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Reproduces the President’s letter, the General Counsel’s cover letter and Dean Claudine Gay’s letter, and quotes passages of the report.',
+    checked: '2026-12-18',
   },
   'hm-2021-nowak': {
     title: 'Martin Nowak Sanctioned for Jeffrey Epstein Involvement',
@@ -96,6 +98,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date corrected to 12 February 2026 as printed on the article.',
+    checked: '2026-12-18',
   },
   'crimson-2026-probe': {
     title: 'Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records',
@@ -117,6 +120,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Harvard',
     note: 'A request from the committee’s ranking minority member, signed by him alone. It is not a subpoena. A primary record of what its author asserts and requests; its assertions are not findings. It dates Harvard’s reviews to 2008 and 2019, which differs from Harvard’s account.',
+    checked: '2026-12-18',
   },
   'crimson-2020-report': {
     title: 'Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found.',
@@ -169,6 +173,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/',
     grade: 'A2',
     topic: 'Harvard',
+    checked: '2026-12-18',
   },
   'crimson-2026-raskin': {
     title: 'Raskin Slams Harvard’s Epstein Probes, Demands Records From University',
@@ -188,6 +193,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.insidehighered.com/news/faculty/2026/02/05/even-more-higher-ed-names-epstein-files',
     grade: 'A2',
     topic: 'Harvard',
+    checked: '2026-12-18',
   },
   'crimson-2020-nowak-leave': {
     title: 'FAS Places Prof. Nowak On Leave After Report Finds Epstein Used His Program to Rehabilitate Image',
@@ -209,6 +215,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'A joint review of Harvard’s internal development database, including contact reports from 1992 to 2018. Date taken from the URL. A Harvard spokesperson declined to comment on the records.',
+    checked: '2026-12-18',
   },
   'globe-2026-spotlight': {
     title: 'Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known.',
@@ -261,6 +268,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvardmagazine.com/university-news/larry-summers-retire-harvard-epstein-probe-kennedy-school',
     grade: 'A2',
     topic: 'Harvard',
+    checked: '2026-12-18',
   },
   'crimson-2026-house-testimony': {
     title: 'House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties',
@@ -280,6 +288,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/',
     grade: 'A2',
     topic: 'Harvard',
+    checked: '2026-12-18',
   },
   'crimson-2023-summers-wsj': {
     title: 'Former Harvard President Lawrence Summers Met Repeatedly with Jeffrey Epstein',
@@ -290,6 +299,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Relays Wall Street Journal reporting and a statement from Mr Summers’s spokesperson. Date taken from the URL. Gives the period of the gifts as 1997 to 2007.',
+    checked: '2026-12-18',
   },
   'crimson-2025-summers-island': {
     title: 'Summers Visited Epstein’s Island During 2005 Honeymoon',
@@ -442,6 +452,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Cited only for the committee’s request and Mr Dershowitz’s response. The article also repeats a withdrawn allegation that this site does not report.',
+    checked: '2026-12-18',
   },
   'hm-2025-summers': {
     title: 'Summers Takes Leave Amid Harvard Probe',
@@ -516,6 +527,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'HMS and genetics',
     note: 'Date taken from the URL. Carries a correction: Epstein “contributed unrestricted funding from 2005 to 2007”. Gives no amount.',
+    checked: '2026-12-18',
   },
   'sfgate-2026-kits': {
     title: 'Jeffrey Epstein’s assistant ordered so many 23andMe kits, the company asked why',
@@ -578,6 +590,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/',
     grade: 'A2',
     topic: 'Donors',
+    checked: '2026-12-18',
   },
   'crimson-2026-rugby': {
     title: 'Women’s Rugby Players Were Told to Keep a $25,000 Gift Quiet. The Donor Was Epstein.',
@@ -588,6 +601,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'From documents obtained by the Crimson and Pablo Torre Finds Out. Date taken from the URL. Says the 2020 report acknowledged 26 gifts between 1997 and 2008; the Crimson’s 2020 account says 22.',
+    checked: '2026-12-18',
   },
   'crimson-2026-open-letter': {
     title: 'Harvard and Epstein: A Call for Repair From 156 Harvard Affiliates',
@@ -609,6 +623,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'A letter to the editor. It records its five authors’ own views, not those of the Council on Academic Freedom at Harvard.',
+    checked: '2026-12-18',
   },
   'crimson-2019-pudding-new': {
     title: 'Charity Linked to Sex Offender and Harvard Donor Jeffrey Epstein Gave Thousands to Hasty Pudding, Professor’s TV Show',
@@ -663,6 +678,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Used only for the 2020 advisory-council change and student response. The article relays a court-filing allegation about another donor that this site does not repeat.',
+    checked: '2026-12-18',
   },
   'crimson-2025-pudding-gratitude': {
     title: 'Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019',
@@ -672,6 +688,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/',
     grade: 'A2',
     topic: 'Donors',
+    checked: '2026-12-18',
   },
   'crimson-2025-students': {
     title: '‘He Should Resign’: Harvard Undergrads Take Hard Line Against Summers Over Epstein Scandal',
@@ -701,6 +718,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/2/18/hasty-pudding-farkas-petition/',
     grade: 'A2',
     topic: 'Donors',
+    checked: '2026-12-18',
   },
   'crimson-2026-hpt-resignation': {
     title: 'Hasty Pudding Theatricals Graduate Board Member Resigns, Calls Board’s Handling of Epstein Ties ‘Horrifying’',
@@ -710,6 +728,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/2/21/hpt-graduate-advisory-board-resignation/',
     grade: 'A2',
     topic: 'Donors',
+    checked: '2026-12-18',
   },
   'crimson-2026-pudding': {
     title: 'Epstein Gave $225,000 More to Hasty Pudding Than Previously Known',
@@ -719,6 +738,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/2/2/epstein-hasty-pudding-donations/',
     grade: 'A2',
     topic: 'Donors',
+    checked: '2026-12-18',
   },
   'crimson-2026-wexner-100m': {
     title: 'Les Wexner Gave $100 Million More to Harvard Than Previously Known',
@@ -728,6 +748,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/7/17/wexner-donor-records-uncovered/',
     grade: 'A2',
     topic: 'Donors',
+    checked: '2026-12-18',
   },
   'crimson-2026-wexner-coconspirator': {
     title: 'Harvard Donor Leslie Wexner Named Among Epstein Co-Conspirators, DOJ Records Show',
@@ -791,6 +812,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'MIT’s own news release about the 61-page Goodwin Procter fact-finding report, with quotations from it. It is not the report itself, which was not read.',
+    checked: '2026-12-18',
   },
   'mit-2020-lloyd': {
     title: 'Decision on Professor Seth Lloyd',
@@ -895,6 +917,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2014/12/30/law-school-violation-title-ix/',
     grade: 'A2',
     topic: 'Campus safety',
+    checked: '2026-12-18',
   },
   'crimson-2018-college-ocr': {
     title: 'Feds Investigate Harvard’s Response to Sexual Assault Complaint',
@@ -914,6 +937,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvardmagazine.com/2015/09/sexual-conduct-at-harvard',
     grade: 'A2',
     topic: 'Campus safety',
+    checked: '2026-12-18',
   },
   'crimson-2019-aau': {
     title: 'Prevalence of Sexual Misconduct at Harvard Remains Unchanged From Four Years Ago, AAU Survey Finds',
@@ -932,6 +956,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Campus safety',
     note: 'The full survey tables are published at hesma.harvard.edu.',
+    checked: '2026-12-18',
   },
   'hupd-asr': {
     title: 'Annual Security Report and Clery Act statistics',
@@ -967,6 +992,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvard.edu/president/news/2021/report-of-the-external-review-committee-to-review-sexual-harassment/',
     grade: 'A1',
     topic: 'Campus safety',
+    checked: '2026-12-18',
   },
   'crimson-2022-recs': {
     title: 'One Year After an External Review into Sexual Harassment at Harvard, Three Recommendations Remain Unfulfilled',
@@ -985,6 +1011,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvard.edu/media-relations/2022/02/10/harvard-statements/',
     grade: 'A1',
     topic: 'Campus safety',
+    checked: '2026-12-18',
   },
   'crimson-2022-comaroff': {
     title: 'Harvard Anthropology Prof. John Comaroff Placed on Leave Following Sexual Harassment, Professional Misconduct Inquiries',
@@ -993,6 +1020,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2022/1/21/comaroff-unpaid-leave',
     grade: 'A2',
     topic: 'Campus safety',
+    checked: '2026-12-18',
   },
   'crimson-2024-comaroff-suit': {
     title: 'Harvard Settles High-Profile Lawsuit Over Comaroff Harassment Allegations',
@@ -1002,6 +1030,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2024/8/15/harvard-settles-comaroff-lawsuit',
     grade: 'A2',
     topic: 'Campus safety',
+    checked: '2026-12-18',
   },
   'crimson-2024-comaroff-retires': {
     title: 'Embattled Harvard Professor John Comaroff Retires Without Emeritus Status',
@@ -1011,6 +1040,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status',
     grade: 'A2',
     topic: 'Campus safety',
+    checked: '2026-12-18',
   },
   'gay-2019-fryer': {
     title: 'Letter from Dean Claudine Gay concerning Professor Roland Fryer',

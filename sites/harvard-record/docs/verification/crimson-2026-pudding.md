@@ -8,7 +8,7 @@
 **Date:** 2026-02-02  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/2/2/epstein-hasty-pudding-donations/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

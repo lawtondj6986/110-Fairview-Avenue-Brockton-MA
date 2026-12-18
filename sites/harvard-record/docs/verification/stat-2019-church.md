@@ -8,7 +8,7 @@
 **Date:** 2019-08-05  
 **Grade:** A2  
 **Original:** https://www.statnews.com/2019/08/05/citing-nerd-tunnel-vision-biologist-george-church-apologizes-for-contacts-with-jeffrey-epstein/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** Date taken from the URL. Carries a correction: Epstein “contributed unrestricted funding from 2005 to 2007”. Gives no amount.
 

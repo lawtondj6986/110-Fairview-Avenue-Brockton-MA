@@ -8,7 +8,7 @@
 **Date:** 2020-01-10  
 **Grade:** A1  
 **Original:** https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** MIT’s own news release about the 61-page Goodwin Procter fact-finding report, with quotations from it. It is not the report itself, which was not read.
 

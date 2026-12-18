@@ -8,7 +8,7 @@
 **Date:** 2023-05-05  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2023/5/5/epstein-summers-meeting/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** Relays Wall Street Journal reporting and a statement from Mr Summers’s spokesperson. Date taken from the URL. Gives the period of the gifts as 1997 to 2007.
 

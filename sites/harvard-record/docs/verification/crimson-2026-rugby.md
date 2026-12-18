@@ -8,7 +8,7 @@
 **Date:** 2026-04-30  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/4/30/epstein-rugby-donation/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** From documents obtained by the Crimson and Pablo Torre Finds Out. Date taken from the URL. Says the 2020 report acknowledged 26 gifts between 1997 and 2008; the Crimson’s 2020 account says 22.
 

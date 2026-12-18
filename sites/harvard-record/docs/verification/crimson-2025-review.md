@@ -8,7 +8,7 @@
 **Date:** 2025-11-19  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

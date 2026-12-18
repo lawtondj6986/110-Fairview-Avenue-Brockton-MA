@@ -8,7 +8,7 @@
 **Date:** 2026-07-17  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/7/17/wexner-donor-records-uncovered/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

@@ -8,7 +8,7 @@
 **Date:** 2025-11-28  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 

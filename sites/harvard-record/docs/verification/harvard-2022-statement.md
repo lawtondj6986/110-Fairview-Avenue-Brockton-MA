@@ -7,7 +7,7 @@
 **Date:** 2022-02-10  
 **Grade:** A1  
 **Original:** https://www.harvard.edu/media-relations/2022/02/10/harvard-statements/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 
