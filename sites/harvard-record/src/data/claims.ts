@@ -143,7 +143,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'G-20', page: '/harvard-medical-school/', topic: 'Funding',
-    claim: 'The Crimson reported that, according to Harvard’s 2020 review, a donor Epstein had introduced gave $2 million to support George Church’s work and that the review did not find evidence that Epstein “directed” the donation.',
+    claim: 'The Crimson reported that, according to Harvard’s 2020 review, donors Epstein had introduced gave $2 million to support George Church’s work and that the review did not find evidence that Epstein “directed” those donations.',
     state: 'verified', grade: 'A2', sources: ['crimson-2020-report', 'bacow-2020', 'harvard-2020-report'],
     caveat: 'The cover letter does not name the faculty member. The Globe describes the gift as “brokered” by Epstein in 2014; the page uses the Crimson’s wording.',
   },
@@ -282,7 +282,7 @@ export const claims: Claim[] = [
   {
     id: 'B-21', page: '/before-2008/', topic: 'Institutional response',
     claim: 'Harvard Magazine quotes the 2020 report as saying that no formal record was made of President Faust’s decision, that no documents show Epstein or the faculty he had supported were formally informed, and that the development office “sent mixed signals on the subject.”',
-    state: 'verified', grade: 'A2', sources: ['hm-2026-nowak', 'bacow-2020'],
+    state: 'verified', grade: 'A2', sources: ['hm-2026-nowak'],
     caveat: 'Quoted from Harvard Magazine’s quotation of the report, not from the report.',
   },
   {
@@ -503,7 +503,7 @@ export const claims: Claim[] = [
   {
     id: 'P-11', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-pudding', 'crimson-2025-pudding-gratitude', 'crimson-2019-pudding-new'],
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-pudding', 'crimson-2025-pudding-gratitude'],
     caveat: 'The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.',
   },
   {
@@ -780,7 +780,7 @@ export const claims: Claim[] = [
   {
     id: 'D-03', page: '/donor-pathways/', topic: 'Introduced donors',
     claim: 'Both introduced donors told Harvard’s review that their gifts were their own independent decisions and were made with their own money, and the review did not find information to the contrary.',
-    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'hm-2020-report', 'crimson-2020-report'],
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'hm-2020-report'],
     caveat: 'The cover letter does not name the donors.',
   },
   {
@@ -1072,7 +1072,7 @@ export const claims: Claim[] = [
     id: 'S-12', page: '/campus-safety/', topic: 'Campus safety',
     claim: 'In August 2024 three graduate students who had sued the University over its handling of the allegations settled, and the case was dismissed with prejudice by agreement.',
     state: 'verified', grade: 'A2', sources: ['crimson-2024-comaroff-suit'],
-    caveat: 'Settlement terms undisclosed. John Comaroff was not a party. The suit’s claims were allegations; Harvard disputed them.',
+    caveat: 'Settlement terms undisclosed. John Comaroff was not a party. The suit’s claims were allegations. The Crimson reported that Harvard did not immediately respond to its request for comment and that Comaroff’s attorney declined to comment.',
   },
   {
     id: 'S-13', page: '/campus-safety/', topic: 'Campus safety',

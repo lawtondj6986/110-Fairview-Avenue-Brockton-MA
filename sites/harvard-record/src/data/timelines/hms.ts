@@ -11,8 +11,8 @@ export const hms: TimelineEvent[] = [
   },
   {
     date: 'After 2008', iso: '2009',
-    title: '$2 million from an introduced donor',
-    body: 'The Crimson reported that, according to Harvard’s 2020 review, a donor whom Epstein had introduced gave $2 million to support Professor Church’s work, and that the review did not find evidence that Epstein “directed” the donation. The General Counsel’s cover letter says the donors told the review the gifts were their own independent decisions and made with their own money. The sources read do not give the date of the gift, except that the Boston Globe places it in 2014.',
+    title: '$2 million from introduced donors',
+    body: 'The Crimson reported that, according to Harvard’s 2020 review, donors whom Epstein had introduced gave $2 million to support Professor Church’s work, and that the review did not find evidence that Epstein “directed” those donations. The General Counsel’s cover letter says the donors told the review the gifts were their own independent decisions and made with their own money. The sources read do not give the date of the gift, except that the Boston Globe places it in 2014.',
     kind: 'funding', state: 'verified',
     cites: [{ id: 'crimson-2020-report' }, { id: 'bacow-2020' }, { id: 'globe-2026-spotlight' }, { id: 'harvard-2020-report' }],
   },
