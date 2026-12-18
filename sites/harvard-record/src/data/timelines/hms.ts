@@ -49,7 +49,7 @@ export const hms: TimelineEvent[] = [
     title: 'An investment company is named',
     body: 'CNN reported, from released emails and public records, that Epstein and Professor Church exchanged emails about an investment company, which Epstein named “Georgarage” and his lawyer registered in Delaware. CNN found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed. Professor Church did not reply to CNN’s requests for comment. CNN states that he has not been accused of wrongdoing.',
     kind: 'record', state: 'activity',
-    cites: [{ id: 'cnn-2026-donations' }, { id: 'globe-2026-spotlight' }],
+    cites: [{ id: 'cnn-2026-donations' }],
   },
   {
     date: 'August 2019', iso: '2019-08-05',

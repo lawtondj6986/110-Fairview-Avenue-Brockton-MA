@@ -836,7 +836,7 @@ export const sources: Record<string, Source> = {
     unreadable: 'The hosting site refused access on 15 December 2026.',
   },
   'crimson-2014-ocr': {
-    title: 'Law School Found in Violation of Title IX',
+    title: 'Law School Found in Violation of Title IX after Years-Long Probe',
     publisher: 'The Harvard Crimson',
     date: '2014-12-30',
     url: 'https://www.thecrimson.com/article/2014/12/30/law-school-violation-title-ix/',
@@ -930,7 +930,7 @@ export const sources: Record<string, Source> = {
     topic: 'Campus safety',
   },
   'crimson-2022-comaroff': {
-    title: 'Comaroff placed on unpaid leave',
+    title: 'Harvard Anthropology Prof. John Comaroff Placed on Leave Following Sexual Harassment, Professional Misconduct Inquiries',
     publisher: 'The Harvard Crimson',
     date: '2022-01-21',
     url: 'https://www.thecrimson.com/article/2022/1/21/comaroff-unpaid-leave',
@@ -973,7 +973,7 @@ export const sources: Record<string, Source> = {
     topic: 'Campus safety',
   },
   'crimson-2021-fryer': {
-    title: 'Fryer returns to teaching and research',
+    title: 'Harvard Restores Prof. Fryer’s Teaching, Research Roles After Two-Year Sexual Harassment Suspension',
     publisher: 'The Harvard Crimson',
     date: '2021-07-07',
     url: 'https://www.thecrimson.com/article/2021/7/7/fryer-returns-from-suspension/',
@@ -981,7 +981,7 @@ export const sources: Record<string, Source> = {
     topic: 'Campus safety',
   },
   'crimson-2025-titleix': {
-    title: 'Harvard revises Title IX policy definitions after federal rule change',
+    title: 'Harvard’s Sexual Harassment Policies Adapt to Trump Administration',
     publisher: 'The Harvard Crimson',
     date: '2025-02-11',
     url: 'https://www.thecrimson.com/article/2025/2/11/trump-harvard-title-ix-policies',

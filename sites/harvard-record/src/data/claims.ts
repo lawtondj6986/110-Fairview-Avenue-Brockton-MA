@@ -157,7 +157,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'A-02', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
-    claim: 'The report states that before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and that the Program also gave them the keypad code and a key to an individual office; it said this appeared to circumvent rules limiting access to Harvard space.',
+    claim: 'The report states that before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and that the Program also gave them the keypad code; Epstein and his assistants also had a key to an individual office. It said this appeared to circumvent rules limiting access to Harvard space.',
     state: 'verified', grade: 'A2', sources: ['hm-2020-report', 'crimson-2020-report'],
     caveat: 'Quoted from the report by Harvard Magazine. The report framed this as an apparent circumvention for the Faculty to assess; the Faculty’s 2021 finding is R-03.',
   },
@@ -326,7 +326,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'H-05', page: '/harvard-reviews/', topic: 'Institutional response',
-    claim: 'The 2020 review had three areas of focus (donations, the Visiting Fellow appointment, the Program for Evolutionary Dynamics) and drew on more than 40 interviews and more than 250,000 pages of documents.',
+    claim: 'The 2020 review had three areas of focus (donations, the Visiting Fellow appointment, the Program for Evolutionary Dynamics) and drew on interviews with more than 40 individuals and more than 250,000 pages of documents.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020'],
   },
   {
@@ -581,7 +581,7 @@ export const claims: Claim[] = [
     id: 'R-04', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'The Crimson reported in May 2023 that a department chair had confirmed that Professor Nowak’s advising and research privileges were restored in March 2023; the Crimson later reported that the underlying findings were not overturned.',
     state: 'activity', grade: 'A2', sources: ['crimson-2023-nowak', 'crimson-2026-nowak-academy', 'hm-2026-nowak'],
-    caveat: 'Rests on a department chair’s recollection; no University announcement was found, and the sources do not say who made the decision. Harvard and Professor Nowak declined to comment.',
+    caveat: 'Rests on a department chair’s recollection; no University announcement was found. Harvard Magazine says the sanctions “were lifted by the FAS in 2023”. Harvard and Professor Nowak declined to comment.',
   },
   {
     id: 'R-05', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
@@ -1064,15 +1064,15 @@ export const claims: Claim[] = [
   },
   {
     id: 'S-11', page: '/campus-safety/', topic: 'Campus safety',
-    claim: 'On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me.”',
+    claim: 'On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.',
     state: 'verified', grade: 'A1', sources: ['harvard-2022-statement', 'crimson-2022-comaroff'],
     caveat: 'The finding concerned verbal conduct; the allegations made were broader.',
   },
   {
     id: 'S-12', page: '/campus-safety/', topic: 'Campus safety',
     claim: 'In August 2024 three graduate students who had sued the University over its handling of the allegations settled, and the case was dismissed with prejudice by agreement.',
-    state: 'verified', grade: 'A2', sources: ['crimson-2024-comaroff-suit'],
-    caveat: 'Settlement terms undisclosed. John Comaroff was not a party. The suit’s claims were allegations. The Crimson reported that Harvard did not immediately respond to its request for comment and that Comaroff’s attorney declined to comment.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2024-comaroff-suit', 'harvard-2022-statement'],
+    caveat: 'Settlement terms undisclosed. John Comaroff was not a party. The suit’s claims were allegations, which Harvard said in 2022 it disputed. The Crimson reported that Harvard did not immediately respond to its request for comment and that Comaroff’s attorney declined to comment.',
   },
   {
     id: 'S-13', page: '/campus-safety/', topic: 'Campus safety',
