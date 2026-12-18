@@ -5,7 +5,7 @@
 One sheet per source, ordered by how much of the site rests on it. Work from the top.
 Sources whose claims name people are marked and should be done first within each band.
 
-**Progress:** 91 of 102 sources checked.
+**Progress:** 93 of 102 sources checked.
 
 | # | Source | Grade | Ledger claims | Citing sentences | Names people | Status |
 |---|---|---|---|---|---|---|
@@ -13,8 +13,8 @@ Sources whose claims name people are marked and should be done first within each
 | 2 | [crimson-2020-report](crimson-2020-report.md) | A2 | 24 | 54 | yes | pending |
 | 3 | [hm-2020-report](hm-2020-report.md) | A2 | 13 | 26 | yes | checked 2026-12-18 |
 | 4 | [crimson-2026-hms-rating](crimson-2026-hms-rating.md) | A2 | 11 | 30 | yes | checked 2026-12-18 |
-| 5 | [cnn-2026-thakuria](cnn-2026-thakuria.md) | A2 | 10 | 30 | yes | pending |
-| 6 | [globe-2026-spotlight](globe-2026-spotlight.md) | A2 | 10 | 18 | yes | pending |
+| 5 | [cnn-2026-thakuria](cnn-2026-thakuria.md) | A2 | 10 | 30 | yes | checked 2026-12-18 |
+| 6 | [globe-2026-spotlight](globe-2026-spotlight.md) | A2 | 10 | 18 | yes | checked 2026-12-18 |
 | 7 | [mit-2020-report](mit-2020-report.md) | A1 | 7 | 21 | yes | checked 2026-12-18 |
 | 8 | [crimson-2026-probe](crimson-2026-probe.md) | A2 | 7 | 19 | yes | checked 2026-12-18 |
 | 9 | [hm-2026-probe](hm-2026-probe.md) | A2 | 5 | 21 | yes | checked 2026-12-18 |

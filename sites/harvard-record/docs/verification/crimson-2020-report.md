@@ -161,7 +161,7 @@ Also rests on: hm-2020-report
 
 ### A-04 · Verified implementation · graded A2
 
-> The Crimson reported, from the report, that at the request of Epstein’s publicist the Program posted links to his foundations’ websites and in 2014 added a page about him, both approved by Professor Nowak; the page was taken down after sexual assault survivor advocates contacted the Program and President Faust’s office in October 2014.
+> The Crimson reported, from the report, that at the request of Epstein’s publicist the Program posted links to his foundations’ websites and in 2014 added a page about him, both approved by Professor Nowak. Harvard Magazine, quoting the report, says the page was taken down after sexual assault survivor advocates contacted the Program and President Faust’s office in October 2014.
 
 Caveat that must travel with it: The sources read do not give the year the links were posted. The Crimson reported that investigators found no evidence that University or Faculty administrators knew of the postings.
 

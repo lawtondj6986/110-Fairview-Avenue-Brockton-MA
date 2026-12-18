@@ -226,6 +226,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Page title: “Harvard’s Epstein ties run deep, lead to Summers’ resignation”. The text read is marked “This story has been updated”.',
+    checked: '2026-12-18',
   },
   'crimson-2025-poetry': {
     title: 'PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release',
@@ -495,6 +496,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'HMS and genetics',
     note: 'Reports the February 2014 proposal and June 2014 invoice from emails in the Justice Department release. Carries statements from Joseph Thakuria, a Harvard representative and a Massachusetts General Hospital spokesperson. States that neither Thakuria nor George Church is accused of wrongdoing.',
+    checked: '2026-12-18',
   },
   'stat-2026-tissue': {
     title: 'Jeffrey Epstein’s tissue samples ignited a furor in the Harvard lab of George Church',

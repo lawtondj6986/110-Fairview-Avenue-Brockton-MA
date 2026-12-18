@@ -35,6 +35,8 @@ const law = defineCollection({
     jurisdiction: z.enum(['Federal', 'Massachusetts', 'Other']),
     enforcedBy: z.string(),
     links,
+    /** Date on which every checkable statement was compared with the statute or regulation text. */
+    checked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   }),
 });
 

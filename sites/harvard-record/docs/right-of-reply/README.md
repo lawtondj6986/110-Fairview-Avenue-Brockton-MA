@@ -38,17 +38,17 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Harvard University | Institution | [draft](harvard.md) | Statements not yet verified. Do not send. |
 | Hasty Pudding Institute of 1770 | Institution | [draft](hasty-pudding.md) | Statements verified. Ready to review and send. |
 | Harvard Hillel | Institution | [draft](hillel.md) | Statements verified. Ready to review and send. |
-| Hopi E. Hoekstra | Institution | [draft](hoekstra.md) | Statements not yet verified. Do not send. |
+| Hopi E. Hoekstra | Institution | [draft](hoekstra.md) | Statements verified. Ready to review and send. |
 | Steven E. Hyman | Staff or associate | [draft](hyman.md) | Statements verified. Ready to review and send. |
 | Joi Ito | Faculty or researcher | [draft](ito.md) | Statements verified. Ready to review and send. |
 | Harvard Kennedy School | Institution | [draft](kennedy-school.md) | Statements verified. Ready to review and send. |
 | Stephen M. Kosslyn | Faculty or researcher | [draft](kosslyn.md) | Statements not yet verified. Do not send. |
-| Jaron Lanier | Relayed account | [draft](lanier.md) | Statements not yet verified. Do not send. |
+| Jaron Lanier | Relayed account | [draft](lanier.md) | Statements verified. Ready to review and send. |
 | Brian K. Lee | Institution | [draft](lee.md) | Statements verified. Ready to review and send. |
 | Lawrence Lessig | Relayed account | [draft](lessig.md) | Statements verified. Ready to review and send. |
 | Seth Lloyd | Faculty or researcher | [draft](lloyd.md) | Statements verified. Ready to review and send. |
 | Diane E. Lopez | Institution | [draft](lopez.md) | Statements not yet verified. Do not send. |
-| Massachusetts General Hospital | Institution | [draft](massachusetts-general-hospital.md) | Statements not yet verified. Do not send. |
+| Massachusetts General Hospital | Institution | [draft](massachusetts-general-hospital.md) | Statements verified. Ready to review and send. |
 | Massachusetts Institute of Technology | Institution | [draft](massachusetts-institute-of-technology.md) | Statements verified. Ready to review and send. |
 | Elisa F. New | Faculty or researcher | [draft](new.md) | Statements verified. Ready to review and send. |
 | Martin A. Nowak | Subject of the record | [draft](nowak.md) | Statements not yet verified. Do not send. |
@@ -59,7 +59,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Neil L. Rudenstine | Staff or associate | [draft](rudenstine.md) | Statements verified. Ready to review and send. |
 | Michael D. Smith | Institution | [draft](smith.md) | Statements not yet verified. Do not send. |
 | Southern Trust Company | Institution | [draft](southern-trust.md) | Statements verified. Ready to review and send. |
-| Lawrence H. Summers | Faculty or researcher | [draft](summers.md) | Statements not yet verified. Do not send. |
+| Lawrence H. Summers | Faculty or researcher | [draft](summers.md) | Statements verified. Ready to review and send. |
 | Joseph Thakuria | Faculty or researcher | [draft](thakuria.md) | Statements not yet verified. Do not send. |
 | Leslie H. Wexner | Donor | [draft](wexner.md) | Statements verified. Ready to review and send. |
 | Wexner Foundation | Institution | [draft](wexner-foundation.md) | Statements verified. Ready to review and send. |

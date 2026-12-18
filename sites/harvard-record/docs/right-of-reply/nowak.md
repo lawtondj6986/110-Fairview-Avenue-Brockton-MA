@@ -30,7 +30,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> He is not accused of a crime, as Harvard Magazine and CNN both state. The 2026 investigation is into whether policies were violated; no outcome is reported in the sources read. We found no published finding on research misconduct.
+> Harvard Magazine states that he is not accused of committing any crimes; CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes. The 2026 investigation is into whether policies were violated; no outcome is reported in the sources read. We found no published finding on research misconduct.
 
 It records this response from you:
 
@@ -62,7 +62,7 @@ It records this response from you:
    - It adds this caveat: Both accounts must travel together. The report adds that the Program kept a Harvard telephone line in the office identified as Epstein’s until 2017.
    - Sources: Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
 
-6. The Crimson reported, from the report, that at the request of Epstein’s publicist the Program posted links to his foundations’ websites and in 2014 added a page about him, both approved by Professor Nowak; the page was taken down after sexual assault survivor advocates contacted the Program and President Faust’s office in October 2014.
+6. The Crimson reported, from the report, that at the request of Epstein’s publicist the Program posted links to his foundations’ websites and in 2014 added a page about him, both approved by Professor Nowak. Harvard Magazine, quoting the report, says the page was taken down after sexual assault survivor advocates contacted the Program and President Faust’s office in October 2014.
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: The sources read do not give the year the links were posted. The Crimson reported that investigators found no evidence that University or Faculty administrators knew of the postings.
    - Sources: Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts

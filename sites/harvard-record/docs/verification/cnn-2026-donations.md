@@ -177,7 +177,7 @@ Caveat that must travel with it: CNN’s statement about the released files. eGe
 
 **12. /program-for-evolutionary-dynamics/**
 
-> Professor Nowak is not accused of a crime, as Harvard Magazine and CNN both state.
+> Harvard Magazine states that Professor Nowak is not accused of committing any crimes; CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes.
 
 - [ ] Supported by the document as written.
 

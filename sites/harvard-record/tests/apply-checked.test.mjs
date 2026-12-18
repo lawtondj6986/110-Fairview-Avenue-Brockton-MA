@@ -84,7 +84,9 @@ test('the edit helpers work on the real data files without changing anything els
   assert.equal(out.length, src.length + "    checked: '2026-11-25',\n".length);
   const cl = readFileSync(new URL('../src/data/claims.ts', import.meta.url), 'utf8');
   const out2 = setClaimChecked(cl, 'G-03', '2026-11-25');
-  assert.equal(out2.length, cl.length + "    checked: '2026-11-25',\n".length);
+  // G-03 may already carry a check date, in which case the date is replaced, not added.
+  const block = cl.slice(cl.indexOf("id: 'G-03'")); const had = /checked:/.test(block.slice(0, block.indexOf('\n  },')));
+  assert.equal(out2.length, cl.length + (had ? 0 : "    checked: '2026-11-25',\n".length));
 });
 
 // ---------------------------------------------------------------- decide()

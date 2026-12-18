@@ -8,7 +8,7 @@
 **Date:** 2026-02-25  
 **Grade:** A2  
 **Original:** https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** Page title: “Harvard’s Epstein ties run deep, lead to Summers’ resignation”. The text read is marked “This story has been updated”.
 

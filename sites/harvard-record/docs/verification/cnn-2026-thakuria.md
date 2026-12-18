@@ -8,7 +8,7 @@
 **Date:** 2026-02-06  
 **Grade:** A2  
 **Original:** https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 **Note on this source:** Reports the February 2014 proposal and June 2014 invoice from emails in the Justice Department release. Carries statements from Joseph Thakuria, a Harvard representative and a Massachusetts General Hospital spokesperson. States that neither Thakuria nor George Church is accused of wrongdoing.
 

@@ -142,7 +142,7 @@ Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight
 
 **8. /program-for-evolutionary-dynamics/**
 
-> Professor Nowak is not accused of a crime, as Harvard Magazine and CNN both state.
+> Harvard Magazine states that Professor Nowak is not accused of committing any crimes; CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes.
 
 - [ ] Supported by the document as written.
 

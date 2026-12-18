@@ -182,7 +182,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'A-04', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
-    claim: 'The Crimson reported, from the report, that at the request of Epstein’s publicist the Program posted links to his foundations’ websites and in 2014 added a page about him, both approved by Professor Nowak; the page was taken down after sexual assault survivor advocates contacted the Program and President Faust’s office in October 2014.',
+    claim: 'The Crimson reported, from the report, that at the request of Epstein’s publicist the Program posted links to his foundations’ websites and in 2014 added a page about him, both approved by Professor Nowak. Harvard Magazine, quoting the report, says the page was taken down after sexual assault survivor advocates contacted the Program and President Faust’s office in October 2014.',
     state: 'verified', grade: 'A2', sources: ['crimson-2020-report', 'hm-2020-report'],
     caveat: 'The sources read do not give the year the links were posted. The Crimson reported that investigators found no evidence that University or Faculty administrators knew of the postings.',
   },
@@ -434,6 +434,7 @@ export const claims: Claim[] = [
     id: 'H-17', page: '/harvard-reviews/', topic: 'Institutional response',
     claim: 'The Boston Globe reported in February 2026 that Harvard had declined to say who is conducting the current review, what its timeline is, or whether any report will be made public.',
     state: 'verified', grade: 'A2', sources: ['globe-2026-spotlight'],
+    checked: '2026-12-18',
   },
   {
     id: 'H-18', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -667,6 +668,7 @@ export const claims: Claim[] = [
     claim: 'On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-nowak-leave', 'hm-2026-nowak', 'globe-2026-spotlight'],
     caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter places the leave a day after the Summers announcement. No outcome appears in the sources read (latest dated 17 June 2026) or in the coverage search to 15 December 2026.',
+    checked: '2026-12-18',
   },
   {
     id: 'R-07', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
@@ -722,6 +724,7 @@ export const claims: Claim[] = [
     claim: 'Harvard Magazine dates a Justice Department release of Epstein files to 30 January 2026 and says the Department’s most recent release includes millions of pages; the Boston Globe puts the Department’s release at 3.5 million documents.',
     state: 'verified', grade: 'A2', sources: ['hm-2026-probe', 'globe-2026-spotlight'],
     caveat: 'Pages and documents are different units. Earlier Justice Department postings were made on 19 and 22 December 2025 according to the Crimson.',
+    checked: '2026-12-18',
   },
   {
     id: 'N-03', page: '/document-releases/', topic: 'Document releases',
@@ -788,6 +791,7 @@ export const claims: Claim[] = [
     claim: 'The Boston Globe reported, from the Justice Department files, that starting in 2013 Epstein arranged two international consulting projects for Summers and that one of Epstein’s foundations paid a $14,000 airfare for a 2014 trip; Summers declined to answer the Globe’s questions.',
     state: 'activity', grade: 'A2', sources: ['globe-2026-spotlight'],
     caveat: 'The Globe wrote that it is unclear how much Summers stood to make. This rests on one outlet’s reading of documents this site has not examined.',
+    checked: '2026-12-18',
   },
   {
     id: 'N-13', page: '/document-releases/', topic: 'Document releases',
@@ -850,6 +854,7 @@ export const claims: Claim[] = [
     claim: 'No source checked for the document-releases page reports that any authority has accused a current or former Harvard employee of wrongdoing in relation to Epstein’s crimes, or that Harvard has published findings from its 2025–26 review.',
     state: 'none', grade: 'A2', sources: ['globe-2026-spotlight', 'crimson-2026-house-testimony'],
     caveat: 'An absence in the sources checked, the latest of which are dated 12 June and 18 July 2026. It is not a statement that nothing exists.',
+    checked: '2026-12-18',
   },
 
   // ------------------------------------------------------------ Introduced donors
@@ -965,18 +970,21 @@ export const claims: Claim[] = [
     claim: 'A June 2014 invoice from Joseph Thakuria included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'CNN reports the cheque in its own voice and Dr Thakuria confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.',
+    checked: '2026-12-18',
   },
   {
     id: 'G-04', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'CNN reported that the full breadth of the projects on the invoice would have cost $193,400, including a $160,000 item called “The Venus Project”; CNN did not find a record of Epstein paying for them.',
     state: 'intent', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'CNN’s statement is about payment, not performance. Dr Thakuria said the Venus project had no funding and no research.',
+    checked: '2026-12-18',
   },
   {
     id: 'G-05', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'CNN reports MGH has no record of approving him for the studies described; a spokesperson said he left in 2022. Not accused of any wrongdoing.',
+    checked: '2026-12-18',
   },
   {
     id: 'G-08', page: '/dna-genetics/', topic: 'Genetics',
@@ -990,29 +998,34 @@ export const claims: Claim[] = [
     claim: 'STAT describes a New York Times report that Epstein hoped multiple women would be inseminated with his sperm; CNN wrote, without naming a source, that he “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.',
     state: 'intent', grade: 'B2', sources: ['stat-2019-church', 'cnn-2026-thakuria'],
     caveat: 'Second-hand: the Times article has not yet been checked against the original. George Church told STAT he never heard anything about it. Neither source reports that anything was done.',
+    checked: '2026-12-18',
   },
   {
     id: 'G-10', page: '/dna-genetics/', topic: 'Genetics',
     claim: 'None of the sources read for the page reports a shared genetic database, a research output or an operating programme relating these items.',
     state: 'none', grade: 'A2', sources: ['cnn-2026-thakuria', 'sfgate-2026-kits'],
     caveat: 'A statement of absence across the sources read; the sources do not themselves address the question.',
+    checked: '2026-12-18',
   },
   {
     id: 'G-12', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'Joseph Thakuria told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria', 'stat-2026-mystery'],
+    checked: '2026-12-18',
   },
   {
     id: 'G-13', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'CNN reported that in February 2014 Joseph Thakuria sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.',
     state: 'intent', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'Dr Thakuria said early discussions about funding research “never materialized”.',
+    checked: '2026-12-18',
   },
   {
     id: 'G-14', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'CNN reported that emails between Thakuria, Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'CNN does not say whether results were delivered.',
+    checked: '2026-12-18',
   },
   {
     id: 'G-15', page: '/dna-genetics/', topic: 'Genetics',
@@ -1033,6 +1046,7 @@ export const claims: Claim[] = [
     claim: 'Joseph Thakuria said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'Dr Thakuria’s account. Church did not return CNN’s request for comment. CNN states Church has not been accused of any wrongdoing related to Epstein.',
+    checked: '2026-12-18',
   },
   {
     id: 'G-21', page: '/harvard-medical-school/', topic: 'Genetics',
@@ -1242,5 +1256,6 @@ export const claims: Claim[] = [
     claim: 'None of the sources read for the page alleges a violation of GINA in connection with this material.',
     state: 'none', grade: 'A2', sources: ['cnn-2026-thakuria', 'sfgate-2026-kits'],
     caveat: 'A statement of absence across the sources read; no source addresses GINA.',
+    checked: '2026-12-18',
   },
 ];

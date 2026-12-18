@@ -5,30 +5,26 @@
 **File:** `src/content/guides/course-03-finding-the-documents.md`  
 **Page:** `/guides/course-03-finding-the-documents/`  
 **Group:** Course  
-**Risk score:** 10
+**Risk score:** 9
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (4)
 
 1. Most private nonprofit universities file a Form 990 with the Internal Revenue Service each year, and the form is open to public inspection.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-2. See the guides on finding nonprofit filings and on reading a Form 990.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-3. Other required disclosures exist, including federal reports of certain foreign gifts and contracts, explained in the Section 117 explainer.
+2. See the guides on finding nonprofit filings and on reading a Form Other required disclosures exist, including federal reports of certain foreign gifts and contracts, explained in the Section 117 explainer.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. Find the most recent Form 990 for the university, or for its affiliated foundation if it is a public university.
+3. Find the most recent Form 990 for the university, or for its affiliated foundation if it is a public university.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-5. A Form 990 covers a fiscal year that may not match the calendar.
+4. A Form 990 covers a fiscal year that may not match the calendar.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

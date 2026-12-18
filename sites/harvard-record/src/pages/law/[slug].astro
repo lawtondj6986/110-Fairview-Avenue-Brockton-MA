@@ -12,6 +12,7 @@ const { Content } = await render(entry);
     <table class="stack"><tbody>
       <tr><th>Citation</th><td>{entry.data.citation}</td></tr>
       <tr><th>Enforced by</th><td>{entry.data.enforcedBy}</td></tr>
+      <tr><th>Checked against the legal text</th><td>{entry.data.checked ? <time datetime={entry.data.checked}>{entry.data.checked}</time> : 'Not yet. Written from general knowledge; treat figures and section numbers with care.'}</td></tr>
       {entry.data.links.length > 0 && <tr><th>Official text</th><td>{entry.data.links.map((l: { label: string; url: string }, i: number) => <>{i > 0 && ' · '}<a href={l.url} rel="noopener external">{l.label}</a></>)}</td></tr>}
     </tbody></table>
   </div>

@@ -7,7 +7,7 @@ statutes or agency pages. This register lists every sentence that makes a checka
 (a number, date, dollar threshold, deadline, legal citation, recent change or absolute claim) and every
 external link. Work from the top: the list is ordered by risk, and law explainers weigh most.
 
-**Scope:** 513 files; 258 have something to check; 530 flagged statements; 115 links.
+**Scope:** 518 files; 262 have something to check; 534 flagged statements; 115 links.
 
 | Flag | Statements |
 |---|---|
@@ -17,8 +17,8 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | Deadline or period | 16 |
 | Threshold or count | 9 |
 | Date or year | 130 |
-| Recent change (may be out of date) | 22 |
-| Absolute statement | 154 |
+| Recent change (may be out of date) | 23 |
+| Absolute statement | 157 |
 | Other number | 351 |
 
 | # | File | Group | Statements | Links | Risk |
@@ -77,10 +77,10 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | 52 | [guides/read-a-form-990](guides/read-a-form-990.md) | Reading documents | 6 | 0 | 11 |
 | 53 | [glossary/margin-of-error](glossary/margin-of-error.md) | Records and sourcing | 2 | 0 | 10 |
 | 54 | [glossary/tax-exempt-status](glossary/tax-exempt-status.md) | Law and compliance | 3 | 1 | 10 |
-| 55 | [guides/course-03-finding-the-documents](guides/course-03-finding-the-documents.md) | Course | 5 | 0 | 10 |
-| 56 | [guides/read-a-correction-or-update-note](guides/read-a-correction-or-update-note.md) | Reading documents | 4 | 0 | 10 |
-| 57 | [law/defamation-and-fair-report-privilege](law/defamation-and-fair-report-privilege.md) | Other | 2 | 0 | 9 |
-| 58 | [glossary/fiscal-year](glossary/fiscal-year.md) | Fundraising and development | 4 | 0 | 9 |
+| 55 | [guides/read-a-correction-or-update-note](guides/read-a-correction-or-update-note.md) | Reading documents | 4 | 0 | 10 |
+| 56 | [law/defamation-and-fair-report-privilege](law/defamation-and-fair-report-privilege.md) | Other | 2 | 0 | 9 |
+| 57 | [glossary/fiscal-year](glossary/fiscal-year.md) | Fundraising and development | 4 | 0 | 9 |
+| 58 | [guides/course-03-finding-the-documents](guides/course-03-finding-the-documents.md) | Course | 4 | 0 | 9 |
 | 59 | [guides/primer-how-a-gift-moves](guides/primer-how-a-gift-moves.md) | Primers | 3 | 0 | 9 |
 | 60 | [glossary/advisor-of-choice](glossary/advisor-of-choice.md) | Campus safety | 2 | 0 | 8 |
 | 61 | [glossary/crispr](glossary/crispr.md) | Genetics and biomedical research | 2 | 0 | 8 |
@@ -156,128 +156,132 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | 131 | [glossary/title-ix-coordinator](glossary/title-ix-coordinator.md) | Law and compliance | 1 | 0 | 4 |
 | 132 | [glossary/unrestricted-gift](glossary/unrestricted-gift.md) | Fundraising and development | 2 | 0 | 4 |
 | 133 | [guides/course-05-reading-money](guides/course-05-reading-money.md) | Course | 3 | 0 | 4 |
-| 134 | [guides/method-avoiding-false-patterns](guides/method-avoiding-false-patterns.md) | Research methods | 1 | 0 | 4 |
-| 135 | [guides/method-correcting-your-own-work](guides/method-correcting-your-own-work.md) | Research methods | 1 | 0 | 4 |
-| 136 | [guides/method-three-state-discipline](guides/method-three-state-discipline.md) | Research methods | 2 | 0 | 4 |
-| 137 | [guides/method-web-archives-and-link-rot](guides/method-web-archives-and-link-rot.md) | Research methods | 1 | 1 | 4 |
-| 138 | [guides/method-writing-about-named-people](guides/method-writing-about-named-people.md) | Research methods | 2 | 0 | 4 |
-| 139 | [guides/read-a-campus-climate-survey](guides/read-a-campus-climate-survey.md) | Reading documents | 2 | 0 | 4 |
-| 140 | [guides/read-a-court-docket](guides/read-a-court-docket.md) | Reading documents | 1 | 0 | 4 |
-| 141 | [guides/read-a-crisis-statement](guides/read-a-crisis-statement.md) | Evaluating an institution | 1 | 0 | 4 |
-| 142 | [guides/read-gift-acceptance-policy](guides/read-gift-acceptance-policy.md) | Evaluating an institution | 1 | 0 | 4 |
-| 143 | [guides/student-newspaper-as-a-record](guides/student-newspaper-as-a-record.md) | Evaluating an institution | 2 | 0 | 4 |
-| 144 | [glossary/corporate-foundation](glossary/corporate-foundation.md) | Fundraising and development | 2 | 0 | 3 |
-| 145 | [glossary/hash-value](glossary/hash-value.md) | Records and sourcing | 2 | 0 | 3 |
-| 146 | [glossary/indirect-costs](glossary/indirect-costs.md) | Fundraising and development | 1 | 1 | 3 |
-| 147 | [glossary/office-for-human-research-protections](glossary/office-for-human-research-protections.md) | Research ethics | 1 | 1 | 3 |
-| 148 | [guides/primer-who-governs](guides/primer-who-governs.md) | Primers | 3 | 0 | 3 |
-| 149 | [glossary/allegation](glossary/allegation.md) | Legal procedure | 1 | 0 | 2 |
-| 150 | [glossary/ancestry-test](glossary/ancestry-test.md) | Genetics and biomedical research | 1 | 0 | 2 |
-| 151 | [glossary/archive-snapshot](glossary/archive-snapshot.md) | Records and sourcing | 1 | 0 | 2 |
-| 152 | [glossary/authenticity-vs-accuracy](glossary/authenticity-vs-accuracy.md) | Records and sourcing | 1 | 0 | 2 |
-| 153 | [glossary/bates-number](glossary/bates-number.md) | Records and sourcing | 1 | 0 | 2 |
-| 154 | [glossary/civil-vs-criminal](glossary/civil-vs-criminal.md) | Legal procedure | 1 | 0 | 2 |
-| 155 | [glossary/claim-ledger](glossary/claim-ledger.md) | Records and sourcing | 1 | 0 | 2 |
-| 156 | [glossary/confirmation-bias](glossary/confirmation-bias.md) | Records and sourcing | 1 | 0 | 2 |
-| 157 | [glossary/consent-withdrawal](glossary/consent-withdrawal.md) | Research ethics | 1 | 0 | 2 |
-| 158 | [glossary/contemporaneous-record](glossary/contemporaneous-record.md) | Records and sourcing | 1 | 0 | 2 |
-| 159 | [glossary/contemporaneous-written-acknowledgment](glossary/contemporaneous-written-acknowledgment.md) | Fundraising and development | 0 | 1 | 2 |
-| 160 | [glossary/correction](glossary/correction.md) | Records and sourcing | 1 | 0 | 2 |
-| 161 | [glossary/cultivation](glossary/cultivation.md) | Fundraising and development | 1 | 0 | 2 |
-| 162 | [glossary/de-identification](glossary/de-identification.md) | Genetics and biomedical research | 0 | 1 | 2 |
-| 163 | [glossary/denial](glossary/denial.md) | Records and sourcing | 1 | 0 | 2 |
-| 164 | [glossary/document-production](glossary/document-production.md) | Legal procedure | 1 | 0 | 2 |
-| 165 | [glossary/duplicate-and-thread](glossary/duplicate-and-thread.md) | Records and sourcing | 1 | 0 | 2 |
-| 166 | [glossary/emergency-notification](glossary/emergency-notification.md) | Campus safety | 1 | 0 | 2 |
-| 167 | [glossary/exempt-research](glossary/exempt-research.md) | Research ethics | 0 | 1 | 2 |
-| 168 | [glossary/exhibit](glossary/exhibit.md) | Legal procedure | 1 | 0 | 2 |
-| 169 | [glossary/faculty-handbook](glossary/faculty-handbook.md) | University governance | 1 | 0 | 2 |
-| 170 | [glossary/federal-student-aid](glossary/federal-student-aid.md) | Law and compliance | 0 | 1 | 2 |
-| 171 | [glossary/federalwide-assurance](glossary/federalwide-assurance.md) | Research ethics | 0 | 1 | 2 |
-| 172 | [glossary/fee-waiver](glossary/fee-waiver.md) | Law and compliance | 0 | 1 | 2 |
-| 173 | [glossary/form-990](glossary/form-990.md) | Law and compliance | 2 | 0 | 2 |
-| 174 | [glossary/fundraising-ethics-codes](glossary/fundraising-ethics-codes.md) | Fundraising and development | 0 | 1 | 2 |
-| 175 | [glossary/genetic-database](glossary/genetic-database.md) | Genetics and biomedical research | 1 | 0 | 2 |
-| 176 | [glossary/genotype-vs-phenotype](glossary/genotype-vs-phenotype.md) | Genetics and biomedical research | 1 | 0 | 2 |
-| 177 | [glossary/gift-counting-standards](glossary/gift-counting-standards.md) | Fundraising and development | 0 | 1 | 2 |
-| 178 | [glossary/gift-grant-sponsored-research](glossary/gift-grant-sponsored-research.md) | Fundraising and development | 1 | 0 | 2 |
-| 179 | [glossary/governing-board](glossary/governing-board.md) | University governance | 1 | 0 | 2 |
-| 180 | [glossary/hate-crime-clery](glossary/hate-crime-clery.md) | Campus safety | 0 | 1 | 2 |
-| 181 | [glossary/human-subjects-research](glossary/human-subjects-research.md) | Research ethics | 0 | 1 | 2 |
-| 182 | [glossary/in-kind-gift](glossary/in-kind-gift.md) | Fundraising and development | 1 | 0 | 2 |
-| 183 | [glossary/informed-consent](glossary/informed-consent.md) | Research ethics | 0 | 1 | 2 |
-| 184 | [glossary/institutional-memory](glossary/institutional-memory.md) | University governance | 1 | 0 | 2 |
-| 185 | [glossary/institutional-review-board](glossary/institutional-review-board.md) | Research ethics | 0 | 1 | 2 |
-| 186 | [glossary/irs-determination-letter](glossary/irs-determination-letter.md) | Law and compliance | 2 | 0 | 2 |
-| 187 | [glossary/meeting-minutes](glossary/meeting-minutes.md) | Records and sourcing | 1 | 0 | 2 |
-| 188 | [glossary/motion-to-dismiss](glossary/motion-to-dismiss.md) | Legal procedure | 0 | 1 | 2 |
-| 189 | [glossary/no-evidence-of-vs-evidence-of-no](glossary/no-evidence-of-vs-evidence-of-no.md) | Records and sourcing | 1 | 0 | 2 |
-| 190 | [glossary/notice-and-comment-rulemaking](glossary/notice-and-comment-rulemaking.md) | Law and compliance | 0 | 1 | 2 |
-| 191 | [glossary/plaintiff-and-defendant](glossary/plaintiff-and-defendant.md) | Legal procedure | 1 | 0 | 2 |
-| 192 | [glossary/plea-agreement](glossary/plea-agreement.md) | Law and compliance | 0 | 1 | 2 |
-| 193 | [glossary/preemption](glossary/preemption.md) | Law and compliance | 1 | 0 | 2 |
-| 194 | [glossary/prevalence-vs-reported-incidents](glossary/prevalence-vs-reported-incidents.md) | Campus safety | 1 | 0 | 2 |
-| 195 | [glossary/private-foundation](glossary/private-foundation.md) | Law and compliance | 2 | 0 | 2 |
-| 196 | [glossary/public-record](glossary/public-record.md) | Records and sourcing | 1 | 0 | 2 |
-| 197 | [glossary/quid-pro-quo-fundraising](glossary/quid-pro-quo-fundraising.md) | Fundraising and development | 0 | 1 | 2 |
-| 198 | [glossary/reliability-grade](glossary/reliability-grade.md) | Records and sourcing | 1 | 0 | 2 |
-| 199 | [glossary/research-conflict-of-interest](glossary/research-conflict-of-interest.md) | Research ethics | 0 | 1 | 2 |
-| 200 | [glossary/research-misconduct](glossary/research-misconduct.md) | Research ethics | 0 | 1 | 2 |
-| 201 | [glossary/retaliation](glossary/retaliation.md) | Law and compliance | 1 | 0 | 2 |
-| 202 | [glossary/safe-harbor](glossary/safe-harbor.md) | Law and compliance | 1 | 0 | 2 |
-| 203 | [glossary/screenshot](glossary/screenshot.md) | Records and sourcing | 1 | 0 | 2 |
-| 204 | [glossary/second-hand-account](glossary/second-hand-account.md) | Records and sourcing | 1 | 0 | 2 |
-| 205 | [glossary/sexual-assault-clery](glossary/sexual-assault-clery.md) | Campus safety | 0 | 1 | 2 |
-| 206 | [glossary/single-source-reporting](glossary/single-source-reporting.md) | Records and sourcing | 1 | 0 | 2 |
-| 207 | [glossary/standing](glossary/standing.md) | Legal procedure | 1 | 0 | 2 |
-| 208 | [glossary/statute-of-limitations](glossary/statute-of-limitations.md) | Law and compliance | 1 | 0 | 2 |
-| 209 | [glossary/student-newspaper-as-record](glossary/student-newspaper-as-record.md) | University governance | 1 | 0 | 2 |
-| 210 | [glossary/subpoena](glossary/subpoena.md) | Legal procedure | 0 | 1 | 2 |
-| 211 | [glossary/summary-judgment](glossary/summary-judgment.md) | Legal procedure | 0 | 1 | 2 |
-| 212 | [glossary/title-vi](glossary/title-vi.md) | Law and compliance | 0 | 1 | 2 |
-| 213 | [glossary/unfounded-crime-report](glossary/unfounded-crime-report.md) | Campus safety | 1 | 0 | 2 |
-| 214 | [glossary/vacatur](glossary/vacatur.md) | Law and compliance | 0 | 1 | 2 |
-| 215 | [glossary/voluntary-dismissal](glossary/voluntary-dismissal.md) | Legal procedure | 0 | 1 | 2 |
-| 216 | [guides/campus-visit-questions-reporting-support](guides/campus-visit-questions-reporting-support.md) | Evaluating an institution | 1 | 0 | 2 |
-| 217 | [guides/compare-sexual-misconduct-data-fairly](guides/compare-sexual-misconduct-data-fairly.md) | Evaluating an institution | 1 | 0 | 2 |
-| 218 | [guides/course-01-what-a-public-record-is](guides/course-01-what-a-public-record-is.md) | Course | 1 | 0 | 2 |
-| 219 | [guides/course-02-proposal-act-result](guides/course-02-proposal-act-result.md) | Course | 1 | 0 | 2 |
-| 220 | [guides/graduate-program-adviser-power](guides/graduate-program-adviser-power.md) | Evaluating an institution | 1 | 0 | 2 |
-| 221 | [guides/how-research-labs-are-funded](guides/how-research-labs-are-funded.md) | Evaluating an institution | 1 | 0 | 2 |
-| 222 | [guides/method-ethics-and-limits](guides/method-ethics-and-limits.md) | Research methods | 1 | 0 | 2 |
-| 223 | [guides/primer-campus-access](guides/primer-campus-access.md) | Primers | 1 | 0 | 2 |
-| 224 | [guides/primer-civil-lawsuit-stages](guides/primer-civil-lawsuit-stages.md) | Primers | 1 | 0 | 2 |
-| 225 | [guides/primer-faculty-discipline](guides/primer-faculty-discipline.md) | Primers | 1 | 0 | 2 |
-| 226 | [guides/read-a-civil-complaint](guides/read-a-civil-complaint.md) | Reading documents | 1 | 0 | 2 |
-| 227 | [guides/read-a-congressional-oversight-letter](guides/read-a-congressional-oversight-letter.md) | Reading documents | 1 | 0 | 2 |
-| 228 | [guides/read-a-document-based-news-report](guides/read-a-document-based-news-report.md) | Reading documents | 1 | 0 | 2 |
-| 229 | [guides/read-a-fact-finding-report](guides/read-a-fact-finding-report.md) | Reading documents | 1 | 0 | 2 |
-| 230 | [guides/read-a-faculty-sanction-announcement](guides/read-a-faculty-sanction-announcement.md) | Reading documents | 1 | 0 | 2 |
-| 231 | [guides/read-a-released-email](guides/read-a-released-email.md) | Reading documents | 1 | 0 | 2 |
-| 232 | [guides/read-an-invoice-or-proposal](guides/read-an-invoice-or-proposal.md) | Reading documents | 1 | 0 | 2 |
-| 233 | [guides/template-chronology-entry](guides/template-chronology-entry.md) | Templates | 1 | 0 | 2 |
-| 234 | [guides/template-right-of-reply-invitation](guides/template-right-of-reply-invitation.md) | Templates | 1 | 0 | 2 |
-| 235 | [guides/template-source-log-entry](guides/template-source-log-entry.md) | Templates | 1 | 0 | 2 |
-| 236 | [guides/template-state-public-records-request](guides/template-state-public-records-request.md) | Templates | 1 | 0 | 2 |
-| 237 | [guides/template-update-log-and-correction-notice](guides/template-update-log-and-correction-notice.md) | Templates | 1 | 0 | 2 |
-| 238 | [guides/who-decides-in-a-decentralized-university](guides/who-decides-in-a-decentralized-university.md) | Evaluating an institution | 1 | 0 | 2 |
-| 239 | [glossary/audited-financial-statements](glossary/audited-financial-statements.md) | Records and sourcing | 1 | 0 | 1 |
-| 240 | [glossary/citation](glossary/citation.md) | Records and sourcing | 1 | 0 | 1 |
-| 241 | [glossary/cryopreservation](glossary/cryopreservation.md) | Genetics and biomedical research | 1 | 0 | 1 |
-| 242 | [glossary/dna](glossary/dna.md) | Genetics and biomedical research | 1 | 0 | 1 |
-| 243 | [glossary/employer-identification-number](glossary/employer-identification-number.md) | Law and compliance | 1 | 0 | 1 |
-| 244 | [glossary/gene](glossary/gene.md) | Genetics and biomedical research | 1 | 0 | 1 |
-| 245 | [glossary/genome](glossary/genome.md) | Genetics and biomedical research | 1 | 0 | 1 |
-| 246 | [glossary/per-capita-rate](glossary/per-capita-rate.md) | Records and sourcing | 1 | 0 | 1 |
-| 247 | [glossary/private-inurement](glossary/private-inurement.md) | Law and compliance | 1 | 0 | 1 |
-| 248 | [glossary/schedule-a](glossary/schedule-a.md) | Law and compliance | 1 | 0 | 1 |
-| 249 | [glossary/schedule-l](glossary/schedule-l.md) | Law and compliance | 1 | 0 | 1 |
-| 250 | [glossary/schedule-o](glossary/schedule-o.md) | Law and compliance | 1 | 0 | 1 |
-| 251 | [glossary/separation-agreement](glossary/separation-agreement.md) | Legal procedure | 1 | 0 | 1 |
-| 252 | [glossary/statistical-significance](glossary/statistical-significance.md) | Records and sourcing | 1 | 0 | 1 |
-| 253 | [glossary/whistleblower-policy](glossary/whistleblower-policy.md) | University governance | 1 | 0 | 1 |
-| 254 | [guides/course-04-reading-numbers](guides/course-04-reading-numbers.md) | Course | 1 | 0 | 1 |
-| 255 | [guides/method-keeping-a-claim-ledger](guides/method-keeping-a-claim-ledger.md) | Research methods | 1 | 0 | 1 |
-| 256 | [guides/method-large-document-releases](guides/method-large-document-releases.md) | Research methods | 1 | 0 | 1 |
-| 257 | [guides/template-alum-gift-acceptance-letter](guides/template-alum-gift-acceptance-letter.md) | Templates | 1 | 0 | 1 |
-| 258 | [guides/template-questions-reporting-and-support](guides/template-questions-reporting-and-support.md) | Templates | 1 | 0 | 1 |
+| 134 | [guides/course-08-chronology-and-claim-ledger](guides/course-08-chronology-and-claim-ledger.md) | Course | 1 | 0 | 4 |
+| 135 | [guides/method-avoiding-false-patterns](guides/method-avoiding-false-patterns.md) | Research methods | 1 | 0 | 4 |
+| 136 | [guides/method-correcting-your-own-work](guides/method-correcting-your-own-work.md) | Research methods | 1 | 0 | 4 |
+| 137 | [guides/method-three-state-discipline](guides/method-three-state-discipline.md) | Research methods | 2 | 0 | 4 |
+| 138 | [guides/method-web-archives-and-link-rot](guides/method-web-archives-and-link-rot.md) | Research methods | 1 | 1 | 4 |
+| 139 | [guides/method-writing-about-named-people](guides/method-writing-about-named-people.md) | Research methods | 2 | 0 | 4 |
+| 140 | [guides/read-a-campus-climate-survey](guides/read-a-campus-climate-survey.md) | Reading documents | 2 | 0 | 4 |
+| 141 | [guides/read-a-court-docket](guides/read-a-court-docket.md) | Reading documents | 1 | 0 | 4 |
+| 142 | [guides/read-a-crisis-statement](guides/read-a-crisis-statement.md) | Evaluating an institution | 1 | 0 | 4 |
+| 143 | [guides/read-gift-acceptance-policy](guides/read-gift-acceptance-policy.md) | Evaluating an institution | 1 | 0 | 4 |
+| 144 | [guides/student-newspaper-as-a-record](guides/student-newspaper-as-a-record.md) | Evaluating an institution | 2 | 0 | 4 |
+| 145 | [glossary/corporate-foundation](glossary/corporate-foundation.md) | Fundraising and development | 2 | 0 | 3 |
+| 146 | [glossary/hash-value](glossary/hash-value.md) | Records and sourcing | 2 | 0 | 3 |
+| 147 | [glossary/indirect-costs](glossary/indirect-costs.md) | Fundraising and development | 1 | 1 | 3 |
+| 148 | [glossary/office-for-human-research-protections](glossary/office-for-human-research-protections.md) | Research ethics | 1 | 1 | 3 |
+| 149 | [guides/course-09-testing-your-conclusions](guides/course-09-testing-your-conclusions.md) | Course | 2 | 0 | 3 |
+| 150 | [guides/primer-who-governs](guides/primer-who-governs.md) | Primers | 3 | 0 | 3 |
+| 151 | [glossary/allegation](glossary/allegation.md) | Legal procedure | 1 | 0 | 2 |
+| 152 | [glossary/ancestry-test](glossary/ancestry-test.md) | Genetics and biomedical research | 1 | 0 | 2 |
+| 153 | [glossary/archive-snapshot](glossary/archive-snapshot.md) | Records and sourcing | 1 | 0 | 2 |
+| 154 | [glossary/authenticity-vs-accuracy](glossary/authenticity-vs-accuracy.md) | Records and sourcing | 1 | 0 | 2 |
+| 155 | [glossary/bates-number](glossary/bates-number.md) | Records and sourcing | 1 | 0 | 2 |
+| 156 | [glossary/civil-vs-criminal](glossary/civil-vs-criminal.md) | Legal procedure | 1 | 0 | 2 |
+| 157 | [glossary/claim-ledger](glossary/claim-ledger.md) | Records and sourcing | 1 | 0 | 2 |
+| 158 | [glossary/confirmation-bias](glossary/confirmation-bias.md) | Records and sourcing | 1 | 0 | 2 |
+| 159 | [glossary/consent-withdrawal](glossary/consent-withdrawal.md) | Research ethics | 1 | 0 | 2 |
+| 160 | [glossary/contemporaneous-record](glossary/contemporaneous-record.md) | Records and sourcing | 1 | 0 | 2 |
+| 161 | [glossary/contemporaneous-written-acknowledgment](glossary/contemporaneous-written-acknowledgment.md) | Fundraising and development | 0 | 1 | 2 |
+| 162 | [glossary/correction](glossary/correction.md) | Records and sourcing | 1 | 0 | 2 |
+| 163 | [glossary/cultivation](glossary/cultivation.md) | Fundraising and development | 1 | 0 | 2 |
+| 164 | [glossary/de-identification](glossary/de-identification.md) | Genetics and biomedical research | 0 | 1 | 2 |
+| 165 | [glossary/denial](glossary/denial.md) | Records and sourcing | 1 | 0 | 2 |
+| 166 | [glossary/document-production](glossary/document-production.md) | Legal procedure | 1 | 0 | 2 |
+| 167 | [glossary/duplicate-and-thread](glossary/duplicate-and-thread.md) | Records and sourcing | 1 | 0 | 2 |
+| 168 | [glossary/emergency-notification](glossary/emergency-notification.md) | Campus safety | 1 | 0 | 2 |
+| 169 | [glossary/exempt-research](glossary/exempt-research.md) | Research ethics | 0 | 1 | 2 |
+| 170 | [glossary/exhibit](glossary/exhibit.md) | Legal procedure | 1 | 0 | 2 |
+| 171 | [glossary/faculty-handbook](glossary/faculty-handbook.md) | University governance | 1 | 0 | 2 |
+| 172 | [glossary/federal-student-aid](glossary/federal-student-aid.md) | Law and compliance | 0 | 1 | 2 |
+| 173 | [glossary/federalwide-assurance](glossary/federalwide-assurance.md) | Research ethics | 0 | 1 | 2 |
+| 174 | [glossary/fee-waiver](glossary/fee-waiver.md) | Law and compliance | 0 | 1 | 2 |
+| 175 | [glossary/form-990](glossary/form-990.md) | Law and compliance | 2 | 0 | 2 |
+| 176 | [glossary/fundraising-ethics-codes](glossary/fundraising-ethics-codes.md) | Fundraising and development | 0 | 1 | 2 |
+| 177 | [glossary/genetic-database](glossary/genetic-database.md) | Genetics and biomedical research | 1 | 0 | 2 |
+| 178 | [glossary/genotype-vs-phenotype](glossary/genotype-vs-phenotype.md) | Genetics and biomedical research | 1 | 0 | 2 |
+| 179 | [glossary/gift-counting-standards](glossary/gift-counting-standards.md) | Fundraising and development | 0 | 1 | 2 |
+| 180 | [glossary/gift-grant-sponsored-research](glossary/gift-grant-sponsored-research.md) | Fundraising and development | 1 | 0 | 2 |
+| 181 | [glossary/governing-board](glossary/governing-board.md) | University governance | 1 | 0 | 2 |
+| 182 | [glossary/hate-crime-clery](glossary/hate-crime-clery.md) | Campus safety | 0 | 1 | 2 |
+| 183 | [glossary/human-subjects-research](glossary/human-subjects-research.md) | Research ethics | 0 | 1 | 2 |
+| 184 | [glossary/in-kind-gift](glossary/in-kind-gift.md) | Fundraising and development | 1 | 0 | 2 |
+| 185 | [glossary/informed-consent](glossary/informed-consent.md) | Research ethics | 0 | 1 | 2 |
+| 186 | [glossary/institutional-memory](glossary/institutional-memory.md) | University governance | 1 | 0 | 2 |
+| 187 | [glossary/institutional-review-board](glossary/institutional-review-board.md) | Research ethics | 0 | 1 | 2 |
+| 188 | [glossary/irs-determination-letter](glossary/irs-determination-letter.md) | Law and compliance | 2 | 0 | 2 |
+| 189 | [glossary/meeting-minutes](glossary/meeting-minutes.md) | Records and sourcing | 1 | 0 | 2 |
+| 190 | [glossary/motion-to-dismiss](glossary/motion-to-dismiss.md) | Legal procedure | 0 | 1 | 2 |
+| 191 | [glossary/no-evidence-of-vs-evidence-of-no](glossary/no-evidence-of-vs-evidence-of-no.md) | Records and sourcing | 1 | 0 | 2 |
+| 192 | [glossary/notice-and-comment-rulemaking](glossary/notice-and-comment-rulemaking.md) | Law and compliance | 0 | 1 | 2 |
+| 193 | [glossary/plaintiff-and-defendant](glossary/plaintiff-and-defendant.md) | Legal procedure | 1 | 0 | 2 |
+| 194 | [glossary/plea-agreement](glossary/plea-agreement.md) | Law and compliance | 0 | 1 | 2 |
+| 195 | [glossary/preemption](glossary/preemption.md) | Law and compliance | 1 | 0 | 2 |
+| 196 | [glossary/prevalence-vs-reported-incidents](glossary/prevalence-vs-reported-incidents.md) | Campus safety | 1 | 0 | 2 |
+| 197 | [glossary/private-foundation](glossary/private-foundation.md) | Law and compliance | 2 | 0 | 2 |
+| 198 | [glossary/public-record](glossary/public-record.md) | Records and sourcing | 1 | 0 | 2 |
+| 199 | [glossary/quid-pro-quo-fundraising](glossary/quid-pro-quo-fundraising.md) | Fundraising and development | 0 | 1 | 2 |
+| 200 | [glossary/reliability-grade](glossary/reliability-grade.md) | Records and sourcing | 1 | 0 | 2 |
+| 201 | [glossary/research-conflict-of-interest](glossary/research-conflict-of-interest.md) | Research ethics | 0 | 1 | 2 |
+| 202 | [glossary/research-misconduct](glossary/research-misconduct.md) | Research ethics | 0 | 1 | 2 |
+| 203 | [glossary/retaliation](glossary/retaliation.md) | Law and compliance | 1 | 0 | 2 |
+| 204 | [glossary/safe-harbor](glossary/safe-harbor.md) | Law and compliance | 1 | 0 | 2 |
+| 205 | [glossary/screenshot](glossary/screenshot.md) | Records and sourcing | 1 | 0 | 2 |
+| 206 | [glossary/second-hand-account](glossary/second-hand-account.md) | Records and sourcing | 1 | 0 | 2 |
+| 207 | [glossary/sexual-assault-clery](glossary/sexual-assault-clery.md) | Campus safety | 0 | 1 | 2 |
+| 208 | [glossary/single-source-reporting](glossary/single-source-reporting.md) | Records and sourcing | 1 | 0 | 2 |
+| 209 | [glossary/standing](glossary/standing.md) | Legal procedure | 1 | 0 | 2 |
+| 210 | [glossary/statute-of-limitations](glossary/statute-of-limitations.md) | Law and compliance | 1 | 0 | 2 |
+| 211 | [glossary/student-newspaper-as-record](glossary/student-newspaper-as-record.md) | University governance | 1 | 0 | 2 |
+| 212 | [glossary/subpoena](glossary/subpoena.md) | Legal procedure | 0 | 1 | 2 |
+| 213 | [glossary/summary-judgment](glossary/summary-judgment.md) | Legal procedure | 0 | 1 | 2 |
+| 214 | [glossary/title-vi](glossary/title-vi.md) | Law and compliance | 0 | 1 | 2 |
+| 215 | [glossary/unfounded-crime-report](glossary/unfounded-crime-report.md) | Campus safety | 1 | 0 | 2 |
+| 216 | [glossary/vacatur](glossary/vacatur.md) | Law and compliance | 0 | 1 | 2 |
+| 217 | [glossary/voluntary-dismissal](glossary/voluntary-dismissal.md) | Legal procedure | 0 | 1 | 2 |
+| 218 | [guides/campus-visit-questions-reporting-support](guides/campus-visit-questions-reporting-support.md) | Evaluating an institution | 1 | 0 | 2 |
+| 219 | [guides/compare-sexual-misconduct-data-fairly](guides/compare-sexual-misconduct-data-fairly.md) | Evaluating an institution | 1 | 0 | 2 |
+| 220 | [guides/course-01-what-a-public-record-is](guides/course-01-what-a-public-record-is.md) | Course | 1 | 0 | 2 |
+| 221 | [guides/course-02-proposal-act-result](guides/course-02-proposal-act-result.md) | Course | 1 | 0 | 2 |
+| 222 | [guides/course-07-reading-about-people](guides/course-07-reading-about-people.md) | Course | 1 | 0 | 2 |
+| 223 | [guides/course-10-publishing-responsibly](guides/course-10-publishing-responsibly.md) | Course | 1 | 0 | 2 |
+| 224 | [guides/graduate-program-adviser-power](guides/graduate-program-adviser-power.md) | Evaluating an institution | 1 | 0 | 2 |
+| 225 | [guides/how-research-labs-are-funded](guides/how-research-labs-are-funded.md) | Evaluating an institution | 1 | 0 | 2 |
+| 226 | [guides/method-ethics-and-limits](guides/method-ethics-and-limits.md) | Research methods | 1 | 0 | 2 |
+| 227 | [guides/primer-campus-access](guides/primer-campus-access.md) | Primers | 1 | 0 | 2 |
+| 228 | [guides/primer-civil-lawsuit-stages](guides/primer-civil-lawsuit-stages.md) | Primers | 1 | 0 | 2 |
+| 229 | [guides/primer-faculty-discipline](guides/primer-faculty-discipline.md) | Primers | 1 | 0 | 2 |
+| 230 | [guides/read-a-civil-complaint](guides/read-a-civil-complaint.md) | Reading documents | 1 | 0 | 2 |
+| 231 | [guides/read-a-congressional-oversight-letter](guides/read-a-congressional-oversight-letter.md) | Reading documents | 1 | 0 | 2 |
+| 232 | [guides/read-a-document-based-news-report](guides/read-a-document-based-news-report.md) | Reading documents | 1 | 0 | 2 |
+| 233 | [guides/read-a-fact-finding-report](guides/read-a-fact-finding-report.md) | Reading documents | 1 | 0 | 2 |
+| 234 | [guides/read-a-faculty-sanction-announcement](guides/read-a-faculty-sanction-announcement.md) | Reading documents | 1 | 0 | 2 |
+| 235 | [guides/read-a-released-email](guides/read-a-released-email.md) | Reading documents | 1 | 0 | 2 |
+| 236 | [guides/read-an-invoice-or-proposal](guides/read-an-invoice-or-proposal.md) | Reading documents | 1 | 0 | 2 |
+| 237 | [guides/template-chronology-entry](guides/template-chronology-entry.md) | Templates | 1 | 0 | 2 |
+| 238 | [guides/template-right-of-reply-invitation](guides/template-right-of-reply-invitation.md) | Templates | 1 | 0 | 2 |
+| 239 | [guides/template-source-log-entry](guides/template-source-log-entry.md) | Templates | 1 | 0 | 2 |
+| 240 | [guides/template-state-public-records-request](guides/template-state-public-records-request.md) | Templates | 1 | 0 | 2 |
+| 241 | [guides/template-update-log-and-correction-notice](guides/template-update-log-and-correction-notice.md) | Templates | 1 | 0 | 2 |
+| 242 | [guides/who-decides-in-a-decentralized-university](guides/who-decides-in-a-decentralized-university.md) | Evaluating an institution | 1 | 0 | 2 |
+| 243 | [glossary/audited-financial-statements](glossary/audited-financial-statements.md) | Records and sourcing | 1 | 0 | 1 |
+| 244 | [glossary/citation](glossary/citation.md) | Records and sourcing | 1 | 0 | 1 |
+| 245 | [glossary/cryopreservation](glossary/cryopreservation.md) | Genetics and biomedical research | 1 | 0 | 1 |
+| 246 | [glossary/dna](glossary/dna.md) | Genetics and biomedical research | 1 | 0 | 1 |
+| 247 | [glossary/employer-identification-number](glossary/employer-identification-number.md) | Law and compliance | 1 | 0 | 1 |
+| 248 | [glossary/gene](glossary/gene.md) | Genetics and biomedical research | 1 | 0 | 1 |
+| 249 | [glossary/genome](glossary/genome.md) | Genetics and biomedical research | 1 | 0 | 1 |
+| 250 | [glossary/per-capita-rate](glossary/per-capita-rate.md) | Records and sourcing | 1 | 0 | 1 |
+| 251 | [glossary/private-inurement](glossary/private-inurement.md) | Law and compliance | 1 | 0 | 1 |
+| 252 | [glossary/schedule-a](glossary/schedule-a.md) | Law and compliance | 1 | 0 | 1 |
+| 253 | [glossary/schedule-l](glossary/schedule-l.md) | Law and compliance | 1 | 0 | 1 |
+| 254 | [glossary/schedule-o](glossary/schedule-o.md) | Law and compliance | 1 | 0 | 1 |
+| 255 | [glossary/separation-agreement](glossary/separation-agreement.md) | Legal procedure | 1 | 0 | 1 |
+| 256 | [glossary/statistical-significance](glossary/statistical-significance.md) | Records and sourcing | 1 | 0 | 1 |
+| 257 | [glossary/whistleblower-policy](glossary/whistleblower-policy.md) | University governance | 1 | 0 | 1 |
+| 258 | [guides/course-04-reading-numbers](guides/course-04-reading-numbers.md) | Course | 1 | 0 | 1 |
+| 259 | [guides/method-keeping-a-claim-ledger](guides/method-keeping-a-claim-ledger.md) | Research methods | 1 | 0 | 1 |
+| 260 | [guides/method-large-document-releases](guides/method-large-document-releases.md) | Research methods | 1 | 0 | 1 |
+| 261 | [guides/template-alum-gift-acceptance-letter](guides/template-alum-gift-acceptance-letter.md) | Templates | 1 | 0 | 1 |
+| 262 | [guides/template-questions-reporting-and-support](guides/template-questions-reporting-and-support.md) | Templates | 1 | 0 | 1 |
