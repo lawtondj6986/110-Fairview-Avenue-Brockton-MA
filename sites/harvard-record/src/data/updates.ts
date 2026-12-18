@@ -2,23 +2,13 @@
 export const updates: { date: string; kind: 'Edition' | 'Update' | 'Correction'; text: string }[] = [
   {
     date: '2026-12-18',
-    kind: 'Update',
-    text: '93 sources checked against the original documents (94 of 102 now checked). 15 ledger claims confirmed.',
+    kind: 'Correction',
+    text: 'Every statement on the record pages was read a second time against the saved text of the source it cites. About one in twenty needed a change of wording or citation, and all were changed. Among them: the gifts from donors Epstein introduced are stated in the plural, as the sources have them; several statements about what CNN wrote now carry CNN’s own qualifier; and a 2014 Law School finding now records the deficiencies the federal office identified. Reworded statements were then read again.',
   },
   {
     date: '2026-12-18',
     kind: 'Update',
-    text: '92 sources checked against the original documents (92 of 102 now checked). 80 ledger claims confirmed.',
-  },
-  {
-    date: '2026-12-18',
-    kind: 'Update',
-    text: '2 sources checked against the original documents (63 of 102 now checked). 0 ledger claims confirmed.',
-  },
-  {
-    date: '2026-12-18',
-    kind: 'Update',
-    text: '61 sources checked against the original documents (61 of 102 now checked). 51 ledger claims confirmed.',
+    text: '93 of 102 sources and 146 of 182 ledger claims now carry a check date. A source is dated only when every statement citing it matched the source text. Sources that could not be opened are listed on the status page.',
   },
   {
     date: '2026-12-16',
