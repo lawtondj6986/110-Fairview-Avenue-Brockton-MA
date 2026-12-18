@@ -5,24 +5,14 @@
 **File:** `src/content/law/upmifa.md`  
 **Page:** `/law/upmifa/`  
 **Group:** Other  
-**Risk score:** 32
+**Risk score:** 2
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (3)
+## Statements to check (0)
 
-1. The Uniform Prudent Management of Institutional Funds Act (UPMIFA) is a model statute approved by the Uniform Law Commission in 2006.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-2. It replaced an earlier uniform act from 1972.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-3. Nearly every state and the District of Columbia have done so, some with changes.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
+_None flagged._
 
 ## Links to open (1)
 

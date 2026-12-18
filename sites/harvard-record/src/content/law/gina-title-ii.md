@@ -8,7 +8,8 @@ links:
   - label: "Statute text (42 U.S.C. § 2000ff)"
     url: "https://www.law.cornell.edu/uscode/text/42/2000ff"
   - label: "Regulations (29 C.F.R. Part 1635)"
-    url: "https://www.ecfr.gov/current/title-29/part-1635"
+    url: "https://www.law.cornell.edu/cfr/text/29/part-1635"
+checked: "2026-12-18"
 ---
 
 ## What it does
@@ -31,7 +32,7 @@ statute.
 Fourth, an employer may not retaliate against a person who opposes a practice the law forbids or who
 takes part in a proceeding under it.
 
-Genetic information has the same broad meaning as in Title I of the Act. It includes a person's
+Genetic information is defined broadly. It includes a person's
 genetic tests, the genetic tests of family members, and family medical history. It also includes the
 fact that a person or family member sought or received genetic services, such as counseling or
 testing, or took part in research that includes those services.
@@ -51,8 +52,7 @@ are protected in their employment. Students as students are not within Title II.
 
 The ban on acquiring genetic information has exceptions. The main ones are:
 
-- Inadvertent acquisition, sometimes called the water cooler exception, as when a manager overhears
-  an employee discussing a relative's illness.
+- Inadvertent acquisition, as when a manager overhears an employee discussing a relative's illness.
 - Voluntary health or genetic services offered by the employer, including wellness programs, if the
   employee gives knowing, voluntary, written authorization and the employer receives only aggregate
   data.
@@ -68,8 +68,9 @@ An exception to the ban on acquiring information is never an exception to the ba
 lawfully obtained genetic information may not be the basis of an employment decision.
 
 Title II does not cover discrimination based on a condition that has already manifested in the
-employee. That is the territory of disability discrimination law. It does not apply to the uniformed
-military. It does not regulate insurers (see Title I) or researchers.
+employee. That is the territory of disability discrimination law. It does not apply to the Armed
+Forces Repository of Specimen Samples for the Identification of Remains. It does not regulate
+insurers (see Title I) or researchers.
 
 The statute also does not allow claims of disparate impact, meaning claims that a neutral practice
 falls more heavily on people with certain genetic information. Only intentional discrimination and
@@ -96,9 +97,8 @@ Another assumption is that genetic information means only DNA test results. For 
 practical risk is family medical history collected on a health questionnaire.
 
 It is also sometimes assumed that the law applies to every employer. Employers with fewer than 15
-employees are outside it, though state law may cover them. In Massachusetts, the state employment
-discrimination statute lists genetic information as a protected category and reaches smaller
-employers.
+employees are outside it, though state law may cover them. For Massachusetts, see the [Chapter 151B
+explainer](/law/massachusetts-chapter-151b/) and read the current state text.
 
 ## Where to read it
 

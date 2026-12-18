@@ -6,7 +6,7 @@ jurisdiction: "Federal"
 enforcedBy: "HHS Office of Research Integrity"
 links:
   - label: "Regulation text (42 C.F.R. Part 93)"
-    url: "https://www.ecfr.gov/current/title-42/part-93"
+    url: "https://www.law.cornell.edu/cfr/text/42/part-93"
   - label: "Office of Research Integrity"
     url: "https://ori.hhs.gov/"
 ---
@@ -68,9 +68,9 @@ loose sense. Part 93 does not cover:
 Each of these may violate other rules or institutional policies. Institutions may also adopt broader
 definitions for their own internal purposes.
 
-It has a time limit. It generally applies only to misconduct occurring within six years of the date
-the allegation is received, with exceptions, for example where the respondent has continued to use
-or cite the questioned work.
+It has a time limit, set out in § 93.104. It generally applies only to misconduct occurring within a
+fixed number of years before the allegation is received, with exceptions. Read that section for the
+period and the exceptions.
 
 It does not make investigation records public. Proceedings are confidential, and many institutional
 findings never become public.
@@ -101,13 +101,14 @@ honest error.
 The absence of a published federal finding is not a finding of innocence, and it is not evidence
 that no inquiry took place. Only cases that end in a federal finding are published.
 
-The six-year limit is sometimes read as immunity for older work. Journals and institutions can still
+The time limit is sometimes read as immunity for older work. Journals and institutions can still
 correct the literature regardless of the limit.
 
 ## Where to read it
 
-The rule is at 42 C.F.R. Part 93. It was first issued in 2005. A revised version was published in
-2024, with changes to procedures and definitions taking effect over the following period. Read the
-current text, and check which version governed at the time of any proceeding you are reading about.
+The rule is at 42 C.F.R. Part 93. The current text was published in the Federal Register on 17
+September 2024 (89 FR 76295) and replaced an earlier version. Section 93.75 deals with how the
+effective date applies to proceedings. Read the current text, and check which version governed at
+the time of any proceeding you are reading about.
 The Office of Research Integrity's website has the rule, guidance and case summaries. See
 the [methodology page](/methodology/) and the [glossary](/glossary/) on this site.

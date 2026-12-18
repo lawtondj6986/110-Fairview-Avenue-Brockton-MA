@@ -5,7 +5,7 @@
 **File:** `src/content/law/title-vii.md`  
 **Page:** `/law/title-vii/`  
 **Group:** Federal  
-**Risk score:** 94
+**Risk score:** 100
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Threshold or count, Other number
    - [ ] Confirmed. Source: ______
 
-2. The deadline is 180 days from the unlawful act, extended to 300 days where a state or local agency enforces a law against the same practice, which is the case in most states.
+2. The deadline is 180 days from the unlawful act, extended to 300 days where a state or local agency enforces a law against the same practice, which is the case in many states.
    - Flags: Deadline or period, Other number
    - [ ] Confirmed. Source: ______
 
@@ -24,8 +24,8 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Deadline or period, Other number
    - [ ] Confirmed. Source: ______
 
-4. Notably, the Title VII standard for a hostile environment is "severe or pervasive," while the 2020 Title IX regulations use "severe, pervasive, and objectively offensive." It is sometimes thought that an employer is liable only if it knew of harassment.
-   - Flags: Date or year, Other number
+4. Notably, the Title VII standard for a hostile environment is "severe or pervasive," while the Title IX regulation's definition of sexual harassment (34 C.F.R. § 106.30) uses "severe, pervasive, and objectively offensive." The Title IX regulations have been reissued more than once, so check the current text.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 5. The statute begins at 42 U.S.C. § 2000e.

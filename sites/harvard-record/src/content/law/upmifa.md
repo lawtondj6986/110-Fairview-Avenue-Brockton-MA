@@ -1,7 +1,7 @@
 ---
 title: "UPMIFA and donor restrictions on endowment gifts"
-citation: "Uniform Prudent Management of Institutional Funds Act (2006), as enacted by each state"
-short: "The uniform state law that governs how charities invest and spend endowment funds and how a donor's restriction on a gift can be changed. Nearly every state has adopted a version."
+citation: "Uniform Prudent Management of Institutional Funds Act, as enacted by each state"
+short: "The uniform state law that governs how charities invest and spend endowment funds and how a donor's restriction on a gift can be changed. Most states have adopted a version."
 jurisdiction: "Other"
 enforcedBy: "State attorneys general; state courts"
 links:
@@ -11,11 +11,11 @@ links:
 
 ## What it does
 
-The Uniform Prudent Management of Institutional Funds Act (UPMIFA) is a model statute approved by
-the Uniform Law Commission in 2006. It replaced an earlier uniform act from 1972. A uniform act has
-no force until a state legislature enacts it. Nearly every state and the District of Columbia have
-done so, some with changes. Massachusetts has adopted it. The law that applies to a given
-institution is its own state's version.
+The Uniform Prudent Management of Institutional Funds Act (UPMIFA) is a model statute prepared by
+the Uniform Law Commission. It replaced an earlier uniform act. A uniform act has no force until a
+state legislature enacts it. Most states have done so, some with changes. The law that applies to a
+given institution is its own state's version, so check whether and in what form that state has
+adopted the Act.
 
 UPMIFA does three things.
 
@@ -35,8 +35,8 @@ purposes and duration for which the fund was established. The Act lists factors 
 This replaced an older rule that barred spending below a fund's historic dollar value, meaning the
 amount originally given. Under UPMIFA an institution may prudently spend from a fund whose market
 value has fallen below the original gift. The uniform text offers states an optional provision under
-which spending more than seven percent of a fund's value in a year, averaged over a period, is
-presumed imprudent. Only some states adopted it.
+which spending more than a stated percentage of a fund's value in a year, averaged over a period, is
+presumed imprudent. Only some states adopted it. Check your state's version for the figure.
 
 Third, it sets out how a restriction in a gift instrument can be released or modified:
 

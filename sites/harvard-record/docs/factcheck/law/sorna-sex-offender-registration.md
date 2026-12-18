@@ -5,12 +5,12 @@
 **File:** `src/content/law/sorna-sex-offender-registration.md`  
 **Page:** `/law/sorna-sex-offender-registration/`  
 **Group:** Federal  
-**Risk score:** 67
+**Risk score:** 82
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (5)
 
 1. The Sex Offender Registration and Notification Act (SORNA) is Title I of the Adam Walsh Child Protection and Safety Act of 2006.
    - Flags: Date or year, Other number
@@ -20,11 +20,15 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Deadline or period, Other number
    - [ ] Confirmed. Source: ______
 
-3. In addition, a federal statute, 18 U.S.C. § 2250, makes it a crime to knowingly fail to register or update a registration when the person was convicted of a federal sex offense, or travels in interstate or foreign commerce, or enters, leaves or resides in Indian country.
+3. A jurisdiction that the Department of Justice finds has not substantially implemented the Act loses 10 percent of a federal criminal justice grant for that fiscal year.
+   - Flags: Percentage or rate, Other number
+   - [ ] Confirmed. Source: ______
+
+4. In addition, a federal statute, 18 U.S.C. § 2250, makes it a crime to knowingly fail to register or update a registration when the person was convicted under federal, District of Columbia, tribal or territorial law, or travels in interstate or foreign commerce, or enters, leaves or resides in Indian country.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. The Act is at 34 U.S.C. § 20901 and the sections that follow.
+5. The Act is at 34 U.S.C. § 20901 and the sections that follow.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

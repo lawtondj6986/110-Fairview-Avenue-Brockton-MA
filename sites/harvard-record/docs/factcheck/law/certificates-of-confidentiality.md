@@ -5,22 +5,18 @@
 **File:** `src/content/law/certificates-of-confidentiality.md`  
 **Page:** `/law/certificates-of-confidentiality/`  
 **Group:** Federal  
-**Risk score:** 44
+**Risk score:** 32
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (3)
+## Statements to check (2)
 
 1. The protection was strengthened by the 21st Century Cures Act of 2016.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. This has been the case for covered research since late 2016.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-3. The statute is subsection (d) of 42 U.S.C. § 241, which is section 301(d) of the Public Health Service Act.
+2. The statute is subsection (d) of 42 U.S.C. § 241, which is section 301(d) of the Public Health Service Act.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

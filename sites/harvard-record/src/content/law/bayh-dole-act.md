@@ -8,15 +8,16 @@ links:
   - label: "Statute text (35 U.S.C. § 202)"
     url: "https://www.law.cornell.edu/uscode/text/35/202"
   - label: "Regulations (37 C.F.R. Part 401)"
-    url: "https://www.ecfr.gov/current/title-37/part-401"
+    url: "https://www.law.cornell.edu/cfr/text/37/part-401"
 ---
 
 ## What it does
 
 Before 1980, the question of who owned an invention made with federal research money was answered
-differently by different agencies. Often the government kept title. The Bayh-Dole Act, named for its
-Senate sponsors, replaced that patchwork with one policy for nonprofit organizations and small
-businesses. The policy was later extended to larger contractors by executive action.
+differently by different agencies. Often the government kept title. The Bayh-Dole Act, as it is
+popularly known, replaced that patchwork with one policy for nonprofit organizations and small
+businesses. The Act leaves agencies free to let other contractors keep ownership as well, under a
+Statement of Government Patent Policy issued on 18 February 1983 and agency regulations.
 
 Under the Act, a university that makes an invention in the course of federally funded work (a
 "subject invention") may elect to retain title to it. The university can then patent the invention
@@ -26,11 +27,12 @@ federal support and to encourage collaboration between research institutions and
 In exchange, the university takes on duties, which are written into every funding agreement through
 standard clauses. The main ones are:
 
-- to disclose each subject invention to the funding agency within a set time after the inventor
-  reports it;
-- to elect in writing whether to retain title, within a set period;
-- to file a patent application within a set period, and to state in the patent that the invention
-  was made with government support and that the government has certain rights;
+- to disclose each subject invention to the funding agency within a reasonable time after it becomes
+  known to the staff responsible for patent matters;
+- to elect in writing whether to retain title, within two years after disclosure unless the agency
+  allows more time or, in some cases, shortens the period;
+- to file a patent application before a deadline set by patent law, and to state in the patent that
+  the invention was made with government support and that the government has certain rights;
 - to grant the government a nonexclusive, nontransferable, irrevocable, paid-up license to practice
   the invention, or have it practiced, for or on behalf of the United States;
 - to give preference to small businesses in licensing, where feasible;
@@ -40,7 +42,8 @@ standard clauses. The main ones are:
 Nonprofit organizations have further obligations. They must share royalties with the inventor. They
 must use the remaining income, after expenses of administering inventions, to support scientific
 research or education. And they may not assign their rights to a subject invention without agency
-approval, except to an organization whose main function is managing inventions.
+approval, except to an organization that has the management of inventions as one of its primary
+functions.
 
 ## Who it covers
 
@@ -65,10 +68,9 @@ It does not apply to inventions made without federal funds. Ownership of inventi
 industry-sponsored or donor-funded research depends on institutional policy and on the terms of the
 sponsorship or gift.
 
-It does not regulate the price of products based on federally funded inventions. Whether the
-government's reserved rights could be used in response to high prices has been debated for decades.
-Agencies have, up to now, declined petitions to use the rights in that way. Check current agency
-guidance.
+The text of the Act does not set or mention the price of products based on federally funded
+inventions. Whether the government's reserved rights could be used in response to high prices is
+debated. Check current agency guidance.
 
 It does not require a university to patent anything. If the university does not elect title, the
 agency may take it, or may allow the inventor to keep rights.
@@ -84,10 +86,10 @@ The agency also holds "march-in" rights. In limited circumstances listed in the 
 require the university or its exclusive licensee to grant a license to another applicant, or may
 grant the license itself. The circumstances include a failure to take effective steps to achieve
 practical application of the invention, and a need to alleviate health or safety needs that are not
-being reasonably satisfied. March-in involves a formal procedure with a right of appeal. It is
-understood never to have been exercised.
+being reasonably satisfied. March-in follows procedures set by regulation, with an administrative
+appeal and a right to petition the United States Court of Federal Claims within 60 days.
 
-Members of the public have no right to sue to enforce the Act's conditions.
+The Act contains no provision that lets members of the public sue to enforce its conditions.
 
 ## Common misreadings
 

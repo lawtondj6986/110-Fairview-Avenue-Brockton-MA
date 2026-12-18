@@ -8,7 +8,7 @@ links:
   - label: "Statute text (20 U.S.C. § 1681)"
     url: "https://www.law.cornell.edu/uscode/text/20/1681"
   - label: "Regulations (34 C.F.R. Part 106)"
-    url: "https://www.ecfr.gov/current/title-34/part-106"
+    url: "https://www.law.cornell.edu/cfr/text/34/part-106"
 ---
 
 ## What it does
@@ -69,17 +69,20 @@ There are two main routes.
 The first is administrative. Each federal agency that gives money to schools can enforce Title IX
 against its recipients. For most schools the lead agency is the Office for Civil Rights in the
 Department of Education. Anyone may file a complaint with that office, generally within 180 days of
-the alleged discrimination. The office can investigate and can also open reviews on its own. Most
-cases end in a negotiated resolution agreement in which the school promises specific changes. The
-formal penalty, ending federal funding, requires notice, an opportunity for a hearing and other
-steps, and is very rarely used.
+the alleged discrimination. The office can investigate and can also open reviews on its own. The
+procedural rules say a matter will be resolved by informal means whenever possible, commonly
+through a resolution agreement in which the school promises specific changes. The formal penalty,
+ending federal funding, requires notice, an opportunity for a hearing and other steps.
 
 The second route is a private lawsuit. The statute does not mention one, but the Supreme Court has
 held that individuals may sue. To win money damages for harassment, a plaintiff generally must show
 that an official with authority to take corrective action had actual knowledge of the harassment and
 responded with deliberate indifference. For harassment by another student, the Court has also
 required that the harassment be severe, pervasive and objectively offensive. This is a demanding
-standard, and it is stricter than the standard an agency may apply in its own enforcement.
+standard. Whether an agency applies the same standard in its own enforcement depends on the
+regulations in force. The Department of Education's regulation, in the text published on 29
+September 2026, also asks whether a school with actual knowledge of sexual harassment responded in a
+way that was not deliberately indifferent. Earlier versions differed, so check the current text.
 
 Retaliation against a person who complains of sex discrimination is itself a form of discrimination
 that Title IX prohibits.
@@ -101,8 +104,9 @@ Private institutions are not exempt because they are private. Coverage follows f
 
 ## Where to read it
 
-The statute is at 20 U.S.C. §§ 1681 to 1688. The Department of Education's regulations are at 34
-C.F.R. Part 106. Other agencies have their own parallel regulations. The Office for Civil Rights
+The statute is at 20 U.S.C. §§ 1681 to 1689. The Department of Education's regulations are at 34
+C.F.R. Part 106. They were amended in 2020, 2024 and 2026, so read the current text. Other agencies
+have their own parallel regulations. The Office for Civil Rights
 publishes resolution agreements and guidance on the Department's website. For terms used here, see
 the [glossary](/glossary/). For how this site uses such records, see the [methodology
 page](/methodology/).

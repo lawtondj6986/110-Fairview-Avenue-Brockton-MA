@@ -6,22 +6,22 @@ jurisdiction: "Federal"
 enforcedBy: "National Institutes of Health and other Public Health Service funding agencies"
 links:
   - label: "Regulation text (42 C.F.R. Part 50, Subpart F)"
-    url: "https://www.ecfr.gov/current/title-42/part-50/subpart-F"
+    url: "https://www.law.cornell.edu/cfr/text/42/part-50/subpart-F"
 ---
 
 ## What it does
 
 Subpart F of 42 C.F.R. Part 50 is titled "Promoting Objectivity in Research." Its aim is to give a
 reasonable expectation that the design, conduct and reporting of research funded by the Public
-Health Service will be free from bias caused by an investigator's financial interests. The rules
-were substantially revised in 2011.
+Health Service will be free from bias caused by an investigator's financial interests. The current
+text comes from a rule published in the Federal Register on 25 August 2011.
 
 The system has three steps.
 
 Disclosure. Each investigator must disclose to the institution their significant financial
 interests, and those of their spouse and dependent children, that reasonably appear related to the
 investigator's institutional responsibilities. Disclosure is due no later than the time of applying
-for funding, at least once a year during the award, and within 30 days of acquiring a new interest.
+for funding, periodically during the award, and within a set period after acquiring a new interest.
 
 Review. A designated institutional official decides whether a disclosed interest relates to the
 funded research and, if so, whether it is a financial conflict of interest. That term means a
@@ -35,18 +35,20 @@ must report the conflict to the funding agency before spending the award funds, 
 afterward.
 
 A significant financial interest is defined with a dollar threshold. For a publicly traded entity,
-it exists when payments received in the previous twelve months plus the value of any equity together
-exceed $5,000. For an entity that is not publicly traded, it exists when payments exceed $5,000 in
-the previous twelve months, or when the investigator holds any equity interest at all. Income from
-intellectual property rights counts once income is received. Investigators must also disclose
-reimbursed or sponsored travel related to their institutional responsibilities, with exceptions.
+the test combines payments received over a look-back period with the value of any equity. For an
+entity that is not publicly traded, the test looks at payments over the same period and at whether
+the investigator holds an equity interest. The figures are in the definitions section, § 50.603.
+Income from intellectual property rights counts once income is received. Investigators must also
+disclose reimbursed or sponsored travel related to their institutional responsibilities, with
+exceptions.
 
 Institutions must also have a written policy and post it publicly, train investigators before they
-do funded research and at least every four years, and extend the requirements to subrecipients.
+do funded research and at set intervals afterward, and extend the requirements to subrecipients.
 
 There is a public access provision. Before spending funds, the institution must make information
 about the financial conflicts of interest of senior and key personnel available to the public,
-either on a public website or by written response to any request within five business days. The
+either on a public website or by written response to any request within a short period that the
+rule sets. The
 information includes the person's name, title and role, the name of the entity, the nature of the
 interest, and its approximate value in ranges.
 
@@ -97,11 +99,12 @@ if bias is found, notify the agency and submit a mitigation report.
 A disclosed interest is not a conflict. A conflict exists only after the institution determines that
 the interest could directly and significantly affect the research.
 
-The thresholds given here are those in the 2011 rule. Confirm them against the current text.
+The rule sets specific dollar thresholds and time limits. This explainer does not repeat them. Read
+them in the current text of § 50.603 (definitions) and § 50.604 (responsibilities of institutions).
 
 ## Where to read it
 
-The rule is at 42 C.F.R. Part 50, Subpart F. The National Institutes of Health publishes answers to
-common questions about it. An institution's own policy, which must be posted publicly, shows how it
-applies the rule. See the [donor pathways page](/donor-pathways/) and
-the [glossary](/glossary/) on this site.
+The rule is at 42 C.F.R. Part 50, Subpart F, §§ 50.601 to 50.607. The National Institutes of Health
+publishes answers to common questions about it. An institution's own policy, which must be posted
+publicly, shows how it applies the rule. See the [donor pathways page](/donor-pathways/) and the
+[glossary](/glossary/) on this site.

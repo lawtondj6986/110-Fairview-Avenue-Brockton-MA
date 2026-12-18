@@ -3,10 +3,11 @@ title: "Certificates of Confidentiality"
 citation: "42 U.S.C. § 241(d)"
 short: "A federal protection that bars researchers from disclosing identifiable, sensitive information about research participants in legal proceedings or to outsiders, with limited exceptions."
 jurisdiction: "Federal"
-enforcedBy: "National Institutes of Health and other HHS agencies, through funding terms; courts, when a certificate is invoked"
+enforcedBy: "U.S. Department of Health and Human Services, which issues certificates; courts, when a certificate is invoked"
 links:
   - label: "Statute text (42 U.S.C. § 241)"
     url: "https://www.law.cornell.edu/uscode/text/42/241"
+checked: "2026-12-18"
 ---
 
 ## What it does
@@ -40,32 +41,33 @@ can fall within this definition even when names have been removed.
 
 ## Who it covers
 
-For research funded by the National Institutes of Health that collects or uses identifiable,
-sensitive information, a certificate is issued automatically as a term of the award. Investigators
-do not apply. This has been the case for covered research since late 2016. Other agencies within the
-Department of Health and Human Services have their own procedures for the research they fund.
+The statute covers biomedical, behavioral, clinical or other research in which identifiable,
+sensitive information is collected. Where that research is funded wholly or in part by the federal
+government, the statute says the Secretary of Health and Human Services shall issue a certificate.
+The Secretary is also directed to coordinate with other federal agencies so that they have policies
+on issuing certificates. How a certificate is issued in practice depends on the funding agency, so
+check that agency's current policy.
 
-Researchers whose studies are not federally funded may apply for a certificate, which the agency may
-issue at its discretion for health-related research.
+Researchers whose studies are not federally funded may apply for a certificate, which the Secretary
+may issue.
 
-The duty binds the recipient institution and its investigators. It also follows the data. Under
-agency policy, a recipient that shares protected information with another researcher or organization
-must make sure the receiving party understands that it too is bound.
+The duty binds any person to whom a certificate is issued. It also follows the data. The statute
+says that protected information collected by such a person, and all copies of it, keep the
+protection in perpetuity.
 
 ## What it does not do
 
 A certificate does not prevent all disclosure. The statute permits disclosure:
 
-- when required by federal, state or local laws, such as laws requiring reports of child abuse or
-  communicable disease, but not in the proceedings described above;
+- when required by federal, state or local laws, but not in the proceedings described above;
 - when necessary for the medical treatment of the participant, with the participant's consent;
 - with the consent of the participant;
 - for other scientific research that complies with applicable federal regulations on the protection
   of human subjects.
 
-A certificate does not stop a participant from sharing their own information, and it does not
-prevent a participant from consenting to release, for example to an insurer or employer. Consent
-forms are expected to explain this.
+A certificate does not limit a participant's access to information about themselves collected in
+the research, and it does not prevent a participant from consenting to release, for example to an
+insurer or employer.
 
 It does not protect information that was not collected for the research. Records that exist
 independently, such as a person's ordinary medical records held by a clinic, are not shielded merely
@@ -79,27 +81,26 @@ data from another source.
 
 There are two sides to enforcement.
 
-Against outside demands, the certificate is asserted by the researcher or institution. When a
-subpoena or court order seeks protected information, the institution is expected to invoke the
-certificate and resist, typically through its lawyers and with notice to the funding agency.
+Against outside demands, the certificate is asserted by the researcher or institution that holds
+it. When a subpoena or court order seeks protected information, the statute bars the holder from
+providing it in the proceeding unless the participant consents.
 
-Against the researchers themselves, compliance is a term and condition of the federal award. An
-institution that discloses protected information in violation of the statute is out of compliance
-with its award, and the funding agency can take the enforcement actions available under grant rules.
-The statute does not set out a specific penalty schedule or a private right of action for
-participants.
+Against the researchers themselves, the statute states the prohibition but does not set out a
+specific penalty schedule or a private right of action for participants. For federally funded
+research, what follows from a breach depends on the funding agency's policy and the terms of the
+award. Check the agency's current policy.
 
 ## Common misreadings
 
-It is sometimes thought to be the same as HIPAA. HIPAA governs health care organizations and allows
-a number of disclosures, including some to law enforcement and in litigation. A certificate, where
-it applies, is stricter on those points and binds researchers whether or not they are covered by
-HIPAA.
+It is sometimes thought to be the same as HIPAA. HIPAA's standards apply to health plans, health
+care clearinghouses and health care providers that conduct certain transactions electronically. A
+certificate is a separate protection under a different statute, with its own exceptions. It binds
+the person to whom it is issued whether or not that person is covered by HIPAA.
 
 ## Where to read it
 
 The statute is subsection (d) of 42 U.S.C. § 241, which is section 301(d) of the Public Health
-Service Act. The National Institutes of Health publishes its policy and answers to common questions.
-A study's consent form should say whether a certificate applies and describe its limits. See the
+Service Act. For how certificates are issued and handled in a particular study, check the funding
+agency's current policy and the study's consent form. See the
 [Common Rule explainer](/law/common-rule/) and the [DNA and genetics page](/dna-genetics/) on this
 site.

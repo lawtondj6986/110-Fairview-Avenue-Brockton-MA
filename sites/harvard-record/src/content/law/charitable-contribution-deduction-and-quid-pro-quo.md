@@ -13,12 +13,13 @@ links:
 
 ## What it does
 
-Section 170 of the Internal Revenue Code allows a taxpayer who itemizes to deduct contributions made
-to qualifying organizations, which include universities and other 501(c)(3) charities. The deduction
-is subject to percentage limits tied to the donor's income, with a carryover of the excess to later
-years. The limits differ for cash and for appreciated property, and for gifts to public charities
-and to private foundations. They have been changed by Congress several times, so read the current
-text for the figures.
+Section 170 of the Internal Revenue Code allows a taxpayer to deduct contributions made to
+qualifying organizations, which include universities and other 501(c)(3) charities. The full
+deduction is for taxpayers who itemize. The current text also gives individuals who do not itemize a
+capped deduction for cash gifts to most public charities. The deduction is subject to percentage
+limits tied to the donor's income, with a carryover of the excess to later years. The limits differ
+for cash and for appreciated property, and for gifts to public charities and to private foundations.
+They have been changed by Congress several times, so read the current text for the figures.
 
 The central idea is that a contribution is a gift: a transfer made without receiving full value in
 return. From that idea come three practical rules.

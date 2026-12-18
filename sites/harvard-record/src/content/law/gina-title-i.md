@@ -38,7 +38,7 @@ person's sex or age is not genetic information.
 
 GINA also directed the Department of Health and Human Services to revise the HIPAA Privacy Rule so
 that genetic information is treated as health information and so that most health plans may not use
-or disclose it for underwriting. That change was made by regulation in 2013.
+or disclose it for underwriting. Read the current Privacy Rule for how that was carried out.
 
 ## Who it covers
 

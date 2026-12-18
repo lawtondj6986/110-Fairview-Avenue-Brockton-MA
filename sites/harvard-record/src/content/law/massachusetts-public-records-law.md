@@ -21,8 +21,8 @@ if a specific exemption applies, and the custodian of the record carries the bur
 it does.
 
 Each agency and municipality must name a records access officer. A request may be made in person, in
-writing or by email, and the requester need not give a reason. After a major revision that took
-effect in 2017, the custodian must respond within 10 business days. The response must either provide
+writing or by email, and the requester need not give a reason. After a major revision of the law,
+the custodian must respond within a set number of business days. The response must either provide
 the records or explain in writing what will be withheld and why, what fees apply, and when the
 records will be produced. The law sets outer time limits for production and allows a custodian to
 ask the Supervisor of Records for more time. It also limits fees.
@@ -69,7 +69,7 @@ determination and may order the custodian to comply. If the custodian does not, 
 refer the matter to the Attorney General, who may sue to enforce the order.
 
 A requester may also go directly to Superior Court. The court may order production and, since the
-2017 revision, may award attorney's fees and costs to a requester who prevails, subject to
+revision, may award attorney's fees and costs to a requester who prevails, subject to
 exceptions, and may assess punitive damages in a limited range against a custodian who acted in bad
 faith.
 
@@ -91,7 +91,8 @@ It concerns the log.
 ## Where to read it
 
 Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the
-Legislature's website. The daily log requirement is in Chapter 41, section 98F. The Secretary of the
+Legislature's website. The daily log requirement is in the General Laws chapter on police officers,
+not in the Public Records Law. The Secretary of the
 Commonwealth publishes a guide to the law and posts the Supervisor's appeal determinations. Confirm
 current text before relying on details given here. See the [campus safety page](/campus-safety/)
 and the [sources page](/sources/) on this site.

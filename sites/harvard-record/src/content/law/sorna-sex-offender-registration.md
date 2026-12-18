@@ -51,15 +51,15 @@ between people close in age is excluded from the definition.
 
 Colleges are affected indirectly. An earlier federal law, carried forward in the Clery Act, requires
 each institution to tell the campus community where information about registered sex offenders can
-be obtained. State registries are in turn expected to collect information about a registrant's
-enrollment or employment at an institution of higher education.
+be obtained. State registries are in turn expected to collect the name and address of any place
+where a registrant is an employee or a student.
 
 ## What it does not do
 
-SORNA does not make state law uniform. Many jurisdictions have not fully implemented its standards.
-State laws differ on which offenses require registration, how long registration lasts, which
-registrants appear on the public website, and what restrictions apply. A person's duties in practice
-depend heavily on the state.
+SORNA does not make state law uniform. The Act asks jurisdictions for substantial implementation,
+not identical laws. State laws differ on which offenses require registration, how long registration
+lasts, which registrants appear on the public website, and what restrictions apply. A person's
+duties in practice depend heavily on the state.
 
 It does not, itself, impose restrictions on where a registrant may live or work or go. Residency and
 presence restrictions, where they exist, come from state or local law or from conditions of
@@ -75,15 +75,17 @@ conviction, or a qualifying juvenile adjudication.
 ## How it is enforced
 
 Against jurisdictions, the tool is financial. A jurisdiction that the Department of Justice finds
-has not substantially implemented the Act loses a percentage of a federal criminal justice grant
-each year. An office within the Department of Justice, known as the SMART Office, reviews
-implementation and issues guidelines.
+has not substantially implemented the Act loses 10 percent of a federal criminal justice grant for
+that fiscal year. An office within the Department of Justice, known as the SMART Office, administers
+the standards and gives technical assistance to jurisdictions.
 
 Against individuals, there are two layers. Each jurisdiction must make failure to register a crime
 under its own law. In addition, a federal statute, 18 U.S.C. § 2250, makes it a crime to knowingly
-fail to register or update a registration when the person was convicted of a federal sex offense, or
-travels in interstate or foreign commerce, or enters, leaves or resides in Indian country. The
-United States Marshals Service is the lead federal agency for locating noncompliant registrants.
+fail to register or update a registration when the person was convicted under federal, District of
+Columbia, tribal or territorial law, or travels in interstate or foreign commerce, or enters, leaves
+or resides in Indian country. The Act directs the Attorney General to use federal law enforcement,
+including the United States Marshals Service, to help jurisdictions locate registrants who violate
+registration requirements.
 
 ## Common misreadings
 
@@ -91,9 +93,9 @@ It is often assumed that there is one national registry with one set of rules. T
 registries with different rules, and a national search tool.
 
 It is often assumed that tier labels mean the same thing everywhere. SORNA's tiers are based on the
-offense of conviction. Some states use the same words for classifications based on an individual
-risk assessment. Massachusetts, for example, classifies by level through a state board. A tier or
-level in one system cannot be translated directly into another.
+offense of conviction and on any earlier registrable offense. A state may use similar words for a
+classification made on a different basis, such as an individual risk assessment. A tier or level in
+one system cannot be translated directly into another.
 
 A registry entry shows that a person was convicted of a registrable offense and is, or was, subject
 to registration. It does not describe the facts of the offense in detail, and it says nothing about

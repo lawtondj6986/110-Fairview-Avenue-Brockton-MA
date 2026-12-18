@@ -5,7 +5,7 @@
 **File:** `src/content/law/private-foundation-rules.md`  
 **Page:** `/law/private-foundation-rules/`  
 **Group:** Federal  
-**Risk score:** 70
+**Risk score:** 82
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
@@ -48,12 +48,12 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-10. Form 990-PF is often overlooked as a source.
-   - Flags: Other number
+10. They are accounts held by a sponsoring public charity, and they are subject to a different set of rules (the definition is in 26 U.S.C. § 4966).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-11. For a reader tracing a gift, it is frequently the only public document that names both the giver and the recipient.
-   - Flags: Absolute statement
+11. Form 990-PF is often overlooked as a source.
+   - Flags: Other number
    - [ ] Confirmed. Source: ______
 
 12. The definition is in 26 U.S.C. § 509 and the excise tax rules are in §§ 4940 to 4946.

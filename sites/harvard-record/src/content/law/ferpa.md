@@ -3,12 +3,13 @@ title: "FERPA (Family Educational Rights and Privacy Act)"
 citation: "20 U.S.C. § 1232g; 34 C.F.R. Part 99"
 short: "The federal student privacy law. It gives students a right to see their education records and limits when a school may release them without consent."
 jurisdiction: "Federal"
-enforcedBy: "U.S. Department of Education, Student Privacy Policy Office"
+enforcedBy: "U.S. Department of Education"
 links:
   - label: "Statute text (20 U.S.C. § 1232g)"
     url: "https://www.law.cornell.edu/uscode/text/20/1232g"
   - label: "Regulations (34 C.F.R. Part 99)"
-    url: "https://www.ecfr.gov/current/title-34/part-99"
+    url: "https://www.law.cornell.edu/cfr/text/34/part-99"
+checked: "2026-12-18"
 ---
 
 ## What it does
@@ -68,17 +69,18 @@ because they are students, treatment records made by health professionals and us
 student's treatment, and records created after a person is no longer a student that do not relate to
 their time as a student, such as most alumni fundraising records.
 
-FERPA does not give a right to sue. The Supreme Court has held that the statute creates no private
-right of action.
+FERPA does not give a right to sue. The Supreme Court held in 2002 that FERPA's nondisclosure
+provisions create no personal rights that an individual can enforce under 42 U.S.C. § 1983.
 
 ## How it is enforced
 
-A student may file a complaint with the Department of Education's Student Privacy Policy Office,
-generally within 180 days of the alleged violation or of learning of it. The office investigates
-and, if it finds a violation, tells the institution what steps to take. The law aims at voluntary
-compliance. The ultimate sanction is the loss of federal education funding, which applies only where
-an institution has a policy or practice of violating the law and will not comply. In practice that
-sanction is not used, and matters end with corrective steps.
+A student may file a complaint with the office the Department of Education designates for FERPA
+matters, generally within 180 days of the alleged violation or of learning of it. The regulations
+name the Office of the Chief Privacy Officer; check the current name. The office investigates and,
+if it finds a violation, tells the institution what steps to take. The law aims at voluntary
+compliance. If an institution does not comply, the Department may withhold payments, seek a cease
+and desist order, or end eligibility for funding. The statute allows funding to be terminated only
+where compliance cannot be secured by voluntary means.
 
 ## Common misreadings
 
@@ -103,6 +105,5 @@ hidden.
 ## Where to read it
 
 The statute is 20 U.S.C. § 1232g. The regulations are at 34 C.F.R. Part 99, with the definitions in
-§ 99.3 and the exceptions in § 99.31. The Department of Education's student privacy website has
-guidance and model notices. See the [glossary](/glossary/) for related terms and the [sources
-page](/sources/) for how this site treats records.
+§ 99.3 and the exceptions in § 99.31. See the [glossary](/glossary/) for related terms and the
+[sources page](/sources/) for how this site treats records.

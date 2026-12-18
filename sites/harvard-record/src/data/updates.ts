@@ -3,6 +3,11 @@ export const updates: { date: string; kind: 'Edition' | 'Update' | 'Correction';
   {
     date: '2026-12-18',
     kind: 'Correction',
+    text: 'The 34 law explainers were compared with the statute and regulation text. Thirty-one were edited. Among the corrections: the filing dates and report contents under section 117 of the Higher Education Act; the daily crime log and timely-warning wording under the Clery Act; the scope of the federal registration offence; the disclosure and election periods under the Bayh-Dole Act; and the description of the Title IX and Title VI regulations, which were amended in 2025 and 2026. Figures that could not be confirmed were removed or softened. Seven explainers are marked as fully checked; each explainer shows its status.',
+  },
+  {
+    date: '2026-12-18',
+    kind: 'Correction',
     text: 'Every statement on the record pages was read a second time against the saved text of the source it cites. About one in twenty needed a change of wording or citation, and all were changed. Among them: the gifts from donors Epstein introduced are stated in the plural, as the sources have them; several statements about what CNN wrote now carry CNN’s own qualifier; and a 2014 Law School finding now records the deficiencies the federal office identified. Reworded statements were then read again.',
   },
   {

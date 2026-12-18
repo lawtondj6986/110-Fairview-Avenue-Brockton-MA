@@ -5,12 +5,12 @@
 **File:** `src/content/law/fda-human-subjects-rules.md`  
 **Page:** `/law/fda-human-subjects-rules/`  
 **Group:** Federal  
-**Risk score:** 76
+**Risk score:** 88
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (8)
+## Statements to check (7)
 
 1. Part 50 of Title 21 of the Code of Federal Regulations covers informed consent, with added safeguards for children.
    - Flags: Other number
@@ -28,26 +28,22 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. FDA has since adopted a rule allowing such waivers under stated conditions.
-   - Flags: Recent change (may be out of date)
+5. A section added in December 2023 (21 C.F.R. § 50.22) now lets an IRB waive or alter consent for a minimal-risk clinical investigation if it makes and documents stated findings.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-6. Check the current text of Part 50 for its terms.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-7. The 2018 Common Rule revision.
+6. The 2018 Common Rule revision.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-8. Read Parts 50 and 56 on the Electronic Code of Federal Regulations.
+7. Read Parts 50 and 56 in Title 21 of the Code of Federal Regulations.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
-- [ ] https://www.ecfr.gov/current/title-21/part-50
-- [ ] https://www.ecfr.gov/current/title-21/part-56
+- [ ] https://www.law.cornell.edu/cfr/text/21/part-50
+- [ ] https://www.law.cornell.edu/cfr/text/21/part-56
 
 ## Sign-off
 

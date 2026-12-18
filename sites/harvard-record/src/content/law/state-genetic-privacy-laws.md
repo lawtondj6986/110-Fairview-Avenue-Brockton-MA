@@ -28,9 +28,8 @@ State genetic laws fall into several broad types. A given state may have several
   performed, or before results are disclosed to third parties, with listed exceptions such as law
   enforcement, paternity proceedings and newborn screening. A few declare genetic information or DNA
   samples to be the property of the individual.
-- Consumer genetic testing laws. Beginning around 2021, a growing number of states passed laws aimed
-  at direct-to-consumer genetic testing companies. These laws share a common outline, described
-  below.
+- Consumer genetic testing laws. In recent years a number of states have passed laws aimed at
+  direct-to-consumer genetic testing companies. These laws share a common outline, described below.
 - Comprehensive consumer privacy laws. A number of states have general data privacy statutes that
   classify genetic data as sensitive and require consent or an opt-out for its processing.
 
@@ -92,8 +91,6 @@ statutes exclude research conducted under federal human-subjects rules.
 
 There is no single text. Start with your state legislature's website and search the insurance code,
 the labor or civil rights code, and the consumer protection or health code for "genetic." State
-attorneys general and insurance departments often publish summaries. The National Human Genome
-Research Institute has maintained a public database of state genome statutes. Because this area
-changes every legislative session, treat any summary, including this one, as a starting point and
-confirm against current law. See the [DNA and genetics page](/dna-genetics/) on this
-site.
+attorneys general and insurance departments often publish summaries. Because this area changes
+often, treat any summary, including this one, as a starting point and confirm against current law.
+See the [DNA and genetics page](/dna-genetics/) on this site.

@@ -5,12 +5,12 @@
 **File:** `src/content/law/clery-act.md`  
 **Page:** `/law/clery-act/`  
 **Group:** Federal  
-**Risk score:** 85
+**Risk score:** 97
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (6)
 
 1. An annual security report, published by October 1 each year.
    - Flags: Date or year
@@ -20,22 +20,26 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-3. The statute is 20 U.S.C. § 1092(f).
+3. Amendments in 2024 added hazing incidents.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+4. The statute is 20 U.S.C. § 1092(f).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. The regulations are at 34 C.F.R. § 668.46, with fire safety rules at § 668.49.
+5. The regulations are at 34 C.F.R. § 668.46, with fire safety rules at § 668.49.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. Congress has amended the Act several times, most recently in late 2024 to add requirements on hazing, so read the current text.
+6. Congress has amended the Act several times, most recently in late 2024 to add requirements on hazing, so read the current text.
    - Flags: Date or year, Recent change (may be out of date), Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
 - [ ] https://www.law.cornell.edu/uscode/text/20/1092
-- [ ] https://www.ecfr.gov/current/title-34/section-668.46
+- [ ] https://www.law.cornell.edu/cfr/text/34/668.46
 
 ## Sign-off
 

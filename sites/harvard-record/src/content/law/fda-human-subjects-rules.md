@@ -6,9 +6,9 @@ jurisdiction: "Federal"
 enforcedBy: "U.S. Food and Drug Administration"
 links:
   - label: "21 C.F.R. Part 50 (informed consent)"
-    url: "https://www.ecfr.gov/current/title-21/part-50"
+    url: "https://www.law.cornell.edu/cfr/text/21/part-50"
   - label: "21 C.F.R. Part 56 (institutional review boards)"
-    url: "https://www.ecfr.gov/current/title-21/part-56"
+    url: "https://www.law.cornell.edu/cfr/text/21/part-56"
 ---
 
 ## What it does
@@ -35,8 +35,9 @@ The FDA rules differ from the Common Rule in several ways.
 - Exemptions. The Common Rule has a list of exempt research categories, such as certain surveys and
   secondary data studies. The FDA rules do not use that list. Their exemptions are few and specific.
 - Consent waivers. For many years the FDA rules had no general provision letting an IRB waive
-  consent for minimal-risk research, as the Common Rule does. FDA has since adopted a rule allowing
-  such waivers under stated conditions. Check the current text of Part 50 for its terms.
+  consent for minimal-risk research, as the Common Rule does. A section added in December 2023 (21
+  C.F.R. § 50.22) now lets an IRB waive or alter consent for a minimal-risk clinical investigation
+  if it makes and documents stated findings.
 - Emergency provisions. The FDA rules have their own exceptions for emergency use of a test article
   in a life-threatening situation and for planned emergency research, with detailed conditions
   including community consultation.
@@ -71,7 +72,7 @@ although it may be under the Common Rule or institutional policy.
 They do not regulate ordinary medical practice, including a physician's decision to use an approved
 product for an unapproved purpose in treating a patient.
 
-They do not give subjects a private right to sue.
+They contain no provision giving subjects a right to sue.
 
 ## How it is enforced
 
@@ -98,6 +99,6 @@ governs in practice.
 
 ## Where to read it
 
-Read Parts 50 and 56 on the Electronic Code of Federal Regulations. FDA publishes guidance for IRBs,
+Read Parts 50 and 56 in Title 21 of the Code of Federal Regulations. FDA publishes guidance for IRBs,
 investigators and sponsors, including a comparison of its rules with the Common Rule. See the
 [Common Rule](/law/common-rule/) and [CLIA](/law/clia/) explainers.

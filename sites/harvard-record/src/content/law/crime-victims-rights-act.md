@@ -79,8 +79,8 @@ promptly.
 
 If the district court denies relief, the victim may petition the court of appeals for a writ of
 mandamus, which is an order directing the lower court to act. The court of appeals must decide the
-petition within 72 hours, subject to limited extension, and since 2015 must apply ordinary standards
-of appellate review.
+petition within 72 hours, unless the litigants agree to a different period with the court's
+approval, and since 2015 must apply ordinary standards of appellate review.
 
 The Act also required the Department of Justice to set up an administrative process. A victim may
 file a complaint with the Department against an employee who failed to respect these rights, and the

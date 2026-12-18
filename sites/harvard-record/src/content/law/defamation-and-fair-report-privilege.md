@@ -74,7 +74,7 @@ report privilege, which is an exception to that rule for official material, matt
 Defamation is enforced by private lawsuits. The usual remedy is money damages. Courts are very
 reluctant to order speech not to be published in advance.
 
-Time limits are short. Each state sets its own limitation period, often between one and three years.
+Time limits are short. Each state sets its own limitation period, so check the state's statute.
 Most states follow a single publication rule, under which the period runs from first publication and
 is not restarted merely because the material stays available online. Significant republication to a
 new audience may be treated differently.
@@ -91,7 +91,7 @@ dismissal or settlement.
 ## Where to read it
 
 There is no single text. The Restatement (Second) of Torts summarizes the common law rules,
-including the fair report privilege in section 611, and many state courts cite it. A state's own
+including the fair report privilege, and many state courts cite it. A state's own
 cases and statutes control. This site describes its own sourcing and attribution practices on the
 [methodology page](/methodology/) and lists its sources on the [sources page](/sources/). This
 explainer describes general principles and is not advice on any publication.

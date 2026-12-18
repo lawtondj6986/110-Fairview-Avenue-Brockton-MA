@@ -55,7 +55,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 ## Links to open (2)
 
 - [ ] https://www.law.cornell.edu/uscode/text/42/2000ff
-- [ ] https://www.ecfr.gov/current/title-29/part-1635
+- [ ] https://www.law.cornell.edu/cfr/text/29/part-1635
 
 ## Sign-off
 

@@ -5,12 +5,12 @@
 **File:** `src/content/law/massachusetts-public-records-law.md`  
 **Page:** `/law/massachusetts-public-records-law/`  
 **Group:** Massachusetts  
-**Risk score:** 50
+**Risk score:** 11
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (3)
 
 1. The right of access is in Chapter 66 of the General Laws.
    - Flags: Other number
@@ -20,19 +20,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. After a major revision that took effect in 2017, the custodian must respond within 10 business days.
-   - Flags: Deadline or period, Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-4. The court may order production and, since the 2017 revision, may award attorney's fees and costs to a requester who prevails, subject to exceptions, and may assess punitive damages in a limited range against a custodian who acted in bad faith.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-5. Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the Legislature's website.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-6. The daily log requirement is in Chapter 41, section 98F.
+3. Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the Legislature's website.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

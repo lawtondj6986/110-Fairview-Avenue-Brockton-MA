@@ -1,7 +1,7 @@
 ---
 title: "Section 117 of the Higher Education Act (foreign gifts and contracts)"
 citation: "20 U.S.C. § 1011f"
-short: "The federal law that requires colleges receiving federal aid to report large gifts from, and contracts with, foreign sources to the Department of Education twice a year."
+short: "The federal law that requires colleges receiving federal aid to report large gifts from, and contracts with, foreign sources to the Department of Education on fixed dates in January and July."
 jurisdiction: "Federal"
 enforcedBy: "U.S. Department of Education; U.S. Department of Justice by referral"
 links:
@@ -17,26 +17,31 @@ or enters into a contract with, a foreign source, and the value is $250,000 or m
 is met by a single gift or contract, or by several from the same source that together reach that
 amount within a calendar year.
 
-Reports are due twice a year, on January 31 and July 31, covering the preceding period.
+The statute sets two filing dates a year. The report is due on January 31 or July 31, whichever
+comes sooner.
 
-The report must give the total dollar amount attributable to each country. For a foreign government,
-it must give the amount and the name of the country. Where a gift or contract is restricted or
+For foreign sources other than governments, the report must give the total dollar amount
+attributable to each country. For foreign governments, it must give the total received from each
+government. Where a gift or contract is restricted or
 conditional, more detail is required, including the amount, the date and a description of the
 conditions or restrictions. A restricted or conditional gift or contract, in the statute's terms, is
-one that includes provisions about matters such as the employment or selection of faculty, the
-establishment of departments or programs, the admission of students, or awards based on nationality.
+one that includes provisions about the employment, assignment or termination of faculty, the
+establishment of departments, centers, programs or faculty positions, the selection or admission of
+students, or financial aid restricted to students of a specified country, religion, sex, ethnic
+origin or political opinion.
 
-A separate provision requires an institution that is owned or controlled by a foreign source to
-report that fact.
+An institution that is owned or controlled by a foreign source must also file a report. It must
+identify the source, give the date ownership or control began, and describe any resulting changes in
+program or structure.
 
 The statute says the reports are public records, open to inspection. The Department of Education
 publishes the reported data online.
 
 ## Who it covers
 
-The law applies to institutions of higher education that receive federal financial assistance,
-including institutions whose students receive federal student aid. Both public and private
-institutions are covered.
+The law applies to accredited institutions that award a bachelor's degree or higher (or offer at
+least a two-year program creditable toward one) and to which federal financial assistance is
+extended, directly or indirectly. Both public and private institutions are covered.
 
 A foreign source includes a foreign government and its agencies, a legal entity created solely under
 the laws of a foreign country, an individual who is not a citizen or national of the United States,
@@ -77,9 +82,8 @@ compel compliance. Where the failure is knowing or willful, the institution must
 government's full costs of obtaining compliance, including the costs of investigation and
 enforcement.
 
-For many years the provision drew little enforcement attention. Beginning in 2019 the Department
-opened a series of investigations, and reported totals rose sharply as institutions filed late or
-amended reports. Enforcement priorities have shifted with changes of administration.
+The level of enforcement attention has varied over time, and priorities have shifted with changes
+of administration.
 
 ## Common misreadings
 

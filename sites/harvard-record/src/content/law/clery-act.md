@@ -8,7 +8,8 @@ links:
   - label: "Statute text (20 U.S.C. § 1092)"
     url: "https://www.law.cornell.edu/uscode/text/20/1092"
   - label: "Regulations (34 C.F.R. § 668.46)"
-    url: "https://www.ecfr.gov/current/title-34/section-668.46"
+    url: "https://www.law.cornell.edu/cfr/text/34/668.46"
+checked: "2026-12-18"
 ---
 
 ## What it does
@@ -26,28 +27,28 @@ Its main requirements are these.
 - Crime statistics for a defined list of offenses. The list includes criminal homicide, sex
   offenses, robbery, aggravated assault, burglary, motor vehicle theft and arson, plus hate crimes,
   plus arrests and disciplinary referrals for liquor, drug and weapons violations. Amendments in
-  2013 added dating violence, domestic violence and stalking.
+  2013 added dating violence, domestic violence and stalking. Amendments in 2024 added hazing
+  incidents.
 - A daily crime log, if the institution has a campus police or security department. The log must be
   open to public inspection.
-- Timely warnings about listed crimes that pose a serious or continuing threat to students and
+- Timely warnings about listed crimes that the institution considers a threat to students and
   employees.
 - Emergency notification when there is an immediate threat to health or safety on campus.
 - For institutions with on-campus student housing, an annual fire safety report and a procedure for
   missing student notification.
 
-Statistics are also sent to the Department of Education, which posts them in a public online
-database.
+Statistics are also sent to the Department of Education, which must make them available to the
+public.
 
 ## Who it covers
 
 The Act covers every postsecondary institution, public or private, that takes part in federal
-student aid programs under Title IV of the Higher Education Act. That is nearly all accredited
-colleges and universities in the United States.
+student aid programs under Title IV of the Higher Education Act. Foreign institutions are excepted.
 
 Within an institution, the duty to pass along crime reports falls on campus security authorities.
 This term is broader than police. It includes campus security staff and officials with significant
-responsibility for student and campus activities, such as residence life staff and coaches. Pastoral
-and professional counselors acting in those roles are not included.
+responsibility for student and campus activities, such as student housing and student discipline.
+Pastoral and professional counselors acting in those roles are not included.
 
 ## What it does not do
 
@@ -67,15 +68,14 @@ The Act does not create a right for an individual to sue. The statute says so di
 
 ## How it is enforced
 
-The Department of Education enforces the Act. It conducts program reviews, sometimes after a
-complaint, a news report or an audit finding, and sometimes at random. A review can end in a final
-determination that lists findings. The Department may then impose a civil fine for each violation.
-The maximum fine per violation is adjusted for inflation each year, so check the current figure. In
-principle the Department may also limit or end an institution's participation in federal student aid
-programs.
+The Department of Education enforces the Act. It conducts program reviews of institutions that take
+part in federal student aid programs. A review can end in a final report that lists findings. The
+Department may then impose a civil fine for each violation. The maximum fine per violation is
+adjusted for inflation, so check the current figure. The Department may also limit, suspend or end
+an institution's participation in federal student aid programs.
 
-Program review reports and fine letters are public documents and are often the most detailed outside
-account of how an institution handled its obligations.
+Where the Department publishes them, program review reports and fine letters are often the most
+detailed outside account of how an institution handled its obligations.
 
 ## Common misreadings
 
@@ -91,14 +91,16 @@ crime reporting and safety policies. One incident can raise questions under both
 own definitions.
 
 Finally, the daily crime log and the annual statistics are different records. The log lists
-incidents reported to campus police or security, including some that fall outside the Clery crime
-list or outside Clery geography within the department's patrol area.
+any crime reported to campus police or security, not only those on the Clery crime list. It also
+covers the department's patrol jurisdiction, which can be wider than the area used for the annual
+statistics.
 
 ## Where to read it
 
 The statute is 20 U.S.C. § 1092(f). The regulations are at 34 C.F.R. § 668.46, with fire safety
 rules at § 668.49. Congress has amended the Act several times, most recently in late 2024 to add
-requirements on hazing, so read the current text. Each institution's annual security report is on
-its website. The Department of Education's campus safety data tool has the statistics for all
-institutions. See the [campus safety page](/campus-safety/) for how this site uses these records, and
-the [guide to reading a campus security report](/guides/read-a-campus-security-report/) for help.
+requirements on hazing, so read the current text. Each institution must give its annual security
+report to enrolled students and current employees, and may do so by posting it on its website. The
+Department of Education makes the statistics that institutions submit available to the public. See
+the [campus safety page](/campus-safety/) for how this site uses these records, and the [guide to
+reading a campus security report](/guides/read-a-campus-security-report/) for help.

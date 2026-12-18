@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/26/501"
   - label: "IRS: charities and nonprofits"
     url: "https://www.irs.gov/charities-and-nonprofits"
+checked: "2026-12-18"
 ---
 
 ## What it does
@@ -43,7 +44,7 @@ Private nonprofit colleges and universities are 501(c)(3) organizations. Within 
 public charities, not private foundations, because the Code treats educational organizations that
 have a regular faculty, curriculum and enrolled student body as public charities by their nature.
 
-State universities are usually exempt on a different basis, as arms of government, although many
+State universities are usually exempt on a different basis, as arms of government, although some
 also hold 501(c)(3) status or have affiliated 501(c)(3) foundations that raise money for them.
 
 Hospitals, research institutes, museums and many other bodies affiliated with universities are
@@ -51,24 +52,25 @@ commonly separate 501(c)(3) organizations.
 
 ## What it does not do
 
-Section 501(c)(3) does not tell a university whose gifts it may accept. There is no federal tax rule
-that bars a charity from accepting a gift because of the donor's character, reputation or criminal
-record. Gift acceptance is a matter of the institution's own policies, its fiduciary duties under
-state law, and its judgment.
+Section 501(c)(3) does not tell a university whose gifts it may accept. The section contains no
+rule that bars a charity from accepting a gift because of the donor's character, reputation or
+criminal record. Gift acceptance is a matter of the institution's own policies, its fiduciary duties
+under state law, and its judgment.
 
 It does not require any particular governance structure, board size or conflict of interest policy,
 although the annual information return asks whether the organization has such policies.
 
 It does not exempt all income. Income from a regularly carried on trade or business that is not
-substantially related to the exempt purpose is subject to the unrelated business income tax. Since
-2017, certain private colleges and universities with large endowments per student have also been
-subject to an excise tax on net investment income. The terms of that tax have been amended, so check
-the current text.
+substantially related to the exempt purpose is subject to the unrelated business income tax. A
+section added to the Code in December 2017 (26 U.S.C. § 4968) also imposes an excise tax on the net
+investment income of certain private colleges and universities with large endowments per student.
+It first applied to tax years beginning after 31 December 2017. Congress amended it in 2018 and
+again in 2025, so check the current text.
 
 ## How it is enforced
 
 The Internal Revenue Service enforces the section. Its tools are examination (audit) and, at the
-extreme, revocation of exempt status. Revocation is rare for large institutions.
+extreme, revocation of exempt status.
 
 For public charities, Congress added an intermediate tool. Under a separate section on excess
 benefit transactions, if an insider (a "disqualified person") receives an economic benefit from the
@@ -76,9 +78,9 @@ organization that exceeds the value of what they provided in return, the insider
 and must correct the transaction. Managers who knowingly approved it can also be taxed. This lets
 the Service penalize the individuals who benefited without ending the organization's exemption.
 
-Courts have also upheld the denial of exemption to an educational institution whose practices
-violate fundamental public policy, in a decision concerning racial discrimination. The Service
-requires private schools to adopt and publicize a racially nondiscriminatory policy.
+Racial discrimination is treated as inconsistent with exemption. To qualify, the Service requires a
+private school to state a racially nondiscriminatory policy as to students in its governing
+documents and to make that policy known to the public.
 
 State attorneys general have separate authority over charitable assets under state law. See [the
 explainer on state oversight of charities](/law/state-attorney-general-oversight-of-charities/).

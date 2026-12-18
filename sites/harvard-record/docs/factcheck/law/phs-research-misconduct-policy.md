@@ -5,12 +5,12 @@
 **File:** `src/content/law/phs-research-misconduct-policy.md`  
 **Page:** `/law/phs-research-misconduct-policy/`  
 **Group:** Federal  
-**Risk score:** 58
+**Risk score:** 82
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (7)
 
 1. Part 93 of Title 42 of the Code of Federal Regulations sets out the Public Health Service policies on research misconduct.
    - Flags: Other number
@@ -20,25 +20,29 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. Proceedings are confidential, and many institutional findings never become public.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-4. The rule is at 42 C.F.R.
+3. It has a time limit, set out in § 93.104.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. It was first issued in 2005.
+4. Proceedings are confidential, and many institutional findings never become public.
+   - Flags: Absolute statement
+   - [ ] Confirmed. Source: ______
+
+5. The rule is at 42 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. The current text was published in the Federal Register on 17 September 2024 (89 FR 76295) and replaced an earlier version.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-6. A revised version was published in 2024, with changes to procedures and definitions taking effect over the following period.
-   - Flags: Date or year, Other number
+7. Section 93.75 deals with how the effective date applies to proceedings.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
-- [ ] https://www.ecfr.gov/current/title-42/part-93
+- [ ] https://www.law.cornell.edu/cfr/text/42/part-93
 - [ ] https://ori.hhs.gov/
 
 ## Sign-off

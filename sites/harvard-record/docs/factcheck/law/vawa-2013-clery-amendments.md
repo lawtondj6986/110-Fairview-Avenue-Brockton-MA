@@ -5,12 +5,12 @@
 **File:** `src/content/law/vawa-2013-clery-amendments.md`  
 **Page:** `/law/vawa-2013-clery-amendments/`  
 **Group:** Federal  
-**Risk score:** 112
+**Risk score:** 136
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (8)
 
 1. In 2013 Congress reauthorized the Violence Against Women Act (VAWA).
    - Flags: Date or year, Other number
@@ -20,30 +20,34 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-3. The Department of Education published implementing regulations in October 2014, and they took effect on July 1, 2015.
+3. The Department of Education published implementing regulations on October 20, 2014.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. Code will find it in 20 U.S.C. § 1092(f), mainly in paragraph (8).
+4. The current maximum is stated in 34 C.F.R. § 668.84.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. The two overlap, and the 2020 Title IX rule borrows the Clery and VAWA definitions of sexual assault, dating violence, domestic violence and stalking.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-6. The statutory text is in 20 U.S.C. § 1092(f).
+5. Code will find it in 20 U.S.C. § 1092(f), mainly in paragraph (8).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. The regulations are in 34 C.F.R. § 668.46, especially paragraphs (j) and (k) on prevention programs and disciplinary procedures.
+6. The Title IX regulation at 34 C.F.R. § 106.30, as it read when this page was checked, borrows the Clery Act's definition of sexual assault and VAWA's definitions of dating violence, domestic violence and stalking.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The statutory text is in 20 U.S.C. § 1092(f).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. The regulations are in 34 C.F.R. § 668.46, especially paragraphs (j) and (k) on prevention programs and disciplinary procedures.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
 - [ ] https://www.law.cornell.edu/uscode/text/20/1092
-- [ ] https://www.ecfr.gov/current/title-34/section-668.46
+- [ ] https://www.law.cornell.edu/cfr/text/34/668.46
 
 ## Sign-off
 

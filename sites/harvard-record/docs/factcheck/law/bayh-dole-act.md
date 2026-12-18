@@ -5,33 +5,41 @@
 **File:** `src/content/law/bayh-dole-act.md`  
 **Page:** `/law/bayh-dole-act/`  
 **Group:** Federal  
-**Risk score:** 58
+**Risk score:** 91
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (6)
 
 1. Before 1980, the question of who owned an invention made with federal research money was answered differently by different agencies.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. It is understood never to have been exercised.
-   - Flags: Absolute statement
+2. The Act leaves agencies free to let other contractors keep ownership as well, under a Statement of Government Patent Policy issued on 18 February 1983 and agency regulations.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-3. The Act is at 35 U.S.C. §§ 200 to 212.
+3. The main ones are: to disclose each subject invention to the funding agency within a reasonable time after it becomes known to the staff responsible for patent matters; to elect in writing whether to retain title, within two years after disclosure unless the agency allows more time or, in some cases, shortens the period; to file a patent application before a deadline set by patent law, and to state in the patent that the invention was made with government support and that the government has certain rights; to grant the government a nonexclusive, nontransferable, irrevocable, paid-up license to practice the invention, or have it practiced, for or on behalf of the United States; to give preference to small businesses in licensing, where feasible; in exclusive licenses to use or sell in the United States, to require that products be manufactured substantially in the United States, unless the agency grants a waiver.
+   - Flags: Deadline or period
+   - [ ] Confirmed. Source: ______
+
+4. March-in follows procedures set by regulation, with an administrative appeal and a right to petition the United States Court of Federal Claims within 60 days.
+   - Flags: Deadline or period, Other number
+   - [ ] Confirmed. Source: ______
+
+5. The Act is at 35 U.S.C. §§ 200 to 212.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. The implementing regulations, with the standard patent rights clauses, are at 37 C.F.R.
+6. The implementing regulations, with the standard patent rights clauses, are at 37 C.F.R.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
 - [ ] https://www.law.cornell.edu/uscode/text/35/202
-- [ ] https://www.ecfr.gov/current/title-37/part-401
+- [ ] https://www.law.cornell.edu/cfr/text/37/part-401
 
 ## Sign-off
 

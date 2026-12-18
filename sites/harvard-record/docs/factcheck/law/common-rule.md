@@ -20,7 +20,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. The rule was substantially revised, with a general compliance date in January 2019.
+3. The current text, which the rule calls the 2018 Requirements, has a general compliance date of January 21, 2019.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

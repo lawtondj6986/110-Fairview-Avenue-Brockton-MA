@@ -5,31 +5,47 @@
 **File:** `src/content/law/title-vi.md`  
 **Page:** `/law/title-vi/`  
 **Group:** Federal  
-**Risk score:** 77
+**Risk score:** 146
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (9)
 
 1. Under a 1988 amendment, coverage extends to all the operations of a covered college or university, not only the part that received the money.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. Anyone may file a complaint, generally within 180 days of the alleged discrimination.
-   - Flags: Deadline or period, Other number
-   - [ ] Confirmed. Source: ______
-
-3. Title VI and Title VII are easily confused because both come from the Civil Rights Act of 1964.
+2. The Supreme Court has read the statute itself to forbid only intentional discrimination, and it held in 2001 that individuals cannot sue to enforce agency regulations aimed at discriminatory effects.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. The statute is at 42 U.S.C. §§ 2000d to 2000d-7.
+3. The Department of Education's regulation at 34 C.F.R. § 100.3, as amended on July 24, 2026, contains no effects provision, and paragraph (b)(2) is marked reserved.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+4. The same paragraph of the Department of Justice's regulation, 28 C.F.R. § 42.104, is also marked reserved, after an amendment dated December 10, 2025.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+5. Anyone may file a complaint, generally within 180 days of the alleged discrimination.
+   - Flags: Deadline or period, Other number
+   - [ ] Confirmed. Source: ______
+
+6. Title VI and Title VII are easily confused because both come from the Civil Rights Act of 1964.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The statute is at 42 U.S.C. §§ 2000d to 2000d-7.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. The Department of Education's regulations are at 34 C.F.R.
+8. The Department of Education's regulations are at 34 C.F.R.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. Under Executive Order 12250 the Attorney General coordinates enforcement across agencies, and the Department of Justice publishes Title VI guidance on its website.
+   - Flags: Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

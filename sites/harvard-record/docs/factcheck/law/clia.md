@@ -31,7 +31,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 ## Links to open (2)
 
 - [ ] https://www.law.cornell.edu/uscode/text/42/263a
-- [ ] https://www.ecfr.gov/current/title-42/part-493
+- [ ] https://www.law.cornell.edu/cfr/text/42/part-493
 
 ## Sign-off
 

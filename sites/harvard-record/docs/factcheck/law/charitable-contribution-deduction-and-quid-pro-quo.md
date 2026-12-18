@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (10)
 
-1. Section 170 of the Internal Revenue Code allows a taxpayer who itemizes to deduct contributions made to qualifying organizations, which include universities and other 501(c)(3) charities.
+1. Section 170 of the Internal Revenue Code allows a taxpayer to deduct contributions made to qualifying organizations, which include universities and other 501(c)(3) charities.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

@@ -22,8 +22,8 @@ C.F.R. Part 46. Other subparts of Part 46 add protections for pregnant women, fe
 The rule rests on three requirements.
 
 First, an institution that conducts covered research must give the government a written assurance
-that it will comply. For research supported by the Department of Health and Human Services this is
-called a Federalwide Assurance.
+that it will comply. Agencies accept an assurance that is on file with the HHS Office for Human
+Research Protections and approved for federal-wide use.
 
 Second, the research must be reviewed and approved by an institutional review board (IRB) before it
 starts, and must stay under the board's oversight. An IRB has at least five members, including at
@@ -37,10 +37,11 @@ representative, unless the IRB approves a waiver or alteration under conditions 
 Consent must describe the purpose, procedures, foreseeable risks, benefits and alternatives, and
 must make clear that taking part is voluntary.
 
-The rule was substantially revised, with a general compliance date in January 2019. The revision
-added new categories of exempt research, a concise key-information section at the start of consent
-forms, an option called broad consent for storing and reusing identifiable data and biospecimens,
-and a requirement that most cooperative research in the United States use a single IRB.
+The current text, which the rule calls the 2018 Requirements, has a general compliance date of
+January 21, 2019. Its provisions include a concise key-information section at the start of informed
+consent, an option called broad consent for storing and reusing identifiable data and biospecimens,
+exemptions tied to broad consent, and a requirement that most cooperative research in the United
+States use a single IRB.
 
 ## Who it covers
 
@@ -55,8 +56,8 @@ studies, analyzes or generates.
 
 Some research involving human subjects is exempt from most of the rule's requirements. The exempt
 categories include many educational studies, surveys and interviews under stated conditions, and
-secondary use of existing data or specimens under stated conditions. Institutions usually decide for
-themselves, through an office and not the investigator alone, whether a study is exempt.
+secondary use of identifiable data or specimens under stated conditions. Check the institution's own
+policy for who decides whether a study is exempt.
 
 ## What it does not do
 
@@ -65,21 +66,22 @@ otherwise regulated. Many institutions choose, as a matter of their own policy, 
 research to equivalent standards, but that is a choice, and the details differ.
 
 It does not cover research on people who have died, or work with information or specimens that are
-not identifiable to the investigator. Both follow from the definition of human subject.
+not identifiable to the investigator and were not obtained by intervening or interacting with the
+person. Both follow from the definition of human subject.
 
-It does not cover activities that are not research as defined, such as some journalism, oral
-history, quality improvement and public health surveillance.
+It does not cover activities that the rule deems not to be research, such as some journalism, oral
+history and public health surveillance.
 
 It does not govern who may fund a study, who may visit a laboratory, or how a gift to an institution
 is accepted. Those are matters of institutional policy and other law.
 
 ## How it is enforced
 
-The Office for Human Research Protections oversees compliance for research supported by the
-Department of Health and Human Services. It can open an evaluation after a complaint or report, ask
-the institution to investigate and respond, and issue a determination letter. It can require
-corrective action and, in serious cases, restrict or suspend an institution's assurance, which stops
-the affected federally supported research. Funding agencies can also act under the terms of a grant.
+The Office for Human Research Protections is the HHS office that holds institutions' assurances and
+receives their reports. Under the rule, a department or agency head may limit, condition or restrict
+an assurance, and may require that federal support for a project be suspended or terminated when an
+institution has materially failed to comply. How the office handles complaints and publishes its
+findings is set out in its own procedures, so check its current guidance.
 
 Day-to-day enforcement is local. The IRB can suspend or end approval of a study, and institutions
 must report serious or continuing noncompliance and unanticipated problems to the federal office.
@@ -91,15 +93,15 @@ board's task is to protect subjects.
 
 It is sometimes assumed that any use of human DNA is human-subjects research. If specimens or data
 are not identifiable to the investigator and were not collected for the study through interaction,
-the activity may fall outside the definition. Whether genomic data should be treated as identifiable
-is a question regulators have said they will keep under review.
+the activity may fall outside the definition. The rule directs agencies to reexamine the meaning of
+identifiable private information and identifiable biospecimen at least every four years.
 
 Exempt does not mean unregulated. Exempt studies are still subject to institutional policy, and some
 exemptions require a limited IRB review of privacy protections.
 
 ## Where to read it
 
-The text is at 45 C.F.R. Part 46. The Office for Human Research Protections publishes guidance,
-decision charts and determination letters on its website. See the [DNA and genetics
+The text is at 45 C.F.R. Part 46. The Office for Human Research Protections is the HHS office named
+in the rule; see its website for current guidance. See the [DNA and genetics
 page](/dna-genetics/) for how these rules bear on topics covered by this site, and the
 [glossary](/glossary/) for terms.

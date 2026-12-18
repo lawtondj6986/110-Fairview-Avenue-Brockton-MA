@@ -50,7 +50,7 @@ part of a record is exempt, the agency must release the rest.
 FOIA applies to agencies in the executive branch of the federal government, including departments,
 independent regulatory agencies and government-controlled corporations.
 
-It does not apply to Congress, the federal courts, or the President's immediate staff and advisors.
+It does not apply to Congress or the federal courts.
 It does not apply to state or local governments, which have their own laws. It does not apply to
 private organizations.
 
@@ -65,9 +65,8 @@ agency action that has the force of law. It applies in limited circumstances.
 What FOIA does reach is what federal agencies hold about a university. Examples include funded grant
 applications and progress reports, correspondence with program officers, compliance and audit
 records, civil rights complaint files and resolution documents, campus safety program review
-reports, and foreign gift reports. Each is subject to the exemptions. Unfunded grant applications
-are usually withheld. Personal details about individuals are commonly redacted under the privacy
-exemptions.
+reports, and foreign gift reports. Each is subject to the exemptions. Personal details about
+individuals are commonly redacted under the privacy exemptions.
 
 FOIA does not require an agency to create a record, answer questions, or do research. It requires a
 search for existing records.

@@ -8,7 +8,7 @@ links:
   - label: "Statute text (20 U.S.C. § 1094)"
     url: "https://www.law.cornell.edu/uscode/text/20/1094"
   - label: "Regulations (34 C.F.R. § 668.14)"
-    url: "https://www.ecfr.gov/current/title-34/section-668.14"
+    url: "https://www.law.cornell.edu/cfr/text/34/668.14"
 ---
 
 ## What it does
@@ -32,15 +32,15 @@ Among the commitments set out in the statute and regulation are that the institu
 
 - use federal aid funds only for their intended purposes and act as a fiduciary in handling them;
 - maintain the administrative capability and financial responsibility the regulations require;
-- have a fair and equitable refund policy and return unearned aid when a student withdraws;
+- follow the federal rules on refunds and on returning aid funds when a student withdraws;
 - not pay commissions, bonuses or other incentive payments based on success in securing enrollments
   or financial aid to people engaged in recruiting or admissions, subject to the terms of the rule;
 - comply with the campus security and crime reporting requirements of the Clery Act;
-- have a drug and alcohol abuse prevention program;
+- have a drug abuse prevention program in operation;
 - make consumer information available, such as completion and graduation rates;
 - on written request, disclose to the alleged victim of a crime of violence or a non-forcible sex
   offense the results of any disciplinary proceeding the institution conducted against the student
-  alleged to have committed it;
+  alleged to have committed it.
 
 The list has grown with each reauthorization and with later rulemaking, so the current regulation
 should be read for the full set.

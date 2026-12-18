@@ -5,12 +5,12 @@
 **File:** `src/content/law/phs-financial-conflict-of-interest-rules.md`  
 **Page:** `/law/phs-financial-conflict-of-interest-rules/`  
 **Group:** Federal  
-**Risk score:** 128
+**Risk score:** 107
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (8)
+## Statements to check (7)
 
 1. Subpart F of 42 C.F.R.
    - Flags: Legal citation, Other number
@@ -20,33 +20,29 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. The rules were substantially revised in 2011.
-   - Flags: Date or year, Recent change (may be out of date), Other number
-   - [ ] Confirmed. Source: ______
-
-4. Disclosure is due no later than the time of applying for funding, at least once a year during the award, and within 30 days of acquiring a new interest.
-   - Flags: Deadline or period, Other number
-   - [ ] Confirmed. Source: ______
-
-5. For a publicly traded entity, it exists when payments received in the previous twelve months plus the value of any equity together exceed $5,000.
-   - Flags: Dollar amount, Other number
-   - [ ] Confirmed. Source: ______
-
-6. For an entity that is not publicly traded, it exists when payments exceed $5,000 in the previous twelve months, or when the investigator holds any equity interest at all.
-   - Flags: Dollar amount, Other number
-   - [ ] Confirmed. Source: ______
-
-7. The thresholds given here are those in the 2011 rule.
+3. The current text comes from a rule published in the Federal Register on 25 August 2011.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-8. The rule is at 42 C.F.R.
+4. The figures are in the definitions section, § 50.603.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+5. Read them in the current text of § 50.603 (definitions) and § 50.604 (responsibilities of institutions).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. The rule is at 42 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. Part 50, Subpart F, §§ 50.601 to 50.607.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)
 
-- [ ] https://www.ecfr.gov/current/title-42/part-50/subpart-F
+- [ ] https://www.law.cornell.edu/cfr/text/42/part-50/subpart-F
 
 ## Sign-off
 

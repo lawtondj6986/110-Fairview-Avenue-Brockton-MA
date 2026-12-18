@@ -8,14 +8,14 @@ links:
   - label: "Statute text (42 U.S.C. § 263a)"
     url: "https://www.law.cornell.edu/uscode/text/42/263a"
   - label: "Regulations (42 C.F.R. Part 493)"
-    url: "https://www.ecfr.gov/current/title-42/part-493"
+    url: "https://www.law.cornell.edu/cfr/text/42/part-493"
 ---
 
 ## What it does
 
 The Clinical Laboratory Improvement Amendments of 1988, known as CLIA, set federal quality standards
 for laboratory testing of human specimens. The aim is that a result reported for a patient is
-accurate, reliable and timely wherever the test is run.
+accurate and reliable wherever the test is run.
 
 Under CLIA, a facility needs a federal certificate before it examines materials derived from the
 human body to provide information for the diagnosis, prevention or treatment of disease, or for the

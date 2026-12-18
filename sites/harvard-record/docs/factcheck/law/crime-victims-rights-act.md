@@ -32,7 +32,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-6. The court of appeals must decide the petition within 72 hours, subject to limited extension, and since 2015 must apply ordinary standards of appellate review.
+6. The court of appeals must decide the petition within 72 hours, unless the litigants agree to a different period with the court's approval, and since 2015 must apply ordinary standards of appellate review.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

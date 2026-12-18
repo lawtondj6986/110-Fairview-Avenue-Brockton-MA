@@ -1,7 +1,7 @@
 ---
 title: "State attorney general oversight of charities"
 citation: "State common law and statutes; varies by state"
-short: "In every state the attorney general, or a similar official, has authority to protect charitable assets and to see that charities, including private universities, honor their purposes and gift restrictions."
+short: "In nearly every state the attorney general, or a similar official, has authority to protect charitable assets and to see that charities, including private universities, honor their purposes and gift restrictions."
 jurisdiction: "Other"
 enforcedBy: "State attorneys general; in some states, a secretary of state or other charity regulator; state courts"
 links: []
@@ -98,6 +98,7 @@ or state law provides otherwise.
 Each state attorney general's website has a charities section with the registration rules, forms and
 usually a searchable database of filings. The state's nonprofit corporation act, charitable trust
 statutes and solicitation act contain the governing text. For Massachusetts, see the General Laws
-provisions on public charities in Chapter 12 and on solicitation in Chapter 68, and confirm current
-text. See also the [UPMIFA](/law/upmifa/) and [Form 990](/law/form-990/)
-explainers.
+provisions on public charities and on charitable solicitation, and confirm the current chapter
+numbers and text on the legislature's website. The federal provision on sharing tax information
+with state charity officials is 26 U.S.C. § 6104(c). See also the [UPMIFA](/law/upmifa/) and
+[Form 990](/law/form-990/) explainers.

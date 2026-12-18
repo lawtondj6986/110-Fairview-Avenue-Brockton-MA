@@ -1,12 +1,12 @@
 ---
 title: "The Title IX regulations (34 C.F.R. Part 106)"
 citation: "34 C.F.R. Part 106"
-short: "The Department of Education's rules that turn Title IX into specific duties. The 2020 version sets a detailed process for sexual harassment complaints. A 2024 revision was vacated by a federal court in January 2025."
+short: "The Department of Education's rules that turn Title IX into specific duties, including a detailed process for sexual harassment complaints. The text was amended in 2020, 2024 and 2026, so check the current version."
 jurisdiction: "Federal"
 enforcedBy: "U.S. Department of Education, Office for Civil Rights"
 links:
-  - label: "Current regulation text (eCFR)"
-    url: "https://www.ecfr.gov/current/title-34/part-106"
+  - label: "Regulation text (34 C.F.R. Part 106)"
+    url: "https://www.law.cornell.edu/cfr/text/34/part-106"
 ---
 
 ## What it does
@@ -16,16 +16,17 @@ what a school must actually do. They require each recipient of federal education
 Title IX coordinator, publish a nondiscrimination notice, adopt grievance procedures, and avoid sex
 discrimination in admissions (where covered), programs, athletics and employment.
 
-The part that draws the most attention is the response to sexual harassment. The version of the rule
-that took effect in August 2020 was the first to set out that response in binding regulatory text,
-not only in guidance. In outline, the 2020 rule works as follows.
+The part that draws the most attention is the response to sexual harassment, which the regulations
+set out in binding text. This explainer describes §§ 106.30, 106.44 and 106.45 as they read in
+December 2026. Their source notes cite a Federal Register notice of 29 September 2026. In outline,
+that text works as follows.
 
 It defines sexual harassment as conduct on the basis of sex in one of three categories. The first is
 an employee conditioning an educational benefit on unwelcome sexual conduct (quid pro quo). The
 second is unwelcome conduct that a reasonable person would find so severe, pervasive and objectively
 offensive that it effectively denies a person equal access to the education program. The third is
 sexual assault, dating violence, domestic violence or stalking, as those terms are defined in the
-Clery Act and the Violence Against Women Act.
+Clery Act (20 U.S.C. § 1092(f)) and in 34 U.S.C. § 12291.
 
 A school must respond when it has actual knowledge of such conduct in its education program or
 activity, against a person in the United States. For colleges, actual knowledge means notice to the
@@ -50,17 +51,17 @@ The regulations bind recipients of Department of Education funds: school distric
 universities, and other recipients that run education programs. They apply to complaints by and
 against students and employees.
 
-Under the 2020 rule, an education program or activity includes locations, events and circumstances
+Under § 106.44, an education program or activity includes locations, events and circumstances
 over which the school exercised substantial control over both the respondent and the context. It
 also includes buildings owned or controlled by a student organization that a college officially
 recognizes.
 
 ## What it does not do
 
-The 2020 rule does not reach conduct outside the United States, and it does not reach conduct
-outside the school's education program or activity as defined above. A school may still address such
-conduct under its own code of conduct. The rule sets a federal floor for one category of misconduct.
-It does not stop a school from prohibiting other behavior.
+The harassment provisions do not reach conduct outside the United States, and they do not reach
+conduct outside the school's education program or activity as defined above. A school may still
+address such conduct under its own code of conduct. The rule sets a federal floor for one category
+of misconduct. It does not stop a school from prohibiting other behavior.
 
 The rule does not require a school to report to the police, and it does not create a criminal
 process. It does not set a deadline in days for finishing a case. It requires reasonably prompt time
@@ -68,30 +69,28 @@ frames that the school sets for itself.
 
 ## How it is enforced
 
-The Office for Civil Rights investigates complaints and may open its own reviews. Outcomes are
-usually resolution agreements. Withdrawal of federal funds is the formal sanction and is rare.
-Courts hearing private lawsuits apply the standards set by the Supreme Court, and they may treat the
-regulations as relevant but not controlling.
+The Office for Civil Rights investigates complaints and may open its own reviews. The statute
+requires an attempt to secure voluntary compliance first. Termination of federal funds is the formal
+sanction. Courts hearing private lawsuits apply the standards set by the Supreme Court, and they may
+treat the regulations as relevant but not controlling.
 
 ## Common misreadings
 
-The most important point for a reader is that the text has changed more than once. In 2024 the
-Department issued a revised rule that changed the definition of sex-based harassment, the scope of
-coverage and the required procedures. Courts blocked it in many states, and in January 2025 a
-federal district court vacated the 2024 rule nationwide. The Department then stated that it would
-enforce the 2020 rule. Separately, in 2021 a federal court vacated one provision of the 2020 rule,
-which had barred decision-makers from relying on statements of a person who did not submit to
-cross-examination.
+The most important point for a reader is that the text has changed more than once. The source notes
+in Part 106 record amendments published on 19 May 2020, 29 April 2024 and 29 September 2026. The
+regulation text does not record court rulings on any version, so it cannot show by itself which
+version applied on a given date. For that, check the Federal Register notices and the Department's
+current statements.
 
 Because of this history, a campus policy written in a given year may reflect whichever rule was in
-force then. A document from before August 2020 reflects earlier guidance, which worked differently.
-Do not assume that a procedure described in an older record matches the present rule, or the
-reverse.
+force then. A document from before the 2020 amendments reflects earlier guidance, which worked
+differently. Do not assume that a procedure described in an older record matches the present rule,
+or the reverse.
 
 ## Where to read it
 
-Read the current text on the Electronic Code of Federal Regulations, which shows the regulation as
-in force today and lets you compare past versions. Key sections of the 2020 rule are § 106.30
-(definitions), § 106.44 (response) and § 106.45 (grievance process). Check the Department of
+Read the current text of 34 C.F.R. Part 106. Each section ends with a source note that cites the
+Federal Register notice that last amended it. Key sections are § 106.30 (definitions), § 106.44
+(response) and § 106.45 (grievance process). Check the Department of
 Education's website for current statements on which version it enforces. Further rulemaking or
 litigation is possible, so confirm the text before relying on any summary, including this one.

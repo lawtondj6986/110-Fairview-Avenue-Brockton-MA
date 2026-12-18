@@ -5,12 +5,12 @@
 **File:** `src/content/law/higher-education-act-section-117.md`  
 **Page:** `/law/higher-education-act-section-117/`  
 **Group:** Federal  
-**Risk score:** 155
+**Risk score:** 143
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (8)
+## Statements to check (7)
 
 1. Section 117 of the Higher Education Act of 1965 is a disclosure law about foreign money.
    - Flags: Legal citation, Date or year, Other number
@@ -20,7 +20,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Dollar amount, Threshold or count, Other number
    - [ ] Confirmed. Source: ______
 
-3. Reports are due twice a year, on January 31 and July 31, covering the preceding period.
+3. The report is due on January 31 or July 31, whichever comes sooner.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
@@ -32,15 +32,11 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. Beginning in 2019 the Department opened a series of investigations, and reported totals rose sharply as institutions filed late or amended reports.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-7. The statute is 20 U.S.C. § 1011f.
+6. The statute is 20 U.S.C. § 1011f.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-8. Congress has considered bills to lower the threshold and expand the required detail, and the law or its implementation may have changed, so read the current text and the Department of Education's Section 117 page before relying on the figures given here.
+7. Congress has considered bills to lower the threshold and expand the required detail, and the law or its implementation may have changed, so read the current text and the Department of Education's Section 117 page before relying on the figures given here.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

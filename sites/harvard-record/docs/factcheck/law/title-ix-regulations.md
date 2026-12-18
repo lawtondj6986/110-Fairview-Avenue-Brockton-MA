@@ -10,7 +10,7 @@
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (12)
+## Statements to check (10)
 
 1. The regulations in 34 C.F.R.
    - Flags: Legal citation, Other number
@@ -20,49 +20,41 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. The version of the rule that took effect in August 2020 was the first to set out that response in binding regulatory text, not only in guidance.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-4. In outline, the 2020 rule works as follows.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-5. Under the 2020 rule, an education program or activity includes locations, events and circumstances over which the school exercised substantial control over both the respondent and the context.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-6. The 2020 rule does not reach conduct outside the United States, and it does not reach conduct outside the school's education program or activity as defined above.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-7. In 2024 the Department issued a revised rule that changed the definition of sex-based harassment, the scope of coverage and the required procedures.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-8. Courts blocked it in many states, and in January 2025 a federal district court vacated the 2024 rule nationwide.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-9. The Department then stated that it would enforce the 2020 rule.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-10. Separately, in 2021 a federal court vacated one provision of the 2020 rule, which had barred decision-makers from relying on statements of a person who did not submit to cross-examination.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-11. A document from before August 2020 reflects earlier guidance, which worked differently.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-12. Key sections of the 2020 rule are § 106.30 (definitions), § 106.44 (response) and § 106.45 (grievance process).
+3. This explainer describes §§ 106.30, 106.44 and 106.45 as they read in December 2026.
    - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+4. Their source notes cite a Federal Register notice of 29 September 2026.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+5. The third is sexual assault, dating violence, domestic violence or stalking, as those terms are defined in the Clery Act (20 U.S.C. § 1092(f)) and in 34 U.S.C. § 12291.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. Under § 106.44, an education program or activity includes locations, events and circumstances over which the school exercised substantial control over both the respondent and the context.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The source notes in Part 106 record amendments published on 19 May 2020, 29 April 2024 and 29 September 2026.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+8. A document from before the 2020 amendments reflects earlier guidance, which worked differently.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+9. Read the current text of 34 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. Key sections are § 106.30 (definitions), § 106.44 (response) and § 106.45 (grievance process).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)
 
-- [ ] https://www.ecfr.gov/current/title-34/part-106
+- [ ] https://www.law.cornell.edu/cfr/text/34/part-106
 
 ## Sign-off
 

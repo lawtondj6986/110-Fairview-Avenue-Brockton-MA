@@ -6,7 +6,7 @@ jurisdiction: "Federal"
 enforcedBy: "U.S. Department of Health and Human Services, Office for Civil Rights"
 links:
   - label: "Regulation text (45 C.F.R. Part 164)"
-    url: "https://www.ecfr.gov/current/title-45/part-164"
+    url: "https://www.law.cornell.edu/cfr/text/45/part-164"
   - label: "HHS HIPAA information"
     url: "https://www.hhs.gov/hipaa/index.html"
 ---
@@ -36,9 +36,9 @@ disclosures.
 For research, the rule offers several routes. A researcher may obtain health information with the
 person's authorization, with a waiver approved by an institutional review board or privacy board, as
 a limited data set under a data use agreement, or in de-identified form. Data are de-identified
-either when an expert determines that the risk of identifying anyone is very small, or when 18
-listed types of identifier are removed and the holder has no actual knowledge that the rest could
-identify a person.
+either when an expert determines that the risk of identifying anyone is very small, or when the
+types of identifier listed in the rule are removed and the holder has no actual knowledge that the
+rest could identify a person.
 
 ## Who it covers
 
@@ -67,8 +67,8 @@ are often governed by FERPA and state law, not HIPAA.
 
 It excludes employment records that a covered entity holds in its role as employer.
 
-It does not protect de-identified information. And it stops protecting a person's information 50
-years after death.
+It does not protect de-identified information. And it does not protect a person's information
+indefinitely after death. The rule sets the period.
 
 It does not override state laws that are more protective of privacy. Many states have stricter rules
 for genetic, mental health or HIV-related information.
@@ -77,13 +77,13 @@ for genetic, mental health or HIV-related information.
 
 The Office for Civil Rights in the Department of Health and Human Services investigates complaints
 and conducts compliance reviews. It may require corrective action and may impose civil money
-penalties, which are tiered by culpability and adjusted for inflation. State attorneys general may
-also bring civil actions on behalf of state residents. The Department of Justice handles criminal
-violations, which involve knowingly obtaining or disclosing identifiable health information in
-violation of the law.
+penalties, which are tiered by culpability. State attorneys general may also bring civil actions on
+behalf of state residents. The statute also sets criminal penalties (42 U.S.C. § 1320d-6) for
+knowingly obtaining or disclosing identifiable health information in violation of the law.
 
-An individual cannot sue under HIPAA. There is no private right of action. A person may complain to
-the Office for Civil Rights, and may have claims under state law.
+The statute's enforcement provisions provide for penalties imposed by the Department and for civil
+actions by state attorneys general. They do not provide for a lawsuit by an individual. A person may
+complain to the Office for Civil Rights, and may have claims under state law.
 
 ## Common misreadings
 
@@ -102,7 +102,8 @@ The acronym is HIPAA, with one P.
 
 ## Where to read it
 
-The Privacy Rule is in 45 C.F.R. Part 160 and Subparts A and E of Part 164. The research provisions
-are mainly in § 164.512(i) and the de-identification standard is in § 164.514. The Department of
-Health and Human Services publishes summaries and answers to common questions on its HIPAA pages.
-See also the [Common Rule explainer](/law/common-rule/).
+The Privacy Rule is in 45 C.F.R. Part 160 and Subparts A and E of Part 164. Uses and disclosures
+that need no authorization are covered in § 164.512, and § 164.514 sets other requirements for uses
+and disclosures. Read the current text for any figure or period. The Department of Health and Human
+Services publishes summaries and answers to common questions on its HIPAA pages. See also the
+[Common Rule explainer](/law/common-rule/).

@@ -5,12 +5,12 @@
 **File:** `src/content/law/title-ix.md`  
 **Page:** `/law/title-ix/`  
 **Group:** Federal  
-**Risk score:** 67
+**Risk score:** 103
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (6)
 
 1. Under a 1988 amendment, coverage is institution-wide.
    - Flags: Date or year, Other number
@@ -20,18 +20,26 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Deadline or period, Other number
    - [ ] Confirmed. Source: ______
 
-3. The statute is at 20 U.S.C. §§ 1681 to 1688.
+3. The Department of Education's regulation, in the text published on 29 September 2026, also asks whether a school with actual knowledge of sexual harassment responded in a way that was not deliberately indifferent.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+4. The statute is at 20 U.S.C. §§ 1681 to 1689.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. The Department of Education's regulations are at 34 C.F.R.
+5. The Department of Education's regulations are at 34 C.F.R.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. They were amended in 2020, 2024 and 2026, so read the current text.
+   - Flags: Date or year, Recent change (may be out of date), Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
 - [ ] https://www.law.cornell.edu/uscode/text/20/1681
-- [ ] https://www.ecfr.gov/current/title-34/part-106
+- [ ] https://www.law.cornell.edu/cfr/text/34/part-106
 
 ## Sign-off
 

@@ -10,35 +10,31 @@
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (5)
 
 1. The Health Insurance Portability and Accountability Act of 1996 (HIPAA) told the Department of Health and Human Services to write national standards for the privacy of health information.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. Data are de-identified either when an expert determines that the risk of identifying anyone is very small, or when 18 listed types of identifier are removed and the holder has no actual knowledge that the rest could identify a person.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-3. And it stops protecting a person's information 50 years after death.
-   - Flags: Deadline or period, Other number
-   - [ ] Confirmed. Source: ______
-
-4. The Privacy Rule is in 45 C.F.R.
+2. The statute also sets criminal penalties (42 U.S.C. § 1320d-6) for knowingly obtaining or disclosing identifiable health information in violation of the law.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. Part 160 and Subparts A and E of Part 164.
+3. The Privacy Rule is in 45 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+4. Part 160 and Subparts A and E of Part 164.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-6. The research provisions are mainly in § 164.512(i) and the de-identification standard is in § 164.514.
+5. Uses and disclosures that need no authorization are covered in § 164.512, and § 164.514 sets other requirements for uses and disclosures.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
-- [ ] https://www.ecfr.gov/current/title-45/part-164
+- [ ] https://www.law.cornell.edu/cfr/text/45/part-164
 - [ ] https://www.hhs.gov/hipaa/index.html
 
 ## Sign-off

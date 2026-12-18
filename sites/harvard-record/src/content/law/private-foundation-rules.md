@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/26/4941"
   - label: "26 U.S.C. § 509 (definition)"
     url: "https://www.law.cornell.edu/uscode/text/26/509"
+checked: "2026-12-18"
 ---
 
 ## What it does
@@ -40,14 +41,15 @@ The self-dealing rule is the strictest. Disqualified persons include substantial
 foundation managers such as officers and trustees, their family members, and entities in which these
 people hold large interests. Prohibited acts include sales, leases and loans between the foundation
 and a disqualified person, furnishing goods, services or facilities, paying compensation, and
-transferring or using the foundation's income or assets for a disqualified person's benefit. It does
-not matter that the terms were fair or even favorable to the foundation. The statute has exceptions,
+transferring or using the foundation's income or assets for a disqualified person's benefit. The
+definition turns on the type of transaction, not on whether the terms were fair. It has exceptions,
 the most used being reasonable compensation for personal services that are necessary to carry out
 the foundation's purposes.
 
-Private foundations file Form 990-PF each year. Unlike a public charity's return, it is public in
-full. It lists the foundation's officers and trustees, its assets and investments, its substantial
-contributors by name, and every grant paid during the year with the recipient and amount.
+Private foundations file Form 990-PF each year. Unlike a public charity's return, the copy open to
+the public includes the names of contributors. The form lists the foundation's officers and
+trustees, its assets and investments, the persons who became substantial contributors during the
+year, and the grants paid during the year with the recipient and amount.
 
 ## Who it covers
 
@@ -56,9 +58,7 @@ apply to public charities such as universities. A university is affected as a re
 foundation grants.
 
 Donor-advised funds are not private foundations. They are accounts held by a sponsoring public
-charity, and they are subject to a different and lighter set of rules. A sponsor's return lists the
-grants the sponsor made to organizations, but it does not link a grant to the account or donor that
-recommended it.
+charity, and they are subject to a different set of rules (the definition is in 26 U.S.C. § 4966).
 
 ## What it does not do
 
@@ -71,9 +71,9 @@ come from its own policies, the grant terms and state law.
 
 They do not bar a donor from receiving recognition for a foundation grant. They do bar the
 foundation from buying the donor a tangible benefit. A foundation grant that pays for something of
-value to a disqualified person, such as event tickets or benefits that come with a payment, can be
-self-dealing. Regulations also treat a foundation's payment of a disqualified person's own legally
-binding pledge as self-dealing, because it relieves that person of a debt.
+value to a disqualified person, such as goods or services that come with a payment, can be
+self-dealing. Regulations also say that a foundation's payment of a disqualified person's own legal
+obligation, such as a binding pledge, is ordinarily self-dealing.
 
 ## How it is enforced
 
@@ -93,8 +93,8 @@ foundations to send their returns to the relevant state officials.
 Self-dealing is often understood as any conflict of interest. In this setting it is a defined tax
 term covering listed transactions with listed persons.
 
-Form 990-PF is often overlooked as a source. For a reader tracing a gift, it is frequently the only
-public document that names both the giver and the recipient. It shows the amount paid in the year
+Form 990-PF is often overlooked as a source. For a reader tracing a gift, it is a public document
+that names both the giver and the recipient. It shows the amount paid in the year
 and a short purpose description. It does not show the terms.
 
 ## Where to read it

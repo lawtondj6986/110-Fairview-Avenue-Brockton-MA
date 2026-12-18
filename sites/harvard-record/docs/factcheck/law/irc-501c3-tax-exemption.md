@@ -5,12 +5,12 @@
 **File:** `src/content/law/irc-501c3-tax-exemption.md`  
 **Page:** `/law/irc-501c3-tax-exemption/`  
 **Group:** Federal  
-**Risk score:** 118
+**Risk score:** 157
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (12)
 
 1. Section 501(c)(3) of the Internal Revenue Code describes a class of organizations that are exempt from federal income tax.
    - Flags: Legal citation, Other number
@@ -20,7 +20,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. State universities are usually exempt on a different basis, as arms of government, although many also hold 501(c)(3) status or have affiliated 501(c)(3) foundations that raise money for them.
+3. State universities are usually exempt on a different basis, as arms of government, although some also hold 501(c)(3) status or have affiliated 501(c)(3) foundations that raise money for them.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
@@ -32,23 +32,31 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. Since 2017, certain private colleges and universities with large endowments per student have also been subject to an excise tax on net investment income.
+6. A section added to the Code in December 2017 (26 U.S.C. § 4968) also imposes an excise tax on the net investment income of certain private colleges and universities with large endowments per student.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+7. It first applied to tax years beginning after 31 December 2017.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-7. The text is in 26 U.S.C. § 501(c)(3).
+8. Congress amended it in 2018 and again in 2025, so check the current text.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+9. The text is in 26 U.S.C. § 501(c)(3).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-8. The regulations are at 26 C.F.R. § 1.501(c)(3)-1.
+10. The regulations are at 26 C.F.R. § 1.501(c)(3)-1.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-9. The excess benefit rules are in 26 U.S.C. § 4958.
+11. The excess benefit rules are in 26 U.S.C. § 4958.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-10. For how to read an institution's public tax filings, see the Form 990 explainer and the guide to reading a Form
+12. For how to read an institution's public tax filings, see the Form 990 explainer and the guide to reading a Form
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

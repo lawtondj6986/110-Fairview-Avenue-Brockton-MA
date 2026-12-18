@@ -5,12 +5,12 @@
 **File:** `src/content/law/ferpa.md`  
 **Page:** `/law/ferpa/`  
 **Group:** Federal  
-**Risk score:** 106
+**Risk score:** 133
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (8)
 
 1. The Family Educational Rights and Privacy Act of 1974 (FERPA) does two things.
    - Flags: Date or year, Other number
@@ -24,26 +24,30 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-4. A student may file a complaint with the Department of Education's Student Privacy Policy Office, generally within 180 days of the alleged violation or of learning of it.
+4. The Supreme Court held in 2002 that FERPA's nondisclosure provisions create no personal rights that an individual can enforce under 42 U.S.C. § 1983.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+5. A student may file a complaint with the office the Department of Education designates for FERPA matters, generally within 180 days of the alleged violation or of learning of it.
    - Flags: Deadline or period, Other number
    - [ ] Confirmed. Source: ______
 
-5. The statute is 20 U.S.C. § 1232g.
+6. The statute is 20 U.S.C. § 1232g.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. The regulations are at 34 C.F.R.
+7. The regulations are at 34 C.F.R.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. Part 99, with the definitions in § 99.3 and the exceptions in § 99.31.
+8. Part 99, with the definitions in § 99.3 and the exceptions in § 99.31.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
 - [ ] https://www.law.cornell.edu/uscode/text/20/1232g
-- [ ] https://www.ecfr.gov/current/title-34/part-99
+- [ ] https://www.law.cornell.edu/cfr/text/34/part-99
 
 ## Sign-off
 

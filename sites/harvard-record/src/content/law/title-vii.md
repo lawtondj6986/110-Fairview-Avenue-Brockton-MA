@@ -69,7 +69,7 @@ employer. State law may differ on this point.
 
 A person must first file a charge with the Equal Employment Opportunity Commission. The deadline is
 180 days from the unlawful act, extended to 300 days where a state or local agency enforces a law
-against the same practice, which is the case in most states. For a hostile environment claim, the
+against the same practice, which is the case in many states. For a hostile environment claim, the
 charge is timely if at least one act that is part of the pattern falls within the period.
 
 The Commission notifies the employer, may investigate, and may try to settle the matter through
@@ -86,7 +86,9 @@ punitive damages are capped by statute at amounts that rise with the size of the
 Title VII and Title IX are often treated as the same thing on a campus. They have different triggers
 (employment versus education programs), different agencies, different deadlines and different
 liability standards. Notably, the Title VII standard for a hostile environment is "severe or
-pervasive," while the 2020 Title IX regulations use "severe, pervasive, and objectively offensive."
+pervasive," while the Title IX regulation's definition of sexual harassment (34 C.F.R. § 106.30)
+uses "severe, pervasive, and objectively offensive." The Title IX regulations have been reissued
+more than once, so check the current text.
 
 It is sometimes thought that an employer is liable only if it knew of harassment. For supervisor
 harassment, lack of knowledge is not by itself a defense.

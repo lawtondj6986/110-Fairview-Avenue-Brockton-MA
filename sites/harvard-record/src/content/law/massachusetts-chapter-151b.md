@@ -43,7 +43,8 @@ the chapter protects. It reaches any person who aids or abets a forbidden act.
 ## Who it covers
 
 Chapter 151B applies to employers with six or more employees, which is a lower threshold than the 15
-employees required under the federal Title VII. It also covers the Commonwealth and its
+employees required under the federal Title VII. Confirm the state threshold in the current
+definition of employer in section 1. It also covers the Commonwealth and its
 subdivisions, employment agencies and labor organizations. Certain small nonprofit social or
 fraternal clubs are excluded, and there are limited provisions for religious organizations.
 
@@ -87,6 +88,9 @@ A complainant may instead take the case to court. After 90 days from filing with
 sooner with a commissioner's consent, the complainant may bring a civil action in the Superior
 Court, and must do so within three years of the alleged act. In court a jury trial is available, and
 the court may award actual damages, punitive damages and attorney's fees.
+
+Filing periods and thresholds can change. Confirm each figure given here in the current text of
+sections 5 and 9.
 
 ## Common misreadings
 

@@ -5,7 +5,7 @@
 **File:** `src/content/law/state-attorney-general-oversight-of-charities.md`  
 **Page:** `/law/state-attorney-general-oversight-of-charities/`  
 **Group:** Other  
-**Risk score:** 33
+**Risk score:** 48
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
@@ -28,8 +28,8 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-5. For Massachusetts, see the General Laws provisions on public charities in Chapter 12 and on solicitation in Chapter 68, and confirm current text.
-   - Flags: Other number
+5. The federal provision on sharing tax information with state charity officials is 26 U.S.C. § 6104(c).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 6. See also the UPMIFA and Form 990 explainers.
