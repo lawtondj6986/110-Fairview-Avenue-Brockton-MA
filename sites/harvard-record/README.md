@@ -19,10 +19,10 @@ To deploy on Vercel, create a separate project and set its **Root Directory** to
 
 Nothing here should go live until these are done.
 
-- [ ] **Check every source.** The research for this edition could only reach published summaries of the
-      sources, not the original pages. Open each entry in `src/data/sources.ts`, confirm the facts cited to it,
-      correct the text where needed, and set `checked: 'YYYY-MM-DD'`. Until then the site labels the entry
-      "pending check". Priority order: anything about a named living person.
+- [ ] **Finish checking the sources.** In December 2026 the main pages were rewritten from the sources and
+      checked twice by automated reading (see `docs/progress/2026-12-18.md`). 61 sources carry a check date.
+      Still to do by hand: open Harvard's 2020 report (its site refuses automated requests) and the other
+      sources the status page lists as unreadable, and work through `docs/factcheck/` for the reference content.
 - [ ] **Have a media lawyer read it.** The site names living people. The text keeps to attributed findings and
       includes denials, but that is not a substitute for legal review.
 - [ ] **Consider the domain.** `harvarduniversityalumni.com` reads like an official alumni site. Harvard
@@ -33,15 +33,12 @@ Nothing here should go live until these are done.
 
 ## Known gaps in this edition
 
-- Report PDF: three URLs for Harvard's 2020 report are indexed; confirm which is live.
-- MIT: confirm the direct URL of the Goodwin Procter report PDF and the $60,000 personal gift details.
-- Jorge Domínguez: add his own public response from the cited reporting.
-- Roland Fryer: confirm the wording of the findings from the Dean's letter.
-- Harvard College federal investigation (opened 2014): no public resolution located.
-- Clery counts are deliberately not printed; add them from the police department's tables once read.
-- 23andMe bulk order: sources differ on the number of kits and on what finally happened to them.
-- Southern Trust: the "DNA" wording of the 2012 hearing was found only on unofficial mirrors and is not used.
-- Status of Harvard's 2026 review and of Professor Nowak's second leave after June 2026.
+- Harvard's 2020 report itself is unread; the site relies on the cover letter and on reporting of it.
+- Two STAT articles from 2026 are readable only above the paywall; any reply from Professor Church in them is unseen.
+- The 2014 federal findings letter and agreement, the police annual report and one Chronicle article are unread.
+- Clery counts are deliberately not printed.
+- The New York Times article that STAT describes has not been checked against the original.
+- Status of Harvard's current review, and of Professor Nowak's leave, after the last report the site cites.
 
 ## Where it departs from the baseline document
 
@@ -49,7 +46,7 @@ The site was populated from the research baseline, then corrected where public s
 
 | Baseline | Site |
 |---|---|
-| Program total "~$9.1–9.2M"; table lists it as post-conviction funding | $9.1M is all of Harvard, 1998–2008. $6.5M went to the Program. Harvard accepted nothing after 2008. |
+| Program total "~$9.1–9.2M"; table lists it as post-conviction funding | $9,179,000 is the 2020 review’s total for all of Harvard, 1998–2007. $6.5M went to the Program. Harvard accepted nothing after 2008. |
 | Leon Black "~$7–7.5M to PED" | About $7M from Black, inside $7.5M from all introduced donors. |
 | Black's Kennedy School fellowship as part of the pathway | The fellowship gift is real (2018) but no public record ties it to Epstein. Stated as such. |
 | HMS "listed him as a $75 million active prospect" | A donor *capacity rating*, per one outlet. Not a pledge or solicitation. |
