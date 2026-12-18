@@ -40,7 +40,7 @@ export const hms: TimelineEvent[] = [
   {
     date: 'June 2014', iso: '2014-06',
     title: 'The invoice and a $2,000 cheque',
-    body: 'CNN reported that Dr Thakuria sent an invoice with an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. Epstein’s staff sent a $2,000 cheque the same day, and Dr Thakuria confirmed a cheque for that amount. The invoice priced further projects to a total of $193,400. CNN did not find a record of payment for those. Dr Thakuria told CNN he regrets not having known more about Epstein’s background and crimes.',
+    body: 'CNN reported that Dr Thakuria sent an invoice with an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. Epstein’s staff sent a $2,000 cheque the same day, and Dr Thakuria confirmed a cheque for that amount. CNN reported that the full breadth of the projects on the invoice would have cost $193,400, and did not find a record of payment beyond the $2,000. Dr Thakuria told CNN he regrets not having known more about Epstein’s background and crimes.',
     kind: 'record', state: 'activity',
     cites: [{ id: 'cnn-2026-thakuria' }],
   },

@@ -64,7 +64,7 @@ export const named: Named[] = [
   {
     name: 'Joseph Thakuria', sort: 'Thakuria', role: 'faculty',
     why: 'Physician who sent Epstein the February 2014 proposal and June 2014 invoice reported by CNN.',
-    recordSays: 'CNN reports he was a senior doctor at Massachusetts General Hospital affiliated with a genomic studies project at Harvard Medical School, sent an invoice with an initial $2,000 for sequencing that Epstein’s staff paid, and priced further projects to $193,400 for which CNN found no record of payment.',
+    recordSays: 'CNN reports he was a senior doctor at Massachusetts General Hospital affiliated with a genomic studies project at Harvard Medical School, sent an invoice with an initial $2,000 for sequencing that Epstein’s staff paid, and that the full breadth of the projects on the invoice would have cost $193,400; CNN found no record of payment beyond the $2,000.',
     recordDoesNotSay: 'CNN states he is not accused of any wrongdoing. A Harvard representative said he was not directly employed by Harvard or the Wyss Institute. CNN does not say whether results were delivered or further work was done.',
     response: 'He told CNN: “I was a physician-researcher and he [Epstein] was a research subject.” He added: “We also had early discussions about his potentially funding research, but that never materialized.” And: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes.” Of the Venus project: “There was no funding, and no research.”',
     claims: ['G-03', 'G-04', 'G-05', 'G-12', 'G-13', 'G-14', 'G-17'], pages: ['/harvard-medical-school/', '/dna-genetics/'],

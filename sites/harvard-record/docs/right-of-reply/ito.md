@@ -20,27 +20,36 @@ You are named on the site. Before it is published, I would like to give you the 
 
 ## Why your name appears
 
-Director of the MIT Media Lab during the period covered by MIT’s 2020 report.
+Director of the MIT Media Lab during the period covered by MIT’s 2020 review.
 
 ## What the site says
 
 The site summarizes the record as follows:
 
-> MIT’s report found the Media Lab received $525,000 from Epstein after his conviction. He resigned in September 2019.
+> MIT’s news release says the review found that Epstein’s nine campus visits and all his gifts after the conviction were driven by Mr Ito or by Seth Lloyd, and that the Media Lab received $525,000. He resigned as director on 7 September 2019.
 
 It also states what the record does not say:
 
-> The report concluded that accepting the gifts did not violate an MIT policy then in force, while calling the decisions errors of judgement.
+> The review found that, because MIT had no policy on controversial donors, accepting the gifts could not be judged a policy violation.
+
+It records this response from you:
+
+> MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding.
 
 ## The individual statements and their sources
 
-1. Nine of the gifts came after the 2008 conviction: $525,000 to the Media Lab and $225,000 to Seth Lloyd.
+1. Nine of the ten gifts were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to Seth Lloyd.
    - The site classes this as: confirmed by an official finding.
-   - Source: Report Concerning Jeffrey Epstein’s Interactions with the Massachusetts Institute of Technology (MIT News release and report) (Goodwin Procter LLP for the MIT Corporation, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
+   - Source: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
 
-2. The Media Lab’s director resigned in September 2019; Seth Lloyd was placed on leave, later disciplined, and continued to teach.
+2. Epstein visited MIT nine times between 2013 and 2017; the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
    - The site classes this as: confirmed by an official finding.
-   - Source: Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
+   - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
+
+3. Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly.
+   - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
 
 These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 
@@ -49,7 +58,7 @@ These statements appear on: https://www.harvarduniversityalumni.com/donor-pathwa
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

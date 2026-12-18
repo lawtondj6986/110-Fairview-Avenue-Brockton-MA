@@ -4,7 +4,7 @@
 > every statement below has been verified against its source.
 
 **Role on the site:** Staff or associate  
-**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
+**Verification status of the statements below:** all sources checked  
 **Send to:** ______________________ (a direct, private address; never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
@@ -34,9 +34,9 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. In summer 2017 an assistant placed a bulk 23andMe order that, according to the correspondence, was for colleagues of Sultan Ahmed bin Sulayem; the company queried it and cancelled it.
+1. SFGate reported that around summer 2017 Epstein’s former executive assistant attempted to order 30 23andMe kits, just over $6,000, for Sultan Ahmed bin Sulayem, that the company asked about the order, and that it cancelled the order around July 2017.
    - The site classes this as: documented activity.
-   - It adds this caveat: Accounts differ on the number of kits and on what became of them.
+   - It adds this caveat: Stated purpose was ancestry gifts for co-workers. SFGate also reports the kits were flown to Dubai and does not reconcile that with the cancellation. Being sent or offered a kit implies nothing about the recipient. No comment from him is recorded.
    - Source: Jeffrey Epstein’s assistant ordered so many 23andMe kits, the company asked why (SFGate, 2026) https://www.sfgate.com/bayarea/article/epstein-assistant-23andme-21331634.php
 
 These statements appear on: https://www.harvarduniversityalumni.com/dna-genetics/

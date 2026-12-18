@@ -26,30 +26,32 @@ Former Harvard professor placed on unpaid leave in 2022.
 
 The site summarizes the record as follows:
 
-> Harvard said internal reviews found that he engaged in verbal conduct violating its sexual harassment and professional conduct policies. He retired in June 2024.
+> Harvard said reviews found that he engaged in verbal conduct violating its sexual harassment and professional conduct policies, and sanctioned him in January 2022. He retired on 30 June 2024 without emeritus status.
 
 It also states what the record does not say:
 
-> He was not a defendant in the lawsuit brought against the University by three graduate students, which ended without a ruling on the merits.
+> He was not a party to the lawsuit brought against the University by three graduate students, which was settled in August 2024. The finding concerned verbal conduct; the allegations made were broader.
 
 It records this response from you:
 
-> He has denied the allegations.
+> He said: “I categorically deny all the accusations against me and object strongly to the University’s failure to accord me a fair process.”
 
 ## The individual statements and their sources
 
-1. In January 2022 Harvard placed John Comaroff on unpaid leave after reviews found verbal conduct violating its policies. He has denied the allegations.
+1. On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.
    - The site classes this as: confirmed by an official finding.
-   - Sources: Harvard statements (10 February 2022) (Harvard University, Media Relations, 2022) https://www.harvard.edu/media-relations/2022/02/10/harvard-statements/; Comaroff placed on unpaid leave (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/1/21/comaroff-unpaid-leave
+   - It adds this caveat: The finding concerned verbal conduct; the allegations made were broader.
+   - Sources: Harvard statements (10 February 2022) (Harvard University, Media Relations, 2022) https://www.harvard.edu/media-relations/2022/02/10/harvard-statements/; Harvard Anthropology Prof. John Comaroff Placed on Leave Following Sexual Harassment, Professional Misconduct Inquiries (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/1/21/comaroff-unpaid-leave
 
-2. A lawsuit by three graduate students against the University ended in August 2024 with a voluntary dismissal after mediation, without a ruling on the merits.
+2. In August 2024 three graduate students who had sued the University over its handling of the allegations settled, and the case was dismissed with prejudice by agreement.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: Settlement terms undisclosed. John Comaroff was not a defendant.
-   - Source: Harvard settles lawsuit over its handling of complaints against John Comaroff (The Harvard Crimson, 2024) https://www.thecrimson.com/article/2024/8/15/harvard-settles-comaroff-lawsuit
+   - It adds this caveat: Settlement terms undisclosed. John Comaroff was not a party. The suit’s claims were allegations, which Harvard said in 2022 it disputed. The Crimson reported that Harvard did not immediately respond to its request for comment and that Comaroff’s attorney declined to comment.
+   - Sources: Harvard Settles High-Profile Lawsuit Over Comaroff Harassment Allegations (The Harvard Crimson, 2024) https://www.thecrimson.com/article/2024/8/15/harvard-settles-comaroff-lawsuit; Harvard statements (10 February 2022) (Harvard University, Media Relations, 2022) https://www.harvard.edu/media-relations/2022/02/10/harvard-statements/
 
-3. John Comaroff retired in June 2024.
+3. John Comaroff retired on 30 June 2024 without emeritus status.
    - The site classes this as: confirmed by an official finding.
-   - Source: John Comaroff retires without emeritus status (The Harvard Crimson, 2024) https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status
+   - It adds this caveat: He said the allegations had no bearing on his decision to retire.
+   - Source: Embattled Harvard Professor John Comaroff Retires Without Emeritus Status (The Harvard Crimson, 2024) https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status
 
 These statements appear on: https://www.harvarduniversityalumni.com/campus-safety/
 

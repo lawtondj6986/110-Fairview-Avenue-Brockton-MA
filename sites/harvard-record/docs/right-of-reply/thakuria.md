@@ -20,37 +20,56 @@ You are named on the site. Before it is published, I would like to give you the 
 
 ## Why your name appears
 
-Physician who sent the June 2014 invoice for genetic sequencing.
+Physician who sent Epstein the February 2014 proposal and June 2014 invoice reported by CNN.
 
 ## What the site says
 
 The site summarizes the record as follows:
 
-> Then a senior physician at Massachusetts General Hospital, not directly employed by Harvard. The invoice listed an initial $2,000 for sequencing and priced further proposals.
+> CNN reports he was a senior doctor at Massachusetts General Hospital affiliated with a genomic studies project at Harvard Medical School, sent an invoice with an initial $2,000 for sequencing that Epstein’s staff paid, and that the full breadth of the projects on the invoice would have cost $193,400; CNN found no record of payment beyond the $2,000.
 
 It also states what the record does not say:
 
-> Reporting states he is not accused of wrongdoing. There is no record that the larger proposals were paid for or performed.
+> CNN states he is not accused of any wrongdoing. A Harvard representative said he was not directly employed by Harvard or the Wyss Institute. CNN does not say whether results were delivered or further work was done.
 
 It records this response from you:
 
-> He said a $2,000 cheque covered sequencing, that Epstein was a research subject, and that the larger project was a preliminary idea that never went anywhere.
+> He told CNN: “I was a physician-researcher and he [Epstein] was a research subject.” He added: “We also had early discussions about his potentially funding research, but that never materialized.” And: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes.” Of the Venus project: “There was no funding, and no research.”
 
 ## The individual statements and their sources
 
-1. A June 2014 invoice from Joseph Thakuria listed an initial $2,000: $1,000 for exome sequencing and $1,000 for fibroblast sequencing.
+1. A June 2014 invoice from Joseph Thakuria included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.
    - The site classes this as: documented activity.
-   - It adds this caveat: Payment rests on his statement that a $2,000 cheque was provided.
+   - It adds this caveat: CNN reports the cheque in its own voice and Dr Thakuria confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-2. The same invoice priced further work to a total of $193,400, including a $160,000 item called “The Venus Project.”
+2. CNN reported that the full breadth of the projects on the invoice would have cost $193,400, including a $160,000 item called “The Venus Project”; CNN did not find a record of Epstein paying for them.
    - The site classes this as: stated intent or allegation.
-   - It adds this caveat: No record of payment or performance. He described the idea as preliminary and unfunded.
+   - It adds this caveat: CNN’s statement is about payment, not performance. Dr Thakuria said the Venus project had no funding and no research.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-3. Joseph Thakuria was a physician at Massachusetts General Hospital and was not directly employed by Harvard.
-   - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: The hospital says it has no record of approving the studies described. No wrongdoing is alleged.
+3. CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
+   - The site classes this as: documented activity.
+   - It adds this caveat: CNN reports MGH has no record of approving him for the studies described; a spokesperson said he left in 2022. Not accused of any wrongdoing.
+   - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
+
+4. Joseph Thakuria told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
+   - The site classes this as: documented activity.
+   - Sources: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard; A new mystery emerges about Epstein’s involvement in Harvard genetics study (STAT, 2026) https://www.statnews.com/2026/03/04/jeffrey-epstein-new-mystery-harvard-genetics-project-george-church/
+
+5. CNN reported that in February 2014 Joseph Thakuria sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.
+   - The site classes this as: stated intent or allegation.
+   - It adds this caveat: Dr Thakuria said early discussions about funding research “never materialized”.
+   - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
+
+6. CNN reported that emails between Thakuria, Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.
+   - The site classes this as: documented activity.
+   - It adds this caveat: CNN does not say whether results were delivered.
+   - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
+
+7. Joseph Thakuria said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Dr Thakuria’s account. Church did not return CNN’s request for comment. CNN states Church has not been accused of any wrongdoing related to Epstein.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
 These statements appear on: https://www.harvarduniversityalumni.com/harvard-medical-school/, https://www.harvarduniversityalumni.com/dna-genetics/

@@ -4,7 +4,7 @@
 > every statement below has been verified against its source.
 
 **Role on the site:** Institution  
-**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
+**Verification status of the statements below:** all sources checked  
 **Send to:** ______________________ (a direct, private address; never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
@@ -20,23 +20,32 @@ The site refers to 23andMe. Before it is published, I would like to give you the
 
 ## Why your name appears
 
-Maker of the consumer DNA test kits that appear in the released emails.
+Maker of the test kits ordered in 2017.
 
 ## What the site says
 
 The site summarizes the record as follows:
 
-> Its customer support questioned a bulk order and cancelled it under the company’s terms of use.
+> SFGate reports that it queried a 30-kit order and cancelled it under its terms of service.
 
 It also states what the record does not say:
 
-> Nothing suggests the company did anything other than sell a retail product and enforce its terms.
+> Nothing adverse is reported.
+
+It records this response from you:
+
+> A representative told SFGate that compliance review of large orders is standard protocol meant to prevent unauthorised reselling.
 
 ## The individual statements and their sources
 
-1. In summer 2017 an assistant placed a bulk 23andMe order that, according to the correspondence, was for colleagues of Sultan Ahmed bin Sulayem; the company queried it and cancelled it.
+1. SFGate reported that around summer 2017 Epstein’s former executive assistant attempted to order 30 23andMe kits, just over $6,000, for Sultan Ahmed bin Sulayem, that the company asked about the order, and that it cancelled the order around July 2017.
    - The site classes this as: documented activity.
-   - It adds this caveat: Accounts differ on the number of kits and on what became of them.
+   - It adds this caveat: Stated purpose was ancestry gifts for co-workers. SFGate also reports the kits were flown to Dubai and does not reconcile that with the cancellation. Being sent or offered a kit implies nothing about the recipient. No comment from him is recorded.
+   - Source: Jeffrey Epstein’s assistant ordered so many 23andMe kits, the company asked why (SFGate, 2026) https://www.sfgate.com/bayarea/article/epstein-assistant-23andme-21331634.php
+
+2. SFGate reported that in March 2017 Epstein’s former executive assistant ordered several 23andMe kits from Amazon with a note that they were “for Jeffrey to give as gifts”, and that it is unclear who received them.
+   - The site classes this as: documented activity.
+   - It adds this caveat: No recipient is named in any source read.
    - Source: Jeffrey Epstein’s assistant ordered so many 23andMe kits, the company asked why (SFGate, 2026) https://www.sfgate.com/bayarea/article/epstein-assistant-23andme-21331634.php
 
 These statements appear on: https://www.harvarduniversityalumni.com/dna-genetics/
@@ -46,7 +55,7 @@ These statements appear on: https://www.harvarduniversityalumni.com/dna-genetics
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

@@ -7,7 +7,9 @@
 **Date:** 2020-01-10  
 **Grade:** A2  
 **Original:** https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
+
+**Note on this source:** Byline and date do not appear in the text as fetched; the date is from the URL.
 
 ## Before you start
 
@@ -15,11 +17,13 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (5)
 
-### M-03 · Verified implementation · graded A1
+### M-01 · Verified implementation · graded A1
 
-> Three vice-presidents learned of the gifts in 2013 and allowed them to continue on informal conditions, including anonymity.
+> MIT’s 2020 review found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, the earliest being $100,000 in 2002.
+
+Caveat that must travel with it: Read from MIT’s news release about the Goodwin Procter report, not from the report itself.
 
 Also rests on: mit-2020-report
 
@@ -28,17 +32,79 @@ Also rests on: mit-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### M-03 · Verified implementation · graded A1
+
+> Three MIT vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender, and approved later gifts under an informal framework that kept them relatively small and unpublicized.
+
+Caveat that must travel with it: The review found the three acted in good faith and that MIT then had no policy on controversial gifts (see M-07).
+
+Also rests on: mit-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### M-04 · Verified implementation · graded A1
+
+> Epstein visited MIT nine times between 2013 and 2017; the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
+
+Also rests on: mit-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### M-07 · Verified implementation · graded A1
+
+> MIT’s 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
+
+Caveat that must travel with it: The review also concluded that MIT’s president was not aware of the donations and had no role in approving them.
+
+Also rests on: mit-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### M-08 · Nothing on record · graded A1
+
+> MIT’s 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
+
+Caveat that must travel with it: A finding of no evidence, made in 2020. Epstein had claimed in 2014 to have arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
+
+Also rests on: mit-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (4)
 
 **1. /donor-pathways/**
 
-> MIT’s commissioned review, by the law firm Goodwin Procter, found a different route to a similar end. MIT did take Epstein’s money after his conviction: of ten gifts totalling $850,000 between 2002 and 2017, nine came after 2008, $525,000 to the Media Lab and $225,000 to Professor Seth Lloyd. Three vice-presidents learned of the gifts in 2013 and allowed them to continue on informal conditions, including anonymity. He visited the campus nine times between 2013 and 2017.
+> The review concluded that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. It found that three vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender. MIT then had no policy on controversial gifts. The three approved later gifts under an informal framework of their own, which, in the report’s words, required “that such donations remain relatively small and unpublicized.” MIT Technology Review described the conditions as anonymity and no publicity by Epstein.
 
 - [ ] Supported by the document as written.
 
-**2. /comparison/ (Funding before the 2008 conviction; MIT)**
+**2. /donor-pathways/**
 
-> One gift of $100,000 in 2002.
+> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse.
+
+- [ ] Supported by the document as written.
+
+**3. /donor-pathways/**
+
+> In 2014 Epstein claimed that he had arranged an anonymous $2 million gift to the Media Lab from Bill Gates and an anonymous $5 million gift from Mr Black. According to the release, Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” It quotes the report: “We did not find any evidence that the money donated by Gates or Black actually was Epstein’s money”. MIT Technology Review reported that the investigators repeated a denial by the Gates Foundation and were not able to reach Mr Black’s representatives.
+
+- [ ] Supported by the document as written.
+
+**4. /comparison/ (Epstein’s gifts before the 2008 conviction; MIT)**
+
+> One gift of $100,000 in 2002, the earliest of ten gifts totalling $850,000.
 
 - [ ] Supported by the document as written.
 

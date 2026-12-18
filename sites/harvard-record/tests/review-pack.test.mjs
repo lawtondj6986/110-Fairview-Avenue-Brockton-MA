@@ -55,7 +55,9 @@ test('every right-of-reply draft quotes each of its ledger claims and says it is
 });
 
 test('right-of-reply drafts warn against sending while statements are unverified', () => {
-  const letter = draftLetter(named.find((n) => n.role === 'recipient'));
-  assert.match(letter, /NOT YET VERIFIED\. Do not send\./);
+  const letters = named.map((n) => draftLetter(n));
+  // Every draft either says all its sources are checked or carries the warning; never neither.
+  for (const l of letters) assert.ok(/all sources checked/.test(l) !== /NOT YET VERIFIED\. Do not send\./.test(l));
+  const letter = letters.find((l) => /NOT YET VERIFIED/.test(l)) ?? letters[0];
   assert.match(letter, /will not describe you as having\s+declined to comment/);
 });

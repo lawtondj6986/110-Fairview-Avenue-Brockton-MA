@@ -1,6 +1,11 @@
 /** Public change log. Newest first. Add an entry for every substantive edit or correction. */
 export const updates: { date: string; kind: 'Edition' | 'Update' | 'Correction'; text: string }[] = [
   {
+    date: '2026-12-18',
+    kind: 'Update',
+    text: '61 sources checked against the original documents (61 of 102 now checked). 51 ledger claims confirmed.',
+  },
+  {
     date: '2026-12-16',
     kind: 'Correction',
     text: 'Second edition. Every record page was rewritten from the original source texts after a first check found that many statements did not match them. Main corrections: Harvard’s review counted $9,179,000 in gifts made between 1998 and 2007 (“$9.1 million between 1998 and 2008” is the President’s wording); Harvard’s 2020 review did find that development officers knew of Epstein’s continued involvement in encouraging others to donate and did not discourage it, where we had said Harvard made no such finding; the sum “$9.5 million” and the dates “2010 to 2015” for introduced donors were not in the sources read and are removed; a November 2025 congressional release, not the January 2026 Justice Department release, led Harvard to open its new review; CNN itself reports that the $2,000 cheque was sent. Removed because their only source could not be opened: the test-kit emails naming well-known recipients and a quotation from them, the detail of the ranch account, the Repository comparison, the Southern Trust hearing detail and a $686,000 figure. A statement of regret we attributed to Professor Nowak is now sourced to his own published statement. MIT: Professor Lloyd was required to complete training before resuming teaching; we had said he continued to teach.',

@@ -26,22 +26,23 @@ Former Harvard government professor whose case led to an external review of how 
 
 The site summarizes the record as follows:
 
-> In 2019 Harvard announced that a Title IX investigation had found unwelcome sexual conduct toward several individuals over nearly four decades, revoked his emeritus status and barred him from campus.
+> On 9 May 2019 Harvard announced a finding that he “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades.” His emeritus status was removed and he was disinvited from the campus.
 
 It also states what the record does not say:
 
-> This summary does not yet include his own public response, which is recorded in the cited reporting.
+> The sources checked for this site record no response from him. One will be added if found.
 
 ## The individual statements and their sources
 
-1. In May 2019 Harvard announced that a Title IX investigation had found unwelcome sexual conduct by Jorge Domínguez over nearly four decades, and revoked his emeritus status.
+1. On 9 May 2019 Harvard announced a finding that Jorge Domínguez “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades,” and removed his emeritus status.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: His own public response must be added from the cited reporting.
+   - It adds this caveat: The sources checked record no response from him.
    - Source: Jorge Domínguez Loses Emeritus Status (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/05/jorge-dom-nguez-loses-emeritus-status
 
-2. A 2021 External Review Committee concluded that power disparities, inadequate reporting mechanisms and a permissive culture allowed the conduct to continue.
+2. Releasing the External Review Committee’s report in February 2021, Harvard’s president accepted its recommendations and apologised for the University’s failure to enforce a 1983 sanction; the Crimson reported that the review found a “permissive culture regarding sexual harassment.”
    - The site classes this as: confirmed by an official finding.
-   - Source: Report of the External Review Committee to Review Sexual Harassment at Harvard University (Harvard University, Office of the President, 2021) https://www.harvard.edu/president/news/2021/report-of-the-external-review-committee-to-review-sexual-harassment/
+   - It adds this caveat: The committee’s report itself has not been checked; this rests on the president’s letter and the Crimson’s account.
+   - Sources: Report of the External Review Committee to Review Sexual Harassment at Harvard University (Harvard University, Office of the President, 2021) https://www.harvard.edu/president/news/2021/report-of-the-external-review-committee-to-review-sexual-harassment/; One Year After an External Review into Sexual Harassment at Harvard, Three Recommendations Remain Unfulfilled (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/3/11/dominguez-nine-recommendations-update
 
 These statements appear on: https://www.harvarduniversityalumni.com/campus-safety/
 

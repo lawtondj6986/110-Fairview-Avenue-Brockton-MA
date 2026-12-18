@@ -4,7 +4,7 @@
 > every statement below has been verified against its source.
 
 **Role on the site:** Institution  
-**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
+**Verification status of the statements below:** all sources checked  
 **Send to:** ______________________ (a direct, private address; never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
@@ -34,23 +34,15 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. In November 2012 Southern Trust Company was described to a tax-incentive commission as consulting in “biomedical and financial informatics.”
+1. The Government of the Virgin Islands alleged that Southern Trust Company made fraudulent misrepresentations to the Economic Development Authority about its qualifications for tax benefits.
    - The site classes this as: stated intent or allegation.
-   - Source: V.I. Government Settles Epstein Suit for Record $105 Million (St. John Source, 2022) https://stjohnsource.com/2022/11/30/v-i-government-settles-epstein-suit-for-record-105-million/
+   - It adds this caveat: An allegation in a settled case, taken from the Government’s press release. No court ruled on it. The complaint itself has not been read.
+   - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate Of Jeffrey Epstein And Co-Defendants For Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
 
-2. The company received a ten-year package of tax incentives in 2013.
-   - The site classes this as: documented activity.
-   - Source: V.I. Government Settles Epstein Suit for Record $105 Million (St. John Source, 2022) https://stjohnsource.com/2022/11/30/v-i-government-settles-epstein-suit-for-record-105-million/
-
-3. The Attorney General alleged that Southern Trust made fraudulent misrepresentations to obtain the benefits and performed no visible informatics services.
-   - The site classes this as: stated intent or allegation.
-   - It adds this caveat: An allegation in a complaint. The case settled without a ruling.
-   - Source: Government of the U.S. Virgin Islands v. Indyke et al., No. ST-20-CV-14 (amended complaint) (Superior Court of the Virgin Islands; filed by the Attorney General, 2020) https://s3.documentcloud.org/documents/20476797/second-amended-complaint-marked-up-redacted-virgin-islands-vs-epstein-estate.pdf
-
-4. The case settled in November 2022 for more than $105 million; the government said more than $80 million in tax benefits would be returned.
+2. The settlement announced on 30 November 2022 provides for $105 million in cash plus half the proceeds of the sale of Little St. James, and the release says it will also return more than $80 million in tax benefits.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: Whether the $80 million is inside or in addition to the $105 million must be confirmed from the release.
-   - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate of Jeffrey Epstein and Co-Defendants for Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
+   - It adds this caveat: The release does not itemise the $80 million separately from the $105 million. It records no admission of liability and no statement from the defendants.
+   - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate Of Jeffrey Epstein And Co-Defendants For Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
 
 These statements appear on: https://www.harvarduniversityalumni.com/dna-genetics/
 

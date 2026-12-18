@@ -8,7 +8,9 @@
 **Date:** 2020-12-18  
 **Grade:** A1  
 **Original:** https://orgchart.mit.edu/letters/decision-professor-seth-lloyd  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
+
+**Note on this source:** The Provost’s letter to the MIT community.
 
 ## Before you start
 
@@ -16,28 +18,61 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### M-05 · Verified implementation · graded A1
 
-> The Media Lab’s director resigned in September 2019; Seth Lloyd was placed on leave, later disciplined, and continued to teach.
+> Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
+
+Caveat that must travel with it: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly.
+
+Also rests on: mit-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### M-09 · Verified implementation · graded A1
+
+> A majority of an MIT faculty panel found that Seth Lloyd violated MIT’s conflict of interest and faculty misconduct policies in connection with Epstein’s 2012 donations; a minority could not conclude either way, and the full panel found no violation over the 2005–2006 gift or the 2017 donation.
+
+Caveat that must travel with it: The panel did not find that he tried to circumvent MIT’s vetting process or sought to conceal the donor’s name.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (5)
 
 **1. /donor-pathways/**
 
-> The Media Lab’s director, Joi Ito, resigned in September 2019. Professor Lloyd was placed on paid leave and later disciplined, and continued to teach. In 2026, MIT’s student newspaper reported that the newly released emails pointed to donor connections the 2020 review had not covered.
+> Harvard’s 2020 report itself could not be downloaded for this edition. Statements about it rest on three documents that were read: the President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, and the accounts of the report in Harvard Magazine and the Crimson. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020.
 
 - [ ] Supported by the document as written.
 
-**2. /comparison/ (Institutional response; MIT)**
+**2. /donor-pathways/**
 
-> Lab director resigned in 2019; Professor Lloyd disciplined in 2020 and continued teaching.
+> MIT’s Provost announced the outcome on 18 December 2020. A majority of a five-member faculty panel found that, in connection with the 2012 donations, Professor Lloyd violated MIT’s conflict of interest policy by failing to inform MIT that Epstein was a convicted sex offender, and in doing so violated its policy on faculty misconduct. A minority “could not conclude one way or the other” that the conflict of interest policy was violated. The full panel found that he violated no policy in accepting the 2005–2006 gift or the 2017 donation. It did not find that he tried to circumvent MIT’s vetting process or that he sought to conceal the donor’s name. The Provost imposed five years of restrictions on his compensation, on soliciting donors and foundations, on advising first-year undergraduates and on other faculty privileges, and required him to undergo training on professional conduct “before resuming certain activities on campus, including teaching.” The Provost wrote that Professor Lloyd knew the outcome would be made public and “understands and accepts” that it should be.
+
+- [ ] Supported by the document as written.
+
+**3. /comparison/ (Institutional finding; MIT)**
+
+> No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. A majority of a faculty panel found that Professor Lloyd violated two policies over the 2012 gifts; a minority could not conclude either way.
+
+- [ ] Supported by the document as written.
+
+**4. /comparison/ (Institutional response; MIT)**
+
+> The Media Lab’s director resigned on 7 September 2019. Professor Lloyd was placed on paid leave in January 2020; in December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. Both apologised to survivors.
+
+- [ ] Supported by the document as written.
+
+**5. /comparison/ (What this column rests on; MIT)**
+
+> Goodwin Procter’s 2020 report, read through MIT’s news release, and the Provost’s letter of December 2020.
 
 - [ ] Supported by the document as written.
 

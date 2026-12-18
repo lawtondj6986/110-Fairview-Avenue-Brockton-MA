@@ -20,39 +20,55 @@ You are named on the site. Before it is published, I would like to give you the 
 
 ## Why your name appears
 
-Financier identified in reporting on Harvard’s review as the largest of the donors Epstein introduced.
+Co-founder of Apollo Global Management, named in Harvard Magazine’s account of Harvard’s 2020 report and in MIT’s 2020 news release.
 
 ## What the site says
 
 The site summarizes the record as follows:
 
-> About $7 million in gifts for Professor Nowak’s work between 2011 and 2015 is attributed to him, his wife and their family foundation.
+> Harvard Magazine reported that Harvard’s report details Epstein’s involvement in securing significant support from Leon and Debra Black. A congressional letter asserts that Epstein facilitated $7 million in donations from him between 2011 and 2015. The Crimson reported a gift to Elisa New that she wrote Epstein helped broker. The Tech reported emails that “appeared to confirm” Epstein’s involvement in a $5 million gift to MIT.
 
 It also states what the record does not say:
 
-> Harvard’s review found no evidence that Epstein directed the gifts. No public record connects the family foundation’s separate 2018 fellowship gift to Epstein.
+> No document read says any of the money was Epstein’s. Harvard’s review found nothing contrary to the donors’ account that the gifts were their own decisions and their own money, and MIT’s review found no evidence that his gift was Epstein’s money. The Kennedy School’s announcement of his family foundation’s 2018 fellowship gift does not mention Epstein. The $7 million figure is an assertion in a letter and could not be checked against Harvard’s report.
 
 It records this response from you:
 
-> A representative confirmed the introduction and said the funds were not provided by Epstein.
+> The documents read contain no statement by Mr Black about gifts to Harvard. The General Counsel’s letter, which does not name the donors, records that both told the review their gifts were independent decisions made with their own money. The Tech relays a 2020 statement by his spokesperson that “no one from the investigation” at MIT contacted him and that suggestions he did not cooperate were “categorically false.”
 
 ## The individual statements and their sources
 
-1. About $7 million of the gifts for Martin Nowak’s work came from Leon Black, his wife and their family foundation.
-   - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: Whether the report itself names the donors must be confirmed in the PDF.
-   - Source: “The Leon Black route” at Harvard (Axios, 2020) https://www.axios.com/2020/05/07/jeffery-epstein-leon-black-route-harvard
+1. Harvard Magazine reported that Harvard’s 2020 report details Epstein’s involvement in securing significant support from Leon and Debra Black.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Harvard Magazine gives no amount and does not say which faculty member the support went to. The $7 million figure previously attributed here rested on a report that could not be read; it now appears only as an assertion of the congressional letter (D-07). The documents read contain no statement by Mr Black about gifts to Harvard.
+   - Source: Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
 
-2. A representative of Leon Black confirmed the introduction and said the funds were not provided by Epstein.
-   - The site classes this as: confirmed by an official finding.
-   - Source: “The Leon Black route” at Harvard (Axios, 2020) https://www.axios.com/2020/05/07/jeffery-epstein-leon-black-route-harvard
-
-3. The Black family foundation’s 2018 gift of $7.5 million for military and veteran fellowships has no public documented connection to Epstein.
+2. Harvard Kennedy School’s announcement of the Debra and Leon Black Family Foundation’s 2018 gift of $7.5 million for military and veteran fellowships does not mention Epstein.
    - The site classes this as: a statement that no record was found.
-   - It adds this caveat: A statement of absence. The gift itself is documented by the school’s announcement.
-   - Source: $7.5 million gift from the Debra and Leon Black Family Foundation to support U.S. military and veteran fellowships (Harvard Kennedy School, 2018) https://www.hks.harvard.edu/announcements/75-million-gift-debra-and-leon-black-family-foundation-support-us-military-and
+   - It adds this caveat: A statement of absence, and all that the announcement shows. This site found no source connecting the fellowship gift to Epstein. It is a different $7.5 million from the sum in D-01.
+   - Source: $7.5 Million Gift from Debra and Leon Black Family Foundation to Support U.S. Military and Veteran Fellowship Program (Harvard Kennedy School, 2018) https://www.hks.harvard.edu/announcements/75-million-gift-debra-and-leon-black-family-foundation-support-us-military-and
 
-These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/
+3. A letter of 17 June 2026 from the ranking member of the House Judiciary Committee asserts that Epstein facilitated $7 million in donations from Leon Black between 2011 and 2015 and that Harvard’s development staff had full knowledge of his involvement and encouraged it.
+   - The site classes this as: stated intent or allegation.
+   - It adds this caveat: An assertion, not a finding. The letter cites Harvard’s 2020 report; the figure and dates could not be checked against it. The General Counsel’s cover letter says development officers knew of Epstein’s continued involvement and “did not take steps to discourage these efforts”; “encouraged” is the letter’s word. A Harvard spokesperson referred to the University’s continuing review.
+   - Source: Letter to Dr. Alan M. Garber, President, Harvard University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf
+
+4. The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment, and neither did a University spokesperson.
+   - Sources: Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/; PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/
+
+5. In February 2026 MIT’s student newspaper reported that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. It does not report that the money was Epstein’s.
+   - Source: New emails show Epstein’s ties to MIT donations from Bill Gates, Leon Black, previously missed by 2020 investigation (The Tech (MIT), 2026) https://thetech.com/2026/02/19/epstein-mit-26-gates-black
+
+6. MIT’s 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
+   - The site classes this as: a statement that no record was found.
+   - It adds this caveat: A finding of no evidence, made in 2020. Epstein had claimed in 2014 to have arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
+   - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
+
+These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 
 ## What I am asking
 

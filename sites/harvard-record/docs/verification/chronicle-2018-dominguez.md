@@ -22,7 +22,7 @@ _None. This source is used for context or corroboration only._
 
 **1. /campus-safety/**
 
-> In February 2018 the Chronicle of Higher Education reported allegations of sexual harassment against Professor Domínguez spanning decades, and that Harvard had disciplined him for misconduct in 1983. He was placed on leave and retired. In May 2019 the Faculty of Arts and Sciences announced that a Title IX investigation had found unwelcome sexual conduct toward several individuals over nearly four decades. It revoked his emeritus status and barred him from the campus. His own public responses are recorded in the cited reporting.
+> In early 2018 the Chronicle of Higher Education published accounts accusing Professor Domínguez of sexually harassing women over the course of his career at Harvard. He announced his retirement in March 2018. On 9 May 2019 the Dean of the Faculty of Arts and Sciences announced that Harvard’s Office for Dispute Resolution had found that he “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades.” His emeritus status was removed and he was disinvited from the campus and from Harvard-sponsored events.
 
 - [ ] Supported by the document as written.
 

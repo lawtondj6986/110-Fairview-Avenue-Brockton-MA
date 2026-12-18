@@ -4,7 +4,7 @@
 > every statement below has been verified against its source.
 
 **Role on the site:** Faculty or researcher  
-**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
+**Verification status of the statements below:** all sources checked  
 **Send to:** ______________________ (a direct, private address; never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
@@ -26,26 +26,26 @@ Harvard economics professor sanctioned in 2019.
 
 The site summarizes the record as follows:
 
-> Placed on administrative leave for two years, with his lab closed, following complaints of unwelcome sexual conduct. He returned to teaching and research in 2021 under conditions.
+> In July 2019 the Dean wrote that Harvard’s Office for Dispute Resolution had concluded that he engaged in unwelcome sexual conduct toward several individuals, creating a hostile work environment. He was placed on administrative leave for two years and his lab was closed. He returned in July 2021 under conditions.
 
 It also states what the record does not say:
 
-> The exact wording of the findings should be read from the Dean’s letter.
+> The Dean’s letter does not say whether the leave was paid. A separate complaint to a state commission was withdrawn.
 
 It records this response from you:
 
-> He denied engaging in discrimination or harassment.
+> In 2021 he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply.”
 
 ## The individual statements and their sources
 
-1. In July 2019 Roland Fryer was placed on administrative leave for two years and his lab was closed. He denied discrimination or harassment.
+1. On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that Harvard’s Office for Dispute Resolution had concluded that Roland Fryer “engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment”; he was placed on administrative leave for two years and his lab was closed.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: Confirm the wording of the findings from the Dean’s letter.
+   - It adds this caveat: An institutional finding. In 2021 he apologised for “insensitive and inappropriate comments.”
    - Sources: Letter from Dean Claudine Gay concerning Professor Roland Fryer (Harvard Faculty of Arts and Sciences (copy hosted by WBUR), 2019) https://media.wbur.org/wp/2019/07/Gay_letter.pdf; Harvard Sanctions Economist Roland Fryer (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/07/harvard-sanctions-economist-roland-fryer
 
-2. Roland Fryer returned to teaching and research in 2021 under conditions.
+2. Roland Fryer returned to teaching and research in July 2021, barred from advisory or supervisory roles for two years.
    - The site classes this as: confirmed by an official finding.
-   - Source: Fryer returns to teaching and research (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/7/7/fryer-returns-from-suspension/
+   - Source: Harvard Restores Prof. Fryer’s Teaching, Research Roles After Two-Year Sexual Harassment Suspension (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/7/7/fryer-returns-from-suspension/
 
 These statements appear on: https://www.harvarduniversityalumni.com/campus-safety/
 

@@ -15,11 +15,13 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### S-11 · Verified implementation · graded A1
 
-> In January 2022 Harvard placed John Comaroff on unpaid leave after reviews found verbal conduct violating its policies. He has denied the allegations.
+> On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.
+
+Caveat that must travel with it: The finding concerned verbal conduct; the allegations made were broader.
 
 Also rests on: crimson-2022-comaroff
 
@@ -28,11 +30,30 @@ Also rests on: crimson-2022-comaroff
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### S-12 · Verified implementation · graded A2
+
+> In August 2024 three graduate students who had sued the University over its handling of the allegations settled, and the case was dismissed with prejudice by agreement.
+
+Caveat that must travel with it: Settlement terms undisclosed. John Comaroff was not a party. The suit’s claims were allegations, which Harvard said in 2022 it disputed. The Crimson reported that Harvard did not immediately respond to its request for comment and that Comaroff’s attorney declined to comment.
+
+Also rests on: crimson-2024-comaroff-suit
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
 
 **1. /campus-safety/**
 
-> In January 2022 Harvard placed Professor Comaroff on unpaid leave and restricted his teaching and advising after internal reviews found that he had engaged in verbal conduct that violated its sexual harassment and professional conduct policies. He has denied the allegations against him.
+> On 20 January 2022 Harvard sanctioned Professor Comaroff after reviews found that he had engaged in verbal conduct that violated the Faculty’s sexual harassment and professional conduct policies. The sanctions included unpaid administrative leave for the spring semester and limits on his teaching and advising through at least the 2022–23 academic year. He said: “I categorically deny all the accusations against me and object strongly to the University’s failure to accord me a fair process and to respect my academic judgment.”
+
+- [ ] Supported by the document as written.
+
+**2. /campus-safety/**
+
+> Three graduate students sued the University in 2022, alleging that it had failed to act on reports of harassment. Professor Comaroff was not a party to the case. Harvard said in 2022 that it disputed the allegations of the lawsuit. In August 2024 the students settled with the University, and the parties agreed to dismiss the case with prejudice. The Crimson reported that he and his attorneys “have repeatedly denied the allegations”, that Harvard did not immediately respond to its request for comment on the settlement, and that his attorney declined to comment. He retired on 30 June 2024 without emeritus status, and said the allegations had no bearing on his decision. His lawyer told the Crimson the “understanding is that his emeritus status has not been determined”.
 
 - [ ] Supported by the document as written.
 

@@ -18,11 +18,13 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-01 · Verified implementation · graded A1
+### S-01 · Verified implementation · graded A2
 
-> In December 2014 the federal Office for Civil Rights found that Harvard Law School had violated Title IX, and the school signed a resolution agreement.
+> In December 2014 the federal Office for Civil Rights found Harvard Law School in violation of Title IX, and a resolution agreement was reached.
 
-Also rests on: ocr-2014-letter
+Caveat that must travel with it: Checked against the Crimson’s report. The findings letter and agreement themselves could not be opened.
+
+Also rests on: crimson-2014-ocr, ocr-2014-letter
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -33,7 +35,7 @@ Also rests on: ocr-2014-letter
 
 **1. /campus-safety/**
 
-> On 30 December 2014 the U.S. Department of Education’s Office for Civil Rights announced that Harvard Law School had violated Title IX in how it responded to complaints of sexual harassment and assault. The findings included that its procedures did not meet the requirement of a prompt and equitable response and that it had used a standard of proof higher than the Department then required. The school signed a resolution agreement committing it to revise its policies, train staff and review earlier complaint files.
+> The Office found that procedures the Law School adopted in September 2014 had already addressed many of the problems. The Crimson reported that the Office nonetheless identified “deficiencies” in both the Law School’s interim procedures and the University-wide policy. The Law School’s dean wrote that she was confident its most recently adopted procedures “comply with Title IX,” and the University said it “could and should do more.” The findings letter and the agreement are public documents.
 
 - [ ] Supported by the document as written.
 

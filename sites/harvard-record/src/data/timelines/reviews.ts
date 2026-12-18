@@ -33,7 +33,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: '13 July 2020', iso: '2020-07-13',
     title: 'Student groups ask for more transparency',
-    body: 'Seven student groups wrote to administrators criticizing the guide and asking for student representation on the Gift Policy Committee. The Provost and the Vice President for Alumni Affairs and Development replied on 7 August that the committee must remain confidential.',
+    body: 'Seven student groups wrote to administrators criticizing the guide and asking for student representation on the Gift Policy Committee. The Provost and the Vice President for Alumni Affairs and Development replied on 7 August that the committee’s membership must remain confidential.',
     kind: 'record',
     cites: [{ id: 'crimson-2020-gift-letter' }],
   },

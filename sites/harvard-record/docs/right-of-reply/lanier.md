@@ -34,10 +34,10 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. Epstein told people of a wish to have women inseminated at his New Mexico ranch.
+1. STAT describes a New York Times report that Epstein hoped multiple women would be inseminated with his sperm; CNN wrote, without naming a source, that he “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.
    - The site classes this as: stated intent or allegation.
-   - It adds this caveat: The fullest account is second-hand. The newspaper reported no evidence the idea was acted on.
-   - Source: Jeffrey Epstein Hoped to Seed Human Race With His DNA (The New York Times, 2019) https://www.nytimes.com/2019/07/31/business/jeffrey-epstein-eugenics.html
+   - It adds this caveat: Second-hand: the Times article has not yet been checked against the original. George Church told STAT he never heard anything about it. Neither source reports that anything was done.
+   - Sources: Biologist George Church apologizes for contacts with Jeffrey Epstein (STAT, 2019) https://www.statnews.com/2019/08/05/citing-nerd-tunnel-vision-biologist-george-church-apologizes-for-contacts-with-jeffrey-epstein/; Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
 These statements appear on: https://www.harvarduniversityalumni.com/dna-genetics/
 

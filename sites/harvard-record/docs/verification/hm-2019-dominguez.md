@@ -4,10 +4,10 @@
 
 **Source:** Jorge Domínguez Loses Emeritus Status
 **Publisher:** Harvard Magazine
-**Date:** 2019-05  
+**Date:** 2019-05-09  
 **Grade:** A2  
 **Original:** https://www.harvardmagazine.com/2019/05/jorge-dom-nguez-loses-emeritus-status  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-18
 
 ## Before you start
 
@@ -19,9 +19,9 @@
 
 ### S-06 · Verified implementation · graded A2
 
-> In May 2019 Harvard announced that a Title IX investigation had found unwelcome sexual conduct by Jorge Domínguez over nearly four decades, and revoked his emeritus status.
+> On 9 May 2019 Harvard announced a finding that Jorge Domínguez “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades,” and removed his emeritus status.
 
-Caveat that must travel with it: His own public response must be added from the cited reporting.
+Caveat that must travel with it: The sources checked record no response from him.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -32,7 +32,7 @@ Caveat that must travel with it: His own public response must be added from the 
 
 **1. /campus-safety/**
 
-> In February 2018 the Chronicle of Higher Education reported allegations of sexual harassment against Professor Domínguez spanning decades, and that Harvard had disciplined him for misconduct in 1983. He was placed on leave and retired. In May 2019 the Faculty of Arts and Sciences announced that a Title IX investigation had found unwelcome sexual conduct toward several individuals over nearly four decades. It revoked his emeritus status and barred him from the campus. His own public responses are recorded in the cited reporting.
+> In early 2018 the Chronicle of Higher Education published accounts accusing Professor Domínguez of sexually harassing women over the course of his career at Harvard. He announced his retirement in March 2018. On 9 May 2019 the Dean of the Faculty of Arts and Sciences announced that Harvard’s Office for Dispute Resolution had found that he “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades.” His emeritus status was removed and he was disinvited from the campus and from Harvard-sponsored events.
 
 - [ ] Supported by the document as written.
 

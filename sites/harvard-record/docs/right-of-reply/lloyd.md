@@ -20,26 +20,40 @@ You are named on the site. Before it is published, I would like to give you the 
 
 ## Why your name appears
 
-MIT professor who received gifts from Epstein after the conviction.
+MIT professor of mechanical engineering who received gifts from Epstein.
 
 ## What the site says
 
 The site summarizes the record as follows:
 
-> MIT’s report records $225,000 in gifts. He was placed on paid leave, later disciplined, and continued to teach.
+> MIT’s review recorded $225,000 in gifts after the conviction and concluded that he purposefully did not alert MIT to Epstein’s criminal record in 2012. A majority of a faculty panel found two policy violations over the 2012 gifts. In December 2020 the Provost imposed five years of restrictions and required professional-conduct training before he resumed teaching.
 
 It also states what the record does not say:
 
-> The details of the discipline should be read from MIT’s own letter.
+> A minority of the panel could not conclude either way. The full panel found no violation over the 2005–2006 gift or the 2017 donation, and did not find that he tried to circumvent vetting or conceal the donor’s name.
+
+It records this response from you:
+
+> MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Provost wrote that he “understands and accepts that the outcome of this disciplinary process should be shared openly.”
 
 ## The individual statements and their sources
 
-1. Nine of the gifts came after the 2008 conviction: $525,000 to the Media Lab and $225,000 to Seth Lloyd.
+1. Nine of the ten gifts were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to Seth Lloyd.
    - The site classes this as: confirmed by an official finding.
-   - Source: Report Concerning Jeffrey Epstein’s Interactions with the Massachusetts Institute of Technology (MIT News release and report) (Goodwin Procter LLP for the MIT Corporation, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
+   - Source: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
 
-2. The Media Lab’s director resigned in September 2019; Seth Lloyd was placed on leave, later disciplined, and continued to teach.
+2. Epstein visited MIT nine times between 2013 and 2017; the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
    - The site classes this as: confirmed by an official finding.
+   - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
+
+3. Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly.
+   - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
+
+4. A majority of an MIT faculty panel found that Seth Lloyd violated MIT’s conflict of interest and faculty misconduct policies in connection with Epstein’s 2012 donations; a minority could not conclude either way, and the full panel found no violation over the 2005–2006 gift or the 2017 donation.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: The panel did not find that he tried to circumvent MIT’s vetting process or sought to conceal the donor’s name.
    - Source: Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
 
 These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
@@ -49,7 +63,7 @@ These statements appear on: https://www.harvarduniversityalumni.com/donor-pathwa
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 
