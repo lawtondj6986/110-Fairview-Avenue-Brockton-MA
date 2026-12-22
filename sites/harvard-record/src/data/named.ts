@@ -56,10 +56,10 @@ export const named: Named[] = [
   {
     name: 'George M. Church', sort: 'Church', role: 'faculty',
     why: 'Professor at Harvard Medical School who leads the Personal Genome Project; outlets report his own documented dealings with Epstein.',
-    recordSays: 'STAT reports a 2005 to 2007 donation to his lab and his 2019 apology. The Crimson reports that Harvard’s review recorded $2 million for his work from donors Epstein introduced, with no evidence Epstein directed the donations. CNN reports 2014 emails about an investment company and found no evidence of any investment. STAT reports a 2013 dispute over Epstein’s sample in his lab.',
-    recordDoesNotSay: 'CNN states he has not been accused of any wrongdoing related to Epstein. The sources read report no finding by Harvard about him, do not say who asked for the 2013 sample to be prioritised, and do not give the amount of the 2005 to 2007 donation.',
-    response: 'In 2019 he told STAT: “I certainly apologize for my poor awareness and judgment.” The Globe quotes him telling STAT in 2026: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s requests for comment or respond to the Globe’s questions. Any reply in the two 2026 STAT articles is in the part that could not be read.',
-    claims: ['F-06', 'R-09', 'D-09', 'G-01', 'G-02', 'G-17', 'G-18', 'G-20', 'G-21', 'G-22', 'B-08'], pages: ['/harvard-medical-school/', '/dna-genetics/', '/harvard-reviews/', '/before-2008/'],
+    recordSays: 'STAT reports a 2005 to 2007 donation to his lab and his 2019 apology. The Crimson reports that Harvard’s review recorded $2 million for his work from donors Epstein introduced, with no evidence Epstein directed the donations. CNN reports 2014 emails about an investment company and found no evidence of any investment. STAT reports a 2013 dispute over Epstein’s sample in his lab. The Crimson, relaying Bloomberg News, reports a 2006 budget of Epstein’s that showed plans to spend $1 million on the Personal Genome Project.',
+    recordDoesNotSay: 'CNN states he has not been accused of any wrongdoing related to Epstein. The sources read report no finding by Harvard about him, do not say who asked for the 2013 sample to be prioritised, and do not give the amount of the 2005 to 2007 donation. No source read reports that the $1 million in the 2006 budget was paid.',
+    response: 'In 2019 he told STAT: “I certainly apologize for my poor awareness and judgment.” The Globe quotes him telling STAT in 2026: “I felt he had served his time, and that was bad judgment.” STAT reported in February 2026, in an excerpt published by the Globe, that he verified the details of the 2013 incident and “clarified that he had not personally pushed for Epstein to receive any special treatment within his study”. Of the staff who objected he said: “I made a decision that was contrary to their particular points of view. And in retrospect they were right.” He also said: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”. He did not return CNN’s requests for comment or respond to the Globe’s questions, and the Crimson wrote in September 2025 that he did not respond to its requests for comment. Anything further in the two 2026 STAT articles is in the part that could not be read.',
+    claims: ['F-06', 'R-09', 'D-09', 'G-01', 'G-02', 'G-17', 'G-18', 'G-20', 'G-21', 'G-22', 'G-23', 'G-24', 'G-25', 'B-08'], pages: ['/harvard-medical-school/', '/dna-genetics/', '/harvard-reviews/', '/before-2008/'],
   },
   {
     name: 'Joseph Thakuria', sort: 'Thakuria', role: 'faculty',
@@ -112,8 +112,8 @@ export const named: Named[] = [
     why: 'MIT professor of mechanical engineering who received gifts from Epstein.',
     recordSays: 'MIT’s review recorded $225,000 in gifts after the conviction and concluded that he purposefully did not alert MIT to Epstein’s criminal record in 2012. A majority of a faculty panel found two policy violations over the 2012 gifts. In December 2020 the Provost imposed five years of restrictions and required professional-conduct training before he resumed teaching.',
     recordDoesNotSay: 'A minority of the panel could not conclude either way. The full panel found no violation over the 2005–2006 gift or the 2017 donation, and did not find that he tried to circumvent vetting or conceal the donor’s name.',
-    response: 'MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Provost wrote that he “understands and accepts that the outcome of this disciplinary process should be shared openly.”',
-    claims: ['M-02', 'M-04', 'M-05', 'M-09'], pages: ['/donor-pathways/', '/comparison/'],
+    response: 'MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Provost wrote that he “understands and accepts that the outcome of this disciplinary process should be shared openly.” He disputed the Goodwin Procter report’s finding in a post of 16 January 2020, as The Tech and Inside Higher Ed reported it: the accusation that he hid Epstein’s identity from MIT was “completely false”, and “I never hid the identity of Epstein as the donor prior to the donation being accepted.” He wrote that the accusation that he accepted money from Epstein “is true and I stand by my previous apology for this lapse of judgment”. The investigating lawyers replied that they were “fully confident” in the report’s findings.',
+    claims: ['M-02', 'M-04', 'M-05', 'M-09', 'M-10'], pages: ['/donor-pathways/', '/comparison/'],
   },
   {
     name: 'Jorge Domínguez', sort: 'Domínguez', role: 'faculty',
@@ -148,9 +148,17 @@ export const named: Named[] = [
   {
     name: 'Massachusetts Institute of Technology', sort: 'Massachusetts Institute of Technology', role: 'institution',
     why: 'Compared with Harvard on the donor pathways and comparison pages.',
-    recordSays: 'Its 2020 review found ten gifts from Epstein totalling $850,000, nine after his conviction, and nine campus visits.',
-    recordDoesNotSay: 'The review found that no senior team member violated any law or MIT policy, and that MIT’s president was not aware of the donations.',
-    claims: ['M-01', 'M-02', 'M-03', 'M-04', 'M-07'], pages: ['/donor-pathways/', '/comparison/'],
+    recordSays: 'Its 2020 review found ten gifts from Epstein totalling $850,000, nine after his conviction, and nine campus visits. The Tech reported that its president said on 11 February 2026 that the administration was not then running an internal investigation into the files released in 2026.',
+    recordDoesNotSay: 'The review found that no senior team member violated any law or MIT policy, and that MIT’s president was not aware of the donations. The sources read report no decision by MIT, after February 2026, on whether to open a new review.',
+    response: 'An MIT spokesperson told The Tech in February 2026 that the Prajnopaya Institute, which received a $50,000 donation from an Epstein-funded nonprofit in 2017, is not an “MIT entity”.',
+    claims: ['M-01', 'M-02', 'M-03', 'M-04', 'M-07', 'M-11', 'M-12', 'M-13'], pages: ['/donor-pathways/', '/comparison/'],
+  },
+  {
+    name: 'Sally Kornbluth', sort: 'Kornbluth', role: 'institution',
+    why: 'President of MIT in 2026, quoted on the comparison page on whether MIT had opened a new review.',
+    recordSays: 'The Tech reported that she said on 11 February 2026 that the administration was not then running an internal investigation into the newly released files and that it was “premature to say how we’re going to proceed”.',
+    recordDoesNotSay: 'Named for an official role only. No finding or allegation on this site concerns this person. Her statement describes one date; no later decision is reported in the sources read.',
+    claims: ['M-11'], pages: ['/comparison/'],
   },
   {
     name: 'Massachusetts General Hospital', sort: 'Massachusetts General Hospital', role: 'institution',
@@ -345,10 +353,10 @@ export const named: Named[] = [
   {
     name: 'Leslie H. Wexner', sort: 'Wexner', role: 'donor',
     why: 'A major donor to Harvard Kennedy School whose name is on one of its buildings, named by the Crimson and Harvard Magazine among donors appearing in the 2026 Justice Department release.',
-    recordSays: 'Epstein was his financial adviser until 2007. The Crimson reports that an internal FBI document from 2019 lists him as a “co-conspirator” and that another FBI email of the same day cited “limited evidence”. Harvard declined in June 2026 to remove his name from the building, citing legal obligations.',
+    recordSays: 'Epstein was his financial adviser until 2007. The Crimson reports that an internal FBI document from 2019 lists him as a “co-conspirator” and that another FBI email of the same day cited “limited evidence”. Harvard declined in June 2026 to remove his name from the building, citing legal obligations. Inside Higher Ed reported that he stepped down as chair of the Ohio State University Wexner Medical Center board in August 2026, remaining as chair emeritus, and that in November 2026 Ohio State’s interim provost declined to move forward on a review of his ties to Epstein.',
     recordDoesNotSay: 'He has not been charged with any crime. The FBI wording is not a charge or a finding and this site does not adopt it. Harvard has not said he is within its review and has published no finding about him.',
-    response: 'He has repeatedly denied wrongdoing. He told the Crimson he was “never a co-conspirator”, knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception, and that “the only thing that I was guilty of is being stupid.”',
-    claims: ['B-09', 'B-14', 'P-01', 'P-02', 'P-03', 'P-04', 'P-05', 'P-06', 'P-07', 'P-20'], pages: ['/before-2008/', '/donors-and-community/'],
+    response: 'He has repeatedly denied wrongdoing. He told the Crimson he was “never a co-conspirator”, knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception, and that “the only thing that I was guilty of is being stupid.” Ohio State’s interim provost wrote in November 2026 that he “has denied these allegations, including under oath”.',
+    claims: ['B-09', 'B-14', 'P-01', 'P-02', 'P-03', 'P-04', 'P-05', 'P-06', 'P-07', 'P-20', 'P-21', 'P-22'], pages: ['/before-2008/', '/donors-and-community/'],
   },
   {
     name: 'Steven E. Hyman', sort: 'Hyman', role: 'staff',

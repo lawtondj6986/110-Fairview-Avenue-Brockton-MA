@@ -1,6 +1,11 @@
 /** Public change log. Newest first. Add an entry for every substantive edit or correction. */
 export const updates: { date: string; kind: 'Edition' | 'Update' | 'Correction'; text: string }[] = [
   {
+    date: '2026-12-22',
+    kind: 'Update',
+    text: 'Sixteen sources were added and five pages amended. Harvard Medical School: Professor Church’s response on the 2013 dispute, from a Boston Globe excerpt of the STAT article we could read only in part. Comparison: Professor Lloyd’s January 2020 denial and the investigating lawyers’ reply; the MIT president’s statement of 11 February 2026 that MIT was not then running a new internal investigation; a 2017 donation to a nonprofit at MIT’s address, with MIT’s response; and the exact source of the phrase “significant mistakes of judgment”. Campus safety: the Crimson’s figures from the 2024 survey and from the annual security reports, the 2025 office merger, a 2026 policy review and two union bargaining points. DNA and genetics: a 2006 budget line, reported at second hand and marked as stated intent. Donors: two 2026 decisions at Ohio State University concerning Leslie Wexner, with the university’s stated reasons. The new sources and ledger rows have not yet been checked by a maintainer and are labelled as pending.',
+  },
+  {
     date: '2026-12-18',
     kind: 'Correction',
     text: 'The 34 law explainers were compared with the statute and regulation text. Thirty-one were edited. Among the corrections: the filing dates and report contents under section 117 of the Higher Education Act; the daily crime log and timely-warning wording under the Clery Act; the scope of the federal registration offence; the disclosure and election periods under the Bayh-Dole Act; and the description of the Title IX and Title VI regulations, which were amended in 2025 and 2026. Figures that could not be confirmed were removed or softened. Seven explainers are marked as fully checked; each explainer shows its status.',

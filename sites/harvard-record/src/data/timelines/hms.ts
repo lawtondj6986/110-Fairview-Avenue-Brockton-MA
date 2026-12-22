@@ -10,6 +10,13 @@ export const hms: TimelineEvent[] = [
     cites: [{ id: 'stat-2019-church' }],
   },
   {
+    date: '2006', iso: '2006',
+    title: 'A budget line for the Personal Genome Project',
+    body: 'The Crimson reported, from Bloomberg News’s account of emails from Epstein’s inbox, that a few weeks before his 2006 indictment Epstein wrote of plans to fund the Personal Genome Project, and that an itemised budget found in his email “showed plans to spend $1 million on the project”. The Crimson did not review the emails. A plan is not a gift, and no source read reports that the sum was paid. The Crimson wrote that Professor Church did not respond to its requests for comment.',
+    kind: 'record', state: 'intent',
+    cites: [{ id: 'crimson-2025-bloomberg-emails' }],
+  },
+  {
     date: 'After 2008', iso: '2009',
     title: '$2 million from introduced donors',
     body: 'The Crimson reported that, according to Harvard’s 2020 review, donors whom Epstein had introduced gave $2 million to support Professor Church’s work, and that the review did not find evidence that Epstein “directed” those donations. The General Counsel’s cover letter says the donors told the review the gifts were their own independent decisions and made with their own money. The sources read do not give the date of the gift, except that the Boston Globe places it in 2014.',
@@ -26,9 +33,9 @@ export const hms: TimelineEvent[] = [
   {
     date: 'Summer 2013', iso: '2013-06',
     title: 'A dispute over a sample',
-    body: 'STAT reported, from interviews with lab members and emails it obtained, that a push to prioritise one Personal Genome Project sample set off a crisis in the Church lab when the participant was identified as Epstein, and that internal pushback stopped any special treatment. STAT also reported that cell lines containing his DNA were created in 2013 as part of the study. Both articles are readable only in part, and any response from Professor Church is in the part we could not read.',
+    body: 'STAT reported, from interviews with lab members and emails it obtained, that a push to prioritise one Personal Genome Project sample set off a crisis in the Church lab when the participant was identified as Epstein, and that internal pushback stopped any special treatment. STAT also reported that cell lines containing his DNA were created in 2013 as part of the study. Both articles are readable only in part. In the Boston Globe’s excerpt of the first, STAT reports that Professor Church verified the details and said he had not personally pushed for special treatment.',
     kind: 'access', state: 'activity',
-    cites: [{ id: 'stat-2026-tissue' }, { id: 'stat-2026-mystery' }],
+    cites: [{ id: 'stat-2026-tissue' }, { id: 'stat-2026-mystery' }, { id: 'globe-2026-church-tissue' }],
   },
   {
     date: 'February 2014', iso: '2014-02',
@@ -57,6 +64,13 @@ export const hms: TimelineEvent[] = [
     body: 'Professor Church told STAT: “I certainly apologize for my poor awareness and judgment.” He said he had met and spoken with Epstein after the 2008 conviction, including six phone calls and meetings in 2014.',
     kind: 'response',
     cites: [{ id: 'stat-2019-church' }],
+  },
+  {
+    date: 'February 2026', iso: '2026-02-24',
+    title: 'Church responds on the 2013 dispute',
+    body: 'STAT reported on 24 February 2026, in an excerpt published by the Boston Globe, that Professor Church verified the details of the 2013 incident and “clarified that he had not personally pushed for Epstein to receive any special treatment within his study”. He said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity. Of the staff who objected in 2013 he said: “in retrospect they were right.” The rest of the article could not be read.',
+    kind: 'response',
+    cites: [{ id: 'globe-2026-church-tissue' }],
   },
   {
     date: 'February to May 2026', iso: '2026-02-06',

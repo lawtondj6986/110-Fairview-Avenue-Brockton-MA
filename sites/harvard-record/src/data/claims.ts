@@ -541,6 +541,18 @@ export const claims: Claim[] = [
     checked: '2026-12-18',
   },
   {
+    id: 'P-21', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'Inside Higher Ed reported on 27 August 2026, citing Ohio State’s student newspaper, that Leslie Wexner had stepped down as chair of the board of the Ohio State University Wexner Medical Center and would remain on the board as chair emeritus.',
+    state: 'activity', grade: 'A2', sources: ['ihe-2026-wexner-osu'],
+    caveat: 'A university spokesperson said “new board chairs always refresh the committee structure and appointments” and that he stepped back as part of that process. No other reason is established. Concerns another university, not Harvard.',
+  },
+  {
+    id: 'P-22', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'Inside Higher Ed reported on 9 November 2026 that Ohio State University’s interim provost declined to move forward on a review of Leslie Wexner’s ties to Epstein, after a university committee had determined that three of nine allegations raised in requests to remove his name should get a full review.',
+    state: 'verified', grade: 'A2', sources: ['ihe-2026-osu-keeps-wexner'],
+    caveat: 'Must travel with the interim provost’s words: “Mr. Wexner has faced allegations of misconduct but has never been charged with or convicted of a crime”, and that he has denied the allegations, including under oath. Inside Higher Ed wrote that the committee’s recommendation did not reflect the allegations’ merit. The university said the matter could return to the committee if substantive evidence became public. Read through one news report, not the released documents. Concerns another university, not Harvard.',
+  },
+  {
     id: 'P-08', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'Andrew Farkas has chaired the Hasty Pudding Institute since 2012, and a theatre was renamed Farkas Hall in 2011 in recognition of his financial support.',
     state: 'verified', grade: 'A2', sources: ['crimson-2026-probe', 'crimson-2025-pudding-gratitude'],
@@ -959,7 +971,7 @@ export const claims: Claim[] = [
     id: 'G-01', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'STAT reported, from interviews with lab members and emails it obtained, that in summer 2013 a push to prioritise Epstein’s Personal Genome Project sample set off a crisis in the Church lab and that internal pushback stopped any special treatment.',
     state: 'activity', grade: 'A2', sources: ['stat-2026-tissue'],
-    caveat: 'Article read only in part. The visible text does not say who asked for priority and carries no response from George Church.',
+    caveat: 'Article read only in part. Neither the visible text nor the Globe’s excerpt says who asked for priority. George Church’s response, from the Globe’s excerpt, is in G-23.',
   },
   {
     id: 'G-02', page: '/harvard-medical-school/', topic: 'Genetics',
@@ -1052,7 +1064,25 @@ export const claims: Claim[] = [
     id: 'G-21', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'STAT stated that Justice Department files show George Church received funding from Epstein or through his associates in the years immediately following 2013.',
     state: 'activity', grade: 'A2', sources: ['stat-2026-tissue', 'globe-2026-spotlight'],
-    caveat: 'Must travel with what is known of his response: the article’s remainder, including any reply, could not be read; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible.',
+    caveat: 'Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible.',
+  },
+  {
+    id: 'G-23', page: '/harvard-medical-school/', topic: 'Genetics',
+    claim: 'STAT reported, in an excerpt published by the Boston Globe, that in an interview in February 2026 George Church verified the details of the 2013 incident, clarified that he had not personally pushed for Epstein to receive any special treatment within his study, and said of the project staff who objected: “in retrospect they were right.”',
+    state: 'activity', grade: 'A2', sources: ['globe-2026-church-tissue'],
+    caveat: 'His own account, read in the Globe’s excerpt and not in the full STAT article. The clarification is STAT’s paraphrase. The excerpt does not say who asked for the sample to be prioritised.',
+  },
+  {
+    id: 'G-24', page: '/harvard-medical-school/', topic: 'Genetics',
+    claim: 'STAT wrote, in the excerpt published by the Globe, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”; it reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity.',
+    state: 'activity', grade: 'A2', sources: ['globe-2026-church-tissue'],
+    caveat: 'The hedge “suggest” is STAT’s. The excerpt does not set out what the details were. Must travel with his statement: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”.',
+  },
+  {
+    id: 'G-25', page: '/dna-genetics/', topic: 'Genetics',
+    claim: 'The Crimson reported, from Bloomberg News’s account of emails from Epstein’s inbox, that a few weeks before his 2006 indictment Epstein wrote of plans to fund the Harvard Personal Genome Project and that an itemised budget found in his email showed plans to spend $1 million on the project.',
+    state: 'intent', grade: 'B2', sources: ['crimson-2025-bloomberg-emails'],
+    caveat: 'Second-hand: the Crimson did not review the emails and Bloomberg’s article was not read. A plan in a budget is not a gift; no source read reports that the sum was paid. The Crimson wrote that George Church did not respond to its requests for comment.',
   },
 
   // ------------------------------------------------------------ U.S. Virgin Islands
@@ -1132,6 +1162,30 @@ export const claims: Claim[] = [
     state: 'verified', grade: 'A1', sources: ['mit-2020-lloyd'],
     caveat: 'The panel did not find that he tried to circumvent MIT’s vetting process or sought to conceal the donor’s name.',
     checked: '2026-12-18',
+  },
+  {
+    id: 'M-10', page: '/comparison/', topic: 'MIT',
+    claim: 'Seth Lloyd disputed the Goodwin Procter report’s finding about him: The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false” and that MIT knew the donor was Epstein and approved the donation with that knowledge.',
+    state: 'activity', grade: 'A2', sources: ['tech-2020-lloyd-denies', 'ihe-2020-lloyd'],
+    caveat: 'His own statement, read through two news reports; the post itself was not read. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” the findings were consistent with the evidence. For the later faculty panel, see M-09.',
+  },
+  {
+    id: 'M-11', page: '/comparison/', topic: 'MIT',
+    claim: 'The Tech reported that MIT’s president, Sally Kornbluth, said in an interview on 11 February 2026 that the Institute’s administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”.',
+    state: 'activity', grade: 'A2', sources: ['tech-2026-kornbluth'],
+    caveat: 'A statement of the position as of 11 February 2026. She said it was “premature to say how we’re going to proceed” and declined to comment on individual cases. The sources read report no later decision by MIT.',
+  },
+  {
+    id: 'M-12', page: '/comparison/', topic: 'MIT',
+    claim: 'The Tech reported that in 2017 Education Advance, which it describes as a nonprofit funded primarily by Epstein, donated $50,000 to the Prajnopaya Institute, a Buddhist nonprofit founded by MIT’s Buddhist chaplain whose 2017 tax form gave MIT’s address, and that the 2020 Goodwin Procter report does not mention the donation.',
+    state: 'activity', grade: 'A2', sources: ['tech-2026-tenzin'],
+    caveat: 'One outlet. Must travel with the responses: an MIT spokesperson said the institute is not an “MIT entity” and that the chaplain is not an MIT employee; a second chaplain denied that he solicited funding from Epstein and said the $50,000 was returned in 2019 “in its entirety”. The Tech wrote that the denial is contradicted by emails in the release. The chaplain had not responded to The Tech at publication. Not a gift to MIT on MIT’s account.',
+  },
+  {
+    id: 'M-13', page: '/comparison/', topic: 'MIT',
+    claim: 'The phrase “significant mistakes of judgment” is quoted from MIT’s news release about the Goodwin Procter report; The Tech’s account of the same report quotes its conclusion as “collective and significant errors in judgment”.',
+    state: 'verified', grade: 'A2', sources: ['mit-2020-report', 'tech-2020-goodwin-procter'],
+    caveat: 'Two documents quoting the report. The report itself was not read, so the site cannot say whether both phrases appear in it.',
   },
 
   // ------------------------------------------------------------ Campus safety
@@ -1222,6 +1276,54 @@ export const claims: Claim[] = [
     state: 'verified', grade: 'A2', sources: ['crimson-2024-comaroff-retires'],
     caveat: 'He said the allegations had no bearing on his decision to retire.',
     checked: '2026-12-18',
+  },
+  {
+    id: 'S-15', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'The Crimson reported, from Harvard’s annual security reports, 16 reported rapes in 2022, 17 in 2023, seven in 2024 and 12 in 2025.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-hupd-report', 'crimson-2026-hupd-report'],
+    caveat: 'The Crimson’s reading of the reports, which could not be opened. Counts of reports in Clery Act categories, not a measure of how often the offence occurs.',
+  },
+  {
+    id: 'S-16', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'The Crimson reported, from Harvard’s annual security report, that stalking incidents logged by the police department rose from four in 2023 to 13 in 2025.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-hupd-report'],
+    caveat: 'The Crimson’s reading of the report; no 2024 figure is given. The two Crimson articles give different 2024 figures for domestic violence, so the site prints none.',
+  },
+  {
+    id: 'S-17', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'The Crimson reported that in the 2024 survey the share of female undergraduates at Harvard who experienced sexual contact involving physical force, inability to consent or stop what was happening, coercion, or without voluntary agreement fell from 32.5 percent to 22.1 percent, and that 35.1 percent of the 24,115 enrolled students invited completed the survey.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2024-hesma'],
+    caveat: 'The Crimson’s figures from the survey report, not checked against the published tables. The comparison is with the 2019 survey.',
+  },
+  {
+    id: 'S-18', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'The Crimson reported that the share of undergraduate women at Harvard who believed a campus official would take a report of sexual assault or other sexual misconduct “very” or “extremely” seriously fell from 49.3 percent in 2019 to 37.7 percent in 2024.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2024-hesma'],
+    caveat: 'The Crimson’s figures from the survey report, not checked against the published tables. The Crimson reports a decline across all the universities surveyed as well.',
+  },
+  {
+    id: 'S-19', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'On 4 August 2025 Harvard announced that it would combine its Office for Gender Equity and Office for Community Conduct in a new Office for Community Support, Non-Discrimination, Rights, and Responsibilities, led by the University’s Title IX coordinator.',
+    state: 'verified', grade: 'A2', sources: ['crimson-2025-csndr', 'crimson-2024-hesma'],
+    caveat: 'Read through the Crimson. The date is derived from the article’s “Monday” and its web address. The announcement said the consolidation does not change any existing University policies. The Crimson also reports that the Title IX Office and the Office for Sexual Assault Prevention and Response were dissolved in 2021 and moved under the Office for Gender Equity.',
+  },
+  {
+    id: 'S-20', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'The Crimson reported on 28 October 2026 that Harvard is reviewing its Non-Discrimination and Anti-Bullying policies with a focus on consolidating them with its procedures governing sexual harassment and other sexual misconduct.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-ndab-report'],
+    caveat: 'A review in progress; no timetable or outcome is reported. The article’s complaint figures concern discrimination and bullying and are not used.',
+  },
+  {
+    id: 'S-21', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'The Crimson reported in June 2025 that Harvard, in a counterproposal to its graduate student union, rejected the union’s request to permit third-party arbitration in all discrimination and harassment cases, including Title IX cases.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-arbitration'],
+    caveat: 'A bargaining position, not a final contract. A University spokesperson said the proposal “is aligned with the University’s position that the Non-Discrimination, Anti-Bullying, and Title IX policies are the appropriate processes for these concerns.”',
+  },
+  {
+    id: 'S-22', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'The Crimson reported that in a tentative first contract reached on 18 December 2026 Harvard’s union of non-tenure-track faculty and researchers dropped its request for independent arbitration in discrimination and harassment cases, proposing a compromise of “supportive measures” and a right to union representation in meetings.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-haw-tentative'],
+    caveat: 'A tentative agreement: the ratification vote was open at publication and its result is not in the sources read. A University spokesperson did not immediately respond to the Crimson. The article refers to discrimination and harassment cases generally.',
   },
   {
     id: 'S-14', page: '/campus-safety/', topic: 'Campus safety',
