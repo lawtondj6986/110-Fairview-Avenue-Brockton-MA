@@ -5,14 +5,14 @@
 **File:** `src/content/law/bayh-dole-act.md`  
 **Page:** `/law/bayh-dole-act/`  
 **Group:** Federal  
-**Risk score:** 91
+**Risk score:** 109
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (7)
 
-1. Before 1980, the question of who owned an invention made with federal research money was answered differently by different agencies.
+1. The Bayh-Dole Act, as it is popularly known, was enacted in 1980.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
@@ -32,7 +32,11 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. The implementing regulations, with the standard patent rights clauses, are at 37 C.F.R.
+6. The implementing regulations, issued under § 206, are at 37 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. Part 401, with the standard patent rights clauses in § 401.14.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

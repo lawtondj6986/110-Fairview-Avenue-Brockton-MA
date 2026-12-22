@@ -26,11 +26,15 @@ Former dean of the Faculty of Arts and Sciences (died 2022), named in the Crimso
 
 The site summarizes the record as follows:
 
-> The Crimson reports that he met Epstein in October 1992, attended the March 1993 dinner, and appears in entries of 1993 and 1999.
+> The Crimson reports that he met Epstein in October 1992, attended the March 1993 dinner, and appears in entries of 1993 and 1999. In 2003 he told the Crimson that Leslie Wexner had introduced them twelve years earlier, that discussions about the 2003 gift began the previous spring, and that he hoped Epstein would “become one of the leading supporters of science at Harvard”. The Crimson reported then that he said Epstein had supported his research.
 
 It also states what the record does not say:
 
-> This page records only those development-record entries.
+> His 2003 statements were made three years before the 2006 charges. No gift for his work is itemised in the sources read. No source read says he knew of Epstein’s crimes.
+
+It records this response from you:
+
+> The Crimson reported in September 2019 that he did not respond to its requests for comment on the funding and dedication of the Hillel building that bears his name.
 
 ## The individual statements and their sources
 
@@ -39,6 +43,21 @@ It also states what the record does not say:
    - It adds this caveat: These meetings pre-date the 2006 arrest by 13 to 14 years. The records were not seen by this site and Harvard declined to comment on them. The article records no response from Mr Rudenstine or Mr Wexner on this point; Mr Rosovsky died in 2022.
    - Source: Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
+2. The Crimson reported on 1 October 2002 that Harvard’s offer of tenure to Martin Nowak “was made and accepted in mid-August”, and in 2003 that Epstein’s pledge followed in late January 2003; Henry Rosovsky told the Crimson that discussions about the gift began the previous spring, “with a final decision coming in late January.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: The articles do not say that the appointment depended on the gift or the gift on the appointment. The 2002 article does not mention Epstein. Dates of the 2002 and 2003 articles are taken from their web addresses.
+   - Sources: University Lures Specialist In Interdisciplinary Science (The Harvard Crimson, 2002) https://www.thecrimson.com/article/2002/10/1/university-lures-specialist-in-interdisciplinary-science/; Magnate Donates $30M to Sciences (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/2/7/magnate-donates-30m-to-sciences-an/; Mogul Donor Gives Harvard More Than Money (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/
+
+3. Crimson articles of February, May and June 2003 described friendships between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+   - Sources: Magnate Donates $30M to Sciences (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/2/7/magnate-donates-30m-to-sciences-an/; Mogul Donor Gives Harvard More Than Money (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/; People in the News: Jeffrey E. Epstein (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/6/5/people-in-the-news-jeffrey-e/; Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/; Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/; Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/; Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/; Les Wexner Says He Is ‘Appreciative’ Harvard Will Keep His Name on HKS Building (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/19/wexner-reacts-to-no-denaming/
+
+4. On 13 September 2019 the Crimson reported a statement by Harvard Hillel’s executive director that Hillel’s records show Epstein never contributed funds to its building: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,”. He wrote that the only contribution on record from Epstein was $50,000 at a fundraising dinner in 1991 and that Hillel had replaced the plaque bearing Epstein’s name “several years ago”.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Hillel’s own account, made from records that were not seen. Henry Rosovsky and Leslie Wexner did not respond to the Crimson’s requests for comment, and the director did not respond to questions about whether Hillel planned to return or review the donations. The article relays a 1991 New York Times report of a pledge to raise $2 million, which was not read.
+   - Source: Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/
+
 These statements appear on: https://www.harvarduniversityalumni.com/before-2008/
 
 ## What I am asking
@@ -46,7 +65,7 @@ These statements appear on: https://www.harvarduniversityalumni.com/before-2008/
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

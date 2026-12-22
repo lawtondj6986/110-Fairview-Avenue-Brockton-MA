@@ -26,7 +26,7 @@ Director of the MIT Media Lab during the period covered by MIT’s 2020 review.
 
 The site summarizes the record as follows:
 
-> MIT’s news release says the review found that Epstein’s nine campus visits and all his gifts after the conviction were driven by Mr Ito or by Seth Lloyd, and that the Media Lab received $525,000. He resigned as director on 7 September 2019.
+> MIT’s news release says the review found that Epstein’s nine campus visits and all his gifts after the conviction were driven by Mr Ito or by Seth Lloyd, and that the Media Lab received $525,000. MIT’s president wrote on 7 September 2019 that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.”
 
 It also states what the record does not say:
 
@@ -34,7 +34,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding.
+> MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Tech reported in September 2019 that, according to The New York Times, he said the New Yorker article that preceded his resignation was “full of factual errors.”
 
 ## The individual statements and their sources
 
@@ -50,6 +50,16 @@ It records this response from you:
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
+
+4. MIT’s president wrote on 7 September 2019 that Joi Ito had resigned “as Director of the Media Lab and as a professor and employee of the Institute.”
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: The Tech reported that, according to The New York Times, Mr Ito said the New Yorker article that preceded his resignation was “full of factual errors.” That reply is third-hand here; neither article was read.
+   - Source: Letter regarding action on the Media Lab (MIT News, 2019) https://news.mit.edu/2019/letter-media-lab-action-0907
+
+5. Two published accounts conflict on whether Epstein was coded as “disqualified” in MIT’s donor database: The Tech quoted The New Yorker in September 2019 as saying he “was listed as ‘disqualified’ in M.I.T.’s official donor database”, and MIT’s FAQ of January 2020 says the Goodwin Procter review found that neither he nor his foundations were ever so coded.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Unresolved: neither The New Yorker’s article nor the report was read, and the site attributes each account. The FAQ adds that the designation does not mean a person is prohibited from donating.
+   - Sources: Media Lab Director Joi Ito resigns after efforts to hide his ties with Epstein are revealed (The Tech (MIT), 2019) https://thetech.com/2019/09/07/joi-ito-resigns; Jeffrey Epstein and MIT: FAQs (MIT News, 2020) https://news.mit.edu/2020/faq-fact-finding-report-jeffrey-epstein-0110
 
 These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 

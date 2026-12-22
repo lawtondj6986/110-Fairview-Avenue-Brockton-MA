@@ -16,26 +16,44 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (0)
+## Ledger claims resting on this source (1)
 
-_None. This source is used for context or corroboration only._
-## Sentences on the site that cite this source (3)
+### H-30 · Documented activity · graded A2
+
+> On Friday 20 September 2019 Harvard’s General Counsel, Diane Lopez, e-mailed Harvard affiliates that her office would conduct the review of Epstein’s donations, and said that people with information could e-mail the office or use the Harvard University Anonymous Reporting Hotline.
+
+Caveat that must travel with it: Corrected on 22 December 2026: the page and timeline, following a Crimson article of November 2019, said she made the announcement weeks after the President’s message of 12 September and placed it in autumn 2019. The Crimson’s report of the e-mail and Harvard Magazine both give 20 September 2019. The e-mail itself was not read.
+
+Also rests on: crimson-2019-ogc-review, hm-2019-news-briefs-nd19
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (4)
 
 **1. /donors-and-community/**
 
-> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee develop written expectations widening the range of gifts and donors to be evaluated. On 1 July 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020.
+> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee develop written expectations widening the range of gifts and donors to be evaluated. On 1 July 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020, and a third, of May 2021, to May 2020. What Harvard Magazine quoted from the policy is on the Harvard reviews page.
 
 - [ ] Supported by the document as written.
 
 **2. /harvard-reviews/**
 
-> In November 2019 the Crimson reported that Diane Lopez, Harvard’s Vice President and General Counsel, had announced weeks after the President’s message that her office would lead the investigation. President Bacow told the newspaper he would not put “an artificial date” on its completion, and did not say explicitly whether the findings would be made public. He described a separate review of gift policies as “more substantial” than earlier ones.
+> 20 September: the General Counsel’s e-mail. On Friday 20 September 2019, eight days after the President’s message, Diane Lopez, Harvard’s Vice President and General Counsel, e-mailed Harvard affiliates to say that her office would conduct the review. “This review, led by Harvard’s Office of the General Counsel, is ongoing,” she wrote. The Crimson reported that people with knowledge of Epstein’s donations could send information to the office by e-mail or, if they wished to remain anonymous, through the Harvard University Anonymous Reporting Hotline, which it noted “may be used by anyone”. Harvard Magazine gives the same date, and quotes the letter as asking for help in identifying information on “Jeffrey Epstein’s donations or other interactions” across the University. A Crimson article of November 2019 says only that she made the announcement “weeks later”. This page uses the date given by the two reports written at the time.
 
 - [ ] Supported by the document as written.
 
-**3. /harvard-reviews/ (Timeline: Autumn 2019)**
+**3. /harvard-reviews/**
 
-> The General Counsel’s office leads the review. The Crimson reported in November 2019 that Harvard’s General Counsel, Diane Lopez, had announced that her office would lead the investigation. President Bacow gave no completion date.
+> November. President Bacow told the Crimson he would not put “an artificial date” on the review’s completion, and did not say explicitly whether the findings would be made public. He described a separate review of gift policies as “more substantial” than earlier ones.
+
+- [ ] Supported by the document as written.
+
+**4. /harvard-reviews/ (Timeline: 7 October 2019)**
+
+> The President says an outside law firm is assisting. President Bacow told the Crimson in an interview that an outside law firm was assisting the review; the Crimson reported that the University had hired the Boston law firm Foley Hoag. The Crimson wrote that he “declined to commit the University to releasing the results of the review after it is completed.” In November he gave no completion date.
 
 - [ ] Supported by the document as written.
 

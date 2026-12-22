@@ -5,35 +5,59 @@
 **File:** `src/content/law/title-vii.md`  
 **Page:** `/law/title-vii/`  
 **Group:** Federal  
-**Risk score:** 100
+**Risk score:** 241
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (12)
 
-1. Title VII covers employers with 15 or more employees, including private employers, state and local governments, employment agencies and labor organizations.
+1. The Commission's guidelines apply a knew-or-should-have-known test to harassment by coworkers and by non-employees (29 C.F.R. § 1604.11(d) and (e)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+2. The Supreme Court held in 2020 that an employer who fires a person for being gay or transgender discriminates because of sex.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. Title VII covers employers with 15 or more employees, including private employers and state and local governments.
    - Flags: Threshold or count, Other number
    - [ ] Confirmed. Source: ______
 
-2. The deadline is 180 days from the unlawful act, extended to 300 days where a state or local agency enforces a law against the same practice, which is the case in many states.
+4. The deadline is 180 days after the unlawful practice, or 300 days where the person has first brought the matter to a state or local agency with authority over it (42 U.S.C. § 2000e-5(e)).
+   - Flags: Legal citation, Deadline or period, Other number
+   - [ ] Confirmed. Source: ______
+
+5. Otherwise the Commission notifies the person, who then has 90 days to file a lawsuit.
    - Flags: Deadline or period, Other number
    - [ ] Confirmed. Source: ______
 
-3. More often the Commission issues a notice of the right to sue, and the person then has 90 days to file a lawsuit in court.
-   - Flags: Deadline or period, Other number
+6. The cap runs from $50,000 for an employer with 15 to 100 employees to $300,000 for one with more than 500 (42 U.S.C. § 1981a(b)(3)).
+   - Flags: Legal citation, Dollar amount, Threshold or count, Other number
    - [ ] Confirmed. Source: ______
 
-4. Notably, the Title VII standard for a hostile environment is "severe or pervasive," while the Title IX regulation's definition of sexual harassment (34 C.F.R. § 106.30) uses "severe, pervasive, and objectively offensive." The Title IX regulations have been reissued more than once, so check the current text.
+7. Notably, the Title VII standard for a hostile environment is "severe or pervasive," while the Title IX regulation's definition of sexual harassment (34 C.F.R. § 106.30) uses "severe, pervasive, and objectively offensive." The Title IX regulations have been amended more than once, so check the current text.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. The statute begins at 42 U.S.C. § 2000e.
+8. The Commission may not make charges public (42 U.S.C. § 2000e-5(b)), so the absence of public charges tells a reader little.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. The main prohibitions are in § 2000e-2 and the retaliation provision is in § 2000e-3.
+9. The statute begins at 42 U.S.C. § 2000e.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. The main prohibitions are in § 2000e-2 and the retaliation provision is in § 2000e-3.
    - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+11. The charge procedure is in § 2000e-5.
+   - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+12. The Commission's guidelines on sexual harassment are at 29 C.F.R. § 1604.11.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

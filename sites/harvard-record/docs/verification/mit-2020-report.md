@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (8)
+## Ledger claims resting on this source (10)
 
 ### M-01 · Verified implementation · graded A1
 
@@ -112,6 +112,32 @@ Also rests on: techreview-2020-mit
 Caveat that must travel with it: Both phrases are quoted from the report in MIT’s news release: “collective and significant errors in judgment” of the decision to accept the post-conviction donations, and “significant mistakes of judgment” of certain Senior Team members. The Tech quotes the first. The report itself was not read.
 
 Also rests on: tech-2020-goodwin-procter
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### M-17 · Verified implementation · graded A1
+
+> MIT’s president, L. Rafael Reif, wrote on 12 September 2019 that he “apparently signed” on 16 August 2012 a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd, which he did not recall; that Epstein gifts “were discussed at at least one of MIT’s regular senior team meetings, and I was present”; that “we could and should have asked more questions about Jeffrey Epstein and about his interactions with Joi”; and, of those failures: “I take responsibility for those errors.”
+
+Caveat that must travel with it: His own statements in a preliminary letter. MIT’s news release says the 2020 review concluded that he was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them (M-07), and quotes the report as finding “no evidence” that he or anyone else involved in sending the 2012 letter “had any knowledge that Epstein had a criminal record or was controversial in any way”. Both statements are carried; the site does not weigh one against the other.
+
+Also rests on: mit-2019-preliminary-0912
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### M-18 · Documented activity · graded A2
+
+> After the 2020 report, Professor Seth Lloyd was placed on leave on 10 January 2020 and, The Tech reported, the head of the physics department suspended his secondary appointment in physics, as announced in an email of 4 February 2020; The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
+
+Caveat that must travel with it: The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-09) have ended. The 2026 article records no comment from him; his dispute of the report’s finding is at M-10. Nothing else in that article is used.
+
+Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-reilly
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -230,7 +256,7 @@ Also rests on: tech-2020-goodwin-procter
 
 **19. /comparison/ (Who inside the institution knew; MIT)**
 
-> Three vice presidents knew of his gifts to the Media Lab and of his conviction from 2013. The review concluded that MIT’s president was not aware.
+> Three vice presidents knew of his gifts to the Media Lab and of his conviction from 2013. MIT’s news release says the review concluded that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. The president, L. Rafael Reif, had written on 12 September 2019 that investigators had found a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd: “I apparently signed this letter on August 16, 2012, about six weeks into my presidency. Although I do not recall it, it does bear my signature.” He also wrote that “Epstein gifts were discussed at at least one of MIT’s regular senior team meetings, and I was present”, that “we could and should have asked more questions about Jeffrey Epstein”, and: “I take responsibility for those errors.” MIT’s news release of January 2020 quotes the report on the 2012 letter: “There is no evidence that President Reif, or anyone else involved in sending the Presidential Acknowledgement letter in 2012, had any knowledge that Epstein had a criminal record or was controversial in any way”.
 
 - [ ] Supported by the document as written.
 
@@ -242,13 +268,13 @@ Also rests on: tech-2020-goodwin-procter
 
 **21. /comparison/ (Institutional response; MIT)**
 
-> The Media Lab’s director resigned on 7 September 2019. Professor Lloyd was placed on paid leave in January 2020; in December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. Both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT.
+> Joi Ito, the Media Lab’s director, resigned on 7 September 2019 “as Director of the Media Lab and as a professor and employee of the Institute”, in President Reif’s words. President Reif wrote on 10 January 2020 that he had placed a senior faculty member, whom his letter does not name, on leave; MIT’s news release of that day names Professor Lloyd and calls it paid administrative leave. The Tech reported on 13 February 2020 that the head of the physics department had suspended Professor Lloyd’s secondary appointment in physics until a final decision, quoting an email of 4 February; the sources read do not say whether it was restored. In December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022”; the same article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. That article records no comment from him. Both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT on a new review.
 
 - [ ] Supported by the document as written.
 
 **22. /comparison/ (What this column rests on; MIT)**
 
-> Goodwin Procter’s 2020 report, read through MIT’s news release, and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.
+> Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters of 2019 and 2020 and MIT’s announcements, as published by MIT News; and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.
 
 - [ ] Supported by the document as written.
 

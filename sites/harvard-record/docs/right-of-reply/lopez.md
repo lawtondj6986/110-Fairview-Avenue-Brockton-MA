@@ -26,7 +26,7 @@ Vice President and General Counsel; led the 2020 review with outside counsel.
 
 The site summarizes the record as follows:
 
-> She conducted the review with one attorney from her office and outside counsel, and wrote the cover letter.
+> She conducted the review with one attorney from her office and outside counsel, and wrote the cover letter. The Crimson and Harvard Magazine report that she e-mailed Harvard affiliates on 20 September 2019 to say her office would conduct the review, and that information could be given through the University’s anonymous reporting hotline.
 
 It also states what the record does not say:
 
@@ -56,6 +56,11 @@ It also states what the record does not say:
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: This is the review’s own explanation of why it was not independent.
    - Source: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
+
+6. On Friday 20 September 2019 Harvard’s General Counsel, Diane Lopez, e-mailed Harvard affiliates that her office would conduct the review of Epstein’s donations, and said that people with information could e-mail the office or use the Harvard University Anonymous Reporting Hotline.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Corrected on 22 December 2026: the page and timeline, following a Crimson article of November 2019, said she made the announcement weeks after the President’s message of 12 September and placed it in autumn 2019. The Crimson’s report of the e-mail and Harvard Magazine both give 20 September 2019. The e-mail itself was not read.
+   - Sources: Harvard Office of the General Counsel to Review Epstein Donations (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/21/ogc-conducting-epstein-review/; Tackling harassment, athletics, and barriers to foreign scholars and students (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/10/harrassment-athletics; Bacow Says Harvard Conducting 'More Substantial Review' of Gift Policies (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/11/19/bacow-review-gifts-epstein/
 
 These statements appear on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/
 

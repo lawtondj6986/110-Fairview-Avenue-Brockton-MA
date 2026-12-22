@@ -36,9 +36,9 @@ Also rests on: crimson-2020-report, bacow-2020
 
 > The Crimson reported, from Harvard’s 2020 report, that donors Epstein had introduced gave $7.5 million to support Martin Nowak’s work.
 
-Caveat that must travel with it: The figure is not in the General Counsel’s cover letter, which names neither the faculty member nor the donors. The Crimson gives no dates beyond saying the introductions came after 2008. Both donors told the review the gifts were their own decisions and their own money.
+Caveat that must travel with it: The figure is not in the General Counsel’s cover letter, which names neither the faculty member nor the donors. Corrected on 22 December 2026: this row said no dates were given. The Boston Globe’s account of the report places the gifts between 2010 and 2015 and quotes the report: “The donors denied that Epstein directed their donations to Harvard,”. No source read dates any single gift. Both donors told the review the gifts were their own decisions and their own money.
 
-Also rests on: crimson-2020-report, bacow-2020
+Also rests on: crimson-2020-report, globe-2020-seven-things, bacow-2020
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -49,9 +49,9 @@ Also rests on: crimson-2020-report, bacow-2020
 
 > The Crimson reported, from Harvard’s 2020 report, that donors Epstein had introduced gave $2 million to support George Church’s work.
 
-Caveat that must travel with it: The figure is not in the General Counsel’s cover letter. No dates are given. This figure and the $7.5 million are stated separately in the source and are not added together on this site.
+Caveat that must travel with it: The figure is not in the General Counsel’s cover letter. Corrected on 22 December 2026: this row said no dates are given. The Boston Globe’s account of the report places the gifts between 2010 and 2015. This figure and the $7.5 million are stated separately in the sources and are not added together on this site.
 
-Also rests on: crimson-2020-report, bacow-2020
+Also rests on: crimson-2020-report, globe-2020-seven-things, bacow-2020
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

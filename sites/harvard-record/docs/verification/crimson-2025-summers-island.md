@@ -5,12 +5,12 @@
 **Source:** Summers Visited Epstein’s Island During 2005 Honeymoon
 **Publisher:** The Harvard Crimson  
 **Author:** Dhruv T. Patel and Cam N. Srivastava
-**Date:** 2025-11-21  
+**Date:** 2025-11-20  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/11/21/summers-honeymoon-epstein-island/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** From publicly available flight logs, with a statement from Mr Summers’s spokesperson. Date taken from the URL.
+**Note on this source:** From publicly available flight logs, with a statement from Mr Summers’s spokesperson. Published 20 November 2025 according to the page’s metadata; the web address is dated 21 November 2025.
 
 ## Before you start
 

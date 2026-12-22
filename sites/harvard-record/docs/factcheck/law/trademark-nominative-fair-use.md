@@ -5,26 +5,50 @@
 **File:** `src/content/law/trademark-nominative-fair-use.md`  
 **Page:** `/law/trademark-nominative-fair-use/`  
 **Group:** Federal  
-**Risk score:** 76
+**Risk score:** 184
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (10)
 
-1. The Lanham Act is at 15 U.S.C. § 1051 and following.
+1. A trademark is a word, name, symbol or device used to identify a person's goods and distinguish them from those of others, and to indicate their source (15 U.S.C. § 1127).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-2. Infringement of registered marks is in § 1114.
+2. The confusion may be about the source of the goods or services, or about whether the owner sponsors, approves or is affiliated with the defendant (15 U.S.C. §§ 1114 and 1125(a)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-3. Unregistered marks and cybersquatting are addressed in § 1125, which also covers dilution of famous marks.
+3. The Lanham Act names the doctrine only once: its dilution provision excludes any fair use, including a nominative or descriptive fair use, of a famous mark other than as a designation of source for the user's own goods or services (15 U.S.C. § 1125(c)(3)(A)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. Statutory defenses are in § 1115.
+4. A federal statute on cybersquatting provides a claim against a person who registers, traffics in or uses a domain name that is identical or confusingly similar to a distinctive mark with a bad faith intent to profit from the mark (15 U.S.C. § 1125(d)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+5. Remedies include injunctions (15 U.S.C. § 1116) and, under § 1117, the defendant's profits, damages and, in exceptional cases, attorney's fees.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. It is the owner's notice that the mark is registered (15 U.S.C. § 1111).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The Lanham Act is at 15 U.S.C. § 1051 and following.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. Infringement of registered marks is in § 1114.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. Unregistered marks and cybersquatting are addressed in § 1125, which also covers dilution of famous marks.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. Statutory defenses are in § 1115.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

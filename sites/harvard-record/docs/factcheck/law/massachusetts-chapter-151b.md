@@ -5,31 +5,19 @@
 **File:** `src/content/law/massachusetts-chapter-151b.md`  
 **Page:** `/law/massachusetts-chapter-151b/`  
 **Group:** Massachusetts  
-**Risk score:** 56
+**Risk score:** 50
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (2)
 
-1. Chapter 151B applies to employers with six or more employees, which is a lower threshold than the 15 employees required under the federal Title VII.
-   - Flags: Threshold or count, Other number
+1. Chapter 151B reaches smaller employers than the federal Title VII, which applies to employers with 15 or more employees (42 U.S.C. § 2000e(b)).
+   - Flags: Legal citation, Threshold or count, Other number
    - [ ] Confirmed. Source: ______
 
-2. But the laws are not identical, and Massachusetts courts do not always follow federal interpretations.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-3. A complaint must be filed with the Commission within 300 days of the alleged act.
-   - Flags: Deadline or period, Other number
-   - [ ] Confirmed. Source: ______
-
-4. After 90 days from filing with the Commission, or sooner with a commissioner's consent, the complainant may bring a civil action in the Superior Court, and must do so within three years of the alleged act.
-   - Flags: Deadline or period, Other number
-   - [ ] Confirmed. Source: ______
-
-5. The Commission's regulations are in title 804 of the Code of Massachusetts Regulations, and the Commission publishes guidelines on sexual harassment in the workplace.
-   - Flags: Other number
+2. Three questions are often discussed: whether an employer has the affirmative defense that federal law allows for harassment by a supervisor, whether individuals as well as employers can be liable under the provisions on aiding, abetting and interference, and whether damages are capped as they are under federal law (42 U.S.C. § 1981a(b)(3)).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

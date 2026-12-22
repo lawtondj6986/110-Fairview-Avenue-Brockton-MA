@@ -1500,6 +1500,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address; the page as read carries no date. Used only for the month of Harvard’s tenure offer to Professor Nowak. The article does not mention Epstein.',
+    checked: '2026-12-22',
   },
   'crimson-2003-magnate-30m': {
     title: 'Magnate Donates $30M to Sciences',
@@ -1510,6 +1511,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address; the page as read carries no date. The headline says “Donates” and the first sentence “has donated”; the second sentence says “pledged”. Statements by people quoted in it were made in 2003, before the 2006 charges. Its figure of $500,000 is attributed by the article to New York Magazine, which was not read; the Crimson’s article of 1 May 2003 attributes the same figure to Professor Nowak.',
+    checked: '2026-12-22',
   },
   'crimson-2003-mogul-donor': {
     title: 'Mogul Donor Gives Harvard More Than Money',
@@ -1520,6 +1522,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address; the page as read carries no date. A profile written in 2003, before the 2006 charges, resting on friends of Epstein and on two unnamed sources; University officials did not return calls and Epstein declined to comment. One faculty member it names is not carried on this site.',
+    checked: '2026-12-22',
   },
   'crimson-2003-people-in-news': {
     title: 'People in the News: Jeffrey E. Epstein',
@@ -1530,6 +1533,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address; the page as read carries no date. A short profile written in 2003, before the 2006 charges. Used for its description of $30 million as donated and for one statement by Henry Rosovsky.',
+    checked: '2026-12-22',
   },
   'crimson-2006-donor-arrested': {
     title: 'Billionaire Harvard Donor Arrested For Soliciting Prostitutes',
@@ -1540,6 +1544,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address; the page as read carries no date. Used only for the date and nature of the charge as then reported, the description of the 2003 gift, and the statement that Harvard’s president and Professor Nowak could not be reached. The rest of the article is not carried on this site.',
+    checked: '2026-12-22',
   },
   'crimson-2006-donor-charged': {
     title: 'Donor Charged With Soliciting Sex from Women',
@@ -1550,6 +1555,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address; the page as read carries no date. Used only for the description of the 2003 gift and the statement that Harvard’s president did not respond to requests for comment. The rest of the article is not carried on this site.',
+    checked: '2026-12-22',
   },
   'crimson-2006-keep-gift': {
     title: 'Harvard To Keep Epstein Gift',
@@ -1560,6 +1566,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address; the page as read carries no date. The article says the University spoke “yesterday”, which is 12 September 2006. It quotes an unnamed Harvard spokesman and an e-mail from the interim president. It is the source for the $6.5 million cheque and the possible total of $30 million.',
+    checked: '2026-12-22',
   },
   'crimson-2018-epstein-ties': {
     title: 'Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard',
@@ -1570,6 +1577,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Used for David Gergen’s account of an approach to the Kennedy School, the University spokesperson’s statement, the description of the 2003 commitment as a pledge, the dating of the Hillel gift and the 2006 charge, and one statement by Professor Dershowitz about the years before 2006. Other parts of the article are not carried on this site.',
+    checked: '2026-12-22',
   },
   'mit-2019-reif-letter-0822': {
     title: 'Letter regarding Jeffrey Epstein and MIT',
@@ -1580,6 +1588,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'The president’s letter to the MIT community, as published by MIT. It gives the first estimate of the gifts, approximately $800,000, and the pledge to give an equal amount to charity.',
+    checked: '2026-12-22',
   },
   'mit-2019-media-lab-0907': {
     title: 'Letter regarding action on the Media Lab',
@@ -1590,6 +1599,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'The president’s letter to the MIT community, as published by MIT. Used for the terms of Joi Ito’s resignation.',
+    checked: '2026-12-22',
   },
   'mit-2019-preliminary-0912': {
     title: 'Letter regarding preliminary fact-finding about MIT and Jeffrey Epstein',
@@ -1600,6 +1610,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'The president’s letter to the MIT community, as published by MIT. A preliminary account written four months before the Goodwin Procter report. Used for the president’s own statements about a 2012 acknowledgment letter and a senior team meeting.',
+    checked: '2026-12-22',
   },
   'mit-2020-faq': {
     title: 'Jeffrey Epstein and MIT: FAQs',
@@ -1610,6 +1621,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'MIT’s own questions and answers about the Goodwin Procter report. It is not the report, which was not read. Used for the $850,000 total and for MIT’s statement about the “disqualified” coding.',
+    checked: '2026-12-22',
   },
   'mit-2020-reif-letter-0110': {
     title: 'Letter from President Reif: Learning from the facts and taking action',
@@ -1620,6 +1632,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'The president’s letter to the MIT community on the day the report was released. It does not name the faculty member placed on leave; MIT’s news release of the same day does.',
+    checked: '2026-12-22',
   },
   'mit-2020-nonprofits': {
     title: 'MIT to donate to four nonprofits supporting survivors of sexual abuse',
@@ -1630,6 +1643,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'MIT’s announcement of the recipients of $850,000. It announces a selection; the statement that the donations were made is in mit-2020-year-review.',
+    checked: '2026-12-22',
   },
   'mit-2020-reif-commitments': {
     title: 'Letter from President Reif: Commitments to our community',
@@ -1640,6 +1654,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'The president’s progress letter. Used for the state, on that date, of the two committees’ reports and of the whistleblowing recommendations.',
+    checked: '2026-12-22',
   },
   'mit-2020-year-review': {
     title: 'MIT community in 2020: A year in review',
@@ -1650,6 +1665,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'MIT’s own review of the year. Used only for its statement that the donations totalling $850,000 were made.',
+    checked: '2026-12-22',
   },
   'tech-2019-ito-resigns': {
     title: 'Media Lab Director Joi Ito resigns after efforts to hide his ties with Epstein are revealed',
@@ -1660,6 +1676,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'MIT’s student newspaper. Used for its quotation of The New Yorker on the “disqualified” coding, which MIT’s FAQ later contradicted, and for Mr Ito’s reply as The Tech relays it from The New York Times. Neither The New Yorker’s nor The Times’s article was read.',
+    checked: '2026-12-22',
   },
   'tech-2020-lloyd-physics': {
     title: 'Physics department suspends Seth Lloyd’s secondary appointment',
@@ -1670,6 +1687,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'MIT’s student newspaper, quoting the department head’s email of 4 February 2020. It dates the leave to 10 January 2020. It describes the 2012 donations as two of $60,000, where MIT’s release gives two of $50,000; that figure is not used here.',
+    checked: '2026-12-22',
   },
   'tech-2021-committees': {
     title: 'Ad hoc faculty committees formed in response to MIT’s Epstein ties release reports',
@@ -1680,6 +1698,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'MIT’s student newspaper, reporting an email of 11 January 2021 from the Chair of the Faculty and the Provost. It reports recommendations and a group to advise on implementing them, not completed implementation. The committees’ reports were not read.',
+    checked: '2026-12-22',
   },
   'tech-2026-reilly': {
     title: '[Article of 10 February 2026 about a former MIT lecturer, cited only for one passage about Professor Seth Lloyd]',
@@ -1690,6 +1709,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'The headline is not reproduced here because it names a private individual, a former lecturer, whom this site does not cover; nothing about that person is used. Cited only for two sentences about Professor Lloyd’s tenure and teaching. The article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. It records no comment from him.',
+    checked: '2026-12-22',
   },
   'globe-2020-report': {
     title: 'Jeffrey Epstein’s Harvard ties were extensive, new report reveals',
@@ -1700,6 +1720,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was not read.',
+    checked: '2026-12-22',
   },
   'globe-2020-seven-things': {
     title: '7 things to know about the report on Jeffrey Epstein’s ties to Harvard',
@@ -1710,6 +1731,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Boston Globe summary of Harvard’s report, published the day it was released. Cited for its statement that four gifts totalling $736,000 came after the 2006 arrest, for the period 2010 to 2015 it gives for the introduced donors’ gifts, for the years 2013 and 2014 it gives for the publicist’s requests, and for sentences it quotes from the report. The report itself was not read. The Globe’s text has two typing slips (“links links”, “ended ended”) that are not reproduced.',
+    checked: '2026-12-22',
   },
   'globe-2021-nowak-sanctions': {
     title: 'Harvard sanctions professor with close Jeffrey Epstein ties, closes program he ran',
@@ -1720,6 +1742,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Carries Professor Nowak’s statement of Friday 26 March 2021, with an omission marked by the Globe, and a statement from his lawyer. The page metadata gives first publication as 26 March 2021 03:10 UTC (the evening of 25 March in Boston) and a later update.',
+    checked: '2026-12-22',
   },
   'ihe-2021-nowak-punished': {
     title: 'Harvard Punishes Professor for Ties to Jeffrey Epstein',
@@ -1730,6 +1753,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'A short item relaying the Associated Press, whose report was not read. Cited only for the sentence of Professor Nowak’s statement that it prints in full. Date from the page; the web address carries 29 March 2021.',
+    checked: '2026-12-22',
   },
   'crimson-2021-faculty-meeting': {
     title: 'Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting',
@@ -1740,6 +1764,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Report of the Faculty of Arts and Sciences meeting of Tuesday 4 May 2021. Cited for what President Bacow and the Dean of the Graduate School of Arts and Sciences said had been changed after the 2020 report, and for its statement that the gift policy guide was released in May 2020. The written policies were not read.',
+    checked: '2026-12-22',
   },
   'crimson-2019-ogc-review': {
     title: 'Harvard Office of the General Counsel to Review Epstein Donations',
@@ -1750,6 +1775,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Reports the General Counsel’s e-mail of Friday 20 September 2019. Date from the page metadata (20 September 2019, 22:08 UTC); the web address carries 21 September.',
+    checked: '2026-12-22',
   },
   'crimson-2019-bacow-external-review': {
     title: 'Harvard Retains External Counsel to Assist Epstein Internal Review',
@@ -1760,6 +1786,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Interview with President Bacow on Monday 7 October 2019: the first statement found that Foley Hoag was assisting the review, and his answer on whether the results would be published.',
+    checked: '2026-12-22',
   },
   'crimson-2019-garber-gift-review': {
     title: 'Provost Garber Calls for ‘Principled Approach’ to Reviewing Gifts',
@@ -1770,6 +1797,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Interview with Provost Garber on Thursday 24 October 2019. Also records that a University spokesperson declined to provide the gift policy or the Gift Policy Committee’s membership.',
+    checked: '2026-12-22',
   },
   'crimson-2019-wexner-hillel': {
     title: 'Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says',
@@ -1780,6 +1808,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Reports an e-mailed statement of Wednesday 11 September 2019 by Harvard Hillel’s executive director, made from Hillel’s records, which were not seen. Relays a 1991 New York Times report, which was not read. Records that Henry Rosovsky and Leslie Wexner did not respond.',
+    checked: '2026-12-22',
   },
   'crimson-2019-hpt-donates': {
     title: 'Hasty Pudding Donates to Anti-Sex Trafficking Nonprofit Following Criticism of Epstein Donations',
@@ -1790,6 +1819,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Reports the Hasty Pudding Institute’s announcement of Monday 7 October 2019 of a $50,000 donation to Girls Educational and Mentoring Services. The press release was not read.',
+    checked: '2026-12-22',
   },
   'crimson-2020-hks-dubin-fellows': {
     title: 'For Kennedy School Fellows, Epstein-Linked Donors Present a Moral Dilemma',
@@ -1800,6 +1830,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Cited for a Kennedy School spokesperson’s statement about donors’ gifts, for a statement by Leslie Wexner’s spokesperson, and for two passages it quotes from Harvard’s 2020 report on “triggering criteria”. The article quotes students, who are private individuals and are not named or described here, and concerns a second donor whom this site does not cover; nothing about either is used.',
+    checked: '2026-12-22',
   },
   'hm-2019-news-briefs-nd19': {
     title: 'Tackling harassment, athletics, and barriers to foreign scholars and students',
@@ -1810,6 +1841,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'News Briefs, November–December 2019 issue; the item is headed “Epstein Exposure”. Cited for the date of the General Counsel’s letter, 20 September 2019, and its quotation from that letter.',
+    checked: '2026-12-22',
   },
   'hm-2020-news-briefs-so20': {
     title: 'New Harvard gift policy and more',
@@ -1820,6 +1852,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'News Briefs, September–October 2020 issue. Quotes Harvard’s gift policy guide and a Harvard Gazette interview; neither was read.',
+    checked: '2026-12-22',
   },
   'hm-2020-extensive-reach': {
     title: 'Jeffrey Epstein’s Harvard ties detailed in official report',
@@ -1830,6 +1863,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Print account in the July–August 2020 issue. Cited only for its statement that Dr Kosslyn left Harvard’s faculty in 2011.',
+    checked: '2026-12-22',
   },
   'globe-2019-harvard-man': {
     title: 'How Jeffrey Epstein made himself into a ‘Harvard man’',
@@ -1840,6 +1874,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Cited only for Alan Dershowitz’s statements about seminars and about his professional relationship with Epstein, for Elisa New’s statement to WBUR as the Globe relays it, and for the Hasty Pudding Institute’s non-response. Nothing else in the article about any person is used. The page metadata gives 12 July 2019 00:42 UTC, which is the evening of 11 July in Boston; the web address carries 11 July.',
+    checked: '2026-12-22',
   },
   'globe-2025-report-omitted-gift': {
     title: 'Jeffrey Epstein helped broker a major gift for Larry Summers’ wife. She said it ‘changed everything’ for her at Harvard.',
@@ -1850,6 +1885,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Cited on /harvard-reviews/ only for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer. Its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.',
+    checked: '2026-12-22',
   },
   'crimson-2025-maxwell-interview': {
     title: '[Article of 2 September 2025 on the Justice Department’s release of the transcript of an interview with Ghislaine Maxwell, cited only for three passages about people already named on this site]',
@@ -1860,6 +1896,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Published 2 September 2025 according to the page’s metadata; the web address is dated 3 September 2025. The headline is not reproduced here because it concerns a part of the article that this site does not use. Cited only for the release of the transcript and for what the article reports Maxwell as saying about Martin Nowak, Lawrence Summers and Leslie Wexner, always with the Crimson’s own caution that her credibility “remains in question”. Nothing else in the article is used. The transcript itself was not read.',
+    checked: '2026-12-22',
   },
   'crimson-2025-summers-wing-man-mentee': {
     title: 'As Summers Sought Clandestine Relationship With Woman He Called a Mentee, Epstein Was His ‘Wing Man’',
@@ -1870,6 +1907,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Published 16 November 2025 according to the page’s metadata; the web address is dated 17 November 2025. Cited only for one sentence giving the response of Mr Summers’s spokesperson. The article quotes personal messages and names a person whom this site does not name; none of that is used.',
+    checked: '2026-12-22',
   },
   'crimson-2025-warren-summers': {
     title: 'Sen. Elizabeth Warren Urges Harvard to Cut Ties With Summers After Epstein Emails Surface',
@@ -1880,6 +1918,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Published 17 November 2025 according to the page’s metadata; the web address is dated 18 November 2025. Relays a statement that Senator Warren made to CNN, whose own article is cnn-2025-11-17-summers-ashamed. Cited only for that statement and for the non-responses of Harvard and of Mr Summers. Its account of personal messages is not used.',
+    checked: '2026-12-22',
   },
   'crimson-2026-wexner-deposition-interview': {
     title: 'Wexner Calls Congressional Epstein Deposition ‘Silly,’ Says Democrats Used It as ‘Photo Op’',
@@ -1890,5 +1929,6 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'An interview with Leslie Wexner given on Wednesday 17 June 2026. After publication the Crimson added a statement from a spokesperson for Representative Yassamin Ansari; it must accompany any use of Mr Wexner’s account of a lawmaker leaving the deposition. Also cited for one sentence about Lawrence Summers. What the article says about campaign contributions and about other people is not used.',
+    checked: '2026-12-22',
   },
 };

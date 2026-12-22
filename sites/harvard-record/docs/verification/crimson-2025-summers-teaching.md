@@ -5,10 +5,12 @@
 **Source:** Summers Will Not Finish Semester of Teaching as Harvard Investigates Epstein Ties
 **Publisher:** The Harvard Crimson  
 **Author:** Dhruv T. Patel and Cam N. Srivastava
-**Date:** 2025-11-20  
+**Date:** 2025-11-19  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/11/20/summers-leaves-teaching-at-harvard/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 19 November 2025 according to the page’s metadata; the web address is dated 20 November 2025.
 
 ## Before you start
 

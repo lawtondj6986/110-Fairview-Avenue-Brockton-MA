@@ -85,11 +85,11 @@ Also rests on: crimson-2020-report
 
 ### A-04 · Verified implementation · graded A2
 
-> The Crimson reported, from the report, that at the request of Epstein’s publicist the Program posted links to his foundations’ websites and in 2014 added a page about him, both approved by Professor Nowak. Harvard Magazine, quoting the report, says the page was taken down after sexual assault survivor advocates contacted the Program and President Faust’s office in October 2014.
+> The Crimson reported, from the report, that at the request of Epstein’s publicist the Program posted links to his foundations’ websites and in 2014 added a page about him, both approved by Professor Nowak. The Boston Globe’s account of the report dates the first request to 2013. Harvard Magazine, quoting the report, says the page was taken down after sexual assault survivor advocates contacted the Program and President Faust’s office in October 2014.
 
-Caveat that must travel with it: The sources read do not give the year the links were posted. The Crimson reported that investigators found no evidence that University or Faculty administrators knew of the postings.
+Caveat that must travel with it: Corrected on 22 December 2026: this row said the sources read do not give the year the links were posted. The Globe dates the publicist’s first request to 2013; no source read says when the links first appeared. The Globe also quotes the report: “PED removed the Epstein page from its website after PED and Harvard received complaints in 2014 from a sexual assault survivor’s group,”. The Crimson reported that investigators found no evidence that University or Faculty administrators knew of the postings.
 
-Also rests on: crimson-2020-report
+Also rests on: crimson-2020-report, globe-2020-seven-things
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -229,13 +229,13 @@ Also rests on: bacow-2020
 
 **8. /harvard-reviews/**
 
-> The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag.
+> The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The Boston Globe described the document in 2020 as “The 27-page report”, and in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. The length and that description of its authors are the Globe’s.
 
 - [ ] Supported by the document as written.
 
 **9. /harvard-reviews/**
 
-> The Program. On the day of the report the Dean of the Faculty of Arts and Sciences placed Professor Nowak on paid administrative leave pending a review, and wrote that he would be “afforded appropriate participation in the FAS process.” In March 2021 the Dean announced that he had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program would be closed. Professor Nowak did not respond to the Crimson’s requests for comment in May 2020 or March 2021. He told the Boston Globe in 2026: “I had no knowledge of his crimes.” The sequence is set out on the Program for Evolutionary Dynamics page.
+> The Program. On the day of the report the Dean of the Faculty of Arts and Sciences placed Professor Nowak on paid administrative leave pending a review, and wrote that he would be “afforded appropriate participation in the FAS process.” In March 2021 the Dean announced that he had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program would be closed. Professor Nowak did not respond to the Crimson’s requests for comment in May 2020 or March 2021. He did make a statement on 26 March 2021, which the Boston Globe and Inside Higher Ed carried. In it he said: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe also quoted his lawyer: “It is a tired truth of organizational dynamics that individuals, and not institutions, are too often left alone to take responsibility when things go wrong,” she said. He told the Boston Globe in 2026: “I had no knowledge of his crimes.” The sequence is set out on the Program for Evolutionary Dynamics page.
 
 - [ ] Supported by the document as written.
 
@@ -247,7 +247,7 @@ Also rests on: bacow-2020
 
 **11. /program-for-evolutionary-dynamics/**
 
-> Harvard’s 2020 report could not be retrieved for this edition. Statements about it rest on three documents that reproduce or quote it: the President’s message, which appends the General Counsel’s cover letter, Harvard Magazine’s account, which reproduces three letters and quotes the report, and the Crimson’s account. Where a detail comes from only one of them, the text says which.
+> Harvard’s 2020 report could not be retrieved for this edition. Statements about it rest on three documents that reproduce or quote it: the President’s message, which appends the General Counsel’s cover letter, Harvard Magazine’s account, which reproduces three letters and quotes the report, and the Crimson’s account. Where a detail comes from only one of them, the text says which. Two Boston Globe articles of the same day also quote the report. A passage taken from them is the report as quoted by the Globe.
 
 - [ ] Supported by the document as written.
 
@@ -265,13 +265,13 @@ Also rests on: bacow-2020
 
 **14. /program-for-evolutionary-dynamics/**
 
-> An office. The report says Epstein and his assistants had a key to Office 610, “which PED referred to as ‘Jeffrey’s Office’”. It records two accounts of the room. The Crimson quotes it: “PED made Office 610 available to other visitors from time to time, and Professor Nowak informed us that, in his view, the office was only nominally Epstein’s and that it was simply a visitor’s office”. It continues: “But others who worked at PED, where office space was often scarce, generally did not view it as interchangeable with other offices, and believed it was reserved for Epstein’s use when he came.” The report adds that until 2017 the Program kept a Harvard telephone line in that office identified as Epstein’s, and removed it that year to cut costs.
+> An office. The report says Epstein and his assistants had a key to Office 610, “which PED referred to as ‘Jeffrey’s Office’”. It records two accounts of the room. The Crimson quotes it: “PED made Office 610 available to other visitors from time to time, and Professor Nowak informed us that, in his view, the office was only nominally Epstein’s and that it was simply a visitor’s office”. It continues: “But others who worked at PED, where office space was often scarce, generally did not view it as interchangeable with other offices, and believed it was reserved for Epstein’s use when he came.” The report adds that until 2017 the Program kept a Harvard telephone line in that office identified as Epstein’s, and removed it that year to cut costs. The Boston Globe wrote that Epstein “decorated it with his own rug and photographs.” Those are the Globe’s words, not a quotation from the report; the sentence names no source of its own, and the sentences on either side of it cite the report.
 
 - [ ] Supported by the document as written.
 
 **15. /program-for-evolutionary-dynamics/**
 
-> A web presence. The Crimson reported, from the report, that Epstein’s publicist asked the Program to post links to the websites of Epstein’s charitable foundations on its Harvard website, and in 2014 asked that Epstein be featured on a full page, and that Professor Nowak approved both requests. The sources read do not give the year the links were posted. The report says the page “included his photograph, a biography, and links to Epstein’s own websites” and was reached by a tab labelled “Friends”, on which Epstein was the only entry. Harvard Magazine quotes the report: “In October 2014, sexual assault survivor advocates contacted both PED and President Faust’s office about Epstein’s page on the PED site. In response, PED took the page down.” The Crimson reported that the investigators found no evidence that University or Faculty of Arts and Sciences administrators knew about the postings.
+> A web presence. The Crimson reported, from the report, that Epstein’s publicist asked the Program to post links to the websites of Epstein’s charitable foundations on its Harvard website, and in 2014 asked that Epstein be featured on a full page, and that Professor Nowak approved both requests. The Boston Globe’s account of the report dates the first request to 2013 and the request for a full page to 2014. The sources read do not say when the links first appeared. The report says the page “included his photograph, a biography, and links to Epstein’s own websites” and was reached by a tab labelled “Friends”, on which Epstein was the only entry. Harvard Magazine quotes the report: “In October 2014, sexual assault survivor advocates contacted both PED and President Faust’s office about Epstein’s page on the PED site. In response, PED took the page down.” The Globe quotes another sentence of the report on the same point: “PED removed the Epstein page from its website after PED and Harvard received complaints in 2014 from a sexual assault survivor’s group,”. The Crimson reported that the investigators found no evidence that University or Faculty of Arts and Sciences administrators knew about the postings.
 
 - [ ] Supported by the document as written.
 
@@ -283,7 +283,7 @@ Also rests on: bacow-2020
 
 **17. /program-for-evolutionary-dynamics/**
 
-> The same day Dean Claudine Gay wrote that the actions of Professor Nowak “as described in the report warrant review to determine whether FAS policies and standards of professional conduct were violated”, and that he had been placed on paid administrative leave. She wrote that she had “assured him that he will be afforded appropriate participation in the FAS process”. The leave was pending that review. It was not a finding. The Crimson reported that Professor Nowak did not respond to a request for comment.
+> The same day Dean Claudine Gay wrote that the actions of Professor Nowak “as described in the report warrant review to determine whether FAS policies and standards of professional conduct were violated”, and that he had been placed on paid administrative leave. She wrote that she had “assured him that he will be afforded appropriate participation in the FAS process”. The leave was pending that review. It was not a finding. The Crimson reported that Professor Nowak did not respond to a request for comment. The Boston Globe reported the same of its own requests.
 
 - [ ] Supported by the document as written.
 
@@ -337,7 +337,7 @@ Also rests on: bacow-2020
 
 **26. /comparison/ (Institutional response; Harvard)**
 
-> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation. He did not respond to the Crimson’s requests for comment.
+> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation. He did not respond to the Crimson’s requests for comment. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 

@@ -24,7 +24,9 @@
 
 > STAT reported, from interviews with lab members and emails it obtained, that in summer 2013 a push to prioritise Epstein’s Personal Genome Project sample set off a crisis in the Church lab and that internal pushback stopped any special treatment.
 
-Caveat that must travel with it: Article read only in part. Neither the visible text nor the Globe’s excerpt says who asked for priority. George Church’s response, from the Globe’s excerpt, is in G-23.
+Caveat that must travel with it: Article read only in part. The visible text and the Globe’s excerpt say only that “another member of the team was pushing to prioritize” the sample; neither names that person. George Church’s response, from the Globe’s excerpt, is in G-23.
+
+Also rests on: globe-2026-church-tissue
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -48,9 +50,9 @@ Also rests on: stat-2026-mystery
 
 > STAT stated that Justice Department files show George Church received funding from Epstein or through his associates in the years immediately following 2013.
 
-Caveat that must travel with it: Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible.
+Caveat that must travel with it: Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible in the STAT text or the Globe’s excerpt of it.
 
-Also rests on: globe-2026-spotlight
+Also rests on: globe-2026-church-tissue, globe-2026-spotlight, cnn-2026-donations
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

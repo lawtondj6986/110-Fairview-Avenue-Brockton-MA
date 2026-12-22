@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### F-10 · Verified implementation · graded A2
 
@@ -53,6 +53,19 @@ Also rests on: bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### A-14 · Verified implementation · graded A2
+
+> The Boston Globe quotes Harvard’s 2020 report as having “found no evidence that Epstein engaged with Harvard students when he came to these meetings, although he did attend one of Professor Nowak’s undergraduate math classes.”
+
+Caveat that must travel with it: The sentence is quoted from the report by the Boston Globe; the report itself was not read. No source read dates the class. See A-06 for the cover letter’s narrower sentence about undergraduates.
+
+Also rests on: globe-2020-seven-things
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (3)
 
 **1. /before-2008/**
@@ -63,7 +76,7 @@ Also rests on: bacow-2020
 
 **2. /program-for-evolutionary-dynamics/**
 
-> The cover letter says: “We did not find evidence that Epstein engaged with undergraduate students during these visits (or during his time as a Visiting Fellow).” That sentence is limited to undergraduates and to what the review could find. A Crimson article of 2 May 2020 describes the report as finding “no evidence that Epstein interacted with Harvard students during his approximately 40 visits, though he did attend one of Nowak’s undergraduate math classes”. It gives no date for the class.
+> The cover letter says: “We did not find evidence that Epstein engaged with undergraduate students during these visits (or during his time as a Visiting Fellow).” That sentence is limited to undergraduates and to what the review could find. A Crimson article of 2 May 2020 describes the report as finding “no evidence that Epstein interacted with Harvard students during his approximately 40 visits, though he did attend one of Nowak’s undergraduate math classes”. It gives no date for the class. The Boston Globe prints the report’s own words: the report, it wrote, “found no evidence that Epstein engaged with Harvard students when he came to these meetings, although he did attend one of Professor Nowak’s undergraduate math classes.”
 
 - [ ] Supported by the document as written.
 

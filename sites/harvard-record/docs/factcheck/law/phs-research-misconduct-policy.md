@@ -5,12 +5,12 @@
 **File:** `src/content/law/phs-research-misconduct-policy.md`  
 **Page:** `/law/phs-research-misconduct-policy/`  
 **Group:** Federal  
-**Risk score:** 82
+**Risk score:** 100
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (8)
 
 1. Part 93 of Title 42 of the Code of Federal Regulations sets out the Public Health Service policies on research misconduct.
    - Flags: Other number
@@ -28,15 +28,19 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-5. The rule is at 42 C.F.R.
+5. The Office of Research Integrity in the Department of Health and Human Services oversees the system (42 U.S.C. § 289b).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. The current text was published in the Federal Register on 17 September 2024 (89 FR 76295) and replaced an earlier version.
+6. The rule is at 42 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The current text was published in the Federal Register on 17 September 2024 (89 FR 76295) and replaced an earlier version.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-7. Section 93.75 deals with how the effective date applies to proceedings.
+8. Section 93.75 deals with how the effective date applies to proceedings.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

@@ -5,26 +5,46 @@
 **File:** `src/content/law/program-participation-agreement.md`  
 **Page:** `/law/program-participation-agreement/`  
 **Group:** Federal  
-**Risk score:** 70
+**Risk score:** 175
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (9)
 
 1. Title IV of the Higher Education Act of 1965 authorizes the main federal student aid programs, including Pell Grants, federal student loans and federal work-study.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The statutory requirements are in 20 U.S.C. § 1094.
+2. The Department of Education in turn certifies the institution to participate for a period of no more than six years (34 C.F.R. § 668.13(b)), after which the institution must apply for recertification.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-3. The regulation is 34 C.F.R. § 668.14.
+3. For the federal direct loan program it can include approved institutions outside the United States (20 U.S.C. § 1002(a)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. The fine, limitation, suspension and termination procedures are in Subpart G of 34 C.F.R.
+4. Section 1094 contains no provision letting students, employees or the public sue an institution for breaching the agreement.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+5. A separate statute, the False Claims Act, imposes liability for knowingly false claims for federal money and lets a private person sue in the government's name (31 U.S.C. §§ 3729 and 3730).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. The statute sets a ceiling of $25,000 (§ 1094(c)(3)(B)), and the regulation states the figure as adjusted for inflation (§ 668.84).
+   - Flags: Legal citation, Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The statutory requirements are in 20 U.S.C. § 1094.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. The regulation is 34 C.F.R. § 668.14.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. The fine, limitation, suspension and termination procedures are in Subpart G of 34 C.F.R.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

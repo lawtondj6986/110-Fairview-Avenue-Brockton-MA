@@ -5,22 +5,50 @@
 **File:** `src/content/law/territorial-tax-incentive-programs.md`  
 **Page:** `/law/territorial-tax-incentive-programs/`  
 **Group:** Other  
-**Risk score:** 46
+**Risk score:** 226
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (3)
+## Statements to check (10)
 
-1. Since a 2004 change in the law, a person must generally meet three tests for the tax year: a presence test based on days physically spent in the territory, a requirement of no tax home outside the territory, and a requirement of no closer connection to the United States or a foreign country than to the territory.
-   - Flags: Date or year, Other number
+1. Under 26 U.S.C. § 933, an individual who is a bona fide resident of Puerto Rico for the entire tax year excludes from federal gross income the income derived from sources within Puerto Rico.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-2. The same 2004 legislation tightened the sourcing rules so that, in general, income that would be treated as United States source income, or as effectively connected with a business in the United States, under ordinary principles is not treated as territorial income.
-   - Flags: Date or year, Other number
+2. Under 26 U.S.C. § 932(c), an individual who is a bona fide resident of the Virgin Islands for the entire tax year files with the Virgin Islands, reports income from all sources and pays the tax there.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-3. The federal provisions are 26 U.S.C. § 932 (Virgin Islands coordination), § 933 (Puerto Rico source income), § 934 (limits on reduction of Virgin Islands tax) and § 937 (residence and source rules), with regulations under each.
+3. Section 934 forbids the Virgin Islands from reducing or remitting that tax, but it allows reductions for income from sources within the Virgin Islands or effectively connected with a trade or business there.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+4. Section 937(a), added on 22 October 2004, sets three tests for the tax year, subject to exceptions in regulations.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+5. The person must be present in the territory for at least 183 days, must have no tax home outside it, and must have no closer connection to the United States or a foreign country than to the territory.
+   - Flags: Deadline or period, Threshold or count, Other number
+   - [ ] Confirmed. Source: ______
+
+6. Under § 937(b), also added in 2004, income treated as United States source income, or as effectively connected with a trade or business in the United States, is not treated as territorial income.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+7. Under the general source rule, compensation for services performed in the United States is United States source income (26 U.S.C. § 861(a)(3)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. A person who takes the position that they became, or ceased to be, a bona fide resident of a territory must file notice of that position (26 U.S.C. § 937(c)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. Failure to do so carries a penalty of $1,000 unless there was reasonable cause (26 U.S.C. § 6688).
+   - Flags: Legal citation, Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+10. The federal provisions are 26 U.S.C. § 932 (Virgin Islands coordination), § 933 (Puerto Rico source income), § 934 (limits on reduction of Virgin Islands tax) and § 937 (residence and source rules), with regulations under each, including 26 C.F.R. §§ 1.937-1 to 1.937-3.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

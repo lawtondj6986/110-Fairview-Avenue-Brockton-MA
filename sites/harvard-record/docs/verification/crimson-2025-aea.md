@@ -5,10 +5,12 @@
 **Source:** American Economic Association Imposes Lifetime Membership Ban on Summers Over Epstein Revelations
 **Publisher:** The Harvard Crimson  
 **Author:** Dhruv T. Patel and Cam N. Srivastava
-**Date:** 2025-12-03  
+**Date:** 2025-12-02  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/12/3/aea-summers-ban/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 2 December 2025 according to the page’s metadata; the web address is dated 3 December 2025.
 
 ## Before you start
 

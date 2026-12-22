@@ -5,10 +5,12 @@
 **Source:** Bill Clinton Says Larry Summers Introduced Him to Epstein in House Testimony
 **Publisher:** The Harvard Crimson  
 **Author:** Hugo C. Chiasson and Elise A. Spenner
-**Date:** 2026-03-03  
+**Date:** 2026-03-02  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/3/3/clinton-summers-epstein-deposition/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 2 March 2026 according to the page’s metadata; the web address is dated 3 March 2026.
 
 ## Before you start
 

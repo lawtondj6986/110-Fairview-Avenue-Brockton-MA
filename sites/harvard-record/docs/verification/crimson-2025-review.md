@@ -5,10 +5,12 @@
 **Source:** Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates
 **Publisher:** The Harvard Crimson  
 **Author:** Dhruv T. Patel and Cam N. Srivastava
-**Date:** 2025-11-19  
+**Date:** 2025-11-18  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 18 November 2025 according to the page’s metadata; the web address is dated 19 November 2025.
 
 ## Before you start
 
@@ -16,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (5)
 
 ### H-15 · Verified implementation · graded A2
 
@@ -33,7 +35,7 @@ Also rests on: hm-2026-probe
 
 ### N-21 · Verified implementation · graded A2
 
-> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 12 June 2026.
+> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 11 June 2026.
 
 Caveat that must travel with it: No findings from the review appear in the sources checked.
 
@@ -64,6 +66,19 @@ Also rests on: crimson-2026-probe, hm-2026-probe
 Caveat that must travel with it: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment, and neither did a University spokesperson.
 
 Also rests on: crimson-2025-poetry
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### H-37 · Documented activity · graded A2
+
+> The Crimson reported that at the same meeting the Dean of the Graduate School of Arts and Sciences, Emma Dench, said of Visiting Fellow appointments: “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean, and the GSAS Dean may consult with other faculty as the Dean deems appropriate,”.
+
+Caveat that must travel with it: Corrected on 22 December 2026: the page said no source describing the revised Visiting Fellow procedures had been found. This is the Dean’s description as the Crimson reported it; the written policy was not read.
+
+Also rests on: crimson-2021-faculty-meeting
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -116,7 +131,7 @@ Also rests on: crimson-2025-poetry
 
 **8. /harvard-reviews/**
 
-> Visiting Fellows. The Crimson reported in November 2025 that, in response to the 2020 report, Harvard had agreed to revise its procedures for appointing visiting fellows. We found no source that describes the revised procedures.
+> Visiting Fellows. The Crimson reported in November 2025 that, in response to the 2020 report, Harvard had agreed to revise its procedures for appointing visiting fellows. The Crimson’s report of a meeting of the Faculty of Arts and Sciences on Tuesday 4 May 2021 describes the change. Emma Dench, the Dean of the Graduate School of Arts and Sciences, said the School had previously had requirements that technically prevented Epstein from being eligible for a visiting fellowship, but had lacked “safeguards” at the time of his appointment to review requested exceptions. “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean, and the GSAS Dean may consult with other faculty as the Dean deems appropriate,” she said. That is the Dean’s description, as the Crimson reported it. We have not seen the written policy.
 
 - [ ] Supported by the document as written.
 

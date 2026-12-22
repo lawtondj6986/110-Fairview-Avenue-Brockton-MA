@@ -26,15 +26,15 @@ A Harvard-affiliated student and alumni organisation that received gifts from Ep
 
 The site summarizes the record as follows:
 
-> The Crimson reports at least $375,000 from Epstein’s charities between 2013 and 2019. The Institute says it has given more than that amount to other organisations.
+> The Crimson reports at least $375,000 from Epstein’s charities between 2013 and 2019. The Institute says it has given more than that amount to other organisations. The Crimson reported that on 7 October 2019, after a petition by undergraduates, it announced a $50,000 donation to Girls Educational and Mentoring Services.
 
 It also states what the record does not say:
 
-> The recipients, amounts and dates of those redirected donations, beyond one $50,000 gift, have not been published.
+> The recipients, amounts and dates of those redirected donations have not been published, beyond one $50,000 donation to Girls Educational and Mentoring Services announced on 7 October 2019.
 
 It records this response from you:
 
-> Its graduate board said donations “are fungible” and that the Institute “has donated well over the amount of the donations in question to worthy organizations.” The New York Times reported in July 2026 that its governing board did not reply to requests for comment, and that a Harvard spokesperson said the University played “no role in its management or governance.”
+> Its graduate board said donations “are fungible” and that the Institute “has donated well over the amount of the donations in question to worthy organizations.” The New York Times reported in July 2026 that its governing board did not reply to requests for comment, and that a Harvard spokesperson said the University played “no role in its management or governance.” The Crimson reported in October 2019 that its spokesperson did not respond to requests for comment on whether criticism had prompted that announcement, and the Boston Globe reported in July 2019 that it did not respond to requests for comment.
 
 ## The individual statements and their sources
 
@@ -57,6 +57,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: A petition is not a formal denaming request. Farkas told the Times that naming the hall after his late father “is and always will be one of my proudest moments”; the Times wrote that he “has never been accused of any criminal behavior or charged with any crime.” The Institute’s governing board did not reply to the Times.
    - Source: Should Epstein’s friends be punished? An elite Harvard club is torn. (The Boston Globe (republishing The New York Times), 2026) https://www.bostonglobe.com/2026/07/15/nation/should-epsteins-friends-be-punished-an-elite-harvard-club-is-torn/
+
+5. The Crimson reported that on Monday 7 October 2019, after an August 2019 petition by undergraduates in Hasty Pudding Theatricals, the Hasty Pudding Institute announced a $50,000 donation to Girls Educational and Mentoring Services.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Corrected on 22 December 2026: the page said only that the Institute disclosed a $50,000 donation to an anti-trafficking organisation after a petition, without the recipient or the date. The Institute’s spokesperson and the Theatricals’ president did not respond to the Crimson’s requests for comment on whether criticism prompted the announcement. The press release was not read.
+   - Sources: Hasty Pudding Donates to Anti-Sex Trafficking Nonprofit Following Criticism of Epstein Donations (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/10/hpt-donates-after-epstein-petition/; Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/
 
 These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/
 

@@ -5,12 +5,12 @@
 **Source:** Harvard Endowment Appoints 3 New Directors, Including JPMorgan Exec Who Managed Epstein’s Bank Accounts
 **Publisher:** The Harvard Crimson  
 **Author:** Saketh Sundar
-**Date:** 2025-12-01  
+**Date:** 2025-11-30  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/12/1/hmc-new-directors-2025/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Date taken from the web address. Used only for one sentence about a gift from Leon Black. The article’s main subject is not covered on this site.
+**Note on this source:** Used only for one sentence about a gift from Leon Black. The article’s main subject is not covered on this site. Published 30 November 2025 according to the page’s metadata; the web address is dated 1 December 2025.
 
 ## Before you start
 
@@ -22,7 +22,7 @@
 
 ### D-14 · Documented activity · graded A2
 
-> A Crimson article of 1 December 2025 states, in the newspaper’s own words, that a gift from Leon Black brokered by Epstein funded the work of Professor Elisa New.
+> A Crimson article of 30 November 2025 states, in the newspaper’s own words, that a gift from Leon Black brokered by Epstein funded the work of Professor Elisa New.
 
 Caveat that must travel with it: One sentence in an article on another subject, with no amount, date or document cited and no comment from Mr Black or Professor New. It does not say whether this is the support Harvard Magazine’s 2020 summary describes, which names no faculty member.
 
@@ -35,7 +35,7 @@ Caveat that must travel with it: One sentence in an article on another subject, 
 
 **1. /donor-pathways/**
 
-> A Crimson article of 1 December 2025, on another subject, states the point in the newspaper’s own words: “A gift from Black brokered by Epstein funded the work of English professor emerita Elisa F. New, who is married to Summers.” The article gives no amount or date for the gift, cites no document for the sentence, and records no comment on it from Mr Black or Professor New. It does not say whether this gift is among the support that Harvard Magazine’s 2020 summary describes. Harvard Magazine’s summary remains silent on which faculty member that support went to.
+> A Crimson article of 30 November 2025, on another subject, states the point in the newspaper’s own words: “A gift from Black brokered by Epstein funded the work of English professor emerita Elisa F. New, who is married to Summers.” The article gives no amount or date for the gift, cites no document for the sentence, and records no comment on it from Mr Black or Professor New. It does not say whether this gift is among the support that Harvard Magazine’s 2020 summary describes. Harvard Magazine’s summary remains silent on which faculty member that support went to.
 
 - [ ] Supported by the document as written.
 

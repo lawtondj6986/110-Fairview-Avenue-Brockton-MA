@@ -5,12 +5,12 @@
 **File:** `src/content/law/freedom-of-information-act.md`  
 **Page:** `/law/freedom-of-information-act/`  
 **Group:** Federal  
-**Risk score:** 67
+**Risk score:** 103
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (7)
 
 1. The Freedom of Information Act (FOIA), first enacted in 1966, gives any person the right to request records from a federal agency.
    - Flags: Date or year, Other number
@@ -24,11 +24,19 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. A response of "no records" is sometimes read as proof that something never happened.
+4. The Act applies to agency records, and its definition of an agency covers bodies of the federal executive branch (§ 552(f)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+5. A narrow provision in federal grant rules (2 C.F.R. § 200.315(e)) allows requests, through the funding agency, for research data that relate to published findings produced under a federal award and that the government used in developing an agency action that has the force and effect of law.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. A response of "no records" is sometimes read as proof that something never happened.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-5. The statute is 5 U.S.C. § 552.
+7. The statute is 5 U.S.C. § 552.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

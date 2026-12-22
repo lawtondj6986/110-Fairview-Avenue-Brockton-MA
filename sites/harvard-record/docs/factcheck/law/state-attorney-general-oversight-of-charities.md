@@ -5,12 +5,12 @@
 **File:** `src/content/law/state-attorney-general-oversight-of-charities.md`  
 **Page:** `/law/state-attorney-general-oversight-of-charities/`  
 **Group:** Other  
-**Risk score:** 48
+**Risk score:** 36
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (5)
 
 1. To fill that gap, the law of nearly every state gives a public official the power to represent the public's interest in charitable assets.
    - Flags: Absolute statement
@@ -20,19 +20,15 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. Some states have specific rules for hospitals and, more recently, for colleges in financial distress.
-   - Flags: Recent change (may be out of date)
+3. Federal law requires the tax authority to notify the appropriate state officer of certain actions, such as a refusal to recognize an organization as exempt, and permits it to share certain other information (26 U.S.C. § 6104(c)).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 4. It is often assumed that the Internal Revenue Service is the only regulator of charities.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-5. The federal provision on sharing tax information with state charity officials is 26 U.S.C. § 6104(c).
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-6. See also the UPMIFA and Form 990 explainers.
+5. See also the UPMIFA and Form 990 explainers.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

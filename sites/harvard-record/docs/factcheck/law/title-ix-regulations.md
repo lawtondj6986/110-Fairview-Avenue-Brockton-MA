@@ -5,12 +5,12 @@
 **File:** `src/content/law/title-ix-regulations.md`  
 **Page:** `/law/title-ix-regulations/`  
 **Group:** Federal  
-**Risk score:** 158
+**Risk score:** 194
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (12)
 
 1. The regulations in 34 C.F.R.
    - Flags: Legal citation, Other number
@@ -36,19 +36,27 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. The source notes in Part 106 record amendments published on 19 May 2020, 29 April 2024 and 29 September 2026.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-8. A document from before the 2020 amendments reflects earlier guidance, which worked differently.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-9. Read the current text of 34 C.F.R.
+7. The procedures are those of 34 C.F.R.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-10. Key sections are § 106.30 (definitions), § 106.44 (response) and § 106.45 (grievance process).
+8. Part 100, which § 106.81 adopts.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. The source notes in Part 106 record amendments published on 19 May 2020, 29 April 2024 and 29 September 2026.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+10. A document from before the 2020 amendments predates the text described here.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+11. Read the current text of 34 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. Key sections are § 106.30 (definitions), § 106.44 (response) and § 106.45 (grievance process).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

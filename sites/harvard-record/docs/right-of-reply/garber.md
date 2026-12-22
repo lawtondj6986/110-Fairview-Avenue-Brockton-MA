@@ -26,7 +26,7 @@ Provost in 2020 and chair of the Gift Policy Committee; president in 2026 and ad
 
 The site summarizes the record as follows:
 
-> He led the gift policy work after the 2020 report and described the guide as a living document.
+> He led the gift policy work after the 2020 report and described the guide as a living document. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide.
 
 It also states what the record does not say:
 
@@ -36,13 +36,18 @@ It also states what the record does not say:
 
 1. Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: The two Crimson articles differ on the release date (30 June 2020 against late May 2020).
-   - Sources: Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/; Student Groups Call For Increased Transparency in Harvard’s New Gift Policies (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/
+   - It adds this caveat: Three Crimson articles bear on the release date: one of 1 July 2020 describes a release on 30 June 2020, one of 2020 says late May, and one of 5 May 2021 says May 2020. Corrected on 22 December 2026: the page said the difference between the first two was unresolved; it now gives the third account. A dated copy of the guide was not seen.
+   - Sources: Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/; Student Groups Call For Increased Transparency in Harvard’s New Gift Policies (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/; Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/
 
 2. In a letter of 17 June 2026 the ranking Democrat on the House Judiciary Committee asserted that Harvard’s earlier investigations were incomplete and asked Harvard for seven categories of records, including any review reports, by 1 July 2026.
    - The site classes this as: documented activity.
    - It adds this caveat: Assertions by the letter’s author, a minority member; not findings and not a subpoena. The letter dates Harvard’s reviews to 2008 and 2019, which differs from Harvard’s account. No report found of whether Harvard provided records.
    - Sources: Letter to Dr. Alan M. Garber, President, Harvard University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf; Raskin Slams Harvard’s Epstein Probes, Demands Records From University (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/17/raskin-slams-harvard-epstein-probes/; Judiciary Democrats Expand Investigation Into How Epstein Leveraged Ties to Universities to Further His Crimes and Lure Victims (U.S. House Committee on the Judiciary, Democrats, 2026) https://democrats-judiciary.house.gov/media-center/press-releases/judiciary-democrats-expand-investigation-into-how-epstein-leveraged-ties-to-universities-to-further-his-crimes-and-lure-victims
+
+3. In an interview on Thursday 24 October 2019 Provost Alan Garber, chair of the Gift Policy Committee, told the Crimson there “may well” be occasions when a gift should be returned; the Crimson reported that a University spokesperson “again declined to provide information about the committee for this story.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: The Crimson reported that the spokesperson had declined in May 2019 to provide a copy of the gift policy or the names of the committee’s members. The spokesperson is not named on this site.
+   - Source: Provost Garber Calls for ‘Principled Approach’ to Reviewing Gifts (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/29/garber-gift-review/
 
 These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/
 

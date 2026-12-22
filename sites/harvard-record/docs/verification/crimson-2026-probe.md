@@ -46,7 +46,7 @@ Also rests on: hm-2026-probe
 
 ### N-21 · Verified implementation · graded A2
 
-> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 12 June 2026.
+> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 11 June 2026.
 
 Caveat that must travel with it: No findings from the review appear in the sources checked.
 
@@ -137,7 +137,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **5. /donors-and-community/**
 
-> The Crimson’s articles do not describe the document identically. The 11 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
+> The Crimson’s articles do not describe the document identically. The 10 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
 
 - [ ] Supported by the document as written.
 
@@ -155,7 +155,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **8. /donors-and-community/**
 
-> Reported dealings with Epstein. On 31 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It reports no gift, payment or business between the two men.
+> Reported dealings with Epstein. On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It reports no gift, payment or business between the two men.
 
 - [ ] Supported by the document as written.
 

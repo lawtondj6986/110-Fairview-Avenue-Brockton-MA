@@ -22,11 +22,11 @@
 
 ### B-04 · Documented activity · graded A2
 
-> Two Crimson articles mention $30 million: one (2019) as donations “pledged” to individual researchers, one (2025) as “a $30 million gift in 2003”. Harvard’s review records $6.5 million received in 2003.
+> Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s review records $6.5 million received in 2003.
 
-Caveat that must travel with it: A pledge is not a gift. No source read records $30 million as received.
+Caveat that must travel with it: A pledge is not a gift. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s review both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
 
-Also rests on: crimson-2019-pudding-new, bacow-2020
+Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2019-pudding-new, bacow-2020
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -37,7 +37,7 @@ Also rests on: crimson-2019-pudding-new, bacow-2020
 
 **1. /before-2008/**
 
-> A Crimson article of November 2025 refers to “a $30 million gift in 2003.” An earlier Crimson article, from April 2019, says Epstein had “pledged donations of up to $30 million to individual researchers.” A pledge is not a gift. The amount Harvard’s review records as received in 2003 for the Program for Evolutionary Dynamics is $6.5 million.
+> Later Crimson articles use both descriptions. One of December 2018 says he “pledged a $30 million donation to Harvard”. One of April 2019 says he had “pledged donations of up to $30 million to individual researchers.” One of November 2025 refers to “a $30 million gift in 2003.” A pledge is not a gift. The amount Harvard’s review records as received in 2003 for the Program for Evolutionary Dynamics is $6.5 million. No source read for this page says that the review of the Program’s progress took place, or that Epstein paid more than $6.5 million of the $30 million.
 
 - [ ] Supported by the document as written.
 

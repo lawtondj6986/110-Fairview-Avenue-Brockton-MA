@@ -47,7 +47,7 @@ Caveat that must travel with it: The article does not name the bill, give its de
 
 **3. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 12 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 19 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source we found through 15 December 2026 reports a published report, interim findings or a completion date.
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source we found through 15 December 2026 reports a published report, interim findings or a completion date.
 
 - [ ] Supported by the document as written.
 

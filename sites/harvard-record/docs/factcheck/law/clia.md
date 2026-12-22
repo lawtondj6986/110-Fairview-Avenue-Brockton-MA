@@ -5,26 +5,46 @@
 **File:** `src/content/law/clia.md`  
 **Page:** `/law/clia/`  
 **Group:** Federal  
-**Risk score:** 70
+**Risk score:** 163
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (9)
 
 1. The Clinical Laboratory Improvement Amendments of 1988, known as CLIA, set federal quality standards for laboratory testing of human specimens.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The statute is 42 U.S.C. § 263a.
+2. For laboratories that are not accredited, the statute sets inspection every two years or as often as the Secretary finds necessary (§ 263a(g)).
+   - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+3. If a laboratory no longer substantially meets the requirements, the intermediate sanctions are directed plans of correction, civil money penalties of up to $10,000 for each violation or each day of substantial noncompliance, and payment for the costs of on-site monitoring (§ 263a(h)).
+   - Flags: Legal citation, Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+4. A person who owned or operated a laboratory whose certificate was revoked may not own or operate a certified laboratory for two years (§ 263a(i)).
+   - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+5. An intentional violation is a crime, punishable by up to one year in prison, or three years for a later conviction (§ 263a(l)).
+   - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+6. Each year the Secretary must make available to the public lists of laboratories that have been convicted or sanctioned, with the reasons (§ 263a(n)).
+   - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+7. The statute is 42 U.S.C. § 263a.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-3. The regulations are at 42 C.F.R.
+8. The regulations are at 42 C.F.R.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. Part 493, with the exceptions in § 493.3.
+9. Part 493, with the exceptions in § 493.3.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

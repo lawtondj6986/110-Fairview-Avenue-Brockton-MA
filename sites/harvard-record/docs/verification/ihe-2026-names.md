@@ -33,7 +33,7 @@ Also rests on: hm-2026-nowak
 
 ### N-03 · Nothing on record · graded A2
 
-> The Boston Globe reported in February 2026 that authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes; Inside Higher Ed and CNN made similar statements about the academics they named.
+> The Boston Globe reported in February 2026 that authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes; Inside Higher Ed wrote that none of the higher-education figures it named had been implicated in any of Epstein’s criminal activities, and CNN wrote that neither George Church nor Martin Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.
 
 Caveat that must travel with it: These are the outlets’ statements as of February 2026. They are statements of absence, not findings of innocence or guilt by any authority, and later developments may not be reflected.
 

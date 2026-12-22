@@ -5,10 +5,12 @@
 **Source:** Epstein Gave $225,000 More to Hasty Pudding Than Previously Known
 **Publisher:** The Harvard Crimson  
 **Author:** Abigail S. Gerstein, Amann S. Mahajan, and Claire L. Simon
-**Date:** 2026-02-02  
+**Date:** 2026-02-01  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/2/2/epstein-hasty-pudding-donations/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 1 February 2026 according to the page’s metadata; the web address is dated 2 February 2026.
 
 ## Before you start
 
@@ -54,13 +56,13 @@ Also rests on: crimson-2025-pudding-gratitude
 
 **2. /donors-and-community/**
 
-> His response. In a statement to the Crimson published on 2 February 2026, Farkas wrote that his connections to Epstein were “professional, not personal”, and of Epstein: “He has zero ties to The Pudding other than as a contributor.” He wrote: “There has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere,” and: “I regret my association with Mr. Epstein and condemn his crimes.” In November 2025 he had written, on behalf of the Institute’s graduate board: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The Crimson reported that he did not respond to its later requests for comment on the petitions and on a board member’s resignation. For its July 2026 article he gave the New York Times a statement in which, the Times wrote, he said he was proud to support Harvard and the Hasty Pudding, and added: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” The Times wrote: “Farkas has never been accused of any criminal behavior or charged with any crime.”
+> His response. In a statement to the Crimson published on 1 February 2026, Farkas wrote that his connections to Epstein were “professional, not personal”, and of Epstein: “He has zero ties to The Pudding other than as a contributor.” He wrote: “There has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere,” and: “I regret my association with Mr. Epstein and condemn his crimes.” In November 2025 he had written, on behalf of the Institute’s graduate board: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The Crimson reported that he did not respond to its later requests for comment on the petitions and on a board member’s resignation. For its July 2026 article he gave the New York Times a statement in which, the Times wrote, he said he was proud to support Harvard and the Hasty Pudding, and added: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” The Times wrote: “Farkas has never been accused of any criminal behavior or charged with any crime.”
 
 - [ ] Supported by the document as written.
 
 **3. /donors-and-community/**
 
-> The record of Epstein’s giving to the Institute grew in three steps. In April 2019 the Crimson reported, from tax filings, a $50,000 gift in 2016 from Gratitude America, a charity of which Epstein had been president. After a student petition, the Institute disclosed a $50,000 donation to an anti-trafficking organisation. In November 2025 the Crimson reported two further $50,000 gifts, in 2018 and 2019, which the Institute had not disclosed. In February 2026 it reported, from the Justice Department records, annual gifts of $50,000 from 2014 to 2019 and $75,000 in 2013: at least $375,000 between 2013 and 2019, against the $150,000 previously acknowledged.
+> The record of Epstein’s giving to the Institute grew in three steps. In April 2019 the Crimson reported, from tax filings, a $50,000 gift in 2016 from Gratitude America, a charity of which Epstein had been president. In August 2019 undergraduates in Hasty Pudding Theatricals organised a petition asking the Institute’s graduate board to give an equal amount to a charity that combats sex trafficking. On Monday 7 October 2019 the Institute announced a $50,000 donation to Girls Educational and Mentoring Services, which the Crimson described as “a group that supports underage and young adult victims of sex trafficking and commercial sexual exploitation.” The Institute’s spokesperson and the president of the Theatricals did not respond to the Crimson’s requests for comment on whether the criticism had prompted the announcement. The Crimson wrote in 2025 that at the time the Institute “did not present the contribution as a response to criticism over the Epstein gift.” The same organisation was one of the two to which Harvard gave its own unspent Epstein funds in 2020. In November 2025 the Crimson reported two further $50,000 gifts, in 2018 and 2019, which the Institute had not disclosed. In February 2026 it reported, from the Justice Department records, annual gifts of $50,000 from 2014 to 2019 and $75,000 in 2013: at least $375,000 between 2013 and 2019, against the $150,000 previously acknowledged.
 
 - [ ] Supported by the document as written.
 

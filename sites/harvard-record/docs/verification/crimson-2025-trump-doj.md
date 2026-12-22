@@ -5,10 +5,12 @@
 **Source:** Trump Orders Justice Dept. To Investigate Ties Between Epstein, Summers
 **Publisher:** The Harvard Crimson  
 **Author:** Dhruv T. Patel and Cam N. Srivastava
-**Date:** 2025-11-16  
+**Date:** 2025-11-15  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/11/16/trump-summers-epstein-doj/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 15 November 2025 according to the page’s metadata; the web address is dated 16 November 2025.
 
 ## Before you start
 

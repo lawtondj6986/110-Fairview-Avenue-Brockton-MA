@@ -52,7 +52,7 @@ Also rests on: crimson-2025-summers-steps-back, cnn-2025-11-19-harvard-review-su
 
 **2. /document-releases/**
 
-> Harvard Magazine summarised the subjects as ranging “from politics to fundraising for Summers’s wife’s poetry program to Summers’s pursuit of a relationship with an unnamed woman described as his mentee.” This page does not reproduce the personal messages, and it does not identify anyone else referred to in them. Harvard Magazine reported that in the days after his apology there were calls for his resignation, “along with commentary noting that his emails did not suggest the commission of a crime.”
+> Harvard Magazine summarised the subjects as ranging “from politics to fundraising for Summers’s wife’s poetry program to Summers’s pursuit of a relationship with an unnamed woman described as his mentee.” This page does not reproduce the personal messages, and it does not identify anyone else referred to in them. The Crimson, in an article of 16 November 2025 about those messages, wrote: “A spokesperson for Summers said that the woman described in the exchanges was never Summers’ student, but declined to comment further for this article.” Harvard Magazine reported that in the days after his apology there were calls for his resignation, “along with commentary noting that his emails did not suggest the commission of a crime.”
 
 - [ ] Supported by the document as written.
 

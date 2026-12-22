@@ -5,10 +5,12 @@
 **Source:** House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties
 **Publisher:** The Harvard Crimson  
 **Author:** Hugo C. Chiasson and Elise A. Spenner
-**Date:** 2026-06-12  
+**Date:** 2026-06-11  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 11 June 2026 according to the page’s metadata; the web address is dated 12 June 2026.
 
 ## Before you start
 
@@ -16,11 +18,11 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (5)
 
 ### H-19 · Nothing on record · graded A2
 
-> No source found through 15 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025; the most recent news reports of its status found, dated 12 and 17 June 2026, describe it as ongoing.
+> No source found through 15 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025; the most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.
 
 Caveat that must travel with it: An absence in the sources searched (Crimson and Harvard Magazine coverage through 8 December 2026), not proof that nothing exists. An open review is not a finding about any person.
 
@@ -46,7 +48,7 @@ Also rests on: crimson-2026-dershowitz-testimony
 
 ### N-21 · Verified implementation · graded A2
 
-> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 12 June 2026.
+> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 11 June 2026.
 
 Caveat that must travel with it: No findings from the review appear in the sources checked.
 
@@ -61,7 +63,7 @@ Also rests on: crimson-2025-review, crimson-2026-probe
 
 > No source checked for the document-releases page reports that any authority has accused a current or former Harvard employee of wrongdoing in relation to Epstein’s crimes, or that Harvard has published findings from its 2025–26 review.
 
-Caveat that must travel with it: An absence in the sources checked, the latest of which are dated 12 June and 18 July 2026. It is not a statement that nothing exists.
+Caveat that must travel with it: An absence in the sources checked, the latest of which are dated 11 June and 18 July 2026. It is not a statement that nothing exists.
 
 Also rests on: globe-2026-spotlight
 
@@ -70,39 +72,46 @@ Also rests on: globe-2026-spotlight
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (6)
+### N-33 · Documented activity · graded A2
+
+> The Crimson wrote on 19 June 2026 that the ranking Democrat on the House Oversight Committee had “called for” Lawrence Summers “to also appear before the committee”, and that Mr Summers “declined to comment through a spokesperson on the letter.”
+
+Caveat that must travel with it: One sentence in an article on another subject. The sources checked do not otherwise describe a letter; the earlier article reports that he declined to say whether he had been formally asked to testify (H-22). A call to testify is not an accusation.
+
+Also rests on: crimson-2026-wexner-deposition-interview
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (5)
 
 **1. /document-releases/**
 
-> 10 June 2026 The ranking Democrat on the House Oversight Committee said he wanted Summers to testify before the committee. Summers declined, through a spokesperson, to say whether he had been formally asked.
+> 10 June 2026 The ranking Democrat on the House Oversight Committee said he wanted Summers to testify before the committee. Summers declined, through a spokesperson, to say whether he had been formally asked. On 19 June 2026 the Crimson wrote that the ranking Democrat had “called for” Summers “to also appear before the committee”, and that Summers “declined to comment through a spokesperson on the letter.” The sources checked do not otherwise describe a letter.
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> The sources checked do not include a report confirming that the retirement took effect. The latest article about Summers that this page relies on is the Crimson’s report of 12 June 2026.
+> 11 June 2026. The Crimson described the review as ongoing.
 
 - [ ] Supported by the document as written.
 
-**3. /document-releases/**
+**3. /harvard-reviews/**
 
-> 12 June 2026. The Crimson described the review as ongoing.
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source we found through 15 December 2026 reports a published report, interim findings or a completion date.
 
 - [ ] Supported by the document as written.
 
 **4. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 12 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 19 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source we found through 15 December 2026 reports a published report, interim findings or a completion date.
-
-- [ ] Supported by the document as written.
-
-**5. /harvard-reviews/**
-
 > A separate committee, House Oversight, has been taking testimony about Epstein. Its inquiry is not a review of Harvard. The Crimson reported in June 2026 that the committee’s ranking Democrat, Representative Robert Garcia, said he wanted Lawrence Summers to testify. Mr. Summers declined, through a spokesperson, to comment on whether he had been formally asked.
 
 - [ ] Supported by the document as written.
 
-**6. /harvard-reviews/**
+**5. /harvard-reviews/**
 
 > The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. We found no report that either man has testified.
 

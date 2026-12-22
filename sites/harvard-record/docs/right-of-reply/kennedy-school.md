@@ -32,11 +32,15 @@ It also states what the record does not say:
 
 > The denaming decision was the University’s, made before any school-level review. No outcome of the working group is recorded.
 
+It records this response from you:
+
+> A spokesperson wrote to the Crimson in May 2020 that donors’ gifts “have enabled Harvard Kennedy School to provide hundreds of student scholarships, hire additional faculty, and transform the physical campus for 21st century learning,”. The spokesperson also noted, the Crimson reported, that the School’s dean and the Center’s director had taken part in discussions with Kennedy School affiliates, including students, about the donations. The Crimson wrote then that the Center for Public Leadership and the School “have not publicly acknowledged their donors’ ties to Epstein or students’ concerns.”
+
 ## The individual statements and their sources
 
 1. On 13 March 2026 a group including two Kennedy School professors and several student leaders filed a formal proposal under Harvard’s denaming policy to remove Wexner’s name from the school’s building; earlier that week the Harvard Graduate Council passed a resolution calling for a transparent, time-bound review.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: The Graduate Council resolution did not call directly for removal. Dates derived from the article’s weekdays (published Monday 16 March 2026).
+   - It adds this caveat: The Graduate Council resolution did not call directly for removal. Dates derived from the article’s weekdays; the page’s metadata gives Sunday 15 March 2026 as its publication date and its web address is dated 16 March, and the dates of the events are the same on either reading.
    - Source: Harvard Kennedy School Faculty, Students File Denaming Proposal for Wexner Building (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/3/16/wexner-denaming-proposal-filed/
 
 2. On 17 June 2026 the Kennedy School’s dean announced that Harvard’s Office of the President had determined that “the University’s legal obligations prohibit such a denaming”; the proposal was turned down at the first stage and was not examined by a school committee.
@@ -59,6 +63,11 @@ It also states what the record does not say:
    - It adds this caveat: The published message does not say what the legal obligations are and does not mention the proposed endowed chair. It records no response from Wexner; his reaction, as the Crimson reported it, is in the caveat to P-06.
    - Source: Wexner Building Denaming Update (Harvard Kennedy School, 2026) https://www.hks.harvard.edu/announcements/wexner-building-denaming-update
 
+6. The Crimson reported on 13 May 2020 that a Kennedy School spokesperson wrote of donors’ gifts, including Leslie Wexner’s: “Their donations have enabled Harvard Kennedy School to provide hundreds of student scholarships, hire additional faculty, and transform the physical campus for 21st century learning,”; a spokesperson for Mr Wexner wrote that he “has condemned Jeffrey Epstein’s abhorrent behavior in the strongest possible terms and severed all ties with him more than a decade ago,”.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The spokesperson’s statement also covered a second donor whom this site does not cover. The Crimson noted that Mr Wexner is not mentioned in Harvard’s 2020 report. Students quoted in the article are not named or described here.
+   - Source: For Kennedy School Fellows, Epstein-Linked Donors Present a Moral Dilemma (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/13/hks-dubin-fellows-wexner-ties/
+
 These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/
 
 ## What I am asking
@@ -66,7 +75,7 @@ These statements appear on: https://www.harvarduniversityalumni.com/donors-and-c
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

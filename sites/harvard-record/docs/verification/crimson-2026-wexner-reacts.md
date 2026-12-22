@@ -5,12 +5,12 @@
 **Source:** Les Wexner Says He Is ‘Appreciative’ Harvard Will Keep His Name on HKS Building
 **Publisher:** The Harvard Crimson  
 **Author:** Hugo C. Chiasson and Elise A. Spenner
-**Date:** 2026-06-19  
+**Date:** 2026-06-18  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/6/19/wexner-reacts-to-no-denaming/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Date taken from the URL. Used on /before-2008/ only for Mr Wexner’s own statement about Epstein.
+**Note on this source:** Used on /before-2008/ only for Mr Wexner’s own statement about Epstein. Published 18 June 2026 according to the page’s metadata; the web address is dated 19 June 2026.
 
 ## Before you start
 
@@ -18,11 +18,11 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### P-03 · Documented activity · graded A2
 
-> The Crimson reported on 11 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.
+> The Crimson reported on 10 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.
 
 Caveat that must travel with it: The label is wording in an internal government document as reported by the Crimson, not a charge or finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document. Must always travel with his denial and the “limited evidence” email.
 
@@ -46,6 +46,19 @@ Also rests on: crimson-2026-wexner-denaming-rejected
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### B-31 · Documented activity · graded A2
+
+> Crimson articles of February, May and June 2003 described friendships between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
+
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+
+Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2026-hms-rating, crimson-2025-summers-emails, globe-2026-spotlight
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (5)
 
 **1. /before-2008/**
@@ -56,13 +69,13 @@ Also rests on: crimson-2026-wexner-denaming-rejected
 
 **2. /donors-and-community/**
 
-> On 11 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
+> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
 
 - [ ] Supported by the document as written.
 
 **3. /donors-and-community/**
 
-> The Crimson’s articles do not describe the document identically. The 11 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
+> The Crimson’s articles do not describe the document identically. The 10 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
 
 - [ ] Supported by the document as written.
 

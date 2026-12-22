@@ -34,7 +34,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> The Crimson reported that she told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation, and that she did not respond to the Crimson’s requests. A spokesperson said in 2023 that her nonprofit regrets accepting the funding and later gave more than the amount received to a group working against sex trafficking.
+> The Crimson reported that she told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation, and that she did not respond to the Crimson’s requests. A spokesperson said in 2023 that her nonprofit regrets accepting the funding and later gave more than the amount received to a group working against sex trafficking. The Crimson reported in April 2019 that she declined to comment on the 2016 donation. The Boston Globe reported in July 2019 that she told WBUR she was “profoundly troubled” by the latest allegations against Epstein and that the funds had already been spent.
 
 ## The individual statements and their sources
 
@@ -53,12 +53,17 @@ It records this response from you:
    - It adds this caveat: Her statement to the Globe is relayed by the Crimson; the Globe article in which it appeared was not read for this page.
    - Sources: PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/; Former Harvard President Lawrence Summers Met Repeatedly with Jeffrey Epstein (The Harvard Crimson, 2023) https://www.thecrimson.com/article/2023/5/5/epstein-summers-meeting/
 
-4. The Crimson reported on 12 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.
+4. The Crimson reported on 11 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: The accounts of GBH and of New’s spokesperson differ. The page gives both.
    - Source: PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/
 
-These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/document-releases/
+5. The Boston Globe reported in July 2019 that Elisa New told WBUR she was “profoundly troubled” by the latest allegations against Epstein, and that the funds given to her nonprofit had already been spent.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Second-hand: the Globe relaying a statement to WBUR, whose report was not read. The Crimson reported in April 2019 that she declined to comment on the 2016 donation. Her later statements are on /document-releases/.
+   - Sources: How Jeffrey Epstein made himself into a ‘Harvard man’ (The Boston Globe, 2019) https://www.bostonglobe.com/metro/2019/07/11/how-jeffrey-epstein-made-himself-into-harvard-man/m672RjwFJFwWOVzF9WRNjO/story.html; Charity Linked to Sex Offender and Harvard Donor Jeffrey Epstein Gave Thousands to Hasty Pudding, Professor’s TV Show (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/4/19/epstein-donation-hasty-pudding/
+
+These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/donors-and-community/
 
 ## What I am asking
 

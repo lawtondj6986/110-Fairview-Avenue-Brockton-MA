@@ -5,7 +5,7 @@
 **File:** `src/content/law/higher-education-act-section-117.md`  
 **Page:** `/law/higher-education-act-section-117/`  
 **Group:** Federal  
-**Risk score:** 143
+**Risk score:** 140
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
@@ -24,19 +24,19 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. Section 117 does not prohibit foreign gifts or contracts.
+4. The statute says the reports are public records, open to inspection and copying (§ 1011f(e)).
+   - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+5. Section 117 does not prohibit foreign gifts or contracts.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. Those are separate from Section 117.
+6. Those are separate from Section 117.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. The statute is 20 U.S.C. § 1011f.
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-7. Congress has considered bills to lower the threshold and expand the required detail, and the law or its implementation may have changed, so read the current text and the Department of Education's Section 117 page before relying on the figures given here.
+7. The statute is 20 U.S.C. § 1011f.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

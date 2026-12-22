@@ -5,12 +5,12 @@
 **Source:** Harvard Donor Leslie Wexner Named Among Epstein Co-Conspirators, DOJ Records Show
 **Publisher:** The Harvard Crimson  
 **Author:** Hugo C. Chiasson and Elise A. Spenner
-**Date:** 2026-02-11  
+**Date:** 2026-02-10  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/2/11/wexner-epstein-co-conspirator/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Reports the contents of internal FBI documents. The description of Mr Wexner in those documents is not a charge or a finding; the article records that another FBI email cited “limited evidence”. The article also relays allegations from court filings that this site does not repeat.
+**Note on this source:** Reports the contents of internal FBI documents. The description of Mr Wexner in those documents is not a charge or a finding; the article records that another FBI email cited “limited evidence”. The article also relays allegations from court filings that this site does not repeat. Published 10 February 2026 according to the page’s metadata; the web address is dated 11 February 2026.
 
 ## Before you start
 
@@ -22,7 +22,7 @@
 
 ### P-03 · Documented activity · graded A2
 
-> The Crimson reported on 11 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.
+> The Crimson reported on 10 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.
 
 Caveat that must travel with it: The label is wording in an internal government document as reported by the Crimson, not a charge or finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document. Must always travel with his denial and the “limited evidence” email.
 
@@ -43,19 +43,19 @@ Also rests on: crimson-2026-wexner-100m, crimson-2026-wexner-reacts
 
 **2. /donors-and-community/**
 
-> On 11 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
+> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
 
 - [ ] Supported by the document as written.
 
 **3. /donors-and-community/**
 
-> The Crimson’s articles do not describe the document identically. The 11 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
+> The Crimson’s articles do not describe the document identically. The 10 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
 
 - [ ] Supported by the document as written.
 
 **4. /donors-and-community/**
 
-> The Crimson’s accounts of the earlier funding of Hillel’s building differ. One article says that in 1991 Epstein “orchestrated” a $2 million donation from Wexner for its construction and later gave $50,000 himself. Another says Wexner funded the building’s $3.6 million construction in 1994 in a deal Epstein facilitated, and a third that Wexner “helped fund” it. This page does not choose between them.
+> The Crimson’s later articles describe the same gift in different words. One says that in 1991 Epstein “orchestrated” a $2 million donation from Wexner for the building’s construction and later gave $50,000 himself. Another says Wexner funded the building’s $3.6 million construction in 1994 in a deal Epstein facilitated, and a third that Wexner “helped fund” it. The 2019 article gives the building’s cost as roughly $3.6 million and its completion as 1994, and relays a 1991 New York Times report that four men, among them Epstein and Wexner, had pledged to raise $2 million for it. Crimson articles of 2003 and 2018 had described Epstein as one of the building’s funders; they are set beside Hillel’s statement on the Before 2008 page. On who gave the money, this page reports Hillel’s statement as Hillel’s statement. We have not seen Hillel’s records.
 
 - [ ] Supported by the document as written.
 

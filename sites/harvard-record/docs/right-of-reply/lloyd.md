@@ -26,11 +26,11 @@ MIT professor of mechanical engineering who received gifts from Epstein.
 
 The site summarizes the record as follows:
 
-> MIT’s review recorded $225,000 in gifts after the conviction and concluded that he purposefully did not alert MIT to Epstein’s criminal record in 2012. A majority of a faculty panel found two policy violations over the 2012 gifts. In December 2020 the Provost imposed five years of restrictions and required professional-conduct training before he resumed teaching.
+> MIT’s review recorded $225,000 in gifts after the conviction and concluded that he purposefully did not alert MIT to Epstein’s criminal record in 2012. A majority of a faculty panel found two policy violations over the 2012 gifts. In December 2020 the Provost imposed five years of restrictions and required professional-conduct training before he resumed teaching. He was placed on leave on 10 January 2020, and The Tech reported in February 2020 that the head of the physics department had suspended his secondary appointment in physics. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
 
 It also states what the record does not say:
 
-> A minority of the panel could not conclude either way. The full panel found no violation over the 2005–2006 gift or the 2017 donation, and did not find that he tried to circumvent vetting or conceal the donor’s name.
+> The sources read do not say whether his physics appointment was restored or whether the five years of restrictions have ended. The Tech’s 2026 article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. A minority of the panel could not conclude either way. The full panel found no violation over the 2005–2006 gift or the 2017 donation, and did not find that he tried to circumvent vetting or conceal the donor’s name.
 
 It records this response from you:
 
@@ -60,6 +60,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: His own statement, read through two news reports; the post itself was not read. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” the findings were consistent with the evidence. For the later faculty panel, see M-09.
    - Sources: Seth Lloyd denies he hid Epstein’s identity from MIT, says he followed MIT policies (The Tech (MIT), 2020) https://thetech.com/2020/01/23/seth-lloyd-report-comments; Seth Lloyd Pushes Back on MIT’s Epstein Report (Inside Higher Ed, 2020) https://www.insidehighered.com/quicktakes/2020/01/20/seth-lloyd-pushes-back-mits-epstein-report
+
+6. After the 2020 report, Professor Seth Lloyd was placed on leave on 10 January 2020 and, The Tech reported, the head of the physics department suspended his secondary appointment in physics, as announced in an email of 4 February 2020; The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-09) have ended. The 2026 article records no comment from him; his dispute of the report’s finding is at M-10. Nothing else in that article is used.
+   - Sources: Letter from President Reif: Learning from the facts and taking action (MIT News, 2020) https://news.mit.edu/2020/letter-president-reif-fact-finding-report-0110; MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Physics department suspends Seth Lloyd’s secondary appointment (The Tech (MIT), 2020) https://thetech.com/2020/02/13/seth-lloyd-secondary-appointment-suspended; [Article of 10 February 2026 about a former MIT lecturer, cited only for one passage about Professor Seth Lloyd] (The Tech (MIT), 2026) https://thetech.com/2026/02/10/epstein-mit-2026-documents-reilly
 
 These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 

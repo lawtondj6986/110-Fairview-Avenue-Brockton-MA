@@ -26,7 +26,7 @@ Co-founder of Apollo Global Management, named in Harvard Magazine’s account of
 
 The site summarizes the record as follows:
 
-> Harvard Magazine reported that Harvard’s report details Epstein’s involvement in securing significant support from Leon and Debra Black. A congressional letter asserts that Epstein facilitated $7 million in donations from him between 2011 and 2015. The Crimson reported a gift to Elisa New that she wrote Epstein helped broker. The Tech reported emails that “appeared to confirm” Epstein’s involvement in a $5 million gift to MIT. A Crimson article of 1 December 2025 states in its own words that a gift from him brokered by Epstein funded Professor New’s work. CNN and the Associated Press reported that the House of Representatives held him in contempt of Congress on 16 September 2026 for not complying with House Oversight Committee subpoenas, and that he is suing the committee.
+> Harvard Magazine reported that Harvard’s report details Epstein’s involvement in securing significant support from Leon and Debra Black. A congressional letter asserts that Epstein facilitated $7 million in donations from him between 2011 and 2015. The Crimson reported a gift to Elisa New that she wrote Epstein helped broker. The Tech reported emails that “appeared to confirm” Epstein’s involvement in a $5 million gift to MIT. A Crimson article of 30 November 2025 states in its own words that a gift from him brokered by Epstein funded Professor New’s work. CNN and the Associated Press reported that the House of Representatives held him in contempt of Congress on 16 September 2026 for not complying with House Oversight Committee subpoenas, and that he is suing the committee.
 
 It also states what the record does not say:
 
@@ -58,7 +58,7 @@ It records this response from you:
    - It adds this caveat: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment, and neither did a University spokesperson.
    - Sources: Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/; PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/
 
-5. A Crimson article of 1 December 2025 states, in the newspaper’s own words, that a gift from Leon Black brokered by Epstein funded the work of Professor Elisa New.
+5. A Crimson article of 30 November 2025 states, in the newspaper’s own words, that a gift from Leon Black brokered by Epstein funded the work of Professor Elisa New.
    - The site classes this as: documented activity.
    - It adds this caveat: One sentence in an article on another subject, with no amount, date or document cited and no comment from Mr Black or Professor New. It does not say whether this is the support Harvard Magazine’s 2020 summary describes, which names no faculty member.
    - Source: Harvard Endowment Appoints 3 New Directors, Including JPMorgan Exec Who Managed Epstein’s Bank Accounts (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/1/hmc-new-directors-2025/

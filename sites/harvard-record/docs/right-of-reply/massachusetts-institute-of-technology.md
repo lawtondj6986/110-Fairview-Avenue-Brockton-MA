@@ -26,11 +26,11 @@ Compared with Harvard on the donor pathways and comparison pages.
 
 The site summarizes the record as follows:
 
-> Its 2020 review found ten gifts from Epstein totalling $850,000, nine after his conviction, and nine campus visits. The Tech reported that its president said on 11 February 2026 that the administration was not then running an internal investigation into the files released in 2026.
+> Its 2020 review found ten gifts from Epstein totalling $850,000, nine after his conviction, and nine campus visits. Its president pledged in August 2019 to give an equal amount to charity; MIT announced four recipient nonprofits in January 2020 and said in December 2020 that donations totalling $850,000 had been made. Its president wrote in September 2019 that he had apparently signed a 2012 letter thanking Epstein for a gift, which he did not recall, and had been present at a senior team meeting where Epstein gifts were discussed; he wrote that “we could and should have asked more questions about Jeffrey Epstein”, and: “I take responsibility for those errors.” The Tech reported that its president said on 11 February 2026 that the administration was not then running an internal investigation into the files released in 2026.
 
 It also states what the record does not say:
 
-> The review found that no senior team member violated any law or MIT policy, and that MIT’s president was not aware of the donations. The sources read report no decision by MIT, after February 2026, on whether to open a new review.
+> The review found that no senior team member violated any law or MIT policy, and, as MIT’s news release puts it, that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. The sources read report no decision by MIT, after February 2026, on whether to open a new review. MIT’s FAQ says the review found that Epstein was never coded as “disqualified” in its donor database, which conflicts with The New Yorker as The Tech quoted it; neither was read in the original. We found no MIT announcement that the Gift Acceptance Committee recommended in January 2021 was established.
 
 It records this response from you:
 
@@ -75,6 +75,41 @@ It records this response from you:
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: Both phrases are quoted from the report in MIT’s news release: “collective and significant errors in judgment” of the decision to accept the post-conviction donations, and “significant mistakes of judgment” of certain Senior Team members. The Tech quotes the first. The report itself was not read.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Goodwin Procter report says senior members of MIT’s administration approved Epstein’s donations to MIT (The Tech (MIT), 2020) https://thetech.com/2020/01/10/goodwin-procter-report
+
+9. MIT’s president wrote on 22 August 2019 that MIT would “commit an amount equal to the funds MIT received from any Epstein foundation to an appropriate charity that benefits his victims or other victims of sexual abuse”, and then estimated the gifts at approximately $800,000.
+   - The site classes this as: stated intent or allegation.
+   - It adds this caveat: A pledge. For what was done, see M-15. The estimate was revised to $850,000 by the 2020 review.
+   - Source: Letter regarding Jeffrey Epstein and MIT (MIT News, 2019) https://news.mit.edu/2019/letter-regarding-jeffrey-epstein-and-mit-0822
+
+10. MIT announced on 27 January 2020 that it had selected four nonprofits that serve survivors of sexual abuse and exploitation to receive gifts totalling $850,000, and its review of the year, published on 22 December 2020, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: MIT’s own statements; no independent confirmation of the payments was read. Harvard’s $200,937 is the unspent balance of its gifts, not an amount equal to all of them, so the two sums are not like for like.
+   - Sources: MIT to donate to four nonprofits supporting survivors of sexual abuse (MIT News, 2020) https://news.mit.edu/2020/donation-nonprofits-sexual-abuse-survivors-0127; MIT community in 2020: A year in review (MIT News, 2020) https://news.mit.edu/2020/community-year-review-1222; Jeffrey Epstein and MIT: FAQs (MIT News, 2020) https://news.mit.edu/2020/faq-fact-finding-report-jeffrey-epstein-0110
+
+11. MIT’s president, L. Rafael Reif, wrote on 12 September 2019 that he “apparently signed” on 16 August 2012 a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd, which he did not recall; that Epstein gifts “were discussed at at least one of MIT’s regular senior team meetings, and I was present”; that “we could and should have asked more questions about Jeffrey Epstein and about his interactions with Joi”; and, of those failures: “I take responsibility for those errors.”
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: His own statements in a preliminary letter. MIT’s news release says the 2020 review concluded that he was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them (M-07), and quotes the report as finding “no evidence” that he or anyone else involved in sending the 2012 letter “had any knowledge that Epstein had a criminal record or was controversial in any way”. Both statements are carried; the site does not weigh one against the other.
+   - Sources: Letter regarding preliminary fact-finding about MIT and Jeffrey Epstein (MIT News, 2019) https://news.mit.edu/2019/letter-preliminary-facts-0912; MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
+
+12. Two published accounts conflict on whether Epstein was coded as “disqualified” in MIT’s donor database: The Tech quoted The New Yorker in September 2019 as saying he “was listed as ‘disqualified’ in M.I.T.’s official donor database”, and MIT’s FAQ of January 2020 says the Goodwin Procter review found that neither he nor his foundations were ever so coded.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Unresolved: neither The New Yorker’s article nor the report was read, and the site attributes each account. The FAQ adds that the designation does not mean a person is prohibited from donating.
+   - Sources: Media Lab Director Joi Ito resigns after efforts to hide his ties with Epstein are revealed (The Tech (MIT), 2019) https://thetech.com/2019/09/07/joi-ito-resigns; Jeffrey Epstein and MIT: FAQs (MIT News, 2020) https://news.mit.edu/2020/faq-fact-finding-report-jeffrey-epstein-0110
+
+13. MIT’s president wrote on 10 January 2020 that MIT had “instituted an additional process, overseen by the provost, vice president for research and vice president for finance, to make sure all relevant information is reviewed before any reasonably significant gift is accepted”, pending the recommendations of two ad hoc committees.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: MIT’s own statement that an interim process was in place. The sources read do not describe how it worked or how long it lasted.
+   - Source: Letter from President Reif: Learning from the facts and taking action (MIT News, 2020) https://news.mit.edu/2020/letter-president-reif-fact-finding-report-0110
+
+14. The Tech reported that MIT’s two ad hoc committees had submitted final reports, according to an email of 11 January 2021 from the Chair of the Faculty and the Provost, that the report on gift processes “recommends instating a Gift Acceptance Committee”, and that the president had formed a group to advise on implementing the recommendations; the president had written on 3 December 2020 that implementation of a separate set of whistleblowing recommendations was “now complete or well underway.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: A recommendation and a group to advise on implementation, not completed implementation. The committees’ reports were not read.
+   - Sources: Ad hoc faculty committees formed in response to MIT’s Epstein ties release reports (The Tech (MIT), 2021) https://thetech.com/2021/01/14/outside-engagements-reports; Letter from President Reif: Commitments to our community (MIT News, 2020) https://news.mit.edu/2020/letter-commitments-community-1203
+
+15. We found no MIT announcement, in the sources read, that the recommended Gift Acceptance Committee was established.
+   - The site classes this as: a statement that no record was found.
+   - It adds this caveat: An absence in the sources read, not proof that the committee does not exist. The Tech reported in February 2026 that MIT’s president mentioned “vetting at multiple levels”, including a gift acceptance committee; no MIT document establishing it was found.
+   - Sources: Ad hoc faculty committees formed in response to MIT’s Epstein ties release reports (The Tech (MIT), 2021) https://thetech.com/2021/01/14/outside-engagements-reports; MIT to “monitor” the release of Epstein files before probe decision, President Kornbluth says (The Tech (MIT), 2026) https://thetech.com/2026/02/19/kornbluth-interview-02-11-26
 
 These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 

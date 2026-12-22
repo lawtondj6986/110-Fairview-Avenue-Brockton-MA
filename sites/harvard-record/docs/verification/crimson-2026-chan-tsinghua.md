@@ -5,10 +5,12 @@
 **Source:** Jeffrey Epstein, Gerald Chan Coordinated on Proposed Tsinghua University Campus in Boston
 **Publisher:** The Harvard Crimson  
 **Author:** Hugo C. Chiasson and Elise A. Spenner
-**Date:** 2026-01-31  
+**Date:** 2026-01-30  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/1/31/epstein-chan-proposed-tsinghua-campus/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 30 January 2026 according to the page’s metadata; the web address is dated 31 January 2026.
 
 ## Before you start
 
@@ -41,7 +43,7 @@ Also rests on: crimson-2026-probe
 
 **2. /donors-and-community/**
 
-> Reported dealings with Epstein. On 31 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It reports no gift, payment or business between the two men.
+> Reported dealings with Epstein. On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It reports no gift, payment or business between the two men.
 
 - [ ] Supported by the document as written.
 

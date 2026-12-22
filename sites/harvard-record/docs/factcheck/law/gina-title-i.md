@@ -5,27 +5,40 @@
 **File:** `src/content/law/gina-title-i.md`  
 **Page:** `/law/gina-title-i/`  
 **Group:** Federal  
-**Risk score:** 20
+**Risk score:** 106
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (3)
+## Statements to check (6)
 
 1. The Genetic Information Nondiscrimination Act of 2008 (GINA) has two main parts.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The Act is Public Law 110-233.
+2. The basic penalty in each statute is $100 a day for each affected person, and the labor provision adds minimums and caps (29 U.S.C. § 1132(c)(10); 42 U.S.C. § 300gg-22; 26 U.S.C. § 4980D).
+   - Flags: Legal citation, Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+3. A final point: Title I does not supersede state standards for health insurers unless they prevent a federal requirement from applying (29 U.S.C. § 1191(a)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+4. The Act is Public Law 110-233.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. Title I's provisions are spread across Title 29, Title 42 and Title 26 of the U.S.
-   - Flags: Other number
+5. The main ones are 29 U.S.C. § 1182 (employer plans), 42 U.S.C. §§ 300gg-4 and 300gg-53 (group and individual insurance), 26 U.S.C. § 9802 (the tax code parallel) and 42 U.S.C. § 1395ss (Medicare supplemental policies).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-## Links to open (1)
+6. The definitions are in 29 U.S.C. § 1191b.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
 
+## Links to open (2)
+
+- [ ] https://www.law.cornell.edu/uscode/text/29/1182
 - [ ] https://www.congress.gov/bill/110th-congress/house-bill/493
 
 ## Sign-off

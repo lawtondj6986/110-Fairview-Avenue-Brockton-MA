@@ -5,12 +5,12 @@
 **File:** `src/content/law/crime-victims-rights-act.md`  
 **Page:** `/law/crime-victims-rights-act/`  
 **Group:** Federal  
-**Risk score:** 77
+**Risk score:** 119
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (8)
 
 1. The Crime Victims' Rights Act, passed in 2004, lists rights that a victim of a federal offense holds in the criminal justice process.
    - Flags: Date or year, Other number
@@ -24,19 +24,23 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-4. Every state has some form of victims' rights law, and they differ.
-   - Flags: Absolute statement
+4. The one exception is narrow: in a federal habeas corpus proceeding that arises from a state conviction, the court must afford the victim four of the listed rights (§ 3771(b)(2)).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. Courts have reached different conclusions, and the 2015 amendment on deferred prosecution agreements addressed part of the problem.
+5. A failure to afford a right is never grounds for a new trial, and a victim may move to reopen a plea or sentence only in narrow circumstances (§ 3771(d)(5)).
+   - Flags: Legal citation, Absolute statement, Other number
+   - [ ] Confirmed. Source: ______
+
+6. It provides that, if no prosecution is under way, rights are asserted in the district court where the crime occurred (§ 3771(d)(3)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The court of appeals must decide the petition within 72 hours, unless the litigants agree to a different period with the court's approval, and since 2015 must apply ordinary standards of appellate review.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-6. The court of appeals must decide the petition within 72 hours, unless the litigants agree to a different period with the court's approval, and since 2015 must apply ordinary standards of appellate review.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-7. The Act is a single section, 18 U.S.C. § 3771, and it is short enough to read in full.
+8. The Act is a single section, 18 U.S.C. § 3771, and it is short enough to read in full.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

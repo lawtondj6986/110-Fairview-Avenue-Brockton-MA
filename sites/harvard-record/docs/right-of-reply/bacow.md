@@ -26,11 +26,15 @@ Harvard’s president in 2019 and 2020; announced and released the first review.
 
 The site summarizes the record as follows:
 
-> He asked for the review, published the report on 1 May 2020 and wrote that he profoundly regretted Harvard’s past association with Epstein.
+> He asked for the review, published the report on 1 May 2020 and wrote that he profoundly regretted Harvard’s past association with Epstein. The Crimson reported that in an interview on 7 October 2019 he said an outside law firm, which it identified as Foley Hoag, was assisting the review, and that he declined to commit to releasing its results, and that on 4 May 2021 he told a faculty meeting that fundraising deans across the schools now report to the Vice President for Alumni Affairs and Development.
 
 It also states what the record does not say:
 
 > The General Counsel’s letter notes that no senior official in office in 2020 had made decisions about accepting gifts from Epstein.
+
+It records this response from you:
+
+> Of the earlier gift-review policies he told the faculty in May 2021, as the Crimson reported: “they failed us here”.
 
 ## The individual statements and their sources
 
@@ -57,6 +61,16 @@ It also states what the record does not say:
    - It adds this caveat: These were interim figures “based on current information.” The 2020 review gave a total of $9,179,000.
    - Source: A Message to the Community Regarding Jeffrey Epstein (Harvard University, Office of the President, 2019) https://www.harvard.edu/president/news/2019/a-message-to-the-community-regarding-jeffrey-epstein/
 
+6. In an interview on Monday 7 October 2019 President Bacow told the Crimson that an external law firm was assisting the Office of the General Counsel’s review; the Crimson reported that the University had hired the Boston firm Foley Hoag, and wrote that he “declined to commit the University to releasing the results of the review after it is completed.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: He said: “I don’t know what the results of the review will be,” and “We’ll make that decision when the time comes.” Harvard published the report on 1 May 2020 (H-03, H-05).
+   - Source: Harvard Retains External Counsel to Assist Epstein Internal Review (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/10/bacow-epstein-external-review/
+
+7. The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Corrected on 22 December 2026: the page said no source describing how the 2020 recommendation on communicating gift decisions was carried out had been found. This is President Bacow’s description as the Crimson reported it; the written policies were not read, and no later account of how they have worked was found.
+   - Sources: Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
+
 These statements appear on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/
 
 ## What I am asking
@@ -64,7 +78,7 @@ These statements appear on: https://www.harvarduniversityalumni.com/program-for-
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

@@ -5,10 +5,12 @@
 **Source:** Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit
 **Publisher:** The Harvard Crimson  
 **Author:** Dhruv T. Patel and Cam N. Srivastava
-**Date:** 2025-11-13  
+**Date:** 2025-11-12  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 12 November 2025 according to the page’s metadata; the web address is dated 13 November 2025.
 
 ## Before you start
 
@@ -16,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (5)
 
 ### N-01 · Verified implementation · graded A2
 
@@ -60,6 +62,19 @@ Also rests on: cnn-2025-11-17-summers-ashamed, hm-2025-summers
 > The Crimson reported, from the House release, that in a 2014 thread Elisa New and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project and that she wrote it would “absolutely be a Harvard gift”.
 
 Caveat that must travel with it: The sources checked do not say the $500,000 contribution was made. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016, which Harvard’s 2020 report said was not a gift to Harvard.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### B-31 · Documented activity · graded A2
+
+> Crimson articles of February, May and June 2003 described friendships between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
+
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+
+Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2026-hms-rating, globe-2026-spotlight, crimson-2026-wexner-reacts
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

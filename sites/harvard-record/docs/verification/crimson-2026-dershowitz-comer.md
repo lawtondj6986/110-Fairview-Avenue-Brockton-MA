@@ -5,12 +5,12 @@
 **Source:** Dershowitz Asked to Testify Before House Oversight Committee in July on Epstein Ties
 **Publisher:** The Harvard Crimson  
 **Author:** Elise A. Spenner
-**Date:** 2026-06-13  
+**Date:** 2026-06-12  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Cited only for the committee’s request and Mr Dershowitz’s response. The article also repeats a withdrawn allegation that this site does not report.
+**Note on this source:** Cited only for the committee’s request and Mr Dershowitz’s response. The article also repeats a withdrawn allegation that this site does not report. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.
 
 ## Before you start
 

@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (11)
+## Ledger claims resting on this source (14)
 
 ### B-07 · Documented activity · graded A2
 
@@ -38,6 +38,19 @@ Also rests on: crimson-2026-rugby
 > The Crimson reported that in August 2004 members of the Mind, Brain, and Behavior advisory committee solicited Epstein for a brain imaging facility, and that in October 2005 Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.”
 
 Caveat that must travel with it: A solicitation, not a gift: the article does not say any gift resulted. Both pre-date the arrest. Dr Kosslyn did not respond to the Crimson’s requests for comment.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### B-11 · Verified implementation · graded A1
+
+> The review found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein’s earlier donations were not disclosed in the paperwork; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.
+
+Caveat that must travel with it: The letter notes that the application process did not ask about conflicts of interest and does not say Dr Kosslyn broke a rule. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
+
+Also rests on: bacow-2020, crimson-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -143,11 +156,37 @@ Caveat that must travel with it: One joint investigation.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (30)
+### B-31 · Documented activity · graded A2
+
+> Crimson articles of February, May and June 2003 described friendships between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
+
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+
+Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2025-summers-emails, globe-2026-spotlight, crimson-2026-wexner-reacts
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### H-33 · Verified implementation · graded A2
+
+> The Boston Globe printed a footnote of Harvard’s 2020 report: “A number of the Harvard faculty members we interviewed also acknowledged that they visited Epstein at his homes in New York, Florida, New Mexico, or the Virgin Islands, visited him in jail or on work release, or traveled on one of his planes. Faculty members told us that they undertook these off-campus activities primarily in their personal capacities rather than as representatives of Harvard.” The Globe wrote that the report said these meetings did not seem to violate Harvard’s rules or policies.
+
+Caveat that must travel with it: The footnote is quoted from the report by the Boston Globe; the report itself was not read. As printed it names no one and gives no number, and this site does not attach it to any person. Do not paraphrase it more strongly than its own words.
+
+Also rests on: globe-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (32)
 
 **1. /before-2008/**
 
-> Dr Kosslyn did not respond to the Crimson’s request for comment when the report was published. The Crimson reported in 2026 that he “has previously said that he was unaware of Epstein’s sex trafficking and ‘would have had nothing to do with him’ if he had known.” The review’s letter records the non-disclosure and notes that the process did not ask about conflicts. It does not say that he broke a Harvard rule.
+> Dr Kosslyn did not respond to the Crimson’s request for comment when the report was published. The Boston Globe wrote the same day that he “did not respond to a request for comment Friday”. It reported that, according to the report, he told Harvard’s investigators that Epstein “was barely ever around” during his fellowship. That phrase is the report’s account of what he said, as quoted by the Globe; we have not read the report itself. Harvard Magazine wrote in 2020 that he “left Harvard’s faculty in 2011”. The Crimson reported in 2026 that he “has previously said that he was unaware of Epstein’s sex trafficking and ‘would have had nothing to do with him’ if he had known.” The review’s letter records the non-disclosure and notes that the process did not ask about conflicts. It does not say that he broke a Harvard rule.
 
 - [ ] Supported by the document as written.
 
@@ -177,7 +216,7 @@ Caveat that must travel with it: One joint investigation.
 
 **6. /before-2008/**
 
-> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005.
+> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the gifts ).
 
 - [ ] Supported by the document as written.
 
@@ -201,125 +240,137 @@ Caveat that must travel with it: One joint investigation.
 
 **10. /before-2008/**
 
-> The Crimson’s 2026 article describes the decision as barring “University officials from soliciting money” from Epstein, which is wider than the letter’s wording about accepting gifts. This page uses the letter’s wording. What the development office did after 2008 is covered at Harvard’s reviews and donor pathways .
+> Stephen Kosslyn. The February article says: “Kosslyn has also received research money from Epstein.” It quotes an e-mail from him: “Jeffrey Epstein is one of the most intellectual people I’ve ever met,” he wrote. This was two years before he recommended Epstein as a Visiting Fellow. His later statement, that he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known, is given above .
 
 - [ ] Supported by the document as written.
 
 **11. /before-2008/**
 
-> Meetings and dinners in the contact reports, 1992 to 2005
+> The Crimson’s 2026 article describes the decision as barring “University officials from soliciting money” from Epstein, which is wider than the letter’s wording about accepting gifts. This page uses the letter’s wording. What the development office did after 2008 is covered at Harvard’s reviews and donor pathways .
 
 - [ ] Supported by the document as written.
 
-**12. /harvard-medical-school/**
+**12. /before-2008/**
 
-> The Crimson reported, from a review of Harvard’s internal development database that it carried out with Pablo Torre Finds Out, that Harvard Medical School generated a $75 million “active” donor rating for Epstein in July 2012. The article’s web address carries the date 1 May 2026. It describes the rating as a measure of a donor’s giving capacity and says it placed Epstein’s capacity between $50 million and $99.9 million. It says the rating was created in July 2012 “and in no other year after the cutoff”, that Harvard’s development records “do not explain why it was generated”, and that the 2020 report did not mention it.
+> Meetings and dinners in the contact reports, 1992 to 2005
 
 - [ ] Supported by the document as written.
 
 **13. /harvard-medical-school/**
 
-> The same article reports other entries in the database. Harvard mailed Epstein annual updates on the endowment funds he had established from December 2009 to November 2018. In early 2013 he received save-the-date cards and invitations to the launches of the University’s and the Faculty of Arts and Sciences’ fundraising campaigns. In September 2014 Harvard sent him a campaign document that the database entry describes as part of “an ongoing stewardship and cultivation strategy”. The article states: “The records do not show that Harvard accepted any new gift from Epstein after Faust’s mandate.”
+> The Crimson reported, from a review of Harvard’s internal development database that it carried out with Pablo Torre Finds Out, that Harvard Medical School generated a $75 million “active” donor rating for Epstein in July 2012. The article’s web address carries the date 1 May 2026. It describes the rating as a measure of a donor’s giving capacity and says it placed Epstein’s capacity between $50 million and $99.9 million. It says the rating was created in July 2012 “and in no other year after the cutoff”, that Harvard’s development records “do not explain why it was generated”, and that the 2020 report did not mention it.
 
 - [ ] Supported by the document as written.
 
 **14. /harvard-medical-school/**
 
-> A Harvard spokesperson declined to comment on the records, including the rating, or to explain why they were not discussed in the 2020 report. The spokesperson gave a statement that pointed to the stated scope of the 2020 report and said the University’s current review would include the Justice Department documents. A capacity rating is not a gift or a pledge. This account rests on one joint investigation.
+> The same article reports other entries in the database. Harvard mailed Epstein annual updates on the endowment funds he had established from December 2009 to November 2018. In early 2013 he received save-the-date cards and invitations to the launches of the University’s and the Faculty of Arts and Sciences’ fundraising campaigns. In September 2014 Harvard sent him a campaign document that the database entry describes as part of “an ongoing stewardship and cultivation strategy”. The article states: “The records do not show that Harvard accepted any new gift from Epstein after Faust’s mandate.”
 
 - [ ] Supported by the document as written.
 
-**15. /harvard-reviews/**
+**15. /harvard-medical-school/**
 
-> Visiting Fellow. In 2005 the chair of the Psychology Department, Dr. Stephen Kosslyn, recommended Epstein’s admission as a Visiting Fellow. Epstein had given $200,000 between 1998 and 2002 to support Dr. Kosslyn’s work. The application process did not ask about conflicts of interest and the donations were not disclosed in the paperwork. The review concluded that Epstein “lacked the academic qualifications Visiting Fellows typically possess.” He was admitted again for 2006–07 and withdrew after his arrest. Dr. Kosslyn did not respond to the Crimson’s request for comment on the day of the report. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
+> A Harvard spokesperson declined to comment on the records, including the rating, or to explain why they were not discussed in the 2020 report. The spokesperson gave a statement that pointed to the stated scope of the 2020 report and said the University’s current review would include the Justice Department documents. A capacity rating is not a gift or a pledge. This account rests on one joint investigation.
 
 - [ ] Supported by the document as written.
 
 **16. /harvard-reviews/**
 
-> On 1 May 2026 the Crimson published an investigation carried out with the podcast Pablo Torre Finds Out. It is based on the reporters’ review of Harvard’s internal development database. Everything in this section is that reporting. It is not a finding by Harvard.
+> Visiting Fellow. In 2005 the chair of the Psychology Department, Dr. Stephen Kosslyn, recommended Epstein’s admission as a Visiting Fellow. Epstein had given $200,000 between 1998 and 2002 to support Dr. Kosslyn’s work. The application process did not ask about conflicts of interest and the donations were not disclosed in the paperwork. The review concluded that Epstein “lacked the academic qualifications Visiting Fellows typically possess.” He was admitted again for 2006–07 and withdrew after his arrest. Dr. Kosslyn did not respond to the Crimson’s request for comment on the day of the report. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
 
 - [ ] Supported by the document as written.
 
 **17. /harvard-reviews/**
 
-> The Crimson reported that the 2020 report did not mention, or did not explicitly discuss, the following records.
+> The footnote, as printed, names no one and gives no number. This site does not attach it to any person. It is the report as quoted by the Globe; we have not read the report itself. A Crimson article of May 2026 paraphrases the same passage.
 
 - [ ] Supported by the document as written.
 
 **18. /harvard-reviews/**
 
-> The Crimson also reported what the same records and the report do show. The 2020 report “acknowledged that Harvard accepted more than $9 million from Epstein and that he continued to receive some donor communications after 2008.” The newspaper wrote that the records “do not show that Harvard accepted any new gift from Epstein” after President Faust’s decision.
+> On 1 May 2026 the Crimson published an investigation carried out with the podcast Pablo Torre Finds Out. It is based on the reporters’ review of Harvard’s internal development database. Everything in this section is that reporting. It is not a finding by Harvard.
 
 - [ ] Supported by the document as written.
 
 **19. /harvard-reviews/**
 
-> Harvard’s response. A Harvard spokesperson declined to comment on the records, including the rating, or to explain why they were not discussed in 2020. The spokesperson pointed to the 2020 report’s stated scope, and said the current review would include more than 3 million documents released by the Department of Justice. The spokesperson declined to give a timeline and wrote: “We are not going to speculate on what actions or communications, if any, may be warranted or appropriate in the future in connection with any portion of this review.”
+> The Crimson reported that the 2020 report did not mention, or did not explicitly discuss, the following records.
 
 - [ ] Supported by the document as written.
 
 **20. /harvard-reviews/**
 
-> People named in that reporting. The Crimson reported that the 2020 report names former President Lawrence Summers once, in connection with the founding of the Program for Evolutionary Dynamics, and that the contact reports log meetings between him and Epstein in 2003 and 2004, during his presidency. A spokesperson for Mr. Summers confirmed that he was interviewed for the 2020 review and said that “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson noted that he has previously called his association with Epstein “a major error of judgement.” The contacts before 2008 are covered on the Before 2008 page, and the 2025–26 document releases on the Document releases page.
+> The Crimson also reported what the same records and the report do show. The 2020 report “acknowledged that Harvard accepted more than $9 million from Epstein and that he continued to receive some donor communications after 2008.” The newspaper wrote that the records “do not show that Harvard accepted any new gift from Epstein” after President Faust’s decision.
 
 - [ ] Supported by the document as written.
 
 **21. /harvard-reviews/**
 
-> The review will include the more than 3 million documents released by the Department of Justice.
+> Harvard’s response. A Harvard spokesperson declined to comment on the records, including the rating, or to explain why they were not discussed in 2020. The spokesperson pointed to the 2020 report’s stated scope, and said the current review would include more than 3 million documents released by the Department of Justice. The spokesperson declined to give a timeline and wrote: “We are not going to speculate on what actions or communications, if any, may be warranted or appropriate in the future in connection with any portion of this review.”
 
 - [ ] Supported by the document as written.
 
 **22. /harvard-reviews/**
 
-> Harvard has given no timeline.
+> People named in that reporting. The Crimson reported that the 2020 report names former President Lawrence Summers once, in connection with the founding of the Program for Evolutionary Dynamics, and that the contact reports log meetings between him and Epstein in 2003 and 2004, during his presidency. A spokesperson for Mr. Summers confirmed that he was interviewed for the 2020 review and said that “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson noted that he has previously called his association with Epstein “a major error of judgement.” The contacts before 2008 are covered on the Before 2008 page, and the 2025–26 document releases on the Document releases page.
 
 - [ ] Supported by the document as written.
 
 **23. /harvard-reviews/**
 
-> Material More than 40 interviews and more than 250,000 pages of documents. The released documents, including more than 3 million from the Department of Justice.
+> The review will include the more than 3 million documents released by the Department of Justice.
 
 - [ ] Supported by the document as written.
 
 **24. /harvard-reviews/**
 
+> Harvard has given no timeline.
+
+- [ ] Supported by the document as written.
+
+**25. /harvard-reviews/**
+
+> Material More than 40 interviews and more than 250,000 pages of documents. The released documents, including more than 3 million from the Department of Justice.
+
+- [ ] Supported by the document as written.
+
+**26. /harvard-reviews/**
+
 > That reporting does not show any gift from Epstein accepted after 2008. The Crimson says so in the same article.
 
 - [ ] Supported by the document as written.
 
-**25. /harvard-medical-school/ (Timeline: July 2012)**
+**27. /harvard-medical-school/ (Timeline: July 2012)**
 
 > A $75 million donor rating. The Crimson and Pablo Torre Finds Out reported, from Harvard’s internal development database, that Harvard Medical School generated a $75 million “active” donor rating for Epstein, placing his giving capacity between $50 million and $99.9 million. The article says the records do not explain why the rating was generated and do not show that Harvard accepted any new gift from Epstein. A Harvard spokesperson declined to comment on the records and gave a statement about the scope of the 2020 report.
 
 - [ ] Supported by the document as written.
 
-**26. /harvard-medical-school/ (Timeline: February to May 2026)**
+**28. /harvard-medical-school/ (Timeline: February to May 2026)**
 
 > Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or Dr Thakuria arising from these documents.
 
 - [ ] Supported by the document as written.
 
-**27. /harvard-reviews/ (Timeline: 1 May 2026)**
+**29. /harvard-reviews/ (Timeline: 1 May 2026)**
 
 > Reporting on development-office records. The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, 47 contact reports, annual mailings to Epstein from 2009 to 2018, and a 2012 donor capacity rating. The Crimson reported that the 2020 report did not mention the rating or the annual mailings and did not explicitly discuss the contact reports. The records do not show any gift accepted after 2008. Harvard declined to comment on the records and said the current review would include more than 3 million Department of Justice documents.
 
 - [ ] Supported by the document as written.
 
-**28. /before-2008/ (Timeline: October 1992)**
+**30. /before-2008/ (Timeline: October 1992)**
 
 > Earliest contact report in Harvard’s development database. The Crimson reported, from Harvard’s development database, that President Neil Rudenstine met briefly with Epstein during a four-day “Harvard tour”, and that Epstein also met Henry Rosovsky and several unnamed faculty members. This is 14 years before the arrest.
 
 - [ ] Supported by the document as written.
 
-**29. /before-2008/ (Timeline: March to October 1993)**
+**31. /before-2008/ (Timeline: March to October 1993)**
 
 > Meetings about seeking gifts from another donor. The same records, as the Crimson reported them, show a March dinner of Mr Rudenstine, Epstein and Mr Rosovsky at which a “cultivation strategy” for Leslie Wexner was discussed, a June lunch about “funding possibilities” involving Mr Wexner, and an October meeting about a draft of priorities for a capital campaign.
 
 - [ ] Supported by the document as written.
 
-**30. /before-2008/ (Timeline: September 2003 to November 2005)**
+**32. /before-2008/ (Timeline: September 2003 to November 2005)**
 
 > Contacts logged during Lawrence Summers’s presidency. The Crimson reported, from the contact reports, a lunch on 17 September 2003, dinners at the president’s residence in December 2003 and November 2004, a flight on Epstein’s jet on 15 April 2004 and further contacts in 2005. A spokesperson for Mr Summers said all his fundraising involving Epstein “took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.”
 

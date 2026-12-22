@@ -49,7 +49,7 @@ Also rests on: crimson-2025-poetry
 
 **3. /before-2008/**
 
-> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005.
+> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the gifts ).
 
 - [ ] Supported by the document as written.
 

@@ -5,10 +5,12 @@
 **Source:** Harvard Kennedy School Faculty, Students File Denaming Proposal for Wexner Building
 **Publisher:** The Harvard Crimson  
 **Author:** Sophia E. Alcacer and Jen L. Phan
-**Date:** 2026-03-16  
+**Date:** 2026-03-15  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/3/16/wexner-denaming-proposal-filed/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 15 March 2026 according to the page’s metadata; the web address is dated 16 March 2026.
 
 ## Before you start
 
@@ -22,7 +24,7 @@
 
 > On 13 March 2026 a group including two Kennedy School professors and several student leaders filed a formal proposal under Harvard’s denaming policy to remove Wexner’s name from the school’s building; earlier that week the Harvard Graduate Council passed a resolution calling for a transparent, time-bound review.
 
-Caveat that must travel with it: The Graduate Council resolution did not call directly for removal. Dates derived from the article’s weekdays (published Monday 16 March 2026).
+Caveat that must travel with it: The Graduate Council resolution did not call directly for removal. Dates derived from the article’s weekdays; the page’s metadata gives Sunday 15 March 2026 as its publication date and its web address is dated 16 March, and the dates of the events are the same on either reading.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

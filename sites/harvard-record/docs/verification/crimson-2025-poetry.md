@@ -5,12 +5,12 @@
 **Source:** PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release
 **Publisher:** The Harvard Crimson  
 **Author:** Abigail S. Gerstein and Amann S. Mahajan
-**Date:** 2025-12-12  
+**Date:** 2025-12-11  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Date taken from the URL.
+**Note on this source:** Published 11 December 2025 according to the page’s metadata; the web address is dated 12 December 2025.
 
 ## Before you start
 
@@ -35,7 +35,7 @@ Also rests on: crimson-2023-summers-wsj
 
 ### N-17 · Verified implementation · graded A2
 
-> The Crimson reported on 12 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.
+> The Crimson reported on 11 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.
 
 Caveat that must travel with it: The accounts of GBH and of New’s spokesperson differ. The page gives both.
 
@@ -73,7 +73,7 @@ Also rests on: crimson-2025-review
 
 **3. /document-releases/**
 
-> On 12 December 2025 the Crimson reported that PBS had stopped airing “Poetry in America,” according to a PBS spokesperson. The Boston station GBH said it had severed ties with New in 2023. A spokesperson for New disputed that account and said she had decided in 2022 to move the show to Arizona PBS.
+> On 11 December 2025 the Crimson reported that PBS had stopped airing “Poetry in America,” according to a PBS spokesperson. The Boston station GBH said it had severed ties with New in 2023. A spokesperson for New disputed that account and said she had decided in 2022 to move the show to Arizona PBS.
 
 - [ ] Supported by the document as written.
 

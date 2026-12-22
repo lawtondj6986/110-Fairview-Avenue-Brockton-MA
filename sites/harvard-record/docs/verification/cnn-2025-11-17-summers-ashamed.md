@@ -16,7 +16,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### N-05 · Verified implementation · graded A2
 
@@ -29,7 +29,20 @@ Also rests on: crimson-2025-summers-emails, hm-2025-summers
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### N-31 · Documented activity · graded A2
+
+> CNN and the Crimson reported that on 17 November 2025 Senator Elizabeth Warren urged Harvard to cut ties with Lawrence Summers; as the Crimson reported her statement, she said his continued relationship with Epstein showed “monumentally bad judgement” and that he “cannot be trusted to advise our nation’s politicians, policymakers, and institutions — or teach a generation of students at Harvard or anywhere else”.
+
+Caveat that must travel with it: A senator’s opinion, not a finding. The statement was made to CNN, which prints “judgment”. The Crimson wrote that “Spokespeople for Harvard and Summers did not immediately respond to a request for comment on Warren’s remarks”; Mr Summers’s statement of the same evening is at N-05.
+
+Also rests on: crimson-2025-warren-summers, crimson-2025-summers-steps-back
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (3)
 
 **1. /document-releases/**
 
@@ -40,6 +53,12 @@ Also rests on: crimson-2025-summers-emails, hm-2025-summers
 **2. /document-releases/**
 
 > 17 November 2025. “I am deeply ashamed of my actions and recognize the pain they have caused. I take full responsibility for my misguided decision to continue communicating with Mr. Epstein. While continuing to fulfill my teaching obligations, I will be stepping back from public commitments as one part of my broader effort to rebuild trust and repair relationships with the people closest to me.”
+
+- [ ] Supported by the document as written.
+
+**3. /document-releases/**
+
+> On 17 November 2025 Senator Elizabeth Warren of Massachusetts, a former Harvard Law School professor, urged Harvard to cut ties with Summers. She made the statement to CNN, and the Crimson reported it the same day. As the Crimson reported it, she said his continued relationship with Epstein showed “monumentally bad judgement”, and that he “cannot be trusted to advise our nation’s politicians, policymakers, and institutions — or teach a generation of students at Harvard or anywhere else”. The Crimson wrote: “Spokespeople for Harvard and Summers did not immediately respond to a request for comment on Warren’s remarks.” Summers’s statement of that evening is set out above . This is a senator’s opinion. It is not a finding.
 
 - [ ] Supported by the document as written.
 

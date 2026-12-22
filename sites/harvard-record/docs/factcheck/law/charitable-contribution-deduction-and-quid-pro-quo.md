@@ -5,50 +5,62 @@
 **File:** `src/content/law/charitable-contribution-deduction-and-quid-pro-quo.md`  
 **Page:** `/law/charitable-contribution-deduction-and-quid-pro-quo/`  
 **Group:** Federal  
-**Risk score:** 166
+**Risk score:** 292
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (13)
 
 1. Section 170 of the Internal Revenue Code allows a taxpayer to deduct contributions made to qualifying organizations, which include universities and other 501(c)(3) charities.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-2. For any single contribution of $250 or more, the donor may not take a deduction without a contemporaneous written acknowledgment from the organization.
+2. Under § 170(p), an individual who does not itemize may deduct up to $1,000 ($2,000 on a joint return) of cash gifts to public charities, not counting gifts to supporting organizations or donor-advised funds.
+   - Flags: Legal citation, Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+3. For any single contribution of $250 or more, the donor may not take a deduction without a contemporaneous written acknowledgment from the organization.
    - Flags: Dollar amount, Threshold or count, Other number
    - [ ] Confirmed. Source: ______
 
-3. A donor claiming more than $500 in noncash gifts files a separate form with the return, and a claimed value over $5,000 for most kinds of property requires a qualified appraisal.
-   - Flags: Dollar amount, Other number
+4. A donor claiming more than $500 for a gift of property must include a description of the property with the return, and a claimed value over $5,000 for most kinds of property requires a qualified appraisal (§ 170(f)(11)).
+   - Flags: Legal citation, Dollar amount, Other number
    - [ ] Confirmed. Source: ______
 
-4. The third is the organization's own disclosure duty under section 6115.
+5. The third is the organization's own disclosure duty under section 6115.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-5. When a charity receives a quid pro quo contribution of more than $75, it must give the donor a written statement.
+6. When a charity receives a quid pro quo contribution of more than $75, it must give the donor a written statement.
    - Flags: Dollar amount, Other number
    - [ ] Confirmed. Source: ______
 
-6. Section 170 applies to donors: individuals, corporations, and trusts and estates under related provisions.
+7. Section 170 applies to donors: individuals, corporations, and trusts and estates under related provisions.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. Section 6115 applies to the recipient organization.
+8. Section 6115 applies to the recipient organization.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-8. The Internal Revenue Service enforces section 170 on the donor's side by examining returns and disallowing deductions that are overstated or not properly substantiated.
+9. The Internal Revenue Service enforces section 170 on the donor's side by examining returns and disallowing deductions that are overstated or not properly substantiated.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-9. The statutes are 26 U.S.C. §§ 170, 6115 and 6714 (the penalty).
+10. The statute says that no deduction is allowed for a contribution of $250 or more without the acknowledgment (§ 170(f)(8)).
+   - Flags: Legal citation, Dollar amount, Threshold or count, Other number
+   - [ ] Confirmed. Source: ______
+
+11. On the organization's side, a charity that fails to give the required quid pro quo statement is subject to a penalty of $10 for each contribution, capped at $5,000 for each fundraising event or mailing, unless the failure was due to reasonable cause (§ 6714).
+   - Flags: Legal citation, Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+12. The statutes are 26 U.S.C. §§ 170, 6115 and 6714 (the penalty).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-10. The regulations are at 26 C.F.R. § 1.170A-1 and following, and § 1.6115-1.
+13. The regulations are at 26 C.F.R. § 1.170A-1 and following, and § 1.6115-1.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

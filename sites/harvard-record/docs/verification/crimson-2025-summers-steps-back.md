@@ -5,10 +5,12 @@
 **Source:** Summers To Step Back From Public Commitments Amid Epstein Scandal
 **Publisher:** The Harvard Crimson  
 **Author:** Dhruv T. Patel, Elise A. Spenner, and Cam N. Srivastava
-**Date:** 2025-11-18  
+**Date:** 2025-11-17  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/11/18/summers-steps-back-from-public-commitments-epstein/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 17 November 2025 according to the page’s metadata; the web address is dated 18 November 2025. First published on the evening of 17 November 2025 and later updated; it reports a statement of Tuesday 18 November.
 
 ## Before you start
 
@@ -16,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### N-01 · Verified implementation · graded A2
 
@@ -51,6 +53,19 @@ Also rests on: crimson-2025-summers-emails
 Caveat that must travel with it: Harvard Magazine’s list is second-hand from the New York Times. The Crimson says he “stepped down” from the Yale Budget Lab and resigned from the Center for American Progress; the sources do not say for every role whether he resigned or was removed.
 
 Also rests on: hm-2025-summers, cnn-2025-11-19-harvard-review-summers
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### N-31 · Documented activity · graded A2
+
+> CNN and the Crimson reported that on 17 November 2025 Senator Elizabeth Warren urged Harvard to cut ties with Lawrence Summers; as the Crimson reported her statement, she said his continued relationship with Epstein showed “monumentally bad judgement” and that he “cannot be trusted to advise our nation’s politicians, policymakers, and institutions — or teach a generation of students at Harvard or anywhere else”.
+
+Caveat that must travel with it: A senator’s opinion, not a finding. The statement was made to CNN, which prints “judgment”. The Crimson wrote that “Spokespeople for Harvard and Summers did not immediately respond to a request for comment on Warren’s remarks”; Mr Summers’s statement of the same evening is at N-05.
+
+Also rests on: crimson-2025-warren-summers, cnn-2025-11-17-summers-ashamed
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

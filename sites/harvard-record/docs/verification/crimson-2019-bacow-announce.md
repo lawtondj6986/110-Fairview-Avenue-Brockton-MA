@@ -18,11 +18,15 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (5)
 
 ### B-22 · Documented activity · graded A2
 
-> The Crimson reported in 2019 that when allegations against Epstein arose in 2006, Harvard declined to return the $6.5 million gift, citing “important research” it funded.
+> A Crimson article of 2019 says that when allegations against Epstein arose in 2006 the University “refused to return the $6.5 million gift”, citing “important research” it funded; the Crimson’s article of 13 September 2006 reports the University as saying it “has no plans to return the gift” and quotes a spokesman: “The University is not considering returning this gift.”
+
+Caveat that must travel with it: Corrected on 22 December 2026 to give the wording of 2006 beside that of 2019. No request to return the gift is recorded in the sources read. See B-27.
+
+Also rests on: crimson-2006-keep-gift
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -42,11 +46,37 @@ Also rests on: harvard-2019-bacow
 
 ### B-09 · Documented activity · graded A2
 
-> The Crimson reported that in 1991 Epstein arranged a $2 million donation from Leslie Wexner for the construction of Harvard Hillel’s building, that Epstein did not contribute to that donation, and that he later separately donated $50,000 at a fundraising dinner.
+> The Crimson reported in 2019 a statement by Harvard Hillel’s executive director that the naming gift for Hillel’s building was donated by Leslie Wexner and his wife, that Epstein facilitated it and did not contribute to it, and that Epstein himself gave $50,000 at a Hillel fundraising dinner in 1991; in 2026 it reported that in 1991 Epstein arranged a $2 million donation from Mr Wexner for the building’s construction.
 
-Caveat that must travel with it: The $50,000 is undated, and the sources do not say whether it is counted in the review’s total.
+Caveat that must travel with it: Corrected on 22 December 2026: this row said the $50,000 is undated. Hillel’s 2019 statement dates it to a fundraising dinner in 1991. That is before 1998, the first year of gifts in Harvard’s review, and Hillel is a separate organisation; the sources read do not say in terms whether it is counted in the review’s total. Hillel’s records were not seen. See B-41.
 
-Also rests on: crimson-2026-hillel
+Also rests on: crimson-2019-wexner-hillel, crimson-2026-hillel
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### B-27 · Documented activity · graded A2
+
+> The Crimson reported on 13 September 2006 that a Harvard spokesman said the University “is not considering returning this gift”, and that the interim president, Derek Bok, wrote that he was unfamiliar with the details of the donation and stood by a 1979 open letter on accepting controversial gifts. It had reported on 31 July 2006 that he could not be reached and on 4 August 2006 that he did not respond to requests for comment.
+
+Caveat that must travel with it: The spokesman is not named. No request by anyone that Harvard return the gift is recorded in the sources read; a 2019 Crimson article says the University “refused to return” it (B-22). In December 2018 a University spokesperson declined to comment on questions about Epstein, including whether Harvard planned to return the donation.
+
+Also rests on: crimson-2006-keep-gift, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2018-epstein-ties
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### B-32 · Documented activity · graded A2
+
+> The Crimson’s accounts of the gift for Harvard Hillel’s building differ: in 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; in 2018 that Epstein “partnered” with Mr Wexner to fund it in 1990; in September 2019 it reported the statement of Hillel’s executive director that Epstein “facilitated” the gift, which “was donated by the Wexners”; and in 2026 that he arranged a $2 million donation from Mr Wexner in 1991.
+
+Caveat that must travel with it: Corrected on 22 December 2026: this row said the site does not choose between the accounts and cited the 2019 statement only at second hand. The page now gives Hillel’s own 2019 statement, made from its records, as Hillel’s statement, beside the earlier descriptions. The accounts still differ on the year. The plaque and Hillel’s records were not seen. See B-09 and B-41.
+
+Also rests on: crimson-2003-mogul-donor, crimson-2018-epstein-ties, crimson-2019-wexner-hillel, crimson-2026-hillel
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -57,13 +87,13 @@ Also rests on: crimson-2026-hillel
 
 **1. /before-2008/**
 
-> Harvard Hillel. Hillel’s building is a separate case. The Crimson reported that in 1991 Epstein arranged a $2 million donation from Leslie Wexner for its construction, and “later separately donated $50,000 at a fundraising dinner.” The Crimson reported in 2019 that, contrary to earlier media reports, Epstein did not contribute to the building donation itself; Hillel’s executive director said he had “facilitated” a gift that came from Mr Wexner, whose financial adviser he then was. The article does not date the $50,000, and the sources read here do not say whether it is counted in the review’s total.
+> On 13 September 2019 it reported a statement by Hillel’s executive director, sent by e-mail that Wednesday, 11 September. He wrote that Hillel’s records show Epstein himself never contributed funds to the building project: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. The article says the building cost roughly $3.6 million and was completed in 1994, and relays a 1991 New York Times report that four men, among them Epstein and Mr Wexner, had pledged to raise $2 million for it. Henry Rosovsky, for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication. Mr Wexner did not respond either. The director “did not respond to questions about whether Hillel planned to return or review the donations.” The Crimson’s report of President Bacow’s announcement that week gave the substance of the statement: Epstein “facilitated” a donation that had come from Mr Wexner, whose financial adviser he then was.
 
 - [ ] Supported by the document as written.
 
 **2. /before-2008/**
 
-> The Crimson also reported in 2019 that when “initial allegations against Epstein arose in 2006, the University refused to return the $6.5 million gift” for the Program for Evolutionary Dynamics, “citing ‘important research’ the donation funded.”
+> A Crimson article of 2019 describes the same episode in other words: when “initial allegations against Epstein arose in 2006, the University refused to return the $6.5 million gift” for the Program for Evolutionary Dynamics, “citing ‘important research’ the donation funded.” The 2006 articles report that several politicians returned campaign donations from Epstein. They do not record that anyone asked Harvard to return the gift, and no such request is recorded in the other sources read for this page. This page therefore uses the words of 2006: Harvard said it was “not considering returning” the gift.
 
 - [ ] Supported by the document as written.
 
@@ -85,15 +115,15 @@ Also rests on: crimson-2026-hillel
 
 - [ ] Supported by the document as written.
 
-**6. /before-2008/ (Timeline: 1991)**
+**6. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
-> A donation for Harvard Hillel’s building. The Crimson reported that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building. The money was Mr Wexner’s. The Crimson reported in 2019 that Epstein did not contribute to it.
+> A donation for Harvard Hillel’s building. The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. The accounts are set side by side on this page and not resolved.
 
 - [ ] Supported by the document as written.
 
-**7. /before-2008/ (Timeline: 2006)**
+**7. /before-2008/ (Timeline: 12 September 2006)**
 
-> Arrest in Florida. The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson’s account of the report says he was first charged in 2006 and dates the arrest to September 2006. The Crimson reported in 2019 that Harvard at that time declined to return the $6.5 million gift, citing “important research”.
+> Harvard says it is not considering returning the 2003 gift. The Crimson reported on 13 September 2006 that a Harvard spokesman had said the day before: “The University is not considering returning this gift.” Derek Bok, the interim president, wrote that he was unfamiliar with the details of the donation and stood by a 1979 letter on accepting controversial gifts. The Crimson had reported on 31 July that he could not be reached and on 4 August that he did not respond. A 2019 Crimson article says the University “refused to return” the gift; no request to return it is recorded in the sources read.
 
 - [ ] Supported by the document as written.
 

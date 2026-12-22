@@ -57,7 +57,7 @@ Caveat that must travel with it: These were interim figures “based on current 
 
 ### B-19 · Verified implementation · graded A1
 
-> Epstein was arrested in 2006 and convicted in 2008; the Crimson’s account of the report gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18, and Harvard’s president dated the guilty plea to June 2008.
+> Epstein was arrested in 2006 and convicted in 2008; the Crimson gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18, and Harvard’s president dated the guilty plea to June 2008.
 
 Caveat that must travel with it: Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The Crimson dates the arrest to September 2006.
 
@@ -68,7 +68,7 @@ Also rests on: bacow-2020, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (11)
+## Sentences on the site that cite this source (13)
 
 **1. /before-2008/**
 
@@ -100,39 +100,51 @@ Also rests on: bacow-2020, crimson-2020-report
 
 - [ ] Supported by the document as written.
 
-**6. /harvard-reviews/**
+**6. /comparison/**
 
-> On 12 September 2019 President Lawrence Bacow wrote to the Harvard community. He said he had asked two weeks earlier for a review of Epstein’s donations, and that the review was continuing. He wrote that Harvard’s decentralization made such a review “more complicated than it would be at some other institutions.”
+> The two sums in that row are measured differently. MIT pledged an amount equal to everything it had received from Epstein. Its president’s estimate in August 2019 was “approximately $800,000”. MIT’s FAQ of 10 January 2020 says that “the donations totaled $850,000” and that “MIT will donate the full $850,000.” MIT announced the four recipients on 27 January 2020, and its review of the year, published that December, says the donations were made. Harvard gave away what a review found unspent, $200,937, out of gifts of $9,179,000. Its president had written in 2019 that nearly all the gifts “were spent years ago for their intended purposes”. One organisation, My Life My Choice, is named by both institutions as a recipient.
 
 - [ ] Supported by the document as written.
 
 **7. /harvard-reviews/**
 
-> The message reported what the review had found to that date.
+> On 12 September 2019 President Lawrence Bacow wrote to the Harvard community. He said he had asked two weeks earlier for a review of Epstein’s donations, and that the review was continuing. He wrote that Harvard’s decentralization made such a review “more complicated than it would be at some other institutions.”
 
 - [ ] Supported by the document as written.
 
 **8. /harvard-reviews/**
 
-> President Bacow also said he would convene a group to review how Harvard vets donors, and that he hoped to work with peer institutions. He wrote: “I profoundly regret Harvard’s past association with him.” The Crimson reported that the message did not say what the gift rejected after 2008 had been.
+> The message reported what the review had found to that date.
 
 - [ ] Supported by the document as written.
 
 **9. /harvard-reviews/**
 
+> President Bacow also said he would convene a group to review how Harvard vets donors, and that he hoped to work with peer institutions. He wrote: “I profoundly regret Harvard’s past association with him.” The Crimson reported that the message did not say what the gift rejected after 2008 had been.
+
+- [ ] Supported by the document as written.
+
+**10. /harvard-reviews/**
+
 > What prompted it In the President’s words, “the revelations regarding Jeffrey Epstein.” He asked for the review about two weeks before his message of 12 September 2019. A House committee’s release of Epstein emails in November 2025. Widened after the Department of Justice release of 30 January 2026.
 
 - [ ] Supported by the document as written.
 
-**10. /harvard-reviews/ (Timeline: 12 September 2019)**
+**11. /harvard-reviews/ (Timeline: 12 September 2019)**
 
 > The President announces a review of Epstein’s donations. President Lawrence Bacow wrote that he had asked for the review two weeks earlier and that it was continuing. He reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after the June 2008 guilty plea, and an unspent balance of $186,000 that Harvard would redirect to organizations supporting victims.
 
 - [ ] Supported by the document as written.
 
-**11. /before-2008/ (Timeline: 2008)**
+**12. /before-2008/ (Timeline: 2008)**
 
 > Conviction; Harvard decides to accept no further gifts. Epstein pleaded guilty in June 2008. The General Counsel’s letter says that “In 2008, shortly after taking office as President”, Drew Faust was asked to consider a new gift and determined that Harvard should no longer accept gifts from him. The Crimson places the decision between 1 July 2007 and November 2008. The review found that no gifts were accepted after the conviction.
+
+- [ ] Supported by the document as written.
+
+**13. /comparison/ (What was done with the money; Harvard)**
+
+> In September 2006 a Harvard spokesman said: “The University is not considering returning this gift.” The President wrote in September 2019 that most of Epstein’s gifts were for current use and nearly all had been spent. A review found $200,937 unspent, and on 1 May 2020 the President wrote that it had been divided equally between two organisations that support victims of human trafficking and sexual assault. The figures are for Harvard as a whole, not for the Program alone.
 
 - [ ] Supported by the document as written.
 

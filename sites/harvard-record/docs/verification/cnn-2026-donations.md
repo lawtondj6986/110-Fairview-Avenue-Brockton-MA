@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (7)
+## Ledger claims resting on this source (8)
 
 ### A-12 · Documented activity · graded A2
 
@@ -50,7 +50,7 @@ Also rests on: crimson-2026-probe
 
 > CNN reported that Professor Nowak expressed regret for helping develop the relationship between Harvard and Epstein; in a statement to the Boston Globe on 25 February 2026 he wrote that he had no knowledge of Epstein’s crimes and had been urged to cultivate Epstein to continue his financial support of academic endeavours.
 
-Caveat that must travel with it: Verified only as to what he said. CNN does not date or quote the expression of regret. The Globe statement answered that newspaper’s questions about material in the released files. He did not reply to CNN, the Crimson or Inside Higher Ed.
+Caveat that must travel with it: Verified only as to what he said. CNN does not date or quote the expression of regret. The Globe statement answered that newspaper’s questions about material in the released files. He did not reply to CNN’s request for comment.
 
 Also rests on: globe-2026-spotlight
 
@@ -61,7 +61,7 @@ Also rests on: globe-2026-spotlight
 
 ### N-03 · Nothing on record · graded A2
 
-> The Boston Globe reported in February 2026 that authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes; Inside Higher Ed and CNN made similar statements about the academics they named.
+> The Boston Globe reported in February 2026 that authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes; Inside Higher Ed wrote that none of the higher-education figures it named had been implicated in any of Epstein’s criminal activities, and CNN wrote that neither George Church nor Martin Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.
 
 Caveat that must travel with it: These are the outlets’ statements as of February 2026. They are statements of absence, not findings of innocence or guilt by any authority, and later developments may not be reflected.
 
@@ -91,6 +91,8 @@ Also rests on: globe-2026-spotlight
 
 Caveat that must travel with it: CNN’s description of the report. The dates 2010 to 2015 are not in the cover letter. CNN states that neither Martin Nowak nor George Church has been accused of any wrongdoing in relation to Epstein’s crimes.
 
+Also rests on: bacow-2020
+
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
@@ -101,6 +103,19 @@ Caveat that must travel with it: CNN’s description of the report. The dates 20
 > CNN found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed for the investment company.
 
 Caveat that must travel with it: CNN’s statement about the released files. eGenesis said it received no funding from Georgarage or Epstein. Androcyte’s founder said he rejected Epstein’s proposal.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### G-21 · Documented activity · graded A2
+
+> STAT stated that Justice Department files show George Church received funding from Epstein or through his associates in the years immediately following 2013.
+
+Caveat that must travel with it: Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible in the STAT text or the Globe’s excerpt of it.
+
+Also rests on: stat-2026-tissue, globe-2026-church-tissue, globe-2026-spotlight
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -123,7 +138,7 @@ Caveat that must travel with it: CNN’s statement about the released files. eGe
 
 **3. /donor-pathways/**
 
-> The Crimson’s account of the report supplies the names of the faculty members and the amounts. It reported that the donors “gave $7.5 million and $2 million to support the work of” Professor Martin Nowak and Harvard Medical School Professor George Church, “respectively”, and that the review “did not find evidence that Epstein ‘directed’ those donations.” The Crimson’s article gives no dates for the gifts beyond saying that the introductions came after 2008. CNN reported in February 2026 that neither professor “has been accused of any wrongdoing in relation to Epstein’s crimes”, that Professor Church apologised in 2019 for his association with Epstein, and that neither replied to its requests for comment.
+> The Crimson’s account of the report supplies the names of the faculty members and the amounts. It reported that the donors “gave $7.5 million and $2 million to support the work of” Professor Martin Nowak and Harvard Medical School Professor George Church, “respectively”, and that the review “did not find evidence that Epstein ‘directed’ those donations.” The Crimson’s article gives no dates for the gifts beyond saying that the introductions came after 2008. The Boston Globe’s account of the report does. It wrote that the donors provided the two sums “Between 2010 and 2015”, and it quotes the report: “The donors denied that Epstein directed their donations to Harvard,”. That sentence is the report as quoted by the Globe; we have not read the report itself. CNN reported in February 2026 that neither professor “has been accused of any wrongdoing in relation to Epstein’s crimes”, that Professor Church apologised in 2019 for his association with Epstein, and that neither replied to its requests for comment.
 
 - [ ] Supported by the document as written.
 

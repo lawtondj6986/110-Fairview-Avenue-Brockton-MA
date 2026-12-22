@@ -5,12 +5,12 @@
 **Source:** Harvard Academic Workers Reach Tentative Agreement on First Contract
 **Publisher:** The Harvard Crimson  
 **Author:** Claire Y. An and Leah Y.E. Hwang
-**Date:** 2026-12-19  
+**Date:** 2026-12-18  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2026/12/19/harvard-academic-workers-tentative-agreement/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Reports a tentative agreement reached on Friday 18 December 2026, before the ratification vote closed. Carries a correction dated 20 December 2026.
+**Note on this source:** Published 18 December 2026 according to the page’s metadata; the web address is dated 19 December 2026. Reports a tentative agreement reached on Friday 18 December 2026, before the ratification vote closed. Carries a correction dated 20 December 2026.
 
 ## Before you start
 

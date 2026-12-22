@@ -5,7 +5,7 @@
 **File:** `src/content/law/vawa-2013-clery-amendments.md`  
 **Page:** `/law/vawa-2013-clery-amendments/`  
 **Group:** Federal  
-**Risk score:** 136
+**Risk score:** 193
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
@@ -16,24 +16,24 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. Section 304 of that law amended the Clery Act.
-   - Flags: Legal citation, Other number
+2. Section 304 of that law, Public Law 113-4 of 7 March 2013, amended the Clery Act.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-3. The Department of Education published implementing regulations on October 20, 2014.
-   - Flags: Date or year, Other number
+3. The Department of Education's implementing regulation, 34 C.F.R. § 668.46, carries a Federal Register date of 20 October 2014.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. The current maximum is stated in 34 C.F.R. § 668.84.
-   - Flags: Legal citation, Other number
+4. As 34 C.F.R. § 668.84 read in December 2026, the maximum was $71,545 per violation, a figure adjusted for inflation.
+   - Flags: Legal citation, Dollar amount, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 5. Code will find it in 20 U.S.C. § 1092(f), mainly in paragraph (8).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. The Title IX regulation at 34 C.F.R. § 106.30, as it read when this page was checked, borrows the Clery Act's definition of sexual assault and VAWA's definitions of dating violence, domestic violence and stalking.
-   - Flags: Legal citation, Other number
+6. The Title IX regulation at 34 C.F.R. § 106.30, as it read in December 2026, borrows the Clery Act's definition of sexual assault and VAWA's definitions of dating violence, domestic violence and stalking.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 7. The statutory text is in 20 U.S.C. § 1092(f).

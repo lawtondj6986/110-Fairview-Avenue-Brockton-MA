@@ -5,12 +5,12 @@
 **File:** `src/content/law/fda-human-subjects-rules.md`  
 **Page:** `/law/fda-human-subjects-rules/`  
 **Group:** Federal  
-**Risk score:** 88
+**Risk score:** 250
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (16)
 
 1. Part 50 of Title 21 of the Code of Federal Regulations covers informed consent, with added safeguards for children.
    - Flags: Other number
@@ -32,11 +32,47 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-6. The 2018 Common Rule revision.
+6. In stated circumstances that includes records that identify subjects (§§ 312.68 and 812.145).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The 2018 Common Rule revision.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-7. Read Parts 50 and 56 in Title 21 of the Code of Federal Regulations.
+8. The investigational drug rules, for example, do not apply to the use in the practice of medicine of an approved drug for an unlabeled indication (§ 312.2(d)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. After inspecting an IRB, FDA may send a letter describing the noncompliance and require a response (§ 56.120).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. It can also disqualify the board or its parent institution (§ 56.121).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. Against a clinical investigator who repeatedly or deliberately fails to comply, it can begin disqualification proceedings, which make the person ineligible to receive test articles (§ 312.70 for drugs, § 812.119 for devices).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. It can place a drug study on clinical hold (§ 312.42), and it may decline to consider data from a study that lacked IRB review (§ 56.103).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+13. Some violations of the Federal Food, Drug, and Cosmetic Act are crimes (21 U.S.C. §§ 331 and 333).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+14. A determination disqualifying an institution, and the record behind it, are open to public disclosure (§ 56.122).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+15. Compliance with the FDA rules does not displace other federal, state or local law (§ 56.103(c)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+16. Read Parts 50 and 56 in Title 21 of the Code of Federal Regulations.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

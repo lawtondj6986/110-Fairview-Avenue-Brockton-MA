@@ -26,7 +26,7 @@ Vice President for Alumni Affairs and Development in 2020.
 
 The site summarizes the record as follows:
 
-> He was asked to carry the new gift procedures into development practice and co-signed the reply to student groups.
+> He was asked to carry the new gift procedures into development practice and co-signed the reply to student groups. Harvard Magazine quoted him in 2020 on the new gift policy’s rule about donors with a family member applying for admission. President Bacow said in May 2021 that fundraising deans across the schools now report to the holder of his office.
 
 It also states what the record does not say:
 
@@ -36,8 +36,18 @@ It also states what the record does not say:
 
 1. Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: The two Crimson articles differ on the release date (30 June 2020 against late May 2020).
-   - Sources: Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/; Student Groups Call For Increased Transparency in Harvard’s New Gift Policies (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/
+   - It adds this caveat: Three Crimson articles bear on the release date: one of 1 July 2020 describes a release on 30 June 2020, one of 2020 says late May, and one of 5 May 2021 says May 2020. Corrected on 22 December 2026: the page said the difference between the first two was unresolved; it now gives the third account. A dated copy of the guide was not seen.
+   - Sources: Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/; Student Groups Call For Increased Transparency in Harvard’s New Gift Policies (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/; Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/
+
+2. The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Corrected on 22 December 2026: the page said no source describing how the 2020 recommendation on communicating gift decisions was carried out had been found. This is President Bacow’s description as the Crimson reported it; the written policies were not read, and no later account of how they have worked was found.
+   - Sources: Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
+
+3. Harvard Magazine reported in its issue of September and October 2020 that Harvard’s new gift policy states: “Harvard will not accept a gift anonymously that it would not accept publicly. Corporations are not granted anonymity.” It reported that large corporate gifts and naming gifts require Gift Policy Committee review, and quoted Vice President Brian Lee: “[G]ifts will not be solicited from donors and prospective donors who are known to have a family member applying for admission to Harvard.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: Quoted from the policy and from a Harvard Gazette interview by Harvard Magazine; neither the policy nor the Gazette article was read.
+   - Source: New Harvard gift policy and more (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/08/jhj-news-briefs-so20
 
 These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/
 

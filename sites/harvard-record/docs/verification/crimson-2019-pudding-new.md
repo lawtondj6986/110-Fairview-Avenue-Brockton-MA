@@ -18,32 +18,51 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### B-04 · Documented activity · graded A2
 
-> Two Crimson articles mention $30 million: one (2019) as donations “pledged” to individual researchers, one (2025) as “a $30 million gift in 2003”. Harvard’s review records $6.5 million received in 2003.
+> Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s review records $6.5 million received in 2003.
 
-Caveat that must travel with it: A pledge is not a gift. No source read records $30 million as received.
+Caveat that must travel with it: A pledge is not a gift. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s review both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
 
-Also rests on: crimson-2025-faculty-reax, bacow-2020
+Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2025-faculty-reax, bacow-2020
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### P-32 · Documented activity · graded B2
+
+> The Boston Globe reported in July 2019 that Elisa New told WBUR she was “profoundly troubled” by the latest allegations against Epstein, and that the funds given to her nonprofit had already been spent.
+
+Caveat that must travel with it: Second-hand: the Globe relaying a statement to WBUR, whose report was not read. The Crimson reported in April 2019 that she declined to comment on the 2016 donation. Her later statements are on /document-releases/.
+
+Also rests on: globe-2019-harvard-man
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (3)
 
 **1. /before-2008/**
 
-> A Crimson article of November 2025 refers to “a $30 million gift in 2003.” An earlier Crimson article, from April 2019, says Epstein had “pledged donations of up to $30 million to individual researchers.” A pledge is not a gift. The amount Harvard’s review records as received in 2003 for the Program for Evolutionary Dynamics is $6.5 million.
+> Later Crimson articles use both descriptions. One of December 2018 says he “pledged a $30 million donation to Harvard”. One of April 2019 says he had “pledged donations of up to $30 million to individual researchers.” One of November 2025 refers to “a $30 million gift in 2003.” A pledge is not a gift. The amount Harvard’s review records as received in 2003 for the Program for Evolutionary Dynamics is $6.5 million. No source read for this page says that the review of the Program’s progress took place, or that Epstein paid more than $6.5 million of the $30 million.
 
 - [ ] Supported by the document as written.
 
 **2. /donors-and-community/**
 
-> The record of Epstein’s giving to the Institute grew in three steps. In April 2019 the Crimson reported, from tax filings, a $50,000 gift in 2016 from Gratitude America, a charity of which Epstein had been president. After a student petition, the Institute disclosed a $50,000 donation to an anti-trafficking organisation. In November 2025 the Crimson reported two further $50,000 gifts, in 2018 and 2019, which the Institute had not disclosed. In February 2026 it reported, from the Justice Department records, annual gifts of $50,000 from 2014 to 2019 and $75,000 in 2013: at least $375,000 between 2013 and 2019, against the $150,000 previously acknowledged.
+> The record of Epstein’s giving to the Institute grew in three steps. In April 2019 the Crimson reported, from tax filings, a $50,000 gift in 2016 from Gratitude America, a charity of which Epstein had been president. In August 2019 undergraduates in Hasty Pudding Theatricals organised a petition asking the Institute’s graduate board to give an equal amount to a charity that combats sex trafficking. On Monday 7 October 2019 the Institute announced a $50,000 donation to Girls Educational and Mentoring Services, which the Crimson described as “a group that supports underage and young adult victims of sex trafficking and commercial sexual exploitation.” The Institute’s spokesperson and the president of the Theatricals did not respond to the Crimson’s requests for comment on whether the criticism had prompted the announcement. The Crimson wrote in 2025 that at the time the Institute “did not present the contribution as a response to criticism over the Epstein gift.” The same organisation was one of the two to which Harvard gave its own unspent Epstein funds in 2020. In November 2025 the Crimson reported two further $50,000 gifts, in 2018 and 2019, which the Institute had not disclosed. In February 2026 it reported, from the Justice Department records, annual gifts of $50,000 from 2014 to 2019 and $75,000 in 2013: at least $375,000 between 2013 and 2019, against the $150,000 previously acknowledged.
+
+- [ ] Supported by the document as written.
+
+**3. /donors-and-community/**
+
+> The Crimson’s article of April 2019 also reported that Gratitude America gave $110,000 in 2016 to Verse Video Education, the nonprofit that funds “Poetry in America”, a television and digital project led by Elisa New, a Harvard professor of English. It wrote that she “declined to comment on the donation.” In July 2019 the Boston Globe reported that she told the radio station WBUR that she was “profoundly troubled” by the latest allegations against Epstein, and that the funds had already been spent. The Globe added that the Hasty Pudding Institute did not respond to its requests for comment. We have not read WBUR’s report. Her later statements, and what the 2025 release showed, are on the document releases page.
 
 - [ ] Supported by the document as written.
 

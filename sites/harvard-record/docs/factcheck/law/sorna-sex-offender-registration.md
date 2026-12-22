@@ -5,30 +5,50 @@
 **File:** `src/content/law/sorna-sex-offender-registration.md`  
 **Page:** `/law/sorna-sex-offender-registration/`  
 **Group:** Federal  
-**Risk score:** 82
+**Risk score:** 187
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (10)
 
 1. The Sex Offender Registration and Notification Act (SORNA) is Title I of the Adam Walsh Child Protection and Safety Act of 2006.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The tier sets the length of the registration period (15 years, 25 years or life) and how often the person must appear in person to verify their information (once, twice or four times a year).
-   - Flags: Deadline or period, Other number
-   - [ ] Confirmed. Source: ______
-
-3. A jurisdiction that the Department of Justice finds has not substantially implemented the Act loses 10 percent of a federal criminal justice grant for that fiscal year.
-   - Flags: Percentage or rate, Other number
-   - [ ] Confirmed. Source: ______
-
-4. In addition, a federal statute, 18 U.S.C. § 2250, makes it a crime to knowingly fail to register or update a registration when the person was convicted under federal, District of Columbia, tribal or territorial law, or travels in interstate or foreign commerce, or enters, leaves or resides in Indian country.
+2. Each must keep its own registry (§ 20912).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. The Act is at 34 U.S.C. § 20901 and the sections that follow.
+3. It links them through a national database kept at the Federal Bureau of Investigation (§ 20921) and a national public website that searches the jurisdictions' public sites (§ 20922).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+4. The tier sets the length of the registration period (15 years, 25 years or life) and how often the person must appear in person to verify their information (once, twice or four times a year).
+   - Flags: Deadline or period, Other number
+   - [ ] Confirmed. Source: ______
+
+5. The Clery Act requires each institution to tell the campus community where law enforcement information about registered sex offenders can be obtained (20 U.S.C. § 1092(f)(1)(I)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. A jurisdiction that the Department of Justice finds has not substantially implemented the Act loses 10 percent of a federal criminal justice grant for that fiscal year (§ 20927).
+   - Flags: Legal citation, Percentage or rate, Other number
+   - [ ] Confirmed. Source: ______
+
+7. Each jurisdiction, other than an Indian tribe, must make failure to register a crime under its own law, with a maximum prison term of more than one year (§ 20913(e)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. In addition, a federal statute, 18 U.S.C. § 2250, makes it a crime to knowingly fail to register or update a registration when the person was convicted under federal, District of Columbia, tribal or territorial law, or travels in interstate or foreign commerce, or enters, leaves or resides in Indian country.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. The Act is at 34 U.S.C. § 20901 and the sections that follow.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. The Attorney General issues guidelines and regulations under § 20912(b).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

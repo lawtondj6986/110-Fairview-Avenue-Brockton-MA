@@ -5,12 +5,12 @@
 **File:** `src/content/law/form-990.md`  
 **Page:** `/law/form-990/`  
 **Group:** Federal  
-**Risk score:** 40
+**Risk score:** 112
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (11)
 
 1. For larger organizations the return is Form 990.
    - Flags: Other number
@@ -20,23 +20,39 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. The filing duty applies to most organizations exempt under section 501(a), including private universities and their affiliated foundations, hospitals and institutes.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-4. For public charities, Form 990 does not disclose who the donors are.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-5. If the donor gave through a private foundation, the foundation's Form 990-PF lists its grants and recipients, and that return is public in full.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-6. The filing requirement is in 26 U.S.C. § 6033 and the public inspection rule is in § 6104.
+3. An exempt organization must make each annual return available for public inspection for three years after its filing due date, along with its application for exemption, and must provide copies on request (§ 6104(d)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. See the guide to reading a Form 990 for a walk through a return and the sources page for how this site cites filings.
+4. The filing duty applies to most organizations exempt under section 501(a), including private universities and their affiliated foundations, hospitals and institutes.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+5. For public charities, Form 990 does not disclose who the donors are.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+6. It is signed under penalty of perjury (26 U.S.C. § 6065), but it is self-reported.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The Internal Revenue Service can impose a daily penalty on an organization that files late or files an incomplete return without reasonable cause, and a separate penalty on responsible individuals who fail to comply after a demand (§ 6652(c)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. An organization that does not file for three consecutive years loses its exemption automatically (§ 6033(j)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. If the donor gave through a private foundation, the foundation's Form 990-PF lists its grants and recipients, and that return is public in full.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+10. The filing requirement is in 26 U.S.C. § 6033 and the public inspection rule is in § 6104.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. See the guide to reading a Form 990 for a walk through a return and the sources page for how this site cites filings.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

@@ -26,15 +26,15 @@ Chair of the Department of Psychology in 2005; Harvard’s review made findings 
 
 The site summarizes the record as follows:
 
-> The review found he recommended Epstein’s admission, that Epstein had donated $200,000 to support his work between 1998 and 2002, and that the donations were not disclosed in the paperwork. The Crimson reports later emails and a 2003 dinner. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by the House Oversight Committee.
+> The review found he recommended Epstein’s admission, that Epstein had donated $200,000 to support his work between 1998 and 2002, and that the donations were not disclosed in the paperwork. The Crimson reports later emails and a 2003 dinner. The Crimson reported in February 2003 that he “has also received research money from Epstein” and quoted him as writing that Epstein was “one of the most intellectual people I’ve ever met”. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by the House Oversight Committee. The Boston Globe reported that, according to Harvard’s 2020 report, he told investigators that Epstein “was barely ever around” during the fellowship. Harvard Magazine wrote that he left Harvard’s faculty in 2011.
 
 It also states what the record does not say:
 
-> The review’s letter does not say he broke a Harvard rule; it notes the process did not ask about conflicts. No source says he knew of Epstein’s crimes. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry.
+> The review’s letter does not say he broke a Harvard rule; it notes the process did not ask about conflicts. No source says he knew of Epstein’s crimes. His 2003 remarks were made three years before the 2006 charges. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry.
 
 It records this response from you:
 
-> He did not respond to the Crimson’s request for comment on 1 May 2020, or to its request in September 2025 about the birthday album. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
+> He did not respond to the Crimson’s request for comment on 1 May 2020, or to its request in September 2025 about the birthday album. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known. The Boston Globe also reported that he did not respond to its request for comment on 1 May 2020.
 
 ## The individual statements and their sources
 
@@ -50,7 +50,7 @@ It records this response from you:
 3. The review found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein’s earlier donations were not disclosed in the paperwork; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: The letter notes that the application process did not ask about conflicts of interest and does not say Dr Kosslyn broke a rule. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
-   - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/
+   - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
 4. The Crimson reported that in August 2004 members of the Mind, Brain, and Behavior advisory committee solicited Epstein for a brain imaging facility, and that in October 2005 Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.”
    - The site classes this as: stated intent or allegation.
@@ -61,6 +61,26 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: The headline says the notes were “Apparently Signed”. Contributing to a birthday album in 2003 is not evidence of wrongdoing. The site does not describe any entry. The Crimson wrote of four of the people it named, these three among them, that “None of the four responded to requests for comment”; Dershowitz had said earlier that he “very possibly” sent a card but had “no recollection of it”. A Harvard spokesperson did not respond.
    - Source: Epstein’s Birthday Album Includes Notes Apparently Signed by Harvard Faculty, Administrators (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/9/10/epstein-birthday-album/
+
+6. Crimson articles of February, May and June 2003 described friendships between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+   - Sources: Magnate Donates $30M to Sciences (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/2/7/magnate-donates-30m-to-sciences-an/; Mogul Donor Gives Harvard More Than Money (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/; People in the News: Jeffrey E. Epstein (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/6/5/people-in-the-news-jeffrey-e/; Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/; Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/; Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/; Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/; Les Wexner Says He Is ‘Appreciative’ Harvard Will Keep His Name on HKS Building (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/19/wexner-reacts-to-no-denaming/
+
+7. The Boston Globe reported that in his application for a second year as a Visiting Fellow Epstein wrote that he planned to study the “derivation of ‘power’ (Why does everybody want it?) in an ecological social system that would include variables for reputation, trust or awe, and the inherent strategically diverse tactics of deception.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: The application’s words as the Boston Globe quotes them in its article on the report. The Globe does not say in terms that it took them from the report; neither the report nor the application was read.
+   - Source: Jeffrey Epstein’s Harvard ties were extensive, new report reveals (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/
+
+8. The Boston Globe reported that, according to Harvard’s 2020 report, Dr Stephen Kosslyn told Harvard’s investigators that Epstein “was barely ever around” during his fellowship, and that Dr Kosslyn did not respond to the Globe’s request for comment on 1 May 2020.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The phrase is the report’s account of what he said, quoted from the report by the Boston Globe; the report itself was not read.
+   - Source: Jeffrey Epstein’s Harvard ties were extensive, new report reveals (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/
+
+9. Harvard Magazine wrote in 2020 that Dr Stephen Kosslyn “left Harvard’s faculty in 2011”.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The magazine’s statement, in a parenthesis; it gives no reason and none is implied here. President Bacow’s 2019 message describes him as a former faculty member.
+   - Source: Jeffrey Epstein’s Harvard ties detailed in official report (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/06/jhj-epstein-extensive-reach
 
 These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/document-releases/
 

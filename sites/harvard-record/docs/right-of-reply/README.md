@@ -12,9 +12,11 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Name | Role | Letter | Status |
 |---|---|---|---|
 | 23andMe | Institution | [draft](23andme.md) | Statements verified. Ready to review and send. |
+| Yassamin Ansari | Relayed account | [draft](ansari.md) | Statements verified. Ready to review and send. |
 | Lawrence S. Bacow | Institution | [draft](bacow.md) | Statements verified. Ready to review and send. |
 | Sultan Ahmed bin Sulayem | Named only as a recipient | [draft](bin-sulayem.md) | Statements verified. Ready to review and send. |
 | Leon Black | Donor | [draft](black.md) | Statements verified. Ready to review and send. |
+| Derek C. Bok | Staff or associate | [draft](bok.md) | Statements verified. Ready to review and send. |
 | Gerald Chan | Donor | [draft](chan.md) | Statements verified. Ready to review and send. |
 | George M. Church | Faculty or researcher | [draft](church.md) | Statements not yet verified. Do not send. |
 | John Comaroff | Faculty or researcher | [draft](comaroff.md) | Statements verified. Ready to review and send. |
@@ -33,6 +35,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Robert Garcia | Relayed account | [draft](garcia.md) | Statements verified. Ready to review and send. |
 | Bill Gates | Donor | [draft](gates.md) | Statements verified. Ready to review and send. |
 | Claudine Gay | Institution | [draft](gay.md) | Statements verified. Ready to review and send. |
+| David R. Gergen | Relayed account | [draft](gergen.md) | Statements verified. Ready to review and send. |
 | Harvard Graduate Council | Institution | [draft](graduate-council.md) | Statements verified. Ready to review and send. |
 | Lesley Groff | Staff or associate | [draft](groff.md) | Statements verified. Ready to review and send. |
 | Harvard University | Institution | [draft](harvard.md) | Statements verified. Ready to review and send. |
@@ -62,6 +65,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Southern Trust Company | Institution | [draft](southern-trust.md) | Statements verified. Ready to review and send. |
 | Lawrence H. Summers | Faculty or researcher | [draft](summers.md) | Statements verified. Ready to review and send. |
 | Joseph Thakuria | Faculty or researcher | [draft](thakuria.md) | Statements not yet verified. Do not send. |
+| Elizabeth Warren | Relayed account | [draft](warren.md) | Statements verified. Ready to review and send. |
 | Leslie H. Wexner | Donor | [draft](wexner.md) | Statements verified. Ready to review and send. |
 | Wexner Foundation | Institution | [draft](wexner-foundation.md) | Statements verified. Ready to review and send. |
 
