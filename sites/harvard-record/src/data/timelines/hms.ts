@@ -19,7 +19,7 @@ export const hms: TimelineEvent[] = [
   {
     date: '2010 to 2015', iso: '2010',
     title: '$2 million from introduced donors',
-    body: 'Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein had introduced provided $2 million to support Professor Church’s work. It says the donors denied that Epstein directed their donations to Harvard, and that its review did not reveal anything to establish that the money came from Epstein. The report does not give the date of the gift; it quotes a Medical School development email about it dated 17 December 2014, and the Boston Globe places the gift in 2014.',
+    body: 'Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein had introduced provided $2 million to support Professor Church’s work. It says the donors denied that Epstein directed their donations to Harvard, and that its review did not reveal anything to establish that the money came from Epstein. The report does not give the date of the gift; it quotes a Medical School development email of 17 December 2014 about “this gift”, and the Boston Globe places the gift in 2014.',
     kind: 'funding', state: 'verified',
     cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 15' }, { id: 'bacow-2020' }, { id: 'globe-2026-spotlight' }],
   },

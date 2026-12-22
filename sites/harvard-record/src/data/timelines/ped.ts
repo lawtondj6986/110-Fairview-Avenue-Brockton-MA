@@ -46,7 +46,7 @@ export const ped: TimelineEvent[] = [
   },
   {
     date: '2010 to 2018', iso: '2010',
-    title: 'More than 40 visits; access cards, keypad code and an office key',
+    title: 'Likely more than 40 visits; access cards, keypad code and an office key',
     body: 'The report could not determine a precise number but says it is likely that Epstein visited the Program’s offices more than 40 times in this period, including visits as recently as October 2018; its table gives six likely visits in 2018. Before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and the Program also gave them the keypad code; they also had a key to Office 610, which the Program informally called “Jeffrey’s Office”. In 2017, when Harvard installed a card reader system, the Program’s Chief Administrative Officer sent two visitor access cards to an assistant of Epstein. Professor Nowak told the review the office was only nominally Epstein’s and was a visitor’s office. The report records that others who worked there believed it was reserved for Epstein’s use.',
     kind: 'access', state: 'verified',
     cites: [{ id: 'harvard-2020-report', loc: 'pp. 4, 17–20' }, { id: 'bacow-2020' }],

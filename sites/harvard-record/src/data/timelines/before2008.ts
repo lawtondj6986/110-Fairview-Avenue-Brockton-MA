@@ -89,7 +89,7 @@ export const before2008: TimelineEvent[] = [
   {
     date: '2006', iso: '2006',
     title: 'Charge and arrest in Florida',
-    body: 'The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson reported on 31 July 2006 that he had been charged with soliciting prostitution under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and pleaded not guilty in August. Harvard’s 2020 report gives no date of arrest: it says the Crimson reported the news of criminal charges on 31 July 2006. The Crimson’s 2020 account of the report refers to “his September 2006 arrest”; in the report, September 2006 is the month in which he was asked to withdraw as a Visiting Fellow.',
+    body: 'The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson reported on 31 July 2006 that he had been charged with soliciting prostitution under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and pleaded not guilty in August. Harvard’s 2020 report gives no day or month for the arrest: it says the Crimson reported the news of criminal charges on 31 July 2006. The Crimson’s 2020 account of the report refers to “his September 2006 arrest”; in the report, September 2006 is the month in which he was asked to withdraw as a Visiting Fellow.',
     kind: 'record',
     cites: [{ id: 'bacow-2020' }, { id: 'crimson-2006-donor-arrested' }, { id: 'crimson-2006-keep-gift' }, { id: 'crimson-2020-report' }, { id: 'harvard-2020-report', loc: 'pp. 3, 9' }],
   },

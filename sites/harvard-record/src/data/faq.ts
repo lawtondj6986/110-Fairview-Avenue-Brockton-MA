@@ -114,7 +114,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Is there a documented link between the donor material and campus safety complaints?',
-        a: '<p>We found none. Harvard’s 2020 report says it found no evidence that Epstein engaged with Harvard students as a Visiting Fellow, and no evidence that he engaged with undergraduates or graduate students when he visited the program’s offices (pp. 3 and 18). It records that he attended part of one undergraduate mathematics class and sat in on one session of another class. No source read for this site documents a complaint of assault or harassment arising from his visits. The two subjects are presented separately for that reason.</p>',
+        a: '<p>We found none. Harvard’s 2020 report says it found no evidence that Epstein engaged with Harvard students as a Visiting Fellow, and no evidence that he engaged with undergraduates or graduate students when he visited the program’s offices (pp. 3 and 18). It records that he attended part of one undergraduate mathematics class, and that Dr Kosslyn recalled him sitting in the back of one session of another class at which undergraduates were present. No source read for this site documents a complaint of assault or harassment arising from his visits. The two subjects are presented separately for that reason.</p>',
       },
       {
         q: 'I need help now. Can this site advise me?',
