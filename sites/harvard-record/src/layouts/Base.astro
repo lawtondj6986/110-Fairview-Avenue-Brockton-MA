@@ -45,6 +45,21 @@ if (order.length && toc) headings.push({ id: 'references', text: 'References' })
 const showToc = headings.length > 2;
 const fmt = formatDate;
 
+// Breadcrumb trail for search engines, on pages below a section index.
+const sectionNames: Record<string, string> = { glossary: 'Glossary', law: 'Law explainers', guides: 'Guides', sources: 'Source register', tools: 'Tools' };
+const parts = path.split('/').filter(Boolean);
+const crumbs = parts.length === 2 && sectionNames[parts[0]]
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: site.name, item: site.url + '/' },
+        { '@type': 'ListItem', position: 2, name: sectionNames[parts[0]], item: `${site.url}/${parts[0]}/` },
+        { '@type': 'ListItem', position: 3, name: title, item: canonical },
+      ],
+    }
+  : null;
+
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': article && !isHome ? 'Article' : 'WebSite',
@@ -88,6 +103,7 @@ const jsonld = {
     <meta name="twitter:image" content={ogImage} />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
+    {crumbs && <script type="application/ld+json" set:html={JSON.stringify(crumbs)} />}
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
