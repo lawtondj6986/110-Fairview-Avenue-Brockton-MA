@@ -10,7 +10,7 @@ export const hms: TimelineEvent[] = [
     cites: [{ id: 'stat-2019-church' }],
   },
   {
-    date: '2006', iso: '2006',
+    date: '2006 (date of the related email)', iso: '2006',
     title: 'A budget line for the Personal Genome Project',
     body: 'The Crimson reported, from Bloomberg News’s account of emails from Epstein’s inbox, that a few weeks before his 2006 indictment Epstein wrote of plans to fund the Personal Genome Project, and that an itemised budget found in his email “showed plans to spend $1 million on the project”. The Crimson did not review the emails. A plan is not a gift, and no source read reports that the sum was paid. The Crimson wrote that Professor Church did not respond to its requests for comment.',
     kind: 'record', state: 'intent',

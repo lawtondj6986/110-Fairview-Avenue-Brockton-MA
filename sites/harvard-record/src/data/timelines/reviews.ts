@@ -87,6 +87,20 @@ export const reviews: TimelineEvent[] = [
     cites: [{ id: 'crimson-2026-open-letter' }, { id: 'crimson-2026-cafh-letter' }],
   },
   {
+    date: '9 October 2026', iso: '2026-10-09',
+    title: 'Rally organisers make demands concerning Epstein',
+    body: 'The Crimson reported that organisers of a rally against sexual violence called for Harvard to redirect at least $8.9 million toward survivor support and legal assistance, and demanded that affiliates named in the Epstein files be barred from teaching or receiving University resources. These are demands, not findings. The article records no response from Harvard.',
+    kind: 'record', state: 'intent',
+    cites: [{ id: 'crimson-2026-rally-against-sexual-violence' }],
+  },
+  {
+    date: '10 November 2026', iso: '2026-11-10',
+    title: 'House Oversight chair issues a report',
+    body: 'CNN reported that the chair of the House Oversight Committee had issued a 137-page report on its Epstein investigation. CNN’s account of the report does not mention Harvard. We have not read the report itself.',
+    kind: 'record',
+    cites: [{ id: 'cnn-2026-comer-oversight-epstein-report' }],
+  },
+  {
     date: '15 December 2026', iso: '2026-12-15',
     title: 'No findings published',
     body: 'No source we found through this date reports a published report, interim findings or a completion date for the review opened in 2025. The most recent news report of its status that we found is dated 17 June 2026.',
