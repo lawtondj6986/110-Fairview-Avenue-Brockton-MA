@@ -36,11 +36,13 @@ export const claims: Claim[] = [
     claim: 'The sources differ on the number and span of the gifts: the Crimson’s 2020 account of the report refers to 22 gifts, a 2026 Crimson article says the report acknowledged 26 gifts between 1997 and 2008, and the General Counsel’s letter dates the gifts 1998 to 2007.',
     state: 'activity', grade: 'A2', sources: ['crimson-2020-report', 'crimson-2026-rugby', 'bacow-2020'],
     caveat: 'Unresolved. The report itself was not read, so the site does not choose between 22 and 26.',
+    checked: '2026-12-22',
   },
   {
     id: 'B-03', page: '/before-2008/', topic: 'Funding',
     claim: 'The largest gift, $6.5 million in 2003, helped to create the Program for Evolutionary Dynamics.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+    checked: '2026-12-22',
   },
   {
     id: 'B-04', page: '/before-2008/', topic: 'Funding',
@@ -52,8 +54,9 @@ export const claims: Claim[] = [
   {
     id: 'B-05', page: '/before-2008/', topic: 'Funding',
     claim: 'The Crimson reported, from the review’s report, that Epstein’s gifts include a $736,000 donation made after his 2006 arrest and before the 2008 conviction.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2020-report'],
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-report', 'bacow-2020'],
     caveat: 'The sources read do not name the recipient or who approved it. The General Counsel’s letter says only that “the vast majority” of donations came before the arrest.',
+    checked: '2026-12-22',
   },
   {
     id: 'B-06', page: '/before-2008/', topic: 'Funding',
@@ -94,6 +97,7 @@ export const claims: Claim[] = [
     claim: 'Harvard’s review determined that Epstein donated $9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007; the President’s letter gives the total as “$9.1 million” between 1998 and 2008.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
     caveat: 'University-wide total, not the Program’s. Both wordings are Harvard’s own; the site uses the reviewers’ figure. Read in the General Counsel’s cover letter, not in the report itself.',
+    checked: '2026-12-22',
   },
   {
     id: 'F-02', page: '/program-for-evolutionary-dynamics/', topic: 'Funding',
@@ -106,6 +110,7 @@ export const claims: Claim[] = [
     claim: 'Harvard’s review found that the University did not accept donations from Epstein after his 2008 conviction. In 2008 President Drew Faust had determined that Harvard should no longer accept gifts from him.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report', 'hm-2026-nowak'],
     caveat: 'The cover letter dates the decision to 2008, after a briefing on the allegations, not to the conviction; the Crimson gives a window from 1 July 2007 to November 2008. The finding concerns gifts to Harvard from Epstein himself. The report said no formal record of the decision was made.',
+    checked: '2026-12-22',
   },
   {
     id: 'F-04', page: '/program-for-evolutionary-dynamics/', topic: 'Funding',
@@ -133,6 +138,7 @@ export const claims: Claim[] = [
     claim: 'The Crimson reported, from the report, that Epstein made 22 gifts to Harvard and that $736,000 was given after his 2006 arrest and before his 2008 conviction.',
     state: 'verified', grade: 'A2', sources: ['crimson-2020-report', 'bacow-2020'],
     caveat: 'The count and the $736,000 are the Crimson’s account of the report; the cover letter says only that the vast majority came before the 2006 arrest.',
+    checked: '2026-12-22',
   },
   {
     id: 'F-08', page: '/program-for-evolutionary-dynamics/', topic: 'Funding',
@@ -146,6 +152,7 @@ export const claims: Claim[] = [
     claim: 'The Crimson reported that the 2020 report cites an incident in which Professor Nowak falsely informed a grant-making foundation that matching funds for a Program grant came from a foundation run by Epstein; the cover letter refers to “interactions concerning one grant application” as implicating Harvard policies.',
     state: 'verified', grade: 'A2', sources: ['crimson-2020-report', 'bacow-2020'],
     caveat: 'The word “falsely” is the Crimson’s summary of the report, not a quotation from it. Professor Nowak did not respond to the Crimson’s request for comment.',
+    checked: '2026-12-22',
   },
   {
     id: 'F-10', page: '/program-for-evolutionary-dynamics/', topic: 'Funding',
@@ -167,18 +174,21 @@ export const claims: Claim[] = [
     claim: 'Harvard’s review understood that Epstein visited the Program’s offices in Harvard Square more than 40 times between 2010 and 2018.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
     caveat: 'An estimate: the review could not determine a precise number and, per the Crimson, lacked records for 2003 to 2009.',
+    checked: '2026-12-22',
   },
   {
     id: 'A-02', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
     claim: 'The report states that before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and that the Program also gave them the keypad code; Epstein and his assistants also had a key to an individual office. It said this appeared to circumvent rules limiting access to Harvard space.',
     state: 'verified', grade: 'A2', sources: ['hm-2020-report', 'crimson-2020-report'],
     caveat: 'Quoted from the report by Harvard Magazine. The report framed this as an apparent circumvention for the Faculty to assess; the Faculty’s 2021 finding is R-03.',
+    checked: '2026-12-22',
   },
   {
     id: 'A-03', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
     claim: 'The Program referred to Office 610 as “Jeffrey’s Office”. Professor Nowak told the review it was only nominally Epstein’s and was a visitor’s office; the report records that others who worked at the Program believed it was reserved for Epstein’s use.',
     state: 'verified', grade: 'A2', sources: ['crimson-2020-report', 'hm-2020-report'],
     caveat: 'Both accounts must travel together. The report adds that the Program kept a Harvard telephone line in the office identified as Epstein’s until 2017.',
+    checked: '2026-12-22',
   },
   {
     id: 'A-04', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
@@ -191,6 +201,7 @@ export const claims: Claim[] = [
     id: 'A-05', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
     claim: 'Epstein was appointed a Visiting Fellow in Harvard’s Department of Psychology in 2005; the review concluded that he lacked the academic qualifications Visiting Fellows typically possess. He was readmitted for 2006–07 and withdrew following his arrest.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+    checked: '2026-12-22',
   },
   {
     id: 'A-06', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
@@ -218,6 +229,7 @@ export const claims: Claim[] = [
     claim: 'The Crimson quotes the 2020 report as saying Epstein “was routinely accompanied on these visits by young women, described as being in their 20s, who acted as his assistants”.',
     state: 'verified', grade: 'A2', sources: ['crimson-2020-report', 'crimson-2023-nowak'],
     caveat: 'One sentence of the report, as quoted by the Crimson. The sources read quote nothing further on the point; do not paraphrase or extend it.',
+    checked: '2026-12-22',
   },
   {
     id: 'A-10', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
@@ -237,12 +249,14 @@ export const claims: Claim[] = [
     claim: 'CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million; the Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-donations', 'globe-2026-spotlight'],
     caveat: 'A bequest is not a payment. CNN states that Professor Nowak has not been accused of any wrongdoing in relation to Epstein’s crimes.',
+    checked: '2026-12-22',
   },
   {
     id: 'B-11', page: '/before-2008/', topic: 'Access',
     claim: 'The review found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein’s earlier donations were not disclosed in the paperwork; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.',
-    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+    state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report', 'crimson-2026-hms-rating'],
     caveat: 'The letter notes that the application process did not ask about conflicts of interest and does not say Dr Kosslyn broke a rule. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.',
+    checked: '2026-12-22',
   },
   {
     id: 'B-12', page: '/before-2008/', topic: 'Access',
@@ -254,6 +268,7 @@ export const claims: Claim[] = [
     id: 'B-13', page: '/before-2008/', topic: 'Access',
     claim: 'Epstein was readmitted as a Visiting Fellow for 2006–07 and withdrew after his arrest, before the academic year began; the Crimson reports that the University asked him to withdraw.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+    checked: '2026-12-22',
   },
   {
     id: 'B-14', page: '/before-2008/', topic: 'Access',
@@ -304,6 +319,7 @@ export const claims: Claim[] = [
     claim: 'The General Counsel’s letter says that in 2008, shortly after taking office, President Drew Faust was asked to consider a new gift from Epstein and determined that Harvard should no longer accept gifts from him; the Crimson places the decision between 1 July 2007 and November 2008.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
     caveat: 'The letter does not say whether the decision came before or after the June 2008 guilty plea.',
+    checked: '2026-12-22',
   },
   {
     id: 'B-21', page: '/before-2008/', topic: 'Institutional response',
@@ -330,6 +346,7 @@ export const claims: Claim[] = [
     claim: 'The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-probe', 'cnn-2026-donations'],
     caveat: 'No finding by Harvard about Church or Thakuria is reported in the sources read.',
+    checked: '2026-12-22',
   },
   {
     id: 'H-01', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -348,6 +365,7 @@ export const claims: Claim[] = [
     id: 'H-03', page: '/harvard-reviews/', topic: 'Institutional response',
     claim: 'The 2020 review was conducted by Harvard’s General Counsel with one attorney from her office and outside counsel, which the Crimson and the Dean of the Faculty of Arts and Sciences identified as Foley Hoag.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report', 'hm-2020-report'],
+    checked: '2026-12-22',
   },
   {
     id: 'H-04', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -366,6 +384,7 @@ export const claims: Claim[] = [
     id: 'H-06', page: '/harvard-reviews/', topic: 'Institutional response',
     claim: 'The 2020 review found that Epstein gave $9,179,000 to Harvard between 1998 and 2007 and that Harvard accepted no donations from him after his 2008 conviction, as a result of deliberate decisions by senior officials.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report'],
+    checked: '2026-12-22',
   },
   {
     id: 'H-07', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -378,6 +397,7 @@ export const claims: Claim[] = [
     claim: 'The 2020 review found that Dr. Stephen Kosslyn, then chair of the Psychology Department, recommended Epstein’s admission as a Visiting Fellow in 2005, that Epstein had given $200,000 to support his work, that the donations were not disclosed in the application paperwork, and that Epstein lacked the usual academic qualifications.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report', 'crimson-2026-hms-rating'],
     caveat: 'The letter notes the application process did not ask about conflicts of interest. Dr. Kosslyn did not respond to the Crimson in May 2020; he has said he was unaware of Epstein’s sex trafficking.',
+    checked: '2026-12-22',
   },
   {
     id: 'H-09', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -656,6 +676,7 @@ export const claims: Claim[] = [
     claim: 'On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.',
     state: 'verified', grade: 'A2', sources: ['hm-2020-report', 'crimson-2020-report', 'bacow-2020'],
     caveat: 'The leave was pending a review, not a finding. Professor Nowak did not respond to the Crimson’s request for comment.',
+    checked: '2026-12-22',
   },
   {
     id: 'R-03', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
@@ -710,7 +731,8 @@ export const claims: Claim[] = [
     id: 'R-10', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'CNN reported that Professor Nowak expressed regret for helping develop the relationship between Harvard and Epstein; in a statement to the Boston Globe on 25 February 2026 he wrote that he had no knowledge of Epstein’s crimes and had been urged to cultivate Epstein to continue his financial support of academic endeavours.',
     state: 'verified', grade: 'A2', sources: ['cnn-2026-donations', 'globe-2026-spotlight'],
-    caveat: 'Verified only as to what he said. CNN does not date or quote the expression of regret. The Globe statement answered that newspaper’s questions about material in the released files. He did not reply to CNN, the Crimson or Inside Higher Ed.',
+    caveat: 'Verified only as to what he said. CNN does not date or quote the expression of regret. The Globe statement answered that newspaper’s questions about material in the released files. He did not reply to CNN’s request for comment.',
+    checked: '2026-12-22',
   },
   {
     id: 'R-11', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
@@ -743,9 +765,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'N-03', page: '/document-releases/', topic: 'Document releases',
-    claim: 'The Boston Globe reported in February 2026 that authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes; Inside Higher Ed and CNN made similar statements about the academics they named.',
+    claim: 'The Boston Globe reported in February 2026 that authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes; Inside Higher Ed wrote that none of the higher-education figures it named had been implicated in any of Epstein’s criminal activities, and CNN wrote that neither George Church nor Martin Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.',
     state: 'none', grade: 'A2', sources: ['globe-2026-spotlight', 'ihe-2026-names', 'cnn-2026-donations'],
     caveat: 'These are the outlets’ statements as of February 2026. They are statements of absence, not findings of innocence or guilt by any authority, and later developments may not be reflected.',
+    checked: '2026-12-22',
   },
   {
     id: 'N-04', page: '/document-releases/', topic: 'Document releases',
@@ -944,8 +967,9 @@ export const claims: Claim[] = [
   {
     id: 'D-12', page: '/donor-pathways/', topic: 'Introduced donors',
     claim: 'CNN reported that Harvard’s 2020 report concluded development staff were aware that Epstein was indirectly orchestrating millions of dollars in donations between 2010 and 2015 and continued to invite him to campus events.',
-    state: 'activity', grade: 'A2', sources: ['cnn-2026-donations'],
+    state: 'activity', grade: 'A2', sources: ['cnn-2026-donations', 'bacow-2020'],
     caveat: 'CNN’s description of the report. The dates 2010 to 2015 are not in the cover letter. CNN states that neither Martin Nowak nor George Church has been accused of any wrongdoing in relation to Epstein’s crimes.',
+    checked: '2026-12-22',
   },
   {
     id: 'D-13', page: '/donor-pathways/', topic: 'Introduced donors',
@@ -959,6 +983,7 @@ export const claims: Claim[] = [
     claim: 'CNN found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed for the investment company.',
     state: 'none', grade: 'A2', sources: ['cnn-2026-donations'],
     caveat: 'CNN’s statement about the released files. eGenesis said it received no funding from Georgarage or Epstein. Androcyte’s founder said he rejected Epstein’s proposal.',
+    checked: '2026-12-22',
   },
   {
     id: 'G-19', page: '/harvard-medical-school/', topic: 'Introduced donors',
@@ -972,8 +997,8 @@ export const claims: Claim[] = [
   {
     id: 'G-01', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'STAT reported, from interviews with lab members and emails it obtained, that in summer 2013 a push to prioritise Epstein’s Personal Genome Project sample set off a crisis in the Church lab and that internal pushback stopped any special treatment.',
-    state: 'activity', grade: 'A2', sources: ['stat-2026-tissue'],
-    caveat: 'Article read only in part. Neither the visible text nor the Globe’s excerpt says who asked for priority. George Church’s response, from the Globe’s excerpt, is in G-23.',
+    state: 'activity', grade: 'A2', sources: ['stat-2026-tissue', 'globe-2026-church-tissue'],
+    caveat: 'Article read only in part. The visible text and the Globe’s excerpt say only that “another member of the team was pushing to prioritize” the sample; neither names that person. George Church’s response, from the Globe’s excerpt, is in G-23.',
   },
   {
     id: 'G-02', page: '/harvard-medical-school/', topic: 'Genetics',
@@ -1065,8 +1090,8 @@ export const claims: Claim[] = [
   {
     id: 'G-21', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'STAT stated that Justice Department files show George Church received funding from Epstein or through his associates in the years immediately following 2013.',
-    state: 'activity', grade: 'A2', sources: ['stat-2026-tissue', 'globe-2026-spotlight'],
-    caveat: 'Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible.',
+    state: 'activity', grade: 'A2', sources: ['stat-2026-tissue', 'globe-2026-church-tissue', 'globe-2026-spotlight', 'cnn-2026-donations'],
+    caveat: 'Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible in the STAT text or the Globe’s excerpt of it.',
   },
   {
     id: 'G-23', page: '/harvard-medical-school/', topic: 'Genetics',
@@ -1352,9 +1377,10 @@ export const claims: Claim[] = [
   // ------------------------------------------------------------ Law
   {
     id: 'B-19', page: '/before-2008/', topic: 'Law',
-    claim: 'Epstein was arrested in 2006 and convicted in 2008; the Crimson’s account of the report gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18, and Harvard’s president dated the guilty plea to June 2008.',
+    claim: 'Epstein was arrested in 2006 and convicted in 2008; the Crimson gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18, and Harvard’s president dated the guilty plea to June 2008.',
     state: 'verified', grade: 'A1', sources: ['bacow-2020', 'crimson-2020-report', 'harvard-2019-bacow'],
     caveat: 'Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The Crimson dates the arrest to September 2006.',
+    checked: '2026-12-22',
   },
   {
     id: 'L-01', page: '/dna-genetics/', topic: 'Law',
