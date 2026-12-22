@@ -66,10 +66,10 @@ export const reviews: TimelineEvent[] = [
     cites: [{ id: 'hm-2026-summers' }, { id: 'crimson-2026-nowak-leave' }],
   },
   {
-    date: '9 April 2026', iso: '2026-04-09',
+    date: '8 April 2026', iso: '2026-04-08',
     title: 'Summers will not hold emeritus status',
-    body: 'The Crimson reported that President Alan Garber told a closed-door session of the Faculty of Arts and Sciences that a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.” The article gives no reason and does not say the decision was made in connection with the review. It records no response from Mr. Summers.',
-    kind: 'response', state: 'verified',
+    body: 'The Crimson reported, citing attendees of a closed-door session of the Faculty of Arts and Sciences on 7 April, that President Alan Garber said a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.” The article gives no reason and does not say the decision was made in connection with the review. It records no response from Mr. Summers.',
+    kind: 'response', state: 'intent',
     cites: [{ id: 'crimson-2026-garber-faculty-emeritus' }],
   },
   {

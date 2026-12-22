@@ -1452,8 +1452,8 @@ export const claims: Claim[] = [
   },
   {
     id: 'H-28', page: '/harvard-reviews/', topic: 'Harvard reviews',
-    claim: 'The Crimson reported on 9 April 2026 that President Alan Garber told a closed-door session of the Faculty of Arts and Sciences that a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”',
-    state: 'verified', grade: 'A2', sources: ['crimson-2026-garber-faculty-emeritus'],
+    claim: 'The Crimson reported on 8 April 2026, citing attendees of a closed-door session of the Faculty of Arts and Sciences held on 7 April, that President Alan Garber said a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”',
+    state: 'intent', grade: 'A2', sources: ['crimson-2026-garber-faculty-emeritus'],
     caveat: 'Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source checked confirms that the retirement took effect.',
   },
   {
