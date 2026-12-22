@@ -110,10 +110,10 @@ export const named: Named[] = [
   {
     name: 'Joi Ito', sort: 'Ito', role: 'faculty',
     why: 'Director of the MIT Media Lab during the period covered by MIT’s 2020 review.',
-    recordSays: 'MIT’s news release says the review found that Epstein’s nine campus visits and all his gifts after the conviction were driven by Mr Ito or by Seth Lloyd, and that the Media Lab received $525,000. MIT’s president wrote on 7 September 2019 that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.”',
-    recordDoesNotSay: 'The review found that, because MIT had no policy on controversial donors, accepting the gifts could not be judged a policy violation.',
+    recordSays: 'MIT’s news release says the review found that Epstein’s nine campus visits and all his gifts after the conviction were driven by Mr Ito or by Seth Lloyd, and that the Media Lab received $525,000. MIT’s president wrote on 7 September 2019 that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” The Crimson reported in January 2020 that he “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”.',
+    recordDoesNotSay: 'The review found that, because MIT had no policy on controversial donors, accepting the gifts could not be judged a policy violation. The two Crimson articles do not say which Harvard school his visiting appointment was in or when it ended.',
     response: 'MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Tech reported in September 2019 that, according to The New York Times, he said the New Yorker article that preceded his resignation was “full of factual errors.”',
-    claims: ['M-02', 'M-04', 'M-05', 'M-16', 'M-19'], pages: ['/donor-pathways/', '/comparison/'],
+    claims: ['M-02', 'M-04', 'M-05', 'M-16', 'M-19', 'M-23'], pages: ['/donor-pathways/', '/comparison/'],
   },
   {
     name: 'Seth Lloyd', sort: 'Lloyd', role: 'faculty',

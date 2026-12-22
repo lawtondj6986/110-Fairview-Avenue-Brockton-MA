@@ -535,8 +535,8 @@ export const claims: Claim[] = [
   {
     id: 'P-02', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-100m'],
-    caveat: 'The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-100m', 'crimson-2020-wexner-l-brands'],
+    caveat: 'The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. Caveat added on 22 December 2026: the Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. The 2020 article has not yet been checked by a maintainer.',
     checked: '2026-12-18',
   },
   {
@@ -611,10 +611,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'P-11', page: '/donors-and-community/', topic: 'Institutional response',
-    claim: 'The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-pudding', 'crimson-2025-pudding-gratitude'],
-    caveat: 'The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.',
-    checked: '2026-12-18',
+    claim: 'The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged. In November 2025 it described the gifts of 2018 and 2019 as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” Its reporting of September 2019 says of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-pudding', 'crimson-2025-pudding-gratitude', 'crimson-2019-pudding-petition', 'crimson-2019-year-in-review-epstein'],
+    caveat: 'Corrected on 22 December 2026: the page said, without qualification, that the Institute had not disclosed the gifts of 2018 and 2019. The Crimson’s review of the year, of 29 December 2019, says the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A name on a donor list does not state the amount given or the charity through which a gift came, and the sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. The president of the Theatricals did not respond to the Crimson’s requests for comment in September 2019. The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.',
   },
   {
     id: 'P-12', page: '/donors-and-community/', topic: 'Institutional response',
@@ -2215,5 +2214,30 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['crimson-2019-ethics-of-fundraising', 'crimson-2006-keep-gift'],
     caveat: 'The 2006 statement is quoted from the Crimson’s article of 13 September 2006 at row B-27; the 2019 article adds no new fact about 2006. The 2019 article says Epstein “donated tens of millions of dollars to the University”; the site does not adopt that figure, which conflicts with the $9,179,000 counted in Harvard’s 2020 report.',
     checked: '2026-12-22',
+  },
+  // ------------------------------------------------------------ Crimson sweep of 2019 to 2021 (added 22 December 2026; not yet checked)
+  {
+    id: 'H-44', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'The Crimson reported on 12 February 2020 that the U.S. Department of Education had opened an investigation into Harvard’s foreign funding in a letter of 11 February 2020 to President Bacow; that the letter said the Department “is aware of information suggesting Harvard University lacks appropriate institutional controls” on donations; and that it “directly referenced” Jeffrey Epstein. A University spokesperson confirmed that Harvard had received the letter.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-doe-probe'],
+    caveat: 'The letter was not read, and the Crimson does not quote what it said about Epstein. The Crimson says the Wall Street Journal first reported the letter; that report was not read. The Crimson’s words for the inquiry are that the Department “has opened an investigation into Harvard over funding allegedly solicited from foreign governments”. The letter also referred to a professor charged in an unrelated matter, whom this site does not name. The spokesperson wrote: “I can confirm that Harvard did receive the Notice of Investigation, is reviewing it and beginning to prepare its response to the Department of Education,”. The article’s metadata dates it 12 February 2020 and its web address 13 February.',
+  },
+  {
+    id: 'H-45', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'The Crimson reported on 22 October 2020 that a U.S. Department of Education report released on 20 October 2020 called Harvard’s financial links to Epstein “a high-profile example illustrating the presence of unexamined “dark money” in the U.S. education system.”, noted that it was “unclear” whether those funds should have been reported under Section 117, and said: “Harvard’s self-described improper vetting of domestic contributions raises questions about its foreign gifts and contract reporting procedures,”.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-doe-report'],
+    caveat: 'The Department’s report, as quoted by the Crimson; the report itself was not read. The Crimson’s own word for the passage is that the Department “criticized” the links. The date of 20 October is derived from the article’s “released Tuesday”. Section 117 concerns foreign sources, and the article reports no finding that any gift from Epstein should have been reported under it. A University spokesperson wrote: “Harvard has filed Section 117 reports for decades and will continue to do so. In line with the Feb. 11 request from DOE, the University has submitted updated Section 117 reports for the period 2014 to 2018, as well as its regular filings for 2019 and 2020, to date,”. The article records no reply from Harvard to the passages about Epstein in particular.',
+  },
+  {
+    id: 'H-46', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'The Crimson reported on 22 October 2020 that “Harvard is one of 12 institutions currently under investigation.” by the Department of Education, and that federal investigators wrote that their review of the donation records Harvard had turned over was “ongoing”. No Crimson article read for the period to 31 December 2021 reports an outcome of the inquiry.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-doe-report'],
+    caveat: 'An absence in the sources read, not a statement that there was no outcome. The Crimson’s articles from 1 July 2019 to 31 December 2021 were searched for Epstein’s name on 22 December 2026 (see the methodology page); a report of the outcome that did not mention him would not have been found. The Department’s documents were not read.',
+  },
+  {
+    id: 'M-23', page: '/donor-pathways/', topic: 'MIT',
+    claim: 'The Crimson reported in January 2020 that Joichi Ito “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-lessig-nyt-suit', 'crimson-2020-lessig-suit'],
+    caveat: 'Neither article says which Harvard school the appointment was in or when it ended, and neither records a comment from Mr Ito. Both articles are chiefly about a lawsuit that this site does not cover. They were published on 15 January and 15 April 2020 according to the pages’ metadata; their web addresses are dated a day later.',
   },
 ];

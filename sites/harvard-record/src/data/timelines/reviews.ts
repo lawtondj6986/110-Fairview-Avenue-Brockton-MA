@@ -31,6 +31,13 @@ export const reviews: TimelineEvent[] = [
     cites: [{ id: 'crimson-2019-bacow-external-review' }, { id: 'crimson-2019-gift-review' }],
   },
   {
+    date: '11 February 2020', iso: '2020-02-11',
+    title: 'The Department of Education opens an inquiry into foreign funding',
+    body: 'The Crimson reported on 12 February that the U.S. Department of Education had written to President Bacow on 11 February, opening an investigation into Harvard’s foreign funding, and that the letter “directly referenced” Jeffrey Epstein. The Crimson does not quote what the letter said about him, and this site has not read the letter. A University spokesperson confirmed that Harvard had received it.',
+    kind: 'record', state: 'activity',
+    cites: [{ id: 'crimson-2020-doe-probe' }],
+  },
+  {
     date: '1 May 2020', iso: '2020-05-01',
     title: 'Harvard publishes the report',
     body: 'The 27-page report, by the General Counsel, an attorney from her office and a lawyer of the firm Foley Hoag, says the reviewers interviewed more than 40 individuals and searched more than 250,000 pages of documents. It found $9,179,000 in gifts between 1998 and 2007 and none after the 2008 conviction, and made four recommendations. The President wrote that unspent gifts of $200,937, found by a separate review, were divided between two organizations.',
@@ -50,6 +57,13 @@ export const reviews: TimelineEvent[] = [
     body: 'Seven student groups wrote to administrators criticizing the guide and asking for student representation on the Gift Policy Committee. The Provost and the Vice President for Alumni Affairs and Development replied on 7 August that the committee’s membership must remain confidential.',
     kind: 'record',
     cites: [{ id: 'crimson-2020-gift-letter' }],
+  },
+  {
+    date: '20 October 2020', iso: '2020-10-20',
+    title: 'A Department of Education report refers to Epstein’s gifts',
+    body: 'The Crimson reported on 22 October that a Department of Education report released on 20 October called Harvard’s financial links to Epstein “a high-profile example illustrating the presence of unexamined “dark money” in the U.S. education system.” and noted that it was “unclear” whether the funds should have been reported under Section 117. That is the Department’s report as quoted by the Crimson; the report itself was not read. A University spokesperson wrote: “Harvard has filed Section 117 reports for decades and will continue to do so.” The Crimson reported that the Department’s review of Harvard’s records was “ongoing”. No Crimson article read for the period to 31 December 2021 reports an outcome.',
+    kind: 'record', state: 'activity',
+    cites: [{ id: 'crimson-2020-doe-report' }],
   },
   {
     date: 'March 2021', iso: '2021-03-25',
