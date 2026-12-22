@@ -5,9 +5,9 @@ export const before2008: TimelineEvent[] = [
   {
     date: '1991', iso: '1991',
     title: 'A donation for Harvard Hillel’s building',
-    body: 'The Crimson reported that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building. The money was Mr Wexner’s. The Crimson reported in 2019 that Epstein did not contribute to it.',
+    body: 'The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. The accounts are set side by side on this page and not resolved.',
     kind: 'funding',
-    cites: [{ id: 'crimson-2026-hillel' }, { id: 'crimson-2019-bacow-announce' }],
+    cites: [{ id: 'crimson-2026-hillel' }, { id: 'crimson-2019-bacow-announce' }, { id: 'crimson-2003-mogul-donor' }, { id: 'crimson-2018-epstein-ties' }],
   },
   {
     date: 'October 1992', iso: '1992-10',
@@ -45,6 +45,13 @@ export const before2008: TimelineEvent[] = [
     cites: [{ id: 'bacow-2020' }],
   },
   {
+    date: 'Late January 2003', iso: '2003-01',
+    title: 'A pledge at a meeting with President Summers',
+    body: 'The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. The Crimson had reported in October 2002 that Harvard’s offer of tenure to Professor Nowak was made and accepted in mid-August 2002. The 2003 article records no comment from Mr Summers.',
+    kind: 'funding', state: 'intent',
+    cites: [{ id: 'crimson-2003-magnate-30m' }, { id: 'crimson-2006-keep-gift' }, { id: 'crimson-2002-lures-specialist' }],
+  },
+  {
     date: '2003', iso: '2003',
     title: '$6.5 million for the Program for Evolutionary Dynamics',
     body: 'The largest gift, $6.5 million, helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak.',
@@ -57,6 +64,13 @@ export const before2008: TimelineEvent[] = [
     body: 'The Crimson reported, from the contact reports, a lunch on 17 September 2003, dinners at the president’s residence in December 2003 and November 2004, a flight on Epstein’s jet on 15 April 2004 and further contacts in 2005. A spokesperson for Mr Summers said all his fundraising involving Epstein “took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.”',
     kind: 'access',
     cites: [{ id: 'crimson-2026-hms-rating' }],
+  },
+  {
+    date: 'About 2004 to 2005', iso: '2004',
+    title: 'An approach to the Kennedy School, by a professor’s later account',
+    body: 'David Gergen, a Kennedy School professor, told the Crimson in 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was later dropped. We have not seen the report. A University spokesperson declined to comment for that article.',
+    kind: 'access',
+    cites: [{ id: 'crimson-2018-epstein-ties' }],
   },
   {
     date: 'June 2004', iso: '2004-06',
@@ -74,10 +88,17 @@ export const before2008: TimelineEvent[] = [
   },
   {
     date: '2006', iso: '2006',
-    title: 'Arrest in Florida',
-    body: 'The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson’s account of the report says he was first charged in 2006 and dates the arrest to September 2006. The Crimson reported in 2019 that Harvard at that time declined to return the $6.5 million gift, citing “important research”.',
+    title: 'Charge and arrest in Florida',
+    body: 'The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson reported on 31 July 2006 that he had been charged with soliciting prostitution under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and pleaded not guilty in August. The Crimson’s 2020 account of Harvard’s report says he was first charged in 2006 and dates the arrest to September 2006. Each account is attributed on this page and the difference is not resolved.',
     kind: 'record',
-    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }, { id: 'crimson-2019-bacow-announce' }],
+    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2006-donor-arrested' }, { id: 'crimson-2006-keep-gift' }, { id: 'crimson-2020-report' }],
+  },
+  {
+    date: '12 September 2006', iso: '2006-09-12',
+    title: 'Harvard says it is not considering returning the 2003 gift',
+    body: 'The Crimson reported on 13 September 2006 that a Harvard spokesman had said the day before: “The University is not considering returning this gift.” Derek Bok, the interim president, wrote that he was unfamiliar with the details of the donation and stood by a 1979 letter on accepting controversial gifts. The Crimson had reported on 31 July that he could not be reached and on 4 August that he did not respond. A 2019 Crimson article says the University “refused to return” the gift; no request to return it is recorded in the sources read.',
+    kind: 'response',
+    cites: [{ id: 'crimson-2006-keep-gift' }, { id: 'crimson-2006-donor-arrested' }, { id: 'crimson-2006-donor-charged' }, { id: 'crimson-2019-bacow-announce' }],
   },
   {
     date: '2006 to 2008', iso: '2006',
