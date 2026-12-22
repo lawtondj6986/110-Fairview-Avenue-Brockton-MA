@@ -103,7 +103,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: '9 October 2026', iso: '2026-10-09',
     title: 'Rally organisers make demands concerning Epstein',
-    body: 'The Crimson reported that organisers of a rally against sexual violence called for Harvard to redirect at least $8.9 million toward survivor support and legal assistance, and demanded that affiliates named in the Epstein files be barred from teaching or receiving University resources. These are demands, not findings. The article records no response from Harvard.',
+    body: 'The Crimson reported on 9 October that organisers of a rally against sexual violence held the evening before called for Harvard to redirect at least $8.9 million toward survivor support and legal assistance, and demanded that affiliates named in the Epstein files be barred from teaching or receiving University resources. These are demands, not findings. The article records no response from Harvard.',
     kind: 'record', state: 'intent',
     cites: [{ id: 'crimson-2026-rally-against-sexual-violence' }],
   },

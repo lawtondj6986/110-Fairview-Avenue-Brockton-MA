@@ -1183,7 +1183,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'M-13', page: '/comparison/', topic: 'MIT',
-    claim: 'MIT’s news release quotes the Goodwin Procter report as saying that certain Senior Team members “made significant mistakes of judgment” and that the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the second phrase from the report.',
+    claim: 'MIT’s news release quotes the Goodwin Procter report as saying that certain Senior Team members “made significant mistakes of judgment” and that the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the words “collective and significant errors in judgment” from the report.',
     state: 'verified', grade: 'A2', sources: ['mit-2020-report', 'tech-2020-goodwin-procter'],
     caveat: 'Both phrases are quoted from the report in MIT’s news release: “collective and significant errors in judgment” of the decision to accept the post-conviction donations, and “significant mistakes of judgment” of certain Senior Team members. The Tech quotes the first. The report itself was not read.',
   },
@@ -1392,7 +1392,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'P-23', page: '/donors-and-community/', topic: 'Institutional response',
-    claim: 'The New York Times, as carried by the Boston Globe on 15 July 2026, reported from tax and Securities and Exchange Commission documents that Andrew Farkas has overseen investments worth tens of millions of dollars for Harvard, through investment entities he created and manages and the University owns.',
+    claim: 'The New York Times, as carried by the Boston Globe on 15 July 2026, reported from tax and Securities and Exchange Commission documents that Andrew Farkas has overseen investments worth tens of millions of dollars for Harvard, and that the documents show several investment entities created and managed by him and owned entirely by the University.',
     state: 'activity', grade: 'A2', sources: ['globe-2026-hasty-pudding-farkas-nyt'],
     caveat: 'Harvard’s representatives said the school does not publicly disclose its individual investments or managers. Farkas said through a representative that his company fully complied with all disclosure requirements and does not discuss client investments. The Times does not report that Epstein had any part in these investments.',
   },
@@ -1400,7 +1400,7 @@ export const claims: Claim[] = [
     id: 'P-24', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'The Boston Globe reported on 23 December 2025, from Justice Department documents, that Epstein had named Andrew Farkas as an alternate executor of his will, two years before he named Lawrence Summers in 2014.',
     state: 'activity', grade: 'A2', sources: ['globe-2025-doj-files-harvard-summers'],
-    caveat: 'An act by Epstein. The article records no comment from Farkas on the point and does not say that he knew of it or ever acted as executor.',
+    caveat: 'An act by Epstein. The article records no comment from Farkas on the point and does not say that he knew of it or ever acted as executor. On the 2014 naming, which the Globe takes from an email written by a Manhattan prosecutor, a spokesperson for Summers told the Globe he “had absolutely no knowledge that he was included in an early version of Epstein’s will and had no involvement in his financial matters or the administration of his estate.”',
   },
   {
     id: 'P-25', page: '/donors-and-community/', topic: 'Institutional response',

@@ -1330,7 +1330,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2025/12/23/metro/doj-files-further-tie-jeffrey-epstein-harvard-university-former-president-larry-summers/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Date taken from the web address. Used only for one statement, drawn from Justice Department documents, about an alternate executor named in a 2012 will.',
+    note: 'Date taken from the web address. Used for one statement, drawn from Justice Department documents, that Epstein named an alternate executor two years before 2014, and for the reply of Mr Summers’s spokesperson.',
   },
   'hks-2026-wexner-building-denaming-update': {
     title: 'Wexner Building Denaming Update',
