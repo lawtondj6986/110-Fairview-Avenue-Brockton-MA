@@ -186,7 +186,7 @@ sup.cite + sup.cite::before { content: ', '; color: var(--muted); }
 .state-none { color: var(--muted); }
 
 /* ---------- Callouts, key figures ---------- */
-.callout { background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: 1rem 1.2rem; margin: 1.75rem 0; font-size: 0.97rem; }
+.callout { background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: 1rem 1.2rem; margin: 1.75rem 0; font-size: 0.97rem; overflow-wrap: anywhere; }
 .callout > :last-child { margin-bottom: 0; }
 .callout .callout-title { font-family: var(--sans); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.4rem; }
 .callout.plain { border-left-color: var(--navy-2); }
