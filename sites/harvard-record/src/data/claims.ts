@@ -47,7 +47,7 @@ export const claims: Claim[] = [
   {
     id: 'B-04', page: '/before-2008/', topic: 'Funding',
     claim: 'Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s review records $6.5 million received in 2003.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2003-magnate-30m', 'crimson-2006-keep-gift', 'crimson-2018-epstein-ties', 'crimson-2019-pudding-new', 'crimson-2025-faculty-reax', 'bacow-2020'],
+    state: 'activity', grade: 'A2', sources: ['crimson-2003-magnate-30m', 'crimson-2003-mogul-donor', 'crimson-2003-people-in-news', 'crimson-2006-donor-arrested', 'crimson-2006-donor-charged', 'crimson-2006-keep-gift', 'crimson-2018-epstein-ties', 'crimson-2019-pudding-new', 'crimson-2025-faculty-reax', 'bacow-2020'],
     caveat: 'A pledge is not a gift. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s review both give $6.5 million as the sum paid, and no source read says more was paid (B-26).',
   },
   {
@@ -462,7 +462,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'H-19', page: '/harvard-reviews/', topic: 'Institutional response',
-    claim: 'No source found through 15 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025; the most recent news reports of its status found, dated 12 and 17 June 2026, describe it as ongoing.',
+    claim: 'No source found through 15 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025; the most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.',
     state: 'none', grade: 'A2', sources: ['crimson-2026-house-testimony', 'crimson-2026-raskin'],
     caveat: 'An absence in the sources searched (Crimson and Harvard Magazine coverage through 8 December 2026), not proof that nothing exists. An open review is not a finding about any person.',
     checked: '2026-12-18',
@@ -502,7 +502,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'N-21', page: '/document-releases/', topic: 'Institutional response',
-    claim: 'Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 12 June 2026.',
+    claim: 'Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 11 June 2026.',
     state: 'verified', grade: 'A2', sources: ['crimson-2025-review', 'crimson-2026-probe', 'crimson-2026-house-testimony'],
     caveat: 'No findings from the review appear in the sources checked.',
     checked: '2026-12-18',
@@ -523,7 +523,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'P-03', page: '/donors-and-community/', topic: 'Institutional response',
-    claim: 'The Crimson reported on 11 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.',
+    claim: 'The Crimson reported on 10 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-coconspirator', 'crimson-2026-wexner-100m', 'crimson-2026-wexner-reacts'],
     caveat: 'The label is wording in an internal government document as reported by the Crimson, not a charge or finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document. Must always travel with his denial and the “limited evidence” email.',
     checked: '2026-12-18',
@@ -539,7 +539,7 @@ export const claims: Claim[] = [
     id: 'P-05', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'On 13 March 2026 a group including two Kennedy School professors and several student leaders filed a formal proposal under Harvard’s denaming policy to remove Wexner’s name from the school’s building; earlier that week the Harvard Graduate Council passed a resolution calling for a transparent, time-bound review.',
     state: 'verified', grade: 'A2', sources: ['crimson-2026-wexner-denaming-filed'],
-    caveat: 'The Graduate Council resolution did not call directly for removal. Dates derived from the article’s weekdays (published Monday 16 March 2026).',
+    caveat: 'The Graduate Council resolution did not call directly for removal. Dates derived from the article’s weekdays; the page’s metadata gives Sunday 15 March 2026 as its publication date and its web address is dated 16 March, and the dates of the events are the same on either reading.',
     checked: '2026-12-18',
   },
   {
@@ -854,7 +854,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'N-17', page: '/document-releases/', topic: 'Document releases',
-    claim: 'The Crimson reported on 12 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.',
+    claim: 'The Crimson reported on 11 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.',
     state: 'verified', grade: 'A2', sources: ['crimson-2025-poetry'],
     caveat: 'The accounts of GBH and of New’s spokesperson differ. The page gives both.',
     checked: '2026-12-18',
@@ -884,7 +884,7 @@ export const claims: Claim[] = [
     id: 'N-22', page: '/document-releases/', topic: 'Document releases',
     claim: 'No source checked for the document-releases page reports that any authority has accused a current or former Harvard employee of wrongdoing in relation to Epstein’s crimes, or that Harvard has published findings from its 2025–26 review.',
     state: 'none', grade: 'A2', sources: ['globe-2026-spotlight', 'crimson-2026-house-testimony'],
-    caveat: 'An absence in the sources checked, the latest of which are dated 12 June and 18 July 2026. It is not a statement that nothing exists.',
+    caveat: 'An absence in the sources checked, the latest of which are dated 11 June and 18 July 2026. It is not a statement that nothing exists.',
     checked: '2026-12-18',
   },
 
@@ -1474,7 +1474,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'D-14', page: '/donor-pathways/', topic: 'Introduced donors',
-    claim: 'A Crimson article of 1 December 2025 states, in the newspaper’s own words, that a gift from Leon Black brokered by Epstein funded the work of Professor Elisa New.',
+    claim: 'A Crimson article of 30 November 2025 states, in the newspaper’s own words, that a gift from Leon Black brokered by Epstein funded the work of Professor Elisa New.',
     state: 'activity', grade: 'A2', sources: ['crimson-2025-hmc-new-directors-erdoes'],
     caveat: 'One sentence in an article on another subject, with no amount, date or document cited and no comment from Mr Black or Professor New. It does not say whether this is the support Harvard Magazine’s 2020 summary describes, which names no faculty member.',
     checked: '2026-12-22',
@@ -1539,20 +1539,20 @@ export const claims: Claim[] = [
   // ------------------------------------------------------------ Added 22 December 2026: 2002 to 2006 Crimson reporting; MIT (not yet checked by a maintainer)
   {
     id: 'B-25', page: '/before-2008/', topic: 'Funding',
-    claim: 'The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before; the article’s headline and first sentence say he “donated” $30 million and its second sentence says he “pledged the money”.',
+    claim: 'The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before; the article’s headline says “Magnate Donates $30M to Sciences”, its first sentence says he “has donated $30 million to Harvard” and its second sentence says he “pledged the money”.',
     state: 'intent', grade: 'A2', sources: ['crimson-2003-magnate-30m'],
     caveat: 'A pledge is not a gift (see B-26 for what was paid). The article is dated from its web address, so late January 2003 is an inference from “two weeks ago”. It records no comment from Mr Summers or from Harvard.',
   },
   {
     id: 'B-26', page: '/before-2008/', topic: 'Funding',
     claim: 'The Crimson reported on 13 September 2006 that Epstein “wrote a $6.5 million check to Harvard” and had “agreed to consider raising his total contribution to $30 million after a review of the program’s progress”, a review that “has not yet taken place, according to the University.”',
-    state: 'activity', grade: 'A2', sources: ['crimson-2006-keep-gift', 'bacow-2020'],
+    state: 'activity', grade: 'A2', sources: ['crimson-2006-keep-gift', 'bacow-2020', 'crimson-2003-magnate-30m', 'crimson-2003-mogul-donor', 'crimson-2003-people-in-news', 'crimson-2006-donor-arrested', 'crimson-2006-donor-charged'],
     caveat: 'The Crimson’s own articles of February, May and June 2003 and of July and August 2006 described $30 million as donated or given. Harvard’s review records $6.5 million received in 2003. No source read says the review of the Program took place or that more than $6.5 million of the $30 million was paid.',
   },
   {
     id: 'B-27', page: '/before-2008/', topic: 'Institutional response',
     claim: 'The Crimson reported on 13 September 2006 that a Harvard spokesman said the University “is not considering returning this gift”, and that the interim president, Derek Bok, wrote that he was unfamiliar with the details of the donation and stood by a 1979 open letter on accepting controversial gifts. It had reported on 31 July 2006 that he could not be reached and on 4 August 2006 that he did not respond to requests for comment.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2006-keep-gift', 'crimson-2006-donor-arrested', 'crimson-2006-donor-charged'],
+    state: 'activity', grade: 'A2', sources: ['crimson-2006-keep-gift', 'crimson-2006-donor-arrested', 'crimson-2006-donor-charged', 'crimson-2018-epstein-ties', 'crimson-2019-bacow-announce'],
     caveat: 'The spokesman is not named. No request by anyone that Harvard return the gift is recorded in the sources read; a 2019 Crimson article says the University “refused to return” it (B-22). In December 2018 a University spokesperson declined to comment on questions about Epstein, including whether Harvard planned to return the donation.',
   },
   {
@@ -1569,14 +1569,14 @@ export const claims: Claim[] = [
   },
   {
     id: 'B-30', page: '/before-2008/', topic: 'Funding',
-    claim: 'The Crimson reported in May 2003 that Epstein had wanted the 2003 gift to be anonymous: Alan Dershowitz said “the school put some pressure on him to do it”; an unnamed “source familiar with the donation” said Mr Summers told Epstein a public donation would be in the best interest of the program; and an unnamed “University source” described it as “a general gift with no provisions of any kind in the terms.”',
+    claim: 'The Crimson reported in May 2003 that Epstein had wanted the 2003 gift to be anonymous: Alan Dershowitz said he “was very anxious to make this donation anonymously” and that “the school put some pressure on him to do it”, words the article follows with an account of a public donation; an unnamed “source familiar with the donation” said Mr Summers told Epstein a public donation would be in the best interest of the program; and an unnamed “University source” described it as “a general gift with no provisions of any kind in the terms.”',
     state: 'activity', grade: 'A2', sources: ['crimson-2003-mogul-donor'],
     caveat: 'Rests on a friend of Epstein and two unnamed sources in one article. The Crimson wrote that University officials did not return repeated calls and that Epstein declined to comment; it records no comment from Mr Summers. The gift agreement was not seen.',
   },
   {
     id: 'B-31', page: '/before-2008/', topic: 'Before 2008',
     claim: 'Crimson articles of February, May and June 2003 described friendships between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2003-magnate-30m', 'crimson-2003-mogul-donor', 'crimson-2003-people-in-news', 'crimson-2018-epstein-ties'],
+    state: 'activity', grade: 'A2', sources: ['crimson-2003-magnate-30m', 'crimson-2003-mogul-donor', 'crimson-2003-people-in-news', 'crimson-2018-epstein-ties', 'crimson-2026-hms-rating', 'crimson-2025-summers-emails', 'globe-2026-spotlight', 'crimson-2026-wexner-reacts'],
     caveat: 'Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.',
   },
   {
@@ -1599,9 +1599,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'B-35', page: '/before-2008/', topic: 'Funding',
-    claim: 'The Crimson reported in February 2003 that Epstein had funded Martin Nowak’s studies before he took up his Harvard post, “to the tune of $500,000, according to New York Magazine.”',
-    state: 'activity', grade: 'B2', sources: ['crimson-2003-magnate-30m'],
-    caveat: 'Second-hand: the Crimson relaying a figure from New York Magazine, which was not read. Not described as a gift to Harvard and not part of any Harvard figure on this site.',
+    claim: 'The Crimson reported in February 2003 that Epstein had funded Martin Nowak’s studies before he took up his Harvard post, “to the tune of $500,000, according to New York Magazine”, and in May 2003 that Professor Nowak “says Epstein has been sponsoring his research—to the tune of $500,000—since the two met about three years ago.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2003-magnate-30m', 'crimson-2003-mogul-donor'],
+    caveat: 'The February article attributes the figure to New York Magazine, which was not read; the May article attributes it to Professor Nowak. The February article says the two met four years before, the May article about three. Not described as a gift to Harvard and not part of any Harvard figure on this site.',
   },
   {
     id: 'M-14', page: '/comparison/', topic: 'MIT',
@@ -1623,7 +1623,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'M-17', page: '/comparison/', topic: 'MIT',
-    claim: 'MIT’s president, L. Rafael Reif, wrote on 12 September 2019 that he “apparently signed” on 16 August 2012 a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd, which he did not recall; that Epstein gifts “were discussed at at least one of MIT’s regular senior team meetings, and I was present”; and: “I take responsibility for those errors.”',
+    claim: 'MIT’s president, L. Rafael Reif, wrote on 12 September 2019 that he “apparently signed” on 16 August 2012 a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd, which he did not recall; that Epstein gifts “were discussed at at least one of MIT’s regular senior team meetings, and I was present”; that “we could and should have asked more questions about Jeffrey Epstein and about his interactions with Joi”; and, of those failures: “I take responsibility for those errors.”',
     state: 'verified', grade: 'A1', sources: ['mit-2019-preliminary-0912', 'mit-2020-report'],
     caveat: 'His own statements in a preliminary letter. MIT’s news release says the 2020 review concluded that he was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them (M-07), and quotes the report as finding “no evidence” that he or anyone else involved in sending the 2012 letter “had any knowledge that Epstein had a criminal record or was controversial in any way”. Both statements are carried; the site does not weigh one against the other.',
   },
@@ -1647,7 +1647,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'M-21', page: '/comparison/', topic: 'MIT',
-    claim: 'The Tech reported that MIT’s two ad hoc committees submitted final reports on 11 January 2021, that the report on gift processes “recommends instating a Gift Acceptance Committee”, and that the president had formed a group to advise on implementing the recommendations; the president had written on 3 December 2020 that implementation of a separate set of whistleblowing recommendations was “now complete or well underway.”',
+    claim: 'The Tech reported that MIT’s two ad hoc committees had submitted final reports, according to an email of 11 January 2021 from the Chair of the Faculty and the Provost, that the report on gift processes “recommends instating a Gift Acceptance Committee”, and that the president had formed a group to advise on implementing the recommendations; the president had written on 3 December 2020 that implementation of a separate set of whistleblowing recommendations was “now complete or well underway.”',
     state: 'activity', grade: 'A2', sources: ['tech-2021-committees', 'mit-2020-reif-commitments'],
     caveat: 'A recommendation and a group to advise on implementation, not completed implementation. The committees’ reports were not read.',
   },
@@ -1806,5 +1806,41 @@ export const claims: Claim[] = [
     claim: 'Harvard Hillel’s executive director said in September 2019, as the Crimson reported, that the leading gift for Hillel’s building “was donated by the Wexners”, that Epstein “facilitated” it, that Epstein himself gave $50,000 at a fundraising dinner in 1991, and that a plaque bearing his name had been replaced.',
     state: 'activity', grade: 'A2', sources: ['crimson-2019-wexner-hillel'],
     caveat: 'Corrected on 22 December 2026: the page said the Crimson’s accounts of the building’s funding differ and that it did not choose between them. It now gives Hillel’s own statement as Hillel’s statement. Hillel’s records were not seen. Henry Rosovsky and Leslie Wexner did not respond to the Crimson’s requests for comment. Same statement as B-41.',
+  },
+  {
+    id: 'N-29', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported on 2 September 2025 that the Justice Department had released on 22 August 2025 the transcript of a two-day interview with Ghislaine Maxwell, conducted in July by the Deputy Attorney General, in which she was asked about Epstein’s relationships with people at Harvard and MIT.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-maxwell-interview'],
+    caveat: 'The transcript was not read; the release and its date are as the Crimson reports them. The article’s publication date is from the page’s metadata; its web address is dated 3 September 2025. What the article reports her as saying is at N-30 and is limited to three people already named on this site.',
+  },
+  {
+    id: 'N-30', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported that Ghislaine Maxwell said in that interview that Epstein “was friendly with Harvard faculty including” Martin Nowak, that Epstein and Lawrence Summers were “friendly” and that she “did not recall seeing Summers travel on Epstein’s plane”, and “that Epstein’s ties to Harvard may have been facilitated by his client Leslie H. Wexner”.',
+    state: 'activity', grade: 'B2', sources: ['crimson-2025-maxwell-interview'],
+    caveat: 'Untested claims made in an interview, not in court, by a person the Crimson describes as a “Convicted sex trafficker” serving a 20-year federal sentence; the article does not say whether she was under oath. Must always travel with the Crimson’s caution: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges”. The Crimson wrote that “Summers did not respond to a request for comment”; it records no response from Professor Nowak or Mr Wexner and does not say whether they were asked. The transcript was not read and the site does not adopt these statements. Nothing the article reports her as saying about anyone else is used.',
+  },
+  {
+    id: 'N-31', page: '/document-releases/', topic: 'Document releases',
+    claim: 'CNN and the Crimson reported that on 17 November 2025 Senator Elizabeth Warren urged Harvard to cut ties with Lawrence Summers; as the Crimson reported her statement, she said his continued relationship with Epstein showed “monumentally bad judgement” and that he “cannot be trusted to advise our nation’s politicians, policymakers, and institutions — or teach a generation of students at Harvard or anywhere else”.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-warren-summers', 'cnn-2025-11-17-summers-ashamed', 'crimson-2025-summers-steps-back'],
+    caveat: 'A senator’s opinion, not a finding. The statement was made to CNN, which prints “judgment”. The Crimson wrote that “Spokespeople for Harvard and Summers did not immediately respond to a request for comment on Warren’s remarks”; Mr Summers’s statement of the same evening is at N-05.',
+  },
+  {
+    id: 'N-32', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson reported on 16 November 2025 that a spokesperson for Lawrence Summers “said that the woman described in the exchanges was never Summers’ student, but declined to comment further for this article.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-summers-wing-man-mentee'],
+    caveat: 'A response to reporting on personal messages that this site does not reproduce. The article names a person whom this site does not name; nothing about that person is used. Publication date from the page’s metadata; the web address is dated 17 November 2025.',
+  },
+  {
+    id: 'N-33', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Crimson wrote on 19 June 2026 that the ranking Democrat on the House Oversight Committee had “called for” Lawrence Summers “to also appear before the committee”, and that Mr Summers “declined to comment through a spokesperson on the letter.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-deposition-interview', 'crimson-2026-house-testimony'],
+    caveat: 'One sentence in an article on another subject. The sources checked do not otherwise describe a letter; the earlier article reports that he declined to say whether he had been formally asked to testify (H-22). A call to testify is not an accusation.',
+  },
+  {
+    id: 'P-34', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'In an interview with the Crimson on 17 June 2026, published on 19 June, Leslie Wexner said of his February 2026 deposition to the House Oversight Committee: “I didn’t know anything, I wasn’t guilty,” and called it “silly” and “a nothing burger”; he also said: “There was no question that I was afraid they were going to ask, because there was no question that I could be afraid of, because I didn’t do anything wrong,”.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-deposition-interview'],
+    caveat: 'His own statements. The same article reports that the Democratic lawmakers who attended “told reporters that they were not entirely convinced of Wexner’s innocence”. Mr Wexner said a member of Congress, whom he did not name, left early and did not return; the Crimson wrote that he “appeared to be referencing” Representative Yassamin Ansari and added after publication that her spokesperson said she “was in the deposition for hours — the entire morning and most of the afternoon, at least.” The accounts differ and the site does not choose. The interview date is read from “Wednesday” in an article published on Friday 19 June 2026.',
   },
 ];

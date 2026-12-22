@@ -59,6 +59,13 @@ export const reviews: TimelineEvent[] = [
     cites: [{ id: 'crimson-2021-faculty-meeting' }],
   },
   {
+    date: '22 August 2025', iso: '2025-08-22',
+    title: 'Justice Department releases an interview transcript',
+    body: 'The Crimson reported on 2 September 2025 that the Department of Justice had released the transcript of an interview with Ghislaine Maxwell, in which she was asked about Epstein’s relationships with people at Harvard. The Crimson cautioned that her credibility “remains in question”. What it reports her as saying about three people named on this site is set out, with that caution and their responses, on the document releases page. This site has not read the transcript.',
+    kind: 'record',
+    cites: [{ id: 'crimson-2025-maxwell-interview' }],
+  },
+  {
     date: '18 November 2025', iso: '2025-11-18',
     title: 'Harvard opens a new review',
     body: 'After a House committee released Epstein emails, a Harvard spokesperson said the University was reviewing “information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.”',

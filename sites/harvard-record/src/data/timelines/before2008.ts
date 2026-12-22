@@ -3,7 +3,7 @@ import type { TimelineEvent } from '../timelines.ts';
 /** Gifts, appointments and contacts before the 2008 conviction. */
 export const before2008: TimelineEvent[] = [
   {
-    date: '1991', iso: '1991',
+    date: '1990 or 1991 (accounts differ)', iso: '1990',
     title: 'A donation for Harvard Hillel’s building',
     body: 'The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. The accounts are set side by side on this page and not resolved.',
     kind: 'funding',
