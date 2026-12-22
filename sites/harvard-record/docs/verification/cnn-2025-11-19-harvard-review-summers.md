@@ -29,7 +29,7 @@ Also rests on: crimson-2025-summers-teaching
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### N-07 · Verified implementation · graded A2
+### N-07 · Documented activity · graded A2
 
 > In the days after the November 2025 release Summers left or was dropped from outside roles including the OpenAI board, the Center for American Progress, the Yale Budget Lab, Bloomberg News and the New York Times, as reported by the Crimson and by Harvard Magazine citing the New York Times.
 

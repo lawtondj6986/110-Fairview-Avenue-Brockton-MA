@@ -50,7 +50,7 @@ It records this response from you:
 
 3. John Comaroff retired on 30 June 2024 without emeritus status.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: He said the allegations had no bearing on his decision to retire.
+   - It adds this caveat: He said the allegations had no bearing on his decision to retire. No source read reports any connection between him and Jeffrey Epstein.
    - Source: Embattled Harvard Professor John Comaroff Retires Without Emeritus Status (The Harvard Crimson, 2024) https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status
 
 These statements appear on: https://www.harvarduniversityalumni.com/campus-safety/

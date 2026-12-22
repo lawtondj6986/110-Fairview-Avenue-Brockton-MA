@@ -37,7 +37,7 @@ Also rests on: globe-2026-spotlight
 
 > The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
 
-Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read.
+Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read as of 17 June 2026, the date of the latest report on the review read.
 
 Also rests on: crimson-2026-probe
 
@@ -46,7 +46,7 @@ Also rests on: crimson-2026-probe
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### R-10 · Verified implementation · graded A2
+### R-10 · Documented activity · graded A2
 
 > CNN reported that Professor Nowak expressed regret for helping develop the relationship between Harvard and Epstein; in a statement to the Boston Globe on 25 February 2026 he wrote that he had no knowledge of Epstein’s crimes and had been urged to cultivate Epstein to continue his financial support of academic endeavours.
 
@@ -76,7 +76,7 @@ Also rests on: globe-2026-spotlight, ihe-2026-names
 
 > CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
 
-Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18. Moved from /donor-pathways/ to this page.
+Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18.
 
 Also rests on: globe-2026-spotlight
 

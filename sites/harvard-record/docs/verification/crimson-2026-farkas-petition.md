@@ -22,7 +22,7 @@
 
 > In February 2026 Hasty Pudding Theatricals undergraduates petitioned the Institute’s graduate council for Farkas to resign as chair, and separate alumni and department petitions asked Harvard to rename Farkas Hall.
 
-Caveat that must travel with it: Petitions, not formal denaming requests. No decision on the name and no change of chair is recorded in the sources checked. Farkas and the graduate council did not respond to the Crimson.
+Caveat that must travel with it: Petitions, not formal denaming requests. No decision on the name and no change of chair is recorded in the sources checked, the latest of which on this point is dated July 2026 (P-25). Farkas and the graduate council did not respond to the Crimson.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

@@ -41,10 +41,11 @@ It records this response from you:
 1. On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that Harvard’s Office for Dispute Resolution had concluded that Roland Fryer “engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment”; he was placed on administrative leave for two years and his lab was closed.
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: An institutional finding. In 2021 he apologised for “insensitive and inappropriate comments.” No source read reports any connection between him and Jeffrey Epstein.
-   - Sources: Letter from Dean Claudine Gay concerning Professor Roland Fryer (Harvard Faculty of Arts and Sciences (copy hosted by WBUR), 2019) https://media.wbur.org/wp/2019/07/Gay_letter.pdf; Harvard Sanctions Economist Roland Fryer (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/07/harvard-sanctions-economist-roland-fryer
+   - Sources: Letter from Dean Claudine Gay concerning Professor Roland Fryer (Harvard Faculty of Arts and Sciences (copy hosted by WBUR), 2019) https://media.wbur.org/wp/2019/07/Gay_letter.pdf; Harvard Sanctions Economist Roland Fryer (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/07/harvard-sanctions-economist-roland-fryer; Harvard Restores Prof. Fryer’s Teaching, Research Roles After Two-Year Sexual Harassment Suspension (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/7/7/fryer-returns-from-suspension/
 
 2. Roland Fryer returned to teaching and research in July 2021, barred from advisory or supervisory roles for two years.
    - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: As the Crimson reported. No source read reports any connection between him and Jeffrey Epstein.
    - Source: Harvard Restores Prof. Fryer’s Teaching, Research Roles After Two-Year Sexual Harassment Suspension (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/7/7/fryer-returns-from-suspension/
 
 These statements appear on: https://www.harvarduniversityalumni.com/campus-safety/

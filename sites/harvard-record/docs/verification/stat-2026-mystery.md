@@ -37,6 +37,8 @@ Also rests on: stat-2026-tissue
 
 > The physician who sent the June 2014 invoice (named at G-05) told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
 
+Caveat that must travel with it: The first part is the physician’s account; CNN states that he is not accused of any wrongdoing. The STAT article was read only in part.
+
 Also rests on: cnn-2026-thakuria
 
 - [ ] Found in the document. Page or section: ______

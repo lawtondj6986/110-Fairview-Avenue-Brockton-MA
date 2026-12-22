@@ -35,7 +35,7 @@ It also states what the record does not say:
 ## The individual statements and their sources
 
 1. On 30 July 2026 five professors, co-presidents of the Council on Academic Freedom at Harvard writing in their own names, replied that sanctioning people for “legitimizing” Epstein would threaten freedom of speech and association.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: The letter states that it represents the writers’ own views and not necessarily those of the Council.
    - Source: To the Editor: On Epstein and Freedom of Association (The Harvard Crimson (opinion), 2026) https://www.thecrimson.com/article/2026/7/30/letter-cafh-epstein-freedom-of-association/
 

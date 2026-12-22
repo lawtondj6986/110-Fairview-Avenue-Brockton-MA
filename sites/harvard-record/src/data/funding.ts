@@ -47,7 +47,7 @@ export const funding: FundingRow[] = [
   },
   {
     institution: 'MIT', route: 'Direct gifts from Epstein', period: 'After the 2008 conviction, 2012 to 2017', after: true,
-    amount: 750_000, display: '$0.75M', note: 'Nine gifts, including $525,000 to the Media Lab and $225,000 to Seth Lloyd.',
+    amount: 750_000, display: '$0.75M', note: 'Nine gifts, including $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.',
     claim: 'M-02', cites: ['mit-2020-report'],
   },
 ];

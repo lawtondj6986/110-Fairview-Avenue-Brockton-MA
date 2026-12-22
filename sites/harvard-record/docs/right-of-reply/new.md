@@ -45,16 +45,16 @@ It records this response from you:
 
 2. The Crimson reported, from the House release, that in a 2014 thread Elisa New and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project and that she wrote it would “absolutely be a Harvard gift”.
    - The site classes this as: stated intent or allegation.
-   - It adds this caveat: The sources checked do not say the $500,000 contribution was made. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016. Harvard’s 2020 report says of it and of a 2016 gift to the Hasty Pudding Institute: “Neither of these gifts was a gift to Harvard. For that reason, our review did not examine the circumstances surrounding these gifts” (p. 10, footnote 6).
+   - It adds this caveat: The sources checked do not say the $500,000 contribution was made. Her statements, and the Crimson’s reports that she did not respond, are at N-16. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016. Harvard’s 2020 report says of it and of a 2016 gift to the Hasty Pudding Institute: “Neither of these gifts was a gift to Harvard. For that reason, our review did not examine the circumstances surrounding these gifts” (p. 10, footnote 6).
    - Sources: Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
 3. The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation and that she did not respond to the Crimson’s requests for comment; a spokesperson said in 2023 that her nonprofit regrets accepting the funding and later gave more than the amount received to a group working against sex trafficking.
-   - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: Her statement to the Globe is relayed by the Crimson; the Globe article in which it appeared was not read for this page.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Second-hand as to her statement to the Globe: it is relayed by the Crimson, and the Globe article in which it appeared was not read. The 2023 statement was made to the Wall Street Journal by a spokesperson for Lawrence Summers and is given here as the Crimson relayed it; the Journal’s article was not read. That she did not respond to the Crimson is the Crimson’s own report.
    - Sources: PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/; Former Harvard President Lawrence Summers Met Repeatedly with Jeffrey Epstein (The Harvard Crimson, 2023) https://www.thecrimson.com/article/2023/5/5/epstein-summers-meeting/
 
 4. The Crimson reported on 11 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: The accounts of GBH and of New’s spokesperson differ. The page gives both.
    - Source: PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/
 

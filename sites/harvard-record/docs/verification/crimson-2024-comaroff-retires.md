@@ -24,7 +24,7 @@
 
 > John Comaroff retired on 30 June 2024 without emeritus status.
 
-Caveat that must travel with it: He said the allegations had no bearing on his decision to retire.
+Caveat that must travel with it: He said the allegations had no bearing on his decision to retire. No source read reports any connection between him and Jeffrey Epstein.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

@@ -24,7 +24,7 @@
 
 > The Justice Department published, on a page marked “Updated August 22, 2025”, redacted transcripts of a two-day interview with Ghislaine Maxwell that the Deputy Attorney General conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT.
 
-Caveat that must travel with it: Corrected on 22 December 2026: this row said the transcript had not been read. Both days were read in full that day, except the word index after each. The questions about Harvard and MIT are on day 2, pp. 277 to 281. The Crimson reported the release on 2 September 2025. The grade describes the document, not the truth of what she says in it. The fuller account is on the page about Ghislaine Maxwell, rows X-04 to X-25 (there is no row X-18).
+Caveat that must travel with it: Corrected on 22 December 2026: this row said the transcript had not been read. Both days were read in full that day, except the word index after each. The questions about Harvard and MIT are on day 2, pp. 277 to 281. The Crimson reported the release on 2 September 2025. The grade describes the document, not the truth of what she says in it. The fuller account is on the page about Ghislaine Maxwell, rows X-04 to X-25 (there are no rows X-13 or X-18).
 
 Also rests on: doj-2025-maxwell-interview-page, doj-2025-maxwell-interview-day1, doj-2025-maxwell-interview-day2
 
@@ -50,7 +50,7 @@ Also rests on: doj-2025-maxwell-interview-day1, doj-2025-maxwell-interview-day2
 
 > The Crimson wrote of the interview: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.”
 
-Caveat that must travel with it: CNN reported on 29 December 2021: “Maxwell also faces two pending perjury charges related to a 2016 civil deposition.” No source read says what became of those charges.
+Caveat that must travel with it: CNN reported on 29 December 2021: “Maxwell also faces two pending perjury charges related to a 2016 civil deposition.” No source read says what became of those charges; the court record was not read, and this is the position in the sources read as of 22 December 2026.
 
 Also rests on: cnn-2021-maxwell-convicted
 

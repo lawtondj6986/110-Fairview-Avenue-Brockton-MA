@@ -43,8 +43,9 @@ It records this response from you:
    - It adds this caveat: Read from MIT’s news release about the Goodwin Procter report, not from the report itself.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
 
-2. Nine of the ten gifts were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to Seth Lloyd.
+2. Nine of the ten gifts were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
    - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: MIT’s news release says the three donations of 2012 and 2017 were “all to support Lloyd’s work”. For the review’s finding about him, his dispute of it and the later faculty panel, see M-09 and M-10.
    - Source: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
 
 3. Three MIT vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender, and approved later gifts under an informal framework that kept them relatively small and unpublicized.
@@ -54,6 +55,7 @@ It records this response from you:
 
 4. Epstein visited MIT nine times between 2013 and 2017; the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
    - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: Read from MIT’s news release, not from the report itself. The release does not say which visits each man arranged. Professor Lloyd’s dispute of the report’s finding about him is at M-10, and the faculty panel’s outcome at M-09.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
 
 5. MIT’s 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
@@ -69,7 +71,7 @@ It records this response from you:
 7. The Tech reported that in 2017 Education Advance, which it describes as a nonprofit funded primarily by Epstein, donated $50,000 to the Prajnopaya Institute, a Buddhist nonprofit founded by MIT’s Buddhist chaplain whose 2017 tax form gave MIT’s address, and that the 2020 Goodwin Procter report does not mention the donation.
    - The site classes this as: documented activity.
    - It adds this caveat: One outlet. Must travel with the responses: an MIT spokesperson said the institute is not an “MIT entity” and that the chaplain is not an MIT employee; a second chaplain denied that he solicited funding from Epstein and said the $50,000 was returned in 2019 “in its entirety”. The Tech wrote that the denial is contradicted by emails in the Epstein Library. The chaplain had not responded to The Tech at publication. Not a gift to MIT on MIT’s account.
-   - Source: MIT Buddhist Chaplain Tenzin Priyadarshi corresponded with Jeffrey Epstein about donations in 2017 (The Tech (MIT), 2026) https://thetech.com/2026/02/19/epstein-mit-2026-docs-tenzin
+   - Source: [Article of 19 February 2026 about MIT’s Buddhist chaplain and a 2017 donation; headline not reproduced because it names him] (The Tech (MIT), 2026)
 
 8. MIT’s news release quotes the Goodwin Procter report as saying that certain Senior Team members “made significant mistakes of judgment” and that the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the words “collective and significant errors in judgment” from the report.
    - The site classes this as: confirmed by an official finding.

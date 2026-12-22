@@ -116,7 +116,7 @@ Also rests on: harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-13 · Verified implementation · graded A2
+### H-13 · Documented activity · graded A2
 
 > A Harvard spokesperson declined to comment on those records or to explain why the 2020 report did not discuss them, pointed to the report’s stated scope, and said the current review would include more than 3 million Department of Justice documents.
 

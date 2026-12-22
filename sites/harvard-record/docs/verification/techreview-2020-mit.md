@@ -49,6 +49,8 @@ Also rests on: mit-2020-report
 
 > Epstein visited MIT nine times between 2013 and 2017; the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
 
+Caveat that must travel with it: Read from MIT’s news release, not from the report itself. The release does not say which visits each man arranged. Professor Lloyd’s dispute of the report’s finding about him is at M-10, and the faculty panel’s outcome at M-09.
+
 Also rests on: mit-2020-report
 
 - [ ] Found in the document. Page or section: ______

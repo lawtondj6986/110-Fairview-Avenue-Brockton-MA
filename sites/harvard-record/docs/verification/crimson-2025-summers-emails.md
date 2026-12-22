@@ -33,7 +33,7 @@ Also rests on: cnn-2025-11-13-estate-documents, crimson-2025-summers-steps-back
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### N-04 · Verified implementation · graded A2
+### N-04 · Documented activity · graded A2
 
 > The Crimson reported, from the House release, that it reviewed hundreds of messages between Lawrence Summers and Epstein spanning 2013 to 2019, continuing until 5 July 2019, and that Summers does not appear to reference Epstein’s sex crimes in any of the messages it reviewed.
 
@@ -46,7 +46,7 @@ Also rests on: crimson-2025-summers-steps-back
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### N-05 · Verified implementation · graded A2
+### N-05 · Documented activity · graded A2
 
 > Summers said on 12 November 2025 that his association with Epstein was “a major error of judgement” and on 17 November 2025 that he was “deeply ashamed” and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
 
@@ -61,7 +61,7 @@ Also rests on: cnn-2025-11-17-summers-ashamed, hm-2025-summers
 
 > The Crimson reported, from the House release, that in a 2014 thread Elisa New and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project and that she wrote it would “absolutely be a Harvard gift”.
 
-Caveat that must travel with it: The sources checked do not say the $500,000 contribution was made. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016. Harvard’s 2020 report says of it and of a 2016 gift to the Hasty Pudding Institute: “Neither of these gifts was a gift to Harvard. For that reason, our review did not examine the circumstances surrounding these gifts” (p. 10, footnote 6).
+Caveat that must travel with it: The sources checked do not say the $500,000 contribution was made. Her statements, and the Crimson’s reports that she did not respond, are at N-16. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016. Harvard’s 2020 report says of it and of a 2016 gift to the Hasty Pudding Institute: “Neither of these gifts was a gift to Harvard. For that reason, our review did not examine the circumstances surrounding these gifts” (p. 10, footnote 6).
 
 Also rests on: harvard-2020-report
 

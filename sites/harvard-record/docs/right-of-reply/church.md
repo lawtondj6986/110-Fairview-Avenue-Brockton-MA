@@ -50,7 +50,7 @@ It records this response from you:
 
 3. CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
    - The site classes this as: documented activity.
-   - It adds this caveat: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18. Moved from /donor-pathways/ to this page.
+   - It adds this caveat: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18.
    - Sources: How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive; Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/
 
 4. STAT reported, from interviews with lab members and emails it obtained, that in summer 2013 a push to prioritise Epstein’s Personal Genome Project sample set off a crisis in the Church lab and that internal pushback stopped any special treatment.
@@ -85,7 +85,7 @@ It records this response from you:
 
 10. The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
    - The site classes this as: documented activity.
-   - It adds this caveat: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read.
+   - It adds this caveat: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read as of 17 June 2026, the date of the latest report on the review read.
    - Sources: Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive
 
 11. STAT reported, in an excerpt published by the Boston Globe, that in an interview in February 2026 George Church verified the details of the 2013 incident, clarified that he had not personally pushed for Epstein to receive any special treatment within his study, and said of the project staff who objected: “in retrospect they were right.”

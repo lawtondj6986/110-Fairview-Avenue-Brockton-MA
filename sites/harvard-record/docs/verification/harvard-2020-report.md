@@ -24,7 +24,7 @@
 
 > Harvard’s 2020 report found that between 1998 and 2007, before his 2008 conviction, Epstein made $9,179,000 in gifts to Harvard to support Harvard faculty members and programs; the President’s letter gives the total as $9.1 million between 1998 and 2008.
 
-Caveat that must travel with it: Report, pp. 3, 5 and 10. The report says the 22 gifts made between 1998 and 2006 “ranged from $10,000 to $200,000, with the exception of a $6.5 million gift made in 2003”; the cover letter says the gifts “typically ranged between $10,000 to $200,000.” Duplicates F-01 on the Program page; the editor may merge.
+Caveat that must travel with it: Report, pp. 3, 5 and 10. The report says the 22 gifts made between 1998 and 2006 “ranged from $10,000 to $200,000, with the exception of a $6.5 million gift made in 2003”; the cover letter says the gifts “typically ranged between $10,000 to $200,000.” The same finding is row F-01 on the Program’s page.
 
 Also rests on: bacow-2020, hm-2020-report
 
@@ -583,7 +583,7 @@ Also rests on: bacow-2020
 
 > The Crimson reported, from the House release, that in a 2014 thread Elisa New and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project and that she wrote it would “absolutely be a Harvard gift”.
 
-Caveat that must travel with it: The sources checked do not say the $500,000 contribution was made. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016. Harvard’s 2020 report says of it and of a 2016 gift to the Hasty Pudding Institute: “Neither of these gifts was a gift to Harvard. For that reason, our review did not examine the circumstances surrounding these gifts” (p. 10, footnote 6).
+Caveat that must travel with it: The sources checked do not say the $500,000 contribution was made. Her statements, and the Crimson’s reports that she did not respond, are at N-16. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016. Harvard’s 2020 report says of it and of a 2016 gift to the Hasty Pudding Institute: “Neither of these gifts was a gift to Harvard. For that reason, our review did not examine the circumstances surrounding these gifts” (p. 10, footnote 6).
 
 Also rests on: crimson-2025-summers-emails
 

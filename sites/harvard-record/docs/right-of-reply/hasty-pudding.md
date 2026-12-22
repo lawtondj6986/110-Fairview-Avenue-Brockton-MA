@@ -45,7 +45,7 @@ It records this response from you:
 
 2. In February 2026 Hasty Pudding Theatricals undergraduates petitioned the Institute’s graduate council for Farkas to resign as chair, and separate alumni and department petitions asked Harvard to rename Farkas Hall.
    - The site classes this as: documented activity.
-   - It adds this caveat: Petitions, not formal denaming requests. No decision on the name and no change of chair is recorded in the sources checked. Farkas and the graduate council did not respond to the Crimson.
+   - It adds this caveat: Petitions, not formal denaming requests. No decision on the name and no change of chair is recorded in the sources checked, the latest of which on this point is dated July 2026 (P-25). Farkas and the graduate council did not respond to the Crimson.
    - Source: ‘The Graduate Board Needs to Act’: Hasty Pudding Affiliates Call for Farkas’ Resignation Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/18/hasty-pudding-farkas-petition/
 
 3. The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged. In November 2025 it described the gifts of 2018 and 2019 as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” Its reporting of September 2019 says of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.”

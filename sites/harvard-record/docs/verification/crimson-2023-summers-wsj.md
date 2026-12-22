@@ -20,11 +20,11 @@
 
 ## Ledger claims resting on this source (1)
 
-### N-16 · Verified implementation · graded A2
+### N-16 · Documented activity · graded A2
 
 > The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation and that she did not respond to the Crimson’s requests for comment; a spokesperson said in 2023 that her nonprofit regrets accepting the funding and later gave more than the amount received to a group working against sex trafficking.
 
-Caveat that must travel with it: Her statement to the Globe is relayed by the Crimson; the Globe article in which it appeared was not read for this page.
+Caveat that must travel with it: Second-hand as to her statement to the Globe: it is relayed by the Crimson, and the Globe article in which it appeared was not read. The 2023 statement was made to the Wall Street Journal by a spokesperson for Lawrence Summers and is given here as the Crimson relayed it; the Journal’s article was not read. That she did not respond to the Crimson is the Crimson’s own report.
 
 Also rests on: crimson-2025-poetry
 

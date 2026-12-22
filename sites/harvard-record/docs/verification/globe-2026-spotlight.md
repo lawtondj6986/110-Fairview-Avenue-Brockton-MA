@@ -33,7 +33,7 @@ Also rests on: cnn-2026-donations
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-17 · Verified implementation · graded A2
+### H-17 · Documented activity · graded A2
 
 > The Boston Globe reported in February 2026 that Harvard had declined to say who is conducting the current review, what its timeline is, or whether any report will be made public.
 
@@ -55,7 +55,7 @@ Also rests on: crimson-2026-nowak-leave, hm-2026-nowak, raskin-2026
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### R-10 · Verified implementation · graded A2
+### R-10 · Documented activity · graded A2
 
 > CNN reported that Professor Nowak expressed regret for helping develop the relationship between Harvard and Epstein; in a statement to the Boston Globe on 25 February 2026 he wrote that he had no knowledge of Epstein’s crimes and had been urged to cultivate Epstein to continue his financial support of academic endeavours.
 
@@ -122,7 +122,7 @@ Also rests on: crimson-2026-house-testimony
 
 > CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
 
-Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18. Moved from /donor-pathways/ to this page.
+Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18.
 
 Also rests on: cnn-2026-donations
 

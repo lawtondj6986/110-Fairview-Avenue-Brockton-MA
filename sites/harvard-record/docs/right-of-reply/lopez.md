@@ -55,7 +55,7 @@ It also states what the record does not say:
 
 5. The General Counsel’s cover letter says it was not necessary for the Harvard Corporation to engage independent counsel, because no senior official then in office had made decisions about accepting gifts from Epstein.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: This is the review’s own explanation of why it was not independent.
+   - It adds this caveat: This is the General Counsel’s own explanation of why outside independent counsel was not engaged.
    - Source: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
 
 6. On Friday 20 September 2019 Harvard’s General Counsel, Diane Lopez, e-mailed Harvard affiliates that her office would conduct the review of Epstein’s donations, and said that people with information could e-mail the office or use the Harvard University Anonymous Reporting Hotline.

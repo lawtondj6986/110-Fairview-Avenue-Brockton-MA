@@ -24,7 +24,7 @@
 
 > Harvard’s 2020 report found that between 1998 and 2007, before his 2008 conviction, Epstein made $9,179,000 in gifts to Harvard to support Harvard faculty members and programs; the President’s letter gives the total as $9.1 million between 1998 and 2008.
 
-Caveat that must travel with it: Report, pp. 3, 5 and 10. The report says the 22 gifts made between 1998 and 2006 “ranged from $10,000 to $200,000, with the exception of a $6.5 million gift made in 2003”; the cover letter says the gifts “typically ranged between $10,000 to $200,000.” Duplicates F-01 on the Program page; the editor may merge.
+Caveat that must travel with it: Report, pp. 3, 5 and 10. The report says the 22 gifts made between 1998 and 2006 “ranged from $10,000 to $200,000, with the exception of a $6.5 million gift made in 2003”; the cover letter says the gifts “typically ranged between $10,000 to $200,000.” The same finding is row F-01 on the Program’s page.
 
 Also rests on: harvard-2020-report, hm-2020-report
 
@@ -371,7 +371,7 @@ Also rests on: harvard-2020-report, crimson-2020-report, hm-2020-report
 
 > The General Counsel’s cover letter says it was not necessary for the Harvard Corporation to engage independent counsel, because no senior official then in office had made decisions about accepting gifts from Epstein.
 
-Caveat that must travel with it: This is the review’s own explanation of why it was not independent.
+Caveat that must travel with it: This is the General Counsel’s own explanation of why outside independent counsel was not engaged.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

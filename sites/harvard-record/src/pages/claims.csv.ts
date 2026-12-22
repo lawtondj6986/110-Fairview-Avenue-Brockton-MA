@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { claims } from '../data/claims';
-import { toCsv, csvCell, exportNotice } from '../lib/export';
+import { toCsv, csvCell } from '../lib/export';
 export const GET: APIRoute = () =>
   new Response(
     '\uFEFF' + toCsv(['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked'],

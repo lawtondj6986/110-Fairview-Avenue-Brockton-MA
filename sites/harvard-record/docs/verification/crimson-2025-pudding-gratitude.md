@@ -22,7 +22,7 @@
 
 ### P-08 · Verified implementation · graded A2
 
-> Andrew Farkas has chaired the Hasty Pudding Institute since 2012, and a theatre was renamed Farkas Hall in 2011 in recognition of his financial support.
+> As of February 2026, the date of the later source, Andrew Farkas had chaired the Hasty Pudding Institute since 2012, and a theatre was renamed Farkas Hall in 2011 in recognition of his financial support.
 
 Caveat that must travel with it: None.
 

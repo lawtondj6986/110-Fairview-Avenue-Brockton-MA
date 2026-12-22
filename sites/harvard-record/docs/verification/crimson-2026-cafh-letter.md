@@ -33,7 +33,7 @@ Also rests on: crimson-2026-open-letter
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### P-16 · Verified implementation · graded A2
+### P-16 · Documented activity · graded A2
 
 > On 30 July 2026 five professors, co-presidents of the Council on Academic Freedom at Harvard writing in their own names, replied that sanctioning people for “legitimizing” Epstein would threaten freedom of speech and association.
 

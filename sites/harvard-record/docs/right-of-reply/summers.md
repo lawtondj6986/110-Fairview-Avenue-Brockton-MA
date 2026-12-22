@@ -69,12 +69,12 @@ It records this response from you:
    - Source: Summers Visited Epstein’s Island During 2005 Honeymoon (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/21/summers-honeymoon-epstein-island/
 
 7. The Crimson reported, from the House release, that it reviewed hundreds of messages between Lawrence Summers and Epstein spanning 2013 to 2019, continuing until 5 July 2019, and that Summers does not appear to reference Epstein’s sex crimes in any of the messages it reviewed.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: This is the Crimson’s description of documents this site has not itself examined. Harvard Magazine reported commentary that the emails did not suggest the commission of a crime.
    - Sources: Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/; Summers To Step Back From Public Commitments Amid Epstein Scandal (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/18/summers-steps-back-from-public-commitments-epstein/
 
 8. Summers said on 12 November 2025 that his association with Epstein was “a major error of judgement” and on 17 November 2025 that he was “deeply ashamed” and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - Sources: Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/; Larry Summers says he is ‘deeply ashamed’ after new Jeffrey Epstein emails and will pause public engagements (CNN, 2025) https://www.cnn.com/2025/11/17/politics/elizabeth-warren-larry-summers-harvard-epstein; Summers Takes Leave Amid Harvard Probe (Harvard Magazine, 2025) https://www.harvardmagazine.com/university-news/harvard-lawrence-summers-epstein
 
 9. On 19 November 2025 a spokesperson for Summers said he would not finish the semester’s teaching and would go on leave as director of the Mossavar-Rahmani Center while Harvard undertook its review; a Harvard spokesperson confirmed he had communicated the decision.
@@ -82,7 +82,7 @@ It records this response from you:
    - Sources: Summers Will Not Finish Semester of Teaching as Harvard Investigates Epstein Ties (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/20/summers-leaves-teaching-at-harvard/; Former Harvard president Larry Summers steps aside from teaching as university probes Jeffrey Epstein documents (CNN, 2025) https://www.cnn.com/2025/11/19/us/harvard-launch-investigation-summers-epstein-hnk
 
 10. In the days after the November 2025 release Summers left or was dropped from outside roles including the OpenAI board, the Center for American Progress, the Yale Budget Lab, Bloomberg News and the New York Times, as reported by the Crimson and by Harvard Magazine citing the New York Times.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: Harvard Magazine’s list is second-hand from the New York Times. The Crimson says he “stepped down” from the Yale Budget Lab and resigned from the Center for American Progress; the sources do not say for every role whether he resigned or was removed.
    - Sources: Summers To Step Back From Public Commitments Amid Epstein Scandal (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/18/summers-steps-back-from-public-commitments-epstein/; Summers Takes Leave Amid Harvard Probe (Harvard Magazine, 2025) https://www.harvardmagazine.com/university-news/harvard-lawrence-summers-epstein; Former Harvard president Larry Summers steps aside from teaching as university probes Jeffrey Epstein documents (CNN, 2025) https://www.cnn.com/2025/11/19/us/harvard-launch-investigation-summers-epstein-hnk
 
@@ -93,7 +93,7 @@ It records this response from you:
 
 12. On 25 February 2026 Harvard announced that Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year, remaining on leave until then; Harvard and Harvard Magazine say “retire”, the Crimson says “resign”.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: Harvard described the step as made in connection with its ongoing review. It is not a finding. No source checked confirms that the retirement took effect.
+   - It adds this caveat: Harvard described the step as made in connection with its ongoing review. It is not a finding. No source checked as of 18 December 2026, when this row was last checked, confirms that the retirement took effect.
    - Sources: Summers Will Retire as Harvard Professor (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/larry-summers-retire-harvard-epstein-probe-kennedy-school; Summers To Resign From Teaching Appointments, Relinquish University Professorship Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/25/summers-retire-harvard-epstein/
 
 13. On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named a new director of the Mossavar-Rahmani Center, an economist.
@@ -102,7 +102,7 @@ It records this response from you:
    - Sources: NBER Severs Ties with Summers Over Relationship with Epstein (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/3/10/nber-cuts-ties-summers/; Jason Furman to Lead Kennedy School's Mossavar-Rahmani Center After Summers’ Resignation (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/30/furman-mossavar-rahmani-director/
 
 14. The Crimson reported on 22 December 2025 that a will Epstein signed in November 2014, which appeared briefly on the Justice Department’s website, named Summers as a successor executor; his spokesperson said he had no knowledge of it and no involvement in Epstein’s financial matters or estate.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: The Crimson reported that court filings indicate Summers was later removed from Epstein’s estate planning documents. The Justice Department had not confirmed the circumstances in which the document was posted or removed.
    - Source: Summers Named Successor Executor in 2014 Draft of Epstein’s Will (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/22/summers-epstein-will/
 
@@ -113,7 +113,7 @@ It records this response from you:
 
 16. On 14 November 2025 the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures including Summers, after the President publicly urged it.
    - The site classes this as: documented activity.
-   - It adds this caveat: A request to investigate is not a finding. The sources checked record no outcome. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
+   - It adds this caveat: A request to investigate is not a finding. The sources checked record no outcome as of 18 December 2026, when this row was last checked. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
    - Source: Trump Orders Justice Dept. To Investigate Ties Between Epstein, Summers (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/16/trump-summers-epstein-doj/
 
 17. A former President of the United States testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002; the Crimson reported on 2 March 2026 that Summers did not immediately respond to a request for comment.
@@ -122,8 +122,8 @@ It records this response from you:
    - Source: Bill Clinton Says Larry Summers Introduced Him to Epstein in House Testimony (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/3/3/clinton-summers-epstein-deposition/
 
 18. The Crimson reported that in June 2004 Harvard established a $25,000 “Jeffrey E. Epstein Fund for Women’s Athletics” with a preference for women’s rugby; Harvard confirmed the gift was counted in its 2020 report and that the unspent balance was donated in 2020.
-   - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: The gift predates Epstein’s 2008 conviction. That players were not told the source rests on the accounts of former players, including the team’s then president. A spokesperson for Lawrence Summers said his fundraising had the full involvement of the development office and due-diligence functions.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The gift predates Epstein’s 2008 conviction. That players were not told the source rests on the accounts of former players, one of whom a lawyer addressed in 2019 as that year’s club president; the article does not say who told the team. A spokesperson for Lawrence Summers said his fundraising had the full involvement of the development office and due-diligence functions.
    - Source: Women’s Rugby Players Were Told to Keep a $25,000 Gift Quiet. The Donor Was Epstein. (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/30/epstein-rugby-donation/
 
 19. The Crimson reported on 9 October 2026 that organisers of a rally of more than 100 Harvard affiliates called for Harvard to redirect at least $8.9 million toward survivor support and legal assistance, and demanded that affiliates named in the Epstein files, including Lawrence Summers, be barred from teaching or receiving University resources.
@@ -133,7 +133,7 @@ It records this response from you:
 
 20. The Crimson reported on 8 April 2026, citing attendees of a closed-door session of the Faculty of Arts and Sciences held on 7 April, that President Alan Garber said a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”
    - The site classes this as: stated intent or allegation.
-   - It adds this caveat: Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source checked confirms that the retirement took effect.
+   - It adds this caveat: Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source checked as of 22 December 2026 confirms that the retirement took effect.
    - Source: Garber Tells Faculty DOJ Antisemitism Suit Has ‘Meritless’ Claims, Overlooks Harvard’s Efforts (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/9/garber-doj-lawsuit/
 
 21. On resigning from the OpenAI board on 19 November 2025 Lawrence Summers wrote: “In line with my announcement to step away from my public commitments, I have also decided to resign from the board of OpenAI.” The Crimson reported that he withdrew from the Group of 30 on 21 November 2025, according to a spokesperson, having been a member since 1997.
@@ -158,7 +158,7 @@ It records this response from you:
 
 25. The Justice Department published, on a page marked “Updated August 22, 2025”, redacted transcripts of a two-day interview with Ghislaine Maxwell that the Deputy Attorney General conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT.
    - The site classes this as: documented activity.
-   - It adds this caveat: Corrected on 22 December 2026: this row said the transcript had not been read. Both days were read in full that day, except the word index after each. The questions about Harvard and MIT are on day 2, pp. 277 to 281. The Crimson reported the release on 2 September 2025. The grade describes the document, not the truth of what she says in it. The fuller account is on the page about Ghislaine Maxwell, rows X-04 to X-25 (there is no row X-18).
+   - It adds this caveat: Corrected on 22 December 2026: this row said the transcript had not been read. Both days were read in full that day, except the word index after each. The questions about Harvard and MIT are on day 2, pp. 277 to 281. The Crimson reported the release on 2 September 2025. The grade describes the document, not the truth of what she says in it. The fuller account is on the page about Ghislaine Maxwell, rows X-04 to X-25 (there are no rows X-13 or X-18).
    - Sources: Maxwell Interview (U.S. Department of Justice, 2025) https://www.justice.gov/maxwell-interview; Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; Maxwell Interview Transcript Day 2 (Redacted): interview of Ghislaine Maxwell, 25 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25%20(Redacted).pdf; [Article of 2 September 2025 on the Justice Department’s release of the transcript of an interview with Ghislaine Maxwell, cited only for three passages about people already named on this site] (The Harvard Crimson, 2025)
 
 26. The transcript records Ghislaine Maxwell saying that Epstein “had a group of scientists that he was very, very friendly with, all centered around Harvard.”, naming “Martin Nowak, who’s a mathematician.”; saying of Lawrence Summers and Epstein “I think they were friends. They were friendly.”; and saying of Epstein’s relationships with Harvard and MIT “So I think that that may have come with Wexner. I’m not sure”.
@@ -174,7 +174,7 @@ It records this response from you:
 28. The Crimson reported on 16 November 2025 that a spokesperson for Lawrence Summers “said that the woman described in the exchanges was never Summers’ student, but declined to comment further for this article.”
    - The site classes this as: documented activity.
    - It adds this caveat: A response to reporting on personal messages that this site does not reproduce. The article names a person whom this site does not name; nothing about that person is used. Publication date from the page’s metadata; the web address is dated 17 November 2025.
-   - Source: As Summers Sought Clandestine Relationship With Woman He Called a Mentee, Epstein Was His ‘Wing Man’ (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/17/summers-epstein-wing-man-woman-described-as-mentee/
+   - Source: [Article of 16 November 2025 about personal messages in the House release, cited only for one sentence giving the response of Mr Summers’s spokesperson; headline not reproduced] (The Harvard Crimson, 2025)
 
 29. The Crimson wrote on 19 June 2026 that the ranking Democrat on the House Oversight Committee had “called for” Lawrence Summers “to also appear before the committee”, and that Mr Summers “declined to comment through a spokesperson on the letter.”
    - The site classes this as: documented activity.

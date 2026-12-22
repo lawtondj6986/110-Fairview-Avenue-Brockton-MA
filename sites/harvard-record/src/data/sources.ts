@@ -4,8 +4,8 @@ import type { Grade } from './grades';
  * The source register. Every citation on the site points at one entry here.
  *
  * To add a source: add an entry, then cite it in a page with <Cite id="..." />.
- * `checked` is the ISO date on which a maintainer last opened the original page
- * and confirmed the cited facts against it. Leave it undefined until that has
+ * `checked` is the ISO date on which the cited facts were last compared with the
+ * original page in a second, separate pass. Leave it undefined until that has
  * been done; the site then labels the entry "pending check" wherever it appears.
  */
 export interface Source {
@@ -685,7 +685,7 @@ export const sources: Record<string, Source> = {
     checked: '2026-12-18',
   },
   'crimson-2020-hks-council': {
-    title: 'Epstein-Linked Donors Dubin and Wexner Depart from HKS Leadership Council',
+    title: '[Article of 16 March 2020 on changes to a Kennedy School advisory council, cited only for Leslie Wexner’s departure from it and for what the article reports about students and fellowship applicants; headline not reproduced because it names a donor this site does not cover]',
     publisher: 'The Harvard Crimson',
     author: 'Ema R. Schumer',
     date: '2020-03-16',
@@ -1197,7 +1197,7 @@ export const sources: Record<string, Source> = {
     topic: 'Campus safety',
     checked: '2026-12-18',
   },
-  // ------------------------------------------------------------------ Added 22 December 2026 (not yet checked by a maintainer)
+  // ------------------------------------------------------------------ Added 22 December 2026 (not yet compared with their sources in a second, separate pass)
   'globe-2026-church-tissue': {
     title: 'Jeffrey Epstein’s tissue samples ignited a furor in the Harvard lab of George Church',
     publisher: 'The Boston Globe (excerpt of a STAT article)',
@@ -1265,14 +1265,13 @@ export const sources: Record<string, Source> = {
     checked: '2026-12-22',
   },
   'tech-2026-tenzin': {
-    title: 'MIT Buddhist Chaplain Tenzin Priyadarshi corresponded with Jeffrey Epstein about donations in 2017',
+    title: '[Article of 19 February 2026 about MIT’s Buddhist chaplain and a 2017 donation; headline not reproduced because it names him]',
     publisher: 'The Tech (MIT)',
     author: 'News Staff',
     date: '2026-02-19',
-    url: 'https://thetech.com/2026/02/19/epstein-mit-2026-docs-tenzin',
     grade: 'A2',
     topic: 'MIT',
-    note: 'One outlet, reporting from what it calls “Epstein Library documents”. Carries statements from an MIT spokesperson and from a second chaplain; the chaplain concerned had not responded at publication. The site does not name him in its own text.',
+    note: 'One outlet, reporting from what it calls “Epstein Library documents”. Carries statements from an MIT spokesperson and from a second chaplain; the chaplain concerned had not responded at publication. The site does not name him in its own text. The web address is not given because it repeats the headline; the article can be found by its date and authors.',
     checked: '2026-12-22',
   },
   'ihe-2026-wexner-osu': {
@@ -1583,7 +1582,7 @@ export const sources: Record<string, Source> = {
     checked: '2026-12-22',
   },
 
-  // ------------------------------------------------------------------ Added 22 December 2026: Crimson 2002 to 2006 and 2018; MIT letters and releases (not yet checked by a maintainer)
+  // ------------------------------------------------------------------ Added 22 December 2026: Crimson 2002 to 2006 and 2018; MIT letters and releases (not yet compared with their sources in a second, separate pass)
   'crimson-2003-magnate-30m': {
     title: 'Magnate Donates $30M to Sciences',
     publisher: 'The Harvard Crimson',
@@ -1980,14 +1979,13 @@ export const sources: Record<string, Source> = {
     checked: '2026-12-22',
   },
   'crimson-2025-summers-wing-man-mentee': {
-    title: 'As Summers Sought Clandestine Relationship With Woman He Called a Mentee, Epstein Was His ‘Wing Man’',
+    title: '[Article of 16 November 2025 about personal messages in the House release, cited only for one sentence giving the response of Mr Summers’s spokesperson; headline not reproduced]',
     publisher: 'The Harvard Crimson',
     author: 'Dhruv T. Patel and Cam N. Srivastava',
     date: '2025-11-16',
-    url: 'https://www.thecrimson.com/article/2025/11/17/summers-epstein-wing-man-woman-described-as-mentee/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 16 November 2025 according to the page’s metadata; the web address is dated 17 November 2025. Cited only for one sentence giving the response of Mr Summers’s spokesperson. The article quotes personal messages and names a person whom this site does not name; none of that is used.',
+    note: 'Published 16 November 2025 according to the page’s metadata. Cited only for one sentence giving the response of Mr Summers’s spokesperson. The article quotes personal messages and names a person whom this site does not name; none of that is used. The web address is not given because it repeats the headline; the article can be found by its date and authors.',
     checked: '2026-12-22',
   },
   'crimson-2025-warren-summers': {

@@ -22,7 +22,7 @@
 
 > On 25 February 2026 Harvard announced that Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year, remaining on leave until then; Harvard and Harvard Magazine say “retire”, the Crimson says “resign”.
 
-Caveat that must travel with it: Harvard described the step as made in connection with its ongoing review. It is not a finding. No source checked confirms that the retirement took effect.
+Caveat that must travel with it: Harvard described the step as made in connection with its ongoing review. It is not a finding. No source checked as of 18 December 2026, when this row was last checked, confirms that the retirement took effect.
 
 Also rests on: hm-2026-summers
 

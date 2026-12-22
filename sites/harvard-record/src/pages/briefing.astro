@@ -13,7 +13,7 @@ import { claims } from '../data/claims';
 const sections: { id: string; title: string; ids: string[] }[] = [
   { id: 'money', title: 'Money', ids: ['F-01', 'F-02', 'F-03', 'D-01', 'D-02', 'D-03', 'D-10', 'M-02'] },
   { id: 'access', title: 'Access', ids: ['A-01', 'A-02', 'A-04', 'A-06'] },
-  { id: 'genetics', title: 'Genetics', ids: ['G-01', 'G-03', 'G-04', 'G-05'] },
+  { id: 'genetics', title: 'Genetics', ids: ['G-01', 'G-03', 'G-04'] },
   { id: 'response', title: 'What the institutions did', ids: ['R-02', 'R-03', 'R-05', 'R-06', 'D-11', 'M-07', 'M-05'] },
   { id: 'absent', title: 'What the record does not show', ids: ['G-10', 'D-06', 'M-08', 'S-14', 'L-03'] },
 ];
@@ -25,7 +25,7 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
 ---
 <Base
   title="The record on one page"
-  description="A printable one-page briefing: the key documented facts about donor influence and access at Harvard, each with its evidence state, caveat and source."
+  description="A printable one-page briefing: the main documented facts about gifts, introduced donors and access at Harvard, each with its evidence state, caveat and source."
   eyebrow="Briefing"
   lede={`${total} points from the claim ledger, chosen to give the shape of the record quickly. Each keeps its evidence state, its caveat and its sources, and each is worded as carefully as the page it comes from. Nothing here goes beyond the ledger.`}
   reviewed="2026-12-22"

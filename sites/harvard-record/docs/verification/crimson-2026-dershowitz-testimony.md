@@ -35,7 +35,7 @@ Also rests on: crimson-2026-house-testimony
 
 > On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that the committee was seeking to reschedule.
 
-Caveat that must travel with it: The Crimson wrote that it was unclear what legal obligations stood in the way. The sources checked do not report that an interview has taken place.
+Caveat that must travel with it: The Crimson wrote that it was unclear what legal obligations stood in the way. The sources checked, the latest of which on the committee is dated 10 November 2026, do not report that an interview has taken place.
 
 Also rests on: crimson-2026-dershowitz-comer
 

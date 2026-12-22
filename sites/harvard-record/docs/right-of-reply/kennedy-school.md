@@ -54,9 +54,9 @@ It records this response from you:
    - Source: Weinstein Forms Harvard Kennedy School Working Group to ‘Contextualize’ Wexner-Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/11/16/weinstein-forms-working-group-wexner/
 
 4. In March 2020 the Crimson reported that Wexner’s name no longer appeared on the advisory council of the Kennedy School’s Center for Public Leadership; a Center spokesperson said members “often rotate out after a period of time.”
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: The Center gave rotation as the reason; no other reason is established. Wexner’s spokespeople did not respond.
-   - Source: Epstein-Linked Donors Dubin and Wexner Depart from HKS Leadership Council (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/3/17/dubin-wexner-harvard-kennedy-school-departures/
+   - Source: [Article of 16 March 2020 on changes to a Kennedy School advisory council, cited only for Leslie Wexner’s departure from it and for what the article reports about students and fellowship applicants; headline not reproduced because it names a donor this site does not cover] (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/3/17/dubin-wexner-harvard-kennedy-school-departures/
 
 5. The Kennedy School published the dean’s message of 17 June 2026 on its website: the Office of the President had informed him and the submitters that “the University’s legal obligations prohibit such a denaming”, and he announced an annual named lecture, a leader in residence, two research seminars, listening sessions from 9 July, and a process from the fall to explore ways to contextualise the history.
    - The site classes this as: confirmed by an official finding.

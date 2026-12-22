@@ -18,7 +18,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### N-11 · Verified implementation · graded A2
+### N-11 · Documented activity · graded A2
 
 > The Crimson reported on 22 December 2025 that a will Epstein signed in November 2014, which appeared briefly on the Justice Department’s website, named Summers as a successor executor; his spokesperson said he had no knowledge of it and no involvement in Epstein’s financial matters or estate.
 

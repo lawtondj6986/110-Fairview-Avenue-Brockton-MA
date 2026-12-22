@@ -22,7 +22,7 @@
 
 ### G-03 · Documented activity · graded A2
 
-> A June 2014 invoice from a physician (named at G-05) included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.
+> CNN reported that a June 2014 invoice from a physician (named at G-05) included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.
 
 Caveat that must travel with it: CNN reports the cheque in its own voice and the physician confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.
 
@@ -82,6 +82,8 @@ Also rests on: sfgate-2026-kits
 ### G-12 · Documented activity · graded A2
 
 > The physician who sent the June 2014 invoice (named at G-05) told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
+
+Caveat that must travel with it: The first part is the physician’s account; CNN states that he is not accused of any wrongdoing. The STAT article was read only in part.
 
 Also rests on: stat-2026-mystery
 

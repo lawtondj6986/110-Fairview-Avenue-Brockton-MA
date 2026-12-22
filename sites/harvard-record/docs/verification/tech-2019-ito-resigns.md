@@ -18,7 +18,20 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
+
+### M-16 · Verified implementation · graded A1
+
+> MIT’s president wrote on 7 September 2019 that Joi Ito had resigned “as Director of the Media Lab and as a professor and employee of the Institute.”
+
+Caveat that must travel with it: The Tech reported that, according to The New York Times, Mr Ito said the New Yorker article that preceded his resignation was “full of factual errors.” That reply is third-hand here; neither article was read.
+
+Also rests on: mit-2019-media-lab-0907
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### M-19 · Documented activity · graded A2
 

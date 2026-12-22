@@ -26,7 +26,7 @@ Chair of the Hasty Pudding Institute and the donor for whom Farkas Hall is named
 
 The site summarizes the record as follows:
 
-> The Crimson reports a business partnership with Epstein from 2007, nearly 2,000 emails, and that he coordinated Epstein’s donations to the Institute. Petitions in February 2026 asked him to resign as chair and asked Harvard to rename the hall; the New York Times reported in July 2026 that at least 175 people had signed them. The Times also reported that he has overseen investments worth tens of millions of dollars for Harvard, and that documents show several investment entities that he created and manages and the University owns. The Boston Globe reported that Epstein named him as an alternate executor of a will two years before 2014. The Crimson reported in September 2026, from Harvard’s tax filings, that Harvard owned all of one vehicle, with roughly $1.4 million in assets, for which a 2014 securities filing identifies him as an executive officer and promoter.
+> The Crimson reports a business partnership with Epstein in a Virgin Islands marina, nearly 2,000 emails (ledger row P-09), and, in its article of 11 February 2026, that the donations to the Institute “were coordinated by Farkas” (cited on the page on donors and the community; not a ledger row). Petitions in February 2026 asked him to resign as chair and asked Harvard to rename the hall; the New York Times reported in July 2026 that at least 175 people had signed them. The Times also reported that he has overseen investments worth tens of millions of dollars for Harvard, and that documents show several investment entities that he created and manages and the University owns. The Boston Globe reported that Epstein named him as an alternate executor of a will two years before 2014. The Crimson reported in September 2026, from Harvard’s tax filings, that Harvard owned all of one vehicle, with roughly $1.4 million in assets, for which a 2014 securities filing identifies him as an executive officer and promoter.
 
 It also states what the record does not say:
 
@@ -43,7 +43,7 @@ It records this response from you:
    - It adds this caveat: The Crimson and Harvard Magazine, not Harvard, name Andrew Farkas, Leslie Wexner and Gerald Chan. Being named is not a statement that Harvard is reviewing that person. No findings published.
    - Sources: Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; Harvard’s Epstein Probe Widened (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/harvard-epstein-probe-donors
 
-2. Andrew Farkas has chaired the Hasty Pudding Institute since 2012, and a theatre was renamed Farkas Hall in 2011 in recognition of his financial support.
+2. As of February 2026, the date of the later source, Andrew Farkas had chaired the Hasty Pudding Institute since 2012, and a theatre was renamed Farkas Hall in 2011 in recognition of his financial support.
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: None.
    - Sources: Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/
@@ -55,7 +55,7 @@ It records this response from you:
 
 4. In February 2026 Hasty Pudding Theatricals undergraduates petitioned the Institute’s graduate council for Farkas to resign as chair, and separate alumni and department petitions asked Harvard to rename Farkas Hall.
    - The site classes this as: documented activity.
-   - It adds this caveat: Petitions, not formal denaming requests. No decision on the name and no change of chair is recorded in the sources checked. Farkas and the graduate council did not respond to the Crimson.
+   - It adds this caveat: Petitions, not formal denaming requests. No decision on the name and no change of chair is recorded in the sources checked, the latest of which on this point is dated July 2026 (P-25). Farkas and the graduate council did not respond to the Crimson.
    - Source: ‘The Graduate Board Needs to Act’: Hasty Pudding Affiliates Call for Farkas’ Resignation Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/18/hasty-pudding-farkas-petition/
 
 5. The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged. In November 2025 it described the gifts of 2018 and 2019 as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” Its reporting of September 2019 says of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.”

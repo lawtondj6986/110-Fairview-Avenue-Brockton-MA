@@ -38,7 +38,7 @@ It records this response from you:
 
 ## The individual statements and their sources
 
-1. A June 2014 invoice from a physician (named at G-05) included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.
+1. CNN reported that a June 2014 invoice from a physician (named at G-05) included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.
    - The site classes this as: documented activity.
    - It adds this caveat: CNN reports the cheque in its own voice and the physician confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
@@ -55,6 +55,7 @@ It records this response from you:
 
 4. The physician who sent the June 2014 invoice (named at G-05) told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
    - The site classes this as: documented activity.
+   - It adds this caveat: The first part is the physician’s account; CNN states that he is not accused of any wrongdoing. The STAT article was read only in part.
    - Sources: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard; A new mystery emerges about Epstein’s involvement in Harvard genetics study (STAT, 2026) https://www.statnews.com/2026/03/04/jeffrey-epstein-new-mystery-harvard-genetics-project-george-church/
 
 5. CNN reported that in February 2014 the physician (named at G-05) sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.

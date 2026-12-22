@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### P-22 · Verified implementation · graded A2
+### P-22 · Documented activity · graded A2
 
 > Inside Higher Ed reported on 9 November 2026 that Ohio State University’s interim provost declined to move forward on a review of Leslie Wexner’s ties to Epstein, after a university committee had determined that three of nine allegations raised in requests to remove his name should get a full review.
 

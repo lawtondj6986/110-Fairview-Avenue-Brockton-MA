@@ -44,7 +44,7 @@ Also rests on: raskin-2026, hjd-2026-universities
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-21 · Verified implementation · graded A2
+### H-21 · Documented activity · graded A2
 
 > Harvard confirmed receipt of the letter and said it “is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”
 

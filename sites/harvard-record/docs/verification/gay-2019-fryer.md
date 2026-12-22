@@ -24,7 +24,7 @@
 
 Caveat that must travel with it: An institutional finding. In 2021 he apologised for “insensitive and inappropriate comments.” No source read reports any connection between him and Jeffrey Epstein.
 
-Also rests on: hm-2019-fryer
+Also rests on: hm-2019-fryer, crimson-2021-fryer
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

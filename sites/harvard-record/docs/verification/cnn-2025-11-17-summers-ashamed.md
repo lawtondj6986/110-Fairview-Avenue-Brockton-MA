@@ -18,7 +18,7 @@
 
 ## Ledger claims resting on this source (2)
 
-### N-05 · Verified implementation · graded A2
+### N-05 · Documented activity · graded A2
 
 > Summers said on 12 November 2025 that his association with Epstein was “a major error of judgement” and on 17 November 2025 that he was “deeply ashamed” and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
 

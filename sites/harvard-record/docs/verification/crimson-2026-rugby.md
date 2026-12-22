@@ -59,11 +59,11 @@ Also rests on: harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### P-14 · Verified implementation · graded A2
+### P-14 · Documented activity · graded A2
 
 > The Crimson reported that in June 2004 Harvard established a $25,000 “Jeffrey E. Epstein Fund for Women’s Athletics” with a preference for women’s rugby; Harvard confirmed the gift was counted in its 2020 report and that the unspent balance was donated in 2020.
 
-Caveat that must travel with it: The gift predates Epstein’s 2008 conviction. That players were not told the source rests on the accounts of former players, including the team’s then president. A spokesperson for Lawrence Summers said his fundraising had the full involvement of the development office and due-diligence functions.
+Caveat that must travel with it: The gift predates Epstein’s 2008 conviction. That players were not told the source rests on the accounts of former players, one of whom a lawyer addressed in 2019 as that year’s club president; the article does not say who told the team. A spokesperson for Lawrence Summers said his fundraising had the full involvement of the development office and due-diligence functions.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

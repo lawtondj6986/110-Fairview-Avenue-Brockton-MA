@@ -33,7 +33,7 @@ Also rests on: crimson-2026-cafh-letter
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### P-15 · Verified implementation · graded A2
+### P-15 · Documented activity · graded A2
 
 > On 23 July 2026 the Crimson published an open letter from 156 Harvard affiliates asking the governing boards for an independent investigation, release of records, accountability with due process, the renaming of the Wexner Building and stronger donor vetting.
 

@@ -35,7 +35,7 @@ Caveat that must travel with it: CNN reported that she was acquitted on one coun
 
 > The Crimson wrote of the interview: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.”
 
-Caveat that must travel with it: CNN reported on 29 December 2021: “Maxwell also faces two pending perjury charges related to a 2016 civil deposition.” No source read says what became of those charges.
+Caveat that must travel with it: CNN reported on 29 December 2021: “Maxwell also faces two pending perjury charges related to a 2016 civil deposition.” No source read says what became of those charges; the court record was not read, and this is the position in the sources read as of 22 December 2026.
 
 Also rests on: crimson-2025-maxwell-interview
 

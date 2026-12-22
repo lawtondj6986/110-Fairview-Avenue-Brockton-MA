@@ -21,11 +21,11 @@ const pending = claims.filter((c) => !c.checked).length;
     <li><span class="num">{claims.length}</span><span class="lbl">Claims in the ledger</span></li>
     <li><span class="num">{count('verified')}</span><span class="lbl">Verified implementation</span></li>
     <li><span class="num">{count('activity')}</span><span class="lbl">Documented activity</span></li>
-    <li><span class="num">{count('intent')}</span><span class="lbl">Stated intent or allegation</span></li>
+    <li><span class="num">{count('intent')}</span><span class="lbl">Stated intent</span></li>
     <li><span class="num">{count('none')}</span><span class="lbl">Statements of absence</span></li>
   </ul>
   <Callout title="Verification status">
-    <p>{pending} of {claims.length} claims are pending a check against the original documents. A claim is marked checked only when every source listed for it has been opened and read.</p>
+    <p>{pending} of {claims.length} claims are pending a check against the original documents. A claim is marked checked only when it has been compared with every source listed for it, in the copy or excerpt the row’s caveat describes.</p>
   </Callout>
   <p class="small sans">Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. The JSON file opens with a notice; the CSV file is data only, and the same notice applies to it: this site is independent and not affiliated with Harvard University, and each claim should be read with the response printed beside it on the site. How to read the columns: <a href="/methodology/">methodology</a>.</p>
 
@@ -40,7 +40,7 @@ const pending = claims.filter((c) => !c.checked).length;
         <option value="">All states</option>
         <option value="verified">Verified implementation</option>
         <option value="activity">Documented activity</option>
-        <option value="intent">Stated intent or allegation</option>
+        <option value="intent">Stated intent</option>
         <option value="none">Statement of absence</option>
       </select>
     </div>

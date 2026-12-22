@@ -22,7 +22,7 @@
 
 ### X-21 · Documented activity · graded A2
 
-> The Crimson reported on 18 July 2025 that the Wall Street Journal had named Harvard affiliates among those who sent letters for the album, and stated of its own basis: “Reporters from the Journal reviewed the album containing Epstein’s birthday letters but did not publish images. The Crimson has not reviewed any of its contents.”
+> Second-hand as to the Wall Street Journal’s report, which was not read: the Crimson reported on 18 July 2025 that the Journal had named Harvard affiliates among those who sent letters for the album, and stated of its own basis: “Reporters from the Journal reviewed the album containing Epstein’s birthday letters but did not publish images. The Crimson has not reviewed any of its contents.”
 
 Caveat that must travel with it: The Journal’s article was not read, and nothing either newspaper says about the content of any letter is repeated. The Crimson reported that Professor Dershowitz said he “very possibly” sent a birthday card but had “no recollection of it.”, and that Mr Wexner “could not be reached for comment” and had previously said he “severed all ties with Epstein in 2007 and never spoke with him again.” Contributing to a birthday album is not evidence of wrongdoing.
 

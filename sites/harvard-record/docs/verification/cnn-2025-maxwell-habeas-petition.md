@@ -24,7 +24,7 @@
 
 > CNN reported that a federal appeals court ruled against Ghislaine Maxwell, that on 6 October 2025 the Supreme Court declined to hear her appeal, and, on 17 December 2025, that she had herself filed a habeas petition in the federal court in Manhattan.
 
-Caveat that must travel with it: Her lawyer said after the Supreme Court’s decision: “But this fight isn’t over.” No source read reports the outcome of the petition. CNN gives no date for the appeals court’s ruling.
+Caveat that must travel with it: Her lawyer said after the Supreme Court’s decision: “But this fight isn’t over.” No source read as of 22 December 2026 reports the outcome of the petition. CNN gives no date for the appeals court’s ruling.
 
 Also rests on: cnn-2025-maxwell-supreme-court
 

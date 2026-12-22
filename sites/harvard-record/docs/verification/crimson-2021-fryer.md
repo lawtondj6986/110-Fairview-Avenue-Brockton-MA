@@ -16,11 +16,26 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
+
+### S-09 · Verified implementation · graded A1
+
+> On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that Harvard’s Office for Dispute Resolution had concluded that Roland Fryer “engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment”; he was placed on administrative leave for two years and his lab was closed.
+
+Caveat that must travel with it: An institutional finding. In 2021 he apologised for “insensitive and inappropriate comments.” No source read reports any connection between him and Jeffrey Epstein.
+
+Also rests on: gay-2019-fryer, hm-2019-fryer
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### S-10 · Verified implementation · graded A2
 
 > Roland Fryer returned to teaching and research in July 2021, barred from advisory or supervisory roles for two years.
+
+Caveat that must travel with it: As the Crimson reported. No source read reports any connection between him and Jeffrey Epstein.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

@@ -35,7 +35,9 @@ Also rests on: techreview-2020-mit
 
 ### M-02 · Verified implementation · graded A1
 
-> Nine of the ten gifts were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to Seth Lloyd.
+> Nine of the ten gifts were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
+
+Caveat that must travel with it: MIT’s news release says the three donations of 2012 and 2017 were “all to support Lloyd’s work”. For the review’s finding about him, his dispute of it and the later faculty panel, see M-09 and M-10.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -58,6 +60,8 @@ Also rests on: techreview-2020-mit
 ### M-04 · Verified implementation · graded A1
 
 > Epstein visited MIT nine times between 2013 and 2017; the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
+
+Caveat that must travel with it: Read from MIT’s news release, not from the report itself. The release does not say which visits each man arranged. Professor Lloyd’s dispute of the report’s finding about him is at M-10, and the faculty panel’s outcome at M-09.
 
 Also rests on: techreview-2020-mit
 
@@ -166,7 +170,7 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **4. /donor-pathways/**
 
-> On 10 January 2020 the Massachusetts Institute of Technology published the findings of a review by the law firm Goodwin Procter. According to MIT’s news release, Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017. The earliest was $100,000 in 2002. The other nine were all made after his 2008 conviction and included $525,000 to the MIT Media Lab and $225,000 to Seth Lloyd, a professor of mechanical engineering. The Media Lab turned down a further $25,000 that Epstein offered in February 2019.
+> On 10 January 2020 the Massachusetts Institute of Technology published the findings of a review by the law firm Goodwin Procter. According to MIT’s news release, Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017. The earliest was $100,000 in 2002. The other nine were all made after his 2008 conviction and included $525,000 to the MIT Media Lab and $225,000 to support the work of Seth Lloyd, a professor of mechanical engineering. The Media Lab turned down a further $25,000 that Epstein offered in February 2019.
 
 - [ ] Supported by the document as written.
 
@@ -238,7 +242,7 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **16. /comparison/ (Epstein’s own money after the conviction; MIT)**
 
-> Nine gifts, including $525,000 to the Media Lab and $225,000 to Professor Seth Lloyd. The Media Lab turned down a further $25,000 in February 2019.
+> Nine gifts, including $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work. The Media Lab turned down a further $25,000 in February 2019.
 
 - [ ] Supported by the document as written.
 
@@ -268,7 +272,7 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **21. /comparison/ (Institutional response; MIT)**
 
-> Joi Ito, the Media Lab’s director, resigned on 7 September 2019 “as Director of the Media Lab and as a professor and employee of the Institute”, in President Reif’s words. President Reif wrote on 10 January 2020 that he had placed a senior faculty member, whom his letter does not name, on leave; MIT’s news release of that day names Professor Lloyd and calls it paid administrative leave. The Tech reported on 13 February 2020 that the head of the physics department had suspended Professor Lloyd’s secondary appointment in physics until a final decision, quoting an email of 4 February; the sources read do not say whether it was restored. In December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022”; the same article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. That article records no comment from him. Both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT on a new review.
+> Joi Ito, the Media Lab’s director, resigned on 7 September 2019 “as Director of the Media Lab and as a professor and employee of the Institute”, in President Reif’s words. President Reif wrote on 10 January 2020 that he had placed a senior faculty member, whom his letter does not name, on leave; MIT’s news release of that day names Professor Lloyd and calls it paid administrative leave. The Tech reported on 13 February 2020 that the head of the physics department had suspended Professor Lloyd’s secondary appointment in physics until a final decision, quoting an email of 4 February; the sources read do not say whether it was restored. In December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022”; the same article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. That article records no comment from him. Mr Ito and Professor Lloyd both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT on a new review.
 
 - [ ] Supported by the document as written.
 

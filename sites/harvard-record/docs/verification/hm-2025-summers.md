@@ -18,7 +18,7 @@
 
 ## Ledger claims resting on this source (2)
 
-### N-05 · Verified implementation · graded A2
+### N-05 · Documented activity · graded A2
 
 > Summers said on 12 November 2025 that his association with Epstein was “a major error of judgement” and on 17 November 2025 that he was “deeply ashamed” and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
 
@@ -29,7 +29,7 @@ Also rests on: crimson-2025-summers-emails, cnn-2025-11-17-summers-ashamed
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### N-07 · Verified implementation · graded A2
+### N-07 · Documented activity · graded A2
 
 > In the days after the November 2025 release Summers left or was dropped from outside roles including the OpenAI board, the Center for American Progress, the Yale Budget Lab, Bloomberg News and the New York Times, as reported by the Crimson and by Harvard Magazine citing the New York Times.
 
