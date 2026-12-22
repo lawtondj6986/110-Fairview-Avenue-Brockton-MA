@@ -22,18 +22,24 @@
 
 > On 9 May 2019 Harvard announced a finding that Jorge Domínguez “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades,” and removed his emeritus status.
 
-Caveat that must travel with it: The sources checked record no response from him.
+Caveat that must travel with it: Harvard Magazine’s article of 9 May 2019 records no response from him. The Chronicle of Higher Education’s 2018 articles could not be opened, and any response he gave there is not recorded. No source read reports any connection between him and Jeffrey Epstein.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+## Sentences on the site that cite this source (2)
 
 **1. /campus-safety/**
 
-> In early 2018 the Chronicle of Higher Education published accounts accusing Professor Domínguez of sexually harassing women over the course of his career at Harvard. He announced his retirement in March 2018. On 9 May 2019 the Dean of the Faculty of Arts and Sciences announced that Harvard’s Office for Dispute Resolution had found that he “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades.” His emeritus status was removed and he was disinvited from the campus and from Harvard-sponsored events.
+> Harvard Magazine reported that in March 2018, “after the Chronicle of Higher Education published stories detailing accusations” that Professor Domínguez had sexually harassed women during his career at Harvard, he announced his retirement from the government department. On 9 May 2019 the Dean of the Faculty of Arts and Sciences announced that Harvard’s Office for Dispute Resolution had found that he “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades.” His emeritus status was removed and he was disinvited from the campus and from Harvard-sponsored events.
+
+- [ ] Supported by the document as written.
+
+**2. /campus-safety/**
+
+> Harvard Magazine’s article of 9 May 2019 records no response from Professor Domínguez. The Chronicle’s articles could not be opened, and any response he gave there is not recorded here. No source read for this site reports any connection between him and Jeffrey Epstein. He is on this page because his case led Harvard to commission the external review of how it handles sexual harassment that is described next, and that review is part of the University’s campus-safety record.
 
 - [ ] Supported by the document as written.
 

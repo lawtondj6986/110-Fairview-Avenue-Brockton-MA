@@ -101,7 +101,7 @@ Also rests on: doj-2025-maxwell-interview-day2
 
 **3. /ghislaine-maxwell/**
 
-> His response. The Crimson, reporting on the interview in September 2025, wrote: “Summers did not respond to a request for comment.” His statements about his association with Epstein are at document releases .
+> His response. The Crimson, reporting on the interview in September 2025, wrote: “Summers did not respond to a request for comment.” That was the position in September 2025. On 17 November 2025 he told CNN: “I am deeply ashamed of my actions and recognize the pain they have caused. I take full responsibility for my misguided decision to continue communicating with Mr. Epstein”. That statement did not address the interview. His statements about his association with Epstein are at document releases .
 
 - [ ] Supported by the document as written.
 
@@ -119,7 +119,7 @@ Also rests on: doj-2025-maxwell-interview-day2
 
 **6. /ghislaine-maxwell/**
 
-> The sources read do not show that anyone named on this page has responded to what she said in the interview. The Crimson recorded that Mr Summers did not respond to its request.
+> The sources read do not show that anyone named on this page has responded to what she said in the interview. The Crimson recorded in September 2025 that Mr Summers did not respond to its request.
 
 - [ ] Supported by the document as written.
 

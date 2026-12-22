@@ -89,9 +89,9 @@ Also rests on: crimson-2023-nowak, crimson-2026-nowak-academy
 
 > On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.
 
-Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter places the leave a day after the Summers announcement. No outcome appears in the sources read (latest dated 17 June 2026) or in the coverage search to 15 December 2026.
+Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources read as of 9 October 2026, the date of the latest of them (H-27), or in the coverage search to 15 December 2026.
 
-Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight
+Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight, raskin-2026
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -120,13 +120,13 @@ Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight
 
 **4. /program-for-evolutionary-dynamics/**
 
-> On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to a request for comment. Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above.
+> On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to its request for comment for that article of 25 February 2026. Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above. No outcome had been reported in the sources read as of 9 October 2026, the date of the latest of them. An investigation is not a finding.
 
 - [ ] Supported by the document as written.
 
 **5. /program-for-evolutionary-dynamics/**
 
-> The sources read do not report an outcome of the investigation opened in February 2026, and Harvard has not disclosed the reasons for the second leave.
+> As of 9 October 2026, the date of the latest of them, the sources read do not report an outcome of the investigation opened in February 2026, and Harvard has not disclosed the reasons for the second leave.
 
 - [ ] Supported by the document as written.
 
@@ -144,7 +144,7 @@ Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight
 
 **8. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
 
-> Nowak placed on paid leave a second time. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson’s report of that day says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. It reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”.
+> Nowak placed on paid leave a second time. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson’s report of that day says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. It reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. No outcome had been reported in the sources read as of 9 October 2026, the date of the latest of them. An investigation is not a finding.
 
 - [ ] Supported by the document as written.
 

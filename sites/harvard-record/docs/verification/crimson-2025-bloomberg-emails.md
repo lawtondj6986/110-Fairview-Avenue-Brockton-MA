@@ -22,9 +22,9 @@
 
 ### G-25 · Stated intent · graded B2
 
-> The Crimson reported, from Bloomberg News’s account of emails from Epstein’s inbox, that a few weeks before his 2006 indictment Epstein wrote of plans to fund the Harvard Personal Genome Project and that an itemised budget found in his email showed plans to spend $1 million on the project.
+> Second-hand, as relayed by the Crimson from Bloomberg News’s account of emails from Epstein’s inbox: a few weeks before his 2006 indictment Epstein wrote of plans to fund the Harvard Personal Genome Project, and an itemised budget found in his email showed plans to spend $1 million on the project.
 
-Caveat that must travel with it: Second-hand: the Crimson did not review the emails and Bloomberg’s article was not read. A plan in a budget is not a gift; no source read reports that the sum was paid. The Crimson wrote that George Church did not respond to its requests for comment.
+Caveat that must travel with it: Second-hand: the Crimson did not review the emails and Bloomberg’s article was not read. A plan in a budget is not a gift; no source read reports that the sum was paid. The sources read do not say that George Church knew of the budget. The Crimson wrote on 30 September 2025 that he did not respond to its requests for comment for that article.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,19 +35,19 @@ Caveat that must travel with it: Second-hand: the Crimson did not review the ema
 
 **1. /dna-genetics/**
 
-> A budget line for the Personal Genome Project Not dated in the source; a related email is from 2006 The Crimson reported, from Bloomberg News’s account of emails from Epstein’s inbox, that an itemised budget found in his email “showed plans to spend $1 million on the project”. The Crimson did not review the emails. No source read reports that this sum was paid.
+> A budget line for the Personal Genome Project Not dated in the source; a related email is from 2006 Second-hand: Epstein’s stated plan, as relayed by the Crimson from Bloomberg News’s account of emails from his inbox. The Crimson wrote that an itemised budget found in his email “showed plans to spend $1 million on the project”. Neither the email nor Bloomberg’s article was read for this site, and the Crimson did not review the emails. The sources read do not say that Professor Church knew of the budget, and none reports that this sum was paid.
 
 - [ ] Supported by the document as written.
 
 **2. /dna-genetics/**
 
-> The Crimson reported on 30 September 2025 on a Bloomberg News investigation of more than 18,000 emails from Epstein’s inbox. According to the Crimson’s account of that reporting, a few weeks before his 2006 indictment Epstein wrote in an email about his plans to fund the Harvard Personal Genome Project, run by Professor George Church, and an itemised budget found in his email “showed plans to spend $1 million on the project”.
+> The Crimson reported on 30 September 2025 on a Bloomberg News investigation of more than 18,000 emails from Epstein’s inbox. What follows is second-hand, as relayed by the Crimson from that reporting: a few weeks before his 2006 indictment Epstein wrote in an email about his plans to fund the Harvard Personal Genome Project, run by Professor George Church, and an itemised budget found in his email “showed plans to spend $1 million on the project”.
 
 - [ ] Supported by the document as written.
 
 **3. /dna-genetics/**
 
-> This is stated intent, reported at second hand. The Crimson states that it “did not directly review any of the emails”, and we have not read Bloomberg’s article. A plan in a budget is not a gift. No source read for this page reports that $1 million was paid to the project. STAT separately reported a donation to Professor Church’s laboratory from 2005 to 2007 without giving an amount, and the sources read do not say whether the two are related. The Crimson wrote that Professor Church did not respond to its requests for comment, and that a University spokesperson did not respond either.
+> This is stated intent, reported at second hand: Epstein’s plan, as relayed by the Crimson from Bloomberg. The sources read do not say that Professor Church knew of the budget. The Crimson states that it “did not directly review any of the emails”, and we have not read Bloomberg’s article. A plan in a budget is not a gift. No source read for this page reports that $1 million was paid to the project. STAT separately reported a donation to Professor Church’s laboratory from 2005 to 2007 without giving an amount, and the sources read do not say whether the two are related. The Crimson wrote on 30 September 2025 that Professor Church did not respond to its requests for comment for that article, and that a University spokesperson did not respond either.
 
 - [ ] Supported by the document as written.
 
@@ -59,7 +59,7 @@ Caveat that must travel with it: Second-hand: the Crimson did not review the ema
 
 **5. /harvard-medical-school/ (Timeline: 2006 (date of the related email))**
 
-> A budget line for the Personal Genome Project. The Crimson reported, from Bloomberg News’s account of emails from Epstein’s inbox, that a few weeks before his 2006 indictment Epstein wrote of plans to fund the Personal Genome Project, and that an itemised budget found in his email “showed plans to spend $1 million on the project”. The Crimson did not review the emails. A plan is not a gift, and no source read reports that the sum was paid. The Crimson wrote that Professor Church did not respond to its requests for comment.
+> A budget line for the Personal Genome Project. Second-hand, as relayed by the Crimson from Bloomberg News’s account of emails from Epstein’s inbox: a few weeks before his 2006 indictment Epstein wrote of plans to fund the Personal Genome Project, and an itemised budget found in his email “showed plans to spend $1 million on the project”. The Crimson did not review the emails. A plan is not a gift, and no source read reports that the sum was paid. The sources read do not say that Professor Church knew of the budget. The Crimson wrote on 30 September 2025 that he did not respond to its requests for comment for that article.
 
 - [ ] Supported by the document as written.
 

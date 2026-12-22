@@ -60,8 +60,8 @@ export const reviews: TimelineEvent[] = [
   },
   {
     date: '20 October 2020', iso: '2020-10-20',
-    title: 'A Department of Education report refers to Epstein’s gifts',
-    body: 'The Crimson reported on 22 October that a Department of Education report released on 20 October called Harvard’s financial links to Epstein “a high-profile example illustrating the presence of unexamined “dark money” in the U.S. education system.” and noted that it was “unclear” whether the funds should have been reported under Section 117. That is the Department’s report as quoted by the Crimson; the report itself was not read. A University spokesperson wrote: “Harvard has filed Section 117 reports for decades and will continue to do so.” The Crimson reported that the Department’s review of Harvard’s records was “ongoing”. No Crimson article read for the period to 31 December 2021 reports an outcome.',
+    title: 'A Department of Education report on foreign funding refers to Harvard’s financial links to Epstein',
+    body: 'The Crimson reported on 22 October that a Department of Education report on universities’ compliance with foreign-funding rules, released on 20 October, called Harvard’s financial links to Epstein “a high-profile example illustrating the presence of unexamined “dark money” in the U.S. education system.” and noted that it was “unclear” whether the funds should have been reported under Section 117. That is the Department’s report as quoted by the Crimson; the report itself was not read. A University spokesperson wrote: “Harvard has filed Section 117 reports for decades and will continue to do so.” The Crimson reported that the Department’s review of Harvard’s records was “ongoing”. No Crimson article read for the period to 31 December 2021 reports an outcome.',
     kind: 'record', state: 'activity',
     cites: [{ id: 'crimson-2020-doe-report' }],
   },

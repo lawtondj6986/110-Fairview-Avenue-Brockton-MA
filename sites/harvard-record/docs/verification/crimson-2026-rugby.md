@@ -104,13 +104,13 @@ Caveat that must travel with it: The gift predates Epstein’s 2008 conviction. 
 
 **6. /donors-and-community/**
 
-> On 30 April 2026 the Crimson reported, from documents it obtained, that in June 2004 Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics” with $25,000 and a stated preference for women’s rugby, and that Lawrence Summers, then Harvard’s president, wrote to Epstein the following month to thank him. The team’s president at the time told the Crimson that the players were never told the money came from Epstein, and that the team had been told to keep the gift quiet. A Harvard spokesperson confirmed that the gift was among the 26 gifts counted in Harvard’s 2020 report (the report counts 22 gifts and four more, and does not list them one by one) and that in 2020 Harvard donated the fund’s unspent balance, with interest, as part of a donation of more than $200,000 to two organisations supporting victims of human trafficking and sexual assault. The spokesperson declined to comment further.
+> On 30 April 2026 the Crimson reported, from documents it obtained, that in June 2004 Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics” with $25,000 and a stated preference for women’s rugby, and that Lawrence Summers, then Harvard’s president, wrote to Epstein the following month to thank him. A former player, whom a lawyer hired by Harvard addressed in 2019 as the club’s president in the year of the gift, and her teammates told the Crimson that the team was never told the money originated with Epstein. The Crimson reported that she said she had told the lawyer that Epstein’s name had never come up, and that the team had been told to keep the gift quiet. The article does not say who told the team to keep it quiet. A Harvard spokesperson confirmed that the gift was among the 26 gifts counted in Harvard’s 2020 report (the report counts 22 gifts and four more, and does not list them one by one) and that in 2020 Harvard donated the fund’s unspent balance, with interest, as part of a donation of more than $200,000 to two organisations supporting victims of human trafficking and sexual assault. The spokesperson declined to comment further.
 
 - [ ] Supported by the document as written.
 
 **7. /donors-and-community/**
 
-> A spokesperson for Summers said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions,” and reflected the Athletics Department’s wish “to expand women’s club sports to bring them on par with men’s club athletics.” The gift predates Epstein’s 2008 conviction.
+> A spokesperson for Summers said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions,” and reflected the Athletics Department’s wish “to expand women’s club sports to bring them on par with men’s club athletics.” The statement, as the article quotes it, does not address what the players were told. The gift predates Epstein’s 2008 conviction.
 
 - [ ] Supported by the document as written.
 

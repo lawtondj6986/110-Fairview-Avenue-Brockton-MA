@@ -24,7 +24,7 @@
 
 > The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
 
-Caveat that must travel with it: No finding by Harvard about Church or Thakuria is reported in the sources read.
+Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read.
 
 Also rests on: cnn-2026-donations
 
@@ -87,7 +87,7 @@ Also rests on: crimson-2025-pudding-gratitude
 
 > The Crimson reported, from Justice Department emails, that in November 2016 a Harvard mathematics professor introduced Gerald Chan to Epstein about a proposed Boston-area branch of Tsinghua University and that the two arranged a lunch for December 2016; the plans never materialised.
 
-Caveat that must travel with it: The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. Chan did not immediately respond to the Crimson; no later statement was found.
+Caveat that must travel with it: The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. One outlet. Chan did not immediately respond to the Crimson’s request on 30 January 2026; no later statement was found.
 
 Also rests on: crimson-2026-chan-tsinghua
 
@@ -113,7 +113,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **1. /document-releases/**
 
-> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding or action by Harvard concerning her.
+> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding or action by Harvard concerning her, as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -131,7 +131,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **4. /donors-and-community/**
 
-> Both outlets named three donors as appearing in the new records: Andrew Farkas, Leslie Wexner and Gerald Chan. Harvard did not. The spokesperson “did not specify which donors would be included in the probe” and gave no timeline. It follows that being named below is not a statement that Harvard is reviewing that person.
+> Both outlets named three donors as appearing in the new records: Andrew Farkas, Leslie Wexner and Gerald Chan. Harvard did not. The spokesperson “did not specify which donors would be included in the probe” and gave no timeline. Being named below is not a statement that Harvard is reviewing that person.
 
 - [ ] Supported by the document as written.
 
@@ -149,19 +149,19 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **7. /donors-and-community/**
 
-> Reported dealings with Epstein. The Crimson reports that in 2007 Farkas and Epstein went into business together to operate a marina on St. Thomas. From the Justice Department records released in January 2026, the Crimson reports that the two men exchanged nearly 2,000 emails over more than a decade and visited each other’s properties, that meetings were scheduled as late as 8 April 2019, and that in a 2018 exchange Farkas told Epstein he considered himself “amongst your best friends.” Two other Crimson articles put the number of emails at “thousands.” The Crimson also reports that Farkas coordinated Epstein’s donations to the Hasty Pudding Institute, which are set out below .
+> Reported dealings with Epstein. The Crimson reports that in 2007 Farkas and Epstein went into business together to operate a marina on St. Thomas. From the Justice Department records released in January 2026, the Crimson reports that the two men exchanged nearly 2,000 emails over more than a decade and visited each other’s properties, that meetings were scheduled as late as 8 April 2019, and that in a 2018 exchange Farkas told Epstein he considered himself “amongst your best friends.” The quotation is in the Crimson’s article of 11 February 2026. The count of emails, the visits and the meetings are in two other articles. Farkas wrote to the Crimson that his connections to Epstein were “professional, not personal”, and the New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime.” Two other Crimson articles put the number of emails at “thousands.” The Crimson also reports that Farkas coordinated Epstein’s donations to the Hasty Pudding Institute, which are set out below .
 
 - [ ] Supported by the document as written.
 
 **8. /donors-and-community/**
 
-> Reported dealings with Epstein. On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It reports no gift, payment or business between the two men.
+> Reported contact with Epstein. On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It comes from one outlet. The Crimson does not report any gift from Epstein connected to Chan, any payment or business between the two men, or any wrongdoing by Chan.
 
 - [ ] Supported by the document as written.
 
 **9. /harvard-medical-school/**
 
-> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or Dr Thakuria arising from the 2026 documents.
+> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, as of 1 May 2026, the date of the latest of them. Harvard’s review was open at that date. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -215,7 +215,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **18. /harvard-medical-school/ (Timeline: February to May 2026)**
 
-> Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or Dr Thakuria arising from these documents.
+> Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or the physician arising from these documents.
 
 - [ ] Supported by the document as written.
 
@@ -225,9 +225,9 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 - [ ] Supported by the document as written.
 
-**20. /comparison/ (Institutional response; Harvard Medical School)**
+**20. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. STAT reported in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

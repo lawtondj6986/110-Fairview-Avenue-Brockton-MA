@@ -24,7 +24,7 @@
 
 > The Crimson reported, from Justice Department emails, that in November 2016 a Harvard mathematics professor introduced Gerald Chan to Epstein about a proposed Boston-area branch of Tsinghua University and that the two arranged a lunch for December 2016; the plans never materialised.
 
-Caveat that must travel with it: The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. Chan did not immediately respond to the Crimson; no later statement was found.
+Caveat that must travel with it: The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. One outlet. Chan did not immediately respond to the Crimson’s request on 30 January 2026; no later statement was found.
 
 Also rests on: crimson-2026-probe
 
@@ -43,13 +43,13 @@ Also rests on: crimson-2026-probe
 
 **2. /donors-and-community/**
 
-> Reported dealings with Epstein. On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It reports no gift, payment or business between the two men.
+> Reported contact with Epstein. On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It comes from one outlet. The Crimson does not report any gift from Epstein connected to Chan, any payment or business between the two men, or any wrongdoing by Chan.
 
 - [ ] Supported by the document as written.
 
 **3. /donors-and-community/**
 
-> His response. The Crimson reported that Chan did not immediately respond to its request for comment on the day the emails were released. The sources checked record no later statement from him. The professor who made the introduction, who left Harvard in 2022, had told the Crimson in an earlier email that his “only interaction” with Epstein had been through another professor and that he “did not know his background whatsoever.”
+> His response. The Crimson reported that Chan did not immediately respond to its request for comment on 30 January 2026, the day the emails were released. The sources checked record no later statement from him. The professor who made the introduction, who left Harvard in 2022, had told the Crimson in an earlier email that his “only interaction” with Epstein had been through another professor and that he “did not know his background whatsoever.”
 
 - [ ] Supported by the document as written.
 

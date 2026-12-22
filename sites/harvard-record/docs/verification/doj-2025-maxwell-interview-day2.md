@@ -171,11 +171,11 @@ Also rests on: doj-2025-maxwell-interview-day1
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### X-22 · Documented activity · graded A2
+### X-22 · Stated intent · graded B2
 
-> The Crimson reported in February 2026 that a former housekeeper at a house Epstein rented near Harvard Square in the early 1990s said Ghislaine Maxwell “visited the house two or three times, never alone.”
+> Second-hand, as relayed by the Crimson in February 2026: a former housekeeper at a house Epstein rented near Harvard Square in the early 1990s said, in the Crimson’s words, that Ghislaine Maxwell “visited the house two or three times, never alone.”
 
-Caveat that must travel with it: One person’s recollection as the Crimson relays it; the housekeeper is not named on this site. Separately, Ghislaine Maxwell said in the 2025 interview (day 2, pp. 271 to 272): “He had a rental in Boston as well”, and “I only went with him once”. That is her account in a proffer interview and is untested. No source read identifies the two as the same place, and the site does not treat them as the same place or as contradicting each other.
+Caveat that must travel with it: Re-graded on 22 December 2026 from documented activity, A2, to B2: a single recollection, about thirty years later, that no other source read supports. The housekeeper is not named on this site. Separately, Ghislaine Maxwell said in the 2025 interview (day 2, pp. 271 to 272): “He had a rental in Boston as well”, and “I only went with him once”. That is her account in a proffer interview and is untested. No source read identifies the two as the same place, and the site does not treat them as the same place or as contradicting each other.
 
 Also rests on: crimson-2026-cambridge-house
 
@@ -285,19 +285,19 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day1
 
 **15. /ghislaine-maxwell/**
 
-> He asked: “Okay. Larry Summers, the former Secretary of the Treasury. Do you know that person?” She said: “I did, yes.” He asked: “How?” She said: “I met Mr. Summers through Mr. Epstein.” He asked: “And the same question, just generally time period, are you talking about early 2000s, ’90s, a little after that?” She said: “I honestly really don’t know.” After a digression, which is described under other reported contact , he asked: “Mr. Summers, do you know why -- do you know what his relationship was with Mr. Epstein; business, personal, both, or don’t you know?” She said: “I think he spoke to Mr. Epstein about business a lot, but I think they were friends. They were friendly.” He asked: “Do you know whether Mr. Summers ever traveled on Mr. Epstein’s planes to any of the properties that Mr. Epstein owned?” She said: “He may have, but I don’t think, if he did, I was on any of the flights. I mean, those are another issues. I mean, I went -- I traveled so, so much that I really -- the flights just blur.”
+> He asked: “Okay. Larry Summers, the former Secretary of the Treasury. Do you know that person?” She said: “I did, yes.” He asked: “How?” She said: “I met Mr. Summers through Mr. Epstein.” He asked: “And the same question, just generally time period, are you talking about early 2000s, ’90s, a little after that?” She said: “I honestly really don’t know.” After a digression, which is described under other reported contact , he asked: “Mr. Summers, do you know why -- do you know what his relationship was with Mr. Epstein; business, personal, both, or don’t you know?” She said: “I think he spoke to Mr. Epstein about business a lot, but I think they were friends. They were friendly.” He asked: “Do you know whether Mr. Summers ever traveled on Mr. Epstein’s planes to any of the properties that Mr. Epstein owned?” She said: “He may have, but I don’t think, if he did, I was on any of the flights. I mean, those are another issues. I mean, I went -- I traveled so, so much that I really -- the flights just blur.” This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
 
 - [ ] Supported by the document as written.
 
 **16. /ghislaine-maxwell/**
 
-> She mentioned him once in the two days, in the answer quoted above: “Martin Nowak, who’s a mathematician.” She said nothing else about him, and she was not asked about him. The sentence “So I remember him.”, which comes just before his name in the transcript, refers to the person she had named first, not to him.
+> She mentioned him once in the two days, in the answer quoted above: “Martin Nowak, who’s a mathematician.” She said nothing else about him, and she was not asked about him. The mention is her account, given in an interview in which the transcript records no oath; it is untested and is not a finding. The sentence “So I remember him.”, which comes just before his name in the transcript, refers to the person she had named first, not to him.
 
 - [ ] Supported by the document as written.
 
 **17. /ghislaine-maxwell/**
 
-> Day 2. She volunteered: “Wexner was, in my opinion, his closest friend in this time period from when I met him in ’91, right, all the way until-- well, ’til, I don’t know.” Describing Epstein’s business, she said: “I think the best thing is to focus only on Wexner’s business. So I was present for some of their meetings in some of their business, and I listened.” And: “He restructured, when I was there, Wexner’s business in its entirety, as I recollect.” Her statement about Mr Wexner and Harvard is quoted in full above .
+> Day 2. She volunteered: “Wexner was, in my opinion, his closest friend in this time period from when I met him in ’91, right, all the way until-- well, ’til, I don’t know.” Describing Epstein’s business, she said: “I think the best thing is to focus only on Wexner’s business. So I was present for some of their meetings in some of their business, and I listened.” And: “He restructured, when I was there, Wexner’s business in its entirety, as I recollect.” Her statement about Mr Wexner and Harvard is quoted in full above . This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -321,7 +321,7 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day1
 
 **21. /ghislaine-maxwell/**
 
-> That she said the things quoted on this page The grade is for the transcript as a document, not for what she says in it.
+> That she said the things quoted on this page The transcript records that the words were said, not that they are true. The grade is for the transcript as a document, not for what she says in it.
 
 - [ ] Supported by the document as written.
 

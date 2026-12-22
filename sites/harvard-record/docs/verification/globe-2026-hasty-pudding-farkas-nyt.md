@@ -42,7 +42,7 @@ Caveat that must travel with it: A petition is not a formal denaming request. Fa
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /donors-and-community/**
 
@@ -52,11 +52,17 @@ Caveat that must travel with it: A petition is not a formal denaming request. Fa
 
 **2. /donors-and-community/**
 
-> His response. In a statement to the Crimson published on 1 February 2026, Farkas wrote that his connections to Epstein were “professional, not personal”, and of Epstein: “He has zero ties to The Pudding other than as a contributor.” He wrote: “There has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere,” and: “I regret my association with Mr. Epstein and condemn his crimes.” In November 2025 he had written, on behalf of the Institute’s graduate board: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The Crimson reported that he did not respond to its later requests for comment on the petitions and on a board member’s resignation. For its July 2026 article he gave the New York Times a statement in which, the Times wrote, he said he was proud to support Harvard and the Hasty Pudding, and added: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” The Times wrote: “Farkas has never been accused of any criminal behavior or charged with any crime.”
+> Reported dealings with Epstein. The Crimson reports that in 2007 Farkas and Epstein went into business together to operate a marina on St. Thomas. From the Justice Department records released in January 2026, the Crimson reports that the two men exchanged nearly 2,000 emails over more than a decade and visited each other’s properties, that meetings were scheduled as late as 8 April 2019, and that in a 2018 exchange Farkas told Epstein he considered himself “amongst your best friends.” The quotation is in the Crimson’s article of 11 February 2026. The count of emails, the visits and the meetings are in two other articles. Farkas wrote to the Crimson that his connections to Epstein were “professional, not personal”, and the New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime.” Two other Crimson articles put the number of emails at “thousands.” The Crimson also reports that Farkas coordinated Epstein’s donations to the Hasty Pudding Institute, which are set out below .
 
 - [ ] Supported by the document as written.
 
 **3. /donors-and-community/**
+
+> His response. In a statement to the Crimson published on 1 February 2026, Farkas wrote that his connections to Epstein were “professional, not personal”, and of Epstein: “He has zero ties to The Pudding other than as a contributor.” He wrote: “There has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere,” and: “I regret my association with Mr. Epstein and condemn his crimes.” In November 2025 he had written, on behalf of the Institute’s graduate board: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The Crimson reported that he did not respond to its later requests for comment on the petitions and on a board member’s resignation. For its July 2026 article he gave the New York Times a statement in which, the Times wrote, he said he was proud to support Harvard and the Hasty Pudding, and added: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” The Times wrote: “Farkas has never been accused of any criminal behavior or charged with any crime.”
+
+- [ ] Supported by the document as written.
+
+**4. /donors-and-community/**
 
 > July 2026, the count of signatures and Harvard’s statement. The New York Times reported that “At least 175 people” had signed the three petitions, among them dozens of professors and “all of the student leaders of Hasty Pudding Theatricals from the past academic year”. It described the Institute as a body that “operates independently from Harvard University, is governed by a five-member board of unpaid alumni volunteers, and raises its own funds.” A Harvard spokesperson said that the University played “no role in its management or governance.” The Times added: “The university said it had not received any official requests to remove the name from the building.” It also wrote: “Hasty Pudding’s governing board did not reply to multiple emails requesting comment.”
 

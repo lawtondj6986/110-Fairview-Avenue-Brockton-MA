@@ -37,7 +37,7 @@ Also rests on: crimson-2026-raskin
 
 > In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
 
-Caveat that must travel with it: A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found that either man has testified. The Oversight inquiry is not a review of Harvard.
+Caveat that must travel with it: A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.
 
 Also rests on: crimson-2026-dershowitz-testimony
 
@@ -95,7 +95,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **2. /document-releases/**
 
-> 11 June 2026. The Crimson described the review as ongoing.
+> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. As of 17 June 2026, the date of the latest report on it read, the review had published no finding. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -113,7 +113,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **5. /harvard-reviews/**
 
-> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. We found no report that either man has testified.
+> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. We found no report that either man has testified in the sources read, the latest of which on the committee is dated 10 November 2026.
 
 - [ ] Supported by the document as written.
 

@@ -22,9 +22,9 @@
 
 ### M-06 · Documented activity · graded A2
 
-> In February 2026 MIT’s student newspaper reported that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.
+> On 19 February 2026 MIT’s student newspaper reported, in its own reading of emails that were not read for this site, that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.
 
-Caveat that must travel with it: The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. It does not report that the money was Epstein’s.
+Caveat that must travel with it: The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response from either donor. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. It does not report that the money was Epstein’s.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -41,13 +41,13 @@ Caveat that must travel with it: The Tech’s hedges are kept. It records no new
 
 **2. /donor-pathways/**
 
-> On 19 February 2026 The Tech, MIT’s student newspaper, reported on emails in the Justice Department’s release. It wrote that they “appear to contradict” the statement by Mr Gates’s representatives, recorded in the 2020 report, that his support for MIT had “always been completely independent of Mr. Epstein”. It also wrote that the documents confirmed an anonymous $5 million donation to the Media Lab from Mr Black’s family foundation and “appeared to confirm Epstein’s involvement” in it. The Tech said the 2020 report “did not conclusively address” whether Epstein’s claim about that gift was true. It also relayed a 2020 statement by a spokesperson for Mr Black that “no one from the investigation” had contacted him and that suggestions he did not cooperate were “categorically false.” The article records no new comment from Mr Gates, Mr Black or MIT. It reports on who helped to arrange the gifts. It does not report that the money was Epstein’s.
+> On 19 February 2026 The Tech, MIT’s student newspaper, reported on emails in the Justice Department’s release. It wrote that they “appear to contradict” the statement by Mr Gates’s representatives, recorded in the 2020 report, that his support for MIT had “always been completely independent of Mr. Epstein”. It also wrote that the documents confirmed an anonymous $5 million donation to the Media Lab from Mr Black’s family foundation and “appeared to confirm Epstein’s involvement” in it. That is The Tech’s reading; the emails were not read for this site. The Tech said the 2020 report “did not conclusively address” whether what Epstein said about that gift was true. It also relayed a 2020 statement by a spokesperson for Mr Black that “no one from the investigation” had contacted him and that suggestions he did not cooperate were “categorically false.” The article, of 19 February 2026, records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response from either donor on this point. It reports on who helped to arrange the gifts. It does not report that the money was Epstein’s.
 
 - [ ] Supported by the document as written.
 
 **3. /comparison/ (Gifts from other donors; MIT)**
 
-> Epstein claimed in 2014 to have arranged gifts of $2 million and $5 million. The 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other.
+> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
 
 - [ ] Supported by the document as written.
 

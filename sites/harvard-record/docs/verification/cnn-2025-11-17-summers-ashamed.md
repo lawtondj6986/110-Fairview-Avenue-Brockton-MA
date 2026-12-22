@@ -42,7 +42,7 @@ Also rests on: crimson-2025-warren-summers, crimson-2025-summers-steps-back
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /document-releases/**
 
@@ -59,6 +59,12 @@ Also rests on: crimson-2025-warren-summers, crimson-2025-summers-steps-back
 **3. /document-releases/**
 
 > On 17 November 2025 Senator Elizabeth Warren of Massachusetts, a former Harvard Law School professor, urged Harvard to cut ties with Summers. She made the statement to CNN, and the Crimson reported it the same day. As the Crimson reported it, she said his continued relationship with Epstein showed “monumentally bad judgement”, and that he “cannot be trusted to advise our nation’s politicians, policymakers, and institutions — or teach a generation of students at Harvard or anywhere else”. The Crimson wrote: “Spokespeople for Harvard and Summers did not immediately respond to a request for comment on Warren’s remarks.” Summers’s statement of that evening is set out above . This is a senator’s opinion. It is not a finding.
+
+- [ ] Supported by the document as written.
+
+**4. /ghislaine-maxwell/**
+
+> His response. The Crimson, reporting on the interview in September 2025, wrote: “Summers did not respond to a request for comment.” That was the position in September 2025. On 17 November 2025 he told CNN: “I am deeply ashamed of my actions and recognize the pain they have caused. I take full responsibility for my misguided decision to continue communicating with Mr. Epstein”. That statement did not address the interview. His statements about his association with Epstein are at document releases .
 
 - [ ] Supported by the document as written.
 

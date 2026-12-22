@@ -96,7 +96,7 @@ Also rests on: techreview-2020-mit
 
 > MIT’s 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
 
-Caveat that must travel with it: A finding of no evidence, made in 2020. Epstein had claimed in 2014 to have arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
+Caveat that must travel with it: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
 
 Also rests on: techreview-2020-mit
 
@@ -190,19 +190,19 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **8. /donor-pathways/**
 
-> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse. A pledge is not a gift. MIT announced on 27 January 2020 that it had selected four nonprofits to receive gifts totalling $850,000, and its review of the year, published that December, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”. These are MIT’s own statements.
+> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” The Crimson reported in January 2020 that he “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”; neither article says which Harvard school the appointment was in or when it ended, and neither records a comment from him. The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse. A pledge is not a gift. MIT announced on 27 January 2020 that it had selected four nonprofits to receive gifts totalling $850,000, and its review of the year, published that December, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”. These are MIT’s own statements.
 
 - [ ] Supported by the document as written.
 
 **9. /donor-pathways/**
 
-> Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he purposefully did not alert MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was placed on paid administrative leave when the findings were published. Professor Lloyd disputed the finding. The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT knew the donor was Epstein and approved the donation with that knowledge. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” that the findings were consistent with the evidence. The post itself was not read.
+> Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he “purposefully decided not to alert” MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was placed on paid administrative leave when the findings were published. Professor Lloyd disputed the finding. The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT knew the donor was Epstein and approved the donation with that knowledge. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” that the findings were consistent with the evidence. The post itself was not read.
 
 - [ ] Supported by the document as written.
 
 **10. /donor-pathways/**
 
-> In 2014 Epstein claimed that he had arranged an anonymous $2 million gift to the Media Lab from Bill Gates and an anonymous $5 million gift from Mr Black. According to the release, Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” It quotes the report: “We did not find any evidence that the money donated by Gates or Black actually was Epstein’s money”. MIT Technology Review reported that the investigators repeated a denial by the Gates Foundation and were not able to reach Mr Black’s representatives.
+> The release says that in 2014 Epstein said he had arranged an anonymous $2 million gift to the Media Lab from Bill Gates and an anonymous $5 million gift from Mr Black. According to the release, Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” It quotes the report: “We did not find any evidence that the money donated by Gates or Black actually was Epstein’s money”. MIT Technology Review reported that the investigators repeated a denial by the Gates Foundation and were not able to reach Mr Black’s representatives.
 
 - [ ] Supported by the document as written.
 
@@ -244,7 +244,7 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **17. /comparison/ (Gifts from other donors; MIT)**
 
-> Epstein claimed in 2014 to have arranged gifts of $2 million and $5 million. The 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other.
+> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
 
 - [ ] Supported by the document as written.
 
@@ -262,7 +262,7 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **20. /comparison/ (Institutional finding; MIT)**
 
-> No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. These are the report’s words as MIT’s news release quotes them. The release says the report concluded that Professor Lloyd purposefully failed to inform MIT that Epstein was the source of the 2012 gifts. Professor Lloyd disputed that in January 2020: The Tech and Inside Higher Ed reported that he wrote that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT “knew that the donor was Epstein and fully approved the donation with this knowledge”. The lawyers who led the investigation replied that they were “fully confident the findings in the Report are consistent with the evidence and information that we collected”. In December 2020 a majority of a faculty panel found that he violated two policies over the 2012 gifts by failing to tell MIT that Epstein was a convicted sex offender; a minority could not conclude either way. The panel did not find that he tried to circumvent MIT’s vetting or sought to conceal the donor’s name.
+> No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. These are the report’s words as MIT’s news release quotes them. The release says the report concluded that Professor Lloyd “purposefully failed to inform MIT” that Epstein, a convicted sex offender, was the source of the 2012 gifts. Professor Lloyd disputed that in January 2020: The Tech and Inside Higher Ed reported that he wrote that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT “knew that the donor was Epstein and fully approved the donation with this knowledge”. The lawyers who led the investigation replied that they were “fully confident the findings in the Report are consistent with the evidence and information that we collected”. In December 2020 a majority of a faculty panel found that he violated two policies over the 2012 gifts by failing to tell MIT that Epstein was a convicted sex offender; a minority could not conclude either way. The panel did not find that he tried to circumvent MIT’s vetting or sought to conceal the donor’s name.
 
 - [ ] Supported by the document as written.
 

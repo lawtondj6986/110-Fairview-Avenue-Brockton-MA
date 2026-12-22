@@ -24,7 +24,7 @@
 
 > CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter went to the Justice Department.
 
-Caveat that must travel with it: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. No decision by the Department and no ruling in the lawsuit is recorded.
+Caveat that must travel with it: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. As of 16 September 2026, the date of the latest of the three articles, no decision by the Department and no ruling in the lawsuit is recorded.
 
 Also rests on: cnn-2026-leon-black-lawsuit, globe-2026-leon-black-contempt-ap
 
@@ -50,19 +50,19 @@ Also rests on: doj-2025-maxwell-interview-day1
 
 **1. /document-releases/**
 
-> On 16 September 2026 the House of Representatives held Black in contempt of Congress for refusing to comply with the committee’s subpoenas, CNN and the Associated Press reported. Both reported that the committee had voted unanimously for contempt the day before. The two accounts describe the action of the full House differently. CNN called it a “vote by the full House”. The Associated Press, as carried by the Boston Globe, wrote that the House “approved a resolution” and that the action was “swift, and without a formal vote”. This page does not choose between them. Both reported that the matter now goes to the Justice Department, which decides whether to prosecute. The sources checked record no decision by the Department and no ruling in the lawsuit.
+> On 16 September 2026 the House of Representatives held Black in contempt of Congress for refusing to comply with the committee’s subpoenas, CNN and the Associated Press reported. Both reported that the committee had voted unanimously for contempt the day before. The two accounts describe the action of the full House differently. CNN called it a “vote by the full House”. The Associated Press, as carried by the Boston Globe, wrote that the House “approved a resolution” and that the action was “swift, and without a formal vote”. This page does not choose between them. Both reported that the matter now goes to the Justice Department, which decides whether to prosecute. As of 16 September 2026, the date of the latest articles read on the matter, the sources checked record no decision by the Department and no ruling in the lawsuit. Contempt of Congress here concerns non-compliance with a subpoena; it is not a finding about his dealings with Epstein.
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> Black’s lawyers called the contempt action “an outrageous action that ignores the facts and the truth about Mr. Black”. In the same statement they said: “Mr. Black has repeatedly said that he feels terrible for Epstein’s victims and that he regrets ever doing business with Epstein. He never abused a woman. He never was with an underage woman. He never engaged in sex trafficking. He never paid Epstein for access to women. He was never blackmailed by Epstein. Mr. Black had no knowledge of any of Epstein’s heinous conduct”. This passage of the statement is given here as CNN quoted it, in his lawyers’ own words; CNN quotes other parts of the statement as well. This page does not report or adopt any allegation that it answers.
+> His lawyers called the contempt action “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “feels terrible for Epstein’s victims”, “regrets ever doing business with Epstein” and “had no knowledge of any of Epstein’s” crimes.
 
 - [ ] Supported by the document as written.
 
 **3. /ghislaine-maxwell/**
 
-> His response. No response to this interview is recorded in the sources read. In September 2026 his lawyers said, in a statement on another matter, that “he regrets ever doing business with Epstein” and that he “had no knowledge of any of Epstein’s heinous conduct”. The passage is quoted at length at document releases ; his gifts to Harvard are at Donor pathways .
+> His response. No response to this interview is recorded in the sources read. In September 2026 his lawyers said, in a statement on another matter, that “he regrets ever doing business with Epstein” and that he “had no knowledge of any of Epstein’s heinous conduct”. The statement is reported at document releases ; his gifts to Harvard are at Donor pathways .
 
 - [ ] Supported by the document as written.
 

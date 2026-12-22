@@ -59,11 +59,11 @@ Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-mogul-donor, cri
 
 ### B-29 · Documented activity · graded A2
 
-> The Crimson reported on 1 October 2002 that Harvard’s offer of tenure to Martin Nowak “was made and accepted in mid-August”, and in 2003 that Epstein’s pledge followed in late January 2003; Henry Rosovsky told the Crimson that discussions about the gift began the previous spring, “with a final decision coming in late January.”
+> The Crimson reported in February 2003 that Martin Nowak “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” Separately, Henry Rosovsky told the Crimson in May 2003 that discussions about the 2003 gift began the previous spring, “with a final decision coming in late January.”
 
-Caveat that must travel with it: The articles do not say that the appointment depended on the gift or the gift on the appointment. The 2002 article does not mention Epstein. Dates of the 2002 and 2003 articles are taken from their web addresses.
+Caveat that must travel with it: Reworded on 22 December 2026 after a fairness read: the row no longer sets the date of the tenure offer beside the date of the pledge. Dates of the 2003 articles are taken from their web addresses.
 
-Also rests on: crimson-2002-lures-specialist, crimson-2003-mogul-donor
+Also rests on: crimson-2003-mogul-donor
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -72,7 +72,7 @@ Also rests on: crimson-2002-lures-specialist, crimson-2003-mogul-donor
 
 ### B-31 · Documented activity · graded A2
 
-> Crimson articles of February, May and June 2003 described friendships between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
+> Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
 
 Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
 
@@ -112,7 +112,7 @@ Also rests on: crimson-2003-mogul-donor
 
 **3. /before-2008/**
 
-> The appointment and the pledge. The Crimson reported on 1 October 2002 that Harvard’s offer of tenure to Professor Nowak “was made and accepted in mid-August” and was awaiting final approval. That article does not mention Epstein. The February 2003 article says he “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” As the Crimson dated them, the offer of tenure (August 2002) came about five months before the pledge (late January 2003). The May 2003 article says, after describing the appointment: “Epstein’s donation soon followed.” The articles do not say that the appointment depended on the gift, or the gift on the appointment.
+> The Crimson reported in February 2003 that Professor Nowak “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.”
 
 - [ ] Supported by the document as written.
 
@@ -160,7 +160,7 @@ Also rests on: crimson-2003-mogul-donor
 
 **11. /before-2008/ (Timeline: Late January 2003)**
 
-> A pledge at a meeting with President Summers. The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. Harvard’s 2020 report says the Crimson “and other sources” reported at the time that the gift was part of a $30 million pledge, and: “We found no Harvard record of such a pledge.” The Crimson had reported in October 2002 that Harvard’s offer of tenure to Professor Nowak was made and accepted in mid-August 2002. The 2003 article records no comment from Mr Summers.
+> A pledge at a meeting with President Summers. The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. Harvard’s 2020 report says the Crimson “and other sources” reported at the time that the gift was part of a $30 million pledge, and: “We found no Harvard record of such a pledge.” The 2003 article records no comment from Mr Summers.
 
 - [ ] Supported by the document as written.
 

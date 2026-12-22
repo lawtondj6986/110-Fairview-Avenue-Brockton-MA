@@ -501,7 +501,7 @@ export const claims: Claim[] = [
     id: 'H-22', page: '/harvard-reviews/', topic: 'Institutional response',
     claim: 'In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-house-testimony', 'crimson-2026-dershowitz-testimony'],
-    caveat: 'A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found that either man has testified. The Oversight inquiry is not a review of Harvard.',
+    caveat: 'A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.',
     checked: '2026-12-18',
   },
   {
@@ -536,8 +536,8 @@ export const claims: Claim[] = [
     id: 'P-02', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-100m', 'crimson-2020-wexner-l-brands'],
-    caveat: 'The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. Caveat added on 22 December 2026: the Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. The 2020 article has not yet been checked by a maintainer.',
-    checked: '2026-12-18',
+    caveat: 'The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. Caveat added on 22 December 2026: the Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift.',
+    checked: '2026-12-22',
   },
   {
     id: 'P-03', page: '/donors-and-community/', topic: 'Institutional response',
@@ -613,7 +613,8 @@ export const claims: Claim[] = [
     id: 'P-11', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged. In November 2025 it described the gifts of 2018 and 2019 as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” Its reporting of September 2019 says of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.”',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-pudding', 'crimson-2025-pudding-gratitude', 'crimson-2019-pudding-petition', 'crimson-2019-year-in-review-epstein'],
-    caveat: 'Corrected on 22 December 2026: the page said, without qualification, that the Institute had not disclosed the gifts of 2018 and 2019. The Crimson’s review of the year, of 29 December 2019, says the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A name on a donor list does not state the amount given or the charity through which a gift came, and the sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. The president of the Theatricals did not respond to the Crimson’s requests for comment in September 2019. The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.',
+    caveat: 'Corrected on 22 December 2026: the page said, without qualification, that the Institute had not disclosed the gifts of 2018 and 2019. The Crimson’s review of the year, of 29 December 2019, says the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A listing among donors who gave more than $50,000 does not state the exact amount given or the charity through which a gift came, and the sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. The president of the Theatricals did not respond to the Crimson’s requests for comment in September 2019. The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.',
+    checked: '2026-12-22',
   },
   {
     id: 'P-12', page: '/donors-and-community/', topic: 'Institutional response',
@@ -716,9 +717,9 @@ export const claims: Claim[] = [
   {
     id: 'R-06', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-nowak-leave', 'hm-2026-nowak', 'globe-2026-spotlight'],
-    caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter places the leave a day after the Summers announcement. No outcome appears in the sources read as of 9 October 2026, the date of the latest of them (H-27), or in the coverage search to 15 December 2026.',
-    checked: '2026-12-18',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-nowak-leave', 'hm-2026-nowak', 'globe-2026-spotlight', 'raskin-2026'],
+    caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources read as of 9 October 2026, the date of the latest of them (H-27), or in the coverage search to 15 December 2026.',
+    checked: '2026-12-22',
   },
   {
     id: 'R-07', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
@@ -829,7 +830,7 @@ export const claims: Claim[] = [
     claim: 'On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named a new director of the Mossavar-Rahmani Center, an economist.',
     state: 'verified', grade: 'A2', sources: ['crimson-2026-nber', 'crimson-2026-furman'],
     caveat: 'The Crimson reported that Summers did not immediately respond to a request for comment on the Bureau’s decision.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'N-11', page: '/document-releases/', topic: 'Document releases',
@@ -857,7 +858,7 @@ export const claims: Claim[] = [
     claim: 'A former President of the United States testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002; the Crimson reported on 2 March 2026 that Summers did not immediately respond to a request for comment.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-clinton-summers'],
     caveat: 'This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked, which record no later response from Mr Summers on the point.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'N-15', page: '/document-releases/', topic: 'Document releases',
@@ -1027,14 +1028,14 @@ export const claims: Claim[] = [
     claim: 'A June 2014 invoice from a physician (named at G-05) included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'CNN reports the cheque in its own voice and the physician confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'G-04', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'CNN reported that the full breadth of the projects on the invoice would have cost $193,400, including a $160,000 item called “The Venus Project”; CNN did not find a record of Epstein paying for them.',
     state: 'intent', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'CNN’s statement is about payment, not performance. The physician said the Venus project had no funding and no research.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'G-05', page: '/harvard-medical-school/', topic: 'Genetics',
@@ -1048,14 +1049,14 @@ export const claims: Claim[] = [
     claim: 'SFGate reported that around summer 2017 Epstein’s former executive assistant attempted to order 30 23andMe kits, just over $6,000, for a business executive based in Dubai, whom SFGate names, that the company asked about the order, and that it cancelled the order around July 2017.',
     state: 'activity', grade: 'A2', sources: ['sfgate-2026-kits'],
     caveat: 'Stated purpose was ancestry gifts for co-workers. SFGate also reports the kits were flown to Dubai and does not reconcile that with the cancellation. Being sent or offered a kit implies nothing about the recipient. No comment from him is recorded.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'G-09', page: '/dna-genetics/', topic: 'Genetics',
     claim: 'Second-hand: STAT relays a New York Times report, which was not read for this site, that Epstein hoped multiple women would be inseminated with his sperm; CNN wrote, without naming a source, that he “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.',
     state: 'intent', grade: 'B2', sources: ['stat-2019-church', 'cnn-2026-thakuria'],
     caveat: 'Second-hand: the Times article was not read. The item is not about Harvard. George Church told STAT he never heard anything about it. Neither source reports that anything was done.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'G-10', page: '/dna-genetics/', topic: 'Genetics',
@@ -1074,14 +1075,14 @@ export const claims: Claim[] = [
     claim: 'CNN reported that in February 2014 the physician (named at G-05) sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.',
     state: 'intent', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'The physician said early discussions about funding research “never materialized”.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'G-14', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'CNN reported that emails between the physician (named at G-05), Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'CNN does not say whether results were delivered.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'G-15', page: '/dna-genetics/', topic: 'Genetics',
@@ -1101,7 +1102,7 @@ export const claims: Claim[] = [
     claim: 'The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'The physician’s account. Church did not return CNN’s request for comment. CNN states Church has not been accused of any wrongdoing related to Epstein.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'G-21', page: '/harvard-medical-school/', topic: 'Genetics',
@@ -1186,7 +1187,7 @@ export const claims: Claim[] = [
     claim: 'On 19 February 2026 MIT’s student newspaper reported, in its own reading of emails that were not read for this site, that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.',
     state: 'activity', grade: 'A2', sources: ['tech-2026-mit'],
     caveat: 'The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response from either donor. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. It does not report that the money was Epstein’s.',
-    checked: '2026-12-18',
+    checked: '2026-12-22',
   },
   {
     id: 'M-07', page: '/donor-pathways/', topic: 'MIT',
@@ -2205,25 +2206,29 @@ export const claims: Claim[] = [
   {
     id: 'H-44', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'The Crimson reported on 12 February 2020 that the U.S. Department of Education had opened an investigation into Harvard’s foreign funding in a letter of 11 February 2020 to President Bacow; that the letter said the Department “is aware of information suggesting Harvard University lacks appropriate institutional controls” on donations; and that it “directly referenced” Jeffrey Epstein. A University spokesperson confirmed that Harvard had received the letter.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2020-doe-probe'],
-    caveat: 'The letter was not read, and the Crimson does not quote what it said about Epstein. The Crimson says the Wall Street Journal first reported the letter; that report was not read. The Crimson’s words for the inquiry are that the Department “has opened an investigation into Harvard over funding allegedly solicited from foreign governments”. The letter also referred to a professor charged in an unrelated matter, whom this site does not name. The spokesperson wrote: “I can confirm that Harvard did receive the Notice of Investigation, is reviewing it and beginning to prepare its response to the Department of Education,”. The article’s metadata dates it 12 February 2020 and its web address 13 February.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-doe-probe', 'crimson-2020-foreign-funds-data', 'crimson-2020-bacow-funding-interview'],
+    caveat: 'The letter was not read, and the Crimson does not quote what it said about Epstein. The Crimson says the Wall Street Journal first reported the letter; that report was not read. The Crimson’s words for the inquiry are that the Department “has opened an investigation into Harvard over funding allegedly solicited from foreign governments”. The letter also referred to a professor who had been charged over undisclosed funding from a foreign government, a matter that did not concern Epstein; this site does not name him. The spokesperson wrote: “I can confirm that Harvard did receive the Notice of Investigation, is reviewing it and beginning to prepare its response to the Department of Education,”. The article’s metadata dates it 12 February 2020 and its web address 13 February. A second Crimson article, of 13 February 2020, quotes the letter’s sentence at greater length: “Harvard University lacks appropriate institutional controls and, as a result, its statutory Section 117 reporting may not include and/or fully capture all reportable gifts, contracts, and/or restricted and conditional gifts or contracts from or with foreign sources,”. In an interview that the Crimson reported on 2 March 2020, President Bacow said that Harvard had appropriately disclosed its foreign gifts, contracts and grants “in a timely way” and in compliance with the law, and that the University was working on a response. Neither of those two articles mentions Epstein.',
+    checked: '2026-12-22',
   },
   {
     id: 'H-45', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'The Crimson reported on 22 October 2020 that a U.S. Department of Education report released on 20 October 2020 called Harvard’s financial links to Epstein “a high-profile example illustrating the presence of unexamined “dark money” in the U.S. education system.”, noted that it was “unclear” whether those funds should have been reported under Section 117, and said: “Harvard’s self-described improper vetting of domestic contributions raises questions about its foreign gifts and contract reporting procedures,”.',
     state: 'activity', grade: 'A2', sources: ['crimson-2020-doe-report'],
     caveat: 'The Department’s report, as quoted by the Crimson; the report itself was not read. The Crimson’s own word for the passage is that the Department “criticized” the links. The date of 20 October is derived from the article’s “released Tuesday”. Section 117 concerns foreign sources, and the article reports no finding that any gift from Epstein should have been reported under it. A University spokesperson wrote: “Harvard has filed Section 117 reports for decades and will continue to do so. In line with the Feb. 11 request from DOE, the University has submitted updated Section 117 reports for the period 2014 to 2018, as well as its regular filings for 2019 and 2020, to date,”. The article records no reply from Harvard to the passages about Epstein in particular.',
+    checked: '2026-12-22',
   },
   {
     id: 'H-46', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'The Crimson reported on 22 October 2020 that “Harvard is one of 12 institutions currently under investigation.” by the Department of Education, and that federal investigators wrote that their review of the donation records Harvard had turned over was “ongoing”. No Crimson article read for the period to 31 December 2021 reports an outcome of the inquiry.',
     state: 'activity', grade: 'A2', sources: ['crimson-2020-doe-report'],
     caveat: 'An absence in the sources read, not a statement that there was no outcome. The Crimson’s articles from 1 July 2019 to 31 December 2021 were searched for Epstein’s name on 22 December 2026 (see the methodology page); a report of the outcome that did not mention him would not have been found. The Department’s documents were not read.',
+    checked: '2026-12-22',
   },
   {
     id: 'M-23', page: '/donor-pathways/', topic: 'MIT',
     claim: 'The Crimson reported in January 2020 that Joichi Ito “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”.',
     state: 'activity', grade: 'A2', sources: ['crimson-2020-lessig-nyt-suit', 'crimson-2020-lessig-suit'],
     caveat: 'Neither article says which Harvard school the appointment was in or when it ended, and neither records a comment from Mr Ito. Both articles are chiefly about a lawsuit that this site does not cover. They were published on 15 January and 15 April 2020 according to the pages’ metadata; their web addresses are dated a day later.',
+    checked: '2026-12-22',
   },
 ];

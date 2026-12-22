@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (5)
 
 ### H-20 · Documented activity · graded A1
 
@@ -27,6 +27,19 @@
 Caveat that must travel with it: Assertions by the letter’s author, a minority member; not findings and not a subpoena. The letter dates Harvard’s reviews to 2008 and 2019, which differs from Harvard’s account. No report found of whether Harvard provided records.
 
 Also rests on: crimson-2026-raskin, hjd-2026-universities
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### R-06 · Documented activity · graded A2
+
+> On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.
+
+Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources read as of 9 October 2026, the date of the latest of them (H-27), or in the coverage search to 15 December 2026.
+
+Also rests on: crimson-2026-nowak-leave, hm-2026-nowak, globe-2026-spotlight
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -112,13 +125,13 @@ Also rests on: harvard-2020-report
 
 **7. /program-for-evolutionary-dynamics/**
 
-> On 17 June 2026 the ranking member of the House Judiciary Committee wrote to Harvard’s President requesting records, including records on Epstein’s relationship with Professor Nowak and the Program. The letter asserts that, other than the leave and one resignation, “no interim results or actions have been announced”. The letter’s statements are assertions by its author, not findings. The Crimson reported the same day that Harvard confirmed receipt and referred to its ongoing review, and described Professor Nowak as on paid leave while the Faculty’s formal investigation was open. That is the latest status in the sources read for this page.
+> On 17 June 2026 the ranking member of the House Judiciary Committee wrote to Harvard’s President requesting records, including records on Epstein’s relationship with Professor Nowak and the Program. The letter asserts that, other than the leave and one resignation, “no interim results or actions have been announced”. The letter’s statements are assertions by its author, not findings. The Crimson reported the same day that Harvard confirmed receipt and referred to its ongoing review, and described Professor Nowak as on paid leave while the Faculty’s formal investigation was open. A Crimson article of 9 October 2026 on another subject described the leave as “pending an investigation into his Epstein ties”; that is the latest status in the sources read for this page, and it is not a finding.
 
 - [ ] Supported by the document as written.
 
 **8. /program-for-evolutionary-dynamics/ (Timeline: 17 June 2026)**
 
-> Congressional letter requests records. The ranking member of the House Judiciary Committee wrote to Harvard’s President asking for records by 1 July, including records on Epstein’s relationship with Professor Nowak and the Program. The letter asserts that Harvard’s earlier investigations were incomplete. Its assertions are not findings. A Harvard spokesperson confirmed receipt and referred to the University’s ongoing review. This is the latest source read for this page. It reports no outcome of the Faculty’s investigation.
+> Congressional letter requests records. The ranking member of the House Judiciary Committee wrote to Harvard’s President asking for records by 1 July, including records on Epstein’s relationship with Professor Nowak and the Program. The letter asserts that Harvard’s earlier investigations were incomplete. Its assertions are not findings. A Harvard spokesperson confirmed receipt and referred to the University’s ongoing review. It reports no outcome of the Faculty’s investigation.
 
 - [ ] Supported by the document as written.
 

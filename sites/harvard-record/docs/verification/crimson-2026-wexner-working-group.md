@@ -50,7 +50,7 @@ Caveat that must travel with it: An absence in the sources checked (Crimson and 
 
 **2. /donors-and-community/**
 
-> As of the Crimson’s report of 16 November 2026, Wexner’s name remained on the building. The working group is a body that proposes options. The sources checked record no decision yet on any of them.
+> As of the Crimson’s report of 16 November 2026, Wexner’s name remained on the building. The working group is a body that proposes options. As of 16 November 2026, the date of the latest of them, the sources checked record no decision on any of them.
 
 - [ ] Supported by the document as written.
 

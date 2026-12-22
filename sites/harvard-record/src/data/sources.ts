@@ -549,7 +549,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.sfgate.com/bayarea/article/epstein-assistant-23andme-21331634.php',
     grade: 'A2',
     topic: 'HMS and genetics',
-    note: 'Reports two 2017 orders from emails in the Justice Department release. Records no comment from the assistant or from Sultan Ahmed bin Sulayem. Names no other recipient.',
+    note: 'Reports two 2017 orders from emails in the Justice Department release. Records no comment from the assistant or from the business executive for whom one order was attempted; this site names neither. Names no other recipient.',
     checked: '2026-12-18',
   },
 
@@ -706,7 +706,7 @@ export const sources: Record<string, Source> = {
     note: 'Published 27 November 2025 according to the page’s metadata; the web address is dated 28 November 2025.',
     checked: '2026-12-18',
   },
-  // Added 22 December 2026 from the sweep of the Crimson for 1 July 2019 to 31 December 2021. Not yet checked by a maintainer.
+  // Added 22 December 2026 from the sweep of the Crimson for 1 July 2019 to 31 December 2021, with two further articles on the 2020 federal inquiry; each was read against its entry in a second pass that day.
   'crimson-2019-pudding-petition': {
     title: 'Hasty Pudding Theatricals Undergrads Petition Grad Members to Donate Epstein-Linked Funds',
     publisher: 'The Harvard Crimson',
@@ -716,6 +716,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Cited only for what the Institute’s website listed in April 2019 and for the non-response it records. The article names a former cast member and quotes internal e-mails; neither is used.',
+    checked: '2026-12-22',
   },
   'crimson-2019-year-in-review-epstein': {
     title: 'Epstein Donations Come Under Scrutiny',
@@ -726,6 +727,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Published 29 December 2019 according to the page’s metadata; the web address is dated 30 December 2019. A review of the year. Cited only for its sentence on the Hasty Pudding’s donor listing.',
+    checked: '2026-12-22',
   },
   'crimson-2020-wexner-l-brands': {
     title: 'Article of 9 February 2020 about Leslie Wexner and his company (headline not reproduced)',
@@ -736,6 +738,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Published 9 February 2020 according to the page’s metadata; the web address is dated 10 February 2020. The headline is not reproduced here because it concerns a part of the article, about his company, that this site does not use. Cited only for one sentence on his giving to the Kennedy School. The article records that Wexner did not respond to a request for comment.',
+    checked: '2026-12-22',
   },
   'crimson-2020-doe-probe': {
     title: 'Department of Education Launches Probe into Harvard\'s Foreign Funding',
@@ -745,7 +748,8 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2020/2/13/doe-investigation-foreign-governments/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 12 February 2020 according to the page’s metadata; the web address is dated 13 February 2020. Reports a letter of 11 February 2020 from the U.S. Department of Education, which this site has not read; the article says the Wall Street Journal first reported it. The article does not quote what the letter said about Epstein. It names a professor charged in an unrelated matter, whom this site does not name.',
+    note: 'Published 12 February 2020 according to the page’s metadata; the web address is dated 13 February 2020. Reports a letter of 11 February 2020 from the U.S. Department of Education, which this site has not read; the article says the Wall Street Journal first reported it. The article does not quote what the letter said about Epstein. It names a professor charged over undisclosed funding from a foreign government, a matter that did not concern Epstein; this site does not name him.',
+    checked: '2026-12-22',
   },
   'crimson-2020-doe-report': {
     title: 'Harvard Received Over $1.1 Billion in Foreign Funding Since 2012, per Department of Education Report',
@@ -755,7 +759,29 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2020/10/22/dept-edu-initial-findings/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Reports a U.S. Department of Education report “released Tuesday”, which was 20 October 2020. This site has not read that report; its words are given here only as the Crimson quotes them. The article names a professor charged in an unrelated matter, whom this site does not name.',
+    note: 'Reports a U.S. Department of Education report “released Tuesday”, which was 20 October 2020. This site has not read that report; its words are given here only as the Crimson quotes them. The article names a professor whose prosecution the Department cited as an example of the “scope of the problem” of foreign funding, a matter that did not concern Epstein; this site does not name him.',
+    checked: '2026-12-22',
+  },
+  'crimson-2020-foreign-funds-data': {
+    title: 'Harvard Took In $1.1 Billion from 63 Nations from 2013-2019, per Department of Education',
+    publisher: 'The Harvard Crimson',
+    author: 'Ellen M. Burstein and Camille G. Caldera',
+    date: '2020-02-13',
+    url: 'https://www.thecrimson.com/article/2020/2/13/harvard-billion-foreign-funds/',
+    grade: 'A2',
+    topic: 'Harvard',
+    note: 'Published 13 February 2020 according to the page’s metadata. The article does not mention Epstein. Cited only for its fuller quotation of one sentence of the U.S. Department of Education’s letter of 11 February 2020, which this site has not read. The article says the letter was “dated Tuesday”, which was 11 February 2020.',
+    checked: '2026-12-22',
+  },
+  'crimson-2020-bacow-funding-interview': {
+    title: 'Article of 2 March 2020 reporting an interview with President Bacow on Harvard’s funding-disclosure policies (headline not reproduced)',
+    publisher: 'The Harvard Crimson',
+    author: 'Michelle G. Kurilla and Ruoqi Zhang',
+    date: '2020-03-02',
+    grade: 'A2',
+    topic: 'Harvard',
+    note: 'Published 2 March 2020 according to the page’s metadata. The headline and the web address are not given here because each names a professor charged over undisclosed funding from a foreign government, a matter that did not concern Epstein; this site does not name him. The article can be found by its date and authors. The article does not mention Epstein. Cited only for President Bacow’s reply, in an interview on Monday 2 March 2020, about the Department of Education’s inquiry into Harvard’s foreign funding.',
+    checked: '2026-12-22',
   },
   'crimson-2020-lessig-nyt-suit': {
     title: 'Article of 15 January 2020 about a lawsuit brought by a Harvard Law School professor (headline not reproduced)',
@@ -766,6 +792,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'Published 15 January 2020 according to the page’s metadata; the web address is dated 16 January 2020. The headline is not reproduced here because it concerns the article’s main subject, a lawsuit that this site does not cover. Cited only for one sentence on Joichi Ito’s visiting professorship at Harvard. The article records no comment from Mr Ito.',
+    checked: '2026-12-22',
   },
   'crimson-2020-lessig-suit': {
     title: 'Article of 15 April 2020 about the end of a lawsuit brought by a Harvard Law School professor (headline not reproduced)',
@@ -776,6 +803,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'Published 15 April 2020 according to the page’s metadata; the web address is dated 16 April 2020. The headline is not reproduced here because it concerns the article’s main subject, a lawsuit that this site does not cover. Cited only for one clause on Joichi Ito’s visiting professorship at Harvard. The article records no comment from Mr Ito.',
+    checked: '2026-12-22',
   },
   'crimson-2025-students': {
     title: '‘He Should Resign’: Harvard Undergrads Take Hard Line Against Summers Over Epstein Scandal',
@@ -1981,7 +2009,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/6/19/wexner-says-deposition-silly/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'An interview with Leslie Wexner given on Wednesday 17 June 2026. After publication the Crimson added a statement from a spokesperson for Representative Yassamin Ansari; it must accompany any use of Mr Wexner’s account of a lawmaker leaving the deposition. Also cited for one sentence about Lawrence Summers. What the article says about campaign contributions and about other people is not used.',
+    note: 'An interview with Leslie Wexner given on Wednesday 17 June 2026. After publication the Crimson added a statement from a spokesperson for a member of Congress who attended the deposition, whom this site does not name; it must accompany any use of Mr Wexner’s account of a lawmaker leaving the deposition. Also cited for one sentence about Lawrence Summers. What the article says about campaign contributions and about other people is not used.',
     checked: '2026-12-22',
   },
   // ------------------------------------------------------------------ Ghislaine Maxwell (added 22 December 2026)

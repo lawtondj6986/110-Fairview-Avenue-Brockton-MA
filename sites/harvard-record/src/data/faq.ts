@@ -52,7 +52,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'What does “pending check” mean?',
-        a: '<p>It means the entry was compiled from published summaries of the source and has not yet been re-read against the original document by a maintainer. Entries lose the label when a check date is recorded. Until then, treat the detail as provisional.</p>',
+        a: '<p>It means the entry carries no check date: either the statements that cite it have not yet been compared with the text of the source in a separate pass, or the source could not be opened or could be read only in part. The <a href="/status/">status page</a> lists which. Entries lose the label when a check date is recorded. Until then, treat the detail as provisional.</p>',
       },
       {
         q: 'What does “no record found” mean?',
@@ -131,7 +131,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'I am named on the site. Can I respond?',
-        a: '<p>Yes. Requests from people named on the site are handled first. A response can be added alongside the relevant passage, material that rests only on a second-hand account is graded B2 and labelled second-hand in the sentence, and material that cannot be supported by any public source is removed.</p>',
+        a: '<p>Yes. Requests from people named on the site are handled first. A response can be added alongside the relevant passage, a ledger row found to rest only on a second-hand account is graded B2 and labelled second-hand in the sentence (four rows are at present), and material that cannot be supported by any public source is removed.</p>',
       },
       {
         q: 'How often is the site updated?',

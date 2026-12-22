@@ -35,7 +35,7 @@ Caveat that must travel with it: A request to investigate is not a finding. The 
 
 **1. /document-releases/**
 
-> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources checked record no outcome of that inquiry.
+> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources checked record no outcome of that inquiry as of 19 June 2026, the date of the latest article about him read for this page. A request to investigate is not a finding.
 
 - [ ] Supported by the document as written.
 

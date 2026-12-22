@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (1)
 
 ### B-16 · Documented activity · graded A2
 
@@ -31,18 +31,7 @@ Caveat that must travel with it: The spokesperson said the trip “was long befo
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### X-13 · Documented activity · graded A2
-
-> The Crimson reported in November 2025, from publicly available flight logs, that Lawrence Summers and his wife boarded Epstein’s plane on 21 December 2005, and wrote: “Those logs also list Ghislaine Maxwell”.
-
-Caveat that must travel with it: His spokesperson told the Crimson: “As part of that trip, they made a brief visit of less than a day to Mr. Epstein’s island.” No source read compares this report with her answer in the 2025 interview (X-12), and the site draws no conclusion from setting them side by side. The flight logs were not read. The pilot the Crimson names is not named on this site.
-
-- [ ] Found in the document. Page or section: ______
-- [ ] The document says no less and no more than the claim.
-- [ ] Figures, dates and names match exactly.
-- [ ] The evidence state is right, and not stronger than the document supports.
-
-## Sentences on the site that cite this source (5)
+## Sentences on the site that cite this source (3)
 
 **1. /before-2008/**
 
@@ -59,18 +48,6 @@ Caveat that must travel with it: His spokesperson told the Crimson: “As part o
 **3. /document-releases/**
 
 > Contacts between Summers and Epstein before 2008, including flights and a visit to Epstein’s island in December 2005 that a spokesperson for Summers confirmed to the Crimson in November 2025 and described as “a brief visit of less than a day,” are covered at Before 2008 .
-
-- [ ] Supported by the document as written.
-
-**4. /ghislaine-maxwell/**
-
-> Separately, the Crimson reported in November 2025, from publicly available flight logs, that Mr Summers and his wife boarded Epstein’s plane in Bedford, Massachusetts, on 21 December 2005, bound for St. Thomas, and wrote: “Those logs also list Ghislaine Maxwell”. His spokesperson told the Crimson: “Mr. Summers and Ms. New spent their honeymoon in St. John and Jamaica in December 2005, which was long before Mr. Epstein was arrested for the first time,” and “As part of that trip, they made a brief visit of less than a day to Mr. Epstein’s island.” No source read for this site compares her answer with that report, and this site draws no conclusion from setting them side by side. Her answer was hedged and was about her own memory; the Crimson’s report is of what flight logs list, and this site has not read the logs.
-
-- [ ] Supported by the document as written.
-
-**5. /ghislaine-maxwell/**
-
-> Listed in flight logs on the flight of 21 December 2005, as the Crimson reports them
 
 - [ ] Supported by the document as written.
 

@@ -303,13 +303,13 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day2
 
 **18. /ghislaine-maxwell/**
 
-> He asked: “How about Leon Black?” She said: “Oh, I did meet Leon. I do know Leon.” Asked when she met him, she said she might have met him socially through other friends, and: “How Leon and Epstein became really good friends, I don’t -- I’m not sure.” He asked: “But not through you, as far as you recall?” She said: “No. Not through me as far as I know. No. I -- in fact, I’m -- I’m sure that’s not through me.” He asked: “Do you know what kind of work Mr. Epstein was doing for Mr. Black over the years?” She said: “Same as what he did for Wexner.” She gave no detail of that work, and she had said shortly before that she was not part of Epstein’s business world.
+> He asked: “How about Leon Black?” She said: “Oh, I did meet Leon. I do know Leon.” Asked when she met him, she said she might have met him socially through other friends, and: “How Leon and Epstein became really good friends, I don’t -- I’m not sure.” He asked: “But not through you, as far as you recall?” She said: “No. Not through me as far as I know. No. I -- in fact, I’m -- I’m sure that’s not through me.” He asked: “Do you know what kind of work Mr. Epstein was doing for Mr. Black over the years?” She said: “Same as what he did for Wexner.” She gave no detail of that work, and she had said shortly before that she was not part of Epstein’s business world. This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
 
 - [ ] Supported by the document as written.
 
 **19. /ghislaine-maxwell/**
 
-> This page uses only what she said about how he and Epstein met. The question was: “Do you know whether he knew Mr. Epstein? Do you know the nature of their relationship?” She said: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually. Sorry. I think they met at the same Martha’s Vineyard” and went on to name a mutual acquaintance, whom this page does not name, adding: “I think that’s what happened. I think that’s it.” He asked: “And why do you think that?” She said: “Because it just popped into my head.” The rest of what she said about him is not used on this page.
+> This page uses only what she said about how he and Epstein met. The question was: “Do you know whether he knew Mr. Epstein? Do you know the nature of their relationship?” She said: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually. Sorry. I think they met at the same Martha’s Vineyard” and went on to name a mutual acquaintance, whom this page does not name, adding: “I think that’s what happened. I think that’s it.” He asked: “And why do you think that?” She said: “Because it just popped into my head.” The rest of what she said about him is not used on this page. This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -393,7 +393,7 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day2
 
 **33. /ghislaine-maxwell/**
 
-> That she said the things quoted on this page The grade is for the transcript as a document, not for what she says in it.
+> That she said the things quoted on this page The transcript records that the words were said, not that they are true. The grade is for the transcript as a document, not for what she says in it.
 
 - [ ] Supported by the document as written.
 

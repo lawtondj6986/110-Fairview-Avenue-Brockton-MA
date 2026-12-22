@@ -33,7 +33,7 @@ Caveat that must travel with it: His own statements about the seminars and about
 
 ### P-32 · Documented activity · graded B2
 
-> The Boston Globe reported in July 2019 that Elisa New told WBUR she was “profoundly troubled” by the latest allegations against Epstein, and that the funds given to her nonprofit had already been spent.
+> Second-hand, as relayed by the Boston Globe in July 2019: Elisa New told WBUR she was “profoundly troubled” by the latest allegations against Epstein, and that the funds given to her nonprofit had already been spent.
 
 Caveat that must travel with it: Second-hand: the Globe relaying a statement to WBUR, whose report was not read. The Crimson reported in April 2019 that she declined to comment on the 2016 donation. Her later statements are on /document-releases/.
 
@@ -54,7 +54,7 @@ Also rests on: crimson-2019-pudding-new
 
 **2. /donors-and-community/**
 
-> The Crimson’s article of April 2019 also reported that Gratitude America gave $110,000 in 2016 to Verse Video Education, the nonprofit that funds “Poetry in America”, a television and digital project led by Elisa New, a Harvard professor of English. It wrote that she “declined to comment on the donation.” In July 2019 the Boston Globe reported that she told the radio station WBUR that she was “profoundly troubled” by the latest allegations against Epstein, and that the funds had already been spent. The Globe added that the Hasty Pudding Institute did not respond to its requests for comment. We have not read WBUR’s report. Her later statements, and what the 2025 release showed, are on the document releases page.
+> The Crimson’s article of April 2019 also reported that Gratitude America gave $110,000 in 2016 to Verse Video Education, the nonprofit that funds “Poetry in America”, a television and digital project led by Elisa New, a Harvard professor of English. It wrote that she “declined to comment on the donation.” Second-hand, as relayed by the Boston Globe in July 2019: she told the radio station WBUR that she was “profoundly troubled” by the latest allegations against Epstein, and that the funds had already been spent. The Globe added that the Hasty Pudding Institute did not respond to its requests for comment. We have not read WBUR’s report. Her later statements, and what the 2025 release showed, are on the document releases page.
 
 - [ ] Supported by the document as written.
 

@@ -68,69 +68,81 @@ Caveat that must travel with it: The hedge “suggest” is STAT’s. The excerp
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (11)
+## Sentences on the site that cite this source (13)
 
-**1. /harvard-medical-school/**
+**1. /dna-genetics/**
 
-> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing. STAT reported, in an excerpt published by the Boston Globe, that Professor Church said in February 2026 that he had not personally pushed for Epstein to receive special treatment in the study, and that the staff who objected in 2013 were right.
+> The physician told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, that a $2,000 cheque was provided to cover DNA sequencing, and that early discussions about Epstein funding research “never materialized”. He said he regrets not having known more at the time about Epstein’s background and the extent of his crimes. CNN states that he “is not accused of any wrongdoing”, that Professor George Church has not been accused of any wrongdoing related to Epstein, and that Professor Church did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month. The Harvard Medical School page sets out the full invoice, the 2013 dispute over the sample and the statements of those involved.
 
 - [ ] Supported by the document as written.
 
 **2. /harvard-medical-school/**
 
-> The Globe’s excerpt of the article carries Professor Church’s response. STAT reported that, in an interview in the week before the article appeared, he “verified the details of the 2013 incident, though he clarified that he had not personally pushed for Epstein to receive any special treatment within his study”. STAT reported that he also said he had been made aware of Epstein’s crimes at the time of the 2008 conviction, and that he had been influenced by colleagues at Harvard and elsewhere who downplayed their severity. “Multiple people were telling me various things that were mildly contradictory and I made the wrong call,” he said. STAT quotes him further: “I felt he had served his time and that was bad judgment,” and, of the project’s staff: “That’s probably what I was saying to PGP staff at the time, and they had other opinions, which I respected, but I made a decision that was contrary to their particular points of view. And in retrospect they were right.”
+> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that the physician “is not accused of any wrongdoing”. STAT reported, in an excerpt published by the Boston Globe, that Professor Church said in February 2026 that he had not personally pushed for Epstein to receive special treatment in the study, and that the staff who objected in 2013 were right.
 
 - [ ] Supported by the document as written.
 
 **3. /harvard-medical-school/**
 
-> In the same excerpt STAT wrote that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”. The hedge is STAT’s and we keep it. The excerpt does not set out what those details were. Professor Church’s statement about what he knew in 2008 is given above.
+> The Globe’s excerpt of the article carries Professor Church’s response. STAT reported that, in an interview in the week before the article appeared, he “verified the details of the 2013 incident, though he clarified that he had not personally pushed for Epstein to receive any special treatment within his study”. STAT reported that he also said he had been made aware of Epstein’s crimes at the time of the 2008 conviction, and that he had been influenced by colleagues at Harvard and elsewhere who downplayed their severity. “Multiple people were telling me various things that were mildly contradictory and I made the wrong call,” he said. STAT quotes him further: “I felt he had served his time and that was bad judgment,” and, of the project’s staff: “That’s probably what I was saying to PGP staff at the time, and they had other opinions, which I respected, but I made a decision that was contrary to their particular points of view. And in retrospect they were right.”
 
 - [ ] Supported by the document as written.
 
 **4. /harvard-medical-school/**
 
-> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
+> In the same excerpt STAT wrote, as far as the part of the article that could be read shows, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”. The wording and the hedge are STAT’s. The excerpt does not set out what those details were. Professor Church’s statement about what he knew in 2008 is given above. Only the opening of the STAT article and the Globe’s excerpt could be read; any further response from him in that article is not recorded here.
 
 - [ ] Supported by the document as written.
 
 **5. /harvard-medical-school/**
 
-> A second STAT article, on 4 March 2026, reported that documents in the Justice Department release showed that Epstein had been a participant in the project and that, as part of the study, cell lines containing his DNA were created in 2013. It reported that somebody “appears to have recently altered” the public profile page “believed to belong to Epstein” so that it indicates he gave his consent to join the study on 31 January 2026, one day after the release and more than six years after his death. The first article’s subheading says the whereabouts of the cells are a mystery. In the Globe’s excerpt STAT puts this as a question, whether remnants of his samples are in a freezer “somewhere at Harvard or its affiliated Boston hospitals”, and the excerpt does not answer it. STAT also wrote there that in the released emails Epstein “doesn’t spell out why he wanted his skin cells cultured for genome sequencing”. The hedges are STAT’s and we keep them. We could not read who STAT believes made the change, or why.
+> The same article states, as far as the part of the article that could be read shows, that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. That is STAT’s description. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” CNN reported that he did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month, as set out above.
 
 - [ ] Supported by the document as written.
 
 **6. /harvard-medical-school/**
 
-> Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. STAT’s statement that Professor Church received funding “from Epstein or through his associates” after 2013 could not be read in full. The Globe’s excerpt of the article stops before any detail of that funding.
+> A second STAT article, on 4 March 2026, reported that documents in the Justice Department release showed that Epstein had been a participant in the project and that, as part of the study, cell lines containing his DNA were created in 2013. It reported that somebody “appears to have recently altered” the public profile page “believed to belong to Epstein” so that it indicates he gave his consent to join the study on 31 January 2026, one day after the release and more than six years after his death. The first article’s subheading says the whereabouts of the cells are a mystery. In the Globe’s excerpt STAT puts this as a question, whether remnants of his samples are in a freezer “somewhere at Harvard or its affiliated Boston hospitals”, and the excerpt does not answer it. STAT also wrote there that in the released emails Epstein “doesn’t spell out why he wanted his skin cells cultured for genome sequencing”. The hedges are STAT’s and we keep them. We could not read who STAT believes made the change, or why.
 
 - [ ] Supported by the document as written.
 
 **7. /harvard-medical-school/**
 
+> CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. Harvard’s spokesperson referred CNN to Professor Church’s remarks of 2019. He spoke to STAT later that month; what he said is set out in the section on the 2013 dispute.
+
+- [ ] Supported by the document as written.
+
+**8. /harvard-medical-school/**
+
+> Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. STAT’s statement that Professor Church received funding “from Epstein or through his associates” after 2013 could not be read in full; it is given here only as far as the part of the article that could be read shows. The Globe’s excerpt of the article stops before any detail of that funding.
+
+- [ ] Supported by the document as written.
+
+**9. /harvard-medical-school/**
+
 > The sources do not say who asked for the 2013 sample to be prioritised, where the 2013 cell lines are now, or who altered the profile page. Professor Church told STAT that he had not personally pushed for special treatment.
 
 - [ ] Supported by the document as written.
 
-**8. /harvard-medical-school/ (Timeline: Summer 2013)**
+**10. /harvard-medical-school/ (Timeline: Summer 2013)**
 
 > A dispute over a sample. STAT reported, from interviews with lab members and emails it obtained, that a push to prioritise one Personal Genome Project sample set off a crisis in the Church lab when the participant was identified as Epstein, and that internal pushback stopped any special treatment. STAT also reported that cell lines containing his DNA were created in 2013 as part of the study. Both articles are readable only in part. In the Boston Globe’s excerpt of the first, STAT reports that Professor Church verified the details and said he had not personally pushed for special treatment.
 
 - [ ] Supported by the document as written.
 
-**9. /harvard-medical-school/ (Timeline: February 2026)**
+**11. /harvard-medical-school/ (Timeline: February 2026)**
 
 > Church responds on the 2013 dispute. STAT reported on 24 February 2026, in an excerpt published by the Boston Globe, that Professor Church verified the details of the 2013 incident and “clarified that he had not personally pushed for Epstein to receive any special treatment within his study”. He said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity. Of the staff who objected in 2013 he said: “in retrospect they were right.” The rest of the article could not be read.
 
 - [ ] Supported by the document as written.
 
-**10. /comparison/ (Institutional response; Harvard Medical School)**
+**12. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. STAT reported in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
-**11. /comparison/ (What this column rests on; Harvard Medical School)**
+**13. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
 
 > The Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them.
 

@@ -24,7 +24,7 @@
 
 > On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.
 
-Caveat that must travel with it: The finding concerned verbal conduct; the allegations made were broader.
+Caveat that must travel with it: Harvard’s announced finding concerned verbal conduct; the sources read report no other finding by Harvard against him. No source read reports any connection between him and Jeffrey Epstein.
 
 Also rests on: harvard-2022-statement
 

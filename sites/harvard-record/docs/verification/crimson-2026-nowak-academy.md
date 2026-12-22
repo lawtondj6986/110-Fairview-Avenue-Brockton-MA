@@ -67,7 +67,7 @@ Also rests on: crimson-2026-raskin, raskin-2026
 
 **2. /program-for-evolutionary-dynamics/**
 
-> The Crimson reported on 2 April 2026 that Professor Nowak had resigned from the Austrian Academy of Sciences the previous week, ending a 25-year affiliation. The Academy had said its ethics committee was nearing the end of an investigation into his membership. He did not respond to the Crimson’s request for comment.
+> The Crimson reported on 2 April 2026 that Professor Nowak had resigned from the Austrian Academy of Sciences the previous week, ending a 25-year affiliation. The Academy had said its ethics committee was nearing the end of an investigation into his membership. The Crimson wrote that by resigning he avoided “a formal recommendation on his status”; it reports no finding by the Academy. He did not respond to the Crimson’s request for comment for that article. This is the position as of 2 April 2026, the date of the article.
 
 - [ ] Supported by the document as written.
 
@@ -79,7 +79,7 @@ Also rests on: crimson-2026-raskin, raskin-2026
 
 **4. /program-for-evolutionary-dynamics/ (Timeline: Late March 2026)**
 
-> Resignation from the Austrian Academy of Sciences. The Crimson reported on 2 April that Professor Nowak had resigned from the Academy the previous week, ending a 25-year affiliation, and that the Academy had said its ethics committee was nearing the end of an investigation into his membership. He did not respond to the Crimson’s request for comment.
+> Resignation from the Austrian Academy of Sciences. The Crimson reported on 2 April that Professor Nowak had resigned from the Academy the previous week, ending a 25-year affiliation, and that the Academy had said its ethics committee was nearing the end of an investigation into his membership. The Crimson wrote that by resigning he avoided “a formal recommendation on his status”; it reports no finding by the Academy. He did not respond to the Crimson’s request for comment for that article. This is the position as of 2 April 2026, the date of the article.
 
 - [ ] Supported by the document as written.
 

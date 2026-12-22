@@ -22,9 +22,9 @@
 
 ### N-14 · Documented activity · graded A2
 
-> Bill Clinton testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002; the Crimson reported that Summers did not immediately respond to a request for comment.
+> A former President of the United States testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002; the Crimson reported on 2 March 2026 that Summers did not immediately respond to a request for comment.
 
-Caveat that must travel with it: This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked.
+Caveat that must travel with it: This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked, which record no later response from Mr Summers on the point.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,7 +35,7 @@ Caveat that must travel with it: This is one person’s account of a conversatio
 
 **1. /document-releases/**
 
-> On 27 February 2026 former President Bill Clinton told the House Oversight Committee in a deposition that Summers had described Epstein to him in a telephone call in 2001 or 2002, and that he then took trips on Epstein’s aircraft. Clinton said he had no further communication with Summers about Epstein. This is Clinton’s account. The Crimson reported that Summers did not immediately respond to a request for comment.
+> On 27 February 2026 a former President of the United States told the House Oversight Committee in a deposition that Summers had described Epstein to him in a telephone call in 2001 or 2002, and that he then took trips on Epstein’s aircraft. He said he had no further communication with Summers about Epstein. This is the former president’s account. The Crimson reported on 2 March 2026 that Summers did not immediately respond to its request for comment; the sources read record no later response on this point.
 
 - [ ] Supported by the document as written.
 

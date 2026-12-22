@@ -20,7 +20,7 @@
 
 ### N-10 · Verified implementation · graded A2
 
-> On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named Jason Furman to direct the Mossavar-Rahmani Center.
+> On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named a new director of the Mossavar-Rahmani Center, an economist.
 
 Caveat that must travel with it: The Crimson reported that Summers did not immediately respond to a request for comment on the Bureau’s decision.
 

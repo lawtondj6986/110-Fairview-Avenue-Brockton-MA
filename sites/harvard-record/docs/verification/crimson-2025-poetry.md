@@ -48,7 +48,7 @@ Caveat that must travel with it: The accounts of GBH and of New’s spokesperson
 
 > The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.
 
-Caveat that must travel with it: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment, and neither did a University spokesperson.
+Caveat that must travel with it: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16.
 
 Also rests on: crimson-2025-review
 
@@ -67,13 +67,13 @@ Also rests on: crimson-2025-review
 
 **2. /document-releases/**
 
-> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she accepted the 2016 donation, and that she did not respond to the Crimson’s own requests for comment. In 2023 a spokesperson for Summers told the Wall Street Journal that New’s nonprofit “regrets accepting funding from Epstein” and had later made a contribution “exceeding the amount received, to a group working against sex trafficking.”
+> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she accepted the 2016 donation, and that she did not respond to the Crimson’s own requests for comment for its article of 11 December 2025. In 2023 a spokesperson for Summers told the Wall Street Journal that New’s nonprofit “regrets accepting funding from Epstein” and had later made a contribution “exceeding the amount received, to a group working against sex trafficking.”
 
 - [ ] Supported by the document as written.
 
 **3. /document-releases/**
 
-> On 11 December 2025 the Crimson reported that PBS had stopped airing “Poetry in America,” according to a PBS spokesperson. The Boston station GBH said it had severed ties with New in 2023. A spokesperson for New disputed that account and said she had decided in 2022 to move the show to Arizona PBS.
+> On 11 December 2025 the Crimson reported that PBS had stopped airing “Poetry in America,” according to a PBS spokesperson. The Boston station GBH said it had severed ties with New in 2023. A spokesperson for New disputed that account and said she had decided in 2022 to move the show to Arizona PBS. That is the position as of 11 December 2025, the date of the article.
 
 - [ ] Supported by the document as written.
 
@@ -85,7 +85,7 @@ Also rests on: crimson-2025-review
 
 **5. /donor-pathways/**
 
-> A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money from Mr Black “in a gift that she wrote Epstein helped broker.” A later Crimson article said Harvard’s 2020 report did not include that gift. The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. Professor New did not respond to the Crimson’s requests for comment for that article, and neither did a University spokesperson. The articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry in America.
+> A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money from Mr Black “in a gift that she wrote Epstein helped broker.” A later Crimson article said Harvard’s 2020 report did not include that gift. The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. Professor New did not respond to the Crimson’s requests for comment for that article, of 11 December 2025, and neither did a University spokesperson. The Crimson reported in the same article that she had told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she took a donation from Epstein in 2016; her statements are set out at document releases . The articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry in America.
 
 - [ ] Supported by the document as written.
 

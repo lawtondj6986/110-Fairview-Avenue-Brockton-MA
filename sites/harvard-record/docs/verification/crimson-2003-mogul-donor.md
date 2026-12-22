@@ -48,11 +48,11 @@ Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-magnate-30m, cri
 
 ### B-29 · Documented activity · graded A2
 
-> The Crimson reported on 1 October 2002 that Harvard’s offer of tenure to Martin Nowak “was made and accepted in mid-August”, and in 2003 that Epstein’s pledge followed in late January 2003; Henry Rosovsky told the Crimson that discussions about the gift began the previous spring, “with a final decision coming in late January.”
+> The Crimson reported in February 2003 that Martin Nowak “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” Separately, Henry Rosovsky told the Crimson in May 2003 that discussions about the 2003 gift began the previous spring, “with a final decision coming in late January.”
 
-Caveat that must travel with it: The articles do not say that the appointment depended on the gift or the gift on the appointment. The 2002 article does not mention Epstein. Dates of the 2002 and 2003 articles are taken from their web addresses.
+Caveat that must travel with it: Reworded on 22 December 2026 after a fairness read: the row no longer sets the date of the tenure offer beside the date of the pledge. Dates of the 2003 articles are taken from their web addresses.
 
-Also rests on: crimson-2002-lures-specialist, crimson-2003-magnate-30m
+Also rests on: crimson-2003-magnate-30m
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -72,7 +72,7 @@ Caveat that must travel with it: Rests on a friend of Epstein and two unnamed so
 
 ### B-31 · Documented activity · graded A2
 
-> Crimson articles of February, May and June 2003 described friendships between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
+> Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
 
 Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
 
@@ -135,7 +135,7 @@ Also rests on: doj-2025-maxwell-interview-day1
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (15)
+## Sentences on the site that cite this source (14)
 
 **1. /before-2008/**
 
@@ -157,71 +157,65 @@ Also rests on: doj-2025-maxwell-interview-day1
 
 **4. /before-2008/**
 
-> The appointment and the pledge. The Crimson reported on 1 October 2002 that Harvard’s offer of tenure to Professor Nowak “was made and accepted in mid-August” and was awaiting final approval. That article does not mention Epstein. The February 2003 article says he “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” As the Crimson dated them, the offer of tenure (August 2002) came about five months before the pledge (late January 2003). The May 2003 article says, after describing the appointment: “Epstein’s donation soon followed.” The articles do not say that the appointment depended on the gift, or the gift on the appointment.
+> Anonymity and terms. The May 2003 article reports that Epstein had wanted the gift to be anonymous. It quotes Alan Dershowitz, a professor at Harvard Law School whom it describes as Epstein’s friend: “He was very anxious to make this donation anonymously,” and “He didn’t want any building or anything named after him,” adding that “the school put some pressure on him to do it.” The article does not spell out what “it” was; it goes on to an unnamed source’s statement about a public donation. The article attributes to “A source familiar with the donation”, whom it does not name, the statement that Mr Summers “told Epstein a public donation would be in the best interest of the program because other donors would come forward on the basis of his support.” It attributes to “A University source”, also unnamed, the statement that the donation “is a general gift with no provisions of any kind in the terms.” The Crimson wrote that University officials “did not return repeated phone calls requesting information about his donation” and that Epstein “declined to comment for this article.” It records no comment from Mr Summers.
 
 - [ ] Supported by the document as written.
 
 **5. /before-2008/**
 
-> Anonymity and terms. The May 2003 article reports that Epstein had wanted the gift to be anonymous. It quotes Alan Dershowitz, a professor at Harvard Law School whom it describes as Epstein’s friend: “He was very anxious to make this donation anonymously,” and “He didn’t want any building or anything named after him,” adding that “the school put some pressure on him to do it.” The article does not spell out what “it” was; it goes on to an unnamed source’s statement about a public donation. The article attributes to “A source familiar with the donation”, whom it does not name, the statement that Mr Summers “told Epstein a public donation would be in the best interest of the program because other donors would come forward on the basis of his support.” It attributes to “A University source”, also unnamed, the statement that the donation “is a general gift with no provisions of any kind in the terms.” The Crimson wrote that University officials “did not return repeated phone calls requesting information about his donation” and that Epstein “declined to comment for this article.” It records no comment from Mr Summers.
+> Earlier funding of Professor Nowak. The February 2003 article says Epstein had funded Professor Nowak’s studies before he took up his post at Harvard, “to the tune of $500,000, according to New York Magazine.” The February article attributes the figure to New York Magazine, which we have not read; the Crimson’s May 2003 article attributes the same figure to Professor Nowak: “Nowak says Epstein has been sponsoring his research—to the tune of $500,000—since the two met about three years ago.” Neither article describes it as a gift to Harvard.
 
 - [ ] Supported by the document as written.
 
 **6. /before-2008/**
 
-> Earlier funding of Professor Nowak. The February 2003 article says Epstein had funded Professor Nowak’s studies before he took up his post at Harvard, “to the tune of $500,000, according to New York Magazine.” The February article attributes the figure to New York Magazine, which we have not read; the Crimson’s May 2003 article attributes the same figure to Professor Nowak: “Nowak says Epstein has been sponsoring his research—to the tune of $500,000—since the two met about three years ago.” Neither article describes it as a gift to Harvard.
+> In May 2003 the Crimson wrote: “Epstein and Wexner, longtime friends and business associates, teamed up in the early 1990s to fund the construction of Harvard-Radcliffe Hillel’s new building, Rosovsky Hall.” It added: “Epstein, along with Wexner and his wife, is listed on a plaque in the building as the donor of the Rosovsky Naming Gift.”
 
 - [ ] Supported by the document as written.
 
 **7. /before-2008/**
 
-> In May 2003 the Crimson wrote: “Epstein and Wexner, longtime friends and business associates, teamed up in the early 1990s to fund the construction of Harvard-Radcliffe Hillel’s new building, Rosovsky Hall.” It added: “Epstein, along with Wexner and his wife, is listed on a plaque in the building as the donor of the Rosovsky Naming Gift.”
+> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said. The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above.
 
 - [ ] Supported by the document as written.
 
 **8. /before-2008/**
 
-> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said. The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above.
+> Henry Rosovsky. The May article calls him “Epstein’s oldest friend in the bunch” and quotes an e-mail about how they met, twelve years earlier: “we were introduced by a mutual friend, Mr. Leslie Wexner,” he wrote. That places the introduction in about 1991. The article says “Kosslyn and Rosovsky say Epstein has supported their research”. The gifts the sources itemise, listed in the table above, include none for his work. In June 2003 the Crimson quoted him: “I hope that he will, over time, become one of the leading supporters of science at Harvard,” he wrote. Mr Rosovsky died in 2022.
 
 - [ ] Supported by the document as written.
 
 **9. /before-2008/**
 
-> Henry Rosovsky. The May article calls him “Epstein’s oldest friend in the bunch” and quotes an e-mail about how they met, twelve years earlier: “we were introduced by a mutual friend, Mr. Leslie Wexner,” he wrote. That places the introduction in about 1991. The article says “Kosslyn and Rosovsky say Epstein has supported their research”. The gifts the sources itemise, listed in the table above, include none for his work. In June 2003 the Crimson quoted him: “I hope that he will, over time, become one of the leading supporters of science at Harvard,” he wrote. Mr Rosovsky died in 2022.
+> Leslie Wexner. He appears in these articles as the friend who introduced Mr Rosovsky to Epstein, as Epstein’s client and as a donor to the Hillel building. The articles record no comment from him. His response to later reporting is given above.
 
 - [ ] Supported by the document as written.
 
 **10. /before-2008/**
 
-> Leslie Wexner. He appears in these articles as the friend who introduced Mr Rosovsky to Epstein, as Epstein’s client and as a donor to the Hillel building. The articles record no comment from him. His response to later reporting is given above.
+> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. He later acted as one of Epstein’s lawyers; see document releases . In December 2018 he told the Crimson: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
 
 - [ ] Supported by the document as written.
 
 **11. /before-2008/**
 
-> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. He later acted as one of Epstein’s lawyers; see document releases . In December 2018 he told the Crimson: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
+> Martin Nowak. The February article says he “first met Epstein four years ago” and that the two “have formed a close friendship”. In May 2003 he told the Crimson: “He is one of the most pleasant philanthropists to deal with,” and “There are not any disadvantages to associating with him.” “He has a company. What exactly he does I don’t know,” he said of Epstein’s business. His later statements, including that he had no knowledge of Epstein’s crimes, are on the Program’s page .
 
 - [ ] Supported by the document as written.
 
 **12. /before-2008/**
 
-> Martin Nowak. The February article says he “first met Epstein four years ago” and that the two “have formed a close friendship”. In May 2003 he told the Crimson: “He is one of the most pleasant philanthropists to deal with,” and “There are not any disadvantages to associating with him.” “He has a company. What exactly he does I don’t know,” he said of Epstein’s business. His later statements, including that he had no knowledge of Epstein’s crimes, are on the Program’s page .
-
-- [ ] Supported by the document as written.
-
-**13. /before-2008/**
-
 > The year of the Hillel building gift, and how articles before 2019 described Epstein’s part in it Sources differ
 
 - [ ] Supported by the document as written.
 
-**14. /ghislaine-maxwell/**
+**13. /ghislaine-maxwell/**
 
 > In 2003 the Crimson reported that Professor Dershowitz said he met Epstein through “mutual friends.” His response. No response to this interview is recorded in the sources read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. His statements are at document releases .
 
 - [ ] Supported by the document as written.
 
-**15. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
+**14. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
 > A donation for Harvard Hillel’s building. The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year.
 

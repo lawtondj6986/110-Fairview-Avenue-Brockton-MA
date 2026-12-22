@@ -79,7 +79,7 @@ Also rests on: crimson-2021-nowak
 
 **8. /program-for-evolutionary-dynamics/**
 
-> The 2021 findings concerned professional conduct, campus access and requests for endorsements. We found no published finding, either way, on research misconduct.
+> The 2021 findings concerned professional conduct, campus access and requests for endorsements.
 
 - [ ] Supported by the document as written.
 

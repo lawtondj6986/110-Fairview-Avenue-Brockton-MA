@@ -24,7 +24,7 @@
 
 > CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter went to the Justice Department.
 
-Caveat that must travel with it: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. No decision by the Department and no ruling in the lawsuit is recorded.
+Caveat that must travel with it: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. As of 16 September 2026, the date of the latest of the three articles, no decision by the Department and no ruling in the lawsuit is recorded.
 
 Also rests on: cnn-2026-leon-black-contempt, globe-2026-leon-black-contempt-ap
 
@@ -37,7 +37,7 @@ Also rests on: cnn-2026-leon-black-contempt, globe-2026-leon-black-contempt-ap
 
 **1. /document-releases/**
 
-> Leon Black is a co-founder of Apollo Global Management whose gifts to Harvard are described at Donor pathways . CNN reported on 3 September 2026 that Black had sued the committee to try to block it from obtaining his non-disclosure agreements and his testimony, and that he did not appear for a deposition scheduled for that day. CNN reported that his attorneys wrote to the committee: “Congress is not entitled to subpoena documents from a private citizen on the inchoate hope that something useful might show up”, and that they argue in the lawsuit that the subpoenas are “invalid.” The committee’s chair, Representative James Comer, said: “It’s a shame Leon Black is hiding behind litigation rather than provide answers to the American people”.
+> Leon Black is a co-founder of Apollo Global Management whose gifts to Harvard are described at Donor pathways . CNN reported on 3 September 2026 that Black had sued the committee to try to block it from obtaining his non-disclosure agreements and his testimony, and that he did not appear for a deposition scheduled for that day. CNN reported that his attorneys wrote to the committee: “Congress is not entitled to subpoena documents from a private citizen on the inchoate hope that something useful might show up”, and that they argue in the lawsuit that the subpoenas are “invalid.” The committee’s chair, Representative James Comer, criticised the lawsuit.
 
 - [ ] Supported by the document as written.
 

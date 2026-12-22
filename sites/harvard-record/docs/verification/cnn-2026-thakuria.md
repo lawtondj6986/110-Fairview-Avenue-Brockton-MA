@@ -22,9 +22,9 @@
 
 ### G-03 · Documented activity · graded A2
 
-> A June 2014 invoice from Joseph Thakuria included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.
+> A June 2014 invoice from a physician (named at G-05) included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.
 
-Caveat that must travel with it: CNN reports the cheque in its own voice and Dr Thakuria confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.
+Caveat that must travel with it: CNN reports the cheque in its own voice and the physician confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,7 +35,7 @@ Caveat that must travel with it: CNN reports the cheque in its own voice and Dr 
 
 > CNN reported that the full breadth of the projects on the invoice would have cost $193,400, including a $160,000 item called “The Venus Project”; CNN did not find a record of Epstein paying for them.
 
-Caveat that must travel with it: CNN’s statement is about payment, not performance. Dr Thakuria said the Venus project had no funding and no research.
+Caveat that must travel with it: CNN’s statement is about payment, not performance. The physician said the Venus project had no funding and no research.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -46,7 +46,7 @@ Caveat that must travel with it: CNN’s statement is about payment, not perform
 
 > CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
 
-Caveat that must travel with it: CNN reports MGH has no record of approving him for the studies described; a spokesperson said he left in 2022. Not accused of any wrongdoing.
+Caveat that must travel with it: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”. CNN states that he “is not accused of any wrongdoing”.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -55,9 +55,9 @@ Caveat that must travel with it: CNN reports MGH has no record of approving him 
 
 ### G-09 · Stated intent · graded B2
 
-> STAT describes a New York Times report that Epstein hoped multiple women would be inseminated with his sperm; CNN wrote, without naming a source, that he “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.
+> Second-hand: STAT relays a New York Times report, which was not read for this site, that Epstein hoped multiple women would be inseminated with his sperm; CNN wrote, without naming a source, that he “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.
 
-Caveat that must travel with it: Second-hand: the Times article has not yet been checked against the original. George Church told STAT he never heard anything about it. Neither source reports that anything was done.
+Caveat that must travel with it: Second-hand: the Times article was not read. The item is not about Harvard. George Church told STAT he never heard anything about it. Neither source reports that anything was done.
 
 Also rests on: stat-2019-church
 
@@ -81,7 +81,7 @@ Also rests on: sfgate-2026-kits
 
 ### G-12 · Documented activity · graded A2
 
-> Joseph Thakuria told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
+> The physician who sent the June 2014 invoice (named at G-05) told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
 
 Also rests on: stat-2026-mystery
 
@@ -92,9 +92,9 @@ Also rests on: stat-2026-mystery
 
 ### G-13 · Stated intent · graded A2
 
-> CNN reported that in February 2014 Joseph Thakuria sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.
+> CNN reported that in February 2014 the physician (named at G-05) sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.
 
-Caveat that must travel with it: Dr Thakuria said early discussions about funding research “never materialized”.
+Caveat that must travel with it: The physician said early discussions about funding research “never materialized”.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -103,7 +103,7 @@ Caveat that must travel with it: Dr Thakuria said early discussions about fundin
 
 ### G-14 · Documented activity · graded A2
 
-> CNN reported that emails between Thakuria, Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.
+> CNN reported that emails between the physician (named at G-05), Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.
 
 Caveat that must travel with it: CNN does not say whether results were delivered.
 
@@ -114,9 +114,9 @@ Caveat that must travel with it: CNN does not say whether results were delivered
 
 ### G-17 · Documented activity · graded A2
 
-> Joseph Thakuria said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.
+> The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.
 
-Caveat that must travel with it: Dr Thakuria’s account. Church did not return CNN’s request for comment. CNN states Church has not been accused of any wrongdoing related to Epstein.
+Caveat that must travel with it: The physician’s account. Church did not return CNN’s request for comment. CNN states Church has not been accused of any wrongdoing related to Epstein.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -146,7 +146,7 @@ Also rests on: sfgate-2026-kits
 
 **2. /dna-genetics/**
 
-> Payment for exome and fibroblast sequencing June 2014 An initial $2,000 on an invoice from Dr Joseph Thakuria. CNN reports that Epstein’s staff sent a $2,000 cheque the same day, and Dr Thakuria confirmed a cheque for that amount. CNN states that he is not accused of any wrongdoing.
+> Payment for exome and fibroblast sequencing June 2014 An initial $2,000 on an invoice from a Massachusetts General Hospital physician. CNN reports that Epstein’s staff sent a $2,000 cheque the same day, and the physician confirmed a cheque for that amount. CNN states that he “is not accused of any wrongdoing”.
 
 - [ ] Supported by the document as written.
 
@@ -158,19 +158,19 @@ Also rests on: sfgate-2026-kits
 
 **4. /dna-genetics/**
 
-> Enrolment in the Personal Genome Project By summer 2013 Dr Thakuria told CNN that Epstein was enrolled as a research subject. STAT reported a dispute over his sample among the project’s staff in summer 2013.
+> Enrolment in the Personal Genome Project By summer 2013 The physician told CNN that Epstein was enrolled as a research subject. STAT reported a dispute over his sample among the project’s staff in summer 2013.
 
 - [ ] Supported by the document as written.
 
 **5. /dna-genetics/**
 
-> CNN reported, from emails in the Justice Department release, that a June 2014 invoice from Dr Joseph Thakuria, then a senior doctor at Massachusetts General Hospital, included an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. CNN reports that Epstein’s staff sent a $2,000 cheque the same day. For the further projects on the invoice, CNN says it did not find a record of Epstein paying. It reports that emails continued until at least 2015 and that Epstein’s assistants sought to follow up on the initial work. It does not say whether results were delivered.
+> CNN reported, from emails in the Justice Department release, that a June 2014 invoice from a physician who was then a senior doctor at Massachusetts General Hospital included an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. CNN reports that Epstein’s staff sent a $2,000 cheque the same day. For the further projects on the invoice, CNN says it did not find a record of Epstein paying. It reports that emails continued until at least 2015 and that Epstein’s assistants sought to follow up on the initial work. It does not say whether results were delivered.
 
 - [ ] Supported by the document as written.
 
 **6. /dna-genetics/**
 
-> Dr Thakuria told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, that a $2,000 cheque was provided to cover DNA sequencing, and that early discussions about Epstein funding research “never materialized”. He said he regrets not having known more at the time about Epstein’s background and the extent of his crimes. CNN states that he “is not accused of any wrongdoing”, that Professor George Church has not been accused of any wrongdoing related to Epstein, and that Professor Church did not return its request for comment. The Harvard Medical School page sets out the full invoice, the 2013 dispute over the sample and the statements of those involved.
+> The physician told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, that a $2,000 cheque was provided to cover DNA sequencing, and that early discussions about Epstein funding research “never materialized”. He said he regrets not having known more at the time about Epstein’s background and the extent of his crimes. CNN states that he “is not accused of any wrongdoing”, that Professor George Church has not been accused of any wrongdoing related to Epstein, and that Professor Church did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month. The Harvard Medical School page sets out the full invoice, the 2013 dispute over the sample and the statements of those involved.
 
 - [ ] Supported by the document as written.
 
@@ -188,31 +188,31 @@ Also rests on: sfgate-2026-kits
 
 **9. /harvard-medical-school/**
 
-> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing. STAT reported, in an excerpt published by the Boston Globe, that Professor Church said in February 2026 that he had not personally pushed for Epstein to receive special treatment in the study, and that the staff who objected in 2013 were right.
+> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that the physician “is not accused of any wrongdoing”. STAT reported, in an excerpt published by the Boston Globe, that Professor Church said in February 2026 that he had not personally pushed for Epstein to receive special treatment in the study, and that the staff who objected in 2013 were right.
 
 - [ ] Supported by the document as written.
 
 **10. /harvard-medical-school/**
 
-> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
+> The same article states, as far as the part of the article that could be read shows, that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. That is STAT’s description. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” CNN reported that he did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month, as set out above.
 
 - [ ] Supported by the document as written.
 
 **11. /harvard-medical-school/**
 
-> CNN reported on 6 February 2026, from emails in the Justice Department release, that Dr Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital and affiliated with a large-scale genomic studies project at Harvard Medical School. A Harvard representative told CNN that the hospital is an affiliate of Harvard but that Dr Thakuria was not directly employed by Harvard or the Wyss Institute. Dr Thakuria said in a statement to CNN that he was introduced to Epstein by Professor Church, as a potential research subject for the Personal Genome Project.
+> CNN reported on 6 February 2026, from emails in the Justice Department release, that Dr Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital and affiliated with a large-scale genomic studies project at Harvard Medical School. CNN states that he “has not been publicly linked to Epstein before and is not accused of any wrongdoing”. A Harvard representative told CNN that the hospital is an affiliate of Harvard but that the physician was not directly employed by Harvard or the Wyss Institute. He said in a statement to CNN that he was introduced to Epstein by Professor Church, as a potential research subject for the Personal Genome Project. The rest of this page refers to him as the physician.
 
 - [ ] Supported by the document as written.
 
 **12. /harvard-medical-school/**
 
-> CNN reports that in February 2014 Dr Thakuria sent Epstein a proposal asking him to fund a private project to sequence the genomes of Dr Thakuria’s patients, and that the proposal also raised options for genetic investigations of Epstein himself. In June he sent an invoice covering a range of projects. CNN reports that the invoice indicated Epstein gave a saliva sample, and that Epstein’s staff sent a $2,000 cheque the same day.
+> CNN reports that in February 2014 the physician sent Epstein a proposal asking him to fund a private project to sequence the genomes of his patients, and that the proposal also raised options for genetic investigations of Epstein himself. In June he sent an invoice covering a range of projects. CNN reports that the invoice indicated Epstein gave a saliva sample, and that Epstein’s staff sent a $2,000 cheque the same day.
 
 - [ ] Supported by the document as written.
 
 **13. /harvard-medical-school/**
 
-> Sequencing the exome, a portion of the genome $1,000 Half of an “initial $2,000 investment”. Epstein’s staff sent a $2,000 cheque the same day. Dr Thakuria said “a $2,000 check was provided to cover DNA sequencing”.
+> Sequencing the exome, a portion of the genome $1,000 Half of an “initial $2,000 investment”. Epstein’s staff sent a $2,000 cheque the same day. The physician said “a $2,000 check was provided to cover DNA sequencing”.
 
 - [ ] Supported by the document as written.
 
@@ -236,13 +236,13 @@ Also rests on: sfgate-2026-kits
 
 **17. /harvard-medical-school/**
 
-> “personalized longevity studies” An estimate, figure not reported A proposal to use gene editing. Dr Thakuria wrote of editing stem cells “to introduce mutations in culture believed to increase longevity”. CNN did not find a record of payment.
+> “personalized longevity studies” An estimate, figure not reported A proposal to use gene editing. The physician wrote of editing stem cells “to introduce mutations in culture believed to increase longevity”. CNN did not find a record of payment.
 
 - [ ] Supported by the document as written.
 
 **18. /harvard-medical-school/**
 
-> “The Venus Project” $160,000 The largest single item. Dr Thakuria told CNN it was “an idea of Mr. Epstein that was very preliminary and never went anywhere”, and that Epstein “was interested in the genetics of facial features”. He added: “There was no funding, and no research.”
+> “The Venus Project” $160,000 The largest single item. The physician told CNN it was “an idea of Mr. Epstein that was very preliminary and never went anywhere”, and that Epstein “was interested in the genetics of facial features”. He added: “There was no funding, and no research.”
 
 - [ ] Supported by the document as written.
 
@@ -254,19 +254,19 @@ Also rests on: sfgate-2026-kits
 
 **20. /harvard-medical-school/**
 
-> CNN reports the $2,000 cheque in its own voice, from the emails, and Dr Thakuria confirmed it. For the other services CNN says it “did not find a record of Epstein paying”. That is a statement about payment. CNN does not say whether any of the further work was done, apart from Dr Thakuria’s statement that the Venus project had no funding and no research. CNN reports that emails between Dr Thakuria, Epstein and his assistants continued until at least 2015, that the assistants sought to follow up on the initial work, and that Epstein at one point became annoyed at delays and threatened to report Dr Thakuria to his superiors if results did not come quickly. The article does not say whether sequencing results were delivered.
+> CNN reports the $2,000 cheque in its own voice, from the emails, and the physician confirmed it. For the other services CNN says it “did not find a record of Epstein paying”. That is a statement about payment. CNN does not say whether any of the further work was done, apart from the physician’s statement that the Venus project had no funding and no research. CNN reports that emails between the physician, Epstein and his assistants continued until at least 2015, that the assistants sought to follow up on the initial work, and that Epstein at one point became annoyed at delays and threatened to report him to his superiors if results did not come quickly. The article does not say whether sequencing results were delivered.
 
 - [ ] Supported by the document as written.
 
 **21. /harvard-medical-school/**
 
-> Dr Thakuria’s statement to CNN reads, in part: “Mr. Epstein was enrolled in the Personal Genome Project, which would study his genetic predisposition to various health conditions. At one point, a $2,000 check was provided to cover DNA sequencing.” He said: “I was a physician-researcher and he [Epstein] was a research subject.” He added: “We also had early discussions about his potentially funding research, but that never materialized.” And he said: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes.” CNN states that Dr Thakuria “has not been publicly linked to Epstein before and is not accused of any wrongdoing”.
+> The physician’s statement to CNN reads, in part: “Mr. Epstein was enrolled in the Personal Genome Project, which would study his genetic predisposition to various health conditions. At one point, a $2,000 check was provided to cover DNA sequencing.” He said: “I was a physician-researcher and he [Epstein] was a research subject.” He added: “We also had early discussions about his potentially funding research, but that never materialized.” And he said: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes.” CNN reported that Massachusetts General Hospital “has no record of approving” him for studies described in the emails. CNN does not say that approval was required. CNN states that he “has not been publicly linked to Epstein before and is not accused of any wrongdoing”.
 
 - [ ] Supported by the document as written.
 
 **22. /harvard-medical-school/**
 
-> CNN reported that Massachusetts General Hospital has no record of approving Dr Thakuria for the studies described in the emails. A hospital spokesperson said he left the hospital in 2022. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. Harvard’s spokesperson referred CNN to Professor Church’s remarks of 2019.
+> CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. Harvard’s spokesperson referred CNN to Professor Church’s remarks of 2019. He spoke to STAT later that month; what he said is set out in the section on the 2013 dispute.
 
 - [ ] Supported by the document as written.
 
@@ -278,47 +278,47 @@ Also rests on: sfgate-2026-kits
 
 **24. /harvard-medical-school/ (Timeline: February 2014)**
 
-> A funding proposal from Dr Thakuria. CNN reported that Dr Joseph Thakuria, then a senior doctor at Massachusetts General Hospital, sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes. Dr Thakuria told CNN that early discussions about Epstein funding research “never materialized”. CNN states that he is not accused of any wrongdoing.
+> A funding proposal from a physician. CNN reported that a physician who was then a senior doctor at Massachusetts General Hospital sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes. The physician told CNN that early discussions about Epstein funding research “never materialized”. CNN states that he “is not accused of any wrongdoing”.
 
 - [ ] Supported by the document as written.
 
 **25. /harvard-medical-school/ (Timeline: June 2014)**
 
-> The invoice and a $2,000 cheque. CNN reported that Dr Thakuria sent an invoice with an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. Epstein’s staff sent a $2,000 cheque the same day, and Dr Thakuria confirmed a cheque for that amount. CNN reported that the full breadth of the projects on the invoice would have cost $193,400, and did not find a record of payment beyond the $2,000. Dr Thakuria told CNN he regrets not having known more about Epstein’s background and crimes.
+> The invoice and a $2,000 cheque. CNN reported that the physician sent an invoice with an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. Epstein’s staff sent a $2,000 cheque the same day, and the physician confirmed a cheque for that amount. CNN reported that the full breadth of the projects on the invoice would have cost $193,400, and did not find a record of payment beyond the $2,000. The physician told CNN he regrets not having known more about Epstein’s background and crimes.
 
 - [ ] Supported by the document as written.
 
 **26. /harvard-medical-school/ (Timeline: February to May 2026)**
 
-> Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or Dr Thakuria arising from these documents.
+> Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or the physician arising from these documents.
 
 - [ ] Supported by the document as written.
 
-**27. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School)**
+**27. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School and the Personal Genome Project)**
 
 > No gifts to Harvard after the conviction, by the 2020 report (p. 3). CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.
 
 - [ ] Supported by the document as written.
 
-**28. /comparison/ (Access; Harvard Medical School)**
+**28. /comparison/ (Access; Harvard Medical School and the Personal Genome Project)**
 
 > Meetings, calls and email with Professor Church; enrolment in the Personal Genome Project, by the physician’s statement to CNN.
 
 - [ ] Supported by the document as written.
 
-**29. /comparison/ (DNA activity; Harvard Medical School)**
+**29. /comparison/ (DNA activity; Harvard Medical School and the Personal Genome Project)**
 
 > STAT reported that cell lines containing his DNA were created in 2013 as part of the Personal Genome Project. CNN reported a June 2014 invoice that included $2,000 for exome and fibroblast sequencing, paid by cheque, and further proposals for which CNN found no record of payment.
 
 - [ ] Supported by the document as written.
 
-**30. /comparison/ (Institutional response; Harvard Medical School)**
+**30. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. STAT reported in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
-**31. /comparison/ (What this column rests on; Harvard Medical School)**
+**31. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
 
 > The Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them.
 

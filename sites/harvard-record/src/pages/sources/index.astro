@@ -13,7 +13,7 @@ const entries = Object.entries(sources) as [string, Source][];
   lede={`All ${entries.length} sources cited on the site, grouped by subject. Each entry opens a page with the link to the original, its grade, and every place it is cited.`}
   reviewed="2026-12-22"
 >
-  <p class="small sans">Download the register: <a href="/sources.json">JSON</a> · <a href="/sources.bib">BibTeX</a> · <a href="/sources.csv">CSV</a>. The first line of each file is a notice, not data.</p>
+  <p class="small sans">Download the register: <a href="/sources.json">JSON</a> · <a href="/sources.bib">BibTeX</a> · <a href="/sources.csv">CSV</a>. The JSON and BibTeX files open with a notice; the CSV file is data only, and the same notice applies to it: this site is independent and not affiliated with Harvard University, and each claim should be read with the response printed beside it on the site.</p>
   {topics.map((t) => (
     <>
       <h2 id={t.toLowerCase().replace(/[^a-z]+/g, '-')}>{t}</h2>

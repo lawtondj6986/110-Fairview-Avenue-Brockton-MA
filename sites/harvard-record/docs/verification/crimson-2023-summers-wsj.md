@@ -43,7 +43,7 @@ Also rests on: crimson-2025-poetry
 
 **2. /before-2008/**
 
-> The 2003 gift. The $6.5 million gift helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak. The report quotes the Program’s website as saying the Program was “established in 2003 by Harvard University President Lawrence H. Summers following an imaginative proposal by Jeffrey Epstein and Benedict Gross.” Those are the website’s words, not a finding of the report. The Program’s later history, and Harvard’s findings about it, are on its own page .
+> The 2003 gift. The $6.5 million gift helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak. The report quotes the Program’s website as saying the Program was “established in 2003 by Harvard University President Lawrence H. Summers following an imaginative proposal by Jeffrey Epstein and” the then chair of the Mathematics Department, whom the website names. Those are the website’s words, not a finding of the report. The Program’s later history, and Harvard’s findings about it, are on its own page .
 
 - [ ] Supported by the document as written.
 
@@ -67,7 +67,7 @@ Also rests on: crimson-2025-poetry
 
 **6. /document-releases/**
 
-> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she accepted the 2016 donation, and that she did not respond to the Crimson’s own requests for comment. In 2023 a spokesperson for Summers told the Wall Street Journal that New’s nonprofit “regrets accepting funding from Epstein” and had later made a contribution “exceeding the amount received, to a group working against sex trafficking.”
+> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she accepted the 2016 donation, and that she did not respond to the Crimson’s own requests for comment for its article of 11 December 2025. In 2023 a spokesperson for Summers told the Wall Street Journal that New’s nonprofit “regrets accepting funding from Epstein” and had later made a contribution “exceeding the amount received, to a group working against sex trafficking.”
 
 - [ ] Supported by the document as written.
 

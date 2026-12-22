@@ -24,7 +24,7 @@
 
 > CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter went to the Justice Department.
 
-Caveat that must travel with it: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. No decision by the Department and no ruling in the lawsuit is recorded.
+Caveat that must travel with it: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. As of 16 September 2026, the date of the latest of the three articles, no decision by the Department and no ruling in the lawsuit is recorded.
 
 Also rests on: cnn-2026-leon-black-lawsuit, cnn-2026-leon-black-contempt
 
@@ -37,7 +37,7 @@ Also rests on: cnn-2026-leon-black-lawsuit, cnn-2026-leon-black-contempt
 
 **1. /document-releases/**
 
-> On 16 September 2026 the House of Representatives held Black in contempt of Congress for refusing to comply with the committee’s subpoenas, CNN and the Associated Press reported. Both reported that the committee had voted unanimously for contempt the day before. The two accounts describe the action of the full House differently. CNN called it a “vote by the full House”. The Associated Press, as carried by the Boston Globe, wrote that the House “approved a resolution” and that the action was “swift, and without a formal vote”. This page does not choose between them. Both reported that the matter now goes to the Justice Department, which decides whether to prosecute. The sources checked record no decision by the Department and no ruling in the lawsuit.
+> On 16 September 2026 the House of Representatives held Black in contempt of Congress for refusing to comply with the committee’s subpoenas, CNN and the Associated Press reported. Both reported that the committee had voted unanimously for contempt the day before. The two accounts describe the action of the full House differently. CNN called it a “vote by the full House”. The Associated Press, as carried by the Boston Globe, wrote that the House “approved a resolution” and that the action was “swift, and without a formal vote”. This page does not choose between them. Both reported that the matter now goes to the Justice Department, which decides whether to prosecute. As of 16 September 2026, the date of the latest articles read on the matter, the sources checked record no decision by the Department and no ruling in the lawsuit. Contempt of Congress here concerns non-compliance with a subpoena; it is not a finding about his dealings with Epstein.
 
 - [ ] Supported by the document as written.
 

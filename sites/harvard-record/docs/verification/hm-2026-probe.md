@@ -105,13 +105,13 @@ Also rests on: globe-2026-spotlight
 
 **4. /document-releases/**
 
-> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding or action by Harvard concerning her.
+> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding or action by Harvard concerning her, as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
 **5. /document-releases/**
 
-> Martin Nowak, professor of mathematics and biology, was placed on paid administrative leave on 25 February 2026 pending further investigation by the Faculty of Arts and Sciences; his case and his statements are set out at Program for Evolutionary Dynamics . George Church, professor of genetics, is among the faculty members Harvard Magazine named as mentioned in the January 2026 files; the reporting about him and his statements are set out at Harvard Medical School .
+> Martin Nowak, professor of mathematics and biology, was placed on paid administrative leave on 25 February 2026 pending further investigation by the Faculty of Arts and Sciences; no outcome had been reported in the sources read as of 9 October 2026, and an investigation is not a finding; his case and his statements are set out at Program for Evolutionary Dynamics . George Church, professor of genetics, is among the faculty members Harvard Magazine named as mentioned in the January 2026 files; the reporting about him and his statements are set out at Harvard Medical School .
 
 - [ ] Supported by the document as written.
 
@@ -135,7 +135,7 @@ Also rests on: globe-2026-spotlight
 
 **9. /donors-and-community/**
 
-> Both outlets named three donors as appearing in the new records: Andrew Farkas, Leslie Wexner and Gerald Chan. Harvard did not. The spokesperson “did not specify which donors would be included in the probe” and gave no timeline. It follows that being named below is not a statement that Harvard is reviewing that person.
+> Both outlets named three donors as appearing in the new records: Andrew Farkas, Leslie Wexner and Gerald Chan. Harvard did not. The spokesperson “did not specify which donors would be included in the probe” and gave no timeline. Being named below is not a statement that Harvard is reviewing that person.
 
 - [ ] Supported by the document as written.
 
@@ -211,9 +211,9 @@ Also rests on: globe-2026-spotlight
 
 - [ ] Supported by the document as written.
 
-**22. /comparison/ (Institutional response; Harvard Medical School)**
+**22. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. STAT reported in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

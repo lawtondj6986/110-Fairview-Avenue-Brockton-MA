@@ -756,7 +756,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **25. /donor-pathways/**
 
-> The cover letter’s wording is milder: “development officers at Harvard knew about Epstein’s continued involvement in encouraging others to donate to Harvard and did not take steps to discourage these efforts despite knowing that gifts would not be welcome from him.” It continues: “No one violated any Harvard policy in this regard, as there is none; a matter we recommend be rectified.” The report says Harvard has no policy on whether a faculty member may ask a donor whose gifts it will not accept to ask others to give.
+> The cover letter says: “development officers at Harvard knew about Epstein’s continued involvement in encouraging others to donate to Harvard and did not take steps to discourage these efforts despite knowing that gifts would not be welcome from him.” It continues: “No one violated any Harvard policy in this regard, as there is none; a matter we recommend be rectified.” The report says Harvard has no policy on whether a faculty member may ask a donor whose gifts it will not accept to ask others to give.
 
 - [ ] Supported by the document as written.
 
@@ -774,7 +774,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **28. /donors-and-community/**
 
-> The record of Epstein’s giving to the Institute grew in three steps. In April 2019 the Crimson reported, from tax filings, a $50,000 gift in 2016 from Gratitude America, a charity of which Epstein had been president. In August 2019 undergraduates in Hasty Pudding Theatricals organised a petition asking the Institute’s graduate board to give an equal amount to a charity that combats sex trafficking. On Monday 7 October 2019 the Institute announced a $50,000 donation to Girls Educational and Mentoring Services, which the Crimson described as “a group that supports underage and young adult victims of sex trafficking and commercial sexual exploitation.” The Institute’s spokesperson and the president of the Theatricals did not respond to the Crimson’s requests for comment on whether the criticism had prompted the announcement. The Crimson wrote in 2025 that at the time the Institute “did not present the contribution as a response to criticism over the Epstein gift.” The same organisation was one of the two to which Harvard gave its own unspent Epstein funds in 2020. In November 2025 the Crimson reported two further $50,000 gifts, in 2018 and 2019, which the Institute had not disclosed. In February 2026 it reported, from the Justice Department records, annual gifts of $50,000 from 2014 to 2019 and $75,000 in 2013: at least $375,000 between 2013 and 2019, against the $150,000 previously acknowledged.
+> The record of Epstein’s giving to the Institute grew in three steps. In April 2019 the Crimson reported, from tax filings, a $50,000 gift in 2016 from Gratitude America, a charity of which Epstein had been president. In August 2019 undergraduates in Hasty Pudding Theatricals organised a petition asking the Institute’s graduate board to give an equal amount to a charity that combats sex trafficking. On Monday 7 October 2019 the Institute announced a $50,000 donation to Girls Educational and Mentoring Services, which the Crimson described as “a group that supports underage and young adult victims of sex trafficking and commercial sexual exploitation.” The Institute’s spokesperson and the president of the Theatricals did not respond to the Crimson’s requests for comment on whether the criticism had prompted the announcement. The Crimson wrote in 2025 that at the time the Institute “did not present the contribution as a response to criticism over the Epstein gift.” The same organisation was one of the two to which Harvard gave its own unspent Epstein funds in 2020. In November 2025 the Crimson reported two further $50,000 gifts, in 2018 and 2019, and described them as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” The Crimson’s own reporting of 2019 is set beside that here. On 26 September 2019 it wrote of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.” The same article records that the president of the Theatricals “did not respond to multiple requests for comment on the petition and the organization’s stance on the Epstein-linked donations.” The Crimson’s review of the year, published on 29 December 2019, says that until it reported the 2016 gift in April 2019 the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A listing among donors who gave more than $50,000 does not state the exact amount given or the charity through which a gift came. The sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. In February 2026 the Crimson reported, from the Justice Department records, annual gifts of $50,000 from 2014 to 2019 and $75,000 in 2013: at least $375,000 between 2013 and 2019, against the $150,000 previously acknowledged.
 
 - [ ] Supported by the document as written.
 
@@ -786,7 +786,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **30. /harvard-medical-school/**
 
-> Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. STAT’s statement that Professor Church received funding “from Epstein or through his associates” after 2013 could not be read in full. The Globe’s excerpt of the article stops before any detail of that funding.
+> Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. STAT’s statement that Professor Church received funding “from Epstein or through his associates” after 2013 could not be read in full; it is given here only as far as the part of the article that could be read shows. The Globe’s excerpt of the article stops before any detail of that funding.
 
 - [ ] Supported by the document as written.
 
@@ -804,7 +804,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **33. /harvard-reviews/**
 
-> The review was not independent of the University, and the cover letter addresses that in a footnote. It says: “It was not necessary for the Harvard Corporation to engage independent counsel for this review because none of the officers or other relevant senior officials currently in office made any decisions regarding accepting gifts from Epstein, given the 2008 decision not to accept gifts from him.” The General Counsel added that she had been a line attorney in the office from 1994 to 2011 “with no particular responsibility for advising about gift acceptance.”
+> The review was conducted by Harvard’s Office of the General Counsel with outside counsel. The cover letter addresses the question of independent counsel in a footnote. It says: “It was not necessary for the Harvard Corporation to engage independent counsel for this review because none of the officers or other relevant senior officials currently in office made any decisions regarding accepting gifts from Epstein, given the 2008 decision not to accept gifts from him.” The General Counsel added that she had been a line attorney in the office from 1994 to 2011 “with no particular responsibility for advising about gift acceptance.”
 
 - [ ] Supported by the document as written.
 
@@ -954,7 +954,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **58. /program-for-evolutionary-dynamics/**
 
-> On the purpose of the visits, the cover letter says Epstein used them “principally as opportunities to speak with prominent faculty from the Cambridge area, many of them Harvard faculty”. The report says he “typically met with leading scholars from Harvard and elsewhere in science and math and, occasionally, individuals involved in public life”, that he “also occasionally used PED’s offices for dinners”, and that “On occasion, Epstein also invited political figures to PED’s office.” It names none of them. One sentence of the report describes who came with him: Epstein “was routinely accompanied on these visits by young women, described as being in their 20s, who acted as his assistants”. The report says nothing further on that point, and this site adds nothing to it.
+> On the purpose of the visits, the cover letter says Epstein used them “principally as opportunities to speak with prominent faculty from the Cambridge area, many of them Harvard faculty”. The report says he “typically met with leading scholars from Harvard and elsewhere in science and math and, occasionally, individuals involved in public life”, that he “also occasionally used PED’s offices for dinners”, and that “On occasion, Epstein also invited political figures to PED’s office.” It names none of them. The report says Epstein “was routinely accompanied on these visits by young women, described as being in their 20s, who acted as his assistants”.
 
 - [ ] Supported by the document as written.
 
@@ -1120,7 +1120,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 - [ ] Supported by the document as written.
 
-**86. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School)**
+**86. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School and the Personal Genome Project)**
 
 > No gifts to Harvard after the conviction, by the 2020 report (p. 3). CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.
 
@@ -1132,7 +1132,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 - [ ] Supported by the document as written.
 
-**88. /comparison/ (Gifts from other donors; Harvard Medical School)**
+**88. /comparison/ (Gifts from other donors; Harvard Medical School and the Personal Genome Project)**
 
 > $2 million between 2010 and 2015 to support Professor Church’s work from donors Epstein introduced (report, p. 3). The donors denied that Epstein directed the donations, and the report says its review did not reveal anything to establish that the money came from him.
 
@@ -1162,7 +1162,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 - [ ] Supported by the document as written.
 
-**93. /comparison/ (What was done with the money; Harvard Medical School)**
+**93. /comparison/ (What was done with the money; Harvard Medical School and the Personal Genome Project)**
 
 > None on record in the sources read that is specific to the Medical School. Harvard’s $200,937 is a University-wide figure.
 

@@ -27,8 +27,8 @@ This example does not repeat the names or the quotation. The reason is in step 5
 
 ## Step 2: the check
 
-The site's rule is that a source entry is provisional until a maintainer has opened the original and
-checked the cited facts against it. When the maintainers came to this article, the link no longer
+The site's rule is that a source entry is provisional until the original has been opened and the
+cited facts compared with it. When the check reached this article, the link no longer
 worked. The page could not be opened, so nothing in it could be checked.
 
 A dead link is not evidence that an article was wrong. It is only the end of the site's ability to
@@ -38,8 +38,8 @@ is found and read, the article is not a source the site can cite.
 
 ## Step 3: look for independent support
 
-Before removing anything, the maintainers looked at the other articles they could read on the same
-subject. There were two. SFGate's report of 3 February 2026 covers test-kit orders in detail
+Before anything was removed, the other articles that could be read on the same
+subject were consulted. There were two. SFGate's report of 3 February 2026 covers test-kit orders in detail
 [@sfgate-2026-kits]. The Boston Globe's report of 25 February 2026 covers Epstein's dealings with
 Harvard at length. As the DNA and genetics record now states, neither article mentions the removed
 recipients in this connection. The [source register](/sources/) notes that SFGate names no recipient

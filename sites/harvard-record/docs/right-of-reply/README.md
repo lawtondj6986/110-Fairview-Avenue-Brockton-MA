@@ -11,64 +11,63 @@ written to as carefully as anyone else: the letter tells them exactly how little
 
 | Name | Role | Letter | Status |
 |---|---|---|---|
-| 23andMe | Institution | [draft](23andme.md) | Statements verified. Ready to review and send. |
-| Yassamin Ansari | Relayed account | [draft](ansari.md) | Statements verified. Ready to review and send. |
-| Lawrence S. Bacow | Institution | [draft](bacow.md) | Statements verified. Ready to review and send. |
-| Sultan Ahmed bin Sulayem | Named only as a recipient | [draft](bin-sulayem.md) | Statements verified. Ready to review and send. |
-| Leon Black | Donor | [draft](black.md) | Statements verified. Ready to review and send. |
-| Derek C. Bok | Staff or associate | [draft](bok.md) | Statements verified. Ready to review and send. |
-| Gerald Chan | Donor | [draft](chan.md) | Statements verified. Ready to review and send. |
-| George M. Church | Faculty or researcher | [draft](church.md) | Statements not yet verified. Do not send. |
-| John Comaroff | Faculty or researcher | [draft](comaroff.md) | Statements verified. Ready to review and send. |
-| James Comer | Relayed account | [draft](comer.md) | Statements verified. Ready to review and send. |
-| Council on Academic Freedom at Harvard | Institution | [draft](council-on-academic-freedom.md) | Statements verified. Ready to review and send. |
-| Debra and Leon Black Family Foundation | Donor | [draft](debra-and-leon-black-family-foundation.md) | Statements verified. Ready to review and send. |
-| Alan M. Dershowitz | Faculty or researcher | [draft](dershowitz.md) | Statements verified. Ready to review and send. |
-| Jorge Domínguez | Faculty or researcher | [draft](dominguez.md) | Statements verified. Ready to review and send. |
-| eGenesis | Institution | [draft](egenesis.md) | Statements verified. Ready to review and send. |
-| Jeffrey Epstein | Subject of the record | none | Deceased (2019). No letter is drafted. Consider whether the estate should be offered a reply on the U.S. Virgin Islands material. |
-| Andrew Farkas | Donor | [draft](farkas.md) | Statements verified. Ready to review and send. |
-| Drew G. Faust | Institution | [draft](faust.md) | Statements verified. Ready to review and send. |
-| Foley Hoag | Institution | [draft](foley-hoag.md) | Statements verified. Ready to review and send. |
-| Roland Fryer | Faculty or researcher | [draft](fryer.md) | Statements verified. Ready to review and send. |
-| Alan M. Garber | Institution | [draft](garber.md) | Statements verified. Ready to review and send. |
-| Robert Garcia | Relayed account | [draft](garcia.md) | Statements verified. Ready to review and send. |
-| Bill Gates | Donor | [draft](gates.md) | Statements verified. Ready to review and send. |
-| Claudine Gay | Institution | [draft](gay.md) | Statements verified. Ready to review and send. |
-| David R. Gergen | Relayed account | [draft](gergen.md) | Statements verified. Ready to review and send. |
-| Harvard Graduate Council | Institution | [draft](graduate-council.md) | Statements verified. Ready to review and send. |
-| Lesley Groff | Staff or associate | [draft](groff.md) | Statements verified. Ready to review and send. |
-| Harvard University | Institution | [draft](harvard.md) | Statements verified. Ready to review and send. |
-| Hasty Pudding Institute of 1770 | Institution | [draft](hasty-pudding.md) | Statements verified. Ready to review and send. |
-| Harvard Hillel | Institution | [draft](hillel.md) | Statements verified. Ready to review and send. |
-| Hopi E. Hoekstra | Institution | [draft](hoekstra.md) | Statements verified. Ready to review and send. |
-| Steven E. Hyman | Staff or associate | [draft](hyman.md) | Statements verified. Ready to review and send. |
-| Joi Ito | Faculty or researcher | [draft](ito.md) | Statements verified. Ready to review and send. |
-| Harvard Kennedy School | Institution | [draft](kennedy-school.md) | Statements verified. Ready to review and send. |
-| Sally Kornbluth | Institution | [draft](kornbluth.md) | Statements verified. Ready to review and send. |
-| Stephen M. Kosslyn | Faculty or researcher | [draft](kosslyn.md) | Statements verified. Ready to review and send. |
-| Jaron Lanier | Relayed account | [draft](lanier.md) | Statements verified. Ready to review and send. |
-| Brian K. Lee | Institution | [draft](lee.md) | Statements verified. Ready to review and send. |
-| Lawrence Lessig | Relayed account | [draft](lessig.md) | Statements verified. Ready to review and send. |
-| Seth Lloyd | Faculty or researcher | [draft](lloyd.md) | Statements verified. Ready to review and send. |
-| Diane E. Lopez | Institution | [draft](lopez.md) | Statements verified. Ready to review and send. |
-| Massachusetts General Hospital | Institution | [draft](massachusetts-general-hospital.md) | Statements verified. Ready to review and send. |
-| Massachusetts Institute of Technology | Institution | [draft](massachusetts-institute-of-technology.md) | Statements verified. Ready to review and send. |
-| Ghislaine Maxwell | Relayed account | [draft](maxwell.md) | Statements verified. Ready to review and send. |
-| Elisa F. New | Faculty or researcher | [draft](new.md) | Statements verified. Ready to review and send. |
-| Martin A. Nowak | Subject of the record | [draft](nowak.md) | Statements verified. Ready to review and send. |
-| Pablo Torre Finds Out | Relayed account | [draft](pablo-torre-finds-out.md) | Statements verified. Ready to review and send. |
-| Lisa J. Randall | Faculty or researcher | [draft](randall.md) | Statements verified. Ready to review and send. |
-| Jamie Raskin | Relayed account | [draft](raskin.md) | Statements verified. Ready to review and send. |
-| Henry A. Rosovsky | Staff or associate | [draft](rosovsky.md) | Statements verified. Ready to review and send. |
-| Neil L. Rudenstine | Staff or associate | [draft](rudenstine.md) | Statements verified. Ready to review and send. |
-| Michael D. Smith | Institution | [draft](smith.md) | Statements verified. Ready to review and send. |
-| Southern Trust Company | Institution | [draft](southern-trust.md) | Statements verified. Ready to review and send. |
-| Lawrence H. Summers | Faculty or researcher | [draft](summers.md) | Statements verified. Ready to review and send. |
-| Joseph Thakuria | Faculty or researcher | [draft](thakuria.md) | Statements not yet verified. Do not send. |
-| Elizabeth Warren | Relayed account | [draft](warren.md) | Statements verified. Ready to review and send. |
-| Leslie H. Wexner | Donor | [draft](wexner.md) | Statements verified. Ready to review and send. |
-| Wexner Foundation | Institution | [draft](wexner-foundation.md) | Statements verified. Ready to review and send. |
+| 23andMe | Institutions | [draft](23andme.md) | Statements verified. Ready to review and send. |
+| Lawrence S. Bacow | Harvard officers and staff | [draft](bacow.md) | Statements verified. Ready to review and send. |
+| Leon Black | Donors | [draft](black.md) | Statements verified. Ready to review and send. |
+| Todd Blanche | Officials and commentators quoted | [draft](blanche.md) | Statements verified. Ready to review and send. |
+| Derek C. Bok | Harvard officers and staff | [draft](bok.md) | Statements verified. Ready to review and send. |
+| Gerald Chan | Donors | [draft](chan.md) | Statements verified. Ready to review and send. |
+| George M. Church | Harvard faculty | [draft](church.md) | Statements not yet verified. Do not send. |
+| John Comaroff | Harvard faculty | [draft](comaroff.md) | Statements verified. Ready to review and send. |
+| James Comer | Officials and commentators quoted | [draft](comer.md) | Statements verified. Ready to review and send. |
+| Council on Academic Freedom at Harvard | Institutions | [draft](council-on-academic-freedom.md) | Statements verified. Ready to review and send. |
+| Debra and Leon Black Family Foundation | Donors | [draft](debra-and-leon-black-family-foundation.md) | Statements verified. Ready to review and send. |
+| Emma Dench | Officials and commentators quoted | [draft](dench.md) | Statements verified. Ready to review and send. |
+| Alan M. Dershowitz | Harvard faculty | [draft](dershowitz.md) | Statements verified. Ready to review and send. |
+| Jorge Domínguez | Harvard faculty | [draft](dominguez.md) | Statements verified. Ready to review and send. |
+| eGenesis | Institutions | [draft](egenesis.md) | Statements verified. Ready to review and send. |
+| Jeffrey Epstein | Jeffrey Epstein | none | Deceased (2019). No letter is drafted. Consider whether the estate should be offered a reply on the U.S. Virgin Islands material. |
+| Andrew Farkas | Donors | [draft](farkas.md) | Statements verified. Ready to review and send. |
+| Drew G. Faust | Harvard officers and staff | [draft](faust.md) | Statements verified. Ready to review and send. |
+| Foley Hoag | Institutions | [draft](foley-hoag.md) | Statements verified. Ready to review and send. |
+| Roland Fryer | Harvard faculty | [draft](fryer.md) | Statements verified. Ready to review and send. |
+| Alan M. Garber | Harvard officers and staff | [draft](garber.md) | Statements verified. Ready to review and send. |
+| Robert Garcia | Officials and commentators quoted | [draft](garcia.md) | Statements verified. Ready to review and send. |
+| Bill Gates | Donors | [draft](gates.md) | Statements verified. Ready to review and send. |
+| Claudine Gay | Harvard officers and staff | [draft](gay.md) | Statements verified. Ready to review and send. |
+| David R. Gergen | Officials and commentators quoted | [draft](gergen.md) | Statements verified. Ready to review and send. |
+| Harvard Graduate Council | Institutions | [draft](graduate-council.md) | Statements verified. Ready to review and send. |
+| Harvard University | Institutions | [draft](harvard.md) | Statements verified. Ready to review and send. |
+| Hasty Pudding Institute of 1770 | Institutions | [draft](hasty-pudding.md) | Statements verified. Ready to review and send. |
+| Harvard Hillel | Institutions | [draft](hillel.md) | Statements verified. Ready to review and send. |
+| Hopi E. Hoekstra | Harvard officers and staff | [draft](hoekstra.md) | Statements verified. Ready to review and send. |
+| Steven E. Hyman | Harvard officers and staff | [draft](hyman.md) | Statements verified. Ready to review and send. |
+| Joi Ito | Researchers at other institutions | [draft](ito.md) | Statements verified. Ready to review and send. |
+| Harvard Kennedy School | Institutions | [draft](kennedy-school.md) | Statements verified. Ready to review and send. |
+| Sally Kornbluth | Officials and commentators quoted | [draft](kornbluth.md) | Statements verified. Ready to review and send. |
+| Stephen M. Kosslyn | Harvard faculty | [draft](kosslyn.md) | Statements verified. Ready to review and send. |
+| Brian K. Lee | Harvard officers and staff | [draft](lee.md) | Statements verified. Ready to review and send. |
+| Lawrence Lessig | Officials and commentators quoted | [draft](lessig.md) | Statements verified. Ready to review and send. |
+| Seth Lloyd | Researchers at other institutions | [draft](lloyd.md) | Statements verified. Ready to review and send. |
+| Diane E. Lopez | Harvard officers and staff | [draft](lopez.md) | Statements verified. Ready to review and send. |
+| Massachusetts General Hospital | Institutions | [draft](massachusetts-general-hospital.md) | Statements verified. Ready to review and send. |
+| Massachusetts Institute of Technology | Institutions | [draft](massachusetts-institute-of-technology.md) | Statements verified. Ready to review and send. |
+| Ghislaine Maxwell | Convicted in connection with Epstein | [draft](maxwell.md) | Statements verified. Ready to review and send. |
+| Elisa F. New | Harvard faculty | [draft](new.md) | Statements verified. Ready to review and send. |
+| Martin A. Nowak | Harvard faculty | [draft](nowak.md) | Statements verified. Ready to review and send. |
+| Pablo Torre Finds Out | Officials and commentators quoted | [draft](pablo-torre-finds-out.md) | Statements verified. Ready to review and send. |
+| Lisa J. Randall | Harvard faculty | [draft](randall.md) | Statements verified. Ready to review and send. |
+| Jamie Raskin | Officials and commentators quoted | [draft](raskin.md) | Statements verified. Ready to review and send. |
+| L. Rafael Reif | Officials and commentators quoted | [draft](reif.md) | Statements verified. Ready to review and send. |
+| Henry A. Rosovsky | Harvard officers and staff | [draft](rosovsky.md) | Statements verified. Ready to review and send. |
+| Neil L. Rudenstine | Harvard officers and staff | [draft](rudenstine.md) | Statements verified. Ready to review and send. |
+| Michael D. Smith | Harvard officers and staff | [draft](smith.md) | Statements verified. Ready to review and send. |
+| Southern Trust Company | Institutions | [draft](southern-trust.md) | Statements verified. Ready to review and send. |
+| Lawrence H. Summers | Harvard faculty | [draft](summers.md) | Statements verified. Ready to review and send. |
+| Joseph Thakuria | Researchers at other institutions | [draft](thakuria.md) | Statements not yet verified. Do not send. |
+| Elizabeth Warren | Officials and commentators quoted | [draft](warren.md) | Statements verified. Ready to review and send. |
+| Leslie H. Wexner | Donors | [draft](wexner.md) | Statements verified. Ready to review and send. |
+| Wexner Foundation | Institutions | [draft](wexner-foundation.md) | Statements verified. Ready to review and send. |
 
 ## Decisions not to write
 

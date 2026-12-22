@@ -31,7 +31,7 @@
 
 **1. /campus-safety/**
 
-> He returned to teaching and research in July 2021, barred from advisory or supervisory roles for a further two years. In a statement shared with his department he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply.”
+> He returned to teaching and research in July 2021, barred from advisory or supervisory roles for a further two years. In a statement shared with his department he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply”.
 
 - [ ] Supported by the document as written.
 

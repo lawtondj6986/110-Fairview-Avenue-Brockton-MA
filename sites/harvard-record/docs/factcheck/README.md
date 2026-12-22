@@ -7,7 +7,7 @@ statutes or agency pages. This register lists every sentence that makes a checka
 (a number, date, dollar threshold, deadline, legal citation, recent change or absolute claim) and every
 external link. Work from the top: the list is ordered by risk, and law explainers weigh most.
 
-**Scope:** 518 files; 266 have something to check; 630 flagged statements; 116 links.
+**Scope:** 518 files; 266 have something to check; 631 flagged statements; 116 links.
 
 | Flag | Statements |
 |---|---|
@@ -16,10 +16,10 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | Percentage or rate | 9 |
 | Deadline or period | 15 |
 | Threshold or count | 14 |
-| Date or year | 124 |
+| Date or year | 125 |
 | Recent change (may be out of date) | 29 |
 | Absolute statement | 153 |
-| Other number | 445 |
+| Other number | 446 |
 
 | # | File | Group | Statements | Links | Risk |
 |---|---|---|---|---|---|
@@ -37,8 +37,8 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | 12 | [law/program-participation-agreement](law/program-participation-agreement.md) | Federal | 9 | 2 | 175 |
 | 13 | [law/clia](law/clia.md) | Federal | 9 | 2 | 163 |
 | 14 | [law/irc-501c3-tax-exemption](law/irc-501c3-tax-exemption.md) | Federal | 12 | 2 | 157 |
-| 15 | [law/title-vi](law/title-vi.md) | Federal | 9 | 1 | 146 |
-| 16 | [law/higher-education-act-section-117](law/higher-education-act-section-117.md) | Federal | 7 | 1 | 140 |
+| 15 | [law/higher-education-act-section-117](law/higher-education-act-section-117.md) | Federal | 8 | 1 | 152 |
+| 16 | [law/title-vi](law/title-vi.md) | Federal | 9 | 1 | 146 |
 | 17 | [law/ferpa](law/ferpa.md) | Federal | 8 | 2 | 133 |
 | 18 | [law/gina-title-ii](law/gina-title-ii.md) | Federal | 10 | 2 | 130 |
 | 19 | [law/crime-victims-rights-act](law/crime-victims-rights-act.md) | Federal | 8 | 1 | 119 |

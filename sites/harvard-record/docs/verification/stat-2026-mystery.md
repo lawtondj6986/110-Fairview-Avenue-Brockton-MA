@@ -35,7 +35,7 @@ Also rests on: stat-2026-tissue
 
 ### G-12 · Documented activity · graded A2
 
-> Joseph Thakuria told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
+> The physician who sent the June 2014 invoice (named at G-05) told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
 
 Also rests on: cnn-2026-thakuria
 
@@ -65,7 +65,7 @@ Caveat that must travel with it: Both hedges are STAT’s. Article read only in 
 
 **2. /dna-genetics/**
 
-> Dr Thakuria told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, that a $2,000 cheque was provided to cover DNA sequencing, and that early discussions about Epstein funding research “never materialized”. He said he regrets not having known more at the time about Epstein’s background and the extent of his crimes. CNN states that he “is not accused of any wrongdoing”, that Professor George Church has not been accused of any wrongdoing related to Epstein, and that Professor Church did not return its request for comment. The Harvard Medical School page sets out the full invoice, the 2013 dispute over the sample and the statements of those involved.
+> The physician told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, that a $2,000 cheque was provided to cover DNA sequencing, and that early discussions about Epstein funding research “never materialized”. He said he regrets not having known more at the time about Epstein’s background and the extent of his crimes. CNN states that he “is not accused of any wrongdoing”, that Professor George Church has not been accused of any wrongdoing related to Epstein, and that Professor Church did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month. The Harvard Medical School page sets out the full invoice, the 2013 dispute over the sample and the statements of those involved.
 
 - [ ] Supported by the document as written.
 
@@ -87,13 +87,13 @@ Caveat that must travel with it: Both hedges are STAT’s. Article read only in 
 
 - [ ] Supported by the document as written.
 
-**6. /comparison/ (DNA activity; Harvard Medical School)**
+**6. /comparison/ (DNA activity; Harvard Medical School and the Personal Genome Project)**
 
 > STAT reported that cell lines containing his DNA were created in 2013 as part of the Personal Genome Project. CNN reported a June 2014 invoice that included $2,000 for exome and fibroblast sequencing, paid by cheque, and further proposals for which CNN found no record of payment.
 
 - [ ] Supported by the document as written.
 
-**7. /comparison/ (What this column rests on; Harvard Medical School)**
+**7. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
 
 > The Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them.
 

@@ -10,7 +10,7 @@
 **Original:** https://www.sfgate.com/bayarea/article/epstein-assistant-23andme-21331634.php  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Reports two 2017 orders from emails in the Justice Department release. Records no comment from the assistant or from Sultan Ahmed bin Sulayem. Names no other recipient.
+**Note on this source:** Reports two 2017 orders from emails in the Justice Department release. Records no comment from the assistant or from the business executive for whom one order was attempted; this site names neither. Names no other recipient.
 
 ## Before you start
 
@@ -22,7 +22,7 @@
 
 ### G-08 · Documented activity · graded A2
 
-> SFGate reported that around summer 2017 Epstein’s former executive assistant attempted to order 30 23andMe kits, just over $6,000, for Sultan Ahmed bin Sulayem, that the company asked about the order, and that it cancelled the order around July 2017.
+> SFGate reported that around summer 2017 Epstein’s former executive assistant attempted to order 30 23andMe kits, just over $6,000, for a business executive based in Dubai, whom SFGate names, that the company asked about the order, and that it cancelled the order around July 2017.
 
 Caveat that must travel with it: Stated purpose was ancestry gifts for co-workers. SFGate also reports the kits were flown to Dubai and does not reconcile that with the cancellation. Being sent or offered a kit implies nothing about the recipient. No comment from him is recorded.
 
@@ -78,7 +78,7 @@ Also rests on: cnn-2026-thakuria
 
 **2. /dna-genetics/**
 
-> Order of 30 23andMe kits for Sultan Ahmed bin Sulayem Summer 2017 An assistant attempted the order. The company asked about it and cancelled it around July 2017.
+> Attempted order of 30 kits for a business executive Summer 2017 An assistant attempted the order. The company asked about it and cancelled it around July 2017.
 
 - [ ] Supported by the document as written.
 
@@ -96,13 +96,13 @@ Also rests on: cnn-2026-thakuria
 
 **5. /dna-genetics/**
 
-> The second was around the summer of 2017. The assistant attempted to order 30 Health and Ancestry Service kits, at $199 each and just over $6,000 in all, for Sultan Ahmed bin Sulayem, the chief executive of DP World, to be delivered to Epstein’s New York house. The size of the order prompted a 23andMe representative to ask about its intended use. According to the emails, the reply was that Mr bin Sulayem was interested in his ancestry, had received his own kit from Epstein as a gift, and wanted to give kits to his co-workers “so they too may enjoy investigating their ancestry”. The assistant wrote that the kits were loaded onto an Emirates flight to Dubai because he “did not want to wait any longer”. Around July 2017 the 23andMe employee cancelled the order, saying that under the terms of service the kits had to be used in the United States. SFGate does not explain how these two points fit together.
+> The second was around the summer of 2017. The assistant attempted to order 30 Health and Ancestry Service kits, at $199 each and just over $6,000 in all, for a business executive based in Dubai, whom SFGate names, to be delivered to Epstein’s New York house. The size of the order prompted a 23andMe representative to ask about its intended use. According to the emails, the reply was that the executive was interested in his ancestry, had received his own kit from Epstein as a gift, and wanted to give kits to his co-workers “so they too may enjoy investigating their ancestry”. The assistant wrote that the kits were loaded onto an Emirates flight to Dubai because he “did not want to wait any longer”. Around July 2017 the 23andMe employee cancelled the order, saying that under the terms of service the kits had to be used in the United States. SFGate does not explain how these two points fit together.
 
 - [ ] Supported by the document as written.
 
 **6. /dna-genetics/**
 
-> A 23andMe representative told SFGate that a compliance review of large orders is standard protocol, meant to prevent unauthorised reselling. The article records no comment from Mr bin Sulayem or the assistant and does not say whether either was asked.
+> A 23andMe representative told SFGate that a compliance review of large orders is standard protocol, meant to prevent unauthorised reselling. The article records no comment from the executive or the assistant and does not say whether either was asked.
 
 - [ ] Supported by the document as written.
 
