@@ -3,6 +3,13 @@ import type { TimelineEvent } from '../timelines.ts';
 /** Harvard’s reviews of its Epstein connections, 2019 to the present. */
 export const reviews: TimelineEvent[] = [
   {
+    date: 'Late May 2019', iso: '2019-05-29',
+    title: 'Before the review: Harvard declines to share its gift policy',
+    body: 'The Crimson reported that a University spokesperson declined to give it a copy of the internal gift policy or to name the members of the Gift Policy Committee, and wrote that it is “highly unusual for the University to return a gift.” It quoted President Bacow as saying earlier that month: “I don’t know the specifics of the Jeffrey Epstein donation or his relationship to the University, actually,” and “I’m not going to speculate.” This was before Epstein’s arrest in July 2019.',
+    kind: 'response',
+    cites: [{ id: 'crimson-2019-ethics-of-fundraising' }],
+  },
+  {
     date: '12 September 2019', iso: '2019-09-12',
     title: 'The President announces a review of Epstein’s donations',
     body: 'President Lawrence Bacow wrote that he had asked for the review two weeks earlier and that it was continuing. He reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after the June 2008 guilty plea, and an unspent balance of $186,000 that Harvard would redirect to organizations supporting victims.',
@@ -33,7 +40,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: 'Mid-2020', iso: '2020-06-30',
     title: 'Gift policy guide released',
-    body: 'Harvard released a gift policy guide. The Crimson reported the release on 1 July 2020; a later Crimson article dates the guide to late May, and a third, of May 2021, to May 2020.',
+    body: 'Harvard released a gift policy guide. The Crimson reported the release on 30 June 2020, the day it says the guide was released; a later Crimson article dates the guide to late May, and a third, of May 2021, to May 2020.',
     kind: 'response', state: 'verified',
     cites: [{ id: 'crimson-2020-gift-guide' }, { id: 'crimson-2020-gift-letter' }, { id: 'crimson-2021-faculty-meeting' }],
   },
@@ -61,9 +68,9 @@ export const reviews: TimelineEvent[] = [
   {
     date: '22 August 2025', iso: '2025-08-22',
     title: 'Justice Department releases an interview transcript',
-    body: 'The Crimson reported on 2 September 2025 that the Department of Justice had released the transcript of an interview with Ghislaine Maxwell, in which she was asked about Epstein’s relationships with people at Harvard. The Crimson cautioned that her credibility “remains in question”. What it reports her as saying about three people named on this site is set out, with that caution and with what the Crimson records about whether each responded, on the document releases page. This site has not read the transcript.',
+    body: 'The Department of Justice published redacted transcripts of a two-day interview with Ghislaine Maxwell, conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT. The transcript calls the interview “a proffer” and records no oath. The Crimson, reporting on it on 2 September 2025, cautioned that her credibility “remains in question”. This site read both transcripts in full on 22 December 2026. What she said about Harvard and about people named on this site is set out, with the terms of the interview and with each person’s response where one is recorded, on the page about Ghislaine Maxwell. Her statements are untested and this site does not adopt them.',
     kind: 'record',
-    cites: [{ id: 'crimson-2025-maxwell-interview' }],
+    cites: [{ id: 'doj-2025-maxwell-interview-page' }, { id: 'doj-2025-maxwell-interview-day1', loc: 'p. 2' }, { id: 'crimson-2025-maxwell-interview' }],
   },
   {
     date: '18 November 2025', iso: '2025-11-18',

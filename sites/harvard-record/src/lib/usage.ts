@@ -19,6 +19,7 @@ const titles: Record<string, string> = {
   '/before-2008/': 'Before the conviction: 1992 to 2008',
   '/document-releases/': 'The 2025–26 document releases',
   '/donors-and-community/': 'Donors named, and the community response',
+  '/ghislaine-maxwell/': 'Ghislaine Maxwell and Harvard',
 };
 
 export interface Usage { path: string; title: string; count: number }

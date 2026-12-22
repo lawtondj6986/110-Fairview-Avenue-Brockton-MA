@@ -22,7 +22,7 @@ three documents that had been read.
   full. This is Harvard speaking for itself.
 - Harvard Magazine's article of the same day, which reproduces the letters and quotes passages of
   the report.
-- The Harvard Crimson's account of the report, dated 2 May 2020.
+- The Harvard Crimson's account of the report, dated 1 May 2020.
 
 On 22 December 2026 the report itself was read in full; its entry in the [source register](/sources/)
 says how. A grade attaches to the document read, not
