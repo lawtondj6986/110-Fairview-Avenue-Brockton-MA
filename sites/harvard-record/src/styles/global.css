@@ -198,7 +198,7 @@ sup.cite + sup.cite::before { content: ', '; color: var(--muted); }
 .figures .lbl { display: block; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-top: 0.35rem; }
 
 /* ---------- Tables ---------- */
-.table-wrap { margin: 1.75rem 0; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); overflow-x: auto; }
+.table-wrap { margin: 1.75rem 0; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); overflow-x: auto; position: relative; }
 table { border-collapse: collapse; width: 100%; font-size: 0.93rem; line-height: 1.45; }
 caption { caption-side: top; text-align: left; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); padding: 0.75rem 0.9rem; border-bottom: 1px solid var(--rule); }
 th, td { text-align: left; vertical-align: top; padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--rule); }
