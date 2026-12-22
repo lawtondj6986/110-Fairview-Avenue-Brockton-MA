@@ -14,7 +14,7 @@ can do them.
    statements about it now cite its pages. Harvard's own address for the report still refuses automated
    access, so open that address in a browser, confirm it serves the same 27-page document, and read the
    figures on the home page against it: $9,179,000 (1998 to 2007, p. 3), no gifts accepted after the
-   2008 conviction (p. 3), more than 40 visits (2010 to 2018, pp. 4 and 18), $7.5 million and
+   2008 conviction (p. 3), likely more than 40 visits (2010 to 2018, pp. 4 and 17 to 18), $7.5 million and
    $2 million from introduced donors (2010 to 2015, p. 3). The methodology page says the publisher
    reads the principal sources before publication.
 3. **Decide knowingly on the risks that remain open:** no lawyer has read the pages; no right-of-reply

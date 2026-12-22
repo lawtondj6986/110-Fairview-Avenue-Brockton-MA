@@ -88,7 +88,7 @@ Also rests on: harvard-2020-report
 
 **3. /harvard-reviews/**
 
-> The letter asserts that Harvard “investigated its links to Mr. Epstein twice, first in 2008 and then again in 2019,” and that “both efforts were widely considered failures.” Harvard’s own account is different: it describes a decision in 2008 not to accept gifts, and a full review, requested in September 2019 after a partial review of his donations and published in May 2020.
+> The letter asserts that Harvard “investigated its links to Mr. Epstein twice, first in 2008 and then again in 2019,” and that “both efforts were widely considered failures.” Harvard’s own account is different: it describes a decision, made no later than November 2008, not to accept gifts, and a full review, requested in September 2019 after a partial review of his donations and published in May 2020.
 
 - [ ] Supported by the document as written.
 

@@ -48,7 +48,7 @@ It records this response from you:
 
 3. Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly.
+   - It adds this caveat: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly. Cross-references added on 22 December 2026: MIT’s president wrote that Mr Ito resigned as a professor and employee as well as director (M-16); MIT said donations totalling $850,000 were made (M-15); Professor Lloyd disputed the report’s finding about him (M-10); and The Tech reported in 2026 that he has continued to teach (M-18).
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
 
 4. MIT’s president wrote on 7 September 2019 that Joi Ito had resigned “as Director of the Media Lab and as a professor and employee of the Institute.”

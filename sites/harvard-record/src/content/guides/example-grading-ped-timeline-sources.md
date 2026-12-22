@@ -19,7 +19,7 @@ Harvard's General Counsel published a report on Epstein's connections to the Uni
 three documents that had been read.
 
 - The President's message of 1 May 2020, which reproduces the General Counsel's cover letter in
-  full. This is Harvard speaking for itself.
+  full.
 - Harvard Magazine's article of the same day, which reproduces the letters and quotes passages of
   the report.
 - The Harvard Crimson's account of the report, dated 1 May 2020.
@@ -66,7 +66,7 @@ The report records that others who worked at the Program believed it was reserve
 
 A quotation inside an article inherits the article's grade. When the document can be read directly,
 the row is checked against it and regraded, and any difference between the article's wording and the
-document's is logged as a correction. The [update log](/updates/) lists them.
+document's is logged as a correction.
 
 ## Step 4: grade decisions the site knows through news accounts
 
@@ -76,7 +76,10 @@ two-year restrictions on his research and advising, and said the Program would b
 [@hm-2021-nowak] [@crimson-2021-nowak]. The finding belongs to a Faculty of the University, and its
 state is verified. The row is still A2, because the site read two news accounts and not the
 announcement. The caveat adds that he had the opportunity to participate in the review, kept his
-appointments, continued to teach, and did not respond to the Crimson's request for comment.
+appointments, continued to teach, and did not respond to the Crimson's request for comment. It also
+records that he made a statement the next day, which the Boston Globe and Inside Higher Ed carried
+(Ledger R-13) [@globe-2021-nowak-sanctions] [@ihe-2021-nowak-punished], and that the Globe reported
+a statement from his lawyer (Ledger R-14).
 
 Ledger R-04 shows why the distinction matters. The Crimson reported in May 2023 that a department
 chair had confirmed that his advising and research privileges were restored in March 2023
@@ -89,7 +92,7 @@ time and that Dean Hopi Hoekstra wrote that the Faculty would conduct a formal i
 [@crimson-2026-nowak-leave]. The caveat carries the limits: this is an investigation, not a finding,
 he is not accused of a crime, the reasons are undisclosed, and no outcome appears in the sources
 read. Ledger R-10 records his statement to the Boston Globe that he had no knowledge of Epstein's
-crimes. The grade does not alter any of that.
+crimes.
 
 ## Step 5: keep grade and state apart
 
@@ -115,13 +118,11 @@ of distinct messages or describes content.
 A source can be reliable in general and wrong on one point. The register notes that one 2026 Harvard
 Magazine article misdates the first leave, and that a Crimson photo caption misstates the visit
 count. The site does not downgrade the articles. It declines to use them for those points and says
-so in the register. A grade is a starting presumption about a kind of source. It does not replace
-reading the source.
+so in the register.
 
 ## What the grades do not say
 
 A grade is not a verdict on anyone named in a source. The A1 grade on the cover letter says nothing
 about whether the review's findings were right, and an institution's report about itself is still
-its own account. A lower grade does not mean an account is wrong. Both say only what kind of record
-the reader is holding. For how to cite each kind, see [citing
-sources](/guides/method-citing-sources/).
+its own account. A lower grade does not mean an account is wrong.
+For how to cite each kind, see [citing sources](/guides/method-citing-sources/).

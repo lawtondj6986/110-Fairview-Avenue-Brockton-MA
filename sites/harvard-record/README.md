@@ -20,7 +20,7 @@ To deploy on Vercel, create a separate project and set its **Root Directory** to
 Nothing here should go live until these are done.
 
 - [ ] **Finish checking the sources.** In December 2026 the main pages were rewritten from the sources and
-      checked twice by automated reading (see `docs/progress/2026-12-18.md`). 93 of 102 sources carry a check date.
+      checked twice by automated reading (see `docs/progress/2026-12-18.md`). Run `npm run audit` for the current counts of sources and claims that carry a check date.
       Harvard's 2020 report was read in full on 22 December 2026 in the copy posted by the Boston Globe (Harvard's
       own address refuses automated requests; open it by hand to confirm it serves the same document). Still to do
       by hand: the other sources the status page lists as unreadable, and work through `docs/factcheck/` for the reference content.
@@ -35,7 +35,7 @@ Nothing here should go live until these are done.
 ## Known gaps in this edition
 
 - Harvard's 2020 report was read in the Boston Globe's DocumentCloud copy, not from Harvard's own address, which could not be opened.
-- Two STAT articles from 2026 are readable only above the paywall; any reply from Professor Church in them is unseen.
+- Two STAT articles from 2026 are readable only above the paywall. Professor Church’s reply is read only in the excerpt the Boston Globe published.
 - The 2014 federal findings letter and agreement, the police annual report and one Chronicle article are unread.
 - Clery counts are deliberately not printed.
 - The New York Times article that STAT describes has not been checked against the original.
@@ -47,12 +47,12 @@ The site was populated from the research baseline, then corrected where public s
 
 | Baseline | Site |
 |---|---|
-| Program total "~$9.1–9.2M"; table lists it as post-conviction funding | $9,179,000 is the 2020 review’s total for all of Harvard, 1998–2007. $6.5M went to the Program. Harvard accepted nothing after 2008. |
+| Program total "~$9.1–9.2M"; table lists it as post-conviction funding | $9,179,000 is the 2020 review’s total for all of Harvard, 1998–2007. $6.5M went to the Program. The review found no gifts accepted after the 2008 conviction. |
 | Leon Black "~$7–7.5M to PED" | About $7M from Black, inside $7.5M from all introduced donors. |
 | Black's Kennedy School fellowship as part of the pathway | The fellowship gift is real (2018) but no public record ties it to Epstein. Stated as such. |
 | HMS "listed him as a $75 million active prospect" | A donor *capacity rating*, per one outlet. Not a pledge or solicitation. |
 | Thakuria placed at Harvard Medical School | He was a Massachusetts General Hospital physician, not a Harvard employee. |
-| Nowak "went on leave in 2021" | Leave began May 2020; sanctions and closure March 2021; lifted 2023; second leave February 2026. |
+| Nowak "went on leave in 2021" | Leave began May 2020; sanctions, and the announcement that the Program would close, March 2021; lifted 2023; second leave February 2026. |
 | Reviews "found no research misconduct" | No such finding located either way. Removed. |
 | Repository produced "215–229 children" | About 215 (Plotz). |
 | Bulk kit order "canceled" | Cancelled by the company; correspondence says kits were flown out anyway. |

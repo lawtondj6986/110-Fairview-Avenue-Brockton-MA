@@ -31,9 +31,15 @@ Caveat that must travel with it: The Tech reported that, according to The New Yo
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+## Sentences on the site that cite this source (2)
 
-**1. /comparison/ (Institutional response; MIT)**
+**1. /donor-pathways/**
+
+> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse. A pledge is not a gift. MIT announced on 27 January 2020 that it had selected four nonprofits to receive gifts totalling $850,000, and its review of the year, published that December, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”. These are MIT’s own statements.
+
+- [ ] Supported by the document as written.
+
+**2. /comparison/ (Institutional response; MIT)**
 
 > Joi Ito, the Media Lab’s director, resigned on 7 September 2019 “as Director of the Media Lab and as a professor and employee of the Institute”, in President Reif’s words. President Reif wrote on 10 January 2020 that he had placed a senior faculty member, whom his letter does not name, on leave; MIT’s news release of that day names Professor Lloyd and calls it paid administrative leave. The Tech reported on 13 February 2020 that the head of the physics department had suspended Professor Lloyd’s secondary appointment in physics until a final decision, quoting an email of 4 February; the sources read do not say whether it was restored. In December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022”; the same article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. That article records no comment from him. Both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT on a new review.
 

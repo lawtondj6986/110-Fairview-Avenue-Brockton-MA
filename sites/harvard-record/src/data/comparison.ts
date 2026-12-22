@@ -15,7 +15,7 @@ export const comparison: { columns: string[]; rows: { element: string; cells: Ce
       cells: [
         { text: '$6.5 million in 2003 to help create the Program, within $9,179,000 given to Harvard between 1998 and 2007 (report, pp. 3 and 5).', cites: ['harvard-2020-report', 'bacow-2020'], grade: 'A1' },
         { text: 'One gift of $100,000 in 2002, the earliest of ten gifts totalling $850,000.', cites: ['mit-2020-report', 'techreview-2020-mit'], grade: 'A1' },
-        { text: 'A donation to Professor George Church’s lab from 2005 to 2007, which STAT described as unrestricted funding. The article gives no amount.', cites: ['stat-2019-church'], grade: 'A2' },
+        { text: 'A donation to Professor George Church’s lab from 2005 to 2007, which STAT described as unrestricted funding. STAT gives no amount. A footnote of Harvard’s 2020 report (p. 13) gives $686,000 as the total of Epstein’s earlier gifts to support Professor Church’s work, without dates.', cites: ['stat-2019-church', 'harvard-2020-report'], grade: 'A2' },
       ],
     },
     {

@@ -59,13 +59,16 @@ paragraphs. That produces a third kind of absence, which is really a limit on th
 
 Ledger G-01 records that STAT reported that in summer 2013 a push to prioritize Epstein's Personal
 Genome Project sample set off a crisis in George Church's lab, and that internal pushback stopped
-any special treatment [@stat-2026-tissue]. The caveat reads: article read only in part. The visible
-text does not say who asked for priority and carries no response from Professor Church.
+any special treatment [@stat-2026-tissue]. The caveat says the article was read only in part, and
+that the visible text and an excerpt published by the Boston Globe say only that another member of
+the team was pushing to prioritize the sample, without naming that person.
 
 "The visible text does not say" is exact. "STAT does not say" would be a claim about paragraphs the
 site has not read. The same care applies to a person's reply. The absence of a response in six
-paragraphs is not a refusal to respond. The page says that any reply lies in the part that could not
-be read, and gives the statements of Professor Church that other sources carry.
+paragraphs is not a refusal to respond. An earlier version of this example said the row carried no
+response from Professor Church. Ledger G-23 now records one, read in the Globe's excerpt: that he
+verified the details of the 2013 incident and clarified that he had not personally pushed for
+Epstein to receive any special treatment within his study [@globe-2026-church-tissue].
 
 [Ledger G-02](/ledger/#G-02) is similar. STAT reported that cell lines containing Epstein's DNA were
 created in 2013 as part of the Personal Genome Project, and a STAT subheading says the whereabouts
@@ -80,7 +83,7 @@ insurance [@gina-statute]. The caveat explains that the copy read omits Title I 
 therefore cannot turn this into a statement about what the Act covers. An earlier sentence that did
 so rested on a fact sheet not yet checked, and the page marks that point as not yet checked.
 
-The rule is general. A silence in an extract is a fact about the extract.
+A silence in an extract is a fact about the extract.
 
 ## Step 6: notice absences carried in caveats
 
@@ -91,8 +94,9 @@ Some absences ride in the caveats of activity rows and must be repeated wherever
 - Ledger G-15: SFGate reported that several test kits were ordered in March 2017 as gifts and that
   it is unclear who received them. No recipient is named in any source read.
 - Ledger F-06: STAT reported a donation of unrestricted funding to Professor Church's laboratory
-  from 2005 to 2007. No source read gives the amount, and a figure in the site's first edition is
-  withdrawn.
+  from 2005 to 2007, and gives no amount. A footnote of Harvard's 2020 report gives $686,000 as the
+  total of Epstein's earlier gifts in support of Professor Church's work [@harvard-2020-report]. The
+  report does not date those gifts or say how many there were.
 
 Each of these limits what the activity shows. Dropping the caveat would let a reader fill the gap.
 

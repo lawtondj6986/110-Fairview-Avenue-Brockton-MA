@@ -60,7 +60,7 @@ Also rests on: mit-2020-report
 
 > MIT’s 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
 
-Caveat that must travel with it: The review also concluded that MIT’s president was not aware of the donations and had no role in approving them.
+Caveat that must travel with it: MIT’s news release says the review also concluded that MIT’s president “was not aware that the Institute was accepting donations from a convicted sex offender and accused pedophile, and had no role in approving MIT’s acceptance of the donations.” Reworded on 22 December 2026: this caveat said he “was not aware of the donations”, which is wider than the release’s sentence. For his own statements of September 2019, see M-17.
 
 Also rests on: mit-2020-report
 
@@ -92,7 +92,7 @@ Also rests on: mit-2020-report
 
 **2. /donor-pathways/**
 
-> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse.
+> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse. A pledge is not a gift. MIT announced on 27 January 2020 that it had selected four nonprofits to receive gifts totalling $850,000, and its review of the year, published that December, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”. These are MIT’s own statements.
 
 - [ ] Supported by the document as written.
 

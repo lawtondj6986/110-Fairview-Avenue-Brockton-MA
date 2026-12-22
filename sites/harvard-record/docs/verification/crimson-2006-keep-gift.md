@@ -144,7 +144,7 @@ Also rests on: crimson-2019-ethics-of-fundraising
 
 **8. /before-2008/ (Timeline: Late January 2003)**
 
-> A pledge at a meeting with President Summers. The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. The Crimson had reported in October 2002 that Harvard’s offer of tenure to Professor Nowak was made and accepted in mid-August 2002. The 2003 article records no comment from Mr Summers.
+> A pledge at a meeting with President Summers. The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. Harvard’s 2020 report says the Crimson “and other sources” reported at the time that the gift was part of a $30 million pledge, and: “We found no Harvard record of such a pledge.” The Crimson had reported in October 2002 that Harvard’s offer of tenure to Professor Nowak was made and accepted in mid-August 2002. The 2003 article records no comment from Mr Summers.
 
 - [ ] Supported by the document as written.
 

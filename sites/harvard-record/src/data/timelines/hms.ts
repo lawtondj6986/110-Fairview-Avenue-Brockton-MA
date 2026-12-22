@@ -5,9 +5,9 @@ export const hms: TimelineEvent[] = [
   {
     date: '2005 to 2007', iso: '2005',
     title: 'A donation to the Church laboratory',
-    body: 'STAT reported that Epstein made a donation to Professor George Church’s laboratory from 2005 to 2007. A correction on the article says it was unrestricted funding. The sources read for this page do not give the amount.',
+    body: 'STAT reported that Epstein made a donation to Professor George Church’s laboratory from 2005 to 2007. A correction on the article says it was unrestricted funding. STAT gives no amount. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.” The report does not date those gifts or say how many there were, and STAT’s dates and the report’s figure may not describe exactly the same gifts.',
     kind: 'funding', state: 'activity',
-    cites: [{ id: 'stat-2019-church' }],
+    cites: [{ id: 'stat-2019-church' }, { id: 'harvard-2020-report', loc: 'p. 13, footnote 8' }],
   },
   {
     date: '2006 (date of the related email)', iso: '2006',

@@ -58,7 +58,7 @@ It records this response from you:
 
 5. MIT’s 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: The review also concluded that MIT’s president was not aware of the donations and had no role in approving them.
+   - It adds this caveat: MIT’s news release says the review also concluded that MIT’s president “was not aware that the Institute was accepting donations from a convicted sex offender and accused pedophile, and had no role in approving MIT’s acceptance of the donations.” Reworded on 22 December 2026: this caveat said he “was not aware of the donations”, which is wider than the release’s sentence. For his own statements of September 2019, see M-17.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
 
 6. The Tech reported that MIT’s president, Sally Kornbluth, said in an interview on 11 February 2026 that the Institute’s administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”.

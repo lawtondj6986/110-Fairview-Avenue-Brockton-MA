@@ -14,6 +14,9 @@ import { research } from '../data/research';
 const srcList = Object.values(sources);
 const nSources = srcList.length;
 const nSourcesChecked = srcList.filter((x) => x.checked).length;
+const nPartRead = srcList.filter((x) => !x.checked && x.unreadable && /only the opening paragraphs/.test(x.unreadable)).length;
+const nNotOpened = srcList.filter((x) => !x.checked && x.unreadable).length - nPartRead;
+const nClaimsPending = claims.filter((c) => !c.checked).length;
 const nPrimary = srcList.filter((x) => x.grade === 'A1').length;
 const nClaims = claims.length;
 const nClaimsChecked = claims.filter((c) => c.checked).length;
@@ -25,7 +28,7 @@ const fmt = (n: number) => n.toLocaleString('en-US');
 ---
 <Base
   title="Harvard and Jeffrey Epstein: what the public record shows"
-  description="An independent, source-by-source account of Jeffrey Epstein’s gifts to Harvard, his access to the University after his 2008 conviction, the donors he introduced, and how Harvard responded. Every statement is cited, graded and checked against its source."
+  description="An independent, source-by-source account of Jeffrey Epstein’s gifts to Harvard, his access to the University after his 2008 conviction, the donors he introduced, and how Harvard responded. Every statement is cited and graded, and the status page lists the few not yet checked against their source."
   eyebrow="Independent public-record research"
   lede="Gifts, access, introduced donors and the University’s response, set out from official statements, Harvard’s own review and established reporting. Every statement on these pages names its source, carries a reliability grade, and has been compared with the text of that source."
   reviewed="2026-12-22"
@@ -72,7 +75,7 @@ const fmt = (n: number) => n.toLocaleString('en-US');
     </li>
     <li>
       <h3>Access continued without gifts</h3>
-      <p>The report says it is likely that he visited one research program’s offices more than 40 times between 2010 and 2018, and that he and his assistants had access cards, the keypad code and a key to an office there.<Cite id="harvard-2020-report" loc="pp. 4, 19" /></p>
+      <p>The report says it is likely that he visited one research program’s offices more than 40 times between 2010 and 2018, and that he and his assistants had access cards, the keypad code and a key to an office there.<Cite id="harvard-2020-report" loc="pp. 4, 17–19" /></p>
       <p class="finding-meta"><State s="verified" /> <a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a></p>
     </li>
     <li>
@@ -100,8 +103,7 @@ const fmt = (n: number) => n.toLocaleString('en-US');
   <Callout title="What the record does not show" plain>
     <p>
       The Boston Globe reported in February 2026 that authorities have not accused any Harvard employee of wrongdoing
-      in relation to Epstein’s crimes.<Cite id="globe-2026-spotlight" /> We found no public record of a joint research
-      output, a shared genetic database, or an operating program built on the DNA-related material. Appearing in a
+      in relation to Epstein’s crimes.<Cite id="globe-2026-spotlight" /> None of the sources read for the <a href="/dna-genetics/">DNA record</a> reports a shared genetic database, a research output or an operating program relating the DNA-related items; those sources do not themselves address the question. Appearing in a
       released document, or on this site, is not evidence of wrongdoing.
     </p>
   </Callout>
@@ -177,7 +179,8 @@ const fmt = (n: number) => n.toLocaleString('en-US');
     The record pages were rewritten in December 2026 from the texts of the sources themselves and then checked twice.
     Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and statements
     about it now cite it by page; what changed is listed in the update log.
-    Two STAT articles were readable only in part. If you find an error, <a href="/about/#corrections">tell us</a>;
+    Of the {nSources} sources, {nPartRead} could be read only in part and {nNotOpened} could not be opened, and {nClaimsPending} of the {nClaims} ledger
+    claims carry no check date. All are listed on the <a href="/status/">status page</a>. If you find an error, <a href="/about/#corrections">tell us</a>;
     corrections are logged publicly on the <a href="/updates/">update log</a>.
   </p>
   <p class="small muted sans">{site.disclaimerShort}</p>

@@ -26,7 +26,7 @@ The institution whose public record this site reviews.
 
 The site summarizes the record as follows:
 
-> Published a review of Epstein’s connections in 2020, sanctioned a faculty member and closed a program in 2021, and opened a second review in 2025 that it widened in 2026.
+> Published a review of Epstein’s connections in 2020, sanctioned a faculty member in 2021 and said then that a program would be shut down, and opened a second review in 2025 that it widened in 2026.
 
 It also states what the record does not say:
 

@@ -110,7 +110,7 @@ Also rests on: cnn-2026-thakuria
 
 **7. /harvard-medical-school/ (Timeline: 2005 to 2007)**
 
-> A donation to the Church laboratory. STAT reported that Epstein made a donation to Professor George Church’s laboratory from 2005 to 2007. A correction on the article says it was unrestricted funding. The sources read for this page do not give the amount.
+> A donation to the Church laboratory. STAT reported that Epstein made a donation to Professor George Church’s laboratory from 2005 to 2007. A correction on the article says it was unrestricted funding. STAT gives no amount. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.” The report does not date those gifts or say how many there were, and STAT’s dates and the report’s figure may not describe exactly the same gifts.
 
 - [ ] Supported by the document as written.
 
@@ -122,7 +122,7 @@ Also rests on: cnn-2026-thakuria
 
 **9. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard Medical School)**
 
-> A donation to Professor George Church’s lab from 2005 to 2007, which STAT described as unrestricted funding. The article gives no amount.
+> A donation to Professor George Church’s lab from 2005 to 2007, which STAT described as unrestricted funding. STAT gives no amount. A footnote of Harvard’s 2020 report (p. 13) gives $686,000 as the total of Epstein’s earlier gifts to support Professor Church’s work, without dates.
 
 - [ ] Supported by the document as written.
 

@@ -33,7 +33,7 @@ Also rests on: tech-2020-lloyd-denies
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /comparison/**
 
@@ -41,13 +41,19 @@ Also rests on: tech-2020-lloyd-denies
 
 - [ ] Supported by the document as written.
 
-**2. /comparison/ (Institutional finding; MIT)**
+**2. /donor-pathways/**
+
+> Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he purposefully did not alert MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was placed on paid administrative leave when the findings were published. Professor Lloyd disputed the finding. The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT knew the donor was Epstein and approved the donation with that knowledge. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” that the findings were consistent with the evidence. The post itself was not read.
+
+- [ ] Supported by the document as written.
+
+**3. /comparison/ (Institutional finding; MIT)**
 
 > No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. These are the report’s words as MIT’s news release quotes them. The release says the report concluded that Professor Lloyd purposefully failed to inform MIT that Epstein was the source of the 2012 gifts. Professor Lloyd disputed that in January 2020: The Tech and Inside Higher Ed reported that he wrote that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT “knew that the donor was Epstein and fully approved the donation with this knowledge”. The lawyers who led the investigation replied that they were “fully confident the findings in the Report are consistent with the evidence and information that we collected”. In December 2020 a majority of a faculty panel found that he violated two policies over the 2012 gifts by failing to tell MIT that Epstein was a convicted sex offender; a minority could not conclude either way. The panel did not find that he tried to circumvent MIT’s vetting or sought to conceal the donor’s name.
 
 - [ ] Supported by the document as written.
 
-**3. /comparison/ (What this column rests on; MIT)**
+**4. /comparison/ (What this column rests on; MIT)**
 
 > Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters of 2019 and 2020 and MIT’s announcements, as published by MIT News; and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.
 

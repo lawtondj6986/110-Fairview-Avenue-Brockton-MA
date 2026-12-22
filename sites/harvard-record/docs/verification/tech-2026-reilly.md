@@ -33,9 +33,15 @@ Also rests on: mit-2020-reif-letter-0110, mit-2020-report, tech-2020-lloyd-physi
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+## Sentences on the site that cite this source (2)
 
-**1. /comparison/ (Institutional response; MIT)**
+**1. /donor-pathways/**
+
+> MIT’s Provost announced the outcome on 18 December 2020. A majority of a five-member faculty panel found that, in connection with the 2012 donations, Professor Lloyd violated MIT’s conflict of interest policy by failing to inform MIT that Epstein was a convicted sex offender, and in doing so violated its policy on faculty misconduct. A minority “could not conclude one way or the other” that the conflict of interest policy was violated. The full panel found that he violated no policy in accepting the 2005–2006 gift or the 2017 donation. It did not find that he tried to circumvent MIT’s vetting process or that he sought to conceal the donor’s name. The Provost imposed five years of restrictions on his compensation, on soliciting donors and foundations, on advising first-year undergraduates and on other faculty privileges, and required him to undergo training on professional conduct “before resuming certain activities on campus, including teaching.” The Provost wrote that Professor Lloyd knew the outcome would be made public and “understands and accepts” that it should be. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.” The sources read do not say whether the five years of restrictions have ended.
+
+- [ ] Supported by the document as written.
+
+**2. /comparison/ (Institutional response; MIT)**
 
 > Joi Ito, the Media Lab’s director, resigned on 7 September 2019 “as Director of the Media Lab and as a professor and employee of the Institute”, in President Reif’s words. President Reif wrote on 10 January 2020 that he had placed a senior faculty member, whom his letter does not name, on leave; MIT’s news release of that day names Professor Lloyd and calls it paid administrative leave. The Tech reported on 13 February 2020 that the head of the physics department had suspended Professor Lloyd’s secondary appointment in physics until a final decision, quoting an email of 4 February; the sources read do not say whether it was restored. In December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022”; the same article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. That article records no comment from him. Both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT on a new review.
 

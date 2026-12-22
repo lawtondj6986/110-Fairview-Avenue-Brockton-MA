@@ -239,7 +239,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **14. /**
 
-> The Boston Globe reported in February 2026 that authorities have not accused any Harvard employee of wrongdoing in relation to Epstein’s crimes. We found no public record of a joint research output, a shared genetic database, or an operating program built on the DNA-related material. Appearing in a released document, or on this site, is not evidence of wrongdoing.
+> The Boston Globe reported in February 2026 that authorities have not accused any Harvard employee of wrongdoing in relation to Epstein’s crimes. None of the sources read for the DNA record reports a shared genetic database, a research output or an operating program relating the DNA-related items; those sources do not themselves address the question. Appearing in a released document, or on this site, is not evidence of wrongdoing.
 
 - [ ] Supported by the document as written.
 

@@ -22,7 +22,10 @@ Laid out by date, the items in the current ledger are these.
 - Summer 2013. STAT reported that a push to prioritize his sample set off a crisis in George
   Church's lab, and that internal pushback stopped any special treatment (Ledger G-01)
   [@stat-2026-tissue]. Documented activity. The article was read only in part. The visible text does
-  not say who asked for priority and carries no response from Professor Church.
+  not say who asked for priority. Professor Church's response, read in an excerpt published by the
+  Boston Globe, is in Ledger G-23: he verified the details of the incident and clarified that he had
+  not personally pushed for Epstein to receive any special treatment within his study
+  [@globe-2026-church-tissue].
 - 2013. STAT reported that cell lines containing his DNA were created as part of the same study
   (Ledger G-02) [@stat-2026-mystery]. Documented activity, from one outlet, read only in part.
 - June 2014. An invoice from Dr Thakuria included an initial $2,000 for exome and fibroblast

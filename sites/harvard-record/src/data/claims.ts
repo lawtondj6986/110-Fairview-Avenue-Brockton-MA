@@ -1179,8 +1179,8 @@ export const claims: Claim[] = [
     id: 'M-05', page: '/donor-pathways/', topic: 'MIT',
     claim: 'Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.',
     state: 'verified', grade: 'A1', sources: ['mit-2020-report', 'mit-2020-lloyd'],
-    caveat: 'Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly.',
-    checked: '2026-12-18',
+    caveat: 'Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly. Cross-references added on 22 December 2026: MIT’s president wrote that Mr Ito resigned as a professor and employee as well as director (M-16); MIT said donations totalling $850,000 were made (M-15); Professor Lloyd disputed the report’s finding about him (M-10); and The Tech reported in 2026 that he has continued to teach (M-18).',
+    checked: '2026-12-22',
   },
   {
     id: 'M-06', page: '/donor-pathways/', topic: 'MIT',
@@ -1193,8 +1193,8 @@ export const claims: Claim[] = [
     id: 'M-07', page: '/donor-pathways/', topic: 'MIT',
     claim: 'MIT’s 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.',
     state: 'verified', grade: 'A1', sources: ['mit-2020-report', 'techreview-2020-mit'],
-    caveat: 'The review also concluded that MIT’s president was not aware of the donations and had no role in approving them.',
-    checked: '2026-12-18',
+    caveat: 'MIT’s news release says the review also concluded that MIT’s president “was not aware that the Institute was accepting donations from a convicted sex offender and accused pedophile, and had no role in approving MIT’s acceptance of the donations.” Reworded on 22 December 2026: this caveat said he “was not aware of the donations”, which is wider than the release’s sentence. For his own statements of September 2019, see M-17.',
+    checked: '2026-12-22',
   },
   {
     id: 'M-08', page: '/donor-pathways/', topic: 'MIT',

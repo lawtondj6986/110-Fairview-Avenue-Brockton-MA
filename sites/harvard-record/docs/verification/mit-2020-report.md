@@ -70,7 +70,7 @@ Also rests on: techreview-2020-mit
 
 > Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
 
-Caveat that must travel with it: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly.
+Caveat that must travel with it: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly. Cross-references added on 22 December 2026: MIT’s president wrote that Mr Ito resigned as a professor and employee as well as director (M-16); MIT said donations totalling $850,000 were made (M-15); Professor Lloyd disputed the report’s finding about him (M-10); and The Tech reported in 2026 that he has continued to teach (M-18).
 
 Also rests on: mit-2020-lloyd
 
@@ -83,7 +83,7 @@ Also rests on: mit-2020-lloyd
 
 > MIT’s 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
 
-Caveat that must travel with it: The review also concluded that MIT’s president was not aware of the donations and had no role in approving them.
+Caveat that must travel with it: MIT’s news release says the review also concluded that MIT’s president “was not aware that the Institute was accepting donations from a convicted sex offender and accused pedophile, and had no role in approving MIT’s acceptance of the donations.” Reworded on 22 December 2026: this caveat said he “was not aware of the donations”, which is wider than the release’s sentence. For his own statements of September 2019, see M-17.
 
 Also rests on: techreview-2020-mit
 
@@ -190,13 +190,13 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **8. /donor-pathways/**
 
-> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse.
+> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse. A pledge is not a gift. MIT announced on 27 January 2020 that it had selected four nonprofits to receive gifts totalling $850,000, and its review of the year, published that December, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”. These are MIT’s own statements.
 
 - [ ] Supported by the document as written.
 
 **9. /donor-pathways/**
 
-> Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he purposefully did not alert MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was placed on paid administrative leave when the findings were published.
+> Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he purposefully did not alert MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was placed on paid administrative leave when the findings were published. Professor Lloyd disputed the finding. The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT knew the donor was Epstein and approved the donation with that knowledge. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” that the findings were consistent with the evidence. The post itself was not read.
 
 - [ ] Supported by the document as written.
 

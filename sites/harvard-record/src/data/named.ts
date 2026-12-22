@@ -149,7 +149,7 @@ export const named: Named[] = [
   {
     name: 'Harvard University', sort: 'Harvard', role: 'institution',
     why: 'The institution whose public record this site reviews.',
-    recordSays: 'Published a review of Epstein’s connections in 2020, sanctioned a faculty member and closed a program in 2021, and opened a second review in 2025 that it widened in 2026.',
+    recordSays: 'Published a review of Epstein’s connections in 2020, sanctioned a faculty member in 2021 and said then that a program would be shut down, and opened a second review in 2025 that it widened in 2026.',
     recordDoesNotSay: 'No findings from the second review had been published when the pages were last reviewed.',
     claims: ['F-03', 'R-02', 'R-03', 'R-05'], pages: ['/program-for-evolutionary-dynamics/', '/harvard-medical-school/', '/donor-pathways/', '/campus-safety/'],
   },

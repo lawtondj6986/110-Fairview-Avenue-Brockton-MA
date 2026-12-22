@@ -33,7 +33,7 @@ Also rests on: mit-2020-nonprofits, mit-2020-faq
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
 **1. /comparison/**
 
@@ -41,7 +41,13 @@ Also rests on: mit-2020-nonprofits, mit-2020-faq
 
 - [ ] Supported by the document as written.
 
-**2. /comparison/ (What was done with the money; MIT)**
+**2. /donor-pathways/**
+
+> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse. A pledge is not a gift. MIT announced on 27 January 2020 that it had selected four nonprofits to receive gifts totalling $850,000, and its review of the year, published that December, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”. These are MIT’s own statements.
+
+- [ ] Supported by the document as written.
+
+**3. /comparison/ (What was done with the money; MIT)**
 
 > President Reif wrote on 22 August 2019: “we will commit an amount equal to the funds MIT received from any Epstein foundation to an appropriate charity that benefits his victims or other victims of sexual abuse.” He then put the total at approximately $800,000; the review found $850,000. On 27 January 2020 MIT announced that it had selected four nonprofits “to receive gifts totaling $850,000”. MIT’s review of the year, published on 22 December 2020, says: “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”.
 

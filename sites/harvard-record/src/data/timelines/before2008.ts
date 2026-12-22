@@ -5,9 +5,9 @@ export const before2008: TimelineEvent[] = [
   {
     date: '1990 or 1991 (accounts differ)', iso: '1990',
     title: 'A donation for Harvard Hillel’s building',
-    body: 'The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. The accounts are set side by side on this page and not resolved.',
+    body: 'The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year.',
     kind: 'funding',
-    cites: [{ id: 'crimson-2026-hillel' }, { id: 'crimson-2019-bacow-announce' }, { id: 'crimson-2003-mogul-donor' }, { id: 'crimson-2018-epstein-ties' }],
+    cites: [{ id: 'crimson-2026-hillel' }, { id: 'crimson-2019-bacow-announce' }, { id: 'crimson-2003-mogul-donor' }, { id: 'crimson-2018-epstein-ties' }, { id: 'crimson-2019-wexner-hillel' }],
   },
   {
     date: 'October 1992', iso: '1992-10',
@@ -47,16 +47,16 @@ export const before2008: TimelineEvent[] = [
   {
     date: 'Late January 2003', iso: '2003-01',
     title: 'A pledge at a meeting with President Summers',
-    body: 'The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. The Crimson had reported in October 2002 that Harvard’s offer of tenure to Professor Nowak was made and accepted in mid-August 2002. The 2003 article records no comment from Mr Summers.',
+    body: 'The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. Harvard’s 2020 report says the Crimson “and other sources” reported at the time that the gift was part of a $30 million pledge, and: “We found no Harvard record of such a pledge.” The Crimson had reported in October 2002 that Harvard’s offer of tenure to Professor Nowak was made and accepted in mid-August 2002. The 2003 article records no comment from Mr Summers.',
     kind: 'funding', state: 'intent',
-    cites: [{ id: 'crimson-2003-magnate-30m' }, { id: 'crimson-2006-keep-gift' }, { id: 'crimson-2002-lures-specialist' }],
+    cites: [{ id: 'crimson-2003-magnate-30m' }, { id: 'crimson-2006-keep-gift' }, { id: 'harvard-2020-report', loc: 'p. 5' }, { id: 'crimson-2002-lures-specialist' }],
   },
   {
     date: '2003', iso: '2003',
     title: '$6.5 million for the Program for Evolutionary Dynamics',
     body: 'The largest gift, $6.5 million, helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak.',
     kind: 'funding', state: 'verified',
-    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 5' }, { id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
   },
   {
     date: 'September 2003 to November 2005', iso: '2003-09-17',
