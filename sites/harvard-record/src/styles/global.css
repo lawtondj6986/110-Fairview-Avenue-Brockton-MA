@@ -291,7 +291,7 @@ dl.terms dd { margin: 0.15rem 0 0; font-size: 0.93rem; color: var(--muted); }
 .pager .next { text-align: right; }
 @media (max-width: 36rem) { .pager { grid-template-columns: 1fr; } .pager .next { text-align: left; } }
 pre { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1rem 1.1rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; overflow-wrap: anywhere; }
 :not(pre) > code { background: var(--tint); padding: 0.1em 0.3em; border-radius: 3px; }
 .search-results { list-style: none; padding: 0; margin: 1.5rem 0; }
 .search-results li { padding: 0.9rem 0; border-bottom: 1px solid var(--rule); margin: 0; }
