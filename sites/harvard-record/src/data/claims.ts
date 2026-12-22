@@ -1450,4 +1450,34 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['crimson-2026-rally-against-sexual-violence'],
     caveat: 'A passing description in an article on another subject. An open investigation is not a finding. The article records no comment from him.',
   },
+  {
+    id: 'H-28', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'The Crimson reported on 9 April 2026 that President Alan Garber told a closed-door session of the Faculty of Arts and Sciences that a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”',
+    state: 'verified', grade: 'A2', sources: ['crimson-2026-garber-faculty-emeritus'],
+    caveat: 'Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source checked confirms that the retirement took effect.',
+  },
+  {
+    id: 'H-29', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'The Crimson reported on 17 April 2026 that a working group within the Council on Academic Freedom at Harvard was pressing senior administrators to change how the University investigates professors, after investigations that the Crimson said included “inquiries tied to faculty connections with” Epstein; a co-president said: “It is not a formal Harvard process.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-cafh-investigations'],
+    caveat: 'A faculty group’s effort, described as at an early stage, not a University process. The quoted statements name no particular investigation and the article reports no finding that any investigation was unfair. A Harvard spokesperson did not respond to the Crimson’s request for comment.',
+  },
+  {
+    id: 'N-28', page: '/document-releases/', topic: 'Document releases',
+    claim: 'On resigning from the OpenAI board on 19 November 2025 Lawrence Summers wrote: “In line with my announcement to step away from my public commitments, I have also decided to resign from the board of OpenAI.” The Crimson reported that he withdrew from the Group of 30 on 21 November 2025, according to a spokesperson, having been a member since 1997.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-summers-openai', 'crimson-2025-summers-g30'],
+    caveat: 'Adds his own statement and a date to N-07. The Group of 30 date is read from “on Friday” in an article dated from its web address. That article quotes his statement of 17 November and no new one.',
+  },
+  {
+    id: 'P-29', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Crimson reported on 11 September 2026, from Harvard’s tax filings, that Harvard owned all of Island C-III Atlantic Holdings LLC in fiscal year 2025, with roughly $1.4 million in end-of-year assets, and that a 2014 securities filing identifies Andrew Farkas as an executive officer and promoter of the investment.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-endowment-investments'],
+    caveat: 'The article does not say the investment is connected to Epstein. The Crimson wrote: “Farkas has not been accused of participating in Epstein’s crimes.” A Harvard Management Company spokesperson declined to comment, writing: “HMC does not comment on individual investments.” The article records no comment from Mr Farkas. We cannot tell whether this is one of the entities in P-23. The filings were not read.',
+  },
+  {
+    id: 'R-12', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
+    claim: 'The Crimson’s report of 25 February 2026 says that “Harvard placed” Professor Nowak on leave and that a panel of the Faculty Conduct Committee reviewed the new material and recommended a formal inquiry; a Crimson article of 17 April 2026 says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-nowak-leave', 'crimson-2026-cafh-investigations'],
+    caveat: 'The two articles describe the Committee’s part differently and the difference is not resolved. The later article is a passing description in a report on another subject. An open investigation is not a finding (R-06).',
+  },
 ];

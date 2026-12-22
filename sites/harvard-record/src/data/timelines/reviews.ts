@@ -66,6 +66,20 @@ export const reviews: TimelineEvent[] = [
     cites: [{ id: 'hm-2026-summers' }, { id: 'crimson-2026-nowak-leave' }],
   },
   {
+    date: '9 April 2026', iso: '2026-04-09',
+    title: 'Summers will not hold emeritus status',
+    body: 'The Crimson reported that President Alan Garber told a closed-door session of the Faculty of Arts and Sciences that a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.” The article gives no reason and does not say the decision was made in connection with the review. It records no response from Mr. Summers.',
+    kind: 'response', state: 'verified',
+    cites: [{ id: 'crimson-2026-garber-faculty-emeritus' }],
+  },
+  {
+    date: '17 April 2026', iso: '2026-04-17',
+    title: 'Faculty working group on how professors are investigated',
+    body: 'The Crimson reported that a working group within the Council on Academic Freedom at Harvard was pressing senior administrators to change how the University investigates professors, after investigations that included “inquiries tied to faculty connections with” Epstein. A co-president said: “It is not a formal Harvard process.” A Harvard spokesperson did not respond to the Crimson’s request for comment.',
+    kind: 'record', state: 'activity',
+    cites: [{ id: 'crimson-2026-cafh-investigations' }],
+  },
+  {
     date: '1 May 2026', iso: '2026-05-01',
     title: 'Reporting on development-office records',
     body: 'The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, 47 contact reports, annual mailings to Epstein from 2009 to 2018, and a 2012 donor capacity rating. The Crimson reported that the 2020 report did not mention the rating or the annual mailings and did not explicitly discuss the contact reports. The records do not show any gift accepted after 2008. Harvard declined to comment on the records and said the current review would include more than 3 million Department of Justice documents.',
