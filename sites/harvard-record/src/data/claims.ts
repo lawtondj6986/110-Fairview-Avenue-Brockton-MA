@@ -185,6 +185,7 @@ export const claims: Claim[] = [
     claim: 'The Crimson reported, from the report, that at the request of Epstein’s publicist the Program posted links to his foundations’ websites and in 2014 added a page about him, both approved by Professor Nowak. Harvard Magazine, quoting the report, says the page was taken down after sexual assault survivor advocates contacted the Program and President Faust’s office in October 2014.',
     state: 'verified', grade: 'A2', sources: ['crimson-2020-report', 'hm-2020-report'],
     caveat: 'The sources read do not give the year the links were posted. The Crimson reported that investigators found no evidence that University or Faculty administrators knew of the postings.',
+    checked: '2026-12-22',
   },
   {
     id: 'A-05', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
@@ -917,6 +918,7 @@ export const claims: Claim[] = [
     claim: 'CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-donations', 'globe-2026-spotlight'],
     caveat: 'Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18. Moved from /donor-pathways/ to this page.',
+    checked: '2026-12-22',
   },
   {
     id: 'D-10', page: '/donor-pathways/', topic: 'Introduced donors',
@@ -1011,7 +1013,6 @@ export const claims: Claim[] = [
     id: 'G-12', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'Joseph Thakuria told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria', 'stat-2026-mystery'],
-    checked: '2026-12-18',
   },
   {
     id: 'G-13', page: '/harvard-medical-school/', topic: 'Genetics',
@@ -1039,7 +1040,6 @@ export const claims: Claim[] = [
     claim: 'STAT reported that somebody appears to have altered the Personal Genome Project profile page believed to belong to Epstein to indicate that he gave consent on 31 January 2026.',
     state: 'activity', grade: 'A2', sources: ['stat-2026-mystery'],
     caveat: 'Both hedges are STAT’s. Article read only in part. One outlet.',
-    checked: '2026-12-18',
   },
   {
     id: 'G-17', page: '/harvard-medical-school/', topic: 'Genetics',

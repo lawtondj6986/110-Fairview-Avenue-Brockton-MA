@@ -131,6 +131,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Quotes and summarises the report. Date taken from the URL. Refers to “22 gifts”; a 2026 Crimson article says 26.',
+    checked: '2026-12-22',
   },
   'crimson-2021-nowak': {
     title: 'Gay Levies Sanctions Against Prof. Nowak for Contacts With Jeffrey Epstein',
@@ -563,6 +564,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Page title: “Exclusive: Harvard cut off Epstein donations, but emails reveal his influence continued years later”.',
+    checked: '2026-12-22',
   },
   'crimson-2019-gift-review': {
     title: 'Bacow Says Harvard Conducting \'More Substantial Review\' of Gift Policies',
