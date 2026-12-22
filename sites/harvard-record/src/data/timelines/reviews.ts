@@ -19,7 +19,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: '7 October 2019', iso: '2019-10-07',
     title: 'The President says an outside law firm is assisting',
-    body: 'President Bacow told the Crimson in an interview that Harvard had hired the Boston law firm Foley Hoag to help with the review. The Crimson wrote that he “declined to commit the University to releasing the results of the review after it is completed.” In November he gave no completion date.',
+    body: 'President Bacow told the Crimson in an interview that an outside law firm was assisting the review; the Crimson reported that the University had hired the Boston law firm Foley Hoag. The Crimson wrote that he “declined to commit the University to releasing the results of the review after it is completed.” In November he gave no completion date.',
     kind: 'response',
     cites: [{ id: 'crimson-2019-bacow-external-review' }, { id: 'crimson-2019-gift-review' }],
   },

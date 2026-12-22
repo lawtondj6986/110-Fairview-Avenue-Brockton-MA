@@ -1660,8 +1660,8 @@ export const claims: Claim[] = [
   {
     id: 'B-36', page: '/before-2008/', topic: 'Access',
     claim: 'The Boston Globe reported that in his application for a second year as a Visiting Fellow Epstein wrote that he planned to study the “derivation of ‘power’ (Why does everybody want it?) in an ecological social system that would include variables for reputation, trust or awe, and the inherent strategically diverse tactics of deception.”',
-    state: 'verified', grade: 'A2', sources: ['globe-2020-report'],
-    caveat: 'The application’s words, quoted from the report by the Boston Globe; the report itself was not read.',
+    state: 'activity', grade: 'A2', sources: ['globe-2020-report'],
+    caveat: 'The application’s words as the Boston Globe quotes them in its article on the report. The Globe does not say in terms that it took them from the report; neither the report nor the application was read.',
   },
   {
     id: 'B-37', page: '/before-2008/', topic: 'Access',
@@ -1672,7 +1672,7 @@ export const claims: Claim[] = [
   {
     id: 'B-38', page: '/before-2008/', topic: 'Access',
     claim: 'The Boston Globe reported that, according to Harvard’s 2020 report, Dr Stephen Kosslyn told Harvard’s investigators that Epstein “was barely ever around” during his fellowship, and that Dr Kosslyn did not respond to the Globe’s request for comment on 1 May 2020.',
-    state: 'verified', grade: 'A2', sources: ['globe-2020-report'],
+    state: 'activity', grade: 'A2', sources: ['globe-2020-report'],
     caveat: 'The phrase is the report’s account of what he said, quoted from the report by the Boston Globe; the report itself was not read.',
   },
   {
@@ -1707,7 +1707,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'A-15', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
-    claim: 'The Boston Globe wrote, citing Harvard’s 2020 report, that Epstein “decorated it with his own rug and photographs”, of Office 610, and that Professor Nowak allowed him to use the group’s offices “to host dinners and meet with Harvard faculty, area academics, and political figures when he was in town”.',
+    claim: 'The Boston Globe wrote of Office 610 that Epstein “decorated it with his own rug and photographs”; that sentence names no source of its own, and the sentences on either side of it cite Harvard’s 2020 report. It wrote, citing the report, that Professor Nowak allowed him to use the group’s offices “to host dinners and meet with Harvard faculty, area academics, and political figures when he was in town”.',
     state: 'activity', grade: 'A2', sources: ['globe-2020-report'],
     caveat: 'The Globe’s wording, attributed by the Globe to the report; not a quotation from the report, which was not read.',
   },
@@ -1719,9 +1719,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'R-13', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
-    claim: 'Professor Nowak made a statement on 26 March 2021. The Boston Globe reported that he said the events of the past year had “caused great and productive reflection on my part,” and Inside Higher Ed, relaying the Associated Press, printed the sentence: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”',
+    claim: 'Professor Nowak made a statement on 26 March 2021. The Boston Globe reported that he said the events of the past year had “caused great and productive reflection on my part,” and Inside Higher Ed, in a short item that credits the Associated Press for the news of the sanctions, printed the sentence: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”',
     state: 'activity', grade: 'A2', sources: ['globe-2021-nowak-sanctions', 'ihe-2021-nowak-punished'],
-    caveat: 'Added on 22 December 2026 as a correction: the site had recorded only that he did not respond to the Crimson in March 2021. A record of what he said. The Globe prints the sentence with an omission; Inside Higher Ed prints it in full from the Associated Press, whose report was not read.',
+    caveat: 'Added on 22 December 2026 as a correction: the site had recorded only that he did not respond to the Crimson in March 2021. A record of what he said. The Globe prints the sentence with an omission; Inside Higher Ed prints it in full. Its item credits the Associated Press for the sanctions but does not say where it took the statement from; the Associated Press report was not read.',
   },
   {
     id: 'R-14', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
@@ -1737,7 +1737,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'H-31', page: '/harvard-reviews/', topic: 'Harvard reviews',
-    claim: 'In an interview on Monday 7 October 2019 President Bacow told the Crimson that Harvard had hired the law firm Foley Hoag to assist the Office of the General Counsel’s review; the Crimson wrote that he “declined to commit the University to releasing the results of the review after it is completed.”',
+    claim: 'In an interview on Monday 7 October 2019 President Bacow told the Crimson that an external law firm was assisting the Office of the General Counsel’s review; the Crimson reported that the University had hired the Boston firm Foley Hoag, and wrote that he “declined to commit the University to releasing the results of the review after it is completed.”',
     state: 'activity', grade: 'A2', sources: ['crimson-2019-bacow-external-review'],
     caveat: 'He said: “I don’t know what the results of the review will be,” and “We’ll make that decision when the time comes.” Harvard published the report on 1 May 2020 (H-03, H-05).',
   },

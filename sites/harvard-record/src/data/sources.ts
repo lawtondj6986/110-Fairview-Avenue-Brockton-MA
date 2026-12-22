@@ -1699,7 +1699,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for passages it quotes from the report (a footnote on off-campus contact, the second Visiting Fellow application, a remark attributed to Dr Kosslyn), for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was not read.',
+    note: 'Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was not read.',
   },
   'globe-2020-seven-things': {
     title: '7 things to know about the report on Jeffrey Epstein’s ties to Harvard',
@@ -1849,7 +1849,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Cited on /harvard-reviews/ only for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer. Its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/.',
+    note: 'Cited on /harvard-reviews/ only for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer. Its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.',
   },
   'crimson-2025-maxwell-interview': {
     title: '[Article of 2 September 2025 on the Justice Department’s release of the transcript of an interview with Ghislaine Maxwell, cited only for three passages about people already named on this site]',

@@ -199,7 +199,7 @@ export const named: Named[] = [
   {
     name: 'Lawrence S. Bacow', sort: 'Bacow', role: 'institution',
     why: 'Harvard’s president in 2019 and 2020; announced and released the first review.',
-    recordSays: 'He asked for the review, published the report on 1 May 2020 and wrote that he profoundly regretted Harvard’s past association with Epstein. The Crimson reported that in an interview on 7 October 2019 he said Harvard had hired Foley Hoag to assist the review and declined to commit to releasing its results, and that on 4 May 2021 he told a faculty meeting that fundraising deans across the schools now report to the Vice President for Alumni Affairs and Development.',
+    recordSays: 'He asked for the review, published the report on 1 May 2020 and wrote that he profoundly regretted Harvard’s past association with Epstein. The Crimson reported that in an interview on 7 October 2019 he said an outside law firm, which it identified as Foley Hoag, was assisting the review, and that he declined to commit to releasing its results, and that on 4 May 2021 he told a faculty meeting that fundraising deans across the schools now report to the Vice President for Alumni Affairs and Development.',
     recordDoesNotSay: 'The General Counsel’s letter notes that no senior official in office in 2020 had made decisions about accepting gifts from Epstein.',
     response: 'Of the earlier gift-review policies he told the faculty in May 2021, as the Crimson reported: “they failed us here”.',
     claims: ['R-01', 'R-02', 'F-05', 'H-01', 'H-02', 'H-31', 'H-36'], pages: ['/program-for-evolutionary-dynamics/', '/harvard-reviews/'],
@@ -266,7 +266,7 @@ export const named: Named[] = [
   {
     name: 'Foley Hoag', sort: 'Foley Hoag', role: 'institution',
     why: 'Outside law firm that worked on the 2020 review.',
-    recordSays: 'The Crimson and the FAS Dean’s letter identify it as the outside counsel. President Bacow told the Crimson on 7 October 2019 that Harvard had hired the firm to help with the review.',
+    recordSays: 'The Crimson and the FAS Dean’s letter identify it as the outside counsel. The Crimson reported after its interview with President Bacow on 7 October 2019 that the University had hired the firm to help with the review, and quoted him as calling it “one of the more prominent firms in Boston”.',
     recordDoesNotSay: 'Nothing about its individual lawyers is stated on this page.',
     claims: ['H-03', 'H-31'], pages: ['/harvard-reviews/'],
   },
@@ -302,7 +302,7 @@ export const named: Named[] = [
   },
   {
     name: 'Alan M. Dershowitz', sort: 'Dershowitz', role: 'faculty',
-    why: 'Harvard Law School professor emeritus who was Epstein’s lawyer; named only for what the Crimson reported from the released emails, for a congressional request for his testimony in that capacity, and for what he told the Crimson in 2003 and 2018 about Epstein and Harvard.',
+    why: 'Harvard Law School professor emeritus who was Epstein’s lawyer; named only for what the Crimson reported from the released emails, for a congressional request for his testimony in that capacity, and for what he told the Crimson in 2003 and 2018, and the Boston Globe in 2019, about Epstein and Harvard.',
     recordSays: 'The Crimson reported messages with Epstein as late as spring 2019, largely forwarded articles. The House Oversight Committee asked him in June 2026 to sit for an interview; in July 2026 he said his attorneys had told him he could not legally testify. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by that committee. The Crimson described him in 2003 as Epstein’s friend, reported that Epstein had introduced him to Stephen Kosslyn, with whom he then taught a course, and quoted him as saying of the 2003 gift, which he said Epstein had been “very anxious” to make anonymously, that “the school put some pressure on him to do it”; the article presents this as pressure to make the gift public.',
     recordDoesNotSay: 'His 2003 remarks were made three years before the 2006 charges. The Crimson has reported that he was never charged with wrongdoing related to Epstein. The sources checked record no finding or action by Harvard concerning him, and do not report that an interview has taken place. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry.',
     response: 'He told the Crimson in December 2018: “None of us ever, ever suspected that he had any connection with anybody underage.” He said his personal relationship with Epstein ended after the 2007 plea agreement: “Epstein and I did not get along personally after I represented him and helped get the deal.” He said he was “happy to appear” before the committee and remained eager to testify. He told the Boston Globe in June 2026: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” Of the birthday album, the Crimson reported that he had said he “very possibly” sent Epstein a card but had “no recollection of it”, and that he did not respond to its request for comment in September 2025. On the seminars and his professional relationship, he told the Boston Globe in July 2019 that the seminars at One Brattle Square were “very intellectual, very academic”, and: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”',
@@ -428,7 +428,7 @@ export const named: Named[] = [
     why: 'The Harvard school whose main building carries Leslie Wexner’s name.',
     recordSays: 'Its dean announced Harvard’s June 2026 decision not to remove the name, a set of programmes, and in November 2026 a working group on contextualisation.',
     recordDoesNotSay: 'The denaming decision was the University’s, made before any school-level review. No outcome of the working group is recorded.',
-    response: 'A spokesperson wrote to the Crimson in May 2020 that donors’ gifts “have enabled Harvard Kennedy School to provide hundreds of student scholarships, hire additional faculty, and transform the physical campus for 21st century learning,”. The Crimson wrote then that the Center for Public Leadership and the School “have not publicly acknowledged their donors’ ties to Epstein or students’ concerns.”',
+    response: 'A spokesperson wrote to the Crimson in May 2020 that donors’ gifts “have enabled Harvard Kennedy School to provide hundreds of student scholarships, hire additional faculty, and transform the physical campus for 21st century learning,”. The spokesperson also noted, the Crimson reported, that the School’s dean and the Center’s director had taken part in discussions with Kennedy School affiliates, including students, about the donations. The Crimson wrote then that the Center for Public Leadership and the School “have not publicly acknowledged their donors’ ties to Epstein or students’ concerns.”',
     claims: ['P-05', 'P-06', 'P-07', 'P-20', 'P-26', 'P-30'], pages: ['/donors-and-community/'],
   },
   {
