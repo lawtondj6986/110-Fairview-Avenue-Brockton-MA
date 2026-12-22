@@ -10,8 +10,8 @@ const pageFiles = import.meta.glob('../pages/*.astro', { query: '?raw', import: 
 const titles: Record<string, string> = {
   '/': 'Overview',
   '/program-for-evolutionary-dynamics/': 'Program for Evolutionary Dynamics',
-  '/harvard-medical-school/': 'Harvard Medical School, Church and Thakuria',
-  '/donor-pathways/': 'Donor influence and introduced funding',
+  '/harvard-medical-school/': 'Harvard Medical School and the Personal Genome Project',
+  '/donor-pathways/': 'Donors Epstein introduced: what the reviews found',
   '/dna-genetics/': 'The DNA and genetics record',
   '/campus-safety/': 'Campus safety and sexual misconduct',
   '/comparison/': 'Cross-institutional comparison',

@@ -27,7 +27,7 @@ const pending = claims.filter((c) => !c.checked).length;
   <Callout title="Verification status">
     <p>{pending} of {claims.length} claims are pending a check against the original documents. A claim is marked checked only when every source listed for it has been opened and read.</p>
   </Callout>
-  <p class="small sans">Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. How to read the columns: <a href="/methodology/">methodology</a>.</p>
+  <p class="small sans">Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. The first line of each file is a notice, not data. How to read the columns: <a href="/methodology/">methodology</a>.</p>
 
   <form class="ledger-filter full" data-ledger-filter hidden onsubmit="return false" aria-label="Filter the claims">
     <div>

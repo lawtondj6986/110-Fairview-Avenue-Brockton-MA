@@ -16,7 +16,7 @@ present them as one undertaking. This example shows why.
 
 Laid out by date, the items in the current ledger are these.
 
-- By summer 2013. Joseph Thakuria told CNN that Epstein was enrolled in the Personal Genome Project
+- By summer 2013. A physician, whom the Medical School page names once, told CNN that Epstein was enrolled in the Personal Genome Project
   as a research subject, and STAT reported that released documents showed he had been a participant
   (Ledger G-12) [@cnn-2026-thakuria]. Documented activity.
 - Summer 2013. STAT reported that a push to prioritize his sample set off a crisis in George
@@ -28,7 +28,7 @@ Laid out by date, the items in the current ledger are these.
   [@globe-2026-church-tissue].
 - 2013. STAT reported that cell lines containing his DNA were created as part of the same study
   (Ledger G-02) [@stat-2026-mystery]. Documented activity, from one outlet, read only in part.
-- June 2014. An invoice from Dr Thakuria included an initial $2,000 for exome and fibroblast
+- June 2014. An invoice from the physician included an initial $2,000 for exome and fibroblast
   sequencing, and Epstein's staff sent a $2,000 check the same day ([Ledger G-03](/ledger/#G-03))
   [@cnn-2026-thakuria]. Documented activity. CNN does not say whether results were delivered. The
   same invoice priced further projects to a total of $193,400, and CNN did not find a record of
@@ -36,8 +36,8 @@ Laid out by date, the items in the current ledger are these.
 - March 2017. SFGate reported that Epstein's former executive assistant ordered several 23andMe kits
   from Amazon as gifts, and that it is unclear who received them (Ledger G-15) [@sfgate-2026-kits].
   Documented activity.
-- Summer 2017. SFGate reported that the assistant attempted to order 30 kits for Sultan Ahmed bin
-  Sulayem, and that the company asked about the order and cancelled it around July 2017 ([Ledger
+- Summer 2017. SFGate reported that the assistant attempted to order 30 kits for a business
+  executive based in Dubai, and that the company asked about the order and cancelled it around July 2017 ([Ledger
   G-08](/ledger/#G-08)) [@sfgate-2026-kits]. Documented activity. The stated purpose was ancestry
   gifts for co-workers.
 - November 2022. The Government of the Virgin Islands, announcing a settlement, said it had alleged
@@ -64,11 +64,11 @@ intent, and one is a second-hand report graded B2.
 The method's central test is whether any source relates the items to one another. Adjacency in a
 list is not a relationship. A source has to say what the relationship is.
 
-In one place, sources do. Dr Thakuria told CNN that Epstein was enrolled in the Personal Genome
+In one place, sources do. The physician told CNN that Epstein was enrolled in the Personal Genome
 Project, and Ledger G-17 records his statement that Professor Church introduced him to Epstein as a
 potential research subject for that project. So the 2013 sample and the 2014 sequencing can be
 described together as parts of one person's participation in one study, because the people involved
-describe them that way. The caveat on G-17 travels with it: this is Dr Thakuria's account, Professor
+describe them that way. The caveat on G-17 travels with it: this is the physician's account, Professor
 Church did not return CNN's request for comment, and CNN states that he has not been accused of any
 wrongdoing related to Epstein.
 
@@ -112,7 +112,7 @@ Useful wording keeps each item separate:
 ## Fairness to the people in the list
 
 A list of items invites a reader to treat everyone in it as part of one story. The people here
-appear in very different capacities. CNN states that Dr Thakuria is not accused of any wrongdoing.
-CNN says the same of Professor Church. Mr bin Sulayem appears only as the person for whom an order
+appear in very different capacities. CNN states that the physician is not accused of any wrongdoing.
+CNN says the same of Professor Church. The executive appears only as the person for whom an order
 was attempted. Being sent or offered a kit implies nothing about the recipient, and no comment from
 him is recorded. Keeping the items apart keeps each person in the role the sources give them.

@@ -1059,15 +1059,6 @@ export const sources: Record<string, Source> = {
     note: 'Published every October. Read the tables directly; counts depend on the reporting geography.',
     unreadable: 'The publisher’s site refused automated access on 15 December 2026.',
   },
-  'chronicle-2018-dominguez': {
-    title: 'She Left Harvard. He Got to Stay.',
-    publisher: 'The Chronicle of Higher Education',
-    date: '2018-02',
-    url: 'https://www.chronicle.com/article/she-left-harvard-he-got-to-stay/',
-    grade: 'A2',
-    topic: 'Campus safety',
-    unreadable: 'The publisher’s site refused access on 15 December 2026.',
-  },
   'hm-2019-dominguez': {
     title: 'Jorge Domínguez Loses Emeritus Status',
     publisher: 'Harvard Magazine',
@@ -1486,17 +1477,6 @@ export const sources: Record<string, Source> = {
     note: 'Used only for CNN’s description of two 2019 FBI documents and for the statement of a spokesperson for Mr Wexner. The article also reports allegations recorded in FBI files, which Mr Wexner denies. They are not findings and are not repeated on this site.',
     checked: '2026-12-22',
   },
-  'crimson-2025-hmc-new-directors-erdoes': {
-    title: 'Harvard Endowment Appoints 3 New Directors, Including JPMorgan Exec Who Managed Epstein’s Bank Accounts',
-    publisher: 'The Harvard Crimson',
-    author: 'Saketh Sundar',
-    date: '2025-11-30',
-    url: 'https://www.thecrimson.com/article/2025/12/1/hmc-new-directors-2025/',
-    grade: 'A2',
-    topic: 'Donors',
-    note: 'Used only for one sentence about a gift from Leon Black. The article’s main subject is not covered on this site. Published 30 November 2025 according to the page’s metadata; the web address is dated 1 December 2025.',
-    checked: '2026-12-22',
-  },
   'crimson-2026-rally-against-sexual-violence': {
     title: 'More Than 100 Rally at Harvard, Demand Stronger Protections Against Sexual Violence',
     publisher: 'The Harvard Crimson',
@@ -1576,17 +1556,6 @@ export const sources: Record<string, Source> = {
   },
 
   // ------------------------------------------------------------------ Added 22 December 2026: Crimson 2002 to 2006 and 2018; MIT letters and releases (not yet checked by a maintainer)
-  'crimson-2002-lures-specialist': {
-    title: 'University Lures Specialist In Interdisciplinary Science',
-    publisher: 'The Harvard Crimson',
-    author: 'Christina M. Anderson',
-    date: '2002-10-01',
-    url: 'https://www.thecrimson.com/article/2002/10/1/university-lures-specialist-in-interdisciplinary-science/',
-    grade: 'A2',
-    topic: 'Harvard',
-    note: 'Date taken from the web address; the page as read carries no date. Used only for the month of Harvard’s tenure offer to Professor Nowak. The article does not mention Epstein.',
-    checked: '2026-12-22',
-  },
   'crimson-2003-magnate-30m': {
     title: 'Magnate Donates $30M to Sciences',
     publisher: 'The Harvard Crimson',

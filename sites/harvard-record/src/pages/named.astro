@@ -9,17 +9,20 @@ const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g
 ---
 <Base
   title="People and bodies named on this site"
-  description="An index of every person and organisation named on the site: why each appears, what the cited record says, what it does not say, and any response."
+  description="An index of the people and organisations named on the site: why each appears, what the cited record says, what it does not say, and any response."
   eyebrow="Reference"
   lede="Many names appear in the underlying records for ordinary reasons. This index states, for each one, why it appears here, the strongest thing the cited record says, and what the record does not say."
   reviewed="2026-12-22"
 >
+  <p><strong>Being listed here is not a finding about anyone.</strong></p>
   <Callout title="Read this first">
     <p>
       Appearing in a document, or on this site, is not evidence of wrongdoing. Several people below are named only
-      because someone sent them a gift or mentioned them in an email. Entries add nothing beyond the
-      <a href="/ledger/">claim ledger</a>, and every statement here is pending the same source checks as the ledger.
-      To request a correction or add a response, see the <a href="/about/#corrections">corrections policy</a>.
+      because someone sent them a gift or mentioned them in an email. The headings below group names by their
+      relation to Harvard or to the record, and say nothing else about the people under them. Each person’s
+      response, where one is on record, is printed directly under what the record says. Entries add nothing beyond the
+      <a href="/ledger/">claim ledger</a>; the <a href="/status/">status page</a> lists the statements not yet compared with their source.
+      To request a correction or add a response, see the <a href="/about/#corrections">corrections policy</a>. Requests are read by the publisher.
     </p>
   </Callout>
 
@@ -32,8 +35,8 @@ const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g
           <dl>
             <div><dt>Why the name appears</dt><dd>{n.why}</dd></div>
             <div><dt>What the cited record says</dt><dd>{n.recordSays}</dd></div>
-            <div><dt>What the record does not say</dt><dd>{n.recordDoesNotSay}</dd></div>
             {n.response && <div><dt>Response</dt><dd>{n.response}</dd></div>}
+            <div><dt>What the record does not say</dt><dd>{n.recordDoesNotSay}</dd></div>
             <div>
               <dt>Where</dt>
               <dd class="sans small">

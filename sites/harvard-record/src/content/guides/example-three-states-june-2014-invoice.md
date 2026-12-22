@@ -14,7 +14,8 @@ line on the [Harvard Medical School page](/harvard-medical-school/).
 
 ## Step 1: identify the document and its author
 
-The invoice came from Joseph Thakuria. CNN reported that in 2014 he was a senior doctor at
+The invoice came from a physician, whom the Medical School page names once and this example
+refers to by role. CNN reported that in 2014 he was a senior doctor at
 Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School,
 and that a Harvard representative said he was not directly employed by Harvard or its Wyss Institute
 ([Ledger G-05](/ledger/#G-05)) [@cnn-2026-thakuria]. That row carries caveats that belong in any
@@ -46,20 +47,20 @@ amount of anything.
 
 Take the two $1,000 lines first. The record shows more than a price for them. It shows a payment.
 The caveat on Ledger G-03 says where that rests: CNN reports the check in its own voice, from the
-emails, and Dr Thakuria confirmed it. These lines are documented activity.
+emails, and the physician confirmed it. These lines are documented activity.
 
 The same caveat marks where the record stops. CNN does not say whether results were delivered.
-Ledger G-14 records that emails between Dr Thakuria, Epstein and his assistants continued until at
+Ledger G-14 records that emails between the physician, Epstein and his assistants continued until at
 least 2015 and that the assistants sought to follow up on the initial work, with the same limit. A
 payment is on the record. An outcome is not.
 
 Now take everything else on the invoice. For those lines the record shows a price and nothing after
 it. Ledger G-04 is stated intent. Its caveat is careful about what CNN's statement covers: it is
-about payment, not performance. The caveat adds Dr Thakuria's own account of the largest item: he
+about payment, not performance. The caveat adds the physician's own account of the largest item: he
 said the Venus project had no funding and no research.
 
 The proposal that came before the invoice sits at the same level. Ledger G-13 records that in
-February 2014 Dr Thakuria sent Epstein a proposal asking him to fund a private project to sequence
+February 2014 the physician sent Epstein a proposal asking him to fund a private project to sequence
 his patients' genomes. Its caveat carries his statement that early discussions about funding
 research "never materialized."
 
@@ -87,19 +88,19 @@ nothing happened. It is a statement of how far the sources read go.
 
 The state should be visible in the verb, not only in a label beside the sentence.
 
-- For the sequencing: "CNN reported that Epstein's staff sent a $2,000 check the same day, and Dr
-  Thakuria confirmed a check for that amount. CNN does not say whether results were delivered."
+- For the sequencing: "CNN reported that Epstein's staff sent a $2,000 check the same day, and the
+  physician confirmed a check for that amount. CNN does not say whether results were delivered."
 - For the proposals: "The same invoice priced further projects to a total of $193,400. CNN did not
   find a record of Epstein paying for them." The verb "priced" describes what the document does.
 - Avoid any sentence that describes the priced items as a project that took place, or that gives
   $193,400 as an amount spent. Both would move a proposal up a state with no source for the move.
 - Avoid the opposite error as well. "The further work was never done" turns CNN's statement about
   payment into a statement about performance. Only the Venus item has a statement on that point, and
-  it is Dr Thakuria's.
+  it is the physician's.
 
 ## What changed when the source was checked
 
-The first edition of this example said the payment rested on Dr Thakuria's statement alone. That was
+The first edition of this example said the payment rested on the physician's statement alone. That was
 too weak: CNN reports the check itself, from the emails. The state did not change. The attribution
 did. Checking a source can strengthen a row as well as weaken it, and the wording should follow in
 either direction.
@@ -107,7 +108,7 @@ either direction.
 ## What this example does not show
 
 The states describe the record. They say nothing about what anyone intended or why the invoice was
-written, and this example offers no view on that. CNN states that Dr Thakuria is not accused of any
+written, and this example offers no view on that. CNN states that the physician is not accused of any
 wrongdoing, and nothing in the ledger rows used here suggests otherwise. He told CNN that Epstein
 was enrolled in the Personal Genome Project as a research subject (Ledger G-12).
 

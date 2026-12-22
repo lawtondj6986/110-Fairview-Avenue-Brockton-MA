@@ -20,8 +20,19 @@ interface Props {
   article?: boolean;
   terms?: boolean;        // link the first mention of each glossary term to its definition
   termExclude?: string[]; // glossary ids not to link on this page
+  noindex?: boolean;      // ask search engines not to index the page (source record pages)
 }
-const { title, description, eyebrow, lede, reviewed, basis, toc = true, article = true, terms = false, termExclude = [] } = Astro.props;
+const { title, description: rawDescription, eyebrow, lede, reviewed, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false } = Astro.props;
+
+// Every description ends with the non-affiliation sentence, so that it travels with search results and link previews.
+const TAIL = 'Independent; not affiliated with Harvard University.';
+const description = (() => {
+  let d = rawDescription.trim();
+  if (d.endsWith(TAIL)) return d;
+  const max = 300 - TAIL.length - 1;
+  if (d.length > max) d = d.slice(0, max - 1).replace(/\s+\S*$/, '').replace(/[,;:]$/, '') + '…';
+  return `${d} ${TAIL}`;
+})();
 
 const path = Astro.url.pathname;
 const canonical = new URL(path, site.url).href;
@@ -83,6 +94,7 @@ const jsonld = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title="Update log" href="/updates.xml" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

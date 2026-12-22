@@ -1,6 +1,6 @@
 import type { TimelineEvent } from '../timelines.ts';
 
-/** Harvard Medical School, George Church and Joseph Thakuria. */
+/** Harvard Medical School and the Personal Genome Project. */
 export const hms: TimelineEvent[] = [
   {
     date: '2005 to 2007', iso: '2005',
@@ -12,7 +12,7 @@ export const hms: TimelineEvent[] = [
   {
     date: '2006 (date of the related email)', iso: '2006',
     title: 'A budget line for the Personal Genome Project',
-    body: 'The Crimson reported, from Bloomberg News’s account of emails from Epstein’s inbox, that a few weeks before his 2006 indictment Epstein wrote of plans to fund the Personal Genome Project, and that an itemised budget found in his email “showed plans to spend $1 million on the project”. The Crimson did not review the emails. A plan is not a gift, and no source read reports that the sum was paid. The Crimson wrote that Professor Church did not respond to its requests for comment.',
+    body: 'Second-hand, as relayed by the Crimson from Bloomberg News’s account of emails from Epstein’s inbox: a few weeks before his 2006 indictment Epstein wrote of plans to fund the Personal Genome Project, and an itemised budget found in his email “showed plans to spend $1 million on the project”. The Crimson did not review the emails. A plan is not a gift, and no source read reports that the sum was paid. The sources read do not say that Professor Church knew of the budget. The Crimson wrote on 30 September 2025 that he did not respond to its requests for comment for that article.',
     kind: 'record', state: 'intent',
     cites: [{ id: 'crimson-2025-bloomberg-emails' }],
   },
@@ -39,15 +39,15 @@ export const hms: TimelineEvent[] = [
   },
   {
     date: 'February 2014', iso: '2014-02',
-    title: 'A funding proposal from Dr Thakuria',
-    body: 'CNN reported that Dr Joseph Thakuria, then a senior doctor at Massachusetts General Hospital, sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes. Dr Thakuria told CNN that early discussions about Epstein funding research “never materialized”. CNN states that he is not accused of any wrongdoing.',
+    title: 'A funding proposal from a physician',
+    body: 'CNN reported that a physician who was then a senior doctor at Massachusetts General Hospital sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes. The physician told CNN that early discussions about Epstein funding research “never materialized”. CNN states that he “is not accused of any wrongdoing”.',
     kind: 'record', state: 'intent',
     cites: [{ id: 'cnn-2026-thakuria' }],
   },
   {
     date: 'June 2014', iso: '2014-06',
     title: 'The invoice and a $2,000 cheque',
-    body: 'CNN reported that Dr Thakuria sent an invoice with an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. Epstein’s staff sent a $2,000 cheque the same day, and Dr Thakuria confirmed a cheque for that amount. CNN reported that the full breadth of the projects on the invoice would have cost $193,400, and did not find a record of payment beyond the $2,000. Dr Thakuria told CNN he regrets not having known more about Epstein’s background and crimes.',
+    body: 'CNN reported that the physician sent an invoice with an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. Epstein’s staff sent a $2,000 cheque the same day, and the physician confirmed a cheque for that amount. CNN reported that the full breadth of the projects on the invoice would have cost $193,400, and did not find a record of payment beyond the $2,000. The physician told CNN he regrets not having known more about Epstein’s background and crimes.',
     kind: 'record', state: 'activity',
     cites: [{ id: 'cnn-2026-thakuria' }],
   },
@@ -75,7 +75,7 @@ export const hms: TimelineEvent[] = [
   {
     date: 'February to May 2026', iso: '2026-02-06',
     title: 'Document release and new reporting',
-    body: 'CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or Dr Thakuria arising from these documents.',
+    body: 'CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or the physician arising from these documents.',
     kind: 'record',
     cites: [{ id: 'cnn-2026-thakuria' }, { id: 'cnn-2026-donations' }, { id: 'stat-2026-tissue' }, { id: 'globe-2026-spotlight' }, { id: 'crimson-2026-probe' }, { id: 'crimson-2026-hms-rating' }],
   },

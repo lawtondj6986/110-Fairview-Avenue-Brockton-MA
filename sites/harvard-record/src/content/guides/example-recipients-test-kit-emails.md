@@ -84,7 +84,7 @@ to give as gifts," and that it is unclear who received them [@sfgate-2026-kits].
 recipient is named in any source read.
 
 [Ledger G-08](/ledger/#G-08) records that SFGate reported that around summer 2017 the assistant
-attempted to order 30 23andMe kits, at just over $6,000, for Sultan Ahmed bin Sulayem, that the
+attempted to order 30 23andMe kits, at just over $6,000, for a business executive based in Dubai, whom SFGate names, that the
 company asked about the order, and that it cancelled the order around July 2017 [@sfgate-2026-kits].
 Its caveat has four parts, and all travel with the claim. The stated purpose was ancestry gifts for
 co-workers. SFGate also reports that the kits were flown to Dubai and does not reconcile that with
@@ -96,8 +96,8 @@ was "attempted," because that is as far as SFGate's account goes. And the row ke
 point about the flight. The site does not choose between the two versions or explain them. It
 reports that the source leaves them side by side.
 
-Mr bin Sulayem is named because the article that can be read names him, and the page says plainly
-that he appears only as the person for whom the order was placed.
+The executive is not named on this site. SFGate names him; the page refers to him by role and says
+plainly that he appears only as the person for whom the order was placed.
 
 ## Step 7: check what else leaned on the removed source
 

@@ -131,7 +131,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'I am named on the site. Can I respond?',
-        a: '<p>Yes. Requests from people named on the site are handled first. A response can be added alongside the relevant passage, and material that cannot be supported by a public source at grade A2 or above is removed.</p>',
+        a: '<p>Yes. Requests from people named on the site are handled first. A response can be added alongside the relevant passage, material that rests only on a second-hand account is graded B2 and labelled second-hand in the sentence, and material that cannot be supported by any public source is removed.</p>',
       },
       {
         q: 'How often is the site updated?',

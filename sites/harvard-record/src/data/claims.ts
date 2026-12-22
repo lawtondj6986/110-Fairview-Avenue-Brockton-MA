@@ -353,7 +353,7 @@ export const claims: Claim[] = [
     id: 'G-22', page: '/harvard-medical-school/', topic: 'Institutional response',
     claim: 'The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-probe', 'cnn-2026-donations'],
-    caveat: 'No finding by Harvard about Church or Thakuria is reported in the sources read.',
+    caveat: 'No finding by Harvard about Church or the physician named at G-05 is reported in the sources read.',
     checked: '2026-12-22',
   },
   {
@@ -619,7 +619,7 @@ export const claims: Claim[] = [
     id: 'P-12', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'The Crimson reported, from Justice Department emails, that in November 2016 a Harvard mathematics professor introduced Gerald Chan to Epstein about a proposed Boston-area branch of Tsinghua University and that the two arranged a lunch for December 2016; the plans never materialised.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-chan-tsinghua', 'crimson-2026-probe'],
-    caveat: 'The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. Chan did not immediately respond to the Crimson; no later statement was found.',
+    caveat: 'The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. One outlet. Chan did not immediately respond to the Crimson’s request on 30 January 2026; no later statement was found.',
     checked: '2026-12-18',
   },
   {
@@ -717,7 +717,7 @@ export const claims: Claim[] = [
     id: 'R-06', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-nowak-leave', 'hm-2026-nowak', 'globe-2026-spotlight'],
-    caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter places the leave a day after the Summers announcement. No outcome appears in the sources read (latest dated 17 June 2026) or in the coverage search to 15 December 2026.',
+    caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter places the leave a day after the Summers announcement. No outcome appears in the sources read as of 9 October 2026, the date of the latest of them (H-27), or in the coverage search to 15 December 2026.',
     checked: '2026-12-18',
   },
   {
@@ -826,7 +826,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'N-10', page: '/document-releases/', topic: 'Document releases',
-    claim: 'On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named Jason Furman to direct the Mossavar-Rahmani Center.',
+    claim: 'On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named a new director of the Mossavar-Rahmani Center, an economist.',
     state: 'verified', grade: 'A2', sources: ['crimson-2026-nber', 'crimson-2026-furman'],
     caveat: 'The Crimson reported that Summers did not immediately respond to a request for comment on the Bureau’s decision.',
     checked: '2026-12-18',
@@ -854,9 +854,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'N-14', page: '/document-releases/', topic: 'Document releases',
-    claim: 'Bill Clinton testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002; the Crimson reported that Summers did not immediately respond to a request for comment.',
+    claim: 'A former President of the United States testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002; the Crimson reported on 2 March 2026 that Summers did not immediately respond to a request for comment.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-clinton-summers'],
-    caveat: 'This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked.',
+    caveat: 'This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked, which record no later response from Mr Summers on the point.',
     checked: '2026-12-18',
   },
   {
@@ -991,7 +991,7 @@ export const claims: Claim[] = [
     id: 'D-13', page: '/donor-pathways/', topic: 'Introduced donors',
     claim: 'The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.',
     state: 'activity', grade: 'A2', sources: ['crimson-2025-review', 'crimson-2025-poetry'],
-    caveat: 'The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment, and neither did a University spokesperson.',
+    caveat: 'The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16.',
     checked: '2026-12-18',
   },
   {
@@ -1024,37 +1024,37 @@ export const claims: Claim[] = [
   },
   {
     id: 'G-03', page: '/harvard-medical-school/', topic: 'Genetics',
-    claim: 'A June 2014 invoice from Joseph Thakuria included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.',
+    claim: 'A June 2014 invoice from a physician (named at G-05) included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
-    caveat: 'CNN reports the cheque in its own voice and Dr Thakuria confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.',
+    caveat: 'CNN reports the cheque in its own voice and the physician confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.',
     checked: '2026-12-18',
   },
   {
     id: 'G-04', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'CNN reported that the full breadth of the projects on the invoice would have cost $193,400, including a $160,000 item called “The Venus Project”; CNN did not find a record of Epstein paying for them.',
     state: 'intent', grade: 'A2', sources: ['cnn-2026-thakuria'],
-    caveat: 'CNN’s statement is about payment, not performance. Dr Thakuria said the Venus project had no funding and no research.',
+    caveat: 'CNN’s statement is about payment, not performance. The physician said the Venus project had no funding and no research.',
     checked: '2026-12-18',
   },
   {
     id: 'G-05', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
-    caveat: 'CNN reports MGH has no record of approving him for the studies described; a spokesperson said he left in 2022. Not accused of any wrongdoing.',
-    checked: '2026-12-18',
+    caveat: 'CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”. CNN states that he “is not accused of any wrongdoing”.',
+    checked: '2026-12-22',
   },
   {
     id: 'G-08', page: '/dna-genetics/', topic: 'Genetics',
-    claim: 'SFGate reported that around summer 2017 Epstein’s former executive assistant attempted to order 30 23andMe kits, just over $6,000, for Sultan Ahmed bin Sulayem, that the company asked about the order, and that it cancelled the order around July 2017.',
+    claim: 'SFGate reported that around summer 2017 Epstein’s former executive assistant attempted to order 30 23andMe kits, just over $6,000, for a business executive based in Dubai, whom SFGate names, that the company asked about the order, and that it cancelled the order around July 2017.',
     state: 'activity', grade: 'A2', sources: ['sfgate-2026-kits'],
     caveat: 'Stated purpose was ancestry gifts for co-workers. SFGate also reports the kits were flown to Dubai and does not reconcile that with the cancellation. Being sent or offered a kit implies nothing about the recipient. No comment from him is recorded.',
     checked: '2026-12-18',
   },
   {
     id: 'G-09', page: '/dna-genetics/', topic: 'Genetics',
-    claim: 'STAT describes a New York Times report that Epstein hoped multiple women would be inseminated with his sperm; CNN wrote, without naming a source, that he “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.',
+    claim: 'Second-hand: STAT relays a New York Times report, which was not read for this site, that Epstein hoped multiple women would be inseminated with his sperm; CNN wrote, without naming a source, that he “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.',
     state: 'intent', grade: 'B2', sources: ['stat-2019-church', 'cnn-2026-thakuria'],
-    caveat: 'Second-hand: the Times article has not yet been checked against the original. George Church told STAT he never heard anything about it. Neither source reports that anything was done.',
+    caveat: 'Second-hand: the Times article was not read. The item is not about Harvard. George Church told STAT he never heard anything about it. Neither source reports that anything was done.',
     checked: '2026-12-18',
   },
   {
@@ -1066,19 +1066,19 @@ export const claims: Claim[] = [
   },
   {
     id: 'G-12', page: '/harvard-medical-school/', topic: 'Genetics',
-    claim: 'Joseph Thakuria told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.',
+    claim: 'The physician who sent the June 2014 invoice (named at G-05) told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria', 'stat-2026-mystery'],
   },
   {
     id: 'G-13', page: '/harvard-medical-school/', topic: 'Genetics',
-    claim: 'CNN reported that in February 2014 Joseph Thakuria sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.',
+    claim: 'CNN reported that in February 2014 the physician (named at G-05) sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.',
     state: 'intent', grade: 'A2', sources: ['cnn-2026-thakuria'],
-    caveat: 'Dr Thakuria said early discussions about funding research “never materialized”.',
+    caveat: 'The physician said early discussions about funding research “never materialized”.',
     checked: '2026-12-18',
   },
   {
     id: 'G-14', page: '/harvard-medical-school/', topic: 'Genetics',
-    claim: 'CNN reported that emails between Thakuria, Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.',
+    claim: 'CNN reported that emails between the physician (named at G-05), Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
     caveat: 'CNN does not say whether results were delivered.',
     checked: '2026-12-18',
@@ -1098,9 +1098,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'G-17', page: '/harvard-medical-school/', topic: 'Genetics',
-    claim: 'Joseph Thakuria said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.',
+    claim: 'The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-thakuria'],
-    caveat: 'Dr Thakuria’s account. Church did not return CNN’s request for comment. CNN states Church has not been accused of any wrongdoing related to Epstein.',
+    caveat: 'The physician’s account. Church did not return CNN’s request for comment. CNN states Church has not been accused of any wrongdoing related to Epstein.',
     checked: '2026-12-18',
   },
   {
@@ -1125,9 +1125,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'G-25', page: '/dna-genetics/', topic: 'Genetics',
-    claim: 'The Crimson reported, from Bloomberg News’s account of emails from Epstein’s inbox, that a few weeks before his 2006 indictment Epstein wrote of plans to fund the Harvard Personal Genome Project and that an itemised budget found in his email showed plans to spend $1 million on the project.',
+    claim: 'Second-hand, as relayed by the Crimson from Bloomberg News’s account of emails from Epstein’s inbox: a few weeks before his 2006 indictment Epstein wrote of plans to fund the Harvard Personal Genome Project, and an itemised budget found in his email showed plans to spend $1 million on the project.',
     state: 'intent', grade: 'B2', sources: ['crimson-2025-bloomberg-emails'],
-    caveat: 'Second-hand: the Crimson did not review the emails and Bloomberg’s article was not read. A plan in a budget is not a gift; no source read reports that the sum was paid. The Crimson wrote that George Church did not respond to its requests for comment.',
+    caveat: 'Second-hand: the Crimson did not review the emails and Bloomberg’s article was not read. A plan in a budget is not a gift; no source read reports that the sum was paid. The sources read do not say that George Church knew of the budget. The Crimson wrote on 30 September 2025 that he did not respond to its requests for comment for that article.',
     checked: '2026-12-22',
   },
 
@@ -1183,9 +1183,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'M-06', page: '/donor-pathways/', topic: 'MIT',
-    claim: 'In February 2026 MIT’s student newspaper reported that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.',
+    claim: 'On 19 February 2026 MIT’s student newspaper reported, in its own reading of emails that were not read for this site, that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.',
     state: 'activity', grade: 'A2', sources: ['tech-2026-mit'],
-    caveat: 'The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. It does not report that the money was Epstein’s.',
+    caveat: 'The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response from either donor. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. It does not report that the money was Epstein’s.',
     checked: '2026-12-18',
   },
   {
@@ -1199,7 +1199,7 @@ export const claims: Claim[] = [
     id: 'M-08', page: '/donor-pathways/', topic: 'MIT',
     claim: 'MIT’s 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.',
     state: 'none', grade: 'A1', sources: ['mit-2020-report', 'techreview-2020-mit'],
-    caveat: 'A finding of no evidence, made in 2020. Epstein had claimed in 2014 to have arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).',
+    caveat: 'A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).',
     checked: '2026-12-18',
   },
   {
@@ -1276,7 +1276,7 @@ export const claims: Claim[] = [
     id: 'S-06', page: '/campus-safety/', topic: 'Campus safety',
     claim: 'On 9 May 2019 Harvard announced a finding that Jorge Domínguez “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades,” and removed his emeritus status.',
     state: 'verified', grade: 'A2', sources: ['hm-2019-dominguez'],
-    caveat: 'The sources checked record no response from him.',
+    caveat: 'Harvard Magazine’s article of 9 May 2019 records no response from him. The Chronicle of Higher Education’s 2018 articles could not be opened, and any response he gave there is not recorded. No source read reports any connection between him and Jeffrey Epstein.',
     checked: '2026-12-18',
   },
   {
@@ -1297,7 +1297,7 @@ export const claims: Claim[] = [
     id: 'S-09', page: '/campus-safety/', topic: 'Campus safety',
     claim: 'On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that Harvard’s Office for Dispute Resolution had concluded that Roland Fryer “engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment”; he was placed on administrative leave for two years and his lab was closed.',
     state: 'verified', grade: 'A1', sources: ['gay-2019-fryer', 'hm-2019-fryer'],
-    caveat: 'An institutional finding. In 2021 he apologised for “insensitive and inappropriate comments.”',
+    caveat: 'An institutional finding. In 2021 he apologised for “insensitive and inappropriate comments.” No source read reports any connection between him and Jeffrey Epstein.',
     checked: '2026-12-18',
   },
   {
@@ -1310,7 +1310,7 @@ export const claims: Claim[] = [
     id: 'S-11', page: '/campus-safety/', topic: 'Campus safety',
     claim: 'On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.',
     state: 'verified', grade: 'A1', sources: ['harvard-2022-statement', 'crimson-2022-comaroff'],
-    caveat: 'The finding concerned verbal conduct; the allegations made were broader.',
+    caveat: 'Harvard’s announced finding concerned verbal conduct; the sources read report no other finding by Harvard against him. No source read reports any connection between him and Jeffrey Epstein.',
     checked: '2026-12-18',
   },
   {
@@ -1452,7 +1452,7 @@ export const claims: Claim[] = [
     id: 'N-27', page: '/document-releases/', topic: 'Document releases',
     claim: 'CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter went to the Justice Department.',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-leon-black-lawsuit', 'cnn-2026-leon-black-contempt', 'globe-2026-leon-black-contempt-ap'],
-    caveat: 'A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. No decision by the Department and no ruling in the lawsuit is recorded.',
+    caveat: 'A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. As of 16 September 2026, the date of the latest of the three articles, no decision by the Department and no ruling in the lawsuit is recorded.',
     checked: '2026-12-22',
   },
   {
@@ -1495,13 +1495,6 @@ export const claims: Claim[] = [
     claim: 'Harvard’s web page on denaming proposals says the initial review considers whether a gift or other legal agreement bears on the ability to dename, that a submission “contrary to legal obligations” does not go to full review, and that in such cases the Office of the President and Provost “will provide an explanation to the party or parties making the request.”',
     state: 'verified', grade: 'A1', sources: ['harvard-2025-denaming-proposals-page'],
     caveat: 'A description of the process in general, last updated on 27 August 2025, before the Wexner proposal was filed. It is not an account of that request, and the sources checked do not show what the submitters were told.',
-    checked: '2026-12-22',
-  },
-  {
-    id: 'D-14', page: '/donor-pathways/', topic: 'Introduced donors',
-    claim: 'A Crimson article of 30 November 2025 states, in the newspaper’s own words, that a gift from Leon Black brokered by Epstein funded the work of Professor Elisa New.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2025-hmc-new-directors-erdoes', 'harvard-2020-report'],
-    caveat: 'One sentence in an article on another subject, with no amount, date or document cited and no comment from Mr Black or Professor New. Harvard’s 2020 report does not mention a gift from Mr Black for her work; the gifts from him that it describes supported Professors Nowak and Church (pp. 13 to 15).',
     checked: '2026-12-22',
   },
   {
@@ -1592,9 +1585,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'B-29', page: '/before-2008/', topic: 'Before 2008',
-    claim: 'The Crimson reported on 1 October 2002 that Harvard’s offer of tenure to Martin Nowak “was made and accepted in mid-August”, and in 2003 that Epstein’s pledge followed in late January 2003; Henry Rosovsky told the Crimson that discussions about the gift began the previous spring, “with a final decision coming in late January.”',
-    state: 'activity', grade: 'A2', sources: ['crimson-2002-lures-specialist', 'crimson-2003-magnate-30m', 'crimson-2003-mogul-donor'],
-    caveat: 'The articles do not say that the appointment depended on the gift or the gift on the appointment. The 2002 article does not mention Epstein. Dates of the 2002 and 2003 articles are taken from their web addresses.',
+    claim: 'The Crimson reported in February 2003 that Martin Nowak “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” Separately, Henry Rosovsky told the Crimson in May 2003 that discussions about the 2003 gift began the previous spring, “with a final decision coming in late January.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2003-magnate-30m', 'crimson-2003-mogul-donor'],
+    caveat: 'Reworded on 22 December 2026 after a fairness read: the row no longer sets the date of the tenure offer beside the date of the pledge. Dates of the 2003 articles are taken from their web addresses.',
     checked: '2026-12-22',
   },
   {
@@ -1606,7 +1599,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'B-31', page: '/before-2008/', topic: 'Before 2008',
-    claim: 'Crimson articles of February, May and June 2003 described friendships between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.',
+    claim: 'Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.',
     state: 'activity', grade: 'A2', sources: ['crimson-2003-magnate-30m', 'crimson-2003-mogul-donor', 'crimson-2003-people-in-news', 'crimson-2018-epstein-ties', 'crimson-2026-hms-rating', 'crimson-2025-summers-emails', 'globe-2026-spotlight', 'crimson-2026-wexner-reacts'],
     caveat: 'Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.',
     checked: '2026-12-22',
@@ -1865,7 +1858,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'P-32', page: '/donors-and-community/', topic: 'Institutional response',
-    claim: 'The Boston Globe reported in July 2019 that Elisa New told WBUR she was “profoundly troubled” by the latest allegations against Epstein, and that the funds given to her nonprofit had already been spent.',
+    claim: 'Second-hand, as relayed by the Boston Globe in July 2019: Elisa New told WBUR she was “profoundly troubled” by the latest allegations against Epstein, and that the funds given to her nonprofit had already been spent.',
     state: 'activity', grade: 'B2', sources: ['globe-2019-harvard-man', 'crimson-2019-pudding-new'],
     caveat: 'Second-hand: the Globe relaying a statement to WBUR, whose report was not read. The Crimson reported in April 2019 that she declined to comment on the 2016 donation. Her later statements are on /document-releases/.',
     checked: '2026-12-22',
@@ -1916,7 +1909,7 @@ export const claims: Claim[] = [
     id: 'P-34', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'In an interview with the Crimson on 17 June 2026, published on 19 June, Leslie Wexner said of his February 2026 deposition to the House Oversight Committee: “I didn’t know anything, I wasn’t guilty,” and called it “silly” and “a nothing burger”; he also said: “There was no question that I was afraid they were going to ask, because there was no question that I could be afraid of, because I didn’t do anything wrong,”.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-deposition-interview'],
-    caveat: 'His own statements. The same article reports that Democratic lawmakers who attended “told reporters that they were not entirely convinced of Wexner’s innocence”. Mr Wexner said a member of Congress, whom he did not name, left early and did not return; the Crimson wrote that he “appeared to be referencing” Representative Yassamin Ansari and added after publication that her spokesperson said she “was in the deposition for hours — the entire morning and most of the afternoon, at least.” The accounts differ and the site does not choose. The interview date is read from “Wednesday” in an article published on Friday 19 June 2026.',
+    caveat: 'His own statements. The same article reports that Democratic lawmakers who attended said afterwards that they doubted his account; he has repeatedly denied wrongdoing and has not been charged with a crime. Mr Wexner said a member of Congress, whom he did not name, left early and did not return; the Crimson added after publication that a spokesperson for a member of Congress who attended said the congresswoman “was in the deposition for hours — the entire morning and most of the afternoon, at least.” The accounts differ and the site does not choose. The interview date is read from “Wednesday” in an article published on Friday 19 June 2026.',
     checked: '2026-12-22',
   },
   {
@@ -2103,13 +2096,6 @@ export const claims: Claim[] = [
     checked: '2026-12-22',
   },
   {
-    id: 'X-13', page: '/ghislaine-maxwell/', topic: 'Document releases',
-    claim: 'The Crimson reported in November 2025, from publicly available flight logs, that Lawrence Summers and his wife boarded Epstein’s plane on 21 December 2005, and wrote: “Those logs also list Ghislaine Maxwell”.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2025-summers-island'],
-    caveat: 'His spokesperson told the Crimson: “As part of that trip, they made a brief visit of less than a day to Mr. Epstein’s island.” No source read compares this report with her answer in the 2025 interview (X-12), and the site draws no conclusion from setting them side by side. The flight logs were not read. The pilot the Crimson names is not named on this site.',
-    checked: '2026-12-22',
-  },
-  {
     id: 'X-14', page: '/ghislaine-maxwell/', topic: 'Document releases',
     claim: 'Ghislaine Maxwell mentioned Martin Nowak once in the two days of the interview, in a list: “Martin Nowak, who’s a mathematician.”',
     state: 'intent', grade: 'A1', sources: ['doj-2025-maxwell-interview-day2', 'crimson-2025-maxwell-interview'],
@@ -2160,9 +2146,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'X-22', page: '/ghislaine-maxwell/', topic: 'Document releases',
-    claim: 'The Crimson reported in February 2026 that a former housekeeper at a house Epstein rented near Harvard Square in the early 1990s said Ghislaine Maxwell “visited the house two or three times, never alone.”',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-cambridge-house', 'doj-2025-maxwell-interview-day2'],
-    caveat: 'One person’s recollection as the Crimson relays it; the housekeeper is not named on this site. Separately, Ghislaine Maxwell said in the 2025 interview (day 2, pp. 271 to 272): “He had a rental in Boston as well”, and “I only went with him once”. That is her account in a proffer interview and is untested. No source read identifies the two as the same place, and the site does not treat them as the same place or as contradicting each other.',
+    claim: 'Second-hand, as relayed by the Crimson in February 2026: a former housekeeper at a house Epstein rented near Harvard Square in the early 1990s said, in the Crimson’s words, that Ghislaine Maxwell “visited the house two or three times, never alone.”',
+    state: 'intent', grade: 'B2', sources: ['crimson-2026-cambridge-house', 'doj-2025-maxwell-interview-day2'],
+    caveat: 'Re-graded on 22 December 2026 from documented activity, A2, to B2: a single recollection, about thirty years later, that no other source read supports. The housekeeper is not named on this site. Separately, Ghislaine Maxwell said in the 2025 interview (day 2, pp. 271 to 272): “He had a rental in Boston as well”, and “I only went with him once”. That is her account in a proffer interview and is untested. No source read identifies the two as the same place, and the site does not treat them as the same place or as contradicting each other.',
     checked: '2026-12-22',
   },
   {

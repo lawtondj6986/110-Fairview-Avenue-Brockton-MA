@@ -87,5 +87,5 @@ Describe the subject. Do not tease, and do not put a conclusion in a title.
 | Avoid | Use |
 |---|---|
 | The secret office | Program for Evolutionary Dynamics |
-| Follow the money | Donor influence and introduced funding pathways |
+| Follow the money | Donors Epstein introduced: what the reviews found |
 | What they knew | Institutional response |

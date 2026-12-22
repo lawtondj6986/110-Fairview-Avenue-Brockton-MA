@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { updates } from '../data/updates';
 import { site } from '../config';
-import { xmlEscape, rssDate } from '../lib/export';
+import { xmlEscape, rssDate, exportNotice } from '../lib/export';
 export const GET: APIRoute = () => {
   const items = updates.map((u, i) => `    <item>
       <title>${xmlEscape(`${u.kind}: ${u.date}`)}</title>
@@ -15,7 +15,7 @@ export const GET: APIRoute = () => {
   <channel>
     <title>${xmlEscape(site.name)}: update log</title>
     <link>${site.url}/updates/</link>
-    <description>Editions, updates and corrections. ${xmlEscape(site.disclaimerShort)}</description>
+    <description>Editions, updates and corrections. ${xmlEscape(exportNotice)}</description>
     <language>en</language>
 ${items}
   </channel>

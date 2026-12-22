@@ -42,7 +42,7 @@ Some absences are not the site's. A source reports them, and the site attributes
 of $193,400, including a $160,000 item called "The Venus Project," and that CNN did not find a
 record of Epstein paying for them [@cnn-2026-thakuria]. The row is stated intent. Its caveat fixes
 the scope of CNN's statement: it is about payment, not performance. The same caveat adds the account
-of Joseph Thakuria, who sent the invoice: he said the Venus project had no funding and no research.
+of the physician who sent the invoice: he said the Venus project had no funding and no research.
 
 Ledger G-18 is a second example. CNN found no evidence in the released files that Epstein ultimately
 invested in any of three companies discussed for an investment company. The caveat calls this CNN's
@@ -118,7 +118,7 @@ statement about payment into a finding the source does not make.
 The same discipline protects the people in the record. An absence of evidence of a research program
 does not show that one existed in secret, and the site does not write as though it might. Equally,
 an absence of a record of payment does not establish that a proposal was refused. CNN states that
-neither Dr Thakuria nor Professor Church has been accused of wrongdoing. Where the sources read are
+neither the physician nor Professor Church has been accused of wrongdoing. Where the sources read are
 silent, the page says they are silent and stops.
 
 Each absence the site relies on has its own row or its own caveat, its own sources and its own
