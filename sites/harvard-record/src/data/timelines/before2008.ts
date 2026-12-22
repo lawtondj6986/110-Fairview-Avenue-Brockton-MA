@@ -102,10 +102,10 @@ export const before2008: TimelineEvent[] = [
   },
   {
     date: '2006 to 2008', iso: '2006',
-    title: 'One gift after the arrest',
-    body: 'The Crimson reported, from the review, that Epstein’s gifts include a $736,000 donation made after his 2006 arrest and before the 2008 conviction. The sources read for this page do not name its recipient.',
+    title: 'Four gifts after the arrest, by the Globe’s account',
+    body: 'The Boston Globe reported, from the review’s report: “Four gifts totaling $736,000 came after his 2006 arrest but before his 2008 conviction.” The Crimson’s account of the report describes the same sum as “a $736,000 donation”. The sources read for this page do not name the recipients.',
     kind: 'funding',
-    cites: [{ id: 'crimson-2020-report' }],
+    cites: [{ id: 'globe-2020-seven-things' }, { id: 'crimson-2020-report' }],
   },
   {
     date: '2008', iso: '2008',

@@ -40,9 +40,9 @@ export const ped: TimelineEvent[] = [
   {
     date: 'After 2008', iso: '2009',
     title: 'Donors Epstein introduced give $7.5 million for Nowak’s work',
-    body: 'The review found that after his conviction Epstein continued efforts to interest other donors in research at Harvard. The Crimson reported that donors he introduced gave $7.5 million to support Professor Nowak’s work and $2 million to support a Harvard Medical School professor’s. The sources read give no dates for these gifts. For one donor, the review established that Epstein or his associates helped to facilitate the gift transactions. Both donors told the review that the decisions and the money were their own, and the review found nothing to establish the contrary. It also found that development officers knew of Epstein’s continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.',
+    body: 'The review found that after his conviction Epstein continued efforts to interest other donors in research at Harvard. The Crimson reported that donors he introduced gave $7.5 million to support Professor Nowak’s work and $2 million to support a Harvard Medical School professor’s. The Boston Globe’s account of the report places the gifts between 2010 and 2015. For one donor, the review established that Epstein or his associates helped to facilitate the gift transactions. Both donors told the review that the decisions and the money were their own, and the review found nothing to establish the contrary. It also found that development officers knew of Epstein’s continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.',
     kind: 'funding', state: 'verified',
-    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
+    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }, { id: 'globe-2020-seven-things' }],
   },
   {
     date: '2010 to 2018', iso: '2010',
@@ -82,9 +82,9 @@ export const ped: TimelineEvent[] = [
   {
     date: '25 March 2021', iso: '2021-03-25',
     title: 'Sanctions announced; the Program is to be shut down',
-    body: 'Dean Gay wrote that, after a Faculty review in which Professor Nowak had the opportunity to participate, his actions were found to have violated several Faculty and Harvard policies, including those on professional conduct, campus access and responding to requests for endorsements. The Program was to be shut down and his research moved into the Mathematics department. For two years he could not lead new grants or take on new advisees, after which the Dean would decide whether to restore those privileges. He kept his appointments in both departments and continued to teach. He did not respond to the Crimson’s request for comment.',
+    body: 'Dean Gay wrote that, after a Faculty review in which Professor Nowak had the opportunity to participate, his actions were found to have violated several Faculty and Harvard policies, including those on professional conduct, campus access and responding to requests for endorsements. The Program was to be shut down and his research moved into the Mathematics department. For two years he could not lead new grants or take on new advisees, after which the Dean would decide whether to restore those privileges. He kept his appointments in both departments and continued to teach. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe wrote that his lawyer “suggested Harvard unfairly blamed Nowak for the university’s ties to Epstein”.',
     kind: 'response', state: 'verified',
-    cites: [{ id: 'hm-2021-nowak' }, { id: 'crimson-2021-nowak' }],
+    cites: [{ id: 'hm-2021-nowak' }, { id: 'crimson-2021-nowak' }, { id: 'globe-2021-nowak-sanctions' }, { id: 'ihe-2021-nowak-punished' }],
   },
   {
     date: 'March 2023', iso: '2023-03',

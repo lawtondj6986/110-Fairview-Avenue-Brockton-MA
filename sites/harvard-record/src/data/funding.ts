@@ -29,16 +29,16 @@ export const funding: FundingRow[] = [
     claim: 'F-03', cites: ['bacow-2020'],
   },
   {
-    institution: 'Harvard', route: 'Donors he introduced, to support Martin Nowak’s work', period: 'After 2008; dates not given in the sources read', after: true,
+    institution: 'Harvard', route: 'Donors he introduced, to support Martin Nowak’s work', period: '2010 to 2015, as the Boston Globe reports the review', after: true,
     amount: 7_500_000, display: '$7.5M',
-    note: 'As the Crimson reported from the review. Both donors told the review the gifts were their own decisions and their own money, and the review found nothing to the contrary.',
-    claim: 'D-01', cites: ['crimson-2020-report', 'bacow-2020'],
+    note: 'The amount as the Crimson reported it from the review; the period as the Boston Globe reported it. Both donors told the review the gifts were their own decisions and their own money, and the review found nothing to the contrary.',
+    claim: 'D-01', cites: ['crimson-2020-report', 'globe-2020-seven-things', 'bacow-2020'],
   },
   {
-    institution: 'Harvard', route: 'Donors he introduced, to support George Church’s work', period: 'After 2008; dates not given in the sources read', after: true,
+    institution: 'Harvard', route: 'Donors he introduced, to support George Church’s work', period: '2010 to 2015, as the Boston Globe reports the review', after: true,
     amount: 2_000_000, display: '$2.0M',
-    note: 'As the Crimson reported from the review. Both donors told the review the gifts were their own decisions and their own money, and the review found nothing to the contrary.',
-    claim: 'D-02', cites: ['crimson-2020-report', 'bacow-2020'],
+    note: 'The amount as the Crimson reported it from the review; the period as the Boston Globe reported it. Both donors told the review the gifts were their own decisions and their own money, and the review found nothing to the contrary.',
+    claim: 'D-02', cites: ['crimson-2020-report', 'globe-2020-seven-things', 'bacow-2020'],
   },
   {
     institution: 'MIT', route: 'Direct gifts from Epstein', period: '2002', after: false,

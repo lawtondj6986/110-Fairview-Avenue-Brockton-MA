@@ -10,11 +10,18 @@ export const reviews: TimelineEvent[] = [
     cites: [{ id: 'harvard-2019-bacow' }, { id: 'crimson-2019-bacow-announce' }],
   },
   {
-    date: 'Autumn 2019', iso: '2019-10',
-    title: 'The General Counsel’s office leads the review',
-    body: 'The Crimson reported in November 2019 that Harvard’s General Counsel, Diane Lopez, had announced that her office would lead the investigation. President Bacow gave no completion date.',
+    date: '20 September 2019', iso: '2019-09-20',
+    title: 'The General Counsel’s office is to conduct the review',
+    body: 'Harvard’s General Counsel, Diane Lopez, e-mailed Harvard affiliates that her office would conduct the review. People with information could e-mail the office or use the University’s anonymous reporting hotline.',
     kind: 'response',
-    cites: [{ id: 'crimson-2019-gift-review' }],
+    cites: [{ id: 'crimson-2019-ogc-review' }, { id: 'hm-2019-news-briefs-nd19' }],
+  },
+  {
+    date: '7 October 2019', iso: '2019-10-07',
+    title: 'The President says an outside law firm is assisting',
+    body: 'President Bacow told the Crimson in an interview that Harvard had hired the Boston law firm Foley Hoag to help with the review. The Crimson wrote that he “declined to commit the University to releasing the results of the review after it is completed.” In November he gave no completion date.',
+    kind: 'response',
+    cites: [{ id: 'crimson-2019-bacow-external-review' }, { id: 'crimson-2019-gift-review' }],
   },
   {
     date: '1 May 2020', iso: '2020-05-01',
@@ -26,9 +33,9 @@ export const reviews: TimelineEvent[] = [
   {
     date: 'Mid-2020', iso: '2020-06-30',
     title: 'Gift policy guide released',
-    body: 'Harvard released a gift policy guide. The Crimson reported the release on 1 July 2020; a later Crimson article dates the guide to late May.',
+    body: 'Harvard released a gift policy guide. The Crimson reported the release on 1 July 2020; a later Crimson article dates the guide to late May, and a third, of May 2021, to May 2020.',
     kind: 'response', state: 'verified',
-    cites: [{ id: 'crimson-2020-gift-guide' }, { id: 'crimson-2020-gift-letter' }],
+    cites: [{ id: 'crimson-2020-gift-guide' }, { id: 'crimson-2020-gift-letter' }, { id: 'crimson-2021-faculty-meeting' }],
   },
   {
     date: '13 July 2020', iso: '2020-07-13',
@@ -40,9 +47,16 @@ export const reviews: TimelineEvent[] = [
   {
     date: 'March 2021', iso: '2021-03-25',
     title: 'Faculty of Arts and Sciences acts on the report',
-    body: 'The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment.',
+    body: 'The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”',
     kind: 'response', state: 'verified',
-    cites: [{ id: 'hm-2021-nowak' }, { id: 'crimson-2021-nowak' }],
+    cites: [{ id: 'hm-2021-nowak' }, { id: 'crimson-2021-nowak' }, { id: 'globe-2021-nowak-sanctions' }, { id: 'ihe-2021-nowak-punished' }],
+  },
+  {
+    date: '4 May 2021', iso: '2021-05-04',
+    title: 'Administrators tell the faculty what was changed',
+    body: 'The Crimson reported that President Bacow told a meeting of the Faculty of Arts and Sciences that fundraising deans across Harvard’s schools now report to the Vice President for Alumni Affairs and Development, so that decisions to reject a donor’s gifts can be “easily and directly communicated”. The Dean of the Graduate School of Arts and Sciences said requested exceptions to the written policy on visiting fellows “must be personally reviewed and decided by the GSAS Dean”.',
+    kind: 'response',
+    cites: [{ id: 'crimson-2021-faculty-meeting' }],
   },
   {
     date: '18 November 2025', iso: '2025-11-18',
