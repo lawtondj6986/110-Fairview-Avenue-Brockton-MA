@@ -5,8 +5,11 @@ short: "Title I of the Genetic Information Nondiscrimination Act bars health ins
 jurisdiction: "Federal"
 enforcedBy: "U.S. Departments of Labor, Health and Human Services, and the Treasury; state insurance regulators"
 links:
+  - label: "29 U.S.C. § 1182 (group health plans)"
+    url: "https://www.law.cornell.edu/uscode/text/29/1182"
   - label: "Public Law 110-233 (Congress.gov)"
     url: "https://www.congress.gov/bill/110th-congress/house-bill/493"
+checked: "2026-12-22"
 ---
 
 ## What it does
@@ -65,7 +68,7 @@ plan may also ask, but not require, a person to take a genetic test as part of r
 stated conditions, so long as the result is not used for underwriting.
 
 It does not regulate what researchers, direct-to-consumer testing companies, data brokers or law
-enforcement do with genetic data. Those questions fall under other laws or, in places, under none.
+enforcement do with genetic data.
 
 ## How it is enforced
 
@@ -73,12 +76,12 @@ Because Title I amends several statutes, enforcement is split. The Department of
 provisions for employer-sponsored plans under its authority over employee benefit plans. The
 Department of Health and Human Services, with state insurance regulators, covers insurers. The
 Treasury Department, through the Internal Revenue Service, can impose excise taxes on noncompliant
-group health plans. The statute sets out per-day penalties with minimums and caps. Read the current
-text for amounts.
+group health plans. The basic penalty in each statute is $100 a day for each affected person, and
+the labor provision adds minimums and caps (29 U.S.C. § 1132(c)(10); 42 U.S.C. § 300gg-22; 26 U.S.C.
+§ 4980D).
 
 A participant in an employer plan may also be able to use the general enforcement provisions of the
-employee benefits law. Complaints about an insurer usually start with the state insurance
-department.
+employee benefits law.
 
 ## Common misreadings
 
@@ -86,20 +89,19 @@ GINA is often taken to mean that genetic information cannot be used against a pe
 insurance. That overstates it. The gap for life, disability and long-term care insurance is the
 best-known limit of the law.
 
-It is sometimes thought to protect only test results. Family medical history is covered too, and for
-most people that is the more common kind of genetic information a plan might ask about.
+It is sometimes thought to protect only test results. Family medical history is covered too.
 
 It is sometimes thought to guarantee confidentiality of research data. GINA limits what health plans
 and employers may do with genetic information. It does not control who else may obtain data from a
-study or a testing company. Research protections come from the Common Rule, certificates of
-confidentiality and the terms of consent.
+study or a testing company.
 
-A final point: GINA sets a federal minimum. States may give greater protection, and many do.
+A final point: Title I does not supersede state standards for health insurers unless they prevent a
+federal requirement from applying (29 U.S.C. § 1191(a)). State protections therefore vary.
 
 ## Where to read it
 
-The Act is Public Law 110-233. Title I's provisions are spread across Title 29, Title 42 and Title
-26 of the U.S. Code, which makes them hard to read in one place. The joint regulations of the three
-departments, and the summaries those departments publish, are easier starting points. For how
-genetic topics appear on this site, see the [DNA and
-genetics page](/dna-genetics/).
+The Act is Public Law 110-233. Title I's provisions are spread across the U.S. Code. The main ones
+are 29 U.S.C. § 1182 (employer plans), 42 U.S.C. §§ 300gg-4 and 300gg-53 (group and individual
+insurance), 26 U.S.C. § 9802 (the tax code parallel) and 42 U.S.C. § 1395ss (Medicare supplemental
+policies). The definitions are in 29 U.S.C. § 1191b. For how genetic topics appear on this site, see
+the [DNA and genetics page](/dna-genetics/).

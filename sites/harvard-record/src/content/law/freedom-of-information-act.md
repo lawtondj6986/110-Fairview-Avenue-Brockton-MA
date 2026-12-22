@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/5/552"
   - label: "FOIA.gov"
     url: "https://www.foia.gov/"
+checked: "2026-12-22"
 ---
 
 ## What it does
@@ -50,17 +51,17 @@ part of a record is exempt, the agency must release the rest.
 FOIA applies to agencies in the executive branch of the federal government, including departments,
 independent regulatory agencies and government-controlled corporations.
 
-It does not apply to Congress or the federal courts.
-It does not apply to state or local governments, which have their own laws. It does not apply to
-private organizations.
+It does not apply to Congress or the federal courts. It does not apply to state or local
+governments, which have their own laws. It does not apply to private organizations.
 
 ## What it does not do
 
-FOIA does not reach a private university's files. Receiving federal grants does not make an
-institution a federal agency, and records a grantee creates and keeps are generally not agency
-records. A narrow provision in federal grant rules allows requests, through the funding agency, for
-research data that were produced under a federal award and used by the government in developing an
-agency action that has the force of law. It applies in limited circumstances.
+FOIA does not reach a private university's files. The Act applies to agency records, and its
+definition of an agency covers bodies of the federal executive branch (§ 552(f)). A private
+university is not one. A narrow provision in federal grant rules (2 C.F.R. § 200.315(e)) allows
+requests, through the funding agency, for research data that relate to published findings produced
+under a federal award and that the government used in developing an agency action that has the force
+and effect of law.
 
 What FOIA does reach is what federal agencies hold about a university. Examples include funded grant
 applications and progress reports, correspondence with program officers, compliance and audit
@@ -71,7 +72,8 @@ individuals are commonly redacted under the privacy exemptions.
 FOIA does not require an agency to create a record, answer questions, or do research. It requires a
 search for existing records.
 
-It does not guarantee speed. Backlogs are common.
+It does not guarantee speed. Response times vary with the complexity of the request and the agency's
+backlog.
 
 ## How it is enforced
 
@@ -103,7 +105,7 @@ institutions protect the privacy of named individuals, including complainants, a
 ## Where to read it
 
 The statute is 5 U.S.C. § 552. Each agency has its own FOIA regulations and an online reading room
-of released records, which is worth searching before filing. The Department of Justice publishes a
-detailed guide to the Act, and the government's central site has a request portal. See the guides for a
-[request template](/guides/template-federal-foia-request/) and the [sources page](/sources/) for how
-this site uses released records.
+of released records, which is worth searching before filing. The Department of Justice issues
+government-wide guidance on the Act, and the government's central site, FOIA.gov, has a request
+portal. See the guides for a [request template](/guides/template-federal-foia-request/) and the
+[sources page](/sources/) for how this site uses released records.

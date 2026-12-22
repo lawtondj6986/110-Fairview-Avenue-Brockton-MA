@@ -15,11 +15,12 @@ links:
 
 Section 170 of the Internal Revenue Code allows a taxpayer to deduct contributions made to
 qualifying organizations, which include universities and other 501(c)(3) charities. The full
-deduction is for taxpayers who itemize. The current text also gives individuals who do not itemize a
-capped deduction for cash gifts to most public charities. The deduction is subject to percentage
-limits tied to the donor's income, with a carryover of the excess to later years. The limits differ
-for cash and for appreciated property, and for gifts to public charities and to private foundations.
-They have been changed by Congress several times, so read the current text for the figures.
+deduction is for taxpayers who itemize. Under § 170(p), an individual who does not itemize may
+deduct up to $1,000 ($2,000 on a joint return) of cash gifts to public charities, not counting gifts
+to supporting organizations or donor-advised funds. The deduction is subject to percentage limits
+tied to the donor's income, with a carryover of the excess to later years. The limits differ for
+cash and for appreciated property, and for gifts to public charities and to private foundations.
+Read the current text for the figures.
 
 The central idea is that a contribution is a gift: a transfer made without receiving full value in
 return. From that idea come three practical rules.
@@ -33,9 +34,9 @@ The second is substantiation. For any single contribution of $250 or more, the d
 deduction without a contemporaneous written acknowledgment from the organization. The acknowledgment
 must state the amount of cash or describe the property given, and must say whether the organization
 provided any goods or services in return and, if so, give a description and good faith estimate of
-their value. Gifts of property carry further requirements. A donor claiming more than $500 in
-noncash gifts files a separate form with the return, and a claimed value over $5,000 for most kinds
-of property requires a qualified appraisal.
+their value. Gifts of property carry further requirements. A donor claiming more than $500 for a
+gift of property must include a description of the property with the return, and a claimed value
+over $5,000 for most kinds of property requires a qualified appraisal (§ 170(f)(11)).
 
 The third is the organization's own disclosure duty under section 6115. When a charity receives a
 quid pro quo contribution of more than $75, it must give the donor a written statement. The
@@ -58,7 +59,7 @@ These rules do not decide whether a charity should accept a gift, or on what ter
 donor's tax return and the paperwork between donor and charity.
 
 They do not make gift terms public. Acknowledgment letters and quid pro quo statements go to the
-donor, not to the public or, routinely, to the tax authority.
+donor, not to the public.
 
 They do not treat every form of recognition as a return benefit. Public acknowledgment of a gift,
 including putting a donor's name on a building or a professorship, has generally not been treated as
@@ -73,14 +74,14 @@ gift.
 ## How it is enforced
 
 The Internal Revenue Service enforces section 170 on the donor's side by examining returns and
-disallowing deductions that are overstated or not properly substantiated. Courts have applied the
-substantiation rules strictly. A deduction can be lost entirely for want of a proper acknowledgment,
-even where the gift was real. Penalties apply to substantial overvaluations of donated property.
+disallowing deductions that are overstated or not properly substantiated. The statute says that no
+deduction is allowed for a contribution of $250 or more without the acknowledgment (§ 170(f)(8)).
+Penalties apply to substantial overvaluations of donated property.
 
 On the organization's side, a charity that fails to give the required quid pro quo statement is
-subject to a penalty for each contribution, with a cap for each fundraising event or mailing, unless
-the failure was due to reasonable cause. An organization that knowingly gives a false acknowledgment
-can face penalties for aiding an understatement of tax.
+subject to a penalty of $10 for each contribution, capped at $5,000 for each fundraising event or
+mailing, unless the failure was due to reasonable cause (§ 6714). An organization that knowingly
+gives a false acknowledgment can face penalties for aiding an understatement of tax.
 
 ## Common misreadings
 
@@ -90,12 +91,10 @@ it.
 
 It is often assumed that a donor who receives access, introductions or influence has received a
 return benefit that the tax law measures. The tax rules look for goods or services with an
-ascertainable market value. Informal access is rarely valued or disclosed, which is one reason tax
-records say little about it.
+ascertainable market value.
 
 ## Where to read it
 
 The statutes are 26 U.S.C. §§ 170, 6115 and 6714 (the penalty). The regulations are at 26 C.F.R. §
-1.170A-1 and following, and § 1.6115-1. The Internal Revenue Service publishes guides for donors and
-for charities on substantiation and disclosure. See the [donor pathways page](/donor-pathways/)
-and the [glossary](/glossary/) for related material on this site.
+1.170A-1 and following, and § 1.6115-1. See the [donor pathways page](/donor-pathways/) and the
+[glossary](/glossary/) for related material on this site.

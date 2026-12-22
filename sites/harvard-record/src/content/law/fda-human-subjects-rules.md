@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/cfr/text/21/part-50"
   - label: "21 C.F.R. Part 56 (institutional review boards)"
     url: "https://www.law.cornell.edu/cfr/text/21/part-56"
+checked: "2026-12-22"
 ---
 
 ## What it does
@@ -24,10 +25,10 @@ minimized and reasonable in relation to expected benefits, that selection of sub
 and that consent will be properly obtained and documented. Each subject must give informed consent,
 with the required elements of information, unless a specific exception applies.
 
-The rules sit alongside other FDA regulations that govern how studies are run. The main ones are the
-rules for investigational new drugs (21 C.F.R. Part 312) and for investigational devices (21 C.F.R.
-Part 812). Those rules put duties on sponsors and clinical investigators, such as record keeping,
-monitoring and safety reporting.
+Other FDA regulations govern how studies are run. The main ones are the rules for investigational
+new drugs (21 C.F.R. Part 312) and for investigational devices (21 C.F.R. Part 812). Those rules put
+duties on sponsors and clinical investigators, such as record keeping, monitoring and safety
+reporting.
 
 The FDA rules differ from the Common Rule in several ways.
 
@@ -41,11 +42,10 @@ The FDA rules differ from the Common Rule in several ways.
 - Emergency provisions. The FDA rules have their own exceptions for emergency use of a test article
   in a life-threatening situation and for planned emergency research, with detailed conditions
   including community consultation.
-- Inspection. FDA inspects IRBs, investigators and sponsors directly and reviews their records,
-  including records that identify subjects.
+- Inspection. FDA inspects IRBs, investigators and sponsors directly and reviews their records. In
+  stated circumstances that includes records that identify subjects (§§ 312.68 and 812.145).
 - The 2018 Common Rule revision. Several changes made to the Common Rule, such as broad consent,
-  have not been carried into the FDA rules in the same form. FDA has proposed rules to bring the two
-  closer together. Check whether those proposals have been finalized.
+  have not been carried into the FDA rules in the same form. Check the current text of both.
 
 ## Who it covers
 
@@ -54,39 +54,38 @@ for research or marketing permits for products FDA regulates. Those products inc
 biological products, medical devices, and some foods and other articles.
 
 The trigger is the product and the purpose, not the source of money. A study paid for entirely by a
-company or a private donor is covered if it is a clinical investigation of a regulated product. A
-federally funded drug trial is covered by both these rules and the Common Rule.
+company or a private donor is covered if it is a clinical investigation of a regulated product.
 
 The duties fall on IRBs, on clinical investigators and on sponsors. The definition of a human
 subject also differs. Under the FDA rules a subject is a person who takes part in an investigation,
 either as a recipient of the test article or as a control. For device studies it also includes a
-person on whose specimen an investigational device is used. That can bring in studies of diagnostic
-tests run on leftover specimens.
+person on whose specimen an investigational device is used.
 
 ## What it does not do
 
 The rules do not apply to research that involves no FDA-regulated product and supports no FDA
-submission. A purely observational genetics study with no test article is generally outside them,
-although it may be under the Common Rule or institutional policy.
+submission. A purely observational genetics study with no test article is generally outside them.
 
-They do not regulate ordinary medical practice, including a physician's decision to use an approved
-product for an unapproved purpose in treating a patient.
+They do not regulate ordinary medical practice. The investigational drug rules, for example, do not
+apply to the use in the practice of medicine of an approved drug for an unlabeled indication (§
+312.2(d)).
 
 They contain no provision giving subjects a right to sue.
 
 ## How it is enforced
 
-FDA enforces through inspection under its bioresearch monitoring program. After an inspection it may
-list observations, send a warning letter, or take administrative action. Against an IRB it can
-restrict the board from approving new studies or enrolling new subjects, and can disqualify the
-board or its parent institution. Against a clinical investigator who repeatedly or deliberately
-fails to comply, it can begin disqualification proceedings, which bar the person from receiving test
-articles. It can place a study on clinical hold, and it can refuse to rely on data from a
-noncompliant study when reviewing a product. Serious cases can be referred for criminal prosecution
-under the Federal Food, Drug, and Cosmetic Act.
+FDA enforces through inspection. After inspecting an IRB, FDA may send a letter describing the
+noncompliance and require a response (§ 56.120). Until the problem is corrected, FDA may require the
+board to withhold approval of new studies, add no new subjects to ongoing studies, or end ongoing
+studies where that would not endanger subjects. It can also disqualify the board or its parent
+institution (§ 56.121). Against a clinical investigator who repeatedly or deliberately fails to
+comply, it can begin disqualification proceedings, which make the person ineligible to receive test
+articles (§ 312.70 for drugs, § 812.119 for devices). It can place a drug study on clinical hold (§
+312.42), and it may decline to consider data from a study that lacked IRB review (§ 56.103). Some
+violations of the Federal Food, Drug, and Cosmetic Act are crimes (21 U.S.C. §§ 331 and 333).
 
-Warning letters and lists of disqualified or restricted investigators are published on FDA's
-website.
+A determination disqualifying an institution, and the record behind it, are open to public
+disclosure (§ 56.122).
 
 ## Common misreadings
 
@@ -94,11 +93,10 @@ It is often assumed that private funding puts a study outside federal human-subj
 studies of drugs and devices that is wrong.
 
 It is also assumed that one IRB approval settles compliance under both regimes. An IRB reviewing a
-study under both must apply both sets of criteria, and where they differ the stricter requirement
-governs in practice.
+study under both must apply both sets of criteria. Compliance with the FDA rules does not displace
+other federal, state or local law (§ 56.103(c)).
 
 ## Where to read it
 
-Read Parts 50 and 56 in Title 21 of the Code of Federal Regulations. FDA publishes guidance for IRBs,
-investigators and sponsors, including a comparison of its rules with the Common Rule. See the
-[Common Rule](/law/common-rule/) and [CLIA](/law/clia/) explainers.
+Read Parts 50 and 56 in Title 21 of the Code of Federal Regulations. See the [Common
+Rule](/law/common-rule/) and [CLIA](/law/clia/) explainers.

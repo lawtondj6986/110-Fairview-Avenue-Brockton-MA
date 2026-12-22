@@ -7,13 +7,13 @@ enforcedBy: "Federal courts, on motion by the victim or the government; U.S. Dep
 links:
   - label: "Statute text (18 U.S.C. § 3771)"
     url: "https://www.law.cornell.edu/uscode/text/18/3771"
+checked: "2026-12-22"
 ---
 
 ## What it does
 
 The Crime Victims' Rights Act, passed in 2004, lists rights that a victim of a federal offense holds
-in the criminal justice process. Earlier federal law had described similar interests but gave
-victims no effective way to assert them. This Act lets victims go to court.
+in the criminal justice process. It also lets victims assert those rights in court.
 
 The rights listed in the statute are:
 
@@ -48,12 +48,14 @@ assert the rights. A person accused of the crime may not act as such a represent
 
 ## What it does not do
 
-The Act does not apply to state prosecutions. Most crimes are prosecuted by states, and victims in
-those cases look to state constitutions and statutes. Every state has some form of victims' rights
-law, and they differ.
+The Act does not apply to state prosecutions. Victims in those cases look to state constitutions and
+statutes, which differ. The one exception is narrow: in a federal habeas corpus proceeding that
+arises from a state conviction, the court must afford the victim four of the listed rights (§
+3771(b)(2)).
 
-It does not make the victim a party to the criminal case. The prosecution is still brought by the
-government against the defendant.
+It does not put the victim in the prosecutor's place. A failure to afford a right is never grounds
+for a new trial, and a victim may move to reopen a plea or sentence only in narrow circumstances (§
+3771(d)(5)).
 
 It does not give victims control over charging or plea decisions. The statute says that nothing in
 it shall be construed to impair the prosecutorial discretion of the Attorney General or officers
@@ -63,12 +65,10 @@ veto.
 It does not create a cause of action for damages. A victim cannot sue the United States or its
 officers for money for a breach of these rights. The statute says so expressly.
 
-One question has been heavily contested: whether the rights, particularly the right to confer and
-the right to be treated with fairness, apply before any charges have been filed, for example while
-prosecutors negotiate an agreement not to prosecute. Courts have reached different conclusions, and
-the 2015 amendment on deferred prosecution agreements addressed part of the problem. Whether a
-victim can start a freestanding court action to enforce the Act when no criminal case was ever filed
-has also been disputed. Do not treat this point as settled.
+The statute says little about the period before charges are filed. It provides that, if no
+prosecution is under way, rights are asserted in the district court where the crime occurred (§
+3771(d)(3)). It does not spell out how each right applies at that stage, so do not treat the point
+as settled.
 
 ## How it is enforced
 
@@ -82,10 +82,11 @@ mandamus, which is an order directing the lower court to act. The court of appea
 petition within 72 hours, unless the litigants agree to a different period with the court's
 approval, and since 2015 must apply ordinary standards of appellate review.
 
-The Act also required the Department of Justice to set up an administrative process. A victim may
-file a complaint with the Department against an employee who failed to respect these rights, and the
-Department may require training or impose discipline. The Department's decision on such a complaint
-is not subject to judicial review.
+The Act also required the Attorney General to set up an administrative process by regulation. A
+victim may file a complaint with the Department about a violation of these rights. The regulations
+must provide for training and for disciplinary sanctions, including suspension or termination, for
+employees who willfully or wantonly fail to comply. The Department's decision on such a complaint is
+not subject to judicial review.
 
 ## Common misreadings
 
@@ -98,7 +99,6 @@ institutional policy.
 
 ## Where to read it
 
-The Act is a single section, 18 U.S.C. § 3771, and it is short enough to read in full. The Attorney
-General's guidelines on victim and witness assistance describe how federal prosecutors and agents
-are instructed to apply it. See the [glossary](/glossary/) for related terms of legal
-procedure.
+The Act is a single section, 18 U.S.C. § 3771, and it is short enough to read in full. Subsection
+(f) requires the Attorney General to issue regulations on complaints, training and discipline. See
+the [glossary](/glossary/) for related terms of legal procedure.

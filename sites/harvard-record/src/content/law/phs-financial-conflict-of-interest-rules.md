@@ -47,10 +47,9 @@ do funded research and at set intervals afterward, and extend the requirements t
 
 There is a public access provision. Before spending funds, the institution must make information
 about the financial conflicts of interest of senior and key personnel available to the public,
-either on a public website or by written response to any request within a short period that the
-rule sets. The
-information includes the person's name, title and role, the name of the entity, the nature of the
-interest, and its approximate value in ranges.
+either on a public website or by written response to any request within a short period that the rule
+sets. The information includes the person's name, title and role, the name of the entity, the nature
+of the interest, and its approximate value in ranges.
 
 ## Who it covers
 
@@ -70,8 +69,7 @@ institutional decisions.
 
 It does not cover gifts to the institution. A donation made to a university to support a laboratory
 is not the investigator's personal financial interest, even though it may matter a great deal to the
-investigator's work. Such gifts are governed by the institution's gift policies and, in federal
-grant applications, by separate rules about disclosing other research support.
+investigator's work.
 
 It does not count certain income. Excluded are salary and other payments from the investigator's own
 institution, income from mutual funds and retirement accounts where the investigator does not
@@ -99,8 +97,8 @@ if bias is found, notify the agency and submit a mitigation report.
 A disclosed interest is not a conflict. A conflict exists only after the institution determines that
 the interest could directly and significantly affect the research.
 
-The rule sets specific dollar thresholds and time limits. This explainer does not repeat them. Read
-them in the current text of § 50.603 (definitions) and § 50.604 (responsibilities of institutions).
+The rule's dollar thresholds and time limits are not repeated here. Read them in the current text of
+§ 50.603 (definitions) and § 50.604 (responsibilities of institutions).
 
 ## Where to read it
 

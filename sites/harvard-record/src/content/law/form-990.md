@@ -18,10 +18,10 @@ Internal Revenue Service. For larger organizations the return is Form 990. Small
 shorter version, and private foundations file Form 990-PF. It is called an information return
 because its main purpose is to report, not to compute tax.
 
-A second statute makes the return public. An exempt organization must make its three most recent
-annual returns, and its original application for exemption, available for public inspection, and
-must provide copies on request. The Internal Revenue Service also releases the returns, and they can
-be found through its online search tool and through independent websites that republish the data.
+A second statute makes the return public. An exempt organization must make each annual return
+available for public inspection for three years after its filing due date, along with its
+application for exemption, and must provide copies on request (§ 6104(d)). The Internal Revenue
+Service also releases the returns, and they can be found through its online search tool.
 
 The core form covers the organization's mission and programs, revenue and expenses, assets and
 liabilities, the members of its governing body, and the compensation of officers, trustees, key
@@ -70,27 +70,26 @@ Schedule L, interested persons in reportable transactions.
 It does not present information by department, laboratory or program within a university. Figures
 are for the legal entity as a whole.
 
-It is not audited by the tax authority before release. It is signed under penalty of perjury, and
-many organizations have it prepared or reviewed by outside accountants, but it is self-reported. It
-also uses tax accounting categories and a fiscal year that may differ from the institution's audited
-financial statements.
+It is not audited by the tax authority before release. It is signed under penalty of perjury (26
+U.S.C. § 6065), but it is self-reported. It also uses tax accounting categories and a fiscal year
+that may differ from the institution's audited financial statements.
 
 ## How it is enforced
 
 The Internal Revenue Service can impose a daily penalty on an organization that files late or files
 an incomplete return without reasonable cause, and a separate penalty on responsible individuals who
-fail to comply after a demand. An organization that does not file for three consecutive years loses
-its exemption automatically. Penalties also apply for refusing public inspection or copies.
-Substantive problems that a return reveals, such as an excess benefit transaction, are pursued under
-the rules that govern those matters.
+fail to comply after a demand (§ 6652(c)). An organization that does not file for three consecutive
+years loses its exemption automatically (§ 6033(j)). Penalties also apply for refusing public
+inspection or copies. Substantive problems that a return reveals, such as an excess benefit
+transaction, are pursued under the rules that govern those matters.
 
 ## Common misreadings
 
 A common assumption is that a determined reader can find a university's donor list in its tax
 filings. For a public charity, that is not so. The place where a donor's gift may be visible is the
 donor's side. If the donor gave through a private foundation, the foundation's Form 990-PF lists its
-grants and recipients, and that return is public in full. See [the explainer on private
-foundation rules](/law/private-foundation-rules/).
+grants and recipients, and that return is public in full. See [the explainer on private foundation
+rules](/law/private-foundation-rules/).
 
 A second assumption is that compensation figures are simple salaries. Schedule J reports several
 components, including deferred compensation and benefits, and some amounts can be reported in more
@@ -105,5 +104,5 @@ categories of people.
 The filing requirement is in 26 U.S.C. § 6033 and the public inspection rule is in § 6104. The form,
 its schedules and their instructions are on the Internal Revenue Service website, and the
 instructions are the best guide to what each line means. Returns can be found through the Service's
-Tax Exempt Organization Search. See [the guide to reading a Form 990](/guides/read-a-form-990/) for a
-walk through a return and the [sources page](/sources/) for how this site cites filings.
+Tax Exempt Organization Search. See [the guide to reading a Form 990](/guides/read-a-form-990/) for
+a walk through a return and the [sources page](/sources/) for how this site cites filings.

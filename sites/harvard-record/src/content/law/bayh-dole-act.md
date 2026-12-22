@@ -3,20 +3,20 @@ title: "The Bayh-Dole Act"
 citation: "35 U.S.C. §§ 200 to 212; 37 C.F.R. Part 401"
 short: "The 1980 law that lets universities and small businesses keep ownership of inventions made with federal research funding, subject to duties to the government and the public."
 jurisdiction: "Federal"
-enforcedBy: "Federal funding agencies; National Institute of Standards and Technology (regulations)"
+enforcedBy: "Federal funding agencies; Secretary of Commerce (regulations)"
 links:
   - label: "Statute text (35 U.S.C. § 202)"
     url: "https://www.law.cornell.edu/uscode/text/35/202"
   - label: "Regulations (37 C.F.R. Part 401)"
     url: "https://www.law.cornell.edu/cfr/text/37/part-401"
+checked: "2026-12-22"
 ---
 
 ## What it does
 
-Before 1980, the question of who owned an invention made with federal research money was answered
-differently by different agencies. Often the government kept title. The Bayh-Dole Act, as it is
-popularly known, replaced that patchwork with one policy for nonprofit organizations and small
-businesses. The Act leaves agencies free to let other contractors keep ownership as well, under a
+The Bayh-Dole Act, as it is popularly known, was enacted in 1980. It sets one policy on who owns
+an invention made with federal research money by a nonprofit organization or a small business. The
+Act leaves agencies free to let other contractors keep ownership as well, under a
 Statement of Government Patent Policy issued on 18 February 1983 and agency regulations.
 
 Under the Act, a university that makes an invention in the course of federally funded work (a
@@ -53,24 +53,23 @@ cooperative agreement for experimental, developmental or research work funded in
 the federal government.
 
 It reaches inventions conceived or first actually reduced to practice in the performance of work
-under such an agreement. Partial federal funding is enough.
+under such an agreement.
 
 ## What it does not do
 
-The Act does not, by its own force, take ownership from the inventor and give it to the university.
-The Supreme Court has held that the Act does not automatically vest title in the federal contractor.
-Under ordinary patent law, rights begin with the inventor. A university owns an employee's invention
-because the employee has assigned it, usually under an employment agreement or institutional patent
-policy. The Act then lets the university keep, as against the government, what it has obtained from
-its inventors.
+The Act does not take ownership from the inventor and give it to the university. The Supreme Court
+has held that the Act does not automatically vest title in the federal contractor. Under ordinary
+patent law, rights begin with the inventor. A university owns an employee's invention because the
+employee has assigned it, usually under an employment agreement or institutional patent policy. The
+Act then lets the university keep, as against the government, what it has obtained from its
+inventors.
 
 It does not apply to inventions made without federal funds. Ownership of inventions arising from
 industry-sponsored or donor-funded research depends on institutional policy and on the terms of the
 sponsorship or gift.
 
 The text of the Act does not set or mention the price of products based on federally funded
-inventions. Whether the government's reserved rights could be used in response to high prices is
-debated. Check current agency guidance.
+inventions.
 
 It does not require a university to patent anything. If the university does not elect title, the
 agency may take it, or may allow the inventor to keep rights.
@@ -102,7 +101,7 @@ a patent is the place to check.
 
 ## Where to read it
 
-The Act is at 35 U.S.C. §§ 200 to 212. The implementing regulations, with the standard patent rights
-clauses, are at 37 C.F.R. Part 401. A university's patent policy and its technology licensing
-office's public materials show how it applies these rules. See the [glossary](/glossary/) for related
-terms.
+The Act is at 35 U.S.C. §§ 200 to 212. The implementing regulations, issued under § 206, are at 37
+C.F.R. Part 401, with the standard patent rights clauses in § 401.14. A university's patent policy
+and its technology licensing office's public materials show how it applies these rules. See the
+[glossary](/glossary/) for related terms.

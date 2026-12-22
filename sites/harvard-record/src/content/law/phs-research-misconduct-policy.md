@@ -14,10 +14,9 @@ links:
 ## What it does
 
 Part 93 of Title 42 of the Code of Federal Regulations sets out the Public Health Service policies
-on research misconduct. The Public Health Service includes the National Institutes of Health, which
-is the largest federal funder of biomedical research. The rule tells institutions that receive this
-funding how to handle allegations, and it sets out what the federal government may do when
-misconduct is found.
+on research misconduct. The Public Health Service includes the National Institutes of Health. The
+rule tells institutions that receive this funding how to handle allegations, and it sets out what
+the federal government may do when misconduct is found.
 
 The rule's definition is narrow and specific. Research misconduct means fabrication, falsification
 or plagiarism in proposing, performing or reviewing research, or in reporting research results.
@@ -77,10 +76,10 @@ findings never become public.
 
 ## How it is enforced
 
-The Office of Research Integrity in the Department of Health and Human Services oversees the system.
-Institutions must report to it when an inquiry finds that an investigation is warranted, and must
-send it the investigation report and the institution's decision. The Office reviews the record and
-may accept the findings, ask for more work, or make its own findings.
+The Office of Research Integrity in the Department of Health and Human Services oversees the system
+(42 U.S.C. § 289b). Institutions must report to it when an inquiry finds that an investigation is
+warranted, and must send it the investigation report and the institution's decision. The Office
+reviews the record and may accept the findings, ask for more work, or make its own findings.
 
 If it concludes that misconduct occurred, the Department may impose administrative actions. These
 include requiring correction or retraction of published work, requiring supervision or certification
@@ -109,6 +108,6 @@ correct the literature regardless of the limit.
 The rule is at 42 C.F.R. Part 93. The current text was published in the Federal Register on 17
 September 2024 (89 FR 76295) and replaced an earlier version. Section 93.75 deals with how the
 effective date applies to proceedings. Read the current text, and check which version governed at
-the time of any proceeding you are reading about.
-The Office of Research Integrity's website has the rule, guidance and case summaries. See
-the [methodology page](/methodology/) and the [glossary](/glossary/) on this site.
+the time of any proceeding you are reading about. The Office of Research Integrity's website has the
+rule, guidance and case summaries. See the [methodology page](/methodology/) and the
+[glossary](/glossary/) on this site.
