@@ -7,6 +7,7 @@ enforcedBy: "U.S. Department of Education, Office for Civil Rights"
 links:
   - label: "Regulation text (34 C.F.R. Part 106)"
     url: "https://www.law.cornell.edu/cfr/text/34/part-106"
+checked: "2026-12-22"
 ---
 
 ## What it does
@@ -28,10 +29,10 @@ offensive that it effectively denies a person equal access to the education prog
 sexual assault, dating violence, domestic violence or stalking, as those terms are defined in the
 Clery Act (20 U.S.C. § 1092(f)) and in 34 U.S.C. § 12291.
 
-A school must respond when it has actual knowledge of such conduct in its education program or
-activity, against a person in the United States. For colleges, actual knowledge means notice to the
-Title IX coordinator or to an official with authority to institute corrective measures. The response
-must not be deliberately indifferent, meaning clearly unreasonable in light of the known
+A school must respond promptly when it has actual knowledge of such conduct in its education program
+or activity, against a person in the United States. For colleges, actual knowledge means notice to
+the Title IX coordinator or to an official with authority to institute corrective measures. The
+response must not be deliberately indifferent, meaning clearly unreasonable in light of the known
 circumstances.
 
 The coordinator must offer the complainant supportive measures (such as schedule or housing changes)
@@ -51,9 +52,9 @@ The regulations bind recipients of Department of Education funds: school distric
 universities, and other recipients that run education programs. They apply to complaints by and
 against students and employees.
 
-Under § 106.44, an education program or activity includes locations, events and circumstances
-over which the school exercised substantial control over both the respondent and the context. It
-also includes buildings owned or controlled by a student organization that a college officially
+Under § 106.44, an education program or activity includes locations, events and circumstances over
+which the school exercised substantial control over both the respondent and the context. It also
+includes buildings owned or controlled by a student organization that a college officially
 recognizes.
 
 ## What it does not do
@@ -71,8 +72,8 @@ frames that the school sets for itself.
 
 The Office for Civil Rights investigates complaints and may open its own reviews. The statute
 requires an attempt to secure voluntary compliance first. Termination of federal funds is the formal
-sanction. Courts hearing private lawsuits apply the standards set by the Supreme Court, and they may
-treat the regulations as relevant but not controlling.
+sanction. The procedures are those of 34 C.F.R. Part 100, which § 106.81 adopts. Courts hearing
+private damages suits apply the standards set by the Supreme Court.
 
 ## Common misreadings
 
@@ -83,14 +84,13 @@ version applied on a given date. For that, check the Federal Register notices an
 current statements.
 
 Because of this history, a campus policy written in a given year may reflect whichever rule was in
-force then. A document from before the 2020 amendments reflects earlier guidance, which worked
-differently. Do not assume that a procedure described in an older record matches the present rule,
-or the reverse.
+force then. A document from before the 2020 amendments predates the text described here. Do not
+assume that a procedure described in an older record matches the present rule, or the reverse.
 
 ## Where to read it
 
 Read the current text of 34 C.F.R. Part 106. Each section ends with a source note that cites the
 Federal Register notice that last amended it. Key sections are § 106.30 (definitions), § 106.44
-(response) and § 106.45 (grievance process). Check the Department of
-Education's website for current statements on which version it enforces. Further rulemaking or
-litigation is possible, so confirm the text before relying on any summary, including this one.
+(response) and § 106.45 (grievance process). Check the Department of Education's website for current
+statements on which version it enforces. Confirm the text before relying on any summary, including
+this one.

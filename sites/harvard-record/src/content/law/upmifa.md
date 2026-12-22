@@ -12,10 +12,10 @@ links:
 ## What it does
 
 The Uniform Prudent Management of Institutional Funds Act (UPMIFA) is a model statute prepared by
-the Uniform Law Commission. It replaced an earlier uniform act. A uniform act has no force until a
-state legislature enacts it. Most states have done so, some with changes. The law that applies to a
-given institution is its own state's version, so check whether and in what form that state has
-adopted the Act.
+the Uniform Law Commission. A uniform act has no force until a state legislature enacts it. Many
+states have done so, some with changes. The law that applies to a given institution is its own
+state's version, so check whether and in what form that state has adopted the Act. This page
+describes the uniform text in general terms. The wording in the state's code controls.
 
 UPMIFA does three things.
 
@@ -30,13 +30,13 @@ Second, it governs spending from endowment funds. An endowment fund, in the Act'
 that under the terms of a gift instrument is not wholly expendable by the institution on a current
 basis. Subject to the donor's intent as expressed in the gift instrument, the institution may spend
 or accumulate as much of an endowment fund as it determines is prudent for the uses, benefits,
-purposes and duration for which the fund was established. The Act lists factors to be considered.
+purposes and duration for which the fund was established.
 
 This replaced an older rule that barred spending below a fund's historic dollar value, meaning the
 amount originally given. Under UPMIFA an institution may prudently spend from a fund whose market
 value has fallen below the original gift. The uniform text offers states an optional provision under
-which spending more than a stated percentage of a fund's value in a year, averaged over a period, is
-presumed imprudent. Only some states adopted it. Check your state's version for the figure.
+which spending above a stated percentage of a fund's value is presumed imprudent. Check your state's
+version for whether it applies and for the figure.
 
 Third, it sets out how a restriction in a gift instrument can be released or modified:
 
@@ -71,12 +71,12 @@ its own rule. General words such as "spend only the income" or "preserve the pri
 as creating an endowment of permanent duration, not as a different spending rule, unless the
 instrument says more.
 
-It does not cover funds that the governing board, and not a donor, has chosen to set aside as
-endowment. Those board-designated or quasi-endowment funds can be spent at the board's discretion.
+Its endowment rules do not cover funds that the governing board, and not a donor, has chosen to set
+aside. Those board-designated funds are not restricted by a gift instrument.
 
-It does not, in its uniform text, give donors a right to sue to enforce their restrictions.
 Enforcement has traditionally belonged to the state attorney general. Whether a donor or a donor's
-heirs have standing depends on state law and on the gift agreement, and states differ.
+heirs can sue to enforce a restriction depends on state law and on the gift agreement, and states
+differ.
 
 ## How it is enforced
 
@@ -86,8 +86,8 @@ modifications.
 
 ## Common misreadings
 
-An endowment is often imagined as one pool the institution may use as it likes. It is usually
-thousands of separate funds, many restricted to stated purposes.
+An endowment is often imagined as one pool the institution may use as it likes. It is usually made
+up of many separate funds, some restricted to stated purposes.
 
 "Restricted" is often taken to mean permanently fixed. Restrictions can be changed by the routes
 above, but not by the institution acting alone, except for small, old funds.
@@ -96,5 +96,5 @@ above, but not by the institution acting alone, except for small, old funds.
 
 The uniform text and official comments are published by the Uniform Law Commission. The binding text
 is the version in your state's code. An institution's audited financial statements describe its
-endowment and spending policy in the notes. See the [donor pathways page](/donor-pathways/) and
-the [glossary](/glossary/) on this site.
+endowment and spending policy in the notes. See the [donor pathways page](/donor-pathways/) and the
+[glossary](/glossary/) on this site.

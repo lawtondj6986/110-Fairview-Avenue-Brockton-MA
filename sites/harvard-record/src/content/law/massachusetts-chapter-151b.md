@@ -13,7 +13,8 @@ links:
 
 Chapter 151B of the Massachusetts General Laws is the state's main anti-discrimination statute. It
 prohibits discrimination in employment, and also in housing, credit and some other areas. This
-explainer deals with employment.
+explainer deals with employment. It describes the chapter in general terms. Read the current text
+for exact wording, thresholds and deadlines.
 
 In employment, the statute makes it unlawful to refuse to hire, to discharge, or to discriminate in
 pay or in the terms, conditions or privileges of employment because of a protected characteristic.
@@ -33,8 +34,8 @@ environment.
 A separate section requires employers to adopt a written policy against sexual harassment. The
 policy must include a statement that sexual harassment is unlawful, a description and examples, the
 consequences for harassers, how to file an internal complaint, and how to contact the state and
-federal agencies. Employers must give the policy to new employees and to all employees each year.
-The statute encourages, but does not require, training.
+federal agencies. Employers must distribute the policy to employees. Read the section for how often,
+and for what it says about training.
 
 The statute also prohibits retaliation against a person who opposes a forbidden practice or takes
 part in a proceeding, and it prohibits coercion, intimidation, threats or interference with rights
@@ -42,18 +43,17 @@ the chapter protects. It reaches any person who aids or abets a forbidden act.
 
 ## Who it covers
 
-Chapter 151B applies to employers with six or more employees, which is a lower threshold than the 15
-employees required under the federal Title VII. Confirm the state threshold in the current
-definition of employer in section 1. It also covers the Commonwealth and its
-subdivisions, employment agencies and labor organizations. Certain small nonprofit social or
-fraternal clubs are excluded, and there are limited provisions for religious organizations.
+Chapter 151B reaches smaller employers than the federal Title VII, which applies to employers with
+15 or more employees (42 U.S.C. § 2000e(b)). The state threshold is in the chapter's definition of
+employer. The chapter also covers the Commonwealth and its subdivisions, employment agencies and
+labor organizations. The definition has exclusions, and there are limited provisions for religious
+organizations.
 
 Universities, public and private, are covered as employers. Faculty, staff and student employees are
 protected in their employment.
 
 Students as students are not covered by the employment provisions. Massachusetts has a separate
-statute on fair educational practices, Chapter 151C, which among other things addresses sexual
-harassment of students by educational institutions.
+statute on fair educational practices.
 
 ## What it does not do
 
@@ -61,12 +61,11 @@ Like federal law, Chapter 151B is not a general code of workplace civility. Cond
 statutory definition and be connected to a protected characteristic.
 
 It does not displace federal law. A person may have claims under both, and the two are often filed
-together. But the laws are not identical, and Massachusetts courts do not always follow federal
-interpretations. Three differences are often noted. Massachusetts courts have held employers
-strictly liable for sexual harassment by supervisors, without the affirmative defense that federal
-law allows. Individuals, not only employers, can be liable under the provisions on aiding, abetting
-and interference. And Chapter 151B has no statutory cap on compensatory damages of the kind found in
-Title VII.
+together. But the laws are not identical. Three questions are often discussed: whether an employer
+has the affirmative defense that federal law allows for harassment by a supervisor, whether
+individuals as well as employers can be liable under the provisions on aiding, abetting and
+interference, and whether damages are capped as they are under federal law (42 U.S.C. §
+1981a(b)(3)). The answers under Chapter 151B come from its text and from Massachusetts decisions.
 
 It does not allow a person to go directly to court. A complaint must first be filed with the state
 commission.
@@ -74,23 +73,16 @@ commission.
 ## How it is enforced
 
 The Massachusetts Commission Against Discrimination enforces the chapter. A complaint must be filed
-with the Commission within 300 days of the alleged act. Where the conduct is a continuing pattern, a
-complaint may be timely if at least one act in the pattern falls within the period, under rules
-developed by the Commission and the courts.
+with the Commission within a period the chapter sets. For a continuing pattern of conduct, the
+Commission and the courts have developed rules on when a complaint is timely.
 
 The Commission investigates and decides whether there is probable cause. If it finds probable cause,
-it attempts conciliation and, if that fails, holds a public hearing before a commissioner or hearing
-officer, who may order remedies including back pay, emotional distress damages, reinstatement,
-training and civil penalties. Decisions can be appealed to the full Commission and then to the
-courts.
+it attempts conciliation and, if that fails, holds a hearing, after which remedies may be ordered.
+The chapter and the Commission's regulations set out the remedies and the routes of appeal.
 
-A complainant may instead take the case to court. After 90 days from filing with the Commission, or
-sooner with a commissioner's consent, the complainant may bring a civil action in the Superior
-Court, and must do so within three years of the alleged act. In court a jury trial is available, and
-the court may award actual damages, punitive damages and attorney's fees.
-
-Filing periods and thresholds can change. Confirm each figure given here in the current text of
-sections 5 and 9.
+A complainant may instead take the case to court. After a waiting period from filing with the
+Commission, the complainant may bring a civil action in court, subject to a further time limit. The
+chapter sets both periods and the relief a court may award.
 
 ## Common misreadings
 
@@ -99,9 +91,7 @@ liability, individual liability and damages can change the outcome.
 
 ## Where to read it
 
-Read Chapter 151B on the Legislature's website. The definitions, including that of sexual
-harassment, are in section 1. The main prohibitions are in section 4, the policy requirement is in
-section 3A, the Commission's procedure is in section 5, and the court action is in section 9. The
-Commission's regulations are in title 804 of the Code of Massachusetts Regulations, and the
-Commission publishes guidelines on sexual harassment in the workplace. See the [Title VII
-explainer](/law/title-vii/).
+Read Chapter 151B on the Legislature's website. Its section headings identify the definitions
+(including that of sexual harassment), the main prohibitions, the policy requirement, the
+Commission's procedure and the court action. The Commission's regulations are in the Code of
+Massachusetts Regulations. See the [Title VII explainer](/law/title-vii/).

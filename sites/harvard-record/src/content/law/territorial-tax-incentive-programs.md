@@ -20,68 +20,64 @@ have their own tax systems, and the Internal Revenue Code contains special rules
 federal tax with territorial tax.
 
 Those coordination rules, combined with laws passed by territorial legislatures, make possible
-economic development programs that offer very low tax rates to people and businesses that move to a
+economic development programs that offer reduced tax rates to people and businesses that move to a
 territory. Two models are best known.
 
-In the first model, the territory has its own income tax law. A bona fide resident of that territory
-may exclude from federal gross income the income derived from sources within the territory. The
-territory is then free to tax that income lightly or not at all. Puerto Rico works this way, and its
-legislature has enacted incentive statutes for exporters of services and for individual investors
-who become residents.
+In the first model, the territory has its own income tax law. Under 26 U.S.C. § 933, an individual
+who is a bona fide resident of Puerto Rico for the entire tax year excludes from federal gross
+income the income derived from sources within Puerto Rico. The territory is then free to set its own
+tax on that income. Puerto Rico's legislature has enacted incentive statutes. Read the current
+Puerto Rico law for who qualifies and at what rates.
 
 In the second model, the territory uses the Internal Revenue Code itself as its local tax law, a
-so-called mirror system, and a bona fide resident satisfies their United States income tax
-obligation by filing and paying in the territory. Federal law generally forbids such a territory
-from reducing the tax it collects, but it allows reductions for income from sources within the
-territory or effectively connected with a trade or business there. The United States Virgin Islands
-works this way, and its economic development program grants approved businesses a large reduction of
-income tax on qualifying income, together with reductions in other local taxes.
+so-called mirror system. The United States Virgin Islands works this way. Under 26 U.S.C. § 932(c),
+an individual who is a bona fide resident of the Virgin Islands for the entire tax year files with
+the Virgin Islands, reports income from all sources and pays the tax there. Income reported on that
+return is then left out of the federal calculation. Section 934 forbids the Virgin Islands from
+reducing or remitting that tax, but it allows reductions for income from sources within the Virgin
+Islands or effectively connected with a trade or business there. The territory's economic
+development program operates inside that limit.
 
-In both models the beneficiary applies to a territorial agency, receives a decree, certificate or
-grant for a term of years, and takes on commitments. Commitments typically include maintaining an
-office, employing a minimum number of local residents, making a capital investment and making
-charitable contributions in the territory.
-
-This overview is general. Rates, eligibility rules and required commitments are set by territorial
-law and have been revised repeatedly. Read the current statutes and agency rules for specifics.
+In both models the details are set by territorial law: who may apply, what a grant or decree covers,
+for how long, and what commitments the beneficiary takes on, such as local employment or investment.
+This overview does not state rates, eligibility rules or required commitments. Read the current
+territorial statutes and agency rules for them.
 
 ## Who it covers
 
 The federal rules apply to individuals who are bona fide residents of a territory and to businesses
 operating there. The territorial programs are open to those who apply and are approved under the
-program's criteria, which usually favor designated industries such as financial services,
-consulting, technology, manufacturing or tourism.
+program's own criteria.
 
-Under federal law, bona fide residence is not a matter of declaration. Since a 2004 change in the
-law, a person must generally meet three tests for the tax year: a presence test based on days
-physically spent in the territory, a requirement of no tax home outside the territory, and a
-requirement of no closer connection to the United States or a foreign country than to the territory.
+Under federal law, bona fide residence is not a matter of declaration. Section 937(a), added on 22
+October 2004, sets three tests for the tax year, subject to exceptions in regulations. The person
+must be present in the territory for at least 183 days, must have no tax home outside it, and must
+have no closer connection to the United States or a foreign country than to the territory.
 
 ## What it does not do
 
-The incentives do not cover income from outside the territory. This is the most important limit. The
-same 2004 legislation tightened the sourcing rules so that, in general, income that would be treated
-as United States source income, or as effectively connected with a business in the United States,
-under ordinary principles is not treated as territorial income. Compensation for services is
-generally sourced where the services are performed. A person who lives in a territory but earns fees
-for work performed on the mainland does not convert those fees into low-taxed territorial income.
+The incentives do not cover income from outside the territory. This is the most important limit.
+Under § 937(b), also added in 2004, income treated as United States source income, or as effectively
+connected with a trade or business in the United States, is not treated as territorial income. Under
+the general source rule, compensation for services performed in the United States is United States
+source income (26 U.S.C. § 861(a)(3)). A person who lives in a territory but earns fees for work
+performed on the mainland does not convert those fees into low-taxed territorial income.
 
-They do not, in themselves, indicate wrongdoing. These are lawful programs created by statute and
-intended to attract investment and jobs to economies that have struggled. Taking part in one is not
-evidence of impropriety. The legal questions are whether the participant really resides in the
-territory, whether the income really arises there, and whether the commitments in the grant are
-kept.
+They do not, in themselves, indicate wrongdoing. These are programs created by statute, within
+limits that federal law sets. Taking part in one is not evidence of impropriety. The legal questions
+are whether the participant really resides in the territory, whether the income really arises there,
+and whether the commitments in the grant are kept.
 
 ## How it is enforced
 
-Two governments have roles. The territorial agency that grants the benefits can audit compliance
-with the grant's conditions and can revoke or decline to renew a grant.
+Two governments have roles. Under territorial law, the agency that grants the benefits oversees
+compliance with a grant's conditions.
 
-The Internal Revenue Service enforces the federal residence and sourcing rules. A person who begins
-or ends bona fide residence in a territory must generally file an information statement with the
-Service. The Service has examined participants in these programs and has identified them as a
-compliance priority. Where it concludes that a taxpayer was not a bona fide resident, or that income
-was United States source, it can assess federal tax, interest and penalties.
+The Internal Revenue Service enforces the federal residence and sourcing rules. A person who takes
+the position that they became, or ceased to be, a bona fide resident of a territory must file notice
+of that position (26 U.S.C. § 937(c)). Failure to do so carries a penalty of $1,000 unless there was
+reasonable cause (26 U.S.C. § 6688). Where a taxpayer was not a bona fide resident, or the income
+was United States source, the federal exclusion does not apply and federal tax is due.
 
 ## Common misreadings
 
@@ -92,7 +88,6 @@ to qualifying income from sources within the territory, earned by a genuine resi
 
 The federal provisions are 26 U.S.C. § 932 (Virgin Islands coordination), § 933 (Puerto Rico source
 income), § 934 (limits on reduction of Virgin Islands tax) and § 937 (residence and source rules),
-with regulations under each. The Internal Revenue Service publishes a tax guide for individuals with
-income from United States territories. The incentive programs themselves are in territorial statutes
-and agency rules. See the [donor pathways page](/donor-pathways/) and
-the [glossary](/glossary/) on this site.
+with regulations under each, including 26 C.F.R. §§ 1.937-1 to 1.937-3. The incentive programs
+themselves are in territorial statutes and agency rules. See the [donor pathways
+page](/donor-pathways/) and the [glossary](/glossary/) on this site.

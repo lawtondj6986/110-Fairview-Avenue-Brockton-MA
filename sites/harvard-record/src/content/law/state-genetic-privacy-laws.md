@@ -10,24 +10,24 @@ links: []
 ## What it does
 
 Federal law protects genetic information in three main settings. The Genetic Information
-Nondiscrimination Act covers health insurance and employment. The HIPAA Privacy Rule covers health
-plans, most health care providers and their contractors. Research rules cover federally funded and
-regulated studies. Much is left outside. State laws address some of what remains, and they do so
-unevenly.
+Nondiscrimination Act covers health insurance (for example 42 U.S.C. § 300gg-53) and employment (42
+U.S.C. § 2000ff-1). The HIPAA Privacy Rule covers health plans, health care providers that transmit
+health information electronically in covered transactions, and their business associates (45 C.F.R.
+§ 160.103). Research rules cover federally conducted, supported or regulated studies (45 C.F.R. §
+46.101). Much is left outside. State laws address some of what remains, and they do so unevenly.
 
 State genetic laws fall into several broad types. A given state may have several, one or none.
 
 - Insurance laws beyond health coverage. Some states limit how life, disability income or long-term
   care insurers may use genetic information. The limits range from a requirement of informed consent
   for testing, through a rule that any use must be actuarially justified, to a prohibition on using
-  genetic test results in underwriting at all. A small number of states have broad prohibitions.
-  Many have narrow rules or none.
-- Employment laws. Many states have their own bans on genetic discrimination at work. Some cover
-  employers too small to fall under federal law.
+  genetic test results in underwriting at all. The breadth varies from state to state.
+- Employment laws. Some states have their own bans on genetic discrimination at work. A state law
+  may reach employers too small for the federal law, which borrows Title VII's definition of an
+  employer: 15 or more employees (42 U.S.C. §§ 2000ff and 2000e(b)).
 - General genetic privacy statutes. Some states require consent before a person's genetic test is
   performed, or before results are disclosed to third parties, with listed exceptions such as law
-  enforcement, paternity proceedings and newborn screening. A few declare genetic information or DNA
-  samples to be the property of the individual.
+  enforcement, paternity proceedings and newborn screening.
 - Consumer genetic testing laws. In recent years a number of states have passed laws aimed at
   direct-to-consumer genetic testing companies. These laws share a common outline, described below.
 - Comprehensive consumer privacy laws. A number of states have general data privacy statutes that
@@ -58,13 +58,11 @@ research rules and by any broader state law on genetic testing consent.
 State law does not provide uniform protection. A person's rights can change when they move, and a
 company or study operating nationally faces different rules in different states.
 
-Most states do not bar life, disability or long-term care insurers from asking applicants about
-genetic test results they already have, or from considering family medical history. This is the gap
-most often noted by genetic counselors. A person considering predictive testing may want to
-understand it beforehand. What a specific state allows must be checked in that state's insurance
-code.
+The federal statute does not address life, disability or long-term care insurance, and state law on
+those lines is uneven. A person considering predictive testing may want to understand this
+beforehand. What a specific state allows must be checked in that state's insurance code.
 
-Most state laws do not reach data that have been de-identified, and definitions of de-identified
+State laws often do not reach data that have been de-identified, and definitions of de-identified
 differ.
 
 ## How it is enforced
@@ -72,9 +70,8 @@ differ.
 Enforcement varies as much as the substance. Insurance provisions are enforced by the state
 insurance regulator. Employment provisions are usually enforced through the state civil rights
 agency and the courts. Consumer genetic testing laws are most often enforced by the state attorney
-general, with civil penalties for each violation. A few state genetic privacy statutes give
-individuals a right to sue and to recover a set amount of damages for each violation, which has led
-to significant litigation in those states. Most do not.
+general, with civil penalties. Some state genetic privacy statutes give individuals a right to sue.
+Others do not.
 
 ## Common misreadings
 
@@ -84,8 +81,8 @@ it in health insurance and employment. Elsewhere the answer depends on the state
 It is often assumed that a testing company's promises are the same as legal rights. A privacy policy
 is a company's statement and can change. A statute is binding. Where both exist, read both.
 
-It is often assumed that these laws regulate university research. Most consumer genetic privacy
-statutes exclude research conducted under federal human-subjects rules.
+It is often assumed that these laws regulate university research. Consumer genetic privacy statutes
+commonly exclude research conducted under federal human-subjects rules. Check the statute.
 
 ## Where to read it
 

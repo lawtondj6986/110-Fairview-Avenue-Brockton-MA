@@ -31,8 +31,8 @@ The exemptions are listed by letter. They include records specifically exempted 
 certain internal personnel rules, personnel and medical files and other material whose disclosure
 would be an unwarranted invasion of personal privacy, policy deliberations still in progress, and
 investigatory materials whose disclosure would prejudice effective law enforcement. Other statutes
-add further protections. For example, state law restricts release of police reports of rape, sexual
-assault and domestic violence, and protects the identity of victims of those crimes.
+add further protections, for example for the identity of victims of certain crimes. Read the current
+list for the exact wording of each exemption.
 
 ## Who it covers
 
@@ -45,21 +45,18 @@ includes public colleges and universities and municipal police departments.
 The law does not apply to private organizations. A private college or university is not a government
 body, and its records are not public records under this statute. This is so even though the
 institution may receive public funds, hold a state charter, or exercise powers granted by the state.
-Massachusetts' highest court has addressed the point in the context of a private university's police
-department and concluded that the department's records were not public records under the law as
-written.
+Massachusetts courts have addressed whether a private university's police department is covered.
+Read those decisions and the current statute for the present position.
 
-There is a narrow exception created by a different statute. Massachusetts law on police daily logs
-requires each police department to keep a daily log, written in plain language, recording responses
-to valid complaints, crimes reported, and the names, addresses and charges of people arrested. That
-requirement extends to colleges and universities whose officers hold special state police powers
-under state appointment. Those logs are to be open to the public, with exceptions written into the
-statute for certain entries, such as those that would identify victims of sexual offenses or
-domestic violence. This gives the public access to a campus police log at a private institution. It
-does not open the department's incident reports, investigative files or internal records.
+There is a narrow exception created by a different statute, the Massachusetts law on police daily
+logs. In general terms, it requires police departments to keep a daily log that is open to the
+public, and it extends to colleges and universities whose officers hold police powers under state
+appointment. The statute sets out what a log must record and which entries are withheld. Read it for
+those details. Access to a campus police log is not access to the department's incident reports,
+investigative files or internal records.
 
-Bills to bring private campus police more fully under the public records law have been filed
-repeatedly. Check whether the law has changed.
+Proposals to bring private campus police more fully under the public records law have been made.
+Check whether the law has changed.
 
 ## How it is enforced
 
@@ -68,10 +65,8 @@ Records in the office of the Secretary of the Commonwealth. The Supervisor issue
 determination and may order the custodian to comply. If the custodian does not, the Supervisor may
 refer the matter to the Attorney General, who may sue to enforce the order.
 
-A requester may also go directly to Superior Court. The court may order production and, since the
-revision, may award attorney's fees and costs to a requester who prevails, subject to
-exceptions, and may assess punitive damages in a limited range against a custodian who acted in bad
-faith.
+A requester may also go to Superior Court, which may order production. Read the current text for
+when a court may award attorney's fees, costs or other relief.
 
 ## Common misreadings
 
@@ -92,7 +87,7 @@ It concerns the log.
 
 Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the
 Legislature's website. The daily log requirement is in the General Laws chapter on police officers,
-not in the Public Records Law. The Secretary of the
-Commonwealth publishes a guide to the law and posts the Supervisor's appeal determinations. Confirm
-current text before relying on details given here. See the [campus safety page](/campus-safety/)
-and the [sources page](/sources/) on this site.
+not in the Public Records Law. The Secretary of the Commonwealth publishes a guide to the law. This
+page describes the law in general terms. Confirm the citations and the current text on the
+Legislature's website before relying on details given here. See the [campus safety
+page](/campus-safety/) and the [sources page](/sources/) on this site.

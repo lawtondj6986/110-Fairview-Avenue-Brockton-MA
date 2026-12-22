@@ -9,14 +9,15 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/20/1092"
   - label: "Regulations (34 C.F.R. § 668.46)"
     url: "https://www.law.cornell.edu/cfr/text/34/668.46"
+checked: "2026-12-22"
 ---
 
 ## What it does
 
-In 2013 Congress reauthorized the Violence Against Women Act (VAWA). Section 304 of that law amended
-the Clery Act. The amendment is often called the Campus Sexual Violence Elimination Act, or Campus
-SaVE, after a bill whose provisions were folded into it. The Department of Education published
-implementing regulations on October 20, 2014.
+In 2013 Congress reauthorized the Violence Against Women Act (VAWA). Section 304 of that law, Public
+Law 113-4 of 7 March 2013, amended the Clery Act. The amendments are often referred to as Campus
+SaVE, a name that does not appear in the codified text. The Department of Education's implementing
+regulation, 34 C.F.R. § 668.46, carries a Federal Register date of 20 October 2014.
 
 The amendments made three kinds of change.
 
@@ -74,9 +75,9 @@ Like the rest of the Clery Act, these provisions do not give an individual a rig
 
 ## How it is enforced
 
-Enforcement is the same as for the Clery Act generally. The Department of Education reviews
-compliance, issues findings and may impose a civil fine for each violation, with the maximum amount
-adjusted for inflation. The current maximum is stated in 34 C.F.R. § 668.84.
+Enforcement is the same as for the Clery Act generally. The Secretary of Education may impose a fine
+for each violation. As 34 C.F.R. § 668.84 read in December 2026, the maximum was $71,545 per
+violation, a figure adjusted for inflation. Check the current text for the amount.
 
 ## Common misreadings
 
@@ -84,12 +85,11 @@ Campus SaVE is sometimes described as a separate statute. It is a set of amendme
 Act. A reader looking for it in the U.S. Code will find it in 20 U.S.C. § 1092(f), mainly in
 paragraph (8).
 
-It is also confused with the Title IX regulations. The two overlap. The Title IX regulation at 34
-C.F.R. § 106.30, as it read when this page was checked, borrows the Clery Act's definition of sexual
-assault and VAWA's definitions of dating violence, domestic violence and stalking. The Title IX
-regulations have been revised more than once, so check the current text. The two sets of rules come
-from different statutes and impose different duties. A proceeding can satisfy one and fall short of
-the other.
+It is also confused with the Title IX regulations. The Title IX regulation at 34 C.F.R. § 106.30, as
+it read in December 2026, borrows the Clery Act's definition of sexual assault and VAWA's
+definitions of dating violence, domestic violence and stalking. The Title IX regulations have been
+revised more than once, so check the current text. The two sets of rules come from different
+statutes and impose different duties. A proceeding can satisfy one and fall short of the other.
 
 A third confusion concerns "result." Under these provisions, the result that both parties must
 receive includes any sanction and the rationale for the result. The regulations state that giving
@@ -98,7 +98,6 @@ this notice does not violate the federal student privacy law, FERPA.
 ## Where to read it
 
 The statutory text is in 20 U.S.C. § 1092(f). The regulations are in 34 C.F.R. § 668.46, especially
-paragraphs (j) and (k) on prevention programs and disciplinary procedures. Paragraph lettering can
-change when rules are revised, so check the current text. An institution's own statements appear in
-its annual security report. See [the explainer on the Clery Act](/law/clery-act/) and the terms in
-the [glossary](/glossary/).
+paragraphs (j) and (k) on prevention programs and disciplinary procedures. Check the current text.
+An institution's own statements appear in its annual security report. See [the explainer on the
+Clery Act](/law/clery-act/) and the terms in the [glossary](/glossary/).

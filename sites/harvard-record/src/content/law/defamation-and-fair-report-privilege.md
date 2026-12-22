@@ -23,17 +23,18 @@ Although wording differs from state to state, a plaintiff generally must prove:
 - fault on the part of the defendant;
 - in some cases, actual harm.
 
-The fault requirement comes from constitutional law. A public official or public figure must prove
-actual malice. That phrase has a special meaning: that the defendant knew the statement was false or
-acted with reckless disregard of whether it was false. Reckless disregard means the defendant in
-fact had serious doubts about the truth. It is not shown by carelessness alone, and it has nothing
-to do with ill will. A private figure suing over a matter of public concern must show at least
-negligence, and states set their own standards within that limit.
+The fault requirement comes from Supreme Court decisions applying the First Amendment. A public
+official or public figure must prove actual malice. That phrase has a special meaning: that the
+defendant knew the statement was false or acted with reckless disregard of whether it was false.
+Reckless disregard means the defendant in fact entertained serious doubts about the truth. It is not
+measured by what a reasonably prudent person would have published, and it is not ill will. For a
+private individual, states may set their own standard, so long as they do not impose liability
+without fault.
 
 Several defenses and limits matter to anyone who writes about public records.
 
-Truth. A statement that is true, or substantially true, is not actionable. Minor inaccuracies do not
-defeat the defense if the gist is accurate.
+Truth. A statement that is true, or substantially true, is not actionable. The Supreme Court has
+said that the common law of libel overlooks minor inaccuracies and looks to substantial truth.
 
 Opinion. A statement that cannot reasonably be understood as asserting a provable fact is protected.
 But calling something an opinion does not protect it if it implies undisclosed defamatory facts.
@@ -49,7 +50,7 @@ example by reporting an accusation and leaving out that it was dismissed.
 ## Who it covers
 
 Anyone who publishes a statement can be a defendant: a newspaper, a broadcaster, an institution, a
-website operator or an individual. Any living person, and most organizations, can be a plaintiff.
+website operator or an individual.
 
 ## What it does not do
 
@@ -62,8 +63,8 @@ not protect a writer's own additions. If a writer goes beyond the record to asse
 own voice, that an allegation is true, the privilege does not cover that assertion.
 
 In many states the privilege depends on attribution. The reader must be able to tell that the
-statement comes from an official record or proceeding. In some states the privilege can be lost
-through malice in the sense of ill will. In others it cannot.
+statement comes from an official record or proceeding. States differ on whether the privilege can be
+lost through ill will.
 
 Repeating someone else's defamatory statement is generally treated as publishing it. Saying "it is
 alleged" or "according to a source" does not by itself protect the repeater. This is why the fair
@@ -71,13 +72,12 @@ report privilege, which is an exception to that rule for official material, matt
 
 ## How it is enforced
 
-Defamation is enforced by private lawsuits. The usual remedy is money damages. Courts are very
-reluctant to order speech not to be published in advance.
+Defamation is enforced by private lawsuits. The usual remedy is money damages. Orders that restrain
+publication in advance are disfavored under the First Amendment.
 
-Time limits are short. Each state sets its own limitation period, so check the state's statute.
-Most states follow a single publication rule, under which the period runs from first publication and
-is not restarted merely because the material stays available online. Significant republication to a
-new audience may be treated differently.
+Each state sets its own limitation period, so check the state's statute. Many states follow a single
+publication rule, under which the period runs from first publication. How that rule applies to
+material that stays available online, or is republished, is a question of state law.
 
 ## Common misreadings
 
@@ -91,7 +91,7 @@ dismissal or settlement.
 ## Where to read it
 
 There is no single text. The Restatement (Second) of Torts summarizes the common law rules,
-including the fair report privilege, and many state courts cite it. A state's own
-cases and statutes control. This site describes its own sourcing and attribution practices on the
-[methodology page](/methodology/) and lists its sources on the [sources page](/sources/). This
-explainer describes general principles and is not advice on any publication.
+including the fair report privilege. A state's own cases and statutes control. This site describes
+its own sourcing and attribution practices on the [methodology page](/methodology/) and lists its
+sources on the [sources page](/sources/). This explainer describes general principles and is not
+advice on any publication.

@@ -20,8 +20,8 @@ The oversight has several parts.
 Registration and reporting. Many states require charities that hold assets in the state or solicit
 donations from its residents to register and to file annual reports. The report commonly includes a
 copy of the federal Form 990 and, above a revenue threshold, audited or reviewed financial
-statements. These filings are generally open to the public. In Massachusetts, for example, public
-charities file an annual report with a division of the Attorney General's office.
+statements. These filings are generally open to the public. Requirements differ by state, so read
+the state's own rules.
 
 Solicitation regulation. State laws govern fundraising appeals. They prohibit deceptive solicitation
 and often require professional fundraisers and fundraising counsel to register, to file their
@@ -39,8 +39,7 @@ Institutional Funds Act, the attorney general is a necessary party or must be no
 
 Fundamental transactions. Many states require notice to, or approval by, the attorney general or a
 court before a charity sells substantially all its assets, merges, converts to a for-profit entity
-or dissolves. Some states have specific rules for hospitals and, more recently, for colleges in
-financial distress.
+or dissolves. Some states have specific rules for particular kinds of charity, such as hospitals.
 
 ## Who it covers
 
@@ -48,16 +47,14 @@ The authority extends to charitable corporations, charitable trusts and unincorp
 associations that are organized in the state, hold assets there or solicit there. Private nonprofit
 colleges and universities are within it. So are private foundations.
 
-Many states exempt some classes of organization from registration and reporting. Religious
-organizations are commonly exempt. Some states exempt educational institutions, or hospitals, or
-very small charities. An exemption from filing does not remove the attorney general's underlying
-authority over charitable assets.
+Many states exempt some classes of organization from registration and reporting, such as religious
+organizations, educational institutions or very small charities. An exemption from filing does not
+remove the attorney general's underlying authority over charitable assets.
 
 ## What it does not do
 
-The attorney general does not run charities and does not review their ordinary decisions. Under the
-business judgment approach that most states apply, a board's good faith, informed decision is not
-second-guessed merely because it turned out badly or is unpopular.
+The attorney general does not run charities and does not review their ordinary decisions. A board's
+good faith, informed decision is generally not second-guessed merely because it turned out badly.
 
 The attorney general does not approve or screen gifts. Whether to accept a donation, from whom, and
 what recognition to give, are board and management decisions. Oversight comes into play if a
@@ -65,23 +62,23 @@ decision involves a breach of fiduciary duty, a misuse of restricted funds or de
 
 Its authority does not create standing for the public. In most states members of the public, and
 often donors themselves, cannot sue to enforce a charity's obligations. Courts recognize exceptions,
-for instance for persons with a special interest, and a few states have expanded donor standing by
-statute or decision. This varies considerably.
+for instance for persons with a special interest, and some states have expanded donor standing. This
+varies considerably.
 
 ## How it is enforced
 
-The tools are civil. An attorney general may issue investigative demands, negotiate a settlement or
-assurance of compliance, or sue in state court. Courts can order restitution, impose a constructive
-trust on misapplied funds, remove or bar directors and officers, appoint a receiver, enjoin
-deceptive solicitation, and in extreme cases dissolve the organization. Failure to register or file
-can lead to penalties and loss of the right to solicit. Conduct such as embezzlement may be
-prosecuted under criminal law.
+The tools are civil. Depending on the state, an attorney general may issue investigative demands,
+negotiate a settlement or assurance of compliance, or sue in state court. Remedies a court may order
+include restitution, removal of directors and officers, appointment of a receiver, an injunction
+against deceptive solicitation and, in extreme cases, dissolution. Failure to register or file can
+lead to penalties. Conduct such as embezzlement may be prosecuted under criminal law.
 
 State oversight runs alongside federal tax oversight by the Internal Revenue Service. The two are
 independent. The tax authority asks whether the organization meets the conditions for exemption. The
 state asks whether charitable assets are being used for their purposes and whether fiduciaries are
-doing their duty. Federal law permits the tax authority to share certain information with state
-charity officials.
+doing their duty. Federal law requires the tax authority to notify the appropriate state officer of
+certain actions, such as a refusal to recognize an organization as exempt, and permits it to share
+certain other information (26 U.S.C. § 6104(c)).
 
 ## Common misreadings
 
@@ -89,9 +86,8 @@ It is often assumed that the Internal Revenue Service is the only regulator of c
 questions about gift restrictions, fiduciary duty and fundraising practices, the state attorney
 general is usually the more relevant authority.
 
-It is often assumed that a donor who is unhappy with how a gift was used can simply sue. In many
-states the donor's remedy is to bring the matter to the attorney general, unless the gift agreement
-or state law provides otherwise.
+It is often assumed that a donor who is unhappy with how a gift was used can simply sue. Whether a
+donor can sue depends on state law and on the gift agreement.
 
 ## Where to read it
 
@@ -99,6 +95,5 @@ Each state attorney general's website has a charities section with the registrat
 usually a searchable database of filings. The state's nonprofit corporation act, charitable trust
 statutes and solicitation act contain the governing text. For Massachusetts, see the General Laws
 provisions on public charities and on charitable solicitation, and confirm the current chapter
-numbers and text on the legislature's website. The federal provision on sharing tax information
-with state charity officials is 26 U.S.C. § 6104(c). See also the [UPMIFA](/law/upmifa/) and
-[Form 990](/law/form-990/) explainers.
+numbers and text on the legislature's website. See also the [UPMIFA](/law/upmifa/) and [Form
+990](/law/form-990/) explainers.
