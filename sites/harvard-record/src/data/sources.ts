@@ -346,7 +346,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/11/18/summers-steps-back-from-public-commitments-epstein/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 17 November 2025 according to the page’s metadata; the web address is dated 18 November 2025.',
+    note: 'Published 17 November 2025 according to the page’s metadata; the web address is dated 18 November 2025. First published on the evening of 17 November 2025 and later updated; it reports a statement of Tuesday 18 November.',
     checked: '2026-12-18',
   },
   'crimson-2025-summers-teaching': {
@@ -1264,11 +1264,11 @@ export const sources: Record<string, Source> = {
     title: 'Harvard Academic Workers Reach Tentative Agreement on First Contract',
     publisher: 'The Harvard Crimson',
     author: 'Claire Y. An and Leah Y.E. Hwang',
-    date: '2026-12-19',
+    date: '2026-12-18',
     url: 'https://www.thecrimson.com/article/2026/12/19/harvard-academic-workers-tentative-agreement/',
     grade: 'A2',
     topic: 'Campus safety',
-    note: 'Reports a tentative agreement reached on Friday 18 December 2026, before the ratification vote closed. Carries a correction dated 20 December 2026.',
+    note: 'Published 18 December 2026 according to the page’s metadata; the web address is dated 19 December 2026. Reports a tentative agreement reached on Friday 18 December 2026, before the ratification vote closed. Carries a correction dated 20 December 2026.',
     checked: '2026-12-22',
   },
   // ------------------------------------------------------------------ Added 22 December 2026: Congress, releases, donors
@@ -1859,7 +1859,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/9/3/rosovsky-epstein-massage-allegations/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 2 September 2025 according to the page’s metadata; the web address is dated 3 September 2025. The headline is not reproduced here because it relays an untested allegation by Ghislaine Maxwell about a person who has died and cannot respond; this site does not repeat that allegation. Cited only for the release of the transcript and for what the article reports Maxwell as saying about Martin Nowak, Lawrence Summers and Leslie Wexner, always with the Crimson’s own caution that her credibility “remains in question”. Nothing else in the article is used. The transcript itself was not read.',
+    note: 'Published 2 September 2025 according to the page’s metadata; the web address is dated 3 September 2025. The headline is not reproduced here because it concerns a part of the article that this site does not use. Cited only for the release of the transcript and for what the article reports Maxwell as saying about Martin Nowak, Lawrence Summers and Leslie Wexner, always with the Crimson’s own caution that her credibility “remains in question”. Nothing else in the article is used. The transcript itself was not read.',
   },
   'crimson-2025-summers-wing-man-mentee': {
     title: 'As Summers Sought Clandestine Relationship With Woman He Called a Mentee, Epstein Was His ‘Wing Man’',
