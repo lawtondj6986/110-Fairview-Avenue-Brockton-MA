@@ -26,7 +26,8 @@ const { title, description, eyebrow, lede, reviewed, basis, toc = true, article 
 const path = Astro.url.pathname;
 const canonical = new URL(path, site.url).href;
 const isHome = path === '/';
-const fullTitle = isHome ? `${site.name} | Independent public-source review` : `${title} | ${site.name}`;
+const fullTitle = `${title} | ${site.name}`;
+const ogImage = new URL('/og.png', site.url).href;
 
 // ---- Render the page body, then number citations and build the reference list ----
 let rendered = await Astro.slots.render('default');
@@ -51,6 +52,13 @@ const jsonld = {
     ? { headline: title, dateModified: reviewed, mainEntityOfPage: canonical, author: { '@type': 'Organization', name: site.name }, publisher: { '@type': 'Organization', name: site.name } }
     : { name: site.name, url: site.url }),
   description,
+  ...(article && !isHome ? { image: ogImage, isAccessibleForFree: true } : {}),
+  ...(isHome
+    ? {
+        publisher: { '@type': 'Organization', name: site.name, url: site.url },
+        potentialAction: { '@type': 'SearchAction', target: `${site.url}/search/?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
+      }
+    : {}),
 };
 ---
 <!doctype html>
@@ -69,7 +77,16 @@ const jsonld = {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Harvard and Jeffrey Epstein: what the public record shows. Harvard Public Record Project, not affiliated with Harvard University." />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
   </head>
   <body>
