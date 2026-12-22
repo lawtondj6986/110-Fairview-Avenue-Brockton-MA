@@ -22,6 +22,8 @@ the foundation's purposes. Violations trigger excise taxes on the insider and on
 knowingly took part, and the transaction must be undone.
 
 The rule matters for donor research because a foundation controlled by a donor cannot be used to pay
-for benefits to that donor, such as event tickets or obligations the donor has personally pledged.
+for benefits to that donor, such as goods or services that come with a payment. Regulations also say
+that a foundation's payment of a disqualified person's own legal obligation, such as a binding
+pledge, is ordinarily self-dealing.
 Self-dealing is a technical term with a specific legal meaning. It should not be used loosely to
 describe any conflict of interest, and it does not apply to public charities.

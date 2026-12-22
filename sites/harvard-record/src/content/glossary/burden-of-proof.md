@@ -17,9 +17,10 @@ evidence means highly probable and applies to certain civil matters. Beyond a re
 criminal standard, is the highest. It requires proof strong enough that no reasonable doubt about
 guilt remains.
 
-In campus disciplinary proceedings, federal rules place the burden of gathering evidence and proving
-responsibility on the institution, not on either party, and the respondent is presumed not
-responsible until a determination is made.
+In a Title IX grievance process for sexual harassment, the regulation (34 C.F.R. § 106.45, as it
+read in December 2026) places the burden of gathering evidence and proving responsibility on the
+institution, not on either party. The respondent is presumed not responsible until a determination
+is made. Check the current text. Other campus proceedings follow the institution's own rules.
 
 The outcome of a proceeding has to be read with its burden in mind. A not guilty verdict means the
 highest standard was not met. It does not mean that a lower one could not have been. A failure to

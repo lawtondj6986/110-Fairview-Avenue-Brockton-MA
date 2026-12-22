@@ -11,8 +11,8 @@ links:
 
 Notice-and-comment rulemaking is the process the Administrative Procedure Act prescribes for most
 binding federal regulations. The agency publishes a notice of proposed rulemaking in the Federal
-Register, with the proposed text and its explanation. The public then has a period, often thirty to
-sixty days or more, to submit written comments. The agency must consider the comments and publish a
+Register, with the proposed text and its explanation. The public then has a period to submit
+written comments. The agency must consider the comments and publish a
 final rule with a statement of its basis and purpose, which normally responds to the significant
 points raised.
 

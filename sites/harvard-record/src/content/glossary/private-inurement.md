@@ -14,9 +14,9 @@ deals or the use of charitable property.
 
 A related but broader doctrine, private benefit, says a charity must serve public rather than
 private interests, and may not confer more than incidental benefits on anyone, insider or not. The
-two are often mentioned together. The ultimate penalty for inurement is loss of tax exemption, which
-the IRS rarely imposes; the excise taxes on excess benefit transactions were created partly to give
-a lesser remedy. State attorneys general can also act to protect charitable assets.
+two are often mentioned together. The ultimate penalty for inurement is loss of tax exemption. The
+excise taxes on excess benefit transactions give a lesser remedy. State attorneys general can also
+act to protect charitable assets.
 
 Inurement does not cover ordinary, reasonable salaries or fair contracts, and it does not mean any
 benefit a donor receives. A donor who gets recognition or tickets raises separate questions about

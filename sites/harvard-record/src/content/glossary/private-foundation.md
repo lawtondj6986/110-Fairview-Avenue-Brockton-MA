@@ -16,8 +16,8 @@ Because a small group controls the money, Congress imposed extra rules. A privat
 distribute a minimum amount for charitable purposes each year, set by reference to five percent of
 its investment assets. It pays an excise tax on net investment income. It may not engage in
 self-dealing transactions with its founders, managers or their families, and it faces limits on
-business holdings and risky investments. Its annual return, Form 990-PF, lists its contributors and
-each grant it makes, and the public copy includes them.
+business holdings and risky investments. Its annual return, Form 990-PF, lists its substantial
+contributors and the grants it pays, and the public copy includes the names of contributors.
 
 The word foundation in an organization's name does not settle its tax classification. Many
 university-affiliated and community foundations are public charities. Conversely, a private

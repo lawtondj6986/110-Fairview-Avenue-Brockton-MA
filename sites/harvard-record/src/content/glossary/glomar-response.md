@@ -6,10 +6,10 @@ aliases: ["Glomar denial", "Neither confirm nor deny", "NCND response"]
 related: ["foia-exemption", "freedom-of-information-request", "no-evidence-of-vs-evidence-of-no", "absence-of-evidence"]
 ---
 
-A Glomar response is a specific kind of refusal under the federal Freedom of Information Act. Instead
-of saying "we found records and are withholding them" or "we found nothing," the agency says it will
-neither confirm nor deny that responsive records exist. The name comes from a 1970s request about a
-ship called the Glomar Explorer, in which the government gave this kind of answer.
+A Glomar response is a specific kind of refusal under the federal Freedom of Information Act.
+Instead of saying "we found records and are withholding them" or "we found nothing," the agency says
+it will neither confirm nor deny that responsive records exist. The name comes from an early request
+about a ship called the Glomar Explorer, in which the government gave this kind of answer.
 
 Agencies use the response when the existence of a record is itself sensitive. A common example is a
 request for records about a named private person in a law enforcement file: confirming that such

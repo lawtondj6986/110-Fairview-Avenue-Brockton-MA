@@ -8,7 +8,7 @@ links:
   - label: "20 U.S.C. § 1232g"
     url: "https://www.law.cornell.edu/uscode/text/20/1232g"
   - label: "34 C.F.R. Part 99"
-    url: "https://www.ecfr.gov/current/title-34/subtitle-A/part-99"
+    url: "https://www.law.cornell.edu/cfr/text/34/part-99"
 ---
 
 FERPA is a 1974 federal law that applies to schools receiving funds from the U.S. Department of
@@ -26,5 +26,5 @@ student.
 
 FERPA is often cited as a reason records cannot be released, and sometimes more broadly than the law
 requires. It covers student records, not records about employees, donors or visitors. It does not
-create a right to sue. Enforcement is by the Department of Education, and the formal penalty is loss
-of federal funding.
+create a right to sue. Enforcement is by the Department of Education. If a school does not comply,
+the Department may withhold payments, seek a cease and desist order, or end eligibility for funding.

@@ -12,8 +12,9 @@ position, funding, a promotion, or simply keeping a place in a program.
 
 The condition can be stated outright or implied by conduct. A single incident is enough, which
 distinguishes this category from hostile environment harassment, where severity or repetition
-usually matters. The 2020 Title IX regulations define it as an employee of the school conditioning
-an aid, benefit or service on participation in unwelcome sexual conduct. Title VII applies a similar
+usually matters. The Title IX regulation at 34 C.F.R. § 106.30, as it read in December 2026, defines
+it as an employee of the school conditioning an aid, benefit or service on participation in
+unwelcome sexual conduct. Check the current text. Title VII applies a similar
 idea to supervisors in the workplace.
 
 In universities the concept matters because of steep dependencies. Graduate students and

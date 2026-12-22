@@ -11,11 +11,12 @@ adjudication. Forms include mediation, facilitated conversation, restorative pra
 agreement in which the respondent accepts certain terms, such as training, restricted contact or
 leaving a role.
 
-Under the 2020 Title IX regulations, a school may offer informal resolution only after a formal
-complaint has been filed. Both parties must give voluntary, informed, written consent, and either
-may withdraw and return to the formal process before an agreement is reached. A school may not
-require anyone to take part. The regulations do not allow informal resolution of an allegation that
-an employee sexually harassed a student. Earlier federal guidance was more restrictive and
+Under the Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, a school may
+offer informal resolution only after a formal complaint has been filed. Both parties must receive
+written notice and give voluntary, written consent, and either may withdraw and return to the formal
+process before an agreement is reached. A school may not require anyone to take part. The regulation
+does not allow informal resolution of an allegation that an employee sexually harassed a student.
+Check the current text. Earlier federal guidance was more restrictive and
 discouraged mediation in sexual assault cases altogether.
 
 For someone reading the record, the main consequence is that informal resolution usually produces no

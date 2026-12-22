@@ -6,10 +6,11 @@ related: ["interim-measures", "no-contact-order", "formal-complaint", "title-ix-
 ---
 
 Supportive measures are practical adjustments a school provides to restore or preserve a person's
-access to education after a report of sexual harassment. The 2020 Title IX regulations define them
-as non-disciplinary, non-punitive, individualized services, offered as appropriate and without
-charge, to a complainant or a respondent. They are available before or after a formal complaint is
-filed, and when no formal complaint is filed at all.
+access to education after a report of sexual harassment. The Title IX regulation at 34 C.F.R. §
+106.30, as it read in December 2026, defines them as non-disciplinary, non-punitive, individualized
+services, offered as appropriate and without charge, to a complainant or a respondent. The
+regulations have been amended more than once, so check the current text. They are available before
+or after a formal complaint is filed, and when no formal complaint is filed at all.
 
 Common examples are counseling, deadline extensions, changes to class or work schedules, changes to
 housing, campus escort services, leaves of absence, and mutual restrictions on contact. The Title IX

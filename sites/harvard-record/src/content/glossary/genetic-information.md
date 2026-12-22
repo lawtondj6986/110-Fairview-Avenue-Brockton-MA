@@ -14,9 +14,10 @@ member.
 
 A genetic test, for this purpose, is an analysis of human DNA, RNA, chromosomes, proteins or
 metabolites that detects genotypes, mutations or chromosomal changes. Family history is included
-because it works as a rough proxy for inherited risk. The HIPAA Privacy Rule was later amended to
-state that genetic information is health information, and to prohibit most health plans from using
-it for underwriting.
+because it works as a rough proxy for inherited risk. The Act also directed that the HIPAA privacy
+regulation be revised to treat genetic information as health information, and to bar group health
+plans and health insurers from using or disclosing it for underwriting (42 U.S.C. § 1320d-9). Read
+the current Privacy Rule for how that was carried out.
 
 The legal definition is narrower than everyday usage in some ways and wider in others. It does not
 include a person's sex or age. It does not include a disease the person already has, even one with a

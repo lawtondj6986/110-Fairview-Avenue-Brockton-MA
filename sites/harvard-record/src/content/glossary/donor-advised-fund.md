@@ -15,10 +15,11 @@ investments and grants to operating charities over time.
 Legally the sponsor owns and controls the assets and could decline a recommendation, though sponsors
 usually follow them when the recipient is an eligible charity. The receiving charity records the
 grant as coming from the sponsor. The donor may be identified in the grant letter or may ask to
-remain anonymous. Unlike a private foundation, an individual account has no annual payout
-requirement under current federal law, and the sponsor's tax return reports its funds in aggregate.
+remain anonymous. The annual payout rule in 26 U.S.C. § 4942 applies to private foundations. The
+definition of a donor-advised fund is in 26 U.S.C. § 4966. Check the current text for the rules that
+apply to sponsors and their funds.
 
 For readers tracing gifts, this structure matters. A grant listed from a large sponsoring
-organization tells little about whose money it was, and public filings alone often cannot connect a
+organization tells little about whose money it was, and public filings alone may not connect a
 specific account to a specific gift. A donor-advised fund is also not a bank account: once
 contributed, the money cannot be returned to the donor or used to pay for personal benefits.

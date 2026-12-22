@@ -7,16 +7,16 @@ related: ["conviction", "plea-agreement", "annual-security-report", "non-prosecu
 ---
 
 Sex offender registration is a consequence of conviction, not a separate punishment imposed by a
-judge case by case. Every U.S. state, territory and many tribal jurisdictions keeps a registry. A
-federal law passed in 2006, the Sex Offender Registration and Notification Act, sets minimum
-national standards, sorts offenses into three tiers with different registration periods, and makes
-it a federal crime to fail to register after moving between jurisdictions.
+judge case by case. A federal law passed in 2006, the Sex Offender Registration and Notification
+Act, requires each jurisdiction it covers to keep a registry. It sets minimum national standards,
+sorts offenders into three tiers with different registration periods, and makes it a federal crime,
+in some circumstances, to fail to register.
 
 A registrant must appear in person at set intervals and report home address, employment and school
 enrollment. Much of this is posted on public websites, including a national site that searches all
-jurisdictions at once. Federal law also requires registrants to tell authorities when they enroll or
-work at a college, and requires each college to state in its annual security report where the campus
-community can obtain registry information.
+jurisdictions at once. Federal law also requires a registrant to give the registry the name and
+address of any place where the registrant is an employee or a student, and requires each college to
+state in its annual security report where the campus community can obtain registry information.
 
 Registration turns on the offense of conviction and on the law of each jurisdiction. The same
 conduct can lead to different tiers, durations and public visibility in different places, and a duty

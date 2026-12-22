@@ -6,7 +6,7 @@ aliases: ["Federal Policy for the Protection of Human Subjects", "45 C.F.R. Part
 related: ["hipaa", "gina", "covered-entity"]
 links:
   - label: "45 C.F.R. Part 46"
-    url: "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46"
+    url: "https://www.law.cornell.edu/cfr/text/45/part-46"
 ---
 
 The Common Rule is the Federal Policy for the Protection of Human Subjects. It is called common
@@ -19,7 +19,8 @@ two core requirements are review by an institutional review board, a committee t
 benefits before a study starts, and informed consent from participants. Some low-risk categories of
 research are exempt, and boards can waive or alter consent under stated conditions. Additional
 subparts of the HHS regulations add protections for pregnant women, prisoners and children. The
-Office for Human Research Protections oversees compliance for HHS-funded work.
+Office for Human Research Protections is the HHS office that holds institutions' assurances and
+receives their reports.
 
 The Common Rule does not cover all research. Privately funded studies fall outside it unless the
 institution has chosen to apply it to everything, as many universities do, or unless Food and Drug

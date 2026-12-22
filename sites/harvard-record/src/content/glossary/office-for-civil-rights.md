@@ -13,12 +13,13 @@ Discrimination Act. Its authority comes from the federal funding a school accept
 
 OCR works mainly in two ways. It investigates complaints filed by individuals or groups, and it
 opens compliance reviews on its own initiative. An investigation can end with a dismissal, a finding
-of insufficient evidence, or a finding of noncompliance. Most findings of noncompliance are settled
-through a resolution agreement in which the school promises specific changes. OCR can, in principle,
-begin proceedings to end federal funding or refer a matter to the Department of Justice, but that is
-rare.
+of insufficient evidence, or a finding of noncompliance. The regulations say a finding of
+noncompliance will be resolved by informal means whenever possible, commonly through a resolution
+agreement in which the school promises specific changes. If that fails, OCR can begin proceedings to
+end federal funding or refer a matter to the Department of Justice.
 
 OCR does not award money damages to individuals and does not prosecute crimes. An open OCR
-investigation means only that a complaint met the threshold for investigation. It is not a finding
-that the school broke the law. Several other federal departments have their own office with the same
-name, most notably the Department of Health and Human Services, which enforces HIPAA.
+investigation is not a finding that the school broke the law. Under the regulations, an
+investigation is the step in which the office determines whether a recipient has failed to comply.
+Several other federal departments have their own office with the same name, most notably the
+Department of Health and Human Services, which enforces HIPAA.

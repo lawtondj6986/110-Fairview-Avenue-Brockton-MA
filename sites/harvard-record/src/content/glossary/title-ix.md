@@ -8,7 +8,7 @@ links:
   - label: "20 U.S.C. § 1681"
     url: "https://www.law.cornell.edu/uscode/text/20/1681"
   - label: "34 C.F.R. Part 106"
-    url: "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-106"
+    url: "https://www.law.cornell.edu/cfr/text/34/part-106"
 ---
 
 Title IX is a federal civil rights law. It says that no person in the United States may, on the
@@ -25,6 +25,6 @@ also sue in court.
 
 Title IX is not a criminal law. A school's Title IX process decides whether its own policy was
 violated and what the school will do about it. It does not decide guilt or innocence under criminal
-law. The detailed regulations were rewritten in 2020 and again in 2024, and a federal court set
-aside the 2024 version in 2025, so readers should check which rules applied on the date of the
+law. The detailed regulations, at 34 C.F.R. Part 106, were amended in 2020, in 2024 and on 29
+September 2026. Readers should check the current text, and which rules applied on the date of the
 events they are reading about.

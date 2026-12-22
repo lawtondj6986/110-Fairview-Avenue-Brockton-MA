@@ -14,8 +14,10 @@ or a firing, is required.
 The exact threshold depends on the law and the period. Under Title VII, courts ask whether conduct
 was severe or pervasive enough to alter the conditions of employment. For Title IX damages suits,
 courts require conduct so severe, pervasive and objectively offensive that it effectively denies
-equal access to education. The 2020 Title IX regulations adopted that stricter wording for school
-grievance processes, while earlier federal guidance used a broader formulation. In every version,
+equal access to education. The Title IX regulation's definition of sexual harassment (34 C.F.R.
+§ 106.30, as it read in December 2026) uses that stricter wording, while earlier federal guidance
+used a broader formulation. The regulations have been amended more than once, so check the current
+text. In every version,
 the conduct is judged both from the affected person's view and from that of a reasonable person in
 the same position.
 

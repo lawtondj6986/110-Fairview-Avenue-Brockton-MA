@@ -12,8 +12,9 @@ a report.
 
 The coordinator usually receives reports of sexual harassment and other sex discrimination, explains
 the options to the person who reports, arranges supportive measures, and oversees the investigation
-and resolution of complaints. Under the 2020 regulations the coordinator can also sign a formal
-complaint when the person affected chooses not to, if the school decides an investigation is needed.
+and resolution of complaints. Under 34 C.F.R. § 106.30, as it read in December 2026, the coordinator
+can also sign a formal complaint when the person affected chooses not to. The regulations have been
+amended more than once, so check the current text.
 Many institutions have deputy coordinators in individual schools or departments.
 
 The coordinator is an administrator, not an advocate for either party and not a confidential

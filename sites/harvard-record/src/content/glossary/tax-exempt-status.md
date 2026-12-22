@@ -24,5 +24,5 @@ and in serious cases can revoke the exemption.
 Tax-exempt does not mean free of all tax. Exempt organizations pay tax on income from unrelated
 businesses, and some private universities with large endowments pay a federal excise tax on
 investment income. Public universities are usually exempt on a different footing, as arms of state
-government, though many also have affiliated 501(c)(3) foundations. Exempt status is also not a
-government endorsement of an organization's conduct.
+government, though some also hold 501(c)(3) status or have affiliated 501(c)(3) foundations. Exempt
+status is also not a government endorsement of an organization's conduct.

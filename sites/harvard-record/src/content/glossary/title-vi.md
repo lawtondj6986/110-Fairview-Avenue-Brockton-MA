@@ -17,11 +17,11 @@ wording and its enforcement structure eight years later.
 For colleges and universities, Title VI reaches admissions, financial aid, housing, discipline and
 the handling of racial or national-origin harassment. Each federal agency that gives out funds
 enforces it for its own recipients. For most schools that means the Department of Education's Office
-for Civil Rights. The ultimate sanction is termination of federal funding after a formal process,
-though nearly all cases end in a negotiated agreement.
+for Civil Rights. The ultimate sanction is termination of federal funding after a formal process.
+The regulations say a matter will be resolved by informal means whenever possible.
 
-The statute does not list religion or sex. Federal agencies have interpreted it to cover
-discrimination based on shared ancestry or ethnic characteristics, which can include harassment of
-students who belong to a religious group when it is based on ancestry and not on belief alone. Title
-VI also covers employment only in limited circumstances. Workplace discrimination is mainly the
+The statute does not list religion or sex. Federal agencies have issued fact sheets stating that
+Title VI prohibits certain forms of antisemitic, Islamophobic and related discrimination in
+federally funded programs. Check current agency guidance for where that line is drawn. Title VI also
+covers employment only in limited circumstances. Workplace discrimination is mainly the
 subject of Title VII.

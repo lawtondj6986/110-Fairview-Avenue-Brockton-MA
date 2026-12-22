@@ -13,9 +13,10 @@ was clearly unreasonable in light of the known circumstances.
 
 The standard is demanding for plaintiffs. A slow, clumsy or mistaken response usually does not meet
 it. Courts look for something closer to a decision not to act, or a response so inadequate that it
-amounts to one. The 2020 Title IX regulations also adopted the phrase as the baseline for
-administrative enforcement, requiring schools to respond to known sexual harassment in a manner that
-is not deliberately indifferent.
+amounts to one. The Title IX regulation at 34 C.F.R. § 106.44, as it read in December 2026, uses the
+same phrase for administrative enforcement. It requires a school with actual knowledge of sexual
+harassment to respond promptly in a manner that is not deliberately indifferent. Earlier versions
+differed, so check the current text.
 
 The term describes the institution's response, not the conduct of the person accused of harassment.
 A court that finds no deliberate indifference has not found that the harassment did not happen. It

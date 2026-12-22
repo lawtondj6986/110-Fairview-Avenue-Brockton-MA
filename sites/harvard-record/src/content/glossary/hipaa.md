@@ -25,5 +25,5 @@ HIPAA is frequently invoked where it does not apply. It binds covered entities a
 associates, not everyone who knows something about a person's health. Employers acting as employers,
 journalists, and most researchers working with data they collected themselves are outside it.
 Student health records at a university clinic are usually excluded from HIPAA and fall under FERPA
-and state law instead. Individuals cannot sue under HIPAA itself, though state law may give them a
-claim.
+and state law instead. The statute's enforcement provisions do not provide for a lawsuit by an
+individual, though state law may give a person a claim.

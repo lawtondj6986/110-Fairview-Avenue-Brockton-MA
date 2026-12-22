@@ -12,10 +12,11 @@ not. It is often described as anything more than a 50 percent likelihood, though
 calculation is made.
 
 It is the ordinary standard in civil lawsuits. Most colleges also use it in student and employee
-disciplinary proceedings, including Title IX cases. Federal guidance issued in 2011 told schools to
-use it for sexual violence complaints. The 2020 Title IX regulations instead let each school choose
-between this standard and the higher clear and convincing standard, provided the school applies the
-same one to complaints against students and against employees.
+disciplinary proceedings, including Title IX cases. Earlier federal guidance told schools to use it
+for sexual violence complaints. The Title IX regulation at 34 C.F.R. § 106.45, as it read in
+December 2026, lets each school choose between this standard and the higher clear and convincing
+standard, provided the school applies the same one to complaints against students and against
+employees. Check the current text.
 
 The standard is about the weight and persuasiveness of evidence, not the number of witnesses or
 documents. A finding under this standard also means much less than a criminal conviction, which

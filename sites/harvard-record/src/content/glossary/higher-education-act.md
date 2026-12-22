@@ -17,9 +17,11 @@ changed considerably over time.
 The act matters for public accountability because of how it is enforced. To receive Title IV funds,
 an institution signs a program participation agreement with the Department of Education and promises
 to follow a long list of requirements. Several disclosure laws discussed on this site are sections
-of the act and attach to institutions in this way. The Clery Act, which requires campus crime
-reporting, is one. Section 117, on foreign gifts and contracts, is another. The Department can fine
-an institution, or limit or end its participation in aid programs, for violations.
+of the act. The Clery Act, which requires campus crime reporting, attaches to institutions in this
+way. Section 117, on foreign gifts and contracts, is also part of the act. It applies to accredited
+institutions to which federal financial assistance is extended, directly or indirectly. The
+Department can fine an institution, or limit, suspend or end its participation in aid programs, for
+violations of the student aid conditions.
 
 Title IV of the Higher Education Act should not be confused with the similarly numbered titles of
 other laws. Title IX belongs to the Education Amendments of 1972. Title VI and Title VII belong to

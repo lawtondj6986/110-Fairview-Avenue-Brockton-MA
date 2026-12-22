@@ -15,8 +15,8 @@ Guidance letters do not go through notice-and-comment rulemaking, so in formal t
 create new legal obligations. In practice they carry weight, because the agency that wrote the
 letter is the one that investigates. Schools have often rewritten policies in response to a single
 letter. Because guidance is easy to issue, it is also easy to withdraw. Title IX guidance on sexual
-violence, for example, was issued, rescinded and replaced several times between 2011 and the present
-as administrations changed.
+violence, for example, has been issued, rescinded and replaced more than once as administrations
+changed.
 
 When reading an older institutional policy, it helps to know which guidance was in force at the
 time. A policy that looks unusual today may have followed the guidance of its day.
