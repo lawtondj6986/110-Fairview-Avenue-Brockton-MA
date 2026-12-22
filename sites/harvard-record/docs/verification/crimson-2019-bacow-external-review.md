@@ -5,12 +5,12 @@
 **Source:** Harvard Retains External Counsel to Assist Epstein Internal Review
 **Publisher:** The Harvard Crimson  
 **Author:** Alexandra A. Chaidez and Aidan F. Ryan
-**Date:** 2019-10-10  
+**Date:** 2019-10-09  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2019/10/10/bacow-epstein-external-review/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Interview with President Bacow on Monday 7 October 2019: the first statement found that Foley Hoag was assisting the review, and his answer on whether the results would be published.
+**Note on this source:** Published 9 October 2019 according to the page’s metadata; the web address is dated 10 October 2019. Interview with President Bacow on Monday 7 October 2019: the first statement found that Foley Hoag was assisting the review, and his answer on whether the results would be published.
 
 ## Before you start
 
@@ -41,7 +41,7 @@ Caveat that must travel with it: He said: “I don’t know what the results of 
 
 **2. /harvard-reviews/**
 
-> The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The Boston Globe described the document in 2020 as “The 27-page report”, and in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. The length and that description of its authors are the Globe’s.
+> The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The report is 27 pages long and is dated May 2020. Its title page lists three authors: the General Counsel, a Harvard University attorney, and a lawyer of Foley Hoag. The Boston Globe described it in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. A footnote of the report says: “We have chosen not to identify by name any administrative personnel below the rank of vice president.”
 
 - [ ] Supported by the document as written.
 

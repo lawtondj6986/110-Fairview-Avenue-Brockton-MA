@@ -157,7 +157,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (19)
+## Sentences on the site that cite this source (20)
 
 **1. /document-releases/**
 
@@ -195,79 +195,85 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 - [ ] Supported by the document as written.
 
-**7. /harvard-medical-school/**
+**7. /ghislaine-maxwell/**
 
-> The cover letter does not name the faculty member. The Crimson’s account of the report gives the name and the amount: $2 million to support the work of Professor Church. In 2026 the Boston Globe described the same finding in its own words, as Epstein in 2014 having “brokered a $2 million gift for Church’s research from a wealthy friend”. We use the Crimson’s wording because it quotes the report.
+> His response. No response to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions, including “I had no knowledge of his crimes,” are at Program for Evolutionary Dynamics .
 
 - [ ] Supported by the document as written.
 
 **8. /harvard-medical-school/**
 
-> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s review, as the Crimson reported it, recorded $2 million from donors Epstein had introduced and did not find evidence that Epstein “directed” those donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
+> In 2026 the Boston Globe described the same finding in its own words, as Epstein in 2014 having “brokered a $2 million gift for Church’s research from a wealthy friend”. We use the report’s wording.
 
 - [ ] Supported by the document as written.
 
 **9. /harvard-medical-school/**
 
-> The Boston Globe, crediting CNN with the first report, wrote that Epstein and Professor Church “formed a biotech investment firm together in 2014”, that Epstein proposed giving $10 million to fund it and that he then decided with Professor Church where the money should go. The Globe reported that Professor Church did not respond to its questions. We mark the company’s registration as documented activity and the proposed investments as stated intent.
+> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
 
 - [ ] Supported by the document as written.
 
-**10. /harvard-reviews/**
+**10. /harvard-medical-school/**
 
-> The Program. On the day of the report the Dean of the Faculty of Arts and Sciences placed Professor Nowak on paid administrative leave pending a review, and wrote that he would be “afforded appropriate participation in the FAS process.” In March 2021 the Dean announced that he had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program would be closed. Professor Nowak did not respond to the Crimson’s requests for comment in May 2020 or March 2021. He did make a statement on 26 March 2021, which the Boston Globe and Inside Higher Ed carried. In it he said: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe also quoted his lawyer: “It is a tired truth of organizational dynamics that individuals, and not institutions, are too often left alone to take responsibility when things go wrong,” she said. He told the Boston Globe in 2026: “I had no knowledge of his crimes.” The sequence is set out on the Program for Evolutionary Dynamics page.
+> The Boston Globe, crediting CNN with the first report, wrote that Epstein and Professor Church “formed a biotech investment firm together in 2014”, that Epstein proposed giving $10 million to fund it and that he then decided with Professor Church where the money should go. The Globe reported that Professor Church did not respond to its questions. We mark the company’s registration as documented activity and the proposed investments as stated intent.
 
 - [ ] Supported by the document as written.
 
 **11. /harvard-reviews/**
 
-> The Boston Globe reported in late February 2026 that Harvard “has declined to answer questions about who is conducting the review, the timeline, or whether any report will be made public.”
+> The Program. On the day of the report the Dean of the Faculty of Arts and Sciences placed Professor Nowak on paid administrative leave pending a review, and wrote that he would be “afforded appropriate participation in the FAS process.” In March 2021 the Dean announced that he had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program would be closed. Professor Nowak did not respond to the Crimson’s requests for comment in May 2020 or March 2021. He did make a statement on 26 March 2021, which the Boston Globe and Inside Higher Ed carried. In it he said: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe also quoted his lawyer: “It is a tired truth of organizational dynamics that individuals, and not institutions, are too often left alone to take responsibility when things go wrong,” she said. He told the Boston Globe in 2026: “I had no knowledge of his crimes.” The sequence is set out on the Program for Evolutionary Dynamics page.
 
 - [ ] Supported by the document as written.
 
 **12. /harvard-reviews/**
 
+> The Boston Globe reported in late February 2026 that Harvard “has declined to answer questions about who is conducting the review, the timeline, or whether any report will be made public.”
+
+- [ ] Supported by the document as written.
+
+**13. /harvard-reviews/**
+
 > Who ran it Harvard’s General Counsel, one attorney from her office, and outside counsel (Foley Hoag). “The University.” Harvard has not said who is conducting it.
 
 - [ ] Supported by the document as written.
 
-**13. /**
+**14. /**
 
 > The Boston Globe reported in February 2026 that authorities have not accused any Harvard employee of wrongdoing in relation to Epstein’s crimes. We found no public record of a joint research output, a shared genetic database, or an operating program built on the DNA-related material. Appearing in a released document, or on this site, is not evidence of wrongdoing.
 
 - [ ] Supported by the document as written.
 
-**14. /program-for-evolutionary-dynamics/**
+**15. /program-for-evolutionary-dynamics/**
 
 > The Crimson reported, from the released records, that Professor Nowak “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties, including his private island and his ranch in Santa Fe. He did not immediately respond to the Crimson’s request for comment. CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million. The Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.
 
 - [ ] Supported by the document as written.
 
-**15. /program-for-evolutionary-dynamics/**
+**16. /program-for-evolutionary-dynamics/**
 
 > CNN wrote: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” It reported that Professor Nowak did not reply to its requests for comment, and that he had “expressed regret for helping develop the relationship between Harvard and Epstein”. In a statement to the Boston Globe on 25 February 2026, answering that newspaper’s questions about material in the released files, he wrote: “I had no knowledge of his crimes”. He added: “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” The Globe reported that, on his friendship with Epstein after the conviction, he said a spiritual adviser had told him he was morally obligated to forgive someone who has served a prison sentence.
 
 - [ ] Supported by the document as written.
 
-**16. /program-for-evolutionary-dynamics/**
+**17. /program-for-evolutionary-dynamics/**
 
 > On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to a request for comment. Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above.
 
 - [ ] Supported by the document as written.
 
-**17. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
+**18. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
 
 > Nowak placed on paid leave a second time. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson’s report of that day says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. It reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”.
 
 - [ ] Supported by the document as written.
 
-**18. /harvard-medical-school/ (Timeline: After 2008)**
+**19. /harvard-medical-school/ (Timeline: 2010 to 2015)**
 
-> $2 million from introduced donors. The Crimson reported that, according to Harvard’s 2020 review, donors whom Epstein had introduced gave $2 million to support Professor Church’s work, and that the review did not find evidence that Epstein “directed” those donations. The General Counsel’s cover letter says the donors told the review the gifts were their own independent decisions and made with their own money. The sources read do not give the date of the gift, except that the Boston Globe places it in 2014.
+> $2 million from introduced donors. Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein had introduced provided $2 million to support Professor Church’s work. It says the donors denied that Epstein directed their donations to Harvard, and that its review did not reveal anything to establish that the money came from Epstein. The report does not give the date of the gift; it quotes a Medical School development email of 17 December 2014 about “this gift”, and the Boston Globe places the gift in 2014.
 
 - [ ] Supported by the document as written.
 
-**19. /harvard-medical-school/ (Timeline: February to May 2026)**
+**20. /harvard-medical-school/ (Timeline: February to May 2026)**
 
 > Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or Dr Thakuria arising from these documents.
 

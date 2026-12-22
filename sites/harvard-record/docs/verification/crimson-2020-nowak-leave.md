@@ -5,12 +5,12 @@
 **Source:** FAS Places Prof. Nowak On Leave After Report Finds Epstein Used His Program to Rehabilitate Image
 **Publisher:** The Harvard Crimson  
 **Author:** James S. Bikales
-**Date:** 2020-05-02  
+**Date:** 2020-05-01  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2020/5/2/epstein-review-nowak-leave/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Date taken from the URL. Describes the Visiting Fellow appointment as “two-year”; the General Counsel’s letter shows he withdrew before the second year began.
+**Note on this source:** Published 1 May 2020 according to the page’s metadata; the web address is dated 2 May 2020. Describes the Visiting Fellow appointment as “two-year”; the General Counsel’s letter shows he withdrew before the second year began.
 
 ## Before you start
 
@@ -20,11 +20,13 @@
 
 ## Ledger claims resting on this source (4)
 
-### F-10 · Verified implementation · graded A2
+### F-10 · Verified implementation · graded A1
 
-> The Crimson reported that, according to the 2020 report, Epstein played an “indirect but significant role” in facilitating a 2015 grant from the John Templeton Foundation to the Program.
+> Harvard’s 2020 report says: “In 2015, Epstein played an indirect but significant role in assisting Professor Nowak in securing a $1.5 million grant from the John Templeton Foundation.”
 
-Caveat that must travel with it: Single account of the report. The sources read do not say whether this is the grant application referred to in the cover letter.
+Caveat that must travel with it: Report, p. 16. Corrected on 22 December 2026: this row said the sources read did not say whether this is the grant application referred to in the cover letter. It is the only grant application the report describes (pp. 16 to 17), and the report’s fourth recommendation refers to “the misstatements to a grantor about the source of ‘matching’ funds” (p. 26). See F-09 and F-13.
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -33,59 +35,46 @@ Caveat that must travel with it: Single account of the report. The sources read 
 
 ### A-06 · Verified implementation · graded A1
 
-> The review did not find evidence that Epstein engaged with undergraduate students during his visits to the Program or during his time as a Visiting Fellow.
+> Harvard’s 2020 report says: “We found no evidence that he engaged with Harvard students as a Visiting Fellow”, and “We have discovered no evidence that Epstein engaged with undergraduates or graduate students when he visited PED.”
 
-Caveat that must travel with it: Limited to undergraduates and to what the review could find. One Crimson article says the report records that he attended one of Professor Nowak’s undergraduate mathematics classes; it gives no date.
+Caveat that must travel with it: Report, pp. 3, 4, 8 and 18. Limited to what the review could find. Corrected on 22 December 2026 after the report was read: the site, following the cover letter, said the finding was limited to undergraduates. The report records two occasions on which undergraduates were present. He attended part of one of Professor Nowak’s undergraduate mathematics classes, held at the Program’s offices, “but Nowak recalls him leaving part way through and having no interaction with undergraduates.” Dr Kosslyn recalled his “sitting in the back of one session of a joint Law and Psychology class where undergraduates were present.” The report dates neither.
 
-Also rests on: bacow-2020
-
-- [ ] Found in the document. Page or section: ______
-- [ ] The document says no less and no more than the claim.
-- [ ] Figures, dates and names match exactly.
-- [ ] The evidence state is right, and not stronger than the document supports.
-
-### B-12 · Documented activity · graded A2
-
-> The Crimson reported that, according to the report, an administrator in the Graduate School of Arts and Sciences had recommended against admitting Epstein as a Visiting Fellow.
+Also rests on: harvard-2020-report, bacow-2020
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-14 · Verified implementation · graded A2
+### B-12 · Verified implementation · graded A1
 
-> The Boston Globe quotes Harvard’s 2020 report as having “found no evidence that Epstein engaged with Harvard students when he came to these meetings, although he did attend one of Professor Nowak’s undergraduate math classes.”
+> Harvard’s 2020 report says that an administrator in the Special Students and Visiting Fellows Office of the Graduate School of Arts and Sciences recommended to the School’s Administrative Dean that Harvard not admit Epstein as a Visiting Fellow, and that the administrator recalls that the Administrative Dean spoke to Dr Kosslyn and concluded that Epstein should be admitted.
 
-Caveat that must travel with it: The sentence is quoted from the report by the Boston Globe; the report itself was not read. No source read dates the class. See A-06 for the cover letter’s narrower sentence about undergraduates.
+Caveat that must travel with it: Report, p. 7. The report names neither official. It says neither the Administrative Dean nor Dr Kosslyn recalled the conversation, and that the Administrative Dean said administrative deans “would typically defer to the wishes of the department chair.” It says the magazine profile of Epstein that the administrator had printed “described no criminal conduct on Epstein’s part.”
 
-Also rests on: globe-2020-seven-things
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+### A-14 · Verified implementation · graded A1
 
-**1. /before-2008/**
+> Harvard’s 2020 report says: “We found no evidence that Epstein engaged with Harvard students when he came to these meetings, although he did attend one of Professor Nowak’s undergraduate math classes.”
 
-> The review’s findings, in the letter’s words, are these. In 2005 “the Chair of the Psychology Department, Dr. Stephen Kosslyn, recommended Epstein’s admission.” Between 1998 and 2002 Epstein had donated $200,000 to support Dr Kosslyn’s work. The application process “does not inquire about possible conflicts of interest and the fact of Epstein’s donations was not disclosed in the paperwork submitted by Dr. Kosslyn.” The reviewers concluded, “and no one argues to the contrary, that Epstein lacked the academic qualifications Visiting Fellows typically possess and his application proposed a course of study Epstein was unqualified to pursue.” The application “was, nevertheless, approved, having been supported by a department chair.” The Crimson reported that, according to the report, an administrator in the Graduate School had recommended against admitting him. The letter states that the initial appointment “occurred in 2005, before Epstein’s arrest.”
+Caveat that must travel with it: Report, pp. 4 and 18. The report does not date the class. It says the classes were held at the Program’s offices, that he attended part of one, and that Professor Nowak “recalls him leaving part way through and having no interaction with undergraduates.” See A-06.
 
-- [ ] Supported by the document as written.
+Also rests on: harvard-2020-report, globe-2020-seven-things
 
-**2. /program-for-evolutionary-dynamics/**
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
-> The cover letter says: “We did not find evidence that Epstein engaged with undergraduate students during these visits (or during his time as a Visiting Fellow).” That sentence is limited to undergraduates and to what the review could find. A Crimson article of 2 May 2020 describes the report as finding “no evidence that Epstein interacted with Harvard students during his approximately 40 visits, though he did attend one of Nowak’s undergraduate math classes”. It gives no date for the class. The Boston Globe prints the report’s own words: the report, it wrote, “found no evidence that Epstein engaged with Harvard students when he came to these meetings, although he did attend one of Professor Nowak’s undergraduate math classes.”
+## Sentences on the site that cite this source (0)
 
-- [ ] Supported by the document as written.
-
-**3. /program-for-evolutionary-dynamics/**
-
-> The Crimson reported that, according to the report, Epstein played an “indirect but significant role” in facilitating a grant from the John Templeton Foundation to the Program in 2015. Separately, the Crimson reported that the report “cites an incident in which Nowak falsely informed a grant-making foundation that matching funds for a PED grant came from a foundation run by Epstein”, and suggested that Harvard report the incident to the Faculty Affairs Office. That is the Crimson’s summary. The cover letter refers only to “interactions concerning one grant application”. Professor Nowak did not respond to the Crimson’s request for comment on that article.
-
-- [ ] Supported by the document as written.
-
+_None in page text. Cited only through the ledger._
 ## Sign-off
 
 - [ ] Every box above is ticked, or the site has been corrected and this sheet regenerated.

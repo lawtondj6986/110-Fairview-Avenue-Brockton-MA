@@ -24,7 +24,9 @@
 
 > STAT reported that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007; Professor Church apologised for his “poor awareness and judgment”.
 
-Caveat that must travel with it: The source gives no amount. CNN reported in 2026 that Professor Church has not been accused of wrongdoing in relation to Epstein’s crimes.
+Caveat that must travel with it: STAT gives no amount. Harvard’s 2020 report says in a footnote that Epstein “had previously provided gifts totaling $686,000 to support Professor Church’s work” (p. 13, footnote 8), without dates. CNN reported in 2026 that Professor Church has not been accused of wrongdoing in relation to Epstein’s crimes.
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -33,9 +35,11 @@ Caveat that must travel with it: The source gives no amount. CNN reported in 202
 
 ### F-06 · Documented activity · graded A2
 
-> STAT reported that Epstein made a donation of unrestricted funding to George Church’s laboratory from 2005 to 2007.
+> STAT reported that Epstein made a donation of unrestricted funding to George Church’s laboratory from 2005 to 2007. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.”
 
-Caveat that must travel with it: No source read gives the amount. The first edition’s figure of $686,000 is withdrawn.
+Caveat that must travel with it: Report, p. 13, footnote 8. Corrected on 22 December 2026 after the report was read: this row said no source read gives the amount and that the first edition’s figure of $686,000 was withdrawn. The figure is the report’s. The report does not date these gifts or say how many there were. STAT’s dates and the report’s figure come from different sources and may not describe exactly the same gifts.
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -70,7 +74,7 @@ Also rests on: cnn-2026-thakuria
 
 **1. /before-2008/**
 
-> 2005 to 2007 Unrestricted funding for Professor George Church’s laboratory, Harvard Medical School Not given in the sources read STAT, from an interview with Professor Church
+> 2005 to 2007, by STAT’s account; the report gives no dates Support for Professor George Church’s work, Harvard Medical School; STAT describes unrestricted funding for his laboratory $686,000, in “gifts” The amount is from a footnote of Harvard’s report; the dates are from STAT’s interview with Professor Church
 
 - [ ] Supported by the document as written.
 
@@ -100,7 +104,7 @@ Also rests on: cnn-2026-thakuria
 
 **6. /harvard-medical-school/**
 
-> STAT reported in August 2019 that Epstein made a donation to Professor Church’s laboratory from 2005 to 2007. A correction attached to the article says the money was unrestricted funding. Professor Church told STAT that he met Epstein in 2006, confirmed that he had six phone calls and meetings with him in 2014, and said he met him “several times” in each year after that. He said: “I certainly apologize for my poor awareness and judgment.” The sources read for this page do not give the amount of the 2005 to 2007 donation.
+> STAT reported in August 2019 that Epstein made a donation to Professor Church’s laboratory from 2005 to 2007. A correction attached to the article says the money was unrestricted funding. Professor Church told STAT that he met Epstein in 2006, confirmed that he had six phone calls and meetings with him in 2014, and said he met him “several times” in each year after that. He said: “I certainly apologize for my poor awareness and judgment.” STAT gives no amount. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.” The report does not date those gifts. Separately, it says that two of the four gifts Harvard accepted from Epstein between July 2006 and 1 July 2007 were “to support work at the Medical School totaling $586,000”, without saying whose work; it does not say how the two figures relate, and this site does not infer it.
 
 - [ ] Supported by the document as written.
 

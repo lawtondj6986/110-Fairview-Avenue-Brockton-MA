@@ -35,7 +35,7 @@ Caveat that must travel with it: The magazine’s statement, in a parenthesis; i
 
 **1. /before-2008/**
 
-> Dr Kosslyn did not respond to the Crimson’s request for comment when the report was published. The Boston Globe wrote the same day that he “did not respond to a request for comment Friday”. It reported that, according to the report, he told Harvard’s investigators that Epstein “was barely ever around” during his fellowship. That phrase is the report’s account of what he said, as quoted by the Globe; we have not read the report itself. Harvard Magazine wrote in 2020 that he “left Harvard’s faculty in 2011”. The Crimson reported in 2026 that he “has previously said that he was unaware of Epstein’s sex trafficking and ‘would have had nothing to do with him’ if he had known.” The review’s letter records the non-disclosure and notes that the process did not ask about conflicts. It does not say that he broke a Harvard rule.
+> Dr Kosslyn did not respond to the Crimson’s request for comment when the report was published. The Boston Globe wrote the same day that he “did not respond to a request for comment Friday”. Harvard Magazine wrote in 2020 that he “left Harvard’s faculty in 2011”. The Crimson reported in 2026 that he “has previously said that he was unaware of Epstein’s sex trafficking and ‘would have had nothing to do with him’ if he had known.”
 
 - [ ] Supported by the document as written.
 

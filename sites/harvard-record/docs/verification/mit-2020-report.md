@@ -154,13 +154,13 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **2. /donor-pathways/**
 
-> Harvard’s 2020 report itself could not be downloaded for this edition. Statements about it rest on three documents that were read: the President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, and the accounts of the report in Harvard Magazine and the Crimson. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020.
+> Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and is cited here by page. The President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, is cited for the letter’s own wording. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020.
 
 - [ ] Supported by the document as written.
 
 **3. /donor-pathways/**
 
-> The cover letter names no donor. Harvard Magazine, summarising the report on the day it was published, wrote that it “details Epstein’s involvement in securing significant support from Leon and Debra Black (who are significant donors to diverse Harvard schools).” Leon Black is a co-founder of the private equity firm Apollo Global Management. Harvard Magazine’s article gives no amount for that support and does not say which faculty member it went to.
+> The cover letter names no donor. The report does. It lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, and refers to Mr Black’s $2 million gift to support Professor Church’s work. Leon Black is a co-founder of the private equity firm Apollo Global Management. The report describes him as “a Harvard alumnus and donor in other respects to Harvard”.
 
 - [ ] Supported by the document as written.
 
@@ -214,7 +214,7 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **12. /donor-pathways/**
 
-> The documents read do not show that any gift from an introduced donor was Epstein’s own money. Harvard’s review reported the donors’ statements that the money was theirs and found nothing to the contrary. MIT’s review found no evidence that the Gates or Black gifts were his money.
+> The documents read do not show that any gift from an introduced donor was Epstein’s own money. Harvard’s report says its review did not reveal anything to establish that, and prints the donors’ statements that the money was theirs. MIT’s review found no evidence that the Gates or Black gifts were his money.
 
 - [ ] Supported by the document as written.
 
@@ -226,7 +226,7 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-rei
 
 **14. /**
 
-> Harvard’s review found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
+> Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
 
 - [ ] Supported by the document as written.
 

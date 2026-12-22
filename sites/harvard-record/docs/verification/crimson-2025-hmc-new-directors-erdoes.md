@@ -24,7 +24,9 @@
 
 > A Crimson article of 30 November 2025 states, in the newspaper’s own words, that a gift from Leon Black brokered by Epstein funded the work of Professor Elisa New.
 
-Caveat that must travel with it: One sentence in an article on another subject, with no amount, date or document cited and no comment from Mr Black or Professor New. It does not say whether this is the support Harvard Magazine’s 2020 summary describes, which names no faculty member.
+Caveat that must travel with it: One sentence in an article on another subject, with no amount, date or document cited and no comment from Mr Black or Professor New. Harvard’s 2020 report does not mention a gift from Mr Black for her work; the gifts from him that it describes supported Professors Nowak and Church (pp. 13 to 15).
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,7 +37,7 @@ Caveat that must travel with it: One sentence in an article on another subject, 
 
 **1. /donor-pathways/**
 
-> A Crimson article of 30 November 2025, on another subject, states the point in the newspaper’s own words: “A gift from Black brokered by Epstein funded the work of English professor emerita Elisa F. New, who is married to Summers.” The article gives no amount or date for the gift, cites no document for the sentence, and records no comment on it from Mr Black or Professor New. It does not say whether this gift is among the support that Harvard Magazine’s 2020 summary describes. Harvard Magazine’s summary remains silent on which faculty member that support went to.
+> A Crimson article of 30 November 2025, on another subject, states the point in the newspaper’s own words: “A gift from Black brokered by Epstein funded the work of English professor emerita Elisa F. New, who is married to Summers.” The article gives no amount or date for the gift, cites no document for the sentence, and records no comment on it from Mr Black or Professor New. The gifts from Mr Black that Harvard’s 2020 report describes supported Professors Nowak and Church.
 
 - [ ] Supported by the document as written.
 

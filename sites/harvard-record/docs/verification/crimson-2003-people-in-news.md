@@ -22,11 +22,11 @@
 
 ### B-04 · Documented activity · graded A2
 
-> Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s review records $6.5 million received in 2003.
+> Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s 2020 report records a $6.5 million gift made in 2003 and says: “The Harvard Crimson and other sources reported at the time that Epstein’s $6.5 million gift was part of a $30M pledge from Epstein. We found no Harvard record of such a pledge.”
 
-Caveat that must travel with it: A pledge is not a gift. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s review both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
+Caveat that must travel with it: A pledge is not a gift. The report’s sentence is at p. 5. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s report both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
 
-Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2019-pudding-new, crimson-2025-faculty-reax, bacow-2020
+Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2019-pudding-new, crimson-2025-faculty-reax, bacow-2020, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -37,9 +37,9 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2006-
 
 > The Crimson reported on 13 September 2006 that Epstein “wrote a $6.5 million check to Harvard” and had “agreed to consider raising his total contribution to $30 million after a review of the program’s progress”, a review that “has not yet taken place, according to the University.”
 
-Caveat that must travel with it: The Crimson’s own articles of February, May and June 2003 and of July and August 2006 described $30 million as donated or given. Harvard’s review records $6.5 million received in 2003. No source read says the review of the Program took place or that more than $6.5 million of the $30 million was paid.
+Caveat that must travel with it: The Crimson’s own articles of February, May and June 2003 and of July and August 2006 described $30 million as donated or given. Harvard’s 2020 report records a $6.5 million gift made in 2003 and says of the reported $30 million pledge: “We found no Harvard record of such a pledge” (p. 5). No source read says the review of the Program took place or that more than $6.5 million of the $30 million was paid.
 
-Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2006-donor-arrested, crimson-2006-donor-charged
+Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2006-donor-arrested, crimson-2006-donor-charged, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

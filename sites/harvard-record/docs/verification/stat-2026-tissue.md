@@ -81,7 +81,7 @@ Also rests on: globe-2026-church-tissue, globe-2026-spotlight, cnn-2026-donation
 
 **4. /harvard-medical-school/**
 
-> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s review, as the Crimson reported it, recorded $2 million from donors Epstein had introduced and did not find evidence that Epstein “directed” those donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
+> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
 
 - [ ] Supported by the document as written.
 
@@ -105,7 +105,7 @@ Also rests on: globe-2026-church-tissue, globe-2026-spotlight, cnn-2026-donation
 
 **8. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School)**
 
-> No gifts to Harvard, by the 2020 review. CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.
+> No gifts to Harvard after the conviction, by the 2020 report (p. 3). CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.
 
 - [ ] Supported by the document as written.
 

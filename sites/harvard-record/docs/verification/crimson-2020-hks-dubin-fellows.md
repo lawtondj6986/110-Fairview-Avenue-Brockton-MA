@@ -20,13 +20,13 @@
 
 ## Ledger claims resting on this source (2)
 
-### H-35 · Verified implementation · graded A2
+### H-35 · Verified implementation · graded A1
 
-> The Boston Globe quotes Harvard’s 2020 report as saying clearer gift-review procedures are needed because “a faculty member’s interest in his own work; a department chair’s interest in his own department; and even the pressure development staff feel to raise money rather than reject it all have the capacity to influence judgments”, and as calling for a decision to refuse a gift to be “clearly communicated and faithfully executed.” The Crimson quotes the report on “triggering criteria”: “The criteria might include the gift’s size, a donor’s lack of prior connection to Harvard, any known concerns about a prospective donor’s actions, including criminal record, and any negative information found in the news media,”.
+> Harvard’s 2020 report says clearer gift-review procedures are needed because “a faculty member’s interest in his own work; a department chair’s interest in his own department; and even the pressure development staff feel to raise money rather than reject it all have the capacity to influence judgments in ways that could be detrimental to Harvard’s interests as an institution.” It says the Gift Policy Committee should identify “triggering criteria”: “The criteria might include the gift’s size, a donor’s lack of prior connection to Harvard, any known concerns about a prospective donor’s actions, including criminal record, and any negative information found in the news media.”
 
-Caveat that must travel with it: The first two passages are quoted from the report by the Boston Globe; the report itself was not read. The passage on triggering criteria is quoted from the report by the Crimson; the report itself was not read.
+Caveat that must travel with it: Report, pp. 24 to 25. The report adds that it does not think it practical for the Committee “to try to develop a complex set of rules intended to be applicable in all circumstances”.
 
-Also rests on: globe-2020-seven-things, crimson-2020-report
+Also rests on: harvard-2020-report, globe-2020-seven-things, crimson-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -37,24 +37,20 @@ Also rests on: globe-2020-seven-things, crimson-2020-report
 
 > The Crimson reported on 13 May 2020 that a Kennedy School spokesperson wrote of donors’ gifts, including Leslie Wexner’s: “Their donations have enabled Harvard Kennedy School to provide hundreds of student scholarships, hire additional faculty, and transform the physical campus for 21st century learning,”; a spokesperson for Mr Wexner wrote that he “has condemned Jeffrey Epstein’s abhorrent behavior in the strongest possible terms and severed all ties with him more than a decade ago,”.
 
-Caveat that must travel with it: The spokesperson’s statement also covered a second donor whom this site does not cover. The Crimson noted that Mr Wexner is not mentioned in Harvard’s 2020 report. Students quoted in the article are not named or described here.
+Caveat that must travel with it: The spokesperson’s statement also covered a second donor whom this site does not cover. The Crimson noted that Mr Wexner is not mentioned in Harvard’s 2020 report; the report, read in full on 22 December 2026, does not mention him. Students quoted in the article are not named or described here.
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (1)
 
 **1. /donors-and-community/**
 
 > May 2020, the School’s statement. On 13 May 2020 the Crimson reported a statement by a Kennedy School spokesperson about the gifts of Wexner and of a second donor, whom this site does not cover. “Their donations have enabled Harvard Kennedy School to provide hundreds of student scholarships, hire additional faculty, and transform the physical campus for 21st century learning,” the spokesperson wrote. “This support has significantly advanced our mission of educating future generations of principled and effective public leaders.” The spokesperson also noted, the Crimson reported, that the School’s dean and the Center’s director had taken part in discussions with Kennedy School affiliates, including students, about the donations. The Crimson wrote that the Center for Public Leadership and the School “have not publicly acknowledged their donors’ ties to Epstein or students’ concerns.” A spokesperson for Wexner wrote to the newspaper: “Mr. Wexner has condemned Jeffrey Epstein’s abhorrent behavior in the strongest possible terms and severed all ties with him more than a decade ago,”. The Crimson noted that Wexner is not mentioned in Harvard’s 2020 report.
-
-- [ ] Supported by the document as written.
-
-**2. /harvard-reviews/**
-
-> Two newspapers quote the report’s own wording on the first two. The Boston Globe quotes its reason for clearer review procedures: “We believe this is necessary because our review made clear that a faculty member’s interest in his own work; a department chair’s interest in his own department; and even the pressure development staff feel to raise money rather than reject it all have the capacity to influence judgments in ways that could be detrimental to Harvard’s interests as an institution.” It reports that the report also called for procedures to make sure that a decision not to accept a gift, or the gifts of a particular donor, is “clearly communicated and faithfully executed.” The Crimson reported on 13 May 2020 that the report recommends identifying “triggering criteria”, and quotes it: “The criteria might include the gift’s size, a donor’s lack of prior connection to Harvard, any known concerns about a prospective donor’s actions, including criminal record, and any negative information found in the news media,”. These are the report’s words as quoted by the Globe and by the Crimson.
 
 - [ ] Supported by the document as written.
 

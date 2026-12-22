@@ -61,7 +61,9 @@ Also rests on: cnn-2025-11-17-summers-ashamed, hm-2025-summers
 
 > The Crimson reported, from the House release, that in a 2014 thread Elisa New and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project and that she wrote it would “absolutely be a Harvard gift”.
 
-Caveat that must travel with it: The sources checked do not say the $500,000 contribution was made. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016, which Harvard’s 2020 report said was not a gift to Harvard.
+Caveat that must travel with it: The sources checked do not say the $500,000 contribution was made. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016. Harvard’s 2020 report says of it and of a 2016 gift to the Hasty Pudding Institute: “Neither of these gifts was a gift to Harvard. For that reason, our review did not examine the circumstances surrounding these gifts” (p. 10, footnote 6).
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

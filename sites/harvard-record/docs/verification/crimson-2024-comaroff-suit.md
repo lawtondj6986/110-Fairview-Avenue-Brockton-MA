@@ -5,10 +5,12 @@
 **Source:** Harvard Settles High-Profile Lawsuit Over Comaroff Harassment Allegations
 **Publisher:** The Harvard Crimson  
 **Author:** Tilly R. Robinson
-**Date:** 2024-08-15  
+**Date:** 2024-08-14  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2024/8/15/harvard-settles-comaroff-lawsuit  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 14 August 2024 according to the page’s metadata; the web address is dated 15 August 2024.
 
 ## Before you start
 

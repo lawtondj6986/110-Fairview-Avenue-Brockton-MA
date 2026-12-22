@@ -5,12 +5,12 @@
 **Source:** Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says
 **Publisher:** The Harvard Crimson  
 **Author:** Molly C. McCafferty
-**Date:** 2019-09-13  
+**Date:** 2019-09-12  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Reports an e-mailed statement of Wednesday 11 September 2019 by Harvard Hillel’s executive director, made from Hillel’s records, which were not seen. Relays a 1991 New York Times report, which was not read. Records that Henry Rosovsky and Leslie Wexner did not respond.
+**Note on this source:** Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Reports an e-mailed statement of Wednesday 11 September 2019 by Harvard Hillel’s executive director, made from Hillel’s records, which were not seen. Relays a 1991 New York Times report, which was not read. Records that Henry Rosovsky and Leslie Wexner did not respond.
 
 ## Before you start
 
@@ -61,7 +61,7 @@ Also rests on: crimson-2003-mogul-donor, crimson-2018-epstein-ties, crimson-2019
 
 ### B-41 · Documented activity · graded A2
 
-> On 13 September 2019 the Crimson reported a statement by Harvard Hillel’s executive director that Hillel’s records show Epstein never contributed funds to its building: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,”. He wrote that the only contribution on record from Epstein was $50,000 at a fundraising dinner in 1991 and that Hillel had replaced the plaque bearing Epstein’s name “several years ago”.
+> On 12 September 2019 the Crimson reported a statement by Harvard Hillel’s executive director that Hillel’s records show Epstein never contributed funds to its building: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,”. He wrote that the only contribution on record from Epstein was $50,000 at a fundraising dinner in 1991 and that Hillel had replaced the plaque bearing Epstein’s name “several years ago”.
 
 Caveat that must travel with it: Hillel’s own account, made from records that were not seen. Henry Rosovsky and Leslie Wexner did not respond to the Crimson’s requests for comment, and the director did not respond to questions about whether Hillel planned to return or review the donations. The article relays a 1991 New York Times report of a pledge to raise $2 million, which was not read.
 
@@ -85,7 +85,7 @@ Caveat that must travel with it: Corrected on 22 December 2026: the page said th
 
 **1. /before-2008/**
 
-> On 13 September 2019 it reported a statement by Hillel’s executive director, sent by e-mail that Wednesday, 11 September. He wrote that Hillel’s records show Epstein himself never contributed funds to the building project: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. The article says the building cost roughly $3.6 million and was completed in 1994, and relays a 1991 New York Times report that four men, among them Epstein and Mr Wexner, had pledged to raise $2 million for it. Henry Rosovsky, for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication. Mr Wexner did not respond either. The director “did not respond to questions about whether Hillel planned to return or review the donations.” The Crimson’s report of President Bacow’s announcement that week gave the substance of the statement: Epstein “facilitated” a donation that had come from Mr Wexner, whose financial adviser he then was.
+> On 12 September 2019 it reported a statement by Hillel’s executive director, sent by e-mail on Wednesday 11 September. He wrote that Hillel’s records show Epstein himself never contributed funds to the building project: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. The article says the building cost roughly $3.6 million and was completed in 1994, and relays a 1991 New York Times report that four men, among them Epstein and Mr Wexner, had pledged to raise $2 million for it. Henry Rosovsky, for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication. Mr Wexner did not respond either. The director “did not respond to questions about whether Hillel planned to return or review the donations.” The Crimson’s report of President Bacow’s announcement that week gave the substance of the statement: Epstein “facilitated” a donation that had come from Mr Wexner, whose financial adviser he then was.
 
 - [ ] Supported by the document as written.
 
@@ -109,7 +109,7 @@ Caveat that must travel with it: Corrected on 22 December 2026: the page said th
 
 **5. /donors-and-community/**
 
-> On the earlier funding of Hillel’s building, Hillel made its own statement in 2019. On 13 September 2019 the Crimson reported that its executive director had written, in an e-mail two days earlier, that Hillel’s records show Epstein himself never contributed funds to the project. “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. Henry Rosovsky, the former dean for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication, and Wexner did not respond either.
+> On the earlier funding of Hillel’s building, Hillel made its own statement in 2019. On 12 September 2019 the Crimson reported that its executive director had written, in an e-mail the day before, that Hillel’s records show Epstein himself never contributed funds to the project. “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. Henry Rosovsky, the former dean for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication, and Wexner did not respond either.
 
 - [ ] Supported by the document as written.
 

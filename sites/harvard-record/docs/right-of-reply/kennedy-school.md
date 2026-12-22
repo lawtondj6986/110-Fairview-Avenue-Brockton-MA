@@ -65,8 +65,8 @@ It records this response from you:
 
 6. The Crimson reported on 13 May 2020 that a Kennedy School spokesperson wrote of donors’ gifts, including Leslie Wexner’s: “Their donations have enabled Harvard Kennedy School to provide hundreds of student scholarships, hire additional faculty, and transform the physical campus for 21st century learning,”; a spokesperson for Mr Wexner wrote that he “has condemned Jeffrey Epstein’s abhorrent behavior in the strongest possible terms and severed all ties with him more than a decade ago,”.
    - The site classes this as: documented activity.
-   - It adds this caveat: The spokesperson’s statement also covered a second donor whom this site does not cover. The Crimson noted that Mr Wexner is not mentioned in Harvard’s 2020 report. Students quoted in the article are not named or described here.
-   - Source: For Kennedy School Fellows, Epstein-Linked Donors Present a Moral Dilemma (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/13/hks-dubin-fellows-wexner-ties/
+   - It adds this caveat: The spokesperson’s statement also covered a second donor whom this site does not cover. The Crimson noted that Mr Wexner is not mentioned in Harvard’s 2020 report; the report, read in full on 22 December 2026, does not mention him. Students quoted in the article are not named or described here.
+   - Sources: For Kennedy School Fellows, Epstein-Linked Donors Present a Moral Dilemma (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/13/hks-dubin-fellows-wexner-ties/; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
 These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/
 

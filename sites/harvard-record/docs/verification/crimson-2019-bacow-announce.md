@@ -5,12 +5,12 @@
 **Source:** ‘I Profoundly Regret Harvard's Past Association With Him’: Bacow Announces Univ. Will Donate Unspent Epstein Gifts
 **Publisher:** The Harvard Crimson  
 **Author:** Alexandra A. Chaidez and Aidan F. Ryan
-**Date:** 2019-09-13  
+**Date:** 2019-09-12  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Date taken from the URL.
+**Note on this source:** Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019.
 
 ## Before you start
 
@@ -61,9 +61,9 @@ Also rests on: crimson-2019-wexner-hillel, crimson-2026-hillel
 
 > The Crimson reported on 13 September 2006 that a Harvard spokesman said the University “is not considering returning this gift”, and that the interim president, Derek Bok, wrote that he was unfamiliar with the details of the donation and stood by a 1979 open letter on accepting controversial gifts. It had reported on 31 July 2006 that he could not be reached and on 4 August 2006 that he did not respond to requests for comment.
 
-Caveat that must travel with it: The spokesman is not named. No request by anyone that Harvard return the gift is recorded in the sources read; a 2019 Crimson article says the University “refused to return” it (B-22). In December 2018 a University spokesperson declined to comment on questions about Epstein, including whether Harvard planned to return the donation.
+Caveat that must travel with it: The spokesman is not named. No request by anyone that Harvard return the gift is recorded in the sources read; a 2019 Crimson article says the University “refused to return” it (B-22). In December 2018 a University spokesperson declined to comment on questions about Epstein, including whether Harvard planned to return the donation. Harvard’s 2020 report repeats the spokesman’s statement and Mr Bok’s email as the Crimson reported them (p. 9).
 
-Also rests on: crimson-2006-keep-gift, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2018-epstein-ties
+Also rests on: crimson-2006-keep-gift, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2018-epstein-ties, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -87,7 +87,7 @@ Also rests on: crimson-2003-mogul-donor, crimson-2018-epstein-ties, crimson-2019
 
 **1. /before-2008/**
 
-> On 13 September 2019 it reported a statement by Hillel’s executive director, sent by e-mail that Wednesday, 11 September. He wrote that Hillel’s records show Epstein himself never contributed funds to the building project: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. The article says the building cost roughly $3.6 million and was completed in 1994, and relays a 1991 New York Times report that four men, among them Epstein and Mr Wexner, had pledged to raise $2 million for it. Henry Rosovsky, for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication. Mr Wexner did not respond either. The director “did not respond to questions about whether Hillel planned to return or review the donations.” The Crimson’s report of President Bacow’s announcement that week gave the substance of the statement: Epstein “facilitated” a donation that had come from Mr Wexner, whose financial adviser he then was.
+> On 12 September 2019 it reported a statement by Hillel’s executive director, sent by e-mail on Wednesday 11 September. He wrote that Hillel’s records show Epstein himself never contributed funds to the building project: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. The article says the building cost roughly $3.6 million and was completed in 1994, and relays a 1991 New York Times report that four men, among them Epstein and Mr Wexner, had pledged to raise $2 million for it. Henry Rosovsky, for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication. Mr Wexner did not respond either. The director “did not respond to questions about whether Hillel planned to return or review the donations.” The Crimson’s report of President Bacow’s announcement that week gave the substance of the statement: Epstein “facilitated” a donation that had come from Mr Wexner, whose financial adviser he then was.
 
 - [ ] Supported by the document as written.
 

@@ -37,13 +37,13 @@ Also rests on: crimson-2025-poetry
 
 **1. /before-2008/**
 
-> A Crimson article of April 2026 says the report “acknowledged a total of 26 gifts from Epstein to the University between 1997 and 2008.” A Crimson article of May 2023 gives the period as 1997 to 2007.
+> A Crimson article of April 2026 says the report “acknowledged a total of 26 gifts from Epstein to the University between 1997 and 2008.” A Crimson article of May 2023 gives the period as 1997 to 2007. The report does not print the number 26, and it records no gift in 1997 or 2008: it says Epstein “first provided support for Harvard faculty members in 1998”.
 
 - [ ] Supported by the document as written.
 
 **2. /before-2008/**
 
-> The 2003 gift. The $6.5 million gift helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak. The Crimson quotes the report as saying the Program was “established in 2003 by Harvard University President Lawrence H. Summers following an imaginative proposal by Jeffrey Epstein and Benedict Gross.” The Program’s later history, and Harvard’s findings about it, are on its own page .
+> The 2003 gift. The $6.5 million gift helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak. The report quotes the Program’s website as saying the Program was “established in 2003 by Harvard University President Lawrence H. Summers following an imaginative proposal by Jeffrey Epstein and Benedict Gross.” Those are the website’s words, not a finding of the report. The Program’s later history, and Harvard’s findings about it, are on its own page .
 
 - [ ] Supported by the document as written.
 

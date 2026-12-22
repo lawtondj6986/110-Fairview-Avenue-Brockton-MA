@@ -31,11 +31,17 @@ Caveat that must travel with it: The headline says the notes were “Apparently 
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+## Sentences on the site that cite this source (2)
 
 **1. /document-releases/**
 
 > September 2025, House Oversight Committee. The Crimson reported on 10 September 2025 that the committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, which the committee had subpoenaed from his estate. The Crimson reported that Martin Nowak, Alan Dershowitz and Stephen Kosslyn, a professor of psychology, emeritus, “were all listed in a table of contents at the start of the album, which included letters bearing each of their signatures.” Its headline describes the notes as “Apparently Signed” by faculty members and administrators. The Crimson counted one current and four former faculty members in all. This page does not repeat the other two names and does not describe the content of any entry. Contributing to a birthday album in 2003 is not evidence of wrongdoing, and the Crimson does not say that it is. The Crimson wrote of four of the people it named, these three among them: “None of the four responded to requests for comment.” It reported that Dershowitz had said in an interview in July 2025 that he “very possibly” sent Epstein a birthday card but had “no recollection of it”, that he was unaware at the time of any crimes Epstein had committed, and that he “never renewed a personal relationship” with Epstein after helping him reach a plea deal. The Crimson added: “A Harvard spokesperson did not respond to a request for comment for this article.”
+
+- [ ] Supported by the document as written.
+
+**2. /ghislaine-maxwell/**
+
+> The album was released by a House committee in September 2025. What this site says about that release, and about which faculty members the Crimson reported as listed, is at document releases . Contributing to a birthday album is not evidence of wrongdoing, and this site does not describe any entry.
 
 - [ ] Supported by the document as written.
 

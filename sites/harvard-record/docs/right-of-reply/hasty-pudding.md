@@ -30,7 +30,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> The recipients, amounts and dates of those redirected donations have not been published, beyond one $50,000 donation to Girls Educational and Mentoring Services announced on 7 October 2019.
+> Harvard’s 2020 report mentions it once, in a footnote recording a $50,000 gift in 2016 from an Epstein foundation and saying that this was not a gift to Harvard and that the review did not examine it (p. 10, footnote 6). The recipients, amounts and dates of those redirected donations have not been published, beyond one $50,000 donation to Girls Educational and Mentoring Services announced on 7 October 2019.
 
 It records this response from you:
 
@@ -62,6 +62,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: Corrected on 22 December 2026: the page said only that the Institute disclosed a $50,000 donation to an anti-trafficking organisation after a petition, without the recipient or the date. The Institute’s spokesperson and the Theatricals’ president did not respond to the Crimson’s requests for comment on whether criticism prompted the announcement. The press release was not read.
    - Sources: Hasty Pudding Donates to Anti-Sex Trafficking Nonprofit Following Criticism of Epstein Donations (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/10/hpt-donates-after-epstein-petition/; Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/
+
+6. Harvard’s 2020 report says in a footnote: “We have chosen not to identify by name any administrative personnel below the rank of vice president.” Another footnote says that two gifts of 2016 from an Epstein foundation, $50,000 to the Hasty Pudding Institute of 1770 and $110,000 to Verse Video Education, were not gifts to Harvard, and that “our review did not examine the circumstances surrounding these gifts.”
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: Report, p. 7, footnote 2, and p. 10, footnote 6. Statements of the report about its own method and scope. The report describes the Hasty Pudding Institute as a student social club and Verse Video Education as a non-profit whose president is a professor at Harvard.
+   - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
 These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/
 

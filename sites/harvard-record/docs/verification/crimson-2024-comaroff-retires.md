@@ -5,10 +5,12 @@
 **Source:** Embattled Harvard Professor John Comaroff Retires Without Emeritus Status
 **Publisher:** The Harvard Crimson  
 **Author:** Tilly R. Robinson
-**Date:** 2024-08-02  
+**Date:** 2024-08-01  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 1 August 2024 according to the page’s metadata; the web address is dated 2 August 2024.
 
 ## Before you start
 

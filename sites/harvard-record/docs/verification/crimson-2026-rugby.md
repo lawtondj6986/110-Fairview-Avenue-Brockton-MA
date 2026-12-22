@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/4/30/epstein-rugby-donation/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** From documents obtained by the Crimson and Pablo Torre Finds Out. Date taken from the URL. Says the 2020 report acknowledged 26 gifts between 1997 and 2008; the Crimson’s 2020 account says 22.
+**Note on this source:** From documents obtained by the Crimson and Pablo Torre Finds Out. Date taken from the URL. Says the 2020 report acknowledged 26 gifts between 1997 and 2008. The report counts 22 gifts and four more, which makes 26, and dates them from 1998 to 2007 (pp. 3, 5 and 10).
 
 ## Before you start
 
@@ -20,13 +20,13 @@
 
 ## Ledger claims resting on this source (4)
 
-### B-02 · Documented activity · graded A2
+### B-02 · Verified implementation · graded A1
 
-> The sources differ on the number and span of the gifts: the Crimson’s 2020 account of the report refers to 22 gifts, a 2026 Crimson article says the report acknowledged 26 gifts between 1997 and 2008, and the General Counsel’s letter dates the gifts 1998 to 2007.
+> Harvard’s 2020 report counts 26 gifts in two groups: 22 gifts totalling $8,443,000 between 1998 and 2006, “before there was any public notice of criminal charges against Epstein”, and four further gifts totalling $736,000 accepted between July 2006 and 1 July 2007. It dates the gifts from 1998 to 2007. The Crimson’s 2020 account refers to “Epstein’s 22 gifts to Harvard”, and a 2026 Crimson article says the report acknowledged 26 gifts between 1997 and 2008.
 
-Caveat that must travel with it: Unresolved. The report itself was not read, so the site does not choose between 22 and 26.
+Caveat that must travel with it: Report, pp. 3, 5 and 10. Corrected on 22 December 2026 after the report was read: this row said the count was unresolved. The report does not print the number 26; it is the 22 gifts on p. 5 plus the four on p. 10, and $8,443,000 plus $736,000 is the report’s total of $9,179,000. The report says Epstein “first provided support for Harvard faculty members in 1998”; it records no gift in 1997 or 2008.
 
-Also rests on: crimson-2020-report, bacow-2020
+Also rests on: harvard-2020-report, crimson-2020-report, bacow-2020
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -50,6 +50,10 @@ Also rests on: crimson-2026-hms-rating
 
 > The Crimson reported that a $25,000 gift from Epstein in 2004 for women’s athletics was not described individually in the 2020 report; a Harvard spokesperson confirmed it was included in the report’s total.
 
+Caveat that must travel with it: Compared with the report on 22 December 2026: it describes no gift for athletics individually. It says the 22 gifts of 1998 to 2006 went “nearly all to support the research aims of Harvard faculty” (p. 5).
+
+Also rests on: harvard-2020-report
+
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
@@ -70,7 +74,7 @@ Caveat that must travel with it: The gift predates Epstein’s 2008 conviction. 
 
 **1. /before-2008/**
 
-> A Crimson article of April 2026 says the report “acknowledged a total of 26 gifts from Epstein to the University between 1997 and 2008.” A Crimson article of May 2023 gives the period as 1997 to 2007.
+> A Crimson article of April 2026 says the report “acknowledged a total of 26 gifts from Epstein to the University between 1997 and 2008.” A Crimson article of May 2023 gives the period as 1997 to 2007. The report does not print the number 26, and it records no gift in 1997 or 2008: it says Epstein “first provided support for Harvard faculty members in 1998”.
 
 - [ ] Supported by the document as written.
 
@@ -94,13 +98,13 @@ Caveat that must travel with it: The gift predates Epstein’s 2008 conviction. 
 
 **5. /before-2008/**
 
-> Number of gifts (22 or 26) and first year (1997 or 1998) Sources differ
+> Number of gifts: 22 before the charges became public and four after, in the report. Two Crimson articles give 1997 as the first year; the report gives 1998
 
 - [ ] Supported by the document as written.
 
 **6. /donors-and-community/**
 
-> On 30 April 2026 the Crimson reported, from documents it obtained, that in June 2004 Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics” with $25,000 and a stated preference for women’s rugby, and that Lawrence Summers, then Harvard’s president, wrote to Epstein the following month to thank him. The team’s president at the time told the Crimson that the players were never told the money came from Epstein, and that the team had been told to keep the gift quiet. A Harvard spokesperson confirmed that the gift was among the 26 gifts counted in Harvard’s 2020 report and that in 2020 Harvard donated the fund’s unspent balance, with interest, as part of a donation of more than $200,000 to two organisations supporting victims of human trafficking and sexual assault. The spokesperson declined to comment further.
+> On 30 April 2026 the Crimson reported, from documents it obtained, that in June 2004 Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics” with $25,000 and a stated preference for women’s rugby, and that Lawrence Summers, then Harvard’s president, wrote to Epstein the following month to thank him. The team’s president at the time told the Crimson that the players were never told the money came from Epstein, and that the team had been told to keep the gift quiet. A Harvard spokesperson confirmed that the gift was among the 26 gifts counted in Harvard’s 2020 report (the report counts 22 gifts and four more, and does not list them one by one) and that in 2020 Harvard donated the fund’s unspent balance, with interest, as part of a donation of more than $200,000 to two organisations supporting victims of human trafficking and sexual assault. The spokesperson declined to comment further.
 
 - [ ] Supported by the document as written.
 
@@ -112,7 +116,7 @@ Caveat that must travel with it: The gift predates Epstein’s 2008 conviction. 
 
 **8. /harvard-reviews/**
 
-> The Crimson separately reported that a $25,000 gift from Epstein in 2004 for women’s athletics was not described individually in the 2020 report. A Harvard spokesperson confirmed to the newspaper that the gift was included in the report’s total.
+> The Crimson separately reported that a $25,000 gift from Epstein in 2004 for women’s athletics was not described individually in the 2020 report. A Harvard spokesperson confirmed to the newspaper that the gift was included in the report’s total. The report does not list the 22 gifts of 1998 to 2006 one by one; it says they went “nearly all to support the research aims of Harvard faculty”.
 
 - [ ] Supported by the document as written.
 

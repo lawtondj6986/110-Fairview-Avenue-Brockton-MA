@@ -33,7 +33,7 @@ Also rests on: crimson-2026-dershowitz-testimony
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
 **1. /document-releases/**
 
@@ -44,6 +44,12 @@ Also rests on: crimson-2026-dershowitz-testimony
 **2. /document-releases/**
 
 > On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview on 9 July. The committee wrote that it believed he had relevant information because of his role as Epstein’s attorney, among other reasons. Dershowitz told the Crimson he was “happy to appear” and said: “This is something I wanted to do, still want to do, and I’m pleased to do it to help with the issue of transparency.” On 18 July 2026 the Crimson reported that Dershowitz said his attorneys had told him he could not legally testify at the interview, by then scheduled for the following Monday, that the committee had contacted his attorney to reschedule, and that he said he remained eager to testify. It reported that he had said those with ties to Epstein should be evaluated “case by case”, and that his attorneys did not immediately respond to a request for comment. The Crimson wrote that it was unclear what legal obligations stood in the way. That is the latest report on the matter in the sources checked.
+
+- [ ] Supported by the document as written.
+
+**3. /ghislaine-maxwell/**
+
+> In 2003 the Crimson reported that Professor Dershowitz said he met Epstein through “mutual friends.” His response. No response to this interview is recorded in the sources read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. His statements are at document releases .
 
 - [ ] Supported by the document as written.
 

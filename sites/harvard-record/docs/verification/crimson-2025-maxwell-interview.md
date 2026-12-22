@@ -7,10 +7,10 @@
 **Author:** Dhruv T. Patel and Saketh Sundar
 **Date:** 2025-09-02  
 **Grade:** A2  
-**Original:** https://www.thecrimson.com/article/2025/9/3/rosovsky-epstein-massage-allegations/  
+**Original:** (no link recorded)  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Published 2 September 2025 according to the page’s metadata; the web address is dated 3 September 2025. The headline is not reproduced here because it concerns a part of the article that this site does not use. Cited only for the release of the transcript and for what the article reports Maxwell as saying about Martin Nowak, Lawrence Summers and Leslie Wexner, always with the Crimson’s own caution that her credibility “remains in question”. Nothing else in the article is used. The transcript itself was not read.
+**Note on this source:** Published 2 September 2025 according to the page’s metadata. The web address is not given because it repeats a part of the article that this site does not use; the article can be found by its date and authors. The headline is not reproduced here because it concerns a part of the article that this site does not use. Cited only for the release of the transcript and for what the article reports Maxwell as saying about Martin Nowak, Lawrence Summers and Leslie Wexner, always with the Crimson’s own caution that her credibility “remains in question”. Nothing else in the article is used. The transcript itself was read in full on 22 December 2026 (doj-2025-maxwell-interview-day1 and doj-2025-maxwell-interview-day2), and where this site gives her words it now quotes the transcript, not the Crimson’s paraphrase.
 
 ## Before you start
 
@@ -18,41 +18,114 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (5)
 
-### N-29 · Documented activity · graded A2
+### N-29 · Documented activity · graded A1
 
-> The Crimson reported on 2 September 2025 that the Justice Department had released on 22 August 2025 the transcript of a two-day interview with Ghislaine Maxwell, conducted in July by the Deputy Attorney General, in which she was asked about Epstein’s relationships with people at Harvard and MIT.
+> The Justice Department published, on a page marked “Updated August 22, 2025”, redacted transcripts of a two-day interview with Ghislaine Maxwell that the Deputy Attorney General conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT.
 
-Caveat that must travel with it: The transcript was not read; the release and its date are as the Crimson reports them. The article’s publication date is from the page’s metadata; its web address is dated 3 September 2025. What the article reports her as saying is at N-30 and is limited to three people already named on this site.
+Caveat that must travel with it: Corrected on 22 December 2026: this row said the transcript had not been read. Both days were read in full that day, except the word index after each. The questions about Harvard and MIT are on day 2, pp. 277 to 281. The Crimson reported the release on 2 September 2025. The grade describes the document, not the truth of what she says in it. The fuller account is on the page about Ghislaine Maxwell, rows X-04 to X-25 (there is no row X-18).
 
-- [ ] Found in the document. Page or section: ______
-- [ ] The document says no less and no more than the claim.
-- [ ] Figures, dates and names match exactly.
-- [ ] The evidence state is right, and not stronger than the document supports.
-
-### N-30 · Documented activity · graded B2
-
-> The Crimson reported that Ghislaine Maxwell said in that interview that Epstein “was friendly with Harvard faculty including” Martin Nowak, that Epstein and Lawrence Summers were “friendly” and that she “did not recall seeing Summers travel on Epstein’s plane”, and “that Epstein’s ties to Harvard may have been facilitated by his client Leslie H. Wexner”.
-
-Caveat that must travel with it: Untested claims made in an interview, not in court, by a person the Crimson describes as a “Convicted sex trafficker” serving a 20-year federal sentence; the article does not say whether she was under oath. Must always travel with the Crimson’s caution: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges”. The Crimson wrote that “Summers did not respond to a request for comment”; it records no response from Professor Nowak or Mr Wexner and does not say whether they were asked. The transcript was not read and the site does not adopt these statements. Nothing the article reports her as saying about anyone else is used.
+Also rests on: doj-2025-maxwell-interview-page, doj-2025-maxwell-interview-day1, doj-2025-maxwell-interview-day2
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### N-30 · Stated intent · graded A1
+
+> The transcript records Ghislaine Maxwell saying that Epstein “had a group of scientists that he was very, very friendly with, all centered around Harvard.”, naming “Martin Nowak, who’s a mathematician.”; saying of Lawrence Summers and Epstein “I think they were friends. They were friendly.”; and saying of Epstein’s relationships with Harvard and MIT “So I think that that may have come with Wexner. I’m not sure”.
+
+Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, not the truth of what she says. Corrected on 22 December 2026: this row quoted the Crimson’s paraphrase and said the article did not say whether she was under oath. It now quotes the transcript (day 2, pp. 272, 276 to 277 and 281). The transcript records no oath on either day; the transcript calls the interview “a proffer”; the Deputy Attorney General told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted (day 1, pp. 2 to 4). The Crimson’s words “Harvard faculty” and “did not recall seeing Summers travel on Epstein’s plane” are its paraphrase; her words on the second point were “He may have, but I don’t think, if he did, I was on any of the flights.” Must always travel with the Crimson’s caution: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges”. The Crimson wrote that “Summers did not respond to a request for comment”; it records no response from Professor Nowak or Mr Wexner and does not say whether they were asked. The site does not adopt these statements. Nothing she said about sexual conduct, accusers or people who have died is used.
+
+Also rests on: doj-2025-maxwell-interview-day1, doj-2025-maxwell-interview-day2
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### X-09 · Documented activity · graded A2
+
+> The Crimson wrote of the interview: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.”
+
+Caveat that must travel with it: CNN reported on 29 December 2021: “Maxwell also faces two pending perjury charges related to a 2016 civil deposition.” No source read says what became of those charges.
+
+Also rests on: cnn-2021-maxwell-convicted
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### X-12 · Stated intent · graded A1
+
+> Ghislaine Maxwell said in the interview “I met Mr. Summers through Mr. Epstein.”, said of when “I honestly really don’t know.”, and said of the two men: “I think he spoke to Mr. Epstein about business a lot, but I think they were friends. They were friendly.”
+
+Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 2, pp. 271 to 272. Asked whether he ever travelled on Epstein’s planes to any of Epstein’s properties, she said: “He may have, but I don’t think, if he did, I was on any of the flights.” and that “the flights just blur.” The Crimson wrote of its article on the interview: “Summers did not respond to a request for comment.”
+
+Also rests on: doj-2025-maxwell-interview-day2
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### X-14 · Stated intent · graded A1
+
+> Ghislaine Maxwell mentioned Martin Nowak once in the two days of the interview, in a list: “Martin Nowak, who’s a mathematician.”
+
+Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 2, p. 277. She was not asked about him and said nothing else about him. The sentence before his name in the transcript refers to another person. No response from him to the interview is recorded in the sources read; the Crimson’s article records none and does not say whether he was asked.
+
+Also rests on: doj-2025-maxwell-interview-day2
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (7)
 
 **1. /document-releases/**
 
-> 22 August 2025, Department of Justice. The Crimson reported on 2 September 2025 that the Department had released, on 22 August, the transcript of a two-day interview with Ghislaine Maxwell that the Deputy Attorney General conducted in July. The Crimson describes Maxwell as a “Convicted sex trafficker” who gave the interview “while serving a 20-year federal sentence for child sex trafficking”. It cautions: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.” What follows is what the Crimson reports her as saying about three people already named on this site. These are claims made in an interview, not in court. They have not been tested, and the article does not say whether she was under oath. This site has not read the transcript and does not adopt them. Subject to the Crimson’s caution, it reported that she said Epstein “was friendly with Harvard faculty including” Martin Nowak. The article records no response from Nowak and does not say whether he was asked. Subject to the same caution, it reported that she said Epstein and Lawrence Summers were “friendly”, and that she “did not recall seeing Summers travel on Epstein’s plane.” The Crimson wrote: “Summers did not respond to a request for comment.” Her statement concerns only what she recalled; the flights the Crimson reported from flight logs are set out at Before 2008 . Subject to the same caution, it reported that she said “that Epstein’s ties to Harvard may have been facilitated by his client Leslie H. Wexner”. The article records no response from Wexner on the point and does not say whether he was asked. This page does not repeat what the article reports her as saying about anyone else.
+> 22 August 2025, Department of Justice. The Department published redacted transcripts of a two-day interview with Ghislaine Maxwell, conducted by the Deputy Attorney General on 24 and 25 July 2025. She had been convicted in 2021 and was serving a 20-year sentence. This site read both transcripts in full on 22 December 2026, and the account of them is now on its own page: Ghislaine Maxwell and Harvard . In short: the transcript calls the interview “a proffer”; the Deputy Attorney General told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted; and neither day’s transcript records an oath. Her statements are those of a person convicted in the case. They have not been tested, and this site does not adopt them. The Crimson, reporting on the interview on 2 September 2025, cautioned: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.” Subject to all of that, she said three things about people already named on this site. Listing people Epstein knew, she said: “He had a group of scientists that he was very, very friendly with, all centered around Harvard.” and, in the same answer, “Martin Nowak, who’s a mathematician.” She said nothing else about Nowak, and no response from him to the interview is recorded in the sources read. Asked about Lawrence Summers, she said “I met Mr. Summers through Mr. Epstein.” and “I think he spoke to Mr. Epstein about business a lot, but I think they were friends. They were friendly.” Asked whether he ever travelled on Epstein’s planes to any of Epstein’s properties, she said: “He may have, but I don’t think, if he did, I was on any of the flights.” The Crimson wrote: “Summers did not respond to a request for comment.” Asked why Epstein had his relationships with Harvard and MIT, she said: “So I think that that may have come with Wexner. I’m not sure, but that’s something that I think that Wexner maybe had a relationship with Harvard”; the answer ends “or I don’t know.” No response from Leslie Wexner to the interview is recorded in the sources read. This page does not repeat what she said about sexual conduct, about accusers or about people who have died.
 
 - [ ] Supported by the document as written.
 
-**2. /harvard-reviews/ (Timeline: 22 August 2025)**
+**2. /ghislaine-maxwell/**
 
-> Justice Department releases an interview transcript. The Crimson reported on 2 September 2025 that the Department of Justice had released the transcript of an interview with Ghislaine Maxwell, in which she was asked about Epstein’s relationships with people at Harvard. The Crimson cautioned that her credibility “remains in question”. What it reports her as saying about three people named on this site is set out, with that caution and with what the Crimson records about whether each responded, on the document releases page. This site has not read the transcript.
+> What the outlets said about her credibility. The Crimson described her as a “Convicted sex trafficker” and wrote: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.” CNN reported on the day of the verdict in 2021: “Maxwell also faces two pending perjury charges related to a 2016 civil deposition.” No source read for this page says what became of those charges.
+
+- [ ] Supported by the document as written.
+
+**3. /ghislaine-maxwell/**
+
+> His response. The Crimson, reporting on the interview in September 2025, wrote: “Summers did not respond to a request for comment.” His statements about his association with Epstein are at document releases .
+
+- [ ] Supported by the document as written.
+
+**4. /ghislaine-maxwell/**
+
+> His response. No response to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions, including “I had no knowledge of his crimes,” are at Program for Evolutionary Dynamics .
+
+- [ ] Supported by the document as written.
+
+**5. /ghislaine-maxwell/**
+
+> His response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions are already on this site: he has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception. They are set out at Donors and community . Harvard’s 2020 report does not mention him.
+
+- [ ] Supported by the document as written.
+
+**6. /ghislaine-maxwell/**
+
+> The sources read do not show that anyone named on this page has responded to what she said in the interview. The Crimson recorded that Mr Summers did not respond to its request.
+
+- [ ] Supported by the document as written.
+
+**7. /harvard-reviews/ (Timeline: 22 August 2025)**
+
+> Justice Department releases an interview transcript. The Department of Justice published redacted transcripts of a two-day interview with Ghislaine Maxwell, conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT. The transcript calls the interview “a proffer” and records no oath. The Crimson, reporting on it on 2 September 2025, cautioned that her credibility “remains in question”. This site read both transcripts in full on 22 December 2026. What she said about Harvard and about people named on this site is set out, with the terms of the interview and with each person’s response where one is recorded, on the page about Ghislaine Maxwell. Her statements are untested and this site does not adopt them.
 
 - [ ] Supported by the document as written.
 

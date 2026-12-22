@@ -46,11 +46,11 @@ Caveat that must travel with it: A solicitation, not a gift: the article does no
 
 ### B-11 · Verified implementation · graded A1
 
-> The review found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein’s earlier donations were not disclosed in the paperwork; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.
+> Harvard’s 2020 report found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein had earlier given Harvard $200,000 to support Dr Kosslyn’s work, which the application form did not require him to disclose; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.
 
-Caveat that must travel with it: The letter notes that the application process did not ask about conflicts of interest and does not say Dr Kosslyn broke a rule. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
+Caveat that must travel with it: Report, pp. 3, 5 to 8 and 26. The report does not say Dr Kosslyn broke a rule. It records that he told the review “that he recommended Epstein because he believed Epstein could contribute to the intellectual life of the community”, and that he acknowledged Epstein was not qualified to conduct aspects of the research his proposal outlined. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
 
-Also rests on: bacow-2020, crimson-2020-report
+Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -92,11 +92,11 @@ Caveat that must travel with it: Attendance at a dinner is all that is reported.
 
 ### H-08 · Verified implementation · graded A1
 
-> The 2020 review found that Dr. Stephen Kosslyn, then chair of the Psychology Department, recommended Epstein’s admission as a Visiting Fellow in 2005, that Epstein had given $200,000 to support his work, that the donations were not disclosed in the application paperwork, and that Epstein lacked the usual academic qualifications.
+> The 2020 review found that Dr. Stephen Kosslyn, then chair of the Psychology Department, recommended Epstein’s admission as a Visiting Fellow in 2005, that Epstein had given $200,000 to support his work, that the application form did not require him to disclose that, and that Epstein lacked the usual academic qualifications.
 
-Caveat that must travel with it: The letter notes the application process did not ask about conflicts of interest. Dr. Kosslyn did not respond to the Crimson in May 2020; he has said he was unaware of Epstein’s sex trafficking.
+Caveat that must travel with it: Report, pp. 3, 5 to 7 and 26. The report says he told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community”. Dr. Kosslyn did not respond to the Crimson in May 2020; he has said he was unaware of Epstein’s sex trafficking.
 
-Also rests on: bacow-2020, crimson-2020-report
+Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -107,7 +107,9 @@ Also rests on: bacow-2020, crimson-2020-report
 
 > The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, that the 2020 report did not mention a July 2012 Harvard Medical School donor rating for Epstein or annual endowment mailings to him from 2009 to 2018, and did not explicitly discuss 47 contact reports dated 1992 to 2018.
 
-Caveat that must travel with it: Single-outlet reporting. A capacity rating is not a gift. The same article says the records do not show any gift accepted after 2008 and that the 2020 report acknowledged some donor communications after 2008. Harvard declined to comment on the records and pointed to the report’s stated scope.
+Caveat that must travel with it: Single-outlet reporting on the records. A capacity rating is not a gift. Compared with the report on 22 December 2026: it mentions no donor rating, no annual endowment mailings and no contact reports as such. It says Harvard’s development records “reveal that Harvard courted Epstein as a potential donor as early as 1992”, that “the development office continued to include Epstein on development communications”, and that it invited him to the 2013 kick-off of the capital campaign, which its records show he did not attend (pp. 5 and 13). The same article says the records do not show any gift accepted after 2008. Harvard declined to comment on the records and pointed to the report’s stated scope.
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -127,7 +129,9 @@ Caveat that must travel with it: Single-outlet reporting. A capacity rating is n
 
 > The Crimson reported that the 2020 report names Lawrence Summers once and that the contact reports log meetings between him and Epstein in 2003 and 2004; a spokesperson said he was interviewed for the 2020 review and that all his fundraising involving Epstein took place during his presidency, before Epstein’s 2006 arrest.
 
-Caveat that must travel with it: Single-outlet reporting on records logged by development staff. The meetings predate Epstein’s 2006 arrest. Mr. Summers has called his association with Epstein “a major error of judgement.”
+Caveat that must travel with it: Single-outlet reporting on records logged by development staff. The report does name him once, in a passage it quotes from the Program’s website about the Program’s founding in 2003 (p. 21); it does not list the people interviewed. The meetings predate Epstein’s 2006 arrest. Mr. Summers has called his association with Epstein “a major error of judgement.”
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -169,13 +173,13 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-33 · Verified implementation · graded A2
+### H-33 · Verified implementation · graded A1
 
-> The Boston Globe printed a footnote of Harvard’s 2020 report: “A number of the Harvard faculty members we interviewed also acknowledged that they visited Epstein at his homes in New York, Florida, New Mexico, or the Virgin Islands, visited him in jail or on work release, or traveled on one of his planes. Faculty members told us that they undertook these off-campus activities primarily in their personal capacities rather than as representatives of Harvard.” The Globe wrote that the report said these meetings did not seem to violate Harvard’s rules or policies.
+> A footnote of Harvard’s 2020 report reads: “A number of the Harvard faculty members we interviewed also acknowledged that they visited Epstein at his homes in New York, Florida, New Mexico or the Virgin Islands, visited him in jail or on work release, or traveled on one of his planes. Faculty members told us that they undertook these off-campus activities primarily in their personal capacities rather than as representatives of Harvard. These actions did not implicate Harvard rules or policies.”
 
-Caveat that must travel with it: The footnote is quoted from the report by the Boston Globe; the report itself was not read. As printed it names no one and gives no number, and this site does not attach it to any person. Do not paraphrase it more strongly than its own words.
+Caveat that must travel with it: Report, p. 18, footnote 13. Corrected on 22 December 2026 after the report was read: the site gave the footnote as the Boston Globe printed it, without its last sentence, and gave the Globe’s paraphrase that these meetings “did not seem to violate” Harvard’s rules. The footnote names no one and gives no number, and this site does not attach it to any person. Do not paraphrase it more strongly than its own words.
 
-Also rests on: globe-2020-report
+Also rests on: harvard-2020-report, globe-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -186,7 +190,7 @@ Also rests on: globe-2020-report
 
 **1. /before-2008/**
 
-> Dr Kosslyn did not respond to the Crimson’s request for comment when the report was published. The Boston Globe wrote the same day that he “did not respond to a request for comment Friday”. It reported that, according to the report, he told Harvard’s investigators that Epstein “was barely ever around” during his fellowship. That phrase is the report’s account of what he said, as quoted by the Globe; we have not read the report itself. Harvard Magazine wrote in 2020 that he “left Harvard’s faculty in 2011”. The Crimson reported in 2026 that he “has previously said that he was unaware of Epstein’s sex trafficking and ‘would have had nothing to do with him’ if he had known.” The review’s letter records the non-disclosure and notes that the process did not ask about conflicts. It does not say that he broke a Harvard rule.
+> Dr Kosslyn did not respond to the Crimson’s request for comment when the report was published. The Boston Globe wrote the same day that he “did not respond to a request for comment Friday”. Harvard Magazine wrote in 2020 that he “left Harvard’s faculty in 2011”. The Crimson reported in 2026 that he “has previously said that he was unaware of Epstein’s sex trafficking and ‘would have had nothing to do with him’ if he had known.”
 
 - [ ] Supported by the document as written.
 
@@ -204,7 +208,7 @@ Also rests on: globe-2020-report
 
 **4. /before-2008/**
 
-> The Crimson says Harvard’s 2020 report stated that “some of the University’s most senior leaders” courted Epstein as a potential donor as early as 1992, without naming Mr Rudenstine or Mr Rosovsky. A separate Crimson article says the 2020 review found that senior officials met Epstein beginning in 1992, “though he did not begin donating to faculty members until several years later.”
+> Harvard’s 2020 report says its development records “reveal that Harvard courted Epstein as a potential donor as early as 1992”, and that, beginning in that year, “some of the University’s most senior leaders met with Epstein to seek his support.” It names none of them, and says he “first provided support for Harvard faculty members in 1998”. The report does not mention Mr Rudenstine or Mr Rosovsky.
 
 - [ ] Supported by the document as written.
 
@@ -246,7 +250,7 @@ Also rests on: globe-2020-report
 
 **11. /before-2008/**
 
-> The Crimson’s 2026 article describes the decision as barring “University officials from soliciting money” from Epstein, which is wider than the letter’s wording about accepting gifts. This page uses the letter’s wording. What the development office did after 2008 is covered at Harvard’s reviews and donor pathways .
+> The Crimson’s 2026 article describes the decision as barring “University officials from soliciting money” from Epstein, which is wider than the report’s wording about accepting gifts. This page uses the report’s wording. What the development office did after 2008 is covered at Harvard’s reviews and donor pathways .
 
 - [ ] Supported by the document as written.
 
@@ -276,13 +280,13 @@ Also rests on: globe-2020-report
 
 **16. /harvard-reviews/**
 
-> Visiting Fellow. In 2005 the chair of the Psychology Department, Dr. Stephen Kosslyn, recommended Epstein’s admission as a Visiting Fellow. Epstein had given $200,000 between 1998 and 2002 to support Dr. Kosslyn’s work. The application process did not ask about conflicts of interest and the donations were not disclosed in the paperwork. The review concluded that Epstein “lacked the academic qualifications Visiting Fellows typically possess.” He was admitted again for 2006–07 and withdrew after his arrest. Dr. Kosslyn did not respond to the Crimson’s request for comment on the day of the report. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
+> Visiting Fellow. In 2005 the chair of the Psychology Department, Dr. Stephen Kosslyn, recommended Epstein’s admission as a Visiting Fellow. Epstein had given $200,000, in gifts of 1998 and 2002, to support Dr. Kosslyn’s work, and the application form did not require Dr. Kosslyn to disclose that. The report says Epstein “lacked the academic qualifications Visiting Fellows typically possess”, and: “We found no evidence that he engaged with Harvard students as a Visiting Fellow.” He was admitted again for 2006–07. “We understand that in September 2006, as a result of Epstein’s arrest, Epstein was asked to withdraw as a Visiting Fellow for the 2006-2007 academic year, and he did so.” The report records that Dr. Kosslyn told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community”. Dr. Kosslyn did not respond to the Crimson’s request for comment on the day of the report. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
 
 - [ ] Supported by the document as written.
 
 **17. /harvard-reviews/**
 
-> The footnote, as printed, names no one and gives no number. This site does not attach it to any person. It is the report as quoted by the Globe; we have not read the report itself. A Crimson article of May 2026 paraphrases the same passage.
+> The footnote names no one and gives no number. This site does not attach it to any person. The Boston Globe printed its first two sentences on the day the report was published, and a Crimson article of May 2026 paraphrases the same passage.
 
 - [ ] Supported by the document as written.
 
@@ -312,7 +316,7 @@ Also rests on: globe-2020-report
 
 **22. /harvard-reviews/**
 
-> People named in that reporting. The Crimson reported that the 2020 report names former President Lawrence Summers once, in connection with the founding of the Program for Evolutionary Dynamics, and that the contact reports log meetings between him and Epstein in 2003 and 2004, during his presidency. A spokesperson for Mr. Summers confirmed that he was interviewed for the 2020 review and said that “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson noted that he has previously called his association with Epstein “a major error of judgement.” The contacts before 2008 are covered on the Before 2008 page, and the 2025–26 document releases on the Document releases page.
+> People named in that reporting. The 2020 report names former President Lawrence Summers once, in a passage it quotes from the Program’s website about the Program’s founding in 2003. The Crimson reported that the contact reports log meetings between him and Epstein in 2003 and 2004, during his presidency. A spokesperson for Mr. Summers confirmed that he was interviewed for the 2020 review and said that “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson noted that he has previously called his association with Epstein “a major error of judgement.” The contacts before 2008 are covered on the Before 2008 page, and the 2025–26 document releases on the Document releases page.
 
 - [ ] Supported by the document as written.
 

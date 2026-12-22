@@ -89,9 +89,9 @@ Also rests on: globe-2026-spotlight
 
 > CNN reported that Harvard’s 2020 report concluded development staff were aware that Epstein was indirectly orchestrating millions of dollars in donations between 2010 and 2015 and continued to invite him to campus events.
 
-Caveat that must travel with it: CNN’s description of the report. The dates 2010 to 2015 are not in the cover letter. CNN states that neither Martin Nowak nor George Church has been accused of any wrongdoing in relation to Epstein’s crimes.
+Caveat that must travel with it: CNN’s description of the report. The dates 2010 to 2015 are not in the cover letter; they are in the report (p. 3). The report says the development office invited Epstein in 2013 to the kick-off of the University’s capital campaign and that its records show he did not attend (p. 13). CNN states that neither Martin Nowak nor George Church has been accused of any wrongdoing in relation to Epstein’s crimes.
 
-Also rests on: bacow-2020
+Also rests on: bacow-2020, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -138,13 +138,13 @@ Also rests on: stat-2026-tissue, globe-2026-church-tissue, globe-2026-spotlight
 
 **3. /donor-pathways/**
 
-> The Crimson’s account of the report supplies the names of the faculty members and the amounts. It reported that the donors “gave $7.5 million and $2 million to support the work of” Professor Martin Nowak and Harvard Medical School Professor George Church, “respectively”, and that the review “did not find evidence that Epstein ‘directed’ those donations.” The Crimson’s article gives no dates for the gifts beyond saying that the introductions came after 2008. The Boston Globe’s account of the report does. It wrote that the donors provided the two sums “Between 2010 and 2015”, and it quotes the report: “The donors denied that Epstein directed their donations to Harvard,”. That sentence is the report as quoted by the Globe; we have not read the report itself. CNN reported in February 2026 that neither professor “has been accused of any wrongdoing in relation to Epstein’s crimes”, that Professor Church apologised in 2019 for his association with Epstein, and that neither replied to its requests for comment.
+> The report’s summary states: “Between 2010 and 2015, donors whom Epstein introduced to Professor Nowak and Harvard Medical School Professor George Church provided $7.5 million to support Professor Nowak’s work and $2 million to support Professor Church’s work. Our review did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors. The donors denied that Epstein directed their donations to Harvard.” The General Counsel’s cover letter makes the same finding without naming the faculty members or the donors, and without amounts or dates. CNN reported in February 2026 that neither professor “has been accused of any wrongdoing in relation to Epstein’s crimes”, that Professor Church apologised in 2019 for his association with Epstein, and that neither replied to its requests for comment.
 
 - [ ] Supported by the document as written.
 
 **4. /donor-pathways/**
 
-> CNN, describing the report in 2026, said it “concluded that members of the office of development staff were aware that Epstein was still indirectly orchestrating millions of dollars in donations between 2010 and 2015 and continued to invite Epstein to campus events.” The period 2010 to 2015 comes from CNN’s account. It is not in the cover letter. Harvard Magazine reported that Epstein “was apparently extended an invitation to join the launch for The Harvard Campaign (but did not attend).”
+> CNN, describing the report in 2026, said it “concluded that members of the office of development staff were aware that Epstein was still indirectly orchestrating millions of dollars in donations between 2010 and 2015 and continued to invite Epstein to campus events.” The report says “the development office sent mixed signals”: it kept Epstein on development communications, and in 2013 it invited him to the kick-off of the University’s capital campaign. “The development office records show he did not attend, and we have seen no evidence suggesting he did.”
 
 - [ ] Supported by the document as written.
 

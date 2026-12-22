@@ -22,11 +22,11 @@
 
 ### F-03 · Verified implementation · graded A1
 
-> Harvard’s review found that the University did not accept donations from Epstein after his 2008 conviction. In 2008 President Drew Faust had determined that Harvard should no longer accept gifts from him.
+> Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. It says that after taking office on 1 July 2007 President Drew Faust decided that Harvard should no longer accept gifts from him, and that records indicate the decision was made no later than November 2008.
 
-Caveat that must travel with it: The cover letter dates the decision to 2008, after a briefing on the allegations, not to the conviction; the Crimson gives a window from 1 July 2007 to November 2008. The finding concerns gifts to Harvard from Epstein himself. The report said no formal record of the decision was made.
+Caveat that must travel with it: Report, pp. 3 and 10. Corrected on 22 December 2026 after the report was read: this row dated the decision to 2008, following the cover letter. The report says: “We have been unable to determine precisely when she made that decision, but records indicate it was no later than November 2008.” The finding concerns gifts to Harvard from Epstein himself. The report says no formal record of the decision was made.
 
-Also rests on: bacow-2020, crimson-2020-report
+Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,11 +35,11 @@ Also rests on: bacow-2020, crimson-2020-report
 
 ### F-04 · Verified implementation · graded A1
 
-> In 2013 several faculty members asked Harvard to reconsider accepting donations from Epstein, and Michael D. Smith, then Dean of the Faculty of Arts and Sciences, denied the request.
+> Harvard’s 2020 report found that in 2013 “a few faculty members asked Harvard to reconsider the decision not to accept contributions”, and that Michael D. Smith, then Dean of the Faculty of Arts and Sciences, rejected the request.
 
-Caveat that must travel with it: The cover letter does not name the faculty members. Harvard Magazine’s 2026 account of the report says Professor Nowak was among them.
+Caveat that must travel with it: Report, pp. 3 and 11 to 12. The cover letter says “several faculty members”. The report’s detailed account says that the chair of the Mathematics Department approached the development office about soliciting Epstein for additional support for Professor Nowak’s work, that he and the Divisional Dean of the Sciences felt the department should be permitted to do so, and that the Dean declined to bring the request before the Gift Policy Committee. It does not say that Professor Nowak made the request to the Dean; it says that between 2010 and 2014 “Professor Nowak and others sought clarification or reconsideration about whether PED could accept funds from Epstein” (F-12). Harvard Magazine’s 2026 account says he “and other mathematics department professors pressured” the Dean; that wording is the magazine’s.
 
-Also rests on: bacow-2020
+Also rests on: harvard-2020-report, bacow-2020
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -59,11 +59,13 @@ Also rests on: ihe-2026-names
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-21 · Verified implementation · graded A2
+### B-21 · Verified implementation · graded A1
 
-> Harvard Magazine quotes the 2020 report as saying that no formal record was made of President Faust’s decision, that no documents show Epstein or the faculty he had supported were formally informed, and that the development office “sent mixed signals on the subject.”
+> Harvard’s 2020 report says: “No formal record was made of President Faust’s decision”, and “we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It says that afterwards “the development office sent mixed signals on the subject.”
 
-Caveat that must travel with it: Quoted from Harvard Magazine’s quotation of the report, not from the report.
+Caveat that must travel with it: Report, pp. 10 and 13. The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money.
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -96,63 +98,51 @@ Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (10)
+## Sentences on the site that cite this source (8)
 
-**1. /before-2008/**
-
-> The review also found weaknesses in how the decision was recorded and passed on. Harvard Magazine quotes the report: “No formal record was made of President Faust’s decision…and we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It quotes the report further: “the development office sent mixed signals on the subject.” The General Counsel’s letter recommends that decisions not to accept gifts from a donor “need a more formal communication mechanism.”
-
-- [ ] Supported by the document as written.
-
-**2. /program-for-evolutionary-dynamics/**
+**1. /program-for-evolutionary-dynamics/**
 
 > Two outlets give counts from the Department of Justice records released in 2026, in different units. Inside Higher Ed reported on 5 February 2026 that a search for Martin Nowak “returns more than 4,000 documents in the Justice Department database”. Harvard Magazine reported on 27 February 2026 that his name “appears more than 8,000 times in those files”. Neither source says how many distinct messages there are, and neither count describes content.
 
 - [ ] Supported by the document as written.
 
+**2. /program-for-evolutionary-dynamics/**
+
+> The report’s summary says that in 2013 “a few faculty members asked Harvard to reconsider the decision not to accept contributions”, and that Michael D. Smith, then Dean of the Faculty of Arts and Sciences, rejected the request. The cover letter says “several faculty members”. In the report’s detailed account, the chair of the Mathematics Department approached the development office in 2013 about soliciting Epstein for further support for Professor Nowak’s work, and he and the Divisional Dean of the Sciences felt the department should be permitted to do so. The report says the Dean had not heard of Epstein and, on the material provided, independently concluded that the Faculty “should not seek or accept gifts from him”; he declined to bring the request to the Gift Policy Committee. Harvard Magazine’s 2026 account says Professor Nowak “and other mathematics department professors pressured” the Dean; that wording is the magazine’s.
+
+- [ ] Supported by the document as written.
+
 **3. /program-for-evolutionary-dynamics/**
-
-> Harvard Magazine quotes the report on how the 2008 decision was recorded: “No formal record was made of President Faust’s decision…and we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It also quotes the report as finding that, after both decisions, “the development office sent mixed signals on the subject”.
-
-- [ ] Supported by the document as written.
-
-**4. /program-for-evolutionary-dynamics/**
-
-> The cover letter says that in 2013 “several faculty members requested that Harvard reconsider accepting donations from Epstein”, and that Michael D. Smith, then Dean of the Faculty of Arts and Sciences, denied the request after being briefed. Harvard Magazine’s 2026 account of the report says Professor Nowak and other mathematics department professors were the ones who asked.
-
-- [ ] Supported by the document as written.
-
-**5. /program-for-evolutionary-dynamics/**
 
 > Harvard Magazine later wrote that the sanctions “were lifted by the FAS in 2023”. The Crimson reported in 2026 that they were lifted “though the underlying findings were not overturned”.
 
 - [ ] Supported by the document as written.
 
-**6. /program-for-evolutionary-dynamics/**
+**4. /program-for-evolutionary-dynamics/**
 
 > On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to a request for comment. Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above.
 
 - [ ] Supported by the document as written.
 
-**7. /program-for-evolutionary-dynamics/**
+**5. /program-for-evolutionary-dynamics/**
 
 > The sources read do not report an outcome of the investigation opened in February 2026, and Harvard has not disclosed the reasons for the second leave.
 
 - [ ] Supported by the document as written.
 
-**8. /program-for-evolutionary-dynamics/**
+**6. /program-for-evolutionary-dynamics/**
 
 > Harvard Magazine states that Professor Nowak is not accused of committing any crimes; CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes.
 
 - [ ] Supported by the document as written.
 
-**9. /program-for-evolutionary-dynamics/ (Timeline: 30 January to 11 February 2026)**
+**7. /program-for-evolutionary-dynamics/ (Timeline: 30 January to 11 February 2026)**
 
 > Justice Department release; review widened. The Department of Justice released a further set of Epstein records on 30 January. On 11 February a Harvard spokesperson confirmed that the review would also cover donors and professors named in the new records. Inside Higher Ed reported that a search for Professor Nowak returns more than 4,000 documents in the Justice Department database. Harvard Magazine reported that his name appears more than 8,000 times in the files. The two outlets count different things, and neither gives a number of distinct messages.
 
 - [ ] Supported by the document as written.
 
-**10. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
+**8. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
 
 > Nowak placed on paid leave a second time. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson’s report of that day says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. It reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”.
 

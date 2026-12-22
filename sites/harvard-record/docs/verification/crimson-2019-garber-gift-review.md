@@ -5,12 +5,12 @@
 **Source:** Provost Garber Calls for ‘Principled Approach’ to Reviewing Gifts
 **Publisher:** The Harvard Crimson  
 **Author:** Aidan F. Ryan
-**Date:** 2019-10-29  
+**Date:** 2019-10-28  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2019/10/29/garber-gift-review/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Interview with Provost Garber on Thursday 24 October 2019. Also records that a University spokesperson declined to provide the gift policy or the Gift Policy Committee’s membership.
+**Note on this source:** Published 28 October 2019 according to the page’s metadata; the web address is dated 29 October 2019. Interview with Provost Garber on Thursday 24 October 2019. Also records that a University spokesperson declined to provide the gift policy or the Gift Policy Committee’s membership.
 
 ## Before you start
 
@@ -35,7 +35,7 @@ Caveat that must travel with it: The Crimson reported that the spokesperson had 
 
 **1. /harvard-reviews/**
 
-> 24 October: the Provost on returning gifts. In an interview on Thursday 24 October 2019, Provost Alan Garber, who chairs the Gift Policy Committee, told the Crimson there “may well” be occasions when a gift should be returned, and that Harvard must take a “principled approach” to such decisions. The Crimson reported that a University spokesperson had declined in May 2019 to give it a copy of the gift policy or to name the committee’s members, and “again declined to provide information about the committee for this story.”
+> 24 October: the Provost on returning gifts. In an interview on Thursday 24 October 2019, Provost Alan Garber, who chairs the Gift Policy Committee, told the Crimson there “may well” be occasions when a gift should be returned, and that Harvard must take a “principled approach” to such decisions. The Crimson reported that a University spokesperson had declined in May 2019 to give it a copy of the gift policy or to name the committee’s members, and “again declined to provide information about the committee for this story.” The May 2019 refusal is recorded at first hand in the Crimson’s article of that month, described above .
 
 - [ ] Supported by the document as written.
 

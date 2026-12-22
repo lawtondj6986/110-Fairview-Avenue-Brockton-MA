@@ -26,7 +26,7 @@ Vice President and General Counsel; led the 2020 review with outside counsel.
 
 The site summarizes the record as follows:
 
-> She conducted the review with one attorney from her office and outside counsel, and wrote the cover letter. The Crimson and Harvard Magazine report that she e-mailed Harvard affiliates on 20 September 2019 to say her office would conduct the review, and that information could be given through the University’s anonymous reporting hotline.
+> She conducted the review with one attorney from her office and outside counsel, wrote the cover letter, and is the first of the three authors named on the report’s title page. The Crimson and Harvard Magazine report that she e-mailed Harvard affiliates on 20 September 2019 to say her office would conduct the review, and that information could be given through the University’s anonymous reporting hotline.
 
 It also states what the record does not say:
 
@@ -34,23 +34,24 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. Harvard’s review determined that Epstein donated $9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007; the President’s letter gives the total as “$9.1 million” between 1998 and 2008.
+1. Harvard’s 2020 report found that between 1998 and 2007 Epstein made $9,179,000 in gifts to Harvard to support Harvard faculty members and programs; the President’s letter gives the total as “$9.1 million” between 1998 and 2008.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: University-wide total, not the Program’s. Both wordings are Harvard’s own; the site uses the reviewers’ figure. Read in the General Counsel’s cover letter, not in the report itself.
-   - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/
+   - It adds this caveat: Report, pp. 3 and 10. University-wide total, not the Program’s. Both wordings are Harvard’s own; the site uses the report’s figure.
+   - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/
 
-2. Harvard’s review understood that Epstein visited the Program’s offices in Harvard Square more than 40 times between 2010 and 2018.
+2. Harvard’s 2020 report says it is likely that Epstein visited the Program’s offices more than 40 times between 2010 and 2018, “including visits as recently as October 2018”.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: An estimate: the review could not determine a precise number and, per the Crimson, lacked records for 2003 to 2009.
-   - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/
+   - It adds this caveat: Report, pp. 4 and 17 to 18. An estimate: the report says the existing records did not permit it to determine precisely how many times he visited, that it could not identify visits between 2003 and 2009, and that “the records after that date are not precise.” Its table of likely visits by year is at A-16.
+   - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/
 
 3. The General Counsel’s cover letter states that relationships some members of the Harvard community continued with Epstein after his conviction did not in themselves violate Harvard policies, and that inviting him to campus did not violate any Harvard policy, while his access to the Program’s offices, his treatment on its website and interactions concerning one grant application implicated Harvard policies.
    - The site classes this as: confirmed by an official finding.
    - Source: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
 
-4. The 2020 review was conducted by Harvard’s General Counsel with one attorney from her office and outside counsel, which the Crimson and the Dean of the Faculty of Arts and Sciences identified as Foley Hoag.
+4. The 2020 review was conducted by Harvard’s Vice President and General Counsel, Diane E. Lopez, with one attorney from her office and outside counsel from the firm Foley Hoag. The report’s title page lists the three as its authors.
    - The site classes this as: confirmed by an official finding.
-   - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
+   - It adds this caveat: Report, pp. 1 and 2.
+   - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
 
 5. The General Counsel’s cover letter says it was not necessary for the Harvard Corporation to engage independent counsel, because no senior official then in office had made decisions about accepting gifts from Epstein.
    - The site classes this as: confirmed by an official finding.
@@ -61,6 +62,11 @@ It also states what the record does not say:
    - The site classes this as: documented activity.
    - It adds this caveat: Corrected on 22 December 2026: the page and timeline, following a Crimson article of November 2019, said she made the announcement weeks after the President’s message of 12 September and placed it in autumn 2019. The Crimson’s report of the e-mail and Harvard Magazine both give 20 September 2019. The e-mail itself was not read.
    - Sources: Harvard Office of the General Counsel to Review Epstein Donations (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/21/ogc-conducting-epstein-review/; Tackling harassment, athletics, and barriers to foreign scholars and students (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/10/harrassment-athletics; Bacow Says Harvard Conducting 'More Substantial Review' of Gift Policies (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/11/19/bacow-review-gifts-epstein/
+
+7. Harvard’s 2020 report is 27 pages long, is dated May 2020, and lists three authors on its title page: Harvard’s Vice President and General Counsel, a Harvard University attorney and a lawyer of the firm Foley Hoag. The Boston Globe described it in 2025 as “completed by two Harvard attorneys and an outside lawyer”.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: Report, p. 1. The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03).
+   - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Jeffrey Epstein’s Harvard ties were extensive, new report reveals (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/; Jeffrey Epstein helped broker a major gift for Larry Summers’ wife. She said it ‘changed everything’ for her at Harvard. (The Boston Globe, 2025) https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/
 
 These statements appear on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/
 

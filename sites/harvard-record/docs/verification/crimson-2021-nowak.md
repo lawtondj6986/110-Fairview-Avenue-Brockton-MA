@@ -5,12 +5,12 @@
 **Source:** Gay Levies Sanctions Against Prof. Nowak for Contacts With Jeffrey Epstein
 **Publisher:** The Harvard Crimson  
 **Author:** Meera S. Nair and Andy Z. Wang
-**Date:** 2021-03-26  
+**Date:** 2021-03-25  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2021/3/26/gay-sanctions-nowak-epstein/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Date taken from the URL; the announcement was on Thursday 25 March 2021.
+**Note on this source:** Published 25 March 2021 according to the page’s metadata; the web address is dated 26 March 2021. The announcement was on Thursday 25 March 2021.
 
 ## Before you start
 
@@ -79,7 +79,7 @@ Also rests on: hm-2021-nowak
 
 **8. /comparison/ (Institutional finding; Harvard)**
 
-> No policy was violated over the introduced gifts, because there was none. Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies.
+> No policy was violated over the introduced gifts, because there was none: the report says Harvard has no policy on whether a faculty member may ask a donor whose gifts it has decided not to accept to ask others to give (p. 15). Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies.
 
 - [ ] Supported by the document as written.
 

@@ -54,7 +54,7 @@ Caveat that must travel with it: The panel did not find that he tried to circumv
 
 **2. /donor-pathways/**
 
-> Harvard’s 2020 report itself could not be downloaded for this edition. Statements about it rest on three documents that were read: the President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, and the accounts of the report in Harvard Magazine and the Crimson. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020.
+> Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and is cited here by page. The President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, is cited for the letter’s own wording. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020.
 
 - [ ] Supported by the document as written.
 

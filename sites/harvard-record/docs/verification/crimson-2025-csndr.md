@@ -5,12 +5,12 @@
 **Source:** Harvard Merges Gender Equity and Community Conduct Offices
 **Publisher:** The Harvard Crimson  
 **Author:** Dhruv T. Patel and Grace E. Yoon
-**Date:** 2025-08-05  
+**Date:** 2025-08-04  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/8/5/csndr-established/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** The article says Harvard “announced Monday”; with the web address dated 5 August 2025 that is 4 August 2025.
+**Note on this source:** The article says Harvard “announced Monday”. Published Monday 4 August 2025 according to the page’s metadata, so that is 4 August 2025; the web address is dated 5 August 2025.
 
 ## Before you start
 

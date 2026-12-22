@@ -26,7 +26,7 @@ Outside law firm that worked on the 2020 review.
 
 The site summarizes the record as follows:
 
-> The Crimson and the FAS Dean’s letter identify it as the outside counsel. The Crimson reported after its interview with President Bacow on 7 October 2019 that the University had hired the firm to help with the review, and quoted him as calling it “one of the more prominent firms in Boston”.
+> The report’s title page lists a lawyer of the firm as one of its three authors, and the Crimson and the FAS Dean’s letter identify it as the outside counsel. The Crimson reported after its interview with President Bacow on 7 October 2019 that the University had hired the firm to help with the review, and quoted him as calling it “one of the more prominent firms in Boston”.
 
 It also states what the record does not say:
 
@@ -34,14 +34,20 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. The 2020 review was conducted by Harvard’s General Counsel with one attorney from her office and outside counsel, which the Crimson and the Dean of the Faculty of Arts and Sciences identified as Foley Hoag.
+1. The 2020 review was conducted by Harvard’s Vice President and General Counsel, Diane E. Lopez, with one attorney from her office and outside counsel from the firm Foley Hoag. The report’s title page lists the three as its authors.
    - The site classes this as: confirmed by an official finding.
-   - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
+   - It adds this caveat: Report, pp. 1 and 2.
+   - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
 
 2. In an interview on Monday 7 October 2019 President Bacow told the Crimson that an external law firm was assisting the Office of the General Counsel’s review; the Crimson reported that the University had hired the Boston firm Foley Hoag, and wrote that he “declined to commit the University to releasing the results of the review after it is completed.”
    - The site classes this as: documented activity.
    - It adds this caveat: He said: “I don’t know what the results of the review will be,” and “We’ll make that decision when the time comes.” Harvard published the report on 1 May 2020 (H-03, H-05).
    - Source: Harvard Retains External Counsel to Assist Epstein Internal Review (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/10/bacow-epstein-external-review/
+
+3. Harvard’s 2020 report is 27 pages long, is dated May 2020, and lists three authors on its title page: Harvard’s Vice President and General Counsel, a Harvard University attorney and a lawyer of the firm Foley Hoag. The Boston Globe described it in 2025 as “completed by two Harvard attorneys and an outside lawyer”.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: Report, p. 1. The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03).
+   - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Jeffrey Epstein’s Harvard ties were extensive, new report reveals (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/; Jeffrey Epstein helped broker a major gift for Larry Summers’ wife. She said it ‘changed everything’ for her at Harvard. (The Boston Globe, 2025) https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/
 
 These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/
 

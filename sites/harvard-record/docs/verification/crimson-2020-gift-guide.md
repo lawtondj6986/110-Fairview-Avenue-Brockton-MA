@@ -5,10 +5,12 @@
 **Source:** Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts
 **Publisher:** The Harvard Crimson  
 **Author:** Camille G. Caldera and Michelle G. Kurilla
-**Date:** 2020-07-01  
+**Date:** 2020-06-30  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 30 June 2020 according to the page’s metadata; the web address is dated 1 July 2020.
 
 ## Before you start
 
@@ -16,13 +18,13 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### H-11 · Verified implementation · graded A2
 
 > Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
 
-Caveat that must travel with it: Three Crimson articles bear on the release date: one of 1 July 2020 describes a release on 30 June 2020, one of 2020 says late May, and one of 5 May 2021 says May 2020. Corrected on 22 December 2026: the page said the difference between the first two was unresolved; it now gives the third account. A dated copy of the guide was not seen.
+Caveat that must travel with it: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. Corrected on 22 December 2026: the page said the difference between the first two was unresolved; it now gives the third account. A dated copy of the guide was not seen.
 
 Also rests on: crimson-2020-gift-letter, crimson-2021-faculty-meeting
 
@@ -44,11 +46,24 @@ Also rests on: crimson-2020-gift-letter, crimson-2021-faculty-meeting
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### H-43 · Documented activity · graded A2
+
+> The Crimson reported in late May 2019 that a website of Harvard’s Financial Policy Office referred to an internal “University Gift Policy Guide” kept up to date by the alumni affairs and development office; in 2020 the Crimson called the gift policy guide Harvard then released the first of its kind.
+
+Caveat that must travel with it: The website was not read; its words are as the Crimson quoted them, with an omission the Crimson marked. The sources read do not say how the guide released in 2020 relates to the internal one referred to in 2019, and the site draws no conclusion.
+
+Also rests on: crimson-2019-ethics-of-fundraising
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (6)
 
 **1. /donors-and-community/**
 
-> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee develop written expectations widening the range of gifts and donors to be evaluated. On 1 July 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020, and a third, of May 2021, to May 2020. What Harvard Magazine quoted from the policy is on the Harvard reviews page.
+> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee “be formally tasked with developing a set of written expectations that will expand the universe of gifts and donors who should be evaluated.” On 30 June 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020, and a third, of May 2021, to May 2020. What Harvard Magazine quoted from the policy is on the Harvard reviews page.
 
 - [ ] Supported by the document as written.
 
@@ -60,7 +75,7 @@ Also rests on: crimson-2020-gift-letter, crimson-2021-faculty-meeting
 
 **3. /harvard-reviews/**
 
-> Gift policy guide. The Crimson reported on 1 July 2020 that Harvard had released a gift policy guide, which it called the first of its kind. The guide lists priorities that include “upholding academic freedom,” “adhering to institutional values” and “avoiding conflicts of interest.” Provost Garber described it as “a living document” and “a companion to a process,” not a set of rules standing apart from the Gift Policy Committee. A later Crimson article dates the six-page guide to late May 2020. A third, of 5 May 2021, reports that Provost Garber “reminded faculty of the University’s gift policy guide released in May 2020.” Two of the three Crimson accounts therefore give May 2020, and the first describes a release on Tuesday 30 June. We have not seen a dated copy of the guide.
+> Gift policy guide. The Crimson reported on 30 June 2020 that Harvard had released a gift policy guide, which it called the first of its kind. The guide lists priorities that include “upholding academic freedom,” “adhering to institutional values” and “avoiding conflicts of interest.” Provost Garber described it as “a living document” and “a companion to a process,” not a set of rules standing apart from the Gift Policy Committee. A later Crimson article dates the six-page guide to late May 2020. A third, of 4 May 2021, reports that Provost Garber “reminded faculty of the University’s gift policy guide released in May 2020.” Two of the three Crimson accounts therefore give May 2020, and the first describes a release on Tuesday 30 June. We have not seen a dated copy of the guide. “First of its kind” is the Crimson’s description of the published guide. A year earlier, in late May 2019, the Crimson had quoted a Harvard website as referring to an internal “University Gift Policy Guide” that the alumni affairs and development office kept up to date, and had reported that the gift policy was “not made available to the public.” The sources read do not say how the 2020 guide relates to that earlier internal one.
 
 - [ ] Supported by the document as written.
 
@@ -72,13 +87,13 @@ Also rests on: crimson-2020-gift-letter, crimson-2021-faculty-meeting
 
 **5. /harvard-reviews/ (Timeline: Mid-2020)**
 
-> Gift policy guide released. Harvard released a gift policy guide. The Crimson reported the release on 1 July 2020; a later Crimson article dates the guide to late May, and a third, of May 2021, to May 2020.
+> Gift policy guide released. Harvard released a gift policy guide. The Crimson reported the release on 30 June 2020, the day it says the guide was released; a later Crimson article dates the guide to late May, and a third, of May 2021, to May 2020.
 
 - [ ] Supported by the document as written.
 
 **6. /comparison/ (Policy changes, and how far they were reported as carried out; Harvard)**
 
-> The 2020 review made four recommendations, among them a more formal way of communicating decisions to refuse a donor and a wider remit for the Gift Policy Committee. The President wrote that he had told his senior team to begin implementing them “as soon as possible”. The Crimson reported that Harvard released a gift policy guide in 2020. It reported that President Bacow told a faculty meeting on 4 May 2021 that fundraising deans across Harvard’s schools now report to the Vice President for Alumni Affairs and Development, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the Dean of the Graduate School said requested exceptions to the policy on visiting fellows must now be decided by that Dean personally. We found no announcement of a new University-wide gift policy after the 2025 and 2026 releases.
+> The 2020 report made four recommendations (pp. 24 to 27), among them clearer procedures for reviewing potentially controversial gifts and for communicating and carrying out a decision to refuse a donor. The President wrote that he had told his senior team to begin implementing them “as soon as possible”. The Crimson reported that Harvard released a gift policy guide in 2020. It reported that President Bacow told a faculty meeting on 4 May 2021 that fundraising deans across Harvard’s schools now report to the Vice President for Alumni Affairs and Development, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the Dean of the Graduate School said requested exceptions to the policy on visiting fellows must now be decided by that Dean personally. We found no announcement of a new University-wide gift policy after the 2025 and 2026 releases.
 
 - [ ] Supported by the document as written.
 

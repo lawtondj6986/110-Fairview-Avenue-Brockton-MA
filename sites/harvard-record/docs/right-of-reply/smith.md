@@ -26,22 +26,23 @@ Dean of the Faculty of Arts and Sciences in 2013.
 
 The site summarizes the record as follows:
 
-> He denied a 2013 request from several faculty members to reconsider accepting donations from Epstein.
+> Harvard’s 2020 report says he rejected a 2013 request to reconsider the decision not to accept contributions from Epstein (p. 3). Its detailed account says that he had not heard of Epstein and did not know of President Faust’s earlier decision, and that on the material provided he independently concluded that the Faculty “should not seek or accept gifts from him”, and declined to bring the request before the Gift Policy Committee (p. 12).
 
 It also states what the record does not say:
 
-> No adverse finding. The sources read record no comment from him beyond his interview with the review.
+> No adverse finding. The sources read record no comment from him beyond what he told the review.
 
 ## The individual statements and their sources
 
-1. In 2013 several faculty members asked Harvard to reconsider accepting donations from Epstein, and Michael D. Smith, then Dean of the Faculty of Arts and Sciences, denied the request.
+1. Harvard’s 2020 report found that in 2013 “a few faculty members asked Harvard to reconsider the decision not to accept contributions”, and that Michael D. Smith, then Dean of the Faculty of Arts and Sciences, rejected the request.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: The cover letter does not name the faculty members. Harvard Magazine’s 2026 account of the report says Professor Nowak was among them.
-   - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Martin Nowak Placed on Leave a Second Time (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein
+   - It adds this caveat: Report, pp. 3 and 11 to 12. The cover letter says “several faculty members”. The report’s detailed account says that the chair of the Mathematics Department approached the development office about soliciting Epstein for additional support for Professor Nowak’s work, that he and the Divisional Dean of the Sciences felt the department should be permitted to do so, and that the Dean declined to bring the request before the Gift Policy Committee. It does not say that Professor Nowak made the request to the Dean; it says that between 2010 and 2014 “Professor Nowak and others sought clarification or reconsideration about whether PED could accept funds from Epstein” (F-12). Harvard Magazine’s 2026 account says he “and other mathematics department professors pressured” the Dean; that wording is the magazine’s.
+   - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Martin Nowak Placed on Leave a Second Time (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein
 
-2. The 2020 review found that Epstein gave $9,179,000 to Harvard between 1998 and 2007 and that Harvard accepted no donations from him after his 2008 conviction, as a result of deliberate decisions by senior officials.
+2. The 2020 review found that Epstein gave $9,179,000 to Harvard between 1998 and 2007 and that Harvard accepted no gifts from him after his 2008 conviction; the General Counsel’s letter says this was based on deliberate decisions by senior officials.
    - The site classes this as: confirmed by an official finding.
-   - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/
+   - It adds this caveat: Report, pp. 2 to 3 and 10.
+   - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/
 
 These statements appear on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/
 

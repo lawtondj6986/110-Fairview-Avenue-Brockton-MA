@@ -5,10 +5,12 @@
 **Source:** Bacow Says Harvard Conducting 'More Substantial Review' of Gift Policies
 **Publisher:** The Harvard Crimson  
 **Author:** Alexandra A. Chaidez and Aidan F. Ryan
-**Date:** 2019-11-19  
+**Date:** 2019-11-18  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2019/11/19/bacow-review-gifts-epstein/  
 **Status:** checked 2026-12-18
+
+**Note on this source:** Published 18 November 2019 according to the page’s metadata; the web address is dated 19 November 2019.
 
 ## Before you start
 
@@ -35,7 +37,7 @@ Also rests on: crimson-2019-ogc-review, hm-2019-news-briefs-nd19
 
 **1. /donors-and-community/**
 
-> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee develop written expectations widening the range of gifts and donors to be evaluated. On 1 July 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020, and a third, of May 2021, to May 2020. What Harvard Magazine quoted from the policy is on the Harvard reviews page.
+> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee “be formally tasked with developing a set of written expectations that will expand the universe of gifts and donors who should be evaluated.” On 30 June 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020, and a third, of May 2021, to May 2020. What Harvard Magazine quoted from the policy is on the Harvard reviews page.
 
 - [ ] Supported by the document as written.
 

@@ -44,7 +44,7 @@ Also rests on: crimson-2026-wexner-100m
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (4)
+## Sentences on the site that cite this source (5)
 
 **1. /donors-and-community/**
 
@@ -67,6 +67,12 @@ Also rests on: crimson-2026-wexner-100m
 **4. /donors-and-community/**
 
 > The denaming process. Harvard’s process for removing a name was set out in a 2021 report. A request goes first to the Office of the President and Provost. That review considers whether the proposal is eligible, whether there is a “substantial and reasonably persuasive” case, and whether any “gift or other legal agreement” would prevent removal. Only then does a committee appointed by the relevant school’s dean examine the case.
+
+- [ ] Supported by the document as written.
+
+**5. /ghislaine-maxwell/**
+
+> His response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions are already on this site: he has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception. They are set out at Donors and community . Harvard’s 2020 report does not mention him.
 
 - [ ] Supported by the document as written.
 

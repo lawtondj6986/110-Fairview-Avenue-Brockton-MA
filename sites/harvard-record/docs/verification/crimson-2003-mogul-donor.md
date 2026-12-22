@@ -18,15 +18,15 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (8)
+## Ledger claims resting on this source (9)
 
 ### B-04 · Documented activity · graded A2
 
-> Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s review records $6.5 million received in 2003.
+> Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s 2020 report records a $6.5 million gift made in 2003 and says: “The Harvard Crimson and other sources reported at the time that Epstein’s $6.5 million gift was part of a $30M pledge from Epstein. We found no Harvard record of such a pledge.”
 
-Caveat that must travel with it: A pledge is not a gift. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s review both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
+Caveat that must travel with it: A pledge is not a gift. The report’s sentence is at p. 5. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s report both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
 
-Also rests on: crimson-2003-magnate-30m, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2019-pudding-new, crimson-2025-faculty-reax, bacow-2020
+Also rests on: crimson-2003-magnate-30m, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2019-pudding-new, crimson-2025-faculty-reax, bacow-2020, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -37,9 +37,9 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-people-in-news, crimson-20
 
 > The Crimson reported on 13 September 2006 that Epstein “wrote a $6.5 million check to Harvard” and had “agreed to consider raising his total contribution to $30 million after a review of the program’s progress”, a review that “has not yet taken place, according to the University.”
 
-Caveat that must travel with it: The Crimson’s own articles of February, May and June 2003 and of July and August 2006 described $30 million as donated or given. Harvard’s review records $6.5 million received in 2003. No source read says the review of the Program took place or that more than $6.5 million of the $30 million was paid.
+Caveat that must travel with it: The Crimson’s own articles of February, May and June 2003 and of July and August 2006 described $30 million as donated or given. Harvard’s 2020 report records a $6.5 million gift made in 2003 and says of the reported $30 million pledge: “We found no Harvard record of such a pledge” (p. 5). No source read says the review of the Program took place or that more than $6.5 million of the $30 million was paid.
 
-Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-magnate-30m, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged
+Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-magnate-30m, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -98,11 +98,11 @@ Also rests on: crimson-2018-epstein-ties, crimson-2019-wexner-hillel, crimson-20
 
 ### B-34 · Documented activity · graded A2
 
-> A Crimson article of 1 May 2003 said the 2003 gift “was one in a series of donations that the elusive magnate has given anonymously to the University over the past decade”; Harvard’s review dates his gifts from 1998 to 2007.
+> A Crimson article of 1 May 2003 said the 2003 gift “was one in a series of donations that the elusive magnate has given anonymously to the University over the past decade”. Harvard’s 2020 report says that Harvard “courted Epstein as a potential donor as early as 1992” and that he “first provided support for Harvard faculty members in 1998”.
 
-Caveat that must travel with it: The Crimson’s statement is not itemised: it gives no dates or amounts. The two statements differ and the sources read do not explain the difference. See B-02.
+Caveat that must travel with it: Report, p. 5. The Crimson’s statement is not itemised: it gives no dates or amounts. The report records no gift before 1998. See B-02.
 
-Also rests on: bacow-2020
+Also rests on: bacow-2020, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -122,11 +122,24 @@ Also rests on: crimson-2003-magnate-30m
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (14)
+### X-17 · Stated intent · graded A1
+
+> Asked whether Alan Dershowitz knew Epstein, Ghislaine Maxwell said in the interview: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually.” She then said she thought they met through a mutual acquaintance, and, asked why she thought so, said: “Because it just popped into my head.”
+
+Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 155 to 156. The acquaintance is not named on this site. Nothing else she said about him is used. The Crimson reported in 2003 that he said he met Epstein through “mutual friends.” No response from him to the interview is recorded in the sources read.
+
+Also rests on: doj-2025-maxwell-interview-day1
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (15)
 
 **1. /before-2008/**
 
-> One statement made at the time gives a longer span. A Crimson article of 1 May 2003 said the 2003 gift “was one in a series of donations that the elusive magnate has given anonymously to the University over the past decade.” The article does not list those donations or give their dates or amounts. A decade before 2003 begins earlier than 1998, the first year in the General Counsel’s letter. The two statements differ, and the sources read for this page do not explain the difference.
+> One statement made at the time gives a longer span. A Crimson article of 1 May 2003 said the 2003 gift “was one in a series of donations that the elusive magnate has given anonymously to the University over the past decade.” The article does not list those donations or give their dates or amounts. A decade before 2003 begins earlier than 1998, the first year in the report and in the General Counsel’s letter. The report says Harvard “courted Epstein as a potential donor as early as 1992”, and that he first gave in 1998. The two statements differ, and the sources read for this page do not explain the difference.
 
 - [ ] Supported by the document as written.
 
@@ -202,7 +215,13 @@ Also rests on: crimson-2003-magnate-30m
 
 - [ ] Supported by the document as written.
 
-**14. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
+**14. /ghislaine-maxwell/**
+
+> In 2003 the Crimson reported that Professor Dershowitz said he met Epstein through “mutual friends.” His response. No response to this interview is recorded in the sources read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. His statements are at document releases .
+
+- [ ] Supported by the document as written.
+
+**15. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
 > A donation for Harvard Hillel’s building. The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. The accounts are set side by side on this page and not resolved.
 

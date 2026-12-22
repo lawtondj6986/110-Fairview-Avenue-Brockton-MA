@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/2021/03/26/metro/harvard-sanctions-professor-with-close-jeffrey-epstein-ties-closes-program-he-ran/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Carries Professor Nowak’s statement of Friday 26 March 2021, with an omission marked by the Globe, and a statement from his lawyer. The page metadata gives first publication as 26 March 2021 03:10 UTC (the evening of 25 March in Boston) and a later update.
+**Note on this source:** Carries Professor Nowak’s statement of Friday 26 March 2021, with an omission marked by the Globe, and a statement from his lawyer. The page’s metadata gives first publication on the evening of Thursday 25 March 2021 in Boston (26 March 2021, 03:10 UTC) and an update on the evening of Friday 26 March 2021; the text read is the updated one, which says “Nowak said Friday”. The date given here, 26 March 2021, is that of the updated text and of the web address.
 
 ## Before you start
 

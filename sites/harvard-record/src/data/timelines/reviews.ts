@@ -5,7 +5,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: 'Late May 2019', iso: '2019-05-29',
     title: 'Before the review: Harvard declines to share its gift policy',
-    body: 'The Crimson reported that a University spokesperson declined to give it a copy of the internal gift policy or to name the members of the Gift Policy Committee, and wrote that it is “highly unusual for the University to return a gift.” It quoted President Bacow as saying earlier that month: “I don’t know the specifics of the Jeffrey Epstein donation or his relationship to the University, actually,” and “I’m not going to speculate.” This was before Epstein’s arrest in July 2019.',
+    body: 'The Crimson reported that a University spokesperson declined to give it a copy of the internal gift policy or to name the members of the Gift Policy Committee, and, in the Crimson’s paraphrase, wrote that it is “highly unusual for the University to return a gift.” It quoted President Bacow as saying earlier that month: “I don’t know the specifics of the Jeffrey Epstein donation or his relationship to the University, actually,” and “I’m not going to speculate.” This was before Epstein’s arrest in July 2019.',
     kind: 'response',
     cites: [{ id: 'crimson-2019-ethics-of-fundraising' }],
   },

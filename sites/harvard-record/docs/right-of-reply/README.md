@@ -54,6 +54,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Diane E. Lopez | Institution | [draft](lopez.md) | Statements verified. Ready to review and send. |
 | Massachusetts General Hospital | Institution | [draft](massachusetts-general-hospital.md) | Statements verified. Ready to review and send. |
 | Massachusetts Institute of Technology | Institution | [draft](massachusetts-institute-of-technology.md) | Statements verified. Ready to review and send. |
+| Ghislaine Maxwell | Relayed account | [draft](maxwell.md) | Statements verified. Ready to review and send. |
 | Elisa F. New | Faculty or researcher | [draft](new.md) | Statements verified. Ready to review and send. |
 | Martin A. Nowak | Subject of the record | [draft](nowak.md) | Statements verified. Ready to review and send. |
 | Pablo Torre Finds Out | Relayed account | [draft](pablo-torre-finds-out.md) | Statements verified. Ready to review and send. |

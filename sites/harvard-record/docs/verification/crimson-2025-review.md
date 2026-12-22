@@ -125,7 +125,7 @@ Also rests on: crimson-2021-faculty-meeting
 
 **7. /donor-pathways/**
 
-> A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money from Mr Black “in a gift that she wrote Epstein helped broker.” A later Crimson article said Harvard’s 2020 report did not include that gift. Professor New did not respond to the Crimson’s requests for comment for that article, and neither did a University spokesperson. The articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry in America.
+> A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money from Mr Black “in a gift that she wrote Epstein helped broker.” A later Crimson article said Harvard’s 2020 report did not include that gift. The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. Professor New did not respond to the Crimson’s requests for comment for that article, and neither did a University spokesperson. The articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry in America.
 
 - [ ] Supported by the document as written.
 

@@ -4,13 +4,13 @@
 
 **Source:** Rebuke of Trump’s Epstein veto is a preview how his influence may wane as a lame duck
 **Publisher:** The Boston Globe (Associated Press)  
-**Author:** Associated Press
+**Author:** Will Weissert, Associated Press
 **Date:** 2026-12-18  
 **Grade:** A2  
 **Original:** https://www.bostonglobe.com/2026/12/18/nation/trump-epstein-veto-congress  
 **Status:** checked 2026-12-22
 
-**Note on this source:** An Associated Press report carried by the Globe. Date taken from the web address; the saved text shows no byline. The article does not name the bill or give its deadlines, and does not mention Harvard.
+**Note on this source:** An Associated Press report carried by the Globe. Date taken from the web address. The saved text shows no byline; the reporter’s name is from the page’s metadata. The article does not name the bill or give its deadlines, and does not mention Harvard.
 
 ## Before you start
 

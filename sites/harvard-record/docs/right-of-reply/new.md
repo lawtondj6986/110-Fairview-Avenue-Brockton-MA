@@ -26,7 +26,7 @@ Professor emerita whose correspondence with Epstein about funding for her “Poe
 
 The site summarizes the record as follows:
 
-> An Epstein foundation gave $110,000 to her nonprofit in 2016, which Harvard’s 2020 report said was not a gift to Harvard. The Crimson reported a 2014 discussion with Epstein of a potential $500,000 contribution. PBS stopped airing the programme in December 2025.
+> An Epstein foundation gave $110,000 to her nonprofit in 2016. Harvard’s 2020 report names her once, in a footnote that records that gift and says it was not a gift to Harvard and that the review did not examine its circumstances (p. 10, footnote 6). The Crimson reported a 2014 discussion with Epstein of a potential $500,000 contribution. PBS stopped airing the programme in December 2025.
 
 It also states what the record does not say:
 
@@ -45,8 +45,8 @@ It records this response from you:
 
 2. The Crimson reported, from the House release, that in a 2014 thread Elisa New and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project and that she wrote it would “absolutely be a Harvard gift”.
    - The site classes this as: stated intent or allegation.
-   - It adds this caveat: The sources checked do not say the $500,000 contribution was made. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016, which Harvard’s 2020 report said was not a gift to Harvard.
-   - Source: Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/
+   - It adds this caveat: The sources checked do not say the $500,000 contribution was made. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016. Harvard’s 2020 report says of it and of a 2016 gift to the Hasty Pudding Institute: “Neither of these gifts was a gift to Harvard. For that reason, our review did not examine the circumstances surrounding these gifts” (p. 10, footnote 6).
+   - Sources: Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
 3. The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation and that she did not respond to the Crimson’s requests for comment; a spokesperson said in 2023 that her nonprofit regrets accepting the funding and later gave more than the amount received to a group working against sex trafficking.
    - The site classes this as: confirmed by an official finding.
@@ -62,6 +62,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: Second-hand: the Globe relaying a statement to WBUR, whose report was not read. The Crimson reported in April 2019 that she declined to comment on the 2016 donation. Her later statements are on /document-releases/.
    - Sources: How Jeffrey Epstein made himself into a ‘Harvard man’ (The Boston Globe, 2019) https://www.bostonglobe.com/metro/2019/07/11/how-jeffrey-epstein-made-himself-into-harvard-man/m672RjwFJFwWOVzF9WRNjO/story.html; Charity Linked to Sex Offender and Harvard Donor Jeffrey Epstein Gave Thousands to Hasty Pudding, Professor’s TV Show (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/4/19/epstein-donation-hasty-pudding/
+
+6. Harvard’s 2020 report says in a footnote: “We have chosen not to identify by name any administrative personnel below the rank of vice president.” Another footnote says that two gifts of 2016 from an Epstein foundation, $50,000 to the Hasty Pudding Institute of 1770 and $110,000 to Verse Video Education, were not gifts to Harvard, and that “our review did not examine the circumstances surrounding these gifts.”
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: Report, p. 7, footnote 2, and p. 10, footnote 6. Statements of the report about its own method and scope. The report describes the Hasty Pudding Institute as a student social club and Verse Video Education as a non-profit whose president is a professor at Harvard.
+   - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
 These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/donors-and-community/
 

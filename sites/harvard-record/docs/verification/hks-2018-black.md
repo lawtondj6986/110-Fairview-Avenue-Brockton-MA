@@ -23,7 +23,9 @@
 
 > Harvard Kennedy School’s announcement of the Debra and Leon Black Family Foundation’s 2018 gift of $7.5 million for military and veteran fellowships does not mention Epstein.
 
-Caveat that must travel with it: A statement of absence, and all that the announcement shows. This site found no source connecting the fellowship gift to Epstein. It is a different $7.5 million from the sum in D-01.
+Caveat that must travel with it: A statement of absence, and all that the announcement shows. This site found no source connecting the fellowship gift to Epstein. It is a different $7.5 million from the sum in D-01. The statement of Mr Black’s representative printed in Harvard’s 2020 report describes this pledge separately from the gifts in support of Professors Church and Nowak (report, p. 14).
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -34,7 +36,7 @@ Caveat that must travel with it: A statement of absence, and all that the announ
 
 **1. /donor-pathways/**
 
-> The $7.5 million in the Crimson’s account of Harvard’s review is the sum given to support Professor Nowak’s work by donors Epstein introduced. Separately, on 18 October 2018 Harvard Kennedy School announced a $7.5 million gift from the Debra and Leon Black Family Foundation for fellowships for U.S. veterans and active duty military members at the Kennedy School, Harvard Business School and Harvard Law School. The announcement does not mention Epstein. That is all it shows. This site found no source that connects the fellowship gift to him, and does not treat it as one of the gifts described above.
+> The $7.5 million in Harvard’s report is the sum given to support Professor Nowak’s work by donors Epstein introduced. Separately, on 18 October 2018 Harvard Kennedy School announced a $7.5 million gift from the Debra and Leon Black Family Foundation for fellowships for U.S. veterans and active duty military members at the Kennedy School, Harvard Business School and Harvard Law School. The announcement does not mention Epstein. That is all it shows. The statement of Mr Black’s representative printed in the report describes that pledge separately from the gifts for the two professors’ research. This site found no source that connects the fellowship gift to him, and does not treat it as one of the gifts described above.
 
 - [ ] Supported by the document as written.
 

@@ -1906,10 +1906,9 @@ export const sources: Record<string, Source> = {
     publisher: 'The Harvard Crimson',
     author: 'Dhruv T. Patel and Saketh Sundar',
     date: '2025-09-02',
-    url: 'https://www.thecrimson.com/article/2025/9/3/rosovsky-epstein-massage-allegations/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 2 September 2025 according to the page’s metadata; the web address is dated 3 September 2025. The headline is not reproduced here because it concerns a part of the article that this site does not use. Cited only for the release of the transcript and for what the article reports Maxwell as saying about Martin Nowak, Lawrence Summers and Leslie Wexner, always with the Crimson’s own caution that her credibility “remains in question”. Nothing else in the article is used. The transcript itself was read in full on 22 December 2026 (doj-2025-maxwell-interview-day1 and doj-2025-maxwell-interview-day2), and where this site gives her words it now quotes the transcript, not the Crimson’s paraphrase.',
+    note: 'Published 2 September 2025 according to the page’s metadata. The web address is not given because it repeats a part of the article that this site does not use; the article can be found by its date and authors. The headline is not reproduced here because it concerns a part of the article that this site does not use. Cited only for the release of the transcript and for what the article reports Maxwell as saying about Martin Nowak, Lawrence Summers and Leslie Wexner, always with the Crimson’s own caution that her credibility “remains in question”. Nothing else in the article is used. The transcript itself was read in full on 22 December 2026 (doj-2025-maxwell-interview-day1 and doj-2025-maxwell-interview-day2), and where this site gives her words it now quotes the transcript, not the Crimson’s paraphrase.',
     checked: '2026-12-22',
   },
   'crimson-2025-summers-wing-man-mentee': {
@@ -1954,6 +1953,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Law and background',
     note: 'The Department’s index page for the redacted transcripts of both days and for the audio recordings. The page is marked “Updated August 22, 2025” and states: “Redactions of victim names and other identifying information have been applied.” Cited only for the release, its date and that statement. The audio recordings were not listened to.',
+    checked: '2026-12-22',
   },
   'doj-2025-maxwell-interview-day1': {
     title: 'Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025',
@@ -1963,6 +1963,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Law and background',
     note: 'Transcript pages 1 to 215, released by the Department on 22 August 2025. The date given is the date of the interview. Read in full on 22 December 2026, from the cover page to the transcriber’s certificate; the word index that follows the certificate was not read. The grade A1 describes the document: it is the Department’s own published transcript of a recorded interview. It does not describe the truth of anything Ghislaine Maxwell says in it. Her statements are those of a person convicted in the case, made in a proffer interview, and are untested. The transcript records no oath on either day; the transcriber certifies only that it is a true transcription of the audio recording. The proffer agreement is not reproduced in the transcript. Redacted by the Department. Page numbers on this site are the transcript’s own. Read as text converted from the Department’s PDF, with line numbers and page footers removed; the audio was not listened to. This site uses only passages that do not concern sexual conduct, accusers or people who have died.',
+    checked: '2026-12-22',
   },
   'doj-2025-maxwell-interview-day2': {
     title: 'Maxwell Interview Transcript Day 2 (Redacted): interview of Ghislaine Maxwell, 25 July 2025',
@@ -1972,6 +1973,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Law and background',
     note: 'Transcript pages 216 to 338, released by the Department on 22 August 2025. The date given is the date of the interview. Read in full on 22 December 2026, from the appearances page to the transcriber’s certificate; the word index that follows the certificate was not read. The grade A1 describes the document: it is the Department’s own published transcript of a recorded interview. It does not describe the truth of anything Ghislaine Maxwell says in it. Her statements are those of a person convicted in the case, made in a proffer interview, and are untested. The transcript records no oath on either day. Redacted by the Department. Page numbers on this site are the transcript’s own, which continue from day 1. Read as text converted from the Department’s PDF; the audio was not listened to. This site uses only passages that do not concern sexual conduct, accusers or people who have died.',
+    checked: '2026-12-22',
   },
   'cnn-2021-maxwell-convicted': {
     title: 'Ghislaine Maxwell trial: Jury finds she sex trafficked a minor for Jeffrey Epstein, guilty on five of six counts',
@@ -1982,6 +1984,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'Date taken from the web address; the page says it was updated on 29 December 2021. Cited for the verdict, the counts and its statement that two perjury charges were then pending. The Justice Department’s own press release on the conviction could not be opened.',
+    checked: '2026-12-22',
   },
   'cnn-2022-maxwell-sentenced': {
     title: 'Ghislaine Maxwell sentenced to 20 years in prison for sex trafficking minor girls for Jeffrey Epstein',
@@ -1992,6 +1995,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'Date taken from the web address; the page says it was updated on 28 June 2022. Cited for the sentence. The Justice Department’s own press release on the sentence could not be opened.',
+    checked: '2026-12-22',
   },
   'globe-2022-maxwell-sentenced-ap': {
     title: 'Ghislaine Maxwell is sentenced to 20 years in prison in Epstein sex abuse case',
@@ -2002,6 +2006,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'An Associated Press report carried by the Globe. Date taken from the web address; the reporters’ names are from the page’s metadata. Cited only for its statement that she denies abusing anyone.',
+    checked: '2026-12-22',
   },
   'globe-2025-maxwell-transfer-ap': {
     title: 'Jeffrey Epstein’s former girlfriend, Ghislaine Maxwell, is transferred to a prison camp in Texas',
@@ -2012,6 +2017,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'An Associated Press report carried by the Globe. Date taken from the web address. Cited for where the July 2025 interview took place and for her transfer.',
+    checked: '2026-12-22',
   },
   'cnn-2025-maxwell-transcript-live': {
     title: 'August 22, 2025 – Justice Department releases transcripts from Ghislaine Maxwell’s interview',
@@ -2022,16 +2028,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'A page of live updates. Cited only for its one-sentence description of the terms of the interview. The page does not contain the words Harvard or MIT.',
-  },
-  'cnn-2025-maxwell-terramar-cgi': {
-    title: '[Article of 24 August 2025 that describes the TerraMar Project, cited only for that description]',
-    publisher: 'CNN',
-    author: 'Andrew Kaczynski',
-    date: '2025-08-24',
-    url: 'https://www.cnn.com/2025/08/24/politics/kfile-ghislaine-maxwell-clinton-conference-vis',
-    grade: 'A2',
-    topic: 'Law and background',
-    note: 'Date taken from the web address. The headline is not reproduced here because it concerns a subject and a person that this site does not cover. Cited only for two sentences describing the TerraMar Project, its founding year and its closure. The article does not contain the words Harvard or MIT.',
+    checked: '2026-12-22',
   },
   'cnn-2025-maxwell-supreme-court': {
     title: 'Supreme Court rejects appeal from Epstein accomplice Ghislaine Maxwell',
@@ -2042,6 +2039,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'Date taken from the web address; the page says it was updated on 6 October 2025. Cited for the outcome of her appeal and her lawyer’s statement. The article gives no date for the ruling of the Court of Appeals. The court’s own documents could not be opened.',
+    checked: '2026-12-22',
   },
   'cnn-2025-maxwell-habeas-petition': {
     title: 'Epstein accomplice Ghislaine Maxwell launches Hail Mary bid to wipe away her conviction',
@@ -2052,6 +2050,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'Date taken from the web address; the page says it was updated on 17 December 2025. Cited for the filing of her petition. No source that could be opened reports its outcome.',
+    checked: '2026-12-22',
   },
   'globe-2026-maxwell-house-deposition': {
     title: 'Ghislaine Maxwell avoids answering questions in House deposition. See how Monday unfolded.',
@@ -2062,6 +2061,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'A page of live updates for Monday 9 February 2026. Date taken from the web address. Cited only for her deposition to House lawmakers that day. What the page reports her lawyer as offering about other people is not used.',
+    checked: '2026-12-22',
   },
   'crimson-2025-birthday-letters-wsj': {
     title: 'Prominent Harvard Affiliates Sent Birthday Letters to Jeffrey Epstein, WSJ Reports',
@@ -2072,6 +2072,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Published 18 July 2025 according to the page’s metadata; the web address is dated 19 July 2025. The article relays a Wall Street Journal report of 17 July 2025, which was not read, and says: “The Crimson has not reviewed any of its contents.” This site therefore uses it only for what people told the Crimson, for one earlier statement it repeats, and for that sentence about its own basis. What it relays from the Journal about the contents of any letter is not used. A photo caption dates the album to 2023; the article’s text says 2003. The article says Professor Dershowitz represented Epstein “during his trial”; there was a plea agreement and no trial, and the phrase is not repeated.',
+    checked: '2026-12-22',
   },
   // ------------------------------------------------------------------ Gift policy before the review (added 22 December 2026)
   'crimson-2019-ethics-of-fundraising': {
@@ -2083,5 +2084,6 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Published 29 May 2019 according to the page’s metadata; the web address is dated 28 May 2019. Here the web address is a day earlier than the metadata, so pages on this site say “late May 2019”. Written before Epstein’s arrest in July 2019 and before Harvard’s review. Cited for what a University spokesperson, President Bacow and the Senior Fellow of the Harvard Corporation told the Crimson, for its quotation from a Harvard website, and for its fuller quotation of the 2006 statement. The article says Epstein “donated tens of millions of dollars to the University”; this site does not adopt that figure, which conflicts with the $9,179,000 that Harvard’s 2020 report counted. The article also says his donations included funds to construct a Harvard Hillel building; Hillel’s executive director said in September 2019 that Epstein never contributed funds to it. The spokesperson and the Senior Fellow are referred to on this site by their roles.',
+    checked: '2026-12-22',
   },
 };

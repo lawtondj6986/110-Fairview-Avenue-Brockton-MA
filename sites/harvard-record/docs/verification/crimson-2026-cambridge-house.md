@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/2/3/jeffrey-epstein-cambridge-house/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Date taken from the URL. Rests on a former housekeeper’s account and Justice Department records. Used only for the rental and its dates.
+**Note on this source:** Date taken from the URL. Rests on a former housekeeper’s account and Justice Department records. Used for the rental and its dates and, on the page about Ghislaine Maxwell, for the housekeeper’s statement about her visits. The housekeeper is not named on this site. The rest of the housekeeper’s account is not used.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### B-23 · Documented activity · graded A2
 
@@ -31,21 +31,40 @@ Caveat that must travel with it: The Crimson says it is unclear when the rental 
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+### X-22 · Documented activity · graded A2
+
+> The Crimson reported in February 2026 that a former housekeeper at a house Epstein rented near Harvard Square in the early 1990s said Ghislaine Maxwell “visited the house two or three times, never alone.”
+
+Caveat that must travel with it: One person’s recollection as the Crimson relays it; the housekeeper is not named on this site. Separately, Ghislaine Maxwell said in the 2025 interview (day 2, pp. 271 to 272): “He had a rental in Boston as well”, and “I only went with him once”. That is her account in a proffer interview and is untested. No source read identifies the two as the same place, and the site does not treat them as the same place or as contradicting each other.
+
+Also rests on: doj-2025-maxwell-interview-day2
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (4)
 
 **1. /before-2008/**
-
-> The Crimson says Harvard’s 2020 report stated that “some of the University’s most senior leaders” courted Epstein as a potential donor as early as 1992, without naming Mr Rudenstine or Mr Rosovsky. A separate Crimson article says the 2020 review found that senior officials met Epstein beginning in 1992, “though he did not begin donating to faculty members until several years later.”
-
-- [ ] Supported by the document as written.
-
-**2. /before-2008/**
 
 > The Crimson also reported in February 2026, from a former housekeeper’s account and Justice Department records, that Epstein rented a house on Follen Street, near Harvard Square, in the early 1990s, until its owner sold it in July 1995. The housekeeper, employed there from 1993 to 1995, said he visited “about half a dozen times” and usually stayed one night. The Crimson said it is unclear when the rental began.
 
 - [ ] Supported by the document as written.
 
-**3. /before-2008/ (Timeline: 1993 to July 1995)**
+**2. /ghislaine-maxwell/**
+
+> A house in Cambridge. The Crimson reported in February 2026, from a former live-in housekeeper’s account and Justice Department records, that Epstein rented a house near Harvard Square in the early 1990s, until July 1995; see Before 2008 . In the Crimson’s words, the housekeeper said Maxwell “visited the house two or three times, never alone.” That is one person’s recollection, about thirty years later, as the Crimson relays it. The article reports nothing about whom Maxwell met there.
+
+- [ ] Supported by the document as written.
+
+**3. /ghislaine-maxwell/**
+
+> Visits to a rented house in Cambridge in the early 1990s, by a former housekeeper’s account
+
+- [ ] Supported by the document as written.
+
+**4. /before-2008/ (Timeline: 1993 to July 1995)**
 
 > A rented house near Harvard Square. The Crimson reported that Epstein rented a house on Follen Street in Cambridge until July 1995, when its owner sold it. A housekeeper employed there from 1993 to 1995 said he visited about half a dozen times. The Crimson said it is unclear when the rental began.
 

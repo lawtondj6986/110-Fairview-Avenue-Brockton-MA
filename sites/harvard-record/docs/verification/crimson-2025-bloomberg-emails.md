@@ -53,7 +53,7 @@ Caveat that must travel with it: Second-hand: the Crimson did not review the ema
 
 **4. /harvard-medical-school/**
 
-> The sources read do not give the amount of Epstein’s 2005 to 2007 donation to the Church laboratory. The Crimson, relaying Bloomberg News, reported that an itemised budget found in Epstein’s email “showed plans to spend $1 million” on the Personal Genome Project; the email it describes alongside it was written a few weeks before his 2006 indictment. A plan is not a gift, and no source read reports that the sum was paid. See the DNA and genetics record .
+> Harvard’s 2020 report gives $686,000 as the total of Epstein’s earlier gifts in support of Professor Church’s work, in a footnote, without dates or a count of gifts. STAT, which gives the dates 2005 to 2007, gives no amount. The Crimson, relaying Bloomberg News, reported that an itemised budget found in Epstein’s email “showed plans to spend $1 million” on the Personal Genome Project; the email it describes alongside it was written a few weeks before his 2006 indictment. A plan is not a gift, and no source read reports that the sum was paid. See the DNA and genetics record .
 
 - [ ] Supported by the document as written.
 

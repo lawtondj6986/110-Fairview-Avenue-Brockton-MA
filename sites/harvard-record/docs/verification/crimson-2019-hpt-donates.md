@@ -5,12 +5,12 @@
 **Source:** Hasty Pudding Donates to Anti-Sex Trafficking Nonprofit Following Criticism of Epstein Donations
 **Publisher:** The Harvard Crimson  
 **Author:** Shera S. Avi-Yonah and Delano R. Franklin
-**Date:** 2019-10-10  
+**Date:** 2019-10-09  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2019/10/10/hpt-donates-after-epstein-petition/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Reports the Hasty Pudding Institute’s announcement of Monday 7 October 2019 of a $50,000 donation to Girls Educational and Mentoring Services. The press release was not read.
+**Note on this source:** Published 9 October 2019 according to the page’s metadata; the web address is dated 10 October 2019. Reports the Hasty Pudding Institute’s announcement of Monday 7 October 2019 of a $50,000 donation to Girls Educational and Mentoring Services. The press release was not read.
 
 ## Before you start
 

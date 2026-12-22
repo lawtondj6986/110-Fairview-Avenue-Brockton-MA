@@ -171,7 +171,7 @@ Also rests on: globe-2026-spotlight
 
 **15. /**
 
-> Jeffrey Epstein was convicted in Florida in 2008. In that year Harvard’s President decided that the University should accept no further gifts from him. Harvard’s 2020 review found that none were accepted after the conviction. It also understood, without being able to fix an exact number, that he visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he continued efforts to interest other donors in supporting research at Harvard.
+> Jeffrey Epstein was convicted in Florida in 2008. By November of that year Harvard’s President had decided that the University should accept no further gifts from him. Harvard’s 2020 report found that none were accepted after the conviction. It also found, without being able to fix an exact number, that he likely visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he took steps to interest other donors in supporting research at Harvard.
 
 - [ ] Supported by the document as written.
 

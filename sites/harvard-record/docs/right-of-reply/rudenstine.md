@@ -30,7 +30,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> Nothing beyond those meetings. They pre-date the arrest by 13 to 14 years. The 2020 report, as the Crimson describes it, does not name him.
+> Nothing beyond those meetings. They pre-date the arrest by 13 to 14 years. The 2020 report does not name him.
 
 It records this response from you:
 

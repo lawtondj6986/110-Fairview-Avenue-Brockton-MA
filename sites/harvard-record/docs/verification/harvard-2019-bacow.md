@@ -57,11 +57,11 @@ Caveat that must travel with it: These were interim figures “based on current 
 
 ### B-19 · Verified implementation · graded A1
 
-> Epstein was arrested in 2006 and convicted in 2008; the Crimson gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18, and Harvard’s president dated the guilty plea to June 2008.
+> Epstein was arrested in 2006 and convicted in 2008. Harvard’s 2020 report dates his guilty plea to 30 June 2008 and says: “In August 2008, Epstein received an 18-month sentence after he pleaded guilty to charges involving solicitation of minors for prostitution. He was released in 2009, and was required to register as a Level III sex offender in Florida and New York.” The Crimson gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18.
 
-Caveat that must travel with it: Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The Crimson dates the arrest to September 2006.
+Caveat that must travel with it: Report, pp. 4 and 10 (footnote 7). Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The report gives June for the plea and August for the sentence and does not explain the interval. A development office memorandum of 2013 that it quotes refers to “a 13-month prison term”. On the date of the arrest see B-28.
 
-Also rests on: bacow-2020, crimson-2020-report
+Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -96,7 +96,7 @@ Also rests on: bacow-2020, crimson-2020-report
 
 **5. /before-2008/**
 
-> The General Counsel’s letter says: “In 2008, shortly after taking office as President, Drew G. Faust was asked to consider a new gift from Epstein. Though she had not heard of him at the time, after she was briefed on the nature of the allegations against him, she determined that Harvard should no longer accept gifts from him.” The Crimson’s account of the report gives a wider window: the decision came “sometime between her inauguration on July 1, 2007 and November 2008.” The letter does not say whether the decision came before or after the guilty plea of June 2008. President Bacow wrote in 2019 that Harvard “specifically rejected a gift from Epstein following his conviction in 2008.”
+> The General Counsel’s letter says: “In 2008, shortly after taking office as President, Drew G. Faust was asked to consider a new gift from Epstein. Though she had not heard of him at the time, after she was briefed on the nature of the allegations against him, she determined that Harvard should no longer accept gifts from him.” The report gives a wider window. It says that some time after she took office on 1 July 2007 she learned that Epstein planned another donation, and that after a briefing she concluded, in consultation with the Vice President for Alumni Affairs and Development, that Harvard should no longer accept gifts from him. “We have been unable to determine precisely when she made that decision, but records indicate it was no later than November 2008.” A footnote adds: “We could not determine whether this occurred before or after Epstein’s guilty plea, which took place on June 30, 2008.” The report says: “President Faust’s decision was unequivocal”, and that Harvard declined the gift that had prompted the question. President Bacow wrote in 2019 that Harvard “specifically rejected a gift from Epstein following his conviction in 2008.”
 
 - [ ] Supported by the document as written.
 
@@ -138,7 +138,7 @@ Also rests on: bacow-2020, crimson-2020-report
 
 **12. /before-2008/ (Timeline: 2008)**
 
-> Conviction; Harvard decides to accept no further gifts. Epstein pleaded guilty in June 2008. The General Counsel’s letter says that “In 2008, shortly after taking office as President”, Drew Faust was asked to consider a new gift and determined that Harvard should no longer accept gifts from him. The Crimson places the decision between 1 July 2007 and November 2008. The review found that no gifts were accepted after the conviction.
+> Conviction; Harvard decides to accept no further gifts. The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.
 
 - [ ] Supported by the document as written.
 

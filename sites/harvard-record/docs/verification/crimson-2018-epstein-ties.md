@@ -22,11 +22,11 @@
 
 ### B-04 · Documented activity · graded A2
 
-> Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s review records $6.5 million received in 2003.
+> Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s 2020 report records a $6.5 million gift made in 2003 and says: “The Harvard Crimson and other sources reported at the time that Epstein’s $6.5 million gift was part of a $30M pledge from Epstein. We found no Harvard record of such a pledge.”
 
-Caveat that must travel with it: A pledge is not a gift. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s review both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
+Caveat that must travel with it: A pledge is not a gift. The report’s sentence is at p. 5. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s report both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
 
-Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2019-pudding-new, crimson-2025-faculty-reax, bacow-2020
+Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2019-pudding-new, crimson-2025-faculty-reax, bacow-2020, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -37,9 +37,9 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 > The Crimson reported on 13 September 2006 that a Harvard spokesman said the University “is not considering returning this gift”, and that the interim president, Derek Bok, wrote that he was unfamiliar with the details of the donation and stood by a 1979 open letter on accepting controversial gifts. It had reported on 31 July 2006 that he could not be reached and on 4 August 2006 that he did not respond to requests for comment.
 
-Caveat that must travel with it: The spokesman is not named. No request by anyone that Harvard return the gift is recorded in the sources read; a 2019 Crimson article says the University “refused to return” it (B-22). In December 2018 a University spokesperson declined to comment on questions about Epstein, including whether Harvard planned to return the donation.
+Caveat that must travel with it: The spokesman is not named. No request by anyone that Harvard return the gift is recorded in the sources read; a 2019 Crimson article says the University “refused to return” it (B-22). In December 2018 a University spokesperson declined to comment on questions about Epstein, including whether Harvard planned to return the donation. Harvard’s 2020 report repeats the spokesman’s statement and Mr Bok’s email as the Crimson reported them (p. 9).
 
-Also rests on: crimson-2006-keep-gift, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2019-bacow-announce
+Also rests on: crimson-2006-keep-gift, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2019-bacow-announce, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -48,11 +48,11 @@ Also rests on: crimson-2006-keep-gift, crimson-2006-donor-arrested, crimson-2006
 
 ### B-28 · Documented activity · graded A2
 
-> The Crimson reported on 31 July 2006 that Epstein “has been charged with soliciting sex from prostitutes” under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and “last month pled not guilty”; its 2020 account of Harvard’s report dates the arrest to September 2006.
+> The Crimson reported on 31 July 2006 that Epstein “has been charged with soliciting sex from prostitutes” under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and “last month pled not guilty”; its 2020 account of Harvard’s report refers to “his September 2006 arrest”. The report itself gives the year of the arrest (“his 2006 arrest”, p. 3) but no day or month: it says the Crimson “reported the news of criminal charges against Epstein on July 31, 2006” (p. 9), that the Crimson “publicized information about Epstein’s arrest” in July 2006 (p. 10), and that in September 2006 he was asked to withdraw as a Visiting Fellow “as a result of Epstein’s arrest” (p. 3).
 
-Caveat that must travel with it: Unresolved: the site attributes each date and does not choose. The 2006 articles give no date of arrest, although the headline of the first uses the word “Arrested”. The Florida court record was not checked.
+Caveat that must travel with it: Report, pp. 3, 9 and 10. Corrected on 22 December 2026 after the report was read: the site said the Crimson’s 2020 account of the report dated the arrest to September 2006 and set that against the Crimson’s 2006 articles. In the report, September 2006 is the month of the request to withdraw. The 2006 articles give no date of arrest, although the headline of the first uses the word “Arrested”. The Florida court record was not checked.
 
-Also rests on: crimson-2006-donor-arrested, crimson-2006-keep-gift, crimson-2020-report
+Also rests on: crimson-2006-donor-arrested, crimson-2006-keep-gift, crimson-2020-report, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -100,7 +100,7 @@ Caveat that must travel with it: One person’s recollection, given in 2018, of 
 
 **1. /before-2008/**
 
-> Later Crimson articles use both descriptions. One of December 2018 says he “pledged a $30 million donation to Harvard”. One of April 2019 says he had “pledged donations of up to $30 million to individual researchers.” One of November 2025 refers to “a $30 million gift in 2003.” A pledge is not a gift. The amount Harvard’s review records as received in 2003 for the Program for Evolutionary Dynamics is $6.5 million. No source read for this page says that the review of the Program’s progress took place, or that Epstein paid more than $6.5 million of the $30 million.
+> Later Crimson articles use both descriptions. One of December 2018 says he “pledged a $30 million donation to Harvard”. One of April 2019 says he had “pledged donations of up to $30 million to individual researchers.” One of November 2025 refers to “a $30 million gift in 2003.” A pledge is not a gift. The amount Harvard’s report records as received in 2003 for the Program for Evolutionary Dynamics is $6.5 million. The report says: “The Harvard Crimson and other sources reported at the time that Epstein’s $6.5 million gift was part of a $30M pledge from Epstein. We found no Harvard record of such a pledge.” No source read for this page says that the review of the Program’s progress took place, or that Epstein paid more than $6.5 million of the $30 million.
 
 - [ ] Supported by the document as written.
 
@@ -112,7 +112,7 @@ Caveat that must travel with it: One person’s recollection, given in 2018, of 
 
 **3. /before-2008/**
 
-> In December 2018, after new reporting by the Miami Herald, the Crimson reported that a University spokesperson “declined to comment on any questions related to Epstein”, “including one that explicitly asked whether Harvard plans to return Epstein’s donation”. “We decline to comment,” the spokesperson wrote. Harvard announced its review in September 2019; see Harvard’s reviews .
+> In December 2018, after new reporting by the Miami Herald, the Crimson reported that a University spokesperson “declined to comment on any questions related to Epstein”, “including one that explicitly asked whether Harvard plans to return Epstein’s donation”. “We decline to comment,” the spokesperson wrote. A Crimson article of late May 2019 quoted the two sentences of the 2006 statement again, attributing them to “a Harvard spokesperson”, and wrote of December 2018: “This time, the University stayed silent on the matter, with a University spokesperson declining to comment on the donation.” It reported that President Lawrence Bacow said earlier that month: “I don’t know the specifics of the Jeffrey Epstein donation or his relationship to the University, actually,” and “I’m not going to speculate.” Harvard announced its review in September 2019; see Harvard’s reviews .
 
 - [ ] Supported by the document as written.
 

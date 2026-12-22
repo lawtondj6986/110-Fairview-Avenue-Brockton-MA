@@ -5,12 +5,12 @@
 **Source:** Rejecting Grad Union’s Title IX Request, Harvard Asks To Ban External Arbitration in All Discrimination Cases
 **Publisher:** The Harvard Crimson  
 **Author:** Amann S. Mahajan
-**Date:** 2025-06-15  
+**Date:** 2025-06-14  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/6/15/harvard-title-ix-arbitration-counter/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** A report of a bargaining counterproposal, with a University spokesperson’s statement and union members’ comments.
+**Note on this source:** Published 14 June 2025 according to the page’s metadata; the web address is dated 15 June 2025. A report of a bargaining counterproposal, with a University spokesperson’s statement and union members’ comments.
 
 ## Before you start
 

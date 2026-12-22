@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### N-27 · Documented activity · graded A2
 
@@ -33,7 +33,20 @@ Also rests on: cnn-2026-leon-black-lawsuit, globe-2026-leon-black-contempt-ap
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### X-16 · Stated intent · graded A1
+
+> Ghislaine Maxwell said in the interview “Oh, I did meet Leon. I do know Leon.”, said “How Leon and Epstein became really good friends, I don’t -- I’m not sure.”, and, asked what work Epstein did for Mr Black, said: “Same as what he did for Wexner.”
+
+Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 63 to 64. She gave no detail of the work and had said she was not part of Epstein’s business world. Asked whether the two met through her, she said: “No. Not through me as far as I know.” No response from Mr Black to the interview is recorded in the sources read; his lawyers said in September 2026, on another matter, that “he regrets ever doing business with Epstein”.
+
+Also rests on: doj-2025-maxwell-interview-day1
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (3)
 
 **1. /document-releases/**
 
@@ -44,6 +57,12 @@ Also rests on: cnn-2026-leon-black-lawsuit, globe-2026-leon-black-contempt-ap
 **2. /document-releases/**
 
 > Black’s lawyers called the contempt action “an outrageous action that ignores the facts and the truth about Mr. Black”. In the same statement they said: “Mr. Black has repeatedly said that he feels terrible for Epstein’s victims and that he regrets ever doing business with Epstein. He never abused a woman. He never was with an underage woman. He never engaged in sex trafficking. He never paid Epstein for access to women. He was never blackmailed by Epstein. Mr. Black had no knowledge of any of Epstein’s heinous conduct”. This passage of the statement is given here as CNN quoted it, in his lawyers’ own words; CNN quotes other parts of the statement as well. This page does not report or adopt any allegation that it answers.
+
+- [ ] Supported by the document as written.
+
+**3. /ghislaine-maxwell/**
+
+> His response. No response to this interview is recorded in the sources read. In September 2026 his lawyers said, in a statement on another matter, that “he regrets ever doing business with Epstein” and that he “had no knowledge of any of Epstein’s heinous conduct”. The passage is quoted at length at document releases ; his gifts to Harvard are at Donor pathways .
 
 - [ ] Supported by the document as written.
 

@@ -5,12 +5,12 @@
 **Source:** Epstein-Linked Donors Dubin and Wexner Depart from HKS Leadership Council
 **Publisher:** The Harvard Crimson  
 **Author:** Ema R. Schumer
-**Date:** 2020-03-17  
+**Date:** 2020-03-16  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2020/3/17/dubin-wexner-harvard-kennedy-school-departures/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Used only for the 2020 advisory-council change and student response. The article relays a court-filing allegation about another donor that this site does not repeat.
+**Note on this source:** Published 16 March 2020 according to the page’s metadata; the web address is dated 17 March 2020. Used only for the 2020 advisory-council change and student response. The article relays a court-filing allegation about another donor that this site does not repeat.
 
 ## Before you start
 

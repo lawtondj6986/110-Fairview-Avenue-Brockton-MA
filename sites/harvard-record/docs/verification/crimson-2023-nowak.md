@@ -5,12 +5,12 @@
 **Source:** Harvard Lifted Sanctions on Epstein-Associated Professor Martin Nowak in March
 **Publisher:** The Harvard Crimson  
 **Author:** Rahem D. Hamid and Elias J. Schisgall
-**Date:** 2023-05-22  
+**Date:** 2023-05-21  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2023/5/22/nowak-sanctions-lifted/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** The photo caption misstates the visit count (“more than 40 times in 2018”); the article body says “through 2018”. Do not quote the caption.
+**Note on this source:** Published 21 May 2023 according to the page’s metadata; the web address is dated 22 May 2023. The photo caption misstates the visit count (“more than 40 times in 2018”); the article body says “through 2018”. Do not quote the caption.
 
 ## Before you start
 
@@ -20,13 +20,13 @@
 
 ## Ledger claims resting on this source (2)
 
-### A-09 · Verified implementation · graded A2
+### A-09 · Verified implementation · graded A1
 
-> The Crimson quotes the 2020 report as saying Epstein “was routinely accompanied on these visits by young women, described as being in their 20s, who acted as his assistants”.
+> Harvard’s 2020 report says Epstein “was routinely accompanied on these visits by young women, described as being in their 20s, who acted as his assistants”.
 
-Caveat that must travel with it: One sentence of the report, as quoted by the Crimson. The sources read quote nothing further on the point; do not paraphrase or extend it.
+Caveat that must travel with it: Report, p. 18. One sentence of the report. Do not paraphrase or extend it.
 
-Also rests on: crimson-2020-report
+Also rests on: harvard-2020-report, crimson-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -56,7 +56,7 @@ Also rests on: crimson-2026-nowak-academy, hm-2026-nowak
 
 **2. /program-for-evolutionary-dynamics/**
 
-> Harvard made no announcement that we have found. On 22 May 2023 the Crimson reported that the chair of the Department of Organismic and Evolutionary Biology had confirmed that Professor Nowak’s advising and research privileges were restored in March. The account rests on the chair’s recollection: “I don’t remember the details, but essentially all sanctions have been lifted”. He said he understood Professor Nowak to be subject to “mild check-ins” and did not know who had made the decision. Two other faculty members told the Crimson they believed the sanctions had been lifted that semester. Spokespeople for the Faculty and the University declined to comment, as did Professor Nowak. In the same article a Harvard Law School professor, Lawrence Lessig, said he felt Professor Nowak had been “scapegoated” by the 2020 report.
+> Harvard made no announcement that we have found. On 21 May 2023 the Crimson reported that the chair of the Department of Organismic and Evolutionary Biology had confirmed that Professor Nowak’s advising and research privileges were restored in March. The account rests on the chair’s recollection: “I don’t remember the details, but essentially all sanctions have been lifted”. He said he understood Professor Nowak to be subject to “mild check-ins” and did not know who had made the decision. Two other faculty members told the Crimson they believed the sanctions had been lifted that semester. Spokespeople for the Faculty and the University declined to comment, as did Professor Nowak. In the same article a Harvard Law School professor, Lawrence Lessig, said he felt Professor Nowak had been “scapegoated” by the 2020 report.
 
 - [ ] Supported by the document as written.
 
