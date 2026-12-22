@@ -453,3 +453,38 @@ ul.tool-errors li { border-left: 3px solid var(--ink); padding: 0.1rem 0 0.1rem 
   .tq-options label { border: 0; padding: 0.1rem 0.6rem 0.1rem 0; background: none; }
   .tool-result { border-color: #999; break-inside: avoid-page; }
 }
+
+/* ------------------------------------------------------------------
+   Home page: actions, research band, findings, method steps
+------------------------------------------------------------------- */
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 1.75rem; }
+.btn { display: inline-block; padding: 0.55rem 0.95rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); color: var(--link); font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+.btn:hover { border-color: var(--navy-2); }
+.btn.primary { background: var(--navy); border-color: var(--navy); color: #fff; }
+.btn.primary:hover { background: var(--navy-2); }
+
+.research { background: var(--navy); color: #f3f1ea; border-radius: 6px; padding: clamp(1.25rem, 4vw, 2.25rem); margin: 2.5rem 0; }
+.research h2 { color: #fff; border: 0; margin: 0 0 0.5rem; padding: 0; }
+.research-intro { color: #d5d9e2; max-width: 60ch; margin-bottom: 1.25rem; }
+.research-grid { display: grid; grid-template-columns: 1fr; gap: 1px; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.16); border-radius: 4px; overflow: hidden; list-style: none; margin: 0; padding: 0; }
+.research-grid li { margin: 0; background: var(--navy); }
+@media (min-width: 34rem) { .research-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 60rem) { .research-grid { grid-template-columns: repeat(3, 1fr); } }
+.research-grid a { display: block; height: 100%; padding: 1rem 1.1rem; color: inherit; text-decoration: none; }
+.research-grid a:hover, .research-grid a:focus-visible { background: var(--navy-2); }
+.research-grid .num { display: block; font-size: 2.1rem; font-weight: 600; line-height: 1.05; letter-spacing: -0.015em; color: #fff; font-variant-numeric: tabular-nums; }
+.research-grid .lbl { display: block; font-family: var(--sans); font-size: 0.82rem; line-height: 1.45; color: #d5d9e2; margin-top: 0.4rem; }
+
+.findings { list-style: none; counter-reset: finding; display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1rem; padding: 0; margin: 1.5rem 0; }
+.findings > li { counter-increment: finding; margin: 0; background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--accent); border-radius: 4px; padding: 1.1rem 1.25rem 1rem; display: flex; flex-direction: column; }
+.findings h3 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+.findings h3::before { content: counter(finding) ". "; color: var(--accent); font-variant-numeric: tabular-nums; }
+.findings p { font-size: 0.96rem; margin: 0 0 0.75rem; }
+.findings .finding-meta { margin: auto 0 0; padding-top: 0.5rem; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.35rem 0.75rem; align-items: center; }
+
+.steps { list-style: none; counter-reset: step; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; padding: 0; margin: 1.25rem 0; }
+.steps > li { counter-increment: step; margin: 0; padding: 0.9rem 0 0; border-top: 2px solid var(--navy-2); }
+.steps h3 { margin: 0 0 0.35rem; font-size: 1.02rem; font-family: var(--sans); }
+.steps h3::before { content: counter(step); display: inline-block; width: 1.5rem; height: 1.5rem; line-height: 1.5rem; text-align: center; border-radius: 50%; background: var(--navy); color: #fff; font-size: 0.8rem; margin-right: 0.5rem; }
+.steps p { font-size: 0.93rem; margin: 0; color: var(--ink); }
+@media print { .research { background: none; color: inherit; border: 1px solid #999; } .research h2, .research-grid .num { color: inherit; } .research-grid .lbl, .research-intro { color: inherit; } .hero-actions { display: none; } }
