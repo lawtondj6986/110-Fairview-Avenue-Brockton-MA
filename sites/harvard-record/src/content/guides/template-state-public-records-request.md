@@ -131,6 +131,11 @@ state-specific.
 
 ## After you send it
 
+Keep a copy of the request and a note of the date it was sent and how. If the deadline in the state's
+law passes without a reply, write again, quote the deadline, and ask for a date. If the request is
+refused in whole or in part, ask the agency to name the exemption it relies on for each record it
+withheld, and check the state's law for the appeal route and its time limit.
+
 ## Using the records
 
 Records released by a public body are primary official records of what that body created or

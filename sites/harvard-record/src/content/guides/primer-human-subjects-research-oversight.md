@@ -26,10 +26,11 @@ An [institutional review board](/glossary/institutional-review-board/) (IRB) is 
 reviews research involving people before it begins and while it runs. It includes scientists, at
 least one member whose main concerns are not scientific, and at least one member not otherwise
 affiliated with the institution. An institution that receives covered federal funding gives the
-government a written assurance, often a Federalwide Assurance, that it will follow the rules and has
-an IRB to apply them. Institutions may rely on another institution's IRB, or on an independent
-commercial IRB. For many federally funded studies at several sites, the rules now expect a single
-IRB to review the study for all of them.
+government a written assurance, often one on file with the HHS Office for Human Research Protections
+and approved for federal-wide use, that it will follow the rules and has an IRB to apply them.
+Institutions may rely on another institution's IRB, or on an independent commercial IRB. For many
+federally funded studies at several sites, the rules now expect a single IRB to review the study for
+all of them.
 
 The IRB has real power. It can approve a study, require changes, or disapprove it. It can suspend or
 terminate approval of a study that is not being run as approved or that has caused unexpected
@@ -40,9 +41,10 @@ serious harm.
 The first question is whether a project counts. Under the Common Rule, [human-subjects
 research](/glossary/human-subjects-research/) is a systematic investigation designed to produce
 generalizable knowledge that involves interacting with living people or obtaining identifiable
-private information or identifiable biospecimens. Quality-improvement work, some public-information
-projects and research on fully de-identified data may fall outside the definition. Institutions
-usually require the IRB office, not the researcher, to make that call.
+private information or identifiable biospecimens. The rule deems some activities not to be research,
+including certain scholarly and journalistic work and certain public health surveillance, and work
+with fully de-identified data may fall outside the definition. Check the institution's own policy
+for who makes that call.
 
 ## Step two: the protocol
 
@@ -58,7 +60,7 @@ Not every study goes to the full committee.
 
 - [Exempt research](/glossary/exempt-research/). Certain low-risk categories, such as some surveys
   and some uses of existing information, are exempt from most of the rules. Exempt does not mean
-  unreviewed; someone at the institution usually confirms the exemption.
+  unregulated. Check the institution's own policy for who decides whether a study is exempt.
 - Expedited review. A study that involves no more than minimal risk and fits a federally listed
   category may be approved by the IRB chair or by one or more experienced members the chair
   designates.
@@ -78,10 +80,11 @@ populations](/glossary/vulnerable-populations/).
 [Informed consent](/glossary/informed-consent/) is a process, not a signature. The rules list the
 information a participant must receive, including the purpose, the procedures, the foreseeable risks
 and benefits, alternatives, how confidentiality is handled, and the fact that participation is
-voluntary and may be stopped. Revisions to the Common Rule that took effect in recent years require
-the form to begin with a concise summary of the key information. In some circumstances the IRB may
-waive or alter consent requirements, for example for some minimal-risk research with records, if
-specified conditions are met. FDA rules on waivers are narrower.
+voluntary and may be stopped. The current text of the Common Rule, called the 2018 Requirements,
+requires the form to begin with a concise summary of the key information. In some circumstances the
+IRB may waive or alter consent requirements, for example for some minimal-risk research with
+records, if specified conditions are met. FDA has its own provision, 21 C.F.R. § 50.22, which lets
+an IRB waive or alter consent for certain minimal-risk clinical investigations.
 
 ## Step five: running the study
 
@@ -128,8 +131,8 @@ It classifies the event as noncompliance but not serious, and no outside report 
   Common Rule requires one approved consent form to be posted on a public federal website.
 - Deviation and noncompliance reports. Internal. Reports to federal agencies may be obtainable
   through records requests, with redactions.
-- Federal determination letters. The Office for Human Research Protections has published letters
-  describing compliance findings at institutions.
+- Federal determination letters. The Office for Human Research Protections evaluates compliance.
+  Check its website for what it currently publishes about its findings.
 - FDA inspection results and warning letters. Warning letters are published by FDA.
 - Trial registrations. Many clinical trials must be registered on ClinicalTrials.gov, which is
   public and shows the planned design and, for some trials, results.

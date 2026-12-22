@@ -22,8 +22,10 @@ individual incident. Its question is whether the institution complied with the l
 whether it responded properly to reports it knew about. That is an administrative judgment. A person
 may also sue an institution in court, where different standards apply. In damages cases under Title
 IX, for example, courts apply a demanding test called [deliberate
-indifference](/glossary/deliberate-indifference/). OCR uses its own regulatory standards, which are
-not the same.
+indifference](/glossary/deliberate-indifference/). Whether OCR applies the same test depends on the
+regulations in force. As it read in December 2026, 34 C.F.R. § 106.44 also asked whether a school
+with actual knowledge of sexual harassment responded in a way that was not deliberately indifferent.
+Earlier versions differed, so check the current text.
 
 OCR's procedures are set out in a case processing manual that it revises from time to time. Its
 priorities, staffing and the guidance it applies have also changed between administrations. Read the
@@ -46,9 +48,9 @@ violation. Many complaints are dismissed or closed at this stage, for example be
 matter is already being handled elsewhere.
 
 If OCR opens a complaint for investigation, it sends letters to the complainant and to the
-institution identifying the issues it will investigate. Opening a case is not a finding. It means
-the complaint met the threshold for review. OCR may offer mediation between the parties for some
-kinds of complaints.
+institution identifying the issues it will investigate. Opening a case is not a finding. Under the
+regulations, an investigation is the step in which the office determines whether a recipient has
+failed to comply. OCR may offer mediation between the parties for some kinds of complaints.
 
 ## Investigation
 
@@ -81,9 +83,8 @@ issue.
 
 If OCR finds a violation and the institution will not enter a resolution agreement, OCR may start
 administrative proceedings that could end in the termination of federal financial assistance, or may
-refer the case to the Department of Justice for litigation. Termination is rare, because the
-possibility gives institutions a strong reason to settle. The existence of the remedy explains why
-resolution agreements are so common.
+refer the case to the Department of Justice for litigation. The regulations say a matter will be
+resolved by informal means whenever possible, and formal action follows only when that fails.
 
 ## Monitoring
 

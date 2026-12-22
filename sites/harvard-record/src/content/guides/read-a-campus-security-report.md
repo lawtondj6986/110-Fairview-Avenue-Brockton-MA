@@ -20,8 +20,8 @@ count.
    statistics for each one, sometimes in separate documents.
 3. If the institution has on-campus student housing, the report is usually combined with an annual
    fire safety report.
-4. The U.S. Department of Education also publishes the statistics for all institutions in an online
-   campus safety and security data tool, which is convenient for viewing several years at once.
+4. The U.S. Department of Education must also make the statistics that institutions submit available
+   to the public. Check its website for the current way to view them.
 
 ## What the report contains
 

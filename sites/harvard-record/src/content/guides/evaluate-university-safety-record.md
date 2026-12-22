@@ -41,9 +41,10 @@ usually works.
    show how many complaints were received, how many went to a formal process, and how they ended.
 5. The current policies themselves: the sexual misconduct policy, the discrimination policy, and the
    student handbook's disciplinary procedures.
-6. Federal enforcement records. The U.S. Department of Education publishes Clery crime data for all
-   reporting institutions in a searchable tool, publishes Clery program review findings, and its
-   Office for Civil Rights publishes lists of open investigations and many resolution agreements.
+6. Federal enforcement records. The U.S. Department of Education must make the Clery crime
+   statistics that institutions submit available to the public. Where it publishes them, Clery
+   program review reports show what a review found. Its Office for Civil Rights publishes resolution
+   agreements. Check each office's website for what is currently posted.
 7. The student newspaper's archive. See [the guide on using the student newspaper as a
    record](/guides/student-newspaper-as-a-record/).
 

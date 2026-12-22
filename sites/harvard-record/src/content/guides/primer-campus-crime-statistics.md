@@ -9,7 +9,7 @@ order: 110
 Every college or university that takes part in federal student aid programs must publish crime
 statistics under the [Clery Act](/law/clery-act/). The figures appear in the [annual security
 report](/glossary/annual-security-report/) and are submitted to the U.S. Department of Education,
-which makes them available online. Surveys of students, such as a [campus climate
+which must make them available to the public. Surveys of students, such as a [campus climate
 survey](/glossary/campus-climate-survey/), often report much higher rates of some offenses. Both can
 be accurate. They measure different things. This primer explains how the official numbers are built
 and why they diverge from surveys.
@@ -24,9 +24,9 @@ counted.
   when it is reported to the right people, whether or not anyone is charged.
 - To certain people. Reports to campus police or security, to local police, and to [campus security
   authorities](/glossary/campus-security-authority/) count. A campus security authority is an
-  official with significant responsibility for student and campus activities, such as a dean of
-  students or a coach. Professional and pastoral counselors acting in that role are not campus
-  security authorities.
+  official with significant responsibility for student and campus activities, including student
+  housing, student discipline and campus judicial proceedings. Professional and pastoral counselors
+  acting in that role are not campus security authorities.
 - In certain places. Only crimes within [Clery geography](/glossary/clery-geography/) count. That
   means on-campus property (with residence halls reported as a subset), certain noncampus buildings
   owned or controlled by the institution or by recognized student organizations, and public property
@@ -35,7 +35,8 @@ counted.
 - In certain categories. The law lists the offenses: criminal homicide, sex offenses, robbery,
   aggravated assault, burglary, motor vehicle theft and arson; hate crimes; dating violence,
   domestic violence and stalking; and arrests and disciplinary referrals for liquor, drug and
-  weapons violations. Definitions are drawn from the FBI's crime reporting programs, not from state
+  weapons violations. The statute also now calls for statistics on hazing incidents. Definitions
+  are drawn from the FBI's crime reporting programs, not from state
   criminal codes.
 - During a calendar year. Crimes are counted in the year they were reported, which may differ from
   the year they happened.
@@ -54,9 +55,8 @@ can be removed from the count as "unfounded" only under narrow conditions, when 
 commissioned law enforcement personnel determine it was false or baseless; unfounded crimes are
 themselves disclosed. The report covers the three most recent calendar years.
 
-The Department of Education has issued detailed guidance on these rules and has revised it,
-including by replacing a long handbook with shorter guidance in recent years. The categories and
-procedures for a given year depend on the guidance in force then. The Department can fine
+The Department of Education has issued guidance on these rules and has revised it. The categories
+and procedures for a given year depend on the guidance in force then. The Department can fine
 institutions for Clery violations after a program review.
 
 ## What a survey measures
@@ -105,7 +105,7 @@ it falls in the new year's count. The two numbers answer different questions.
 Clery also requires a [daily crime log](/glossary/daily-crime-log/) maintained by institutions with
 a campus police or security department, which is open to public inspection and lists incidents by
 date, location and nature. It requires [timely warnings](/glossary/timely-warning/) about certain
-crimes that pose a continuing threat and [emergency
+crimes that the institution considers a threat to students and employees and [emergency
 notifications](/glossary/emergency-notification/) for immediate threats. These records show
 individual events and can be checked against the annual totals.
 
@@ -118,10 +118,10 @@ individual events and can be checked against the annual totals.
 - Daily crime log. Public. Available for inspection, and many institutions post it online.
 - Annual security report. Public. It includes the statistics and statements of policy, such as how
   to report and how disciplinary proceedings work.
-- Federal submission. Public through the Department of Education's online data tool, which allows
-  comparison across years and institutions.
-- Program review reports and fine letters. When the Department finds violations, its reports and
-  letters are often public or obtainable by records request.
+- Federal submission. The Department of Education must make the statistics that institutions submit
+  available to the public. Check its website for the current way to view them.
+- Program review reports and fine letters. Where the Department publishes them, they show what it
+  found. Others may be obtainable by records request.
 - Climate survey reports. Published by the institution or a survey consortium when the institution
   chooses or state law requires. Raw data are rarely public.
 

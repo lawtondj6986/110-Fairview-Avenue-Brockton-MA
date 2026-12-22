@@ -23,8 +23,8 @@ complaints to separate tracks.
 - Sexual harassment and sex-based discrimination. These fall under [Title IX](/law/title-ix/) and
   the institution's policies, administered by the [Title IX
   coordinator](/glossary/title-ix-coordinator/). Federal regulations set procedural requirements for
-  certain cases; see [Title IX regulations](/law/title-ix-regulations/). Those regulations have been
-  rewritten more than once, and litigation has affected which version applies.
+  certain cases; see [Title IX regulations](/law/title-ix-regulations/). Part 106, which holds those
+  regulations, was amended in 2020, in 2024 and on 29 September 2026, so check the current text.
 - Other discrimination and harassment. Complaints based on race, national origin and other protected
   characteristics are handled under civil rights and employment laws such as [Title
   VI](/law/title-vi/) and [Title VII](/law/title-vii/), usually by an equal opportunity or civil

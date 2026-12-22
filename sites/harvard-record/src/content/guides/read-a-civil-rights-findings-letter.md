@@ -99,8 +99,8 @@ closure letter, ask the institution, or check the agency's current list of open 
 ## Common mistakes
 
 - Calling a voluntary resolution a finding of violation.
-- Calling an open investigation a finding of anything. An investigation means the agency has decided
-  a complaint warrants review.
+- Calling an open investigation a finding of anything. Under the regulations, an investigation is
+  the step in which the agency determines whether an institution has failed to comply.
 - Reading "insufficient evidence" as a declaration that nothing happened. It means the standard for
   a violation was not met on the evidence gathered.
 - Treating the agreement's no-admission clause as proof of innocence, or its existence as proof of

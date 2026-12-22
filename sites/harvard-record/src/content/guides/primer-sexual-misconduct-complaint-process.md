@@ -16,11 +16,10 @@ behind. It is a general description, not advice about any situation.
 ## The rules have changed, so check the current policy
 
 The federal regulations that govern Title IX grievance procedures have been rewritten several times.
-This primer uses the framework of the regulations issued in 2020 as its reference point, because
-that framework set out a detailed, step-by-step process and many university policies still follow
-its structure. A later rule was issued in 2024 and was then vacated by a federal court, and the
-Department of Education said it would enforce the 2020 rule. The position may have moved again
-since. Universities also run parallel procedures for conduct that falls outside Title IX's reach,
+Part 106 of Title 34 of the Code of Federal Regulations was amended in 2020, in 2024 and again on 29
+September 2026. This primer follows 34 C.F.R. §§ 106.30, 106.44 and 106.45 as they read in December
+2026, which set out a detailed, step-by-step process. The text may have changed again since.
+Universities also run parallel procedures for conduct that falls outside Title IX's reach,
 and states add their own requirements. Before relying on any step described here, read the
 university's current policy and the current [Title IX regulations](/law/title-ix-regulations/).
 
@@ -41,8 +40,9 @@ not an investigation.
 ## Step two: outreach and supportive measures
 
 After learning of a report, the coordinator typically contacts the person affected, called the
-complainant. Under the 2020 framework the coordinator must discuss [supportive
-measures](/glossary/supportive-measures/) and explain how to file a formal complaint. Supportive
+complainant. Under the regulations as they read in December 2026, the coordinator must discuss
+[supportive measures](/glossary/supportive-measures/) and explain how to file a formal complaint.
+Supportive
 measures are non-punitive steps such as a change of class section or housing, extended deadlines, or
 a mutual [no-contact order](/glossary/no-contact-order/). They are available whether or not a
 complaint is filed. Older policies call similar steps [interim
@@ -54,7 +54,7 @@ is a common outcome, and it means no finding is ever made.
 ## Step three: the formal complaint
 
 A [formal complaint](/glossary/formal-complaint/) is a written request that the university
-investigate. Under the 2020 framework it is signed by the complainant or by the Title IX
+investigate. Under those regulations it is filed by the complainant or signed by the Title IX
 coordinator. The coordinator may sign one even when the complainant does not wish to proceed, for
 example where there is a risk to others. The university must also decide whether the conduct falls
 within Title IX's jurisdiction. If it does not, the complaint may be dismissed from the Title IX
@@ -68,35 +68,36 @@ presumed not responsible until a determination is made, and tells both parties t
 adviser of their choice.
 
 The parties may agree to [informal resolution](/glossary/informal-resolution/), such as a
-facilitated agreement, instead of an investigation. The 2020 framework requires both parties'
-voluntary written consent and does not allow informal resolution where an employee is accused of
+facilitated agreement, instead of an investigation. The regulations require both parties'
+voluntary written consent and do not allow informal resolution where an employee is accused of
 harassing a student.
 
 ## Step five: investigation
 
 An investigator gathers evidence: interviews with each party and with witnesses, messages,
-photographs, and records. Under the 2020 framework both parties get an equal opportunity to present
+photographs, and records. Under the regulations both parties get an equal opportunity to present
 witnesses and evidence and to inspect and respond to the evidence gathered. The investigator then
 writes an investigative report that summarizes the relevant evidence. The parties may respond to the
 report in writing before any hearing. The regulations set minimum periods for these reviews; check
 the current text for them.
 
-The investigator gathers and summarizes. Under the 2020 framework the investigator does not decide
+The investigator gathers and summarizes. Under the regulations the investigator does not decide
 the outcome.
 
 ## Step six: hearing and determination
 
-For universities and colleges, the 2020 framework requires a live hearing. A decision-maker who is
+For universities and colleges, the regulations require a live hearing. A decision-maker who is
 not the Title IX coordinator or the investigator presides. Each party's adviser may ask the other
 party and witnesses relevant questions, including challenging ones. The hearing must be recorded or
 transcribed.
 
 The decision-maker applies a standard of evidence that the policy names. Universities choose either
 [preponderance of the evidence](/glossary/preponderance-of-the-evidence/) or [clear and convincing
-evidence](/glossary/clear-and-convincing-evidence/), and must use the same standard for comparable
-cases. The result is a written determination that states the allegations, the procedural steps
-taken, the findings of fact, the conclusion on each allegation with reasons, any sanction, and any
-remedies for the complainant. Both parties receive it at the same time.
+evidence](/glossary/clear-and-convincing-evidence/), and must use the same standard for all formal
+complaints of sexual harassment, whether against students or employees. The result is a written
+determination that states the allegations, the procedural steps taken, the findings of fact, the
+conclusion on each allegation with reasons, any sanction, and any remedies for the complainant. Both
+parties receive it at the same time.
 
 A determination of "not responsible" means the standard was not met on the evidence gathered. It is
 not a finding that nothing happened. The difference between an allegation and a finding is covered
@@ -104,7 +105,7 @@ in [finding versus allegation](/glossary/finding-vs-allegation/).
 
 ## Step seven: appeal and closure
 
-Either party may appeal on grounds the policy lists. Under the 2020 framework these include
+Either party may appeal on grounds the policy lists. Under the regulations these include
 procedural irregularity that affected the outcome, new evidence that was not reasonably available,
 and a conflict of interest or bias on the part of a Title IX official. A different official decides
 the appeal. Once the appeal is decided or the time to appeal passes, the determination is final.
@@ -152,12 +153,13 @@ Each step produces records. Almost all of them are private.
   results in some categories of cases.
 
 A few related records are public. The university's policy and grievance procedures are published.
-Under the 2020 framework, the materials used to train Title IX staff must be posted on the
-university's website. The [annual security report](/glossary/annual-security-report/) describes
-disciplinary procedures for dating violence, domestic violence, sexual assault and stalking, and
-reports aggregate crime counts. Some universities publish annual Title IX reports with case counts
-and outcomes; these are voluntary or required by state law, and their categories vary. Records may
-surface later in a lawsuit or a federal investigation, often redacted.
+Under the regulations as they read in December 2026, the materials used to train Title IX staff must
+be posted on the university's website. The [annual security
+report](/glossary/annual-security-report/) describes disciplinary procedures for dating violence,
+domestic violence, sexual assault and stalking, and reports aggregate crime counts. Some
+universities publish annual Title IX reports with case counts and outcomes; these are voluntary or
+required by state law, and their categories vary. Records may surface later in a lawsuit or a
+federal investigation, often redacted.
 
 ## What this process is not
 
