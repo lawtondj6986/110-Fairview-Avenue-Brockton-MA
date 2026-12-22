@@ -13,9 +13,9 @@ in which it ends, so a year running from July of one year to June of the next ca
 year's number, though some organizations label it differently.
 
 The choice matters whenever figures are compared. Annual fundraising totals, endowment returns,
-budgets and Form 990 filings all follow the fiscal year. A Form 990 is labeled by the tax year in
-which the fiscal year began, which can make a filing appear to be a year older than the period it
-mostly covers.
+budgets and Form 990 filings all follow the fiscal year. A Form 990 covers the organization's
+fiscal year, so read the beginning and ending dates stated on the return and do not rely on the year
+in its label alone.
 
 A common confusion is to match a gift or payment to the wrong year. A pledge made in one fiscal year
 may be paid in several later ones, and a campaign total may span many fiscal years. When a document

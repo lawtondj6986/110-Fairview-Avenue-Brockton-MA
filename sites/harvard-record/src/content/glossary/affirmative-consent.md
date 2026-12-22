@@ -14,8 +14,9 @@ previous occasion or an existing relationship. A person who is incapacitated can
 
 Many colleges adopted this definition in their sexual misconduct policies during the 2010s, and some
 states require colleges to use it. Federal Title IX and Clery Act regulations do not impose any
-particular definition of consent. They leave the definition to institutions and to state law, while
-requiring that policies say what definition is used.
+particular definition of consent. They leave the definition to institutions and to state law. The
+Clery Act regulations require prevention programs to give the definition of consent in the
+applicable jurisdiction.
 
 The standard applies in campus disciplinary processes. It is usually not the test in criminal law,
 where most state statutes define sexual offenses through force, threat, incapacity or lack of

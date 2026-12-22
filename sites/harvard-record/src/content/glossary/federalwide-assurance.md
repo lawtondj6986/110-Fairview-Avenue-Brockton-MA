@@ -16,10 +16,11 @@ accept the assurance, will be reviewed by a registered institutional review boar
 according to federal rules. Each assurance has a number, and grant applications and IRB documents
 often cite it.
 
-The assurance names an institutional official who is responsible for compliance and lists the IRBs
-the institution relies on. Institutions may choose to apply the same protections to all of their
-human research regardless of funding. Whether they do is set out in their own policies, which are
-worth checking before assuming that an unfunded study had the same review.
+The assurance is signed by an individual authorized to act for the institution and to take on its
+obligations under the rule, and the institution designates the IRBs it relies on. Institutions may
+choose to apply the same protections to all of their human research regardless of funding. Whether
+they do is set out in their own policies, which are worth checking before assuming that an unfunded
+study had the same review.
 
 An FWA is a promise, not a certificate of good practice. Having one does not show that a particular
 study was reviewed or approved. Research that receives no federal funding may fall outside the

@@ -14,7 +14,7 @@ In-kind gifts take more work to accept than cash. Gift acceptance policies usual
 whether the institution can use, maintain or sell the item, and whether it carries costs or
 liabilities, as real estate often does. The institution records the gift at an estimated fair value.
 For the donor's tax purposes, valuation is the donor's responsibility, and U.S. tax rules require a
-qualified independent appraisal for non-cash contributions above certain amounts. The institution
+qualified appraisal for non-cash contributions above certain amounts. The institution
 acknowledges receipt and describes the item but generally does not state a value on the receipt.
 
 In-kind support is easy to overlook when tracing a relationship. Travel, hospitality, use of a

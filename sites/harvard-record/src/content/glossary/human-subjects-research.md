@@ -6,7 +6,7 @@ aliases: ["human research", "research involving human participants", "Common Rul
 related: ["institutional-review-board", "research-participant", "exempt-research", "informed-consent", "de-identification"]
 links:
   - label: "45 CFR 46.102 (definitions)"
-    url: "https://www.ecfr.gov/current/title-45/section-46.102"
+    url: "https://www.law.cornell.edu/cfr/text/45/46.102"
 ---
 
 Human subjects research is the regulatory term for research that involves people in a way that
@@ -23,7 +23,7 @@ and devices. Institutions often extend the same protections to privately funded 
 policy.
 
 The definition has edges. Work with samples or data that cannot be linked to individuals may fall
-outside it. So may quality improvement, journalism and some oral history. Scientists who study
-themselves, or who collect samples informally from colleagues, friends or donors, are not thereby
-outside the rules. Institutions generally expect the determination to be made by their review
-office, not by the researcher.
+outside it. The rule also deems some activities not to be research, including some journalism, oral
+history and public health surveillance. Scientists who study themselves, or who collect samples
+informally from colleagues, friends or donors, are not thereby outside the rules. Check the
+institution's own policy for who makes the determination.

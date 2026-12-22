@@ -14,9 +14,9 @@ generations.
 
 Somatic editing is treated by regulators much like other new therapies. It goes through clinical
 trials, and some treatments have been approved. Heritable germline editing in humans is in a
-different position. It is prohibited or tightly restricted in many countries, and in the United
-States federal law has barred the Food and Drug Administration from reviewing applications for
-clinical studies that involve creating a pregnancy from an intentionally edited embryo. Scientific
+different position. It is prohibited or tightly restricted in many countries. In the United States,
+federal restrictions have applied to clinical studies that involve creating a pregnancy from an
+intentionally edited embryo, so check the current law. Scientific
 bodies have said that it is not yet safe enough to attempt and that there is no broad societal
 agreement on whether to permit it.
 

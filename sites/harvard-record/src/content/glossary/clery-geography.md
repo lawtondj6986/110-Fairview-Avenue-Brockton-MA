@@ -11,7 +11,8 @@ statistics. It has three categories. On-campus means buildings and property the 
 controls within the same reasonably contiguous area and uses for its educational purposes, including
 residence halls, which are also reported as a separate subset. Noncampus means property owned or
 controlled by an officially recognized student organization, or property the institution owns or
-controls and uses for its educational purposes that is not within the main campus area. Public
+controls, uses for its educational purposes, and that is frequently used by students and is not
+within the main campus area. Public
 property means streets, sidewalks, parking facilities and similar public land within the campus or
 immediately adjacent to and accessible from it.
 

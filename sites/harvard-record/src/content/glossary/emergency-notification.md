@@ -20,7 +20,7 @@ the whole campus or to the affected segment. Institutions must describe their pr
 annual security report and test them at least once a year.
 
 The trigger is broader than for a timely warning. A timely warning concerns Clery crimes that have
-already been reported and pose a continuing threat. An emergency notification concerns any immediate
-danger, criminal or not. If an institution sends an emergency notification about an event, it does
-not have to issue a separate timely warning about the same circumstances, though it must provide
-follow-up information as needed.
+already been reported and that the institution considers a threat to students and employees. An
+emergency notification concerns any immediate danger, criminal or not. If an institution sends an
+emergency notification about an event, it does not have to issue a separate timely warning about the
+same circumstances, though it must provide follow-up information as needed.

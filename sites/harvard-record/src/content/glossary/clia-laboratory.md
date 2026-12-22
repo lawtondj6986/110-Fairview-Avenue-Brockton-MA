@@ -6,7 +6,7 @@ aliases: ["CLIA-certified laboratory", "Clinical Laboratory Improvement Amendmen
 related: ["clinical-grade-vs-research-grade-sequencing", "incidental-findings", "direct-to-consumer-genetic-test"]
 links:
   - label: "42 CFR Part 493 (laboratory requirements)"
-    url: "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-493"
+    url: "https://www.law.cornell.edu/cfr/text/42/part-493"
 ---
 
 A CLIA laboratory is one that holds a certificate under the Clinical Laboratory Improvement

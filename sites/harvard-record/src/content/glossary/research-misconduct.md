@@ -6,7 +6,7 @@ aliases: ["scientific misconduct", "fabrication", "falsification", "plagiarism",
 related: ["questionable-research-practices", "research-integrity-officer", "retraction", "protocol-deviation", "publication-ethics"]
 links:
   - label: "42 CFR Part 93 (Public Health Service policies on research misconduct)"
-    url: "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-H/part-93"
+    url: "https://www.law.cornell.edu/cfr/text/42/part-93"
 ---
 
 Research misconduct has a specific meaning in U.S. federal policy. It is fabrication, falsification

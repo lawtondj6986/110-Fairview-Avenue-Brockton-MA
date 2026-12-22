@@ -5,8 +5,8 @@ category: "Campus safety"
 aliases: ["Hate crime statistics", "Bias-motivated crime", "Bias category"]
 related: ["clery-act", "annual-security-report", "clery-geography", "unfounded-crime-report", "daily-crime-log"]
 links:
-  - label: "34 CFR 668.46"
-    url: "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-D/section-668.46"
+  - label: "34 C.F.R. § 668.46"
+    url: "https://www.law.cornell.edu/cfr/text/34/668.46"
 ---
 
 Under the Clery Act, colleges must report hate crimes in their annual security report alongside

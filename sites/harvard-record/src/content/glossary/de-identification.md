@@ -6,7 +6,7 @@ aliases: ["anonymization", "coding", "pseudonymization"]
 related: ["re-identification-risk", "genetic-database", "biobank", "redaction"]
 links:
   - label: "45 CFR 164.514 (HIPAA de-identification standard)"
-    url: "https://www.ecfr.gov/current/title-45/section-164.514"
+    url: "https://www.law.cornell.edu/cfr/text/45/164.514"
 ---
 
 De-identification is the process of removing or obscuring details that connect data to specific

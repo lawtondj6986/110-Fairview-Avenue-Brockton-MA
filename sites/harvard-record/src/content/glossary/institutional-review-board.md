@@ -6,7 +6,7 @@ aliases: ["IRB", "research ethics committee", "ethics review board"]
 related: ["human-subjects-research", "informed-consent", "research-protocol", "exempt-research", "belmont-report"]
 links:
   - label: "45 CFR Part 46 (Protection of Human Subjects)"
-    url: "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46"
+    url: "https://www.law.cornell.edu/cfr/text/45/part-46"
 ---
 
 An institutional review board (IRB) is a committee that reviews proposed research involving people

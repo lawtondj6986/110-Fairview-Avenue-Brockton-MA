@@ -5,7 +5,7 @@ category: "Research ethics"
 related: ["consent-form", "open-consent", "institutional-review-board", "undue-influence-in-research", "research-participant"]
 links:
   - label: "45 CFR 46.116 (general requirements for informed consent)"
-    url: "https://www.ecfr.gov/current/title-45/section-46.116"
+    url: "https://www.law.cornell.edu/cfr/text/45/46.116"
 ---
 
 Informed consent is the process by which a person agrees to take part in research, or to undergo a

@@ -13,9 +13,10 @@ date it was reported, and the disposition of the complaint if known.
 
 An entry must be made within two business days of the report. The log for the most recent sixty days
 must be open to public inspection during normal business hours, and older portions must be made
-available within two business days of a request. An institution may temporarily withhold an entry
-where disclosure would jeopardize an ongoing investigation or a person's safety, and must not
-include information that identifies a victim.
+available within two business days of a request. An institution may temporarily withhold
+information where there is clear and convincing evidence that release would jeopardize an ongoing
+criminal investigation or a person's safety. An entry is not required where disclosure is
+prohibited by law or would jeopardize the victim's confidentiality.
 
 The log is broader than the annual statistics in two ways. It includes all reported crimes, not only
 the offenses the Clery Act lists, and it covers the department's patrol area as well as Clery

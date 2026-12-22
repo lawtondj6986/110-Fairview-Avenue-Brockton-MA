@@ -13,12 +13,12 @@ domestic violence, sexual assault and stalking to be accompanied by an advisor o
 any related meeting or proceeding. The institution may limit what advisors can do, as long as the
 limits apply equally to both parties.
 
-The 2020 Title IX regulations gave the advisor a larger role in postsecondary hearings: the advisor,
-not the party, conducts cross-examination, and the institution must provide one at no cost to a
-party who does not have one for the hearing. Many institutions keep a list of trained staff or
-volunteers who can serve.
+The Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, gives the advisor a
+larger role in postsecondary hearings: the advisor, not the party, conducts cross-examination, and
+the institution must provide one at no cost to a party who does not have one at the hearing. Many
+institutions keep a list of trained staff or volunteers who can serve.
 
-An advisor is not necessarily a lawyer, and is not the same as a confidential advocate, whose role is
-support and whose communications may be privileged. Advisors usually may not speak for the party
-except during questioning. The rules have changed several times and institutions' own policies vary,
-so check the current versions.
+An advisor is not necessarily a lawyer, and is not the same as a confidential advocate, whose role
+is support and whose communications may be privileged. Advisors usually may not speak for the party
+except during questioning. Part 106 was amended in 2020, 2024 and on 29 September 2026, and
+institutions' own policies vary, so check the current text.

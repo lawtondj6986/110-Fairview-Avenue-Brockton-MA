@@ -8,7 +8,7 @@ links:
   - label: "ORI website"
     url: "https://ori.hhs.gov"
   - label: "42 CFR Part 93"
-    url: "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-H/part-93"
+    url: "https://www.law.cornell.edu/cfr/text/42/part-93"
 ---
 
 The Office of Research Integrity, or ORI, oversees research misconduct proceedings involving funding
@@ -20,8 +20,7 @@ Institutions carry out the fact-finding themselves, through an assessment, an in
 warranted, an investigation. They then report to ORI, which reviews the institution's work and may
 make its own finding. When ORI makes a finding, it can impose administrative actions such as a period
 of supervision on future federal research or exclusion from federal funding, and it publishes a
-notice of the case summary in the Federal Register and on its website. The rules were revised in
-recent years, so the current text should be checked.
+case summary. The rules were revised in recent years, so the current text should be checked.
 
 ORI does not cover research funded by other agencies, such as the National Science Foundation, which
 have their own offices. It does not handle human subjects protection, which is the role of the

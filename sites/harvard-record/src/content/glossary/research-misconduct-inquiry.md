@@ -15,9 +15,9 @@ misconduct occurred.
 
 If the inquiry finds that an investigation is warranted, the institution must notify the Office of
 Research Integrity and begin a formal investigation, which weighs the evidence and reaches findings.
-Respondents are informed and given an opportunity to comment at each stage. Many institutions apply
-the same staged process to all research, whatever its funding. The federal rules were revised
-recently, and timelines and terms in older documents may differ, so check the current text.
+Respondents are given notice and a chance to comment. Many institutions apply the same staged
+process to all research, whatever its funding. The federal rules were revised recently, and
+timelines and terms in older documents may differ, so check the current text.
 
 An inquiry is not a finding, and an investigation is not yet a conclusion. Reporting that a
 researcher was "under investigation" when only an inquiry was opened overstates the record.

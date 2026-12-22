@@ -15,9 +15,9 @@ educationally disadvantaged persons.
 
 Added safeguards take several forms. Children generally take part only with a parent's permission
 and, where they are capable of it, their own assent. Research with prisoners is limited to certain
-categories and requires a prisoner representative in the review. For adults who cannot consent, a
-legally authorized representative may decide. Boards may require independent consent monitors or
-limits on the level of risk allowed.
+categories, and the reviewing board must include a prisoner or a prisoner representative. For adults
+who cannot consent, a legally authorized representative may decide. Boards may require independent
+consent monitors or limits on the level of risk allowed.
 
 Current thinking treats vulnerability as depending on the situation as well as on group membership.
 Students, employees and trainees can be vulnerable in relation to a study run by someone with power

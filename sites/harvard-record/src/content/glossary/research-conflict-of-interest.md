@@ -6,7 +6,7 @@ aliases: ["financial conflict of interest", "FCOI", "competing interest", "insti
 related: ["research-financial-disclosure", "authorship", "publication-ethics", "undue-influence-in-research", "investigator-initiated-study"]
 links:
   - label: "42 CFR Part 50, Subpart F (objectivity in research)"
-    url: "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-D/part-50/subpart-F"
+    url: "https://www.law.cornell.edu/cfr/text/42/part-50/subpart-F"
 ---
 
 A conflict of interest in research exists when a secondary interest could improperly influence

@@ -5,8 +5,8 @@ category: "Fundraising and development"
 aliases: ["Overhead", "Facilities and administrative costs", "F&A costs", "Indirect cost recovery"]
 related: ["gift-grant-sponsored-research", "sponsored-programs-office", "principal-investigator", "decentralized-budgeting"]
 links:
-  - label: "2 CFR Part 200 (Uniform Guidance)"
-    url: "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200"
+  - label: "2 C.F.R. Part 200 (Uniform Guidance)"
+    url: "https://www.law.cornell.edu/cfr/text/2/part-200"
 ---
 
 Indirect costs, formally called facilities and administrative (F&A) costs and informally called

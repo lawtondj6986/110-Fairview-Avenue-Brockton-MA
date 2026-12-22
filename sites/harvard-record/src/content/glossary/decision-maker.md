@@ -11,13 +11,14 @@ evidence and decides whether the respondent is responsible under the institution
 the stated standard of evidence. The role may be filled by a trained staff member, an outside
 professional or a panel of faculty, staff and sometimes students.
 
-The 2020 Title IX regulations required that the decision-maker be a different person from the Title
-IX coordinator and the investigator, ending what was called the single-investigator model for those
-cases. The 2024 regulations would have allowed one person to investigate and decide again, but they
-were vacated in early 2025. Institutions also use separate decision-makers on appeal. Rules change,
-so readers should check current regulations and the institution's own policy.
+The Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, requires that the
+decision-maker be a different person from the Title IX coordinator and the investigator. That rules
+out what was called the single-investigator model for those cases. The decision-maker on appeal must
+be a different person again. Part 106 was amended in 2020, 2024 and on 29 September 2026, so an
+older policy may reflect a different rule. Readers should check the current regulations and the
+institution's own policy.
 
-A decision-maker's written determination is usually the document that states findings, reasoning
-and any sanction. It is distinct from the investigation report, which gathers and summarizes evidence
+A decision-maker's written determination is usually the document that states findings, reasoning and
+any sanction. It is distinct from the investigation report, which gathers and summarizes evidence
 but, in many processes, does not decide. A finding of responsibility reflects the decision-maker's
 assessment under a campus standard, not a legal judgment by a court.

@@ -21,7 +21,8 @@ trauma-informed.
 The approach is a matter of method. It does not mean that an account is presumed to be true, that
 inconsistencies are ignored, or that the accused person's rights are reduced. Critics have argued
 that some training materials overstated the science on trauma and memory and encouraged
-investigators to treat gaps or contradictions as confirmation. Current regulations require that
-training materials not rely on sex stereotypes and that they promote impartial investigations. An
+investigators to treat gaps or contradictions as confirmation. The Title IX regulation at 34 C.F.R.
+§ 106.45, as it read in December 2026, requires that training materials not rely on sex stereotypes
+and that they promote impartial investigations and adjudications. Check the current text. An
 institution's statement that its process is trauma-informed describes an intention and says little
 about how a particular case was handled.

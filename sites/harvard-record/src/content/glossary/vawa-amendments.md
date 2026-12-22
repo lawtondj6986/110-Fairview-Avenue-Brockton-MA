@@ -7,8 +7,8 @@ related: ["clery-act", "dating-violence", "domestic-violence", "stalking", "sexu
 ---
 
 The Violence Against Women Reauthorization Act of 2013 amended the Clery Act. The campus provisions
-are often called the Campus SaVE Act. The Department of Education's implementing regulations took
-effect in 2015.
+are often called the Campus SaVE Act. The Department of Education published implementing regulations
+on 20 October 2014.
 
 The amendments did three main things. They added dating violence, domestic violence and stalking to
 the offenses an institution must count and report, alongside sexual assault. They required the
@@ -20,7 +20,6 @@ campaigns, covering topics such as the definition of consent in the local jurisd
 options for bystander intervention. Institutions must give anyone who reports one of these offenses
 a written explanation of their rights and options.
 
-These requirements sit beside Title IX and are separate from it. They come from a different statute,
-are enforced by a different office of the Department of Education, and apply to these four offenses
-wherever Title IX procedures may or may not reach. An institution must satisfy both sets of rules at
-once.
+These requirements sit beside Title IX and are separate from it. They come from a different statute
+and apply to these four offenses whether or not Title IX procedures reach the conduct. An
+institution must satisfy both sets of rules at once.
