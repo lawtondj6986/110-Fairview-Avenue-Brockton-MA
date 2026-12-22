@@ -17,11 +17,11 @@ export const hms: TimelineEvent[] = [
     cites: [{ id: 'crimson-2025-bloomberg-emails' }],
   },
   {
-    date: 'After 2008', iso: '2009',
+    date: '2010 to 2015', iso: '2010',
     title: '$2 million from introduced donors',
-    body: 'The Crimson reported that, according to Harvard’s 2020 review, donors whom Epstein had introduced gave $2 million to support Professor Church’s work, and that the review did not find evidence that Epstein “directed” those donations. The General Counsel’s cover letter says the donors told the review the gifts were their own independent decisions and made with their own money. The sources read do not give the date of the gift, except that the Boston Globe places it in 2014.',
+    body: 'Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein had introduced provided $2 million to support Professor Church’s work. It says the donors denied that Epstein directed their donations to Harvard, and that its review did not reveal anything to establish that the money came from Epstein. The report does not give the date of the gift; it quotes a Medical School development email about it dated 17 December 2014, and the Boston Globe places the gift in 2014.',
     kind: 'funding', state: 'verified',
-    cites: [{ id: 'crimson-2020-report' }, { id: 'bacow-2020' }, { id: 'globe-2026-spotlight' }, { id: 'harvard-2020-report' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 15' }, { id: 'bacow-2020' }, { id: 'globe-2026-spotlight' }],
   },
   {
     date: 'July 2012', iso: '2012-07',

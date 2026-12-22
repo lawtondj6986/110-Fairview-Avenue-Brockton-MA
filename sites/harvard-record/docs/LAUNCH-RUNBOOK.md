@@ -9,11 +9,14 @@ can do them.
    domain registrar, add email forwarding from that address to an inbox that is read daily. Send a test
    message and confirm it arrives. If a different address is wanted, change `correctionsEmail` in
    `src/config.ts` and rebuild.
-2. **Open Harvard's 2020 report yourself.** Automated access is refused, so the site's statements about
-   it rest on documents that quote it. Read the figures on the home page against the report:
-   $9,179,000 (1998 to 2007), no gifts accepted after the 2008 conviction, more than 40 visits
-   (2010 to 2018). The methodology page says the publisher reads the principal sources before
-   publication.
+2. **Open Harvard's 2020 report yourself.** The report was read in full on 22 December 2026 in the copy
+   the Boston Globe posted on DocumentCloud (the address is in the register note), and the site's
+   statements about it now cite its pages. Harvard's own address for the report still refuses automated
+   access, so open that address in a browser, confirm it serves the same 27-page document, and read the
+   figures on the home page against it: $9,179,000 (1998 to 2007, p. 3), no gifts accepted after the
+   2008 conviction (p. 3), more than 40 visits (2010 to 2018, pp. 4 and 18), $7.5 million and
+   $2 million from introduced donors (2010 to 2015, p. 3). The methodology page says the publisher
+   reads the principal sources before publication.
 3. **Decide knowingly on the risks that remain open:** no lawyer has read the pages; no right-of-reply
    letter has been sent (drafts are in `docs/right-of-reply/`); the domain contains the University's
    name. Record the decision and the date in `docs/progress/`.

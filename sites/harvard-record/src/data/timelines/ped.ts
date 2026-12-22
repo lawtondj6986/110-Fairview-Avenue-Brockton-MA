@@ -3,67 +3,67 @@ import type { TimelineEvent } from '../timelines.ts';
 /**
  * Program for Evolutionary Dynamics: funding, access and institutional response.
  *
- * Harvard's 2020 report could not be read directly. Statements about it are cited to
- * documents that reproduce or quote it: the President's message with the General
- * Counsel's cover letter (bacow-2020), Harvard Magazine (hm-2020-report) and the
- * Crimson (crimson-2020-report, crimson-2020-nowak-leave).
+ * Harvard's 2020 report (harvard-2020-report) was read in full on 22 December 2026 and
+ * is cited directly, with page numbers. The President's message with the General
+ * Counsel's cover letter (bacow-2020) is cited for the letters' own wording, and
+ * Harvard Magazine and the Crimson for what they add.
  */
 export const ped: TimelineEvent[] = [
   {
     date: '1998 to 2007', iso: '1998',
     title: 'Gifts to Harvard total $9,179,000',
-    body: 'The General Counsel’s cover letter says Epstein donated $9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007, typically between $10,000 and $200,000. The President’s letter gives the same total as “$9.1 million” between 1998 and 2008. This is the figure for all of Harvard, not for the Program alone. The Crimson reported, from the report, that there were 22 gifts and that $736,000 was given after his 2006 arrest and before his 2008 conviction.',
+    body: 'Harvard’s 2020 report found that between 1998 and 2007 Epstein made $9,179,000 in gifts to Harvard to support faculty members and programs. The President’s letter gives the same total as “$9.1 million” between 1998 and 2008. This is the figure for all of Harvard, not for the Program alone. The report counts 22 gifts between 1998 and 2006, totalling $8,443,000, and four more, totalling $736,000, accepted between July 2006 and 1 July 2007.',
     kind: 'funding', state: 'verified',
-    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 5, 10' }, { id: 'bacow-2020' }],
   },
   {
     date: '2003', iso: '2003',
     title: 'A $6.5 million gift helps create the Program',
-    body: 'The cover letter says Epstein made one gift of $6.5 million in 2003 “to help create” the Program for Evolutionary Dynamics, directed by Professor Martin Nowak. Harvard Magazine’s account of the report places the Program’s offices at One Brattle Square in Harvard Square.',
+    body: 'The report says Epstein made a $6.5 million gift in 2003 “to help create” the Program for Evolutionary Dynamics, led by Professor Martin Nowak, whom Harvard recruited from the Institute for Advanced Study in Princeton. It places the Program’s offices in a private office building at One Brattle Square in Harvard Square.',
     kind: 'funding', state: 'verified',
-    cites: [{ id: 'bacow-2020' }, { id: 'hm-2020-report' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 5, 19' }, { id: 'bacow-2020' }],
   },
   {
     date: '2005 to 2006', iso: '2005',
     title: 'Visiting Fellow in the Department of Psychology',
-    body: 'Epstein was appointed a Visiting Fellow in 2005 on a department chair’s recommendation. The review concluded that he lacked the academic qualifications Visiting Fellows typically have. He was readmitted for 2006–07 and withdrew following his arrest.',
+    body: 'Epstein was admitted as a Visiting Fellow for 2005–06 on a department chair’s recommendation. The report concluded that he lacked the academic qualifications Visiting Fellows typically possess. He was admitted again for 2006–07 and, the report understood, was asked in September 2006 to withdraw as a result of his arrest, and did so.',
     kind: 'access', state: 'verified',
-    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 5–9' }, { id: 'bacow-2020' }],
   },
   {
-    date: '2008', iso: '2008',
+    date: '2007 to 2008', iso: '2008',
     title: 'President Faust decides Harvard should take no more gifts',
-    body: 'The cover letter says that in 2008, shortly after taking office, President Drew Faust was asked to consider a new gift from Epstein and, after being briefed on the allegations against him, determined that Harvard should no longer accept gifts from him. The Crimson, citing the report, places the decision between 1 July 2007 and November 2008. The review found that Harvard accepted no donations from Epstein after his 2008 conviction.',
+    body: 'The report says that after taking office on 1 July 2007 President Drew Faust learned that Epstein planned another donation and, after being briefed about him, concluded that Harvard should no longer accept gifts from him. It could not determine the date, but records indicate it was no later than November 2008. The cover letter dates the decision to 2008. The report found that Harvard accepted no gifts from Epstein after his 2008 conviction.',
     kind: 'response', state: 'verified',
-    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 10' }, { id: 'bacow-2020' }],
   },
   {
-    date: 'After 2008', iso: '2009',
+    date: '2010 to 2015', iso: '2010',
     title: 'Donors Epstein introduced give $7.5 million for Nowak’s work',
-    body: 'The review found that after his conviction Epstein continued efforts to interest other donors in research at Harvard. The Crimson reported that donors he introduced gave $7.5 million to support Professor Nowak’s work and $2 million to support a Harvard Medical School professor’s. The Boston Globe’s account of the report places the gifts between 2010 and 2015. For one donor, the review established that Epstein or his associates helped to facilitate the gift transactions. Both donors told the review that the decisions and the money were their own, and the review found nothing to establish the contrary. It also found that development officers knew of Epstein’s continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.',
+    body: 'The report found that between 2010 and 2015 donors whom Epstein introduced to Professor Nowak provided $7.5 million to support his work: $500,000 from a foundation in September 2010, and $2 million in November 2011, $4 million in December 2014 and $1 million in October 2015 from Leon and Debra Black or the Black Family Foundation. Donors he introduced gave a further $2 million to support a Harvard Medical School professor’s work. The report says Epstein’s accountant and other staff played a role in facilitating the Black donations. Both donors’ representatives told the review the money was the donors’ own, and the report says its review did not reveal anything to establish that it came from Epstein. It says development staff at the Medical School and the Faculty of Arts and Sciences knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so.”',
     kind: 'funding', state: 'verified',
-    cites: [{ id: 'bacow-2020' }, { id: 'crimson-2020-report' }, { id: 'globe-2020-seven-things' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 13–15' }, { id: 'bacow-2020' }],
   },
   {
     date: '2010 to 2018', iso: '2010',
     title: 'More than 40 visits; access cards, keypad code and an office key',
-    body: 'The review could not determine a precise number but understood that Epstein visited the Program’s offices more than 40 times in this period. The Crimson reported, from the report, six visits in 2018, at least one in October. Harvard Magazine quotes the report: before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and the Program also gave them the keypad code; they also had a key to Office 610, which it called “Jeffrey’s Office”. Professor Nowak told the review the office was only nominally Epstein’s and was a visitor’s office. The report records that others who worked there believed it was reserved for Epstein’s use.',
+    body: 'The report could not determine a precise number but says it is likely that Epstein visited the Program’s offices more than 40 times in this period, including visits as recently as October 2018; its table gives six likely visits in 2018. Before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and the Program also gave them the keypad code; they also had a key to Office 610, which the Program informally called “Jeffrey’s Office”. In 2017, when Harvard installed a card reader system, the Program’s Chief Administrative Officer sent two visitor access cards to an assistant of Epstein. Professor Nowak told the review the office was only nominally Epstein’s and was a visitor’s office. The report records that others who worked there believed it was reserved for Epstein’s use.',
     kind: 'access', state: 'verified',
-    cites: [{ id: 'bacow-2020' }, { id: 'hm-2020-report' }, { id: 'crimson-2020-report' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 4, 17–20' }, { id: 'bacow-2020' }],
   },
   {
     date: '2013', iso: '2013',
     title: 'Dean declines a faculty request to reconsider',
-    body: 'Several faculty members asked Harvard to reconsider accepting donations from Epstein. Michael D. Smith, then Dean of the Faculty of Arts and Sciences, reached the same conclusion as President Faust and denied the request.',
+    body: 'The report says “a few faculty members” asked Harvard to reconsider the decision not to accept contributions from Epstein. In its detailed account, the chair of the Mathematics Department approached the development office about soliciting Epstein for further support for Professor Nowak’s work. Michael D. Smith, then Dean of the Faculty of Arts and Sciences, independently concluded that the Faculty should not seek or accept gifts from him, and declined to bring the request to the Gift Policy Committee.',
     kind: 'response', state: 'verified',
-    cites: [{ id: 'bacow-2020' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 11–12' }, { id: 'bacow-2020' }],
   },
   {
-    date: '2014', iso: '2014',
+    date: '2013 to 2014', iso: '2014',
     title: 'Program website carries a page about Epstein',
-    body: 'The Crimson reported, from the report, that Epstein’s publicist asked the Program to post links to his foundations’ websites, and in 2014 asked for a full page about him, and that Professor Nowak approved both requests. The sources read do not date the links. In October 2014 sexual assault survivor advocates contacted the Program and President Faust’s office about the page, and the Program took it down. The Crimson reported that the investigators found no evidence that University or Faculty administrators knew about the postings.',
+    body: 'The report found that in 2013 Epstein’s publicist asked the Program to post links to his foundations’ websites on its Harvard website, and in 2014 asked Professor Nowak to feature Epstein in a full page, and that Professor Nowak approved each request. It says one of the linked sites falsely stated that Epstein’s foundation had given Harvard $35 million. In October 2014 sexual assault survivor advocates contacted the Program and President Faust’s office about the page, and the Program took it down. The report found no evidence that University or Faculty leadership knew about the postings.',
     kind: 'access', state: 'verified',
-    cites: [{ id: 'crimson-2020-report' }, { id: 'hm-2020-report' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 4, 21–23' }],
   },
   {
     date: '12 September 2019', iso: '2019-09-12',

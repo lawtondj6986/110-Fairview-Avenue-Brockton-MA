@@ -81,7 +81,9 @@ test('setClaimChecked rejects unknown ids', () => {
 test('the edit helpers work on the real data files without changing anything else', () => {
   const src = readFileSync(new URL('../src/data/sources.ts', import.meta.url), 'utf8');
   const out = setSourceChecked(src, 'harvard-2020-report', '2026-11-25');
-  assert.equal(out.length, src.length + "    checked: '2026-11-25',\n".length);
+  // The report was read on 22 December 2026 and now carries a check date, in which case the date is replaced, not added.
+  const sblock = src.slice(src.indexOf("'harvard-2020-report': {")); const shad = /checked:/.test(sblock.slice(0, sblock.indexOf('\n  },')));
+  assert.equal(out.length, src.length + (shad ? 0 : "    checked: '2026-11-25',\n".length));
   const cl = readFileSync(new URL('../src/data/claims.ts', import.meta.url), 'utf8');
   const out2 = setClaimChecked(cl, 'G-03', '2026-11-25');
   // G-03 may already carry a check date, in which case the date is replaced, not added.

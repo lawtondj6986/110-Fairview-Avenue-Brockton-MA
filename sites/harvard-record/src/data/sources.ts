@@ -27,12 +27,13 @@ export const sources: Record<string, Source> = {
   'harvard-2020-report': {
     title: 'Report Concerning Jeffrey E. Epstein’s Connections to Harvard University',
     publisher: 'Harvard University, Office of the General Counsel',
-    date: '2020-05-01',
+    author: 'Diane E. Lopez, Harvard University Vice President and General Counsel; Ara B. Gershengorn, Harvard University Attorney; Martin F. Murphy, Foley Hoag LLP',
+    date: '2020-05',
     url: 'https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf',
     grade: 'A1',
     topic: 'Harvard',
-    note: 'Could not be downloaded for the December 2026 check. Never cited alone: statements about it rest on bacow-2020, hm-2020-report and crimson-2020-report.',
-    unreadable: 'The publisher’s site refused automated access on 15 December 2026. Facts from this report are cited to documents that quote it; a person needs to open it to confirm them.',
+    note: '27 pages. The title page is dated May 2020 and names three authors; Harvard released the report on 1 May 2020. Read in full on 22 December 2026, footnotes included, in the copy posted by the Boston Globe on DocumentCloud (https://s3.amazonaws.com/s3.documentcloud.org/documents/6880926/HarvardEpsteinReport.pdf). Harvard’s own address for the report, given above, could not be opened: it refuses automated readers. Page references on this site are to the report’s own page numbers, which run from the title page as page 1.',
+    checked: '2026-12-22',
   },
   'bacow-2020': {
     title: 'Report Regarding Jeffrey Epstein’s Connections to Harvard',
@@ -42,7 +43,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard',
     grade: 'A1',
     topic: 'Harvard',
-    note: 'The President’s message of 1 May 2020. It reproduces in full the General Counsel’s cover letter, which is the closest text to the report that this site has read.',
+    note: 'The President’s message of 1 May 2020. It reproduces in full the General Counsel’s cover letter, which summarises the report. The report itself is a separate entry (harvard-2020-report). Cited for the letters’ own wording and for the $200,937, which the report does not mention.',
     checked: '2026-12-18',
   },
   'hm-2020-report': {
@@ -130,7 +131,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Quotes and summarises the report. Date taken from the URL. Refers to “22 gifts”; a 2026 Crimson article says 26.',
+    note: 'Quotes and summarises the report. Date taken from the URL. Refers to “Epstein’s 22 gifts to Harvard” as including “a $736,000 donation”; the report counts 22 gifts before the charges became public and four further gifts totalling $736,000 (pp. 5 and 10). Refers to “his September 2006 arrest”; the report dates to September 2006 the request that he withdraw as a Visiting Fellow, not the arrest.',
     checked: '2026-12-22',
   },
   'crimson-2021-nowak': {
@@ -612,7 +613,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/4/30/epstein-rugby-donation/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'From documents obtained by the Crimson and Pablo Torre Finds Out. Date taken from the URL. Says the 2020 report acknowledged 26 gifts between 1997 and 2008; the Crimson’s 2020 account says 22.',
+    note: 'From documents obtained by the Crimson and Pablo Torre Finds Out. Date taken from the URL. Says the 2020 report acknowledged 26 gifts between 1997 and 2008. The report counts 22 gifts and four more, which makes 26, and dates them from 1998 to 2007 (pp. 3, 5 and 10).',
     checked: '2026-12-18',
   },
   'crimson-2026-open-letter': {
@@ -1719,7 +1720,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was not read.',
+    note: 'Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was read on 22 December 2026, and the passages are now cited to it; the Globe’s version of the footnote and of the application has a comma that the report’s does not, and omits the footnote’s last sentence.',
     checked: '2026-12-22',
   },
   'globe-2020-seven-things': {
@@ -1730,7 +1731,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2020/05/01/metro/7-things-know-about-report-jeffrey-epsteins-ties-harvard/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Boston Globe summary of Harvard’s report, published the day it was released. Cited for its statement that four gifts totalling $736,000 came after the 2006 arrest, for the period 2010 to 2015 it gives for the introduced donors’ gifts, for the years 2013 and 2014 it gives for the publicist’s requests, and for sentences it quotes from the report. The report itself was not read. The Globe’s text has two typing slips (“links links”, “ended ended”) that are not reproduced.',
+    note: 'Boston Globe summary of Harvard’s report, published the day it was released. Cited for its statement that four gifts totalling $736,000 came after the 2006 arrest, for the period 2010 to 2015 it gives for the introduced donors’ gifts, for the years 2013 and 2014 it gives for the publicist’s requests, and for sentences it quotes from the report. The report itself was read on 22 December 2026 and those points are now cited to it directly. The Globe’s text has two typing slips (“links links”, “ended ended”) that are not reproduced.',
     checked: '2026-12-22',
   },
   'globe-2021-nowak-sanctions': {

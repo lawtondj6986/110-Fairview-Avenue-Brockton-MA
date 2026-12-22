@@ -73,11 +73,11 @@ export const faq: { section: string; items: Faq[] }[] = [
     items: [
       {
         q: 'Did Harvard take money from Jeffrey Epstein after his 2008 conviction?',
-        a: '<p>Harvard’s 2020 review found that it did not. The review counted $9,179,000 in gifts, made between 1998 and 2007; the President’s letter gives the total as $9.1 million between 1998 and 2008. The review also found that Epstein visited one research program’s offices more than 40 times between 2010 and 2018, and that he continued efforts to interest other donors in supporting research at Harvard. See the <a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a> and <a href="/donor-pathways/">donor pathways</a> pages.</p>',
+        a: '<p>Harvard’s 2020 report found that it did not (p. 3). The report counted $9,179,000 in gifts, made between 1998 and 2007; the President’s letter gives the total as $9.1 million between 1998 and 2008. Four of those gifts, totalling $736,000, were accepted after the charges against him became public in 2006 and before 1 July 2007 (p. 10). The report also found that Epstein likely visited one research program’s offices more than 40 times between 2010 and 2018, and that between 2010 and 2015 donors he introduced gave money to support two professors’ work (pp. 3 and 4). See the <a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a> and <a href="/donor-pathways/">donor pathways</a> pages.</p>',
       },
       {
         q: 'What is an “introduced donor”?',
-        a: '<p>A donor who was introduced to a faculty member or program by a third person. The Crimson reported, from Harvard’s 2020 report, that donors Epstein introduced gave $7.5 million to support one professor’s work and $2 million to support another’s. The General Counsel’s letter says both donors told the review the gifts were their own independent decisions and their own money, and that the review found nothing to the contrary. It also says that for one of the two donors, Epstein or his associates helped to facilitate the gift transactions. See <a href="/donor-pathways/">donor pathways</a>.</p>',
+        a: '<p>A donor who was introduced to a faculty member or program by a third person. Harvard’s 2020 report found that between 2010 and 2015 donors Epstein introduced gave $7.5 million to support one professor’s work and $2 million to support another’s (p. 3). It says the donors denied that Epstein directed their donations, and that its review did not reveal anything to establish that the money came from Epstein. It also says that Epstein’s accountant and other staff played a role in facilitating one donor’s gifts, and that development staff knew of Epstein’s role and “indeed, they encouraged his doing so” (p. 15). See <a href="/donor-pathways/">donor pathways</a>.</p>',
       },
       {
         q: 'Does the record show a genetics program?',
@@ -93,7 +93,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'How does Harvard compare with MIT?',
-        a: '<p>The records differ. MIT’s 2020 review found that MIT accepted nine gifts from Epstein after his conviction, that three vice presidents knew of his gifts and his conviction from 2013, and that MIT’s president was not aware. It found that no senior team member violated any law or MIT policy, and that some made “significant mistakes of judgment”. Harvard’s review found that Harvard accepted no gifts from him after the conviction, that he continued to visit one program’s offices, and that development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it. The <a href="/comparison/">comparison table</a> sets the records side by side.</p>',
+        a: '<p>The records differ. MIT’s 2020 review found that MIT accepted nine gifts from Epstein after his conviction, that three vice presidents knew of his gifts and his conviction from 2013, and that MIT’s president was not aware. It found that no senior team member violated any law or MIT policy, and that some made “significant mistakes of judgment”. Harvard’s report found that Harvard accepted no gifts from him after the conviction, that he continued to visit one program’s offices, and that development staff knew he played a role in arranging donations from others and encouraged it (pp. 3, 4 and 15). The <a href="/comparison/">comparison table</a> sets the records side by side.</p>',
       },
     ],
   },
@@ -114,7 +114,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Is there a documented link between the donor material and campus safety complaints?',
-        a: '<p>We found none. The cover letter to Harvard’s 2020 review says it did not find evidence that Epstein engaged with undergraduate students during his visits or during his time as a Visiting Fellow, and no source read for this site documents a complaint arising from them. The two subjects are presented separately for that reason.</p>',
+        a: '<p>We found none. Harvard’s 2020 report says it found no evidence that Epstein engaged with Harvard students as a Visiting Fellow, and no evidence that he engaged with undergraduates or graduate students when he visited the program’s offices (pp. 3 and 18). It records that he attended part of one undergraduate mathematics class and sat in on one session of another class. No source read for this site documents a complaint of assault or harassment arising from his visits. The two subjects are presented separately for that reason.</p>',
       },
       {
         q: 'I need help now. Can this site advise me?',

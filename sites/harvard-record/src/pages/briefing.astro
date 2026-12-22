@@ -21,6 +21,7 @@ const byId = new Map(claims.map((c) => [c.id, c]));
 const missing = sections.flatMap((s) => s.ids).filter((id) => !byId.has(id));
 if (missing.length) throw new Error(`Briefing refers to unknown ledger claims: ${missing.join(', ')}`);
 const total = sections.reduce((n, s) => n + s.ids.length, 0);
+const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!.checked).length;
 ---
 <Base
   title="The record on one page"
@@ -37,7 +38,10 @@ const total = sections.reduce((n, s) => n + s.ids.length, 0);
 
   <Callout title="Before you rely on this" plain>
     <p>
-      Every point here is pending a check against its original document. Being named in the record is not
+      {pendingHere === 0
+        ? 'Every point here has been compared with every source it cites.'
+        : `${pendingHere} of the ${total} points here ${pendingHere === 1 ? 'is' : 'are'} still pending a check against every source cited; the ledger shows which.`}
+      {' '}Points about Harvard’s 2020 report cite the report itself, which was read in full on 22 December 2026. Being named in the record is not
       evidence of wrongdoing; see <a href="/named/">people and bodies named</a> for what the record does and
       does not say about each person.
     </p>

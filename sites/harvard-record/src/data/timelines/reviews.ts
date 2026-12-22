@@ -26,9 +26,9 @@ export const reviews: TimelineEvent[] = [
   {
     date: '1 May 2020', iso: '2020-05-01',
     title: 'Harvard publishes the report',
-    body: 'The General Counsel, working with outside counsel, reported after interviewing more than 40 individuals and a search of more than 250,000 pages. The review counted $9,179,000 in gifts before the 2008 conviction and none after it, and made four recommendations. Unspent gifts of $200,937 were divided between two organizations.',
+    body: 'The 27-page report, by the General Counsel, an attorney from her office and a lawyer of the firm Foley Hoag, says the reviewers interviewed more than 40 individuals and searched more than 250,000 pages of documents. It found $9,179,000 in gifts between 1998 and 2007 and none after the 2008 conviction, and made four recommendations. The President wrote that unspent gifts of $200,937, found by a separate review, were divided between two organizations.',
     kind: 'record', state: 'verified',
-    cites: [{ id: 'bacow-2020' }, { id: 'hm-2020-report' }, { id: 'crimson-2020-report' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 1–3, 24–27' }, { id: 'bacow-2020' }, { id: 'hm-2020-report' }],
   },
   {
     date: 'Mid-2020', iso: '2020-06-30',

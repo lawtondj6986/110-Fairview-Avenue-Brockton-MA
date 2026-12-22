@@ -1,6 +1,6 @@
 ---
 title: "Grading the sources behind the Program for Evolutionary Dynamics timeline"
-description: "Why a statement read in the General Counsel's cover letter is graded A1 and the same report read through a newspaper or magazine is graded A2, worked through the ledger rows behind one timeline."
+description: "Why a statement read in an official report or its cover letter is graded A1 and the same report read only through a newspaper or magazine is graded A2, and what changed when the report itself was read, worked through the ledger rows behind one timeline."
 audience: "Researchers"
 series: "Worked examples"
 order: 20
@@ -15,9 +15,8 @@ say.
 ## Step 1: say which documents were actually read
 
 Harvard's General Counsel published a report on Epstein's connections to the University on 1 May
-2020. The site could not download that report for its December 2026 check, and its entry in the
-[source register](/sources/) says it is never cited alone. Statements about the report rest on three
-documents that were read.
+2020. Until 22 December 2026 the site could not open that report, and statements about it rested on
+three documents that had been read.
 
 - The President's message of 1 May 2020, which reproduces the General Counsel's cover letter in
   full. This is Harvard speaking for itself.
@@ -25,46 +24,49 @@ documents that were read.
   the report.
 - The Harvard Crimson's account of the report, dated 2 May 2020.
 
-A grade attaches to the document read, not to the document one wishes one had read. That single rule
-explains every grade below.
+On 22 December 2026 the report itself was read in full; its entry in the [source register](/sources/)
+says how. A grade attaches to the document read, not
+to the document one wishes one had read. That rule explains every grade below.
 
-## Step 2: grade what the cover letter says
+## Step 2: grade what the report and the cover letter say
 
-The site's grade A1 means an official document speaking for itself. The President's message and the
-cover letter inside it meet that definition.
+The site's grade A1 means an official document speaking for itself. The report, the President's
+message and the cover letter all meet that definition.
 
-[Ledger F-01](/ledger/#F-01) records that Harvard's review determined that Epstein donated
-$9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007, and that
-the President's letter gives the total as "$9.1 million" between 1998 and 2008 [@bacow-2020]. The
-row is A1. Its caveat says the total is University-wide, not the Program's, and that it was read in
-the cover letter, not in the report itself.
+[Ledger F-01](/ledger/#F-01) records that Harvard's 2020 report found that between 1998 and 2007
+Epstein made $9,179,000 in gifts to Harvard to support Harvard faculty members and programs, and
+that the President's letter gives the total as "$9.1 million" between 1998 and 2008
+[@harvard-2020-report] [@bacow-2020]. The row is A1. Its caveat says the total is University-wide,
+not the Program's.
 
-[Ledger A-01](/ledger/#A-01) records that the review understood that Epstein visited the Program's
-offices in Harvard Square more than 40 times between 2010 and 2018 [@bacow-2020]. It is also A1, and
-its caveat keeps the limits: the figure is an estimate, the review could not determine a precise
-number, and, as the Crimson reported, it lacked records for 2003 to 2009.
+[Ledger A-01](/ledger/#A-01) records that the report says it is likely that Epstein visited the
+Program's offices more than 40 times between 2010 and 2018 [@harvard-2020-report]. It is also A1,
+and its caveat keeps the limits: the figure is an estimate, the report says the records did not
+permit it to determine precisely how many times he visited, and it could not identify visits
+between 2003 and 2009.
 
 An A1 grade does not strip a row of its limits. The grade describes the kind of document. The caveat
 describes how far the document reaches.
 
-## Step 3: grade what only the reporting carries
+## Step 3: regrade what used to rest on reporting
 
-Some details of the report are not in the cover letter. The site has them only through reporting, so
-those rows are A2 even though the underlying document is official.
+Some details of the report are not in the cover letter. While the site had them only through
+reporting, those rows were A2 even though the underlying document is official.
 
 Ledger A-02 records that, before 2017, Martin Nowak, the Program's director, had authorized the
 Program to give Epstein and his assistants proximity cards, and that the Program also gave them the
-keypad code and a key to an individual office [@hm-2020-report]. The caveat says the passage is
-quoted from the report by Harvard Magazine, and that the report framed this as an apparent
-circumvention of access rules for the Faculty to assess.
+keypad code and a key to an individual office [@harvard-2020-report]. The row was A2 when it rested
+on Harvard Magazine's quotation. It is now A1. The caveat still says that the report framed this as
+an apparent circumvention of access rules for the Faculty to assess.
 
-Ledger A-03 records that the Program referred to one office as "Jeffrey's Office"
-[@crimson-2020-report]. The row is A2 and holds two accounts that must travel together. Professor
-Nowak told the review the office was only nominally Epstein's and was a visitor's office. The report
-records that others who worked at the Program believed it was reserved for Epstein's use.
+Ledger A-03 records that the Program informally described one office as "Jeffrey's Office"
+[@harvard-2020-report]. The row is now A1 and still holds two accounts that must travel together.
+Professor Nowak told the review the office was only nominally Epstein's and was a visitor's office.
+The report records that others who worked at the Program believed it was reserved for Epstein's use.
 
-A quotation inside an article inherits the article's grade. If the report can later be read
-directly, these rows can be regraded.
+A quotation inside an article inherits the article's grade. When the document can be read directly,
+the row is checked against it and regraded, and any difference between the article's wording and the
+document's is logged as a correction. The [update log](/updates/) lists them.
 
 ## Step 4: grade decisions the site knows through news accounts
 

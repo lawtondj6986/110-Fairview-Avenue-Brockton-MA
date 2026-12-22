@@ -1,8 +1,8 @@
 /**
  * The figures behind the funding chart. Every row restates a ledger claim and
  * cites a source that the ledger claim also cites; change the ledger and this
- * file together. Harvard's 2020 report could not be downloaded, so Harvard rows
- * cite the documents that quote it and that were read.
+ * file together. Harvard rows cite Harvard's 2020 report, which was read in full
+ * on 22 December 2026, and the President's letter where it adds something.
  */
 export interface FundingRow {
   institution: 'Harvard' | 'MIT';
@@ -20,25 +20,25 @@ export const funding: FundingRow[] = [
   {
     institution: 'Harvard', route: 'Direct gifts from Epstein', period: '1998 to 2007', after: false,
     amount: 9_179_000, display: '$9.18M',
-    note: 'The review counted $9,179,000. The President’s letter gives the total as $9.1 million between 1998 and 2008. Of this, $6.5 million in 2003 helped create the Program for Evolutionary Dynamics.',
-    claim: 'F-01', cites: ['bacow-2020', 'hm-2020-report'],
+    note: 'The report counted $9,179,000 (pp. 3 and 10): 22 gifts totalling $8,443,000 between 1998 and 2006, and four totalling $736,000 between July 2006 and 1 July 2007. The President’s letter gives the total as $9.1 million between 1998 and 2008. Of this, $6.5 million in 2003 helped create the Program for Evolutionary Dynamics.',
+    claim: 'F-01', cites: ['harvard-2020-report', 'bacow-2020'],
   },
   {
     institution: 'Harvard', route: 'Direct gifts from Epstein', period: 'After the 2008 conviction', after: true,
-    amount: 0, display: 'None', note: 'The review found that Harvard accepted no gifts from him after the conviction, following a decision by its President in 2008.',
-    claim: 'F-03', cites: ['bacow-2020'],
+    amount: 0, display: 'None', note: 'The report found that Harvard accepted no gifts from him after the conviction (p. 3), following a decision by its President that records indicate was made no later than November 2008 (p. 10).',
+    claim: 'F-03', cites: ['harvard-2020-report', 'bacow-2020'],
   },
   {
-    institution: 'Harvard', route: 'Donors he introduced, to support Martin Nowak’s work', period: '2010 to 2015, as the Boston Globe reports the review', after: true,
+    institution: 'Harvard', route: 'Donors he introduced, to support Martin Nowak’s work', period: '2010 to 2015', after: true,
     amount: 7_500_000, display: '$7.5M',
-    note: 'The amount as the Crimson reported it from the review; the period as the Boston Globe reported it. Both donors told the review the gifts were their own decisions and their own money, and the review found nothing to the contrary.',
-    claim: 'D-01', cites: ['crimson-2020-report', 'globe-2020-seven-things', 'bacow-2020'],
+    note: 'The report’s figure and period (p. 3). Its table lists four gifts: $500,000 in September 2010, $2 million in November 2011, $4 million in December 2014 and $1 million in October 2015 (p. 13). The donors denied that Epstein directed their donations, and the report says its review did not reveal anything to establish that the money came from Epstein.',
+    claim: 'D-01', cites: ['harvard-2020-report', 'bacow-2020'],
   },
   {
-    institution: 'Harvard', route: 'Donors he introduced, to support George Church’s work', period: '2010 to 2015, as the Boston Globe reports the review', after: true,
+    institution: 'Harvard', route: 'Donors he introduced, to support George Church’s work', period: '2010 to 2015', after: true,
     amount: 2_000_000, display: '$2.0M',
-    note: 'The amount as the Crimson reported it from the review; the period as the Boston Globe reported it. Both donors told the review the gifts were their own decisions and their own money, and the review found nothing to the contrary.',
-    claim: 'D-02', cites: ['crimson-2020-report', 'globe-2020-seven-things', 'bacow-2020'],
+    note: 'The report’s figure and period (p. 3). The report does not give the date of the gift. The donors denied that Epstein directed their donations, and the report says its review did not reveal anything to establish that the money came from Epstein.',
+    claim: 'D-02', cites: ['harvard-2020-report', 'bacow-2020'],
   },
   {
     institution: 'MIT', route: 'Direct gifts from Epstein', period: '2002', after: false,

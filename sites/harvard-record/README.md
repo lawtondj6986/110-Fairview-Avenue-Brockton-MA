@@ -21,8 +21,9 @@ Nothing here should go live until these are done.
 
 - [ ] **Finish checking the sources.** In December 2026 the main pages were rewritten from the sources and
       checked twice by automated reading (see `docs/progress/2026-12-18.md`). 93 of 102 sources carry a check date.
-      Still to do by hand: open Harvard's 2020 report (its site refuses automated requests) and the other
-      sources the status page lists as unreadable, and work through `docs/factcheck/` for the reference content.
+      Harvard's 2020 report was read in full on 22 December 2026 in the copy posted by the Boston Globe (Harvard's
+      own address refuses automated requests; open it by hand to confirm it serves the same document). Still to do
+      by hand: the other sources the status page lists as unreadable, and work through `docs/factcheck/` for the reference content.
 - [ ] **Have a media lawyer read it.** The site names living people. The text keeps to attributed findings and
       includes denials, but that is not a substitute for legal review.
 - [ ] **Consider the domain.** `harvarduniversityalumni.com` reads like an official alumni site. Harvard
@@ -33,7 +34,7 @@ Nothing here should go live until these are done.
 
 ## Known gaps in this edition
 
-- Harvard's 2020 report itself is unread; the site relies on the cover letter and on reporting of it.
+- Harvard's 2020 report was read in the Boston Globe's DocumentCloud copy, not from Harvard's own address, which could not be opened.
 - Two STAT articles from 2026 are readable only above the paywall; any reply from Professor Church in them is unseen.
 - The 2014 federal findings letter and agreement, the police annual report and one Chronicle article are unread.
 - Clery counts are deliberately not printed.

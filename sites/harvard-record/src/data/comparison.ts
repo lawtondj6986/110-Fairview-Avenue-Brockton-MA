@@ -3,9 +3,9 @@ import type { Grade } from './grades';
 interface Cell { text: string; cites: string[]; grade?: Grade }
 
 /**
- * Each cell restates what a source text says. Harvard's 2020 report and MIT's
- * Goodwin Procter report were not read directly: cells cite the documents that
- * quote or summarise them. An uncited cell must say "None on record".
+ * Each cell restates what a source text says. Harvard's 2020 report was read in
+ * full on 22 December 2026 and is cited directly. MIT's Goodwin Procter report
+ * was not read directly: MIT cells cite the documents that quote or summarise it. An uncited cell must say "None on record".
  */
 export const comparison: { columns: string[]; rows: { element: string; cells: Cell[] }[] } = {
   columns: ['Harvard: Program for Evolutionary Dynamics', 'MIT: Media Lab and Professor Lloyd', 'Harvard Medical School: Church and Thakuria'],
@@ -13,7 +13,7 @@ export const comparison: { columns: string[]; rows: { element: string; cells: Ce
     {
       element: 'Epstein’s gifts before the 2008 conviction',
       cells: [
-        { text: '$6.5 million in 2003 to help create the Program, within $9,179,000 given to Harvard between 1998 and 2007.', cites: ['bacow-2020', 'hm-2020-report'], grade: 'A1' },
+        { text: '$6.5 million in 2003 to help create the Program, within $9,179,000 given to Harvard between 1998 and 2007 (report, pp. 3 and 5).', cites: ['harvard-2020-report', 'bacow-2020'], grade: 'A1' },
         { text: 'One gift of $100,000 in 2002, the earliest of ten gifts totalling $850,000.', cites: ['mit-2020-report', 'techreview-2020-mit'], grade: 'A1' },
         { text: 'A donation to Professor George Church’s lab from 2005 to 2007, which STAT described as unrestricted funding. The article gives no amount.', cites: ['stat-2019-church'], grade: 'A2' },
       ],
@@ -21,23 +21,23 @@ export const comparison: { columns: string[]; rows: { element: string; cells: Ce
     {
       element: 'Epstein’s own money after the conviction',
       cells: [
-        { text: 'None. Harvard’s review found that the University accepted no gifts from him after the conviction.', cites: ['bacow-2020'], grade: 'A1' },
+        { text: 'None. Harvard’s report found that the University accepted no gifts from him after the conviction (p. 3).', cites: ['harvard-2020-report', 'bacow-2020'], grade: 'A1' },
         { text: 'Nine gifts, including $525,000 to the Media Lab and $225,000 to Professor Seth Lloyd. The Media Lab turned down a further $25,000 in February 2019.', cites: ['mit-2020-report'], grade: 'A1' },
-        { text: 'No gifts to Harvard, by the 2020 review. CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.', cites: ['bacow-2020', 'cnn-2026-thakuria', 'stat-2026-tissue'], grade: 'A2' },
+        { text: 'No gifts to Harvard after the conviction, by the 2020 report (p. 3). CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.', cites: ['harvard-2020-report', 'bacow-2020', 'cnn-2026-thakuria', 'stat-2026-tissue'], grade: 'A2' },
       ],
     },
     {
       element: 'Gifts from other donors',
       cells: [
-        { text: '$7.5 million to support Professor Martin Nowak’s work from donors Epstein introduced, as the Crimson reported from the review. The donors told the review the gifts were their own decisions and their own money.', cites: ['crimson-2020-report', 'bacow-2020'], grade: 'A2' },
+        { text: '$7.5 million between 2010 and 2015 to support Professor Martin Nowak’s work from donors Epstein introduced, in four gifts that the report lists (pp. 3 and 13). The donors denied that Epstein directed the donations, and the report says its review did not reveal anything to establish that the money came from him.', cites: ['harvard-2020-report', 'bacow-2020'], grade: 'A1' },
         { text: 'Epstein claimed in 2014 to have arranged gifts of $2 million and $5 million. The 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other.', cites: ['mit-2020-report', 'tech-2026-mit'], grade: 'A2' },
-        { text: '$2 million to support Professor Church’s work from donors Epstein introduced, as the Crimson reported from the review. The donors told the review the gifts were their own decisions and their own money.', cites: ['crimson-2020-report', 'bacow-2020'], grade: 'A2' },
+        { text: '$2 million between 2010 and 2015 to support Professor Church’s work from donors Epstein introduced (report, p. 3). The donors denied that Epstein directed the donations, and the report says its review did not reveal anything to establish that the money came from him.', cites: ['harvard-2020-report', 'bacow-2020'], grade: 'A1' },
       ],
     },
     {
       element: 'Access',
       cells: [
-        { text: 'Proximity cards, the keypad code and a key to an office, as Harvard Magazine quotes the report; more than 40 visits between 2010 and 2018, by the review’s estimate.', cites: ['hm-2020-report', 'bacow-2020'], grade: 'A2' },
+        { text: 'Proximity cards, the keypad code and a key to an office (report, pp. 19 and 20); likely more than 40 visits between 2010 and 2018, by the report’s estimate (pp. 4 and 18).', cites: ['harvard-2020-report', 'bacow-2020'], grade: 'A1' },
         { text: 'Nine campus visits between 2013 and 2017, driven by the Media Lab’s director or by Professor Lloyd and unknown to MIT’s senior leadership.', cites: ['mit-2020-report'], grade: 'A1' },
         { text: 'Meetings, calls and email with Professor Church; enrolment in the Personal Genome Project, by the physician’s statement to CNN.', cites: ['stat-2019-church', 'cnn-2026-thakuria'], grade: 'A2' },
       ],
@@ -53,7 +53,7 @@ export const comparison: { columns: string[]; rows: { element: string; cells: Ce
     {
       element: 'Who inside the institution knew',
       cells: [
-        { text: 'Development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it. The Crimson reported that the review found no evidence that University or Faculty administrators knew of the website postings about him.', cites: ['bacow-2020', 'crimson-2020-report'], grade: 'A2' },
+        { text: 'The report says development staff at the Medical School and the Faculty of Arts and Sciences knew that he played a role in arranging the introduced donations and “indeed, they encouraged his doing so” (p. 15). It says his visits after his conviction were known to at least a dozen faculty members (p. 19), and that it found no evidence that University or Faculty leadership knew of the website postings about him (p. 4).', cites: ['harvard-2020-report', 'bacow-2020'], grade: 'A1' },
         { text: 'Three vice presidents knew of his gifts to the Media Lab and of his conviction from 2013. MIT’s news release says the review concluded that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. The president, L. Rafael Reif, had written on 12 September 2019 that investigators had found a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd: “I apparently signed this letter on August 16, 2012, about six weeks into my presidency. Although I do not recall it, it does bear my signature.” He also wrote that “Epstein gifts were discussed at at least one of MIT’s regular senior team meetings, and I was present”, that “we could and should have asked more questions about Jeffrey Epstein”, and: “I take responsibility for those errors.” MIT’s news release of January 2020 quotes the report on the 2012 letter: “There is no evidence that President Reif, or anyone else involved in sending the Presidential Acknowledgement letter in 2012, had any knowledge that Epstein had a criminal record or was controversial in any way”.', cites: ['mit-2020-report', 'mit-2019-preliminary-0912'], grade: 'A1' },
         { text: 'STAT reported that a staff member’s discovery of whose sample was in the lab set off a dispute in summer 2013, and that internal pushback stopped any special treatment.', cites: ['stat-2026-tissue'], grade: 'A2' },
       ],
@@ -61,7 +61,7 @@ export const comparison: { columns: string[]; rows: { element: string; cells: Ce
     {
       element: 'Institutional finding',
       cells: [
-        { text: 'No policy was violated over the introduced gifts, because there was none. Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies.', cites: ['bacow-2020', 'crimson-2021-nowak'], grade: 'A2' },
+        { text: 'No policy was violated over the introduced gifts, because there was none: the report says Harvard has no policy on whether a faculty member may ask a donor whose gifts it has decided not to accept to ask others to give (p. 15). Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies.', cites: ['harvard-2020-report', 'bacow-2020', 'crimson-2021-nowak'], grade: 'A2' },
         { text: 'No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. These are the report’s words as MIT’s news release quotes them. The release says the report concluded that Professor Lloyd purposefully failed to inform MIT that Epstein was the source of the 2012 gifts. Professor Lloyd disputed that in January 2020: The Tech and Inside Higher Ed reported that he wrote that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT “knew that the donor was Epstein and fully approved the donation with this knowledge”. The lawyers who led the investigation replied that they were “fully confident the findings in the Report are consistent with the evidence and information that we collected”. In December 2020 a majority of a faculty panel found that he violated two policies over the 2012 gifts by failing to tell MIT that Epstein was a convicted sex offender; a minority could not conclude either way. The panel did not find that he tried to circumvent MIT’s vetting or sought to conceal the donor’s name.', cites: ['mit-2020-report', 'tech-2020-lloyd-denies', 'ihe-2020-lloyd', 'mit-2020-lloyd'], grade: 'A2' },
         { text: 'None on record in the sources read.', cites: [] },
       ],
@@ -85,7 +85,7 @@ export const comparison: { columns: string[]; rows: { element: string; cells: Ce
     {
       element: 'Policy changes, and how far they were reported as carried out',
       cells: [
-        { text: 'The 2020 review made four recommendations, among them a more formal way of communicating decisions to refuse a donor and a wider remit for the Gift Policy Committee. The President wrote that he had told his senior team to begin implementing them “as soon as possible”. The Crimson reported that Harvard released a gift policy guide in 2020. It reported that President Bacow told a faculty meeting on 4 May 2021 that fundraising deans across Harvard’s schools now report to the Vice President for Alumni Affairs and Development, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the Dean of the Graduate School said requested exceptions to the policy on visiting fellows must now be decided by that Dean personally. We found no announcement of a new University-wide gift policy after the 2025 and 2026 releases.', cites: ['bacow-2020', 'crimson-2020-gift-guide', 'crimson-2021-faculty-meeting'], grade: 'A2' },
+        { text: 'The 2020 report made four recommendations (pp. 24 to 27), among them clearer procedures for reviewing potentially controversial gifts and for communicating and carrying out a decision to refuse a donor. The President wrote that he had told his senior team to begin implementing them “as soon as possible”. The Crimson reported that Harvard released a gift policy guide in 2020. It reported that President Bacow told a faculty meeting on 4 May 2021 that fundraising deans across Harvard’s schools now report to the Vice President for Alumni Affairs and Development, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the Dean of the Graduate School said requested exceptions to the policy on visiting fellows must now be decided by that Dean personally. We found no announcement of a new University-wide gift policy after the 2025 and 2026 releases.', cites: ['bacow-2020', 'crimson-2020-gift-guide', 'crimson-2021-faculty-meeting'], grade: 'A2' },
         { text: 'President Reif wrote on 10 January 2020 that MIT had “instituted an additional process, overseen by the provost, vice president for research and vice president for finance, to make sure all relevant information is reviewed before any reasonably significant gift is accepted”, pending the recommendations of two ad hoc committees. His letter of 3 December 2020 said the committees’ draft reports were being revised and, of a separate set of recommendations on whistleblowing, that “implementation of all of these recommendations is now complete or well underway.” The Tech reported, from an email of 11 January 2021, that the committees had submitted final reports, that the report on gift processes “recommends instating a Gift Acceptance Committee”, and that the president had formed a group to advise on how to implement the recommendations. The Tech reported in February 2026 that President Kornbluth mentioned “vetting at multiple levels”, including a gift acceptance committee. We found no MIT announcement of that committee’s establishment in the sources read.', cites: ['mit-2020-reif-letter-0110', 'mit-2020-reif-commitments', 'tech-2021-committees', 'tech-2026-kornbluth'], grade: 'A2' },
         { text: 'None on record in the sources read.', cites: [] },
       ],
@@ -93,7 +93,7 @@ export const comparison: { columns: string[]; rows: { element: string; cells: Ce
     {
       element: 'What this column rests on',
       cells: [
-        { text: 'Harvard’s 2020 report, read through the President’s message, which reproduces the General Counsel’s cover letter, and through Harvard Magazine and the Crimson.', cites: ['bacow-2020', 'hm-2020-report', 'crimson-2020-report', 'harvard-2020-report'], grade: 'A1' },
+        { text: 'Harvard’s 2020 report, read in full on 22 December 2026, and the President’s message, which reproduces the General Counsel’s cover letter. Later events are from Harvard Magazine and the Crimson.', cites: ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson-2020-report'], grade: 'A1' },
         { text: 'Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters of 2019 and 2020 and MIT’s announcements, as published by MIT News; and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.', cites: ['mit-2020-report', 'mit-2020-faq', 'mit-2019-preliminary-0912', 'mit-2020-reif-letter-0110', 'mit-2020-lloyd', 'tech-2020-lloyd-denies', 'ihe-2020-lloyd', 'tech-2026-kornbluth'], grade: 'A2' },
         { text: 'The Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them.', cites: ['cnn-2026-thakuria', 'stat-2026-tissue', 'stat-2026-mystery', 'globe-2026-church-tissue'], grade: 'A2' },
       ],

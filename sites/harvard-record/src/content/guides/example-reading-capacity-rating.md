@@ -68,12 +68,12 @@ exact: specific items were sent on specific dates, and no new gift is shown.
 
 ## Step 5: set the rating beside the gift record, carefully
 
-[Ledger F-03](/ledger/#F-03) records that Harvard's review found that the University did not accept
-donations from Epstein after his 2008 conviction, and that in 2008 President Drew Faust had
-determined that Harvard should no longer accept gifts from him [@bacow-2020]. Its caveat says the
-cover letter dates the decision to 2008, after a briefing on the allegations; that the finding
-concerns gifts to Harvard from Epstein himself; and that the report said no formal record of the
-decision was made.
+[Ledger F-03](/ledger/#F-03) records that Harvard's 2020 report found that Harvard accepted no
+gifts from Epstein after his 2008 conviction, and that after taking office on 1 July 2007 President
+Drew Faust decided that Harvard should no longer accept gifts from him [@harvard-2020-report]. Its
+caveat says the report could not determine precisely when she made the decision, but that records
+indicate it was no later than November 2008; that the finding concerns gifts to Harvard from Epstein
+himself; and that the report says no formal record of the decision was made.
 
 Placing D-08 beside F-03 is legitimate because both concern the same question, whether Harvard took
 his money. What the combination supports is narrow: a rating was reportedly generated in 2012, after
@@ -87,15 +87,17 @@ The same page records money that did arrive, and the contrast shows what a docum
 like.
 
 Ledger F-06 records that STAT reported that Epstein made a donation of unrestricted funding to
-George Church's laboratory from 2005 to 2007 [@stat-2019-church]. Its caveat says no source read
-gives the amount, and that a figure the first edition gave is withdrawn. A withdrawn figure is not
-used again, here or anywhere, until a source that can be read states it.
+George Church's laboratory from 2005 to 2007 [@stat-2019-church], and that a footnote of Harvard's
+2020 report gives $686,000 as the total of Epstein's earlier gifts in support of Professor Church's
+work [@harvard-2020-report]. Its caveat records that an earlier edition withdrew that figure because
+no source then read stated it, and restored it when the report was read. A withdrawn figure is not
+used again until a source that can be read states it.
 
-[Ledger D-02](/ledger/#D-02) records that the Crimson reported, from Harvard's 2020 report, that
-donors Epstein had introduced gave $2 million to support Professor Church's work
-[@crimson-2020-report]. Ledger D-03 records that both introduced donors told the review that their
-gifts were their own decisions and their own money, and that the review did not find information to
-the contrary. CNN states that Professor Church has not been accused of any wrongdoing related to
+[Ledger D-02](/ledger/#D-02) records that Harvard's 2020 report found that between 2010 and 2015
+donors Epstein had introduced provided $2 million to support Professor Church's work
+[@harvard-2020-report]. Ledger D-03 records that both introduced donors told the review that the
+gifts were made with their own money, and that the report says its review found nothing to
+establish that the money came from Epstein. CNN states that Professor Church has not been accused of any wrongdoing related to
 Epstein.
 
 Those rows describe gifts given. D-08 describes an estimate of capacity. The figures should never be
