@@ -4,7 +4,7 @@
 > every statement below has been verified against its source.
 
 **Role on the site:** Subject of the record  
-**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
+**Verification status of the statements below:** all sources checked  
 **Send to:** ______________________ (a direct, private address; never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
@@ -26,15 +26,15 @@ Director of the Program for Evolutionary Dynamics; subject of the 2020 review’
 
 The site summarizes the record as follows:
 
-> In March 2021 the Faculty of Arts and Sciences found that his actions violated several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements, and imposed two-year restrictions. The Crimson reported that these were lifted in March 2023 and that the findings were not overturned. He was placed on paid leave again on 25 February 2026 pending a formal investigation.
+> In March 2021 the Faculty of Arts and Sciences found that his actions violated several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements, and imposed two-year restrictions. The Crimson reported that these were lifted in March 2023 and that the findings were not overturned. He was placed on paid leave again on 25 February 2026 pending a formal investigation; a Crimson article of 9 October 2026 described the leave as “pending an investigation into his Epstein ties” and reported no outcome. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by the House Oversight Committee.
 
 It also states what the record does not say:
 
-> Harvard Magazine states that he is not accused of committing any crimes; CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes. The 2026 investigation is into whether policies were violated; no outcome is reported in the sources read. We found no published finding on research misconduct.
+> Harvard Magazine states that he is not accused of committing any crimes; CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes. The 2026 investigation is into whether policies were violated; no outcome is reported in the sources read. We found no published finding on research misconduct. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry.
 
 It records this response from you:
 
-> Did not respond to the Crimson’s requests for comment in May 2020, March 2021, February 2026 and April 2026; declined to comment in May 2023; did not reply to CNN or Inside Higher Ed. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes. I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” The Globe reported that he said a $5 million bequest came as a surprise and that he has received no payment. CNN reported that he expressed regret for helping develop the relationship between Harvard and Epstein.
+> Did not respond to the Crimson’s requests for comment in May 2020, March 2021, September 2025, February 2026 and April 2026; declined to comment in May 2023; did not reply to CNN or Inside Higher Ed. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes. I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” The Globe reported that he said a $5 million bequest came as a surprise and that he has received no payment. CNN reported that he expressed regret for helping develop the relationship between Harvard and Epstein.
 
 ## The individual statements and their sources
 
@@ -127,11 +127,21 @@ It records this response from you:
    - It adds this caveat: Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”
    - Sources: Summers Will Retire as Harvard Professor (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/larry-summers-retire-harvard-epstein-probe-kennedy-school; Harvard Places Math Professor Martin Nowak on Paid Administrative Leave Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/25/nowak-leave-epstein/
 
-19. The largest gift, $6.5 million in 2003, helped to create the Program for Evolutionary Dynamics.
+19. A Crimson article of 9 October 2026 described Professor Nowak’s paid administrative leave as “pending an investigation into his Epstein ties” and reported no outcome.
+   - The site classes this as: documented activity.
+   - It adds this caveat: A passing description in an article on another subject. An open investigation is not a finding. The article records no comment from him.
+   - Source: More Than 100 Rally at Harvard, Demand Stronger Protections Against Sexual Violence (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/10/9/harvard-rally-against-sexual-violence/
+
+20. The Crimson reported on 10 September 2025 that the House Oversight Committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, and that Martin Nowak, Alan Dershowitz and Stephen Kosslyn were listed in its table of contents, with letters bearing their signatures.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The headline says the notes were “Apparently Signed”. Contributing to a birthday album in 2003 is not evidence of wrongdoing. The site does not describe any entry. The Crimson wrote of four of the people it named, these three among them, that “None of the four responded to requests for comment”; Dershowitz had said earlier that he “very possibly” sent a card but had “no recollection of it”. A Harvard spokesperson did not respond.
+   - Source: Epstein’s Birthday Album Includes Notes Apparently Signed by Harvard Faculty, Administrators (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/9/10/epstein-birthday-album/
+
+21. The largest gift, $6.5 million in 2003, helped to create the Program for Evolutionary Dynamics.
    - The site classes this as: confirmed by an official finding.
    - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/
 
-These statements appear on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/
+These statements appear on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 

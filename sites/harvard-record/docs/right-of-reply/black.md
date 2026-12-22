@@ -26,15 +26,15 @@ Co-founder of Apollo Global Management, named in Harvard Magazine’s account of
 
 The site summarizes the record as follows:
 
-> Harvard Magazine reported that Harvard’s report details Epstein’s involvement in securing significant support from Leon and Debra Black. A congressional letter asserts that Epstein facilitated $7 million in donations from him between 2011 and 2015. The Crimson reported a gift to Elisa New that she wrote Epstein helped broker. The Tech reported emails that “appeared to confirm” Epstein’s involvement in a $5 million gift to MIT.
+> Harvard Magazine reported that Harvard’s report details Epstein’s involvement in securing significant support from Leon and Debra Black. A congressional letter asserts that Epstein facilitated $7 million in donations from him between 2011 and 2015. The Crimson reported a gift to Elisa New that she wrote Epstein helped broker. The Tech reported emails that “appeared to confirm” Epstein’s involvement in a $5 million gift to MIT. A Crimson article of 1 December 2025 states in its own words that a gift from him brokered by Epstein funded Professor New’s work. CNN and the Associated Press reported that the House of Representatives held him in contempt of Congress on 16 September 2026 for not complying with House Oversight Committee subpoenas, and that he is suing the committee.
 
 It also states what the record does not say:
 
-> No document read says any of the money was Epstein’s. Harvard’s review found nothing contrary to the donors’ account that the gifts were their own decisions and their own money, and MIT’s review found no evidence that his gift was Epstein’s money. The Kennedy School’s announcement of his family foundation’s 2018 fellowship gift does not mention Epstein. The $7 million figure is an assertion in a letter and could not be checked against Harvard’s report.
+> No document read says any of the money was Epstein’s. Harvard’s review found nothing contrary to the donors’ account that the gifts were their own decisions and their own money, and MIT’s review found no evidence that his gift was Epstein’s money. The Kennedy School’s announcement of his family foundation’s 2018 fellowship gift does not mention Epstein. The $7 million figure is an assertion in a letter and could not be checked against Harvard’s report. The contempt action concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and the articles that report it do not mention Harvard. No decision by the Justice Department is recorded.
 
 It records this response from you:
 
-> The documents read contain no statement by Mr Black about gifts to Harvard. The General Counsel’s letter, which does not name the donors, records that both told the review their gifts were independent decisions made with their own money. The Tech relays a 2020 statement by his spokesperson that “no one from the investigation” at MIT contacted him and that suggestions he did not cooperate were “categorically false.”
+> The documents read contain no statement by Mr Black about gifts to Harvard. The General Counsel’s letter, which does not name the donors, records that both told the review their gifts were independent decisions made with their own money. The Tech relays a 2020 statement by his spokesperson that “no one from the investigation” at MIT contacted him and that suggestions he did not cooperate were “categorically false.” On the contempt action, his lawyers said in September 2026: “This an outrageous action that ignores the facts and the truth about Mr. Black,” and that he “had no knowledge of any of Epstein’s heinous conduct”; the passage of their statement that concerns him is quoted on the document releases page.
 
 ## The individual statements and their sources
 
@@ -58,17 +58,27 @@ It records this response from you:
    - It adds this caveat: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment, and neither did a University spokesperson.
    - Sources: Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/; PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/
 
-5. In February 2026 MIT’s student newspaper reported that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.
+5. A Crimson article of 1 December 2025 states, in the newspaper’s own words, that a gift from Leon Black brokered by Epstein funded the work of Professor Elisa New.
+   - The site classes this as: documented activity.
+   - It adds this caveat: One sentence in an article on another subject, with no amount, date or document cited and no comment from Mr Black or Professor New. It does not say whether this is the support Harvard Magazine’s 2020 summary describes, which names no faculty member.
+   - Source: Harvard Endowment Appoints 3 New Directors, Including JPMorgan Exec Who Managed Epstein’s Bank Accounts (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/1/hmc-new-directors-2025/
+
+6. In February 2026 MIT’s student newspaper reported that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.
    - The site classes this as: documented activity.
    - It adds this caveat: The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. It does not report that the money was Epstein’s.
    - Source: New emails show Epstein’s ties to MIT donations from Bill Gates, Leon Black, previously missed by 2020 investigation (The Tech (MIT), 2026) https://thetech.com/2026/02/19/epstein-mit-26-gates-black
 
-6. MIT’s 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
+7. MIT’s 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
    - The site classes this as: a statement that no record was found.
    - It adds this caveat: A finding of no evidence, made in 2020. Epstein had claimed in 2014 to have arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
 
-These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
+8. CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter went to the Justice Department.
+   - The site classes this as: documented activity.
+   - It adds this caveat: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. No decision by the Department and no ruling in the lawsuit is recorded.
+   - Sources: Billionaire investor Leon Black sues and declines to testify in House committee’s Epstein investigation (CNN, 2026) https://www.cnn.com/2026/09/03/politics/leon-black-lawsuit-epstein-investigation; House holds billionaire investor Leon Black in contempt over Epstein probe (CNN, 2026) https://www.cnn.com/2026/09/16/politics/leon-black-epstein-subpoenas; House holds billionaire Leon Black in contempt of Congress over Epstein investigation (The Boston Globe (Associated Press), 2026) https://www.bostonglobe.com/2026/09/16/nation/leon-black-epstein-congress/
+
+These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 

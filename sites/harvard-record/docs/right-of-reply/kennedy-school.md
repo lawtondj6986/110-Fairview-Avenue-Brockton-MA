@@ -54,6 +54,11 @@ It also states what the record does not say:
    - It adds this caveat: The Center gave rotation as the reason; no other reason is established. Wexner’s spokespeople did not respond.
    - Source: Epstein-Linked Donors Dubin and Wexner Depart from HKS Leadership Council (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/3/17/dubin-wexner-harvard-kennedy-school-departures/
 
+5. The Kennedy School published the dean’s message of 17 June 2026 on its website: the Office of the President had informed him and the submitters that “the University’s legal obligations prohibit such a denaming”, and he announced an annual named lecture, a leader in residence, two research seminars, listening sessions from 9 July, and a process from the fall to explore ways to contextualise the history.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: The published message does not say what the legal obligations are and does not mention the proposed endowed chair. It records no response from Wexner; his reaction, as the Crimson reported it, is in the caveat to P-06.
+   - Source: Wexner Building Denaming Update (Harvard Kennedy School, 2026) https://www.hks.harvard.edu/announcements/wexner-building-denaming-update
+
 These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/
 
 ## What I am asking

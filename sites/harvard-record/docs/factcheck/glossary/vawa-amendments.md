@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The Department of Education's implementing regulations took effect in 2015.
+2. The Department of Education published implementing regulations on 20 October 2014.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

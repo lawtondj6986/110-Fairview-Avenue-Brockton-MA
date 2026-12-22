@@ -83,7 +83,7 @@ Also rests on: raskin-2026, crimson-2026-nowak-academy
 
 **1. /comparison/**
 
-> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on a question that MIT’s review left open. Harvard’s second review was still described as ongoing on 17 June 2026, the date of the latest report read for this page.
+> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on a question that MIT’s review left open. Harvard’s second review was still described as ongoing on 17 June 2026, the date of the latest report on it read for this page.
 
 - [ ] Supported by the document as written.
 
@@ -107,7 +107,7 @@ Also rests on: raskin-2026, crimson-2026-nowak-academy
 
 **5. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 12 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 8 December 2026, and the latest that concerns Epstein is dated 16 November 2026. No source we found through 15 December 2026 reports a published report, interim findings or a completion date.
+> The Crimson described the review as ongoing on 12 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 19 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source we found through 15 December 2026 reports a published report, interim findings or a completion date.
 
 - [ ] Supported by the document as written.
 

@@ -5,15 +5,19 @@
 **File:** `src/content/guides/primer-federal-civil-rights-enforcement.md`  
 **Page:** `/guides/primer-federal-civil-rights-enforcement/`  
 **Group:** Primers  
-**Risk score:** 6
+**Risk score:** 15
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
 1. The main ones for education are Title VI (race, color and national origin), Title IX (sex), Section 504 of the Rehabilitation Act (disability), and the Age Discrimination Act.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+2. As it read in December 2026, 34 C.F.R. § 106.44 also asked whether a school with actual knowledge of sexual harassment responded in a way that was not deliberately indifferent.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

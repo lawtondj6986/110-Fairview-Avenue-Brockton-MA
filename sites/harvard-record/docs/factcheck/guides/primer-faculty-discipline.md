@@ -5,15 +5,19 @@
 **File:** `src/content/guides/primer-faculty-discipline.md`  
 **Page:** `/guides/primer-faculty-discipline/`  
 **Group:** Primers  
-**Risk score:** 2
+**Risk score:** 10
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
 1. The governing rules are found in each institution's faculty handbook and policies, and some federal rules have changed repeatedly in recent years, so the current text should always be checked.
    - Flags: Absolute statement
+   - [ ] Confirmed. Source: ______
+
+2. Part 106, which holds those regulations, was amended in 2020, in 2024 and on 29 September 2026, so check the current text.
+   - Flags: Date or year, Recent change (may be out of date), Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

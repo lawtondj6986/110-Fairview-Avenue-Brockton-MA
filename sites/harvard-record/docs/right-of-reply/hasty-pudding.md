@@ -34,7 +34,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> Its graduate board said donations “are fungible” and that the Institute “has donated well over the amount of the donations in question to worthy organizations.”
+> Its graduate board said donations “are fungible” and that the Institute “has donated well over the amount of the donations in question to worthy organizations.” The New York Times reported in July 2026 that its governing board did not reply to requests for comment, and that a Harvard spokesperson said the University played “no role in its management or governance.”
 
 ## The individual statements and their sources
 
@@ -52,6 +52,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.
    - Sources: Epstein Gave $225,000 More to Hasty Pudding Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/2/epstein-hasty-pudding-donations/; Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/
+
+4. The New York Times reported in July 2026 that at least 175 people had signed the three petitions concerning Farkas; a Harvard spokesperson said the University played “no role” in the Hasty Pudding Institute’s management or governance, and the University said it had received no official request to remove the name from Farkas Hall.
+   - The site classes this as: documented activity.
+   - It adds this caveat: A petition is not a formal denaming request. Farkas told the Times that naming the hall after his late father “is and always will be one of my proudest moments”; the Times wrote that he “has never been accused of any criminal behavior or charged with any crime.” The Institute’s governing board did not reply to the Times.
+   - Source: Should Epstein’s friends be punished? An elite Harvard club is torn. (The Boston Globe (republishing The New York Times), 2026) https://www.bostonglobe.com/2026/07/15/nation/should-epsteins-friends-be-punished-an-elite-harvard-club-is-torn/
 
 These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/
 

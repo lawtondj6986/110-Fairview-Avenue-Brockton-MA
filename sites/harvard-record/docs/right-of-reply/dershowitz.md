@@ -26,15 +26,15 @@ Harvard Law School professor emeritus who was Epstein’s lawyer; named only for
 
 The site summarizes the record as follows:
 
-> The Crimson reported messages with Epstein as late as spring 2019, largely forwarded articles. The House Oversight Committee asked him in June 2026 to sit for an interview; in July 2026 he said his attorneys had told him he could not legally testify.
+> The Crimson reported messages with Epstein as late as spring 2019, largely forwarded articles. The House Oversight Committee asked him in June 2026 to sit for an interview; in July 2026 he said his attorneys had told him he could not legally testify. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by that committee.
 
 It also states what the record does not say:
 
-> The Crimson has reported that he was never charged with wrongdoing related to Epstein. The sources checked record no finding or action by Harvard concerning him, and do not report that an interview has taken place.
+> The Crimson has reported that he was never charged with wrongdoing related to Epstein. The sources checked record no finding or action by Harvard concerning him, and do not report that an interview has taken place. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry.
 
 It records this response from you:
 
-> He said his personal relationship with Epstein ended after the 2007 plea agreement: “Epstein and I did not get along personally after I represented him and helped get the deal.” He said he was “happy to appear” before the committee and remained eager to testify.
+> He said his personal relationship with Epstein ended after the 2007 plea agreement: “Epstein and I did not get along personally after I represented him and helped get the deal.” He said he was “happy to appear” before the committee and remained eager to testify. He told the Boston Globe in June 2026: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” Of the birthday album, the Crimson reported that he had said he “very possibly” sent Epstein a card but had “no recollection of it”, and that he did not respond to its request for comment in September 2025.
 
 ## The individual statements and their sources
 
@@ -43,15 +43,25 @@ It records this response from you:
    - It adds this caveat: A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found that either man has testified. The Oversight inquiry is not a review of Harvard.
    - Sources: House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/
 
-2. The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.
+2. The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: A request and a reply. The sources checked do not report that an interview has taken place (H-22).
+   - Source: Dershowitz: House committee asks attorney to testify about Epstein (The Boston Globe, 2026) https://www.bostonglobe.com/2026/06/16/nation/dershowitz-house-committee-testimony-epstein/
+
+3. The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.
    - The site classes this as: documented activity.
    - It adds this caveat: He appears on the page only in his capacity as Epstein’s former lawyer. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any action by Harvard concerning him.
    - Source: Jeffrey Epstein Ridiculed Lawyer Alan Dershowitz in Private, New Emails Show (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/epstein-dershowitz-emails/
 
-3. On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that the committee was seeking to reschedule.
+4. On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that the committee was seeking to reschedule.
    - The site classes this as: documented activity.
    - It adds this caveat: The Crimson wrote that it was unclear what legal obligations stood in the way. The sources checked do not report that an interview has taken place.
    - Sources: Dershowitz Asked to Testify Before House Oversight Committee in July on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/
+
+5. The Crimson reported on 10 September 2025 that the House Oversight Committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, and that Martin Nowak, Alan Dershowitz and Stephen Kosslyn were listed in its table of contents, with letters bearing their signatures.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The headline says the notes were “Apparently Signed”. Contributing to a birthday album in 2003 is not evidence of wrongdoing. The site does not describe any entry. The Crimson wrote of four of the people it named, these three among them, that “None of the four responded to requests for comment”; Dershowitz had said earlier that he “very possibly” sent a card but had “no recollection of it”. A Harvard spokesperson did not respond.
+   - Source: Epstein’s Birthday Album Includes Notes Apparently Signed by Harvard Faculty, Administrators (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/9/10/epstein-birthday-album/
 
 These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/document-releases/
 

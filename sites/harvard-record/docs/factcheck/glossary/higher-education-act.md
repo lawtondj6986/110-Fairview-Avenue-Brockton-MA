@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. Section 117, on foreign gifts and contracts, is another.
+2. Section 117, on foreign gifts and contracts, is also part of the act.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (7)
+## Ledger claims resting on this source (8)
 
 ### M-01 · Verified implementation · graded A1
 
@@ -105,11 +105,24 @@ Also rests on: techreview-2020-mit
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (21)
+### M-13 · Verified implementation · graded A2
+
+> MIT’s news release quotes the Goodwin Procter report as saying that certain Senior Team members “made significant mistakes of judgment” and that the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the words “collective and significant errors in judgment” from the report.
+
+Caveat that must travel with it: Both phrases are quoted from the report in MIT’s news release: “collective and significant errors in judgment” of the decision to accept the post-conviction donations, and “significant mistakes of judgment” of certain Senior Team members. The Tech quotes the first. The report itself was not read.
+
+Also rests on: tech-2020-goodwin-procter
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (22)
 
 **1. /comparison/**
 
-> MIT is the only one of the three where an institutional review found that Epstein’s own gifts were accepted after the conviction with the knowledge of senior administrators. The same review found that none of them broke a law or an MIT policy, and that some made “significant mistakes of judgment”.
+> MIT is the only one of the three where an institutional review found that Epstein’s own gifts were accepted after the conviction with the knowledge of senior administrators. MIT’s news release about that review quotes the report as finding that no member of the senior team violated any law or breached any MIT policy, and that certain of them “made significant mistakes of judgment”. That phrase is quoted here from MIT’s news release, not from the report, which we have not read. The release also quotes the report as saying the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the words “collective and significant errors in judgment” from the report. The report’s finding about Professor Seth Lloyd is disputed by him. He wrote in January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that the accusation that he accepted money from Epstein “is true and I stand by my previous apology for this lapse of judgment”. The investigating lawyers told The Tech that they were “fully confident” in the report’s findings. The faculty panel that later reviewed the matter found policy violations by a majority, and did not find that he sought to conceal the donor’s name.
 
 - [ ] Supported by the document as written.
 
@@ -181,55 +194,61 @@ Also rests on: techreview-2020-mit
 
 **13. /**
 
+> MIT’s 2020 review found ten gifts from Epstein totalling $850,000, nine of them after the 2008 conviction.
+
+- [ ] Supported by the document as written.
+
+**14. /**
+
 > Harvard’s review found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
 
 - [ ] Supported by the document as written.
 
-**14. /comparison/ (Epstein’s gifts before the 2008 conviction; MIT)**
+**15. /comparison/ (Epstein’s gifts before the 2008 conviction; MIT)**
 
 > One gift of $100,000 in 2002, the earliest of ten gifts totalling $850,000.
 
 - [ ] Supported by the document as written.
 
-**15. /comparison/ (Epstein’s own money after the conviction; MIT)**
+**16. /comparison/ (Epstein’s own money after the conviction; MIT)**
 
 > Nine gifts, including $525,000 to the Media Lab and $225,000 to Professor Seth Lloyd. The Media Lab turned down a further $25,000 in February 2019.
 
 - [ ] Supported by the document as written.
 
-**16. /comparison/ (Gifts from other donors; MIT)**
+**17. /comparison/ (Gifts from other donors; MIT)**
 
 > Epstein claimed in 2014 to have arranged gifts of $2 million and $5 million. The 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other.
 
 - [ ] Supported by the document as written.
 
-**17. /comparison/ (Access; MIT)**
+**18. /comparison/ (Access; MIT)**
 
 > Nine campus visits between 2013 and 2017, driven by the Media Lab’s director or by Professor Lloyd and unknown to MIT’s senior leadership.
 
 - [ ] Supported by the document as written.
 
-**18. /comparison/ (Who inside the institution knew; MIT)**
+**19. /comparison/ (Who inside the institution knew; MIT)**
 
 > Three vice presidents knew of his gifts to the Media Lab and of his conviction from 2013. The review concluded that MIT’s president was not aware.
 
 - [ ] Supported by the document as written.
 
-**19. /comparison/ (Institutional finding; MIT)**
+**20. /comparison/ (Institutional finding; MIT)**
 
-> No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. A majority of a faculty panel found that Professor Lloyd violated two policies over the 2012 gifts; a minority could not conclude either way.
-
-- [ ] Supported by the document as written.
-
-**20. /comparison/ (Institutional response; MIT)**
-
-> The Media Lab’s director resigned on 7 September 2019. Professor Lloyd was placed on paid leave in January 2020; in December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. Both apologised to survivors.
+> No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. These are the report’s words as MIT’s news release quotes them. The release says the report concluded that Professor Lloyd purposefully failed to inform MIT that Epstein was the source of the 2012 gifts. Professor Lloyd disputed that in January 2020: The Tech and Inside Higher Ed reported that he wrote that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT “knew that the donor was Epstein and fully approved the donation with this knowledge”. The lawyers who led the investigation replied that they were “fully confident the findings in the Report are consistent with the evidence and information that we collected”. In December 2020 a majority of a faculty panel found that he violated two policies over the 2012 gifts by failing to tell MIT that Epstein was a convicted sex offender; a minority could not conclude either way. The panel did not find that he tried to circumvent MIT’s vetting or sought to conceal the donor’s name.
 
 - [ ] Supported by the document as written.
 
-**21. /comparison/ (What this column rests on; MIT)**
+**21. /comparison/ (Institutional response; MIT)**
 
-> Goodwin Procter’s 2020 report, read through MIT’s news release, and the Provost’s letter of December 2020.
+> The Media Lab’s director resigned on 7 September 2019. Professor Lloyd was placed on paid leave in January 2020; in December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. Both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT.
+
+- [ ] Supported by the document as written.
+
+**22. /comparison/ (What this column rests on; MIT)**
+
+> Goodwin Procter’s 2020 report, read through MIT’s news release, and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.
 
 - [ ] Supported by the document as written.
 

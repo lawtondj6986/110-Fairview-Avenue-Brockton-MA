@@ -54,13 +54,13 @@ Also rests on: crimson-2026-wexner-100m
 
 **2. /donors-and-community/**
 
-> 17 June 2026, a decision. The Kennedy School’s dean told the school by email that Harvard’s Office of the President had informed the school and the proposal’s submitters that “the University’s legal obligations prohibit such a denaming.” The proposal was turned down at the first stage of the process, a review by the Office of the President and Provost, and so was not examined by a school committee. The submitters said they were given no explanation of the legal obligations. In July 2026 the Crimson reported that Harvard had still not identified them.
+> 17 June 2026, a decision. The Kennedy School’s dean told the school by email that Harvard’s Office of the President had informed the school and the proposal’s submitters that “the University’s legal obligations prohibit such a denaming.” The proposal was turned down at the first stage of the process, a review by the Office of the President and Provost, and so was not examined by a school committee. The submitters said they were given no explanation of the legal obligations. In July 2026 the Crimson reported that Harvard had still not identified them. The Kennedy School published the dean’s message on its own website on 18 June 2026. In it he writes that “the Office of the President has informed me and those who submitted the request that the University’s legal obligations prohibit such a denaming.” The published message does not say what the obligations are. What Harvard’s own description of its process says about explanations is quoted under Policy .
 
 - [ ] Supported by the document as written.
 
 **3. /donors-and-community/**
 
-> June 2026, steps the dean announced. In the same email the dean said Harvard’s policy left room for “some form of contextualization of Wexner’s past association with Jeffrey Epstein.” He announced an annual lecture, a visiting leader in residence, two research seminars and listening sessions. The email did not mention the proposed chair.
+> June 2026, steps the dean announced. In the same email the dean said Harvard’s policy left room for “some form of contextualization of Wexner’s past association with Jeffrey Epstein.” He announced an annual lecture, a visiting leader in residence, two research seminars and listening sessions. The email did not mention the proposed chair. The text the School published adds detail. The dean writes that “beginning in the fall I will initiate a process to explore potential ways to contextualize this part of our history.” The lecture “will be named for a prominent champion of women’s rights, to be determined in consultation with faculty, staff, and students”, and the first listening session was set for 9 July.
 
 - [ ] Supported by the document as written.
 

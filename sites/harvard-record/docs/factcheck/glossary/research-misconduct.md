@@ -16,7 +16,7 @@ _None flagged._
 
 ## Links to open (1)
 
-- [ ] https://www.ecfr.gov/current/title-42/chapter-I/subchapter-H/part-93
+- [ ] https://www.law.cornell.edu/cfr/text/42/part-93
 
 ## Sign-off
 

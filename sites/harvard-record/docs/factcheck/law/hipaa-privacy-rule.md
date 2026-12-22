@@ -5,31 +5,95 @@
 **File:** `src/content/law/hipaa-privacy-rule.md`  
 **Page:** `/law/hipaa-privacy-rule/`  
 **Group:** Federal  
-**Risk score:** 73
+**Risk score:** 394
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (21)
 
 1. The Health Insurance Portability and Accountability Act of 1996 (HIPAA) told the Department of Health and Human Services to write national standards for the privacy of health information.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The statute also sets criminal penalties (42 U.S.C. § 1320d-6) for knowingly obtaining or disclosing identifiable health information in violation of the law.
+2. Uses for treatment, payment and health care operations are permitted without the patient's written authorization (§ 164.506).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-3. The Privacy Rule is in 45 C.F.R.
+3. A list of public-interest disclosures is also permitted, for example those required by law, for public health activities, or to law enforcement under stated conditions (§ 164.512).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. Part 160 and Subparts A and E of Part 164.
+4. Most other uses, including most marketing, need the patient's written authorization (§ 164.508).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+5. Outside treatment, the organization must generally limit what it uses or shares to the minimum necessary (§ 164.502(b)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. A person may see and get a copy of their records (§ 164.524), ask for corrections (§ 164.526), receive a notice of privacy practices (§ 164.520), and ask for an accounting of certain disclosures made in the previous six years (§ 164.528).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. Data are de-identified either when an expert determines that the risk of identifying anyone is very small, or when the 18 types of identifier listed in § 164.514(b)(2) are removed and the holder has no actual knowledge that the rest could identify a person.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. Covered entities are health plans, health care clearinghouses, and health care providers that send health information electronically in connection with standard transactions such as claims (§ 160.103).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. A university may be a hybrid entity, a single legal entity with both covered and non-covered functions (§ 164.103).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. It designates its clinics, hospitals or health plan as health care components, and most of the rule then applies only to those components (§ 164.105).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. It does not protect de-identified information (§ 164.502(d)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. And it does not protect information about a person who has been dead for more than 50 years (§ 160.103).
+   - Flags: Legal citation, Deadline or period, Threshold or count, Other number
+   - [ ] Confirmed. Source: ______
+
+13. It does not override a state law on health privacy that is more stringent than the rule (§ 160.203(b)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+14. These fall in four tiers by culpability, and the dollar limits are adjusted each year (§ 160.404).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+15. State attorneys general may also bring civil actions on behalf of state residents (42 U.S.C. § 1320d-5(d)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+16. The statute also sets criminal penalties, for knowingly obtaining or disclosing identifiable health information in violation of the law (42 U.S.C. § 1320d-6).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+17. A person may file a complaint with the Department (§ 160.306).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+18. A data use agreement for a limited data set must bar the recipient from identifying the information or contacting the individuals (§ 164.514(e)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+19. The Privacy Rule is in 45 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+20. Part 160 and Subparts A and E of Part 164.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-5. Uses and disclosures that need no authorization are covered in § 164.512, and § 164.514 sets other requirements for uses and disclosures.
-   - Flags: Legal citation, Other number
+21. Several sections, including §§ 164.506, 164.512 and 164.514, carry a note of an amendment published on 19 November 2026 (91 FR 74963), so read the current text.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

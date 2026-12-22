@@ -109,7 +109,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (19)
+## Sentences on the site that cite this source (20)
 
 **1. /document-releases/**
 
@@ -137,7 +137,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **5. /donors-and-community/**
 
-> The Crimson’s articles do not describe the document identically. The 11 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. This page uses the first description and has not seen the document itself.
+> The Crimson’s articles do not describe the document identically. The 11 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
 
 - [ ] Supported by the document as written.
 
@@ -191,37 +191,43 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **14. /**
 
+> In March 2021 the Faculty of Arts and Sciences found policy violations, restricted a professor’s research and advising for two years and said the Program would close. In November 2025, after new documents were released, Harvard opened a second review, which it widened in February 2026.
+
+- [ ] Supported by the document as written.
+
+**15. /**
+
 > In November 2025 a committee of the U.S. House of Representatives released a batch of Epstein’s emails, and Harvard opened a new review. On 30 January 2026 the Department of Justice released a much larger set of documents. In February 2026 Harvard confirmed that the review would widen to include donors as well as faculty members. The sources read for this edition report no findings from that review.
 
 - [ ] Supported by the document as written.
 
-**15. /program-for-evolutionary-dynamics/**
+**16. /program-for-evolutionary-dynamics/**
 
 > Harvard began a new review in November 2025 after a House of Representatives committee released a batch of Epstein emails, and confirmed on 11 February 2026 that it would extend to donors and professors named in the Department of Justice records released on 30 January.
 
 - [ ] Supported by the document as written.
 
-**16. /program-for-evolutionary-dynamics/ (Timeline: 30 January to 11 February 2026)**
+**17. /program-for-evolutionary-dynamics/ (Timeline: 30 January to 11 February 2026)**
 
 > Justice Department release; review widened. The Department of Justice released a further set of Epstein records on 30 January. On 11 February a Harvard spokesperson confirmed that the review would also cover donors and professors named in the new records. Inside Higher Ed reported that a search for Professor Nowak returns more than 4,000 documents in the Justice Department database. Harvard Magazine reported that his name appears more than 8,000 times in the files. The two outlets count different things, and neither gives a number of distinct messages.
 
 - [ ] Supported by the document as written.
 
-**17. /harvard-medical-school/ (Timeline: February to May 2026)**
+**18. /harvard-medical-school/ (Timeline: February to May 2026)**
 
 > Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or Dr Thakuria arising from these documents.
 
 - [ ] Supported by the document as written.
 
-**18. /harvard-reviews/ (Timeline: 11 February 2026)**
+**19. /harvard-reviews/ (Timeline: 11 February 2026)**
 
 > The review is widened to donors. Following the Department of Justice release of 30 January 2026, a spokesperson confirmed that the review would include major donors and further professors identified in those records. The spokesperson did not say which donors, or how long the review would continue.
 
 - [ ] Supported by the document as written.
 
-**19. /comparison/ (Institutional response; Harvard Medical School)**
+**20. /comparison/ (Institutional response; Harvard Medical School)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. STAT reported in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
 
 - [ ] Supported by the document as written.
 

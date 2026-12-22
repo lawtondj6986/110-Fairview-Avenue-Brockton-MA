@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (2)
 
-1. A federal law passed in 2006, the Sex Offender Registration and Notification Act, sets minimum national standards, sorts offenses into three tiers with different registration periods, and makes it a federal crime to fail to register after moving between jurisdictions.
+1. A federal law passed in 2006, the Sex Offender Registration and Notification Act, requires each jurisdiction it covers to keep a registry.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

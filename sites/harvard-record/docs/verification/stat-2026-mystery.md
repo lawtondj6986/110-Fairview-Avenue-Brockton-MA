@@ -77,13 +77,13 @@ Caveat that must travel with it: Both hedges are STAT’s. Article read only in 
 
 **4. /harvard-medical-school/**
 
-> A second STAT article, on 4 March 2026, reported that documents in the Justice Department release showed that Epstein had been a participant in the project and that, as part of the study, cell lines containing his DNA were created in 2013. It reported that somebody “appears to have recently altered” the public profile page “believed to belong to Epstein” so that it indicates he gave his consent to join the study on 31 January 2026, one day after the release and more than six years after his death. The first article’s subheading says the whereabouts of the cells are a mystery. The hedges are STAT’s and we keep them. We could not read who STAT believes made the change, or why.
+> A second STAT article, on 4 March 2026, reported that documents in the Justice Department release showed that Epstein had been a participant in the project and that, as part of the study, cell lines containing his DNA were created in 2013. It reported that somebody “appears to have recently altered” the public profile page “believed to belong to Epstein” so that it indicates he gave his consent to join the study on 31 January 2026, one day after the release and more than six years after his death. The first article’s subheading says the whereabouts of the cells are a mystery. In the Globe’s excerpt STAT puts this as a question, whether remnants of his samples are in a freezer “somewhere at Harvard or its affiliated Boston hospitals”, and the excerpt does not answer it. STAT also wrote there that in the released emails Epstein “doesn’t spell out why he wanted his skin cells cultured for genome sequencing”. The hedges are STAT’s and we keep them. We could not read who STAT believes made the change, or why.
 
 - [ ] Supported by the document as written.
 
 **5. /harvard-medical-school/ (Timeline: Summer 2013)**
 
-> A dispute over a sample. STAT reported, from interviews with lab members and emails it obtained, that a push to prioritise one Personal Genome Project sample set off a crisis in the Church lab when the participant was identified as Epstein, and that internal pushback stopped any special treatment. STAT also reported that cell lines containing his DNA were created in 2013 as part of the study. Both articles are readable only in part, and any response from Professor Church is in the part we could not read.
+> A dispute over a sample. STAT reported, from interviews with lab members and emails it obtained, that a push to prioritise one Personal Genome Project sample set off a crisis in the Church lab when the participant was identified as Epstein, and that internal pushback stopped any special treatment. STAT also reported that cell lines containing his DNA were created in 2013 as part of the study. Both articles are readable only in part. In the Boston Globe’s excerpt of the first, STAT reports that Professor Church verified the details and said he had not personally pushed for special treatment.
 
 - [ ] Supported by the document as written.
 
@@ -95,7 +95,7 @@ Caveat that must travel with it: Both hedges are STAT’s. Article read only in 
 
 **7. /comparison/ (What this column rests on; Harvard Medical School)**
 
-> The Justice Department’s release, as reported by CNN and in the visible part of two paywalled STAT articles.
+> The Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them.
 
 - [ ] Supported by the document as written.
 

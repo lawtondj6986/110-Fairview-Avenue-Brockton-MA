@@ -5,19 +5,15 @@
 **File:** `src/content/glossary/responsible-employee.md`  
 **Page:** `/glossary/responsible-employee/`  
 **Group:** Law and compliance  
-**Risk score:** 8
+**Risk score:** 9
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (1)
 
-1. The term comes from federal Title IX guidance issued before 2020, which treated a school as being on notice once such an employee knew of an incident.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-2. The 2020 regulations changed the federal rule for colleges.
-   - Flags: Date or year, Other number
+1. Under 34 C.F.R. § 106.30, as it read in December 2026, a college has actual knowledge when notice reaches the Title IX coordinator or an official with authority to institute corrective measures.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

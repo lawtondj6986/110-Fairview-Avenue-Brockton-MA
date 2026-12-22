@@ -12,7 +12,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Name | Role | Letter | Status |
 |---|---|---|---|
 | 23andMe | Institution | [draft](23andme.md) | Statements verified. Ready to review and send. |
-| Lawrence S. Bacow | Institution | [draft](bacow.md) | Statements not yet verified. Do not send. |
+| Lawrence S. Bacow | Institution | [draft](bacow.md) | Statements verified. Ready to review and send. |
 | Sultan Ahmed bin Sulayem | Named only as a recipient | [draft](bin-sulayem.md) | Statements verified. Ready to review and send. |
 | Leon Black | Donor | [draft](black.md) | Statements verified. Ready to review and send. |
 | Gerald Chan | Donor | [draft](chan.md) | Statements verified. Ready to review and send. |
@@ -23,41 +23,42 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Debra and Leon Black Family Foundation | Donor | [draft](debra-and-leon-black-family-foundation.md) | Statements verified. Ready to review and send. |
 | Alan M. Dershowitz | Faculty or researcher | [draft](dershowitz.md) | Statements verified. Ready to review and send. |
 | Jorge Domínguez | Faculty or researcher | [draft](dominguez.md) | Statements verified. Ready to review and send. |
-| eGenesis | Institution | [draft](egenesis.md) | Statements not yet verified. Do not send. |
+| eGenesis | Institution | [draft](egenesis.md) | Statements verified. Ready to review and send. |
 | Jeffrey Epstein | Subject of the record | none | Deceased (2019). No letter is drafted. Consider whether the estate should be offered a reply on the U.S. Virgin Islands material. |
 | Andrew Farkas | Donor | [draft](farkas.md) | Statements verified. Ready to review and send. |
-| Drew G. Faust | Institution | [draft](faust.md) | Statements not yet verified. Do not send. |
-| Foley Hoag | Institution | [draft](foley-hoag.md) | Statements not yet verified. Do not send. |
+| Drew G. Faust | Institution | [draft](faust.md) | Statements verified. Ready to review and send. |
+| Foley Hoag | Institution | [draft](foley-hoag.md) | Statements verified. Ready to review and send. |
 | Roland Fryer | Faculty or researcher | [draft](fryer.md) | Statements verified. Ready to review and send. |
 | Alan M. Garber | Institution | [draft](garber.md) | Statements verified. Ready to review and send. |
 | Robert Garcia | Relayed account | [draft](garcia.md) | Statements verified. Ready to review and send. |
 | Bill Gates | Donor | [draft](gates.md) | Statements verified. Ready to review and send. |
-| Claudine Gay | Institution | [draft](gay.md) | Statements not yet verified. Do not send. |
+| Claudine Gay | Institution | [draft](gay.md) | Statements verified. Ready to review and send. |
 | Harvard Graduate Council | Institution | [draft](graduate-council.md) | Statements verified. Ready to review and send. |
 | Lesley Groff | Staff or associate | [draft](groff.md) | Statements verified. Ready to review and send. |
-| Harvard University | Institution | [draft](harvard.md) | Statements not yet verified. Do not send. |
+| Harvard University | Institution | [draft](harvard.md) | Statements verified. Ready to review and send. |
 | Hasty Pudding Institute of 1770 | Institution | [draft](hasty-pudding.md) | Statements verified. Ready to review and send. |
 | Harvard Hillel | Institution | [draft](hillel.md) | Statements verified. Ready to review and send. |
 | Hopi E. Hoekstra | Institution | [draft](hoekstra.md) | Statements verified. Ready to review and send. |
 | Steven E. Hyman | Staff or associate | [draft](hyman.md) | Statements verified. Ready to review and send. |
 | Joi Ito | Faculty or researcher | [draft](ito.md) | Statements verified. Ready to review and send. |
 | Harvard Kennedy School | Institution | [draft](kennedy-school.md) | Statements verified. Ready to review and send. |
-| Stephen M. Kosslyn | Faculty or researcher | [draft](kosslyn.md) | Statements not yet verified. Do not send. |
+| Sally Kornbluth | Institution | [draft](kornbluth.md) | Statements verified. Ready to review and send. |
+| Stephen M. Kosslyn | Faculty or researcher | [draft](kosslyn.md) | Statements verified. Ready to review and send. |
 | Jaron Lanier | Relayed account | [draft](lanier.md) | Statements verified. Ready to review and send. |
 | Brian K. Lee | Institution | [draft](lee.md) | Statements verified. Ready to review and send. |
 | Lawrence Lessig | Relayed account | [draft](lessig.md) | Statements verified. Ready to review and send. |
 | Seth Lloyd | Faculty or researcher | [draft](lloyd.md) | Statements verified. Ready to review and send. |
-| Diane E. Lopez | Institution | [draft](lopez.md) | Statements not yet verified. Do not send. |
+| Diane E. Lopez | Institution | [draft](lopez.md) | Statements verified. Ready to review and send. |
 | Massachusetts General Hospital | Institution | [draft](massachusetts-general-hospital.md) | Statements verified. Ready to review and send. |
 | Massachusetts Institute of Technology | Institution | [draft](massachusetts-institute-of-technology.md) | Statements verified. Ready to review and send. |
 | Elisa F. New | Faculty or researcher | [draft](new.md) | Statements verified. Ready to review and send. |
-| Martin A. Nowak | Subject of the record | [draft](nowak.md) | Statements not yet verified. Do not send. |
+| Martin A. Nowak | Subject of the record | [draft](nowak.md) | Statements verified. Ready to review and send. |
 | Pablo Torre Finds Out | Relayed account | [draft](pablo-torre-finds-out.md) | Statements verified. Ready to review and send. |
 | Lisa J. Randall | Faculty or researcher | [draft](randall.md) | Statements verified. Ready to review and send. |
 | Jamie Raskin | Relayed account | [draft](raskin.md) | Statements verified. Ready to review and send. |
 | Henry A. Rosovsky | Staff or associate | [draft](rosovsky.md) | Statements verified. Ready to review and send. |
 | Neil L. Rudenstine | Staff or associate | [draft](rudenstine.md) | Statements verified. Ready to review and send. |
-| Michael D. Smith | Institution | [draft](smith.md) | Statements not yet verified. Do not send. |
+| Michael D. Smith | Institution | [draft](smith.md) | Statements verified. Ready to review and send. |
 | Southern Trust Company | Institution | [draft](southern-trust.md) | Statements verified. Ready to review and send. |
 | Lawrence H. Summers | Faculty or researcher | [draft](summers.md) | Statements verified. Ready to review and send. |
 | Joseph Thakuria | Faculty or researcher | [draft](thakuria.md) | Statements not yet verified. Do not send. |

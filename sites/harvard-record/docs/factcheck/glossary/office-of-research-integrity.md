@@ -27,7 +27,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 ## Links to open (2)
 
 - [ ] https://ori.hhs.gov
-- [ ] https://www.ecfr.gov/current/title-42/chapter-I/subchapter-H/part-93
+- [ ] https://www.law.cornell.edu/cfr/text/42/part-93
 
 ## Sign-off
 

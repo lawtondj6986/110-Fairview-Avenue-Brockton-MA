@@ -26,7 +26,7 @@ Ranking Democrat on the House Oversight Committee.
 
 The site summarizes the record as follows:
 
-> He said he wanted Lawrence Summers to testify.
+> He said he wanted Lawrence Summers to testify. CNN reported in November 2026 that, reacting to the committee chair’s report, he criticised the Republicans’ work as “incomplete”, and that he will soon lead the committee.
 
 It also states what the record does not say:
 
@@ -39,7 +39,12 @@ It also states what the record does not say:
    - It adds this caveat: A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found that either man has testified. The Oversight inquiry is not a review of Harvard.
    - Sources: House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/
 
-These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/
+2. CNN reported on 10 November 2026 that the chair of the House Oversight Committee had issued a 137-page report on the committee’s 15-month Epstein investigation; CNN’s account of the report does not mention Harvard.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The report itself was not read. Nothing is inferred from CNN’s account about what the report says or does not say about Harvard. The committee’s ranking Democrat called the work “incomplete.”
+   - Source: Outgoing Republican chairman to DOJ and Democrats: Keep investigating Jeffrey Epstein (CNN, 2026) https://www.cnn.com/2026/11/10/politics/outgoing-republican-chairman-jeffrey-epstein-investigation
+
+These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 

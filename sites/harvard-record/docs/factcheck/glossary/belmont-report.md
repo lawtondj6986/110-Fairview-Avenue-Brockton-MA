@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (1)
 
-1. It was issued in 1979 by a national commission that Congress created in 1974, after public disclosure of serious abuses in research, including studies in which participants were deceived or denied available treatment.
+1. It was issued in 1979 by a national commission set up after public disclosure of serious abuses in research, including studies in which participants were deceived or denied available treatment.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

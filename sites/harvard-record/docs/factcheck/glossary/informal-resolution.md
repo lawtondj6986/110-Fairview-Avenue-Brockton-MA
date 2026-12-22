@@ -5,15 +5,15 @@
 **File:** `src/content/glossary/informal-resolution.md`  
 **Page:** `/glossary/informal-resolution/`  
 **Group:** Law and compliance  
-**Risk score:** 4
+**Risk score:** 9
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (1)
 
-1. Under the 2020 Title IX regulations, a school may offer informal resolution only after a formal complaint has been filed.
-   - Flags: Date or year, Other number
+1. Under the Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, a school may offer informal resolution only after a formal complaint has been filed.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

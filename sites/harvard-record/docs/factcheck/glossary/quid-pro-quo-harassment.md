@@ -5,15 +5,15 @@
 **File:** `src/content/glossary/quid-pro-quo-harassment.md`  
 **Page:** `/glossary/quid-pro-quo-harassment/`  
 **Group:** Law and compliance  
-**Risk score:** 4
+**Risk score:** 9
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (1)
 
-1. The 2020 Title IX regulations define it as an employee of the school conditioning an aid, benefit or service on participation in unwelcome sexual conduct.
-   - Flags: Date or year, Other number
+1. The Title IX regulation at 34 C.F.R. § 106.30, as it read in December 2026, defines it as an employee of the school conditioning an aid, benefit or service on participation in unwelcome sexual conduct.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

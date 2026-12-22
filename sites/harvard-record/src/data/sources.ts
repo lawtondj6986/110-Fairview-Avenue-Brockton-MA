@@ -1092,6 +1092,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'HMS and genetics',
     note: 'The Globe states: “This is an excerpt of an article from STAT”. It is longer than the part of stat-2026-tissue that could be read and carries George Church’s response. It ends with “The story continues on statnews.com”, so the rest of the article is still unread. The text read shows no byline or date; the date is taken from the web address.',
+    checked: '2026-12-22',
   },
   'crimson-2025-bloomberg-emails': {
     title: 'Jeffrey Epstein’s Emails Reveal Close Correspondence With Harvard Professors, Bloomberg Reports',
@@ -1102,6 +1103,7 @@ export const sources: Record<string, Source> = {
     grade: 'B2',
     topic: 'HMS and genetics',
     note: 'Second-hand: the Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox. The Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. Used only for a budget line described alongside a 2006 email, as stated intent. The source does not date the budget.',
+    checked: '2026-12-22',
   },
   'tech-2020-goodwin-procter': {
     title: 'Goodwin Procter report says senior members of MIT’s administration approved Epstein’s donations to MIT',
@@ -1112,6 +1114,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'MIT’s student newspaper on the Goodwin Procter report, with quotations from it. Used for the report’s wording “collective and significant errors in judgment”.',
+    checked: '2026-12-22',
   },
   'tech-2020-lloyd-denies': {
     title: 'Seth Lloyd denies he hid Epstein’s identity from MIT, says he followed MIT policies',
@@ -1122,6 +1125,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'Reports Professor Lloyd’s Medium post of 16 January 2020 and the investigating lawyers’ emailed reply. The post itself was not read.',
+    checked: '2026-12-22',
   },
   'ihe-2020-lloyd': {
     title: 'Seth Lloyd Pushes Back on MIT’s Epstein Report',
@@ -1132,6 +1136,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'Quotes Professor Lloyd’s Medium post and a Goodwin Procter statement released by MIT. The page read is dated 19 January 2020; its web address carries 20 January.',
+    checked: '2026-12-22',
   },
   'tech-2026-kornbluth': {
     title: 'MIT to “monitor” the release of Epstein files before probe decision, President Kornbluth says',
@@ -1142,6 +1147,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'An interview with MIT’s president held on 11 February 2026. Statements from it describe MIT’s position on that date only.',
+    checked: '2026-12-22',
   },
   'tech-2026-tenzin': {
     title: 'MIT Buddhist Chaplain Tenzin Priyadarshi corresponded with Jeffrey Epstein about donations in 2017',
@@ -1152,6 +1158,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'One outlet, reporting from what it calls “Epstein Library documents”. Carries statements from an MIT spokesperson and from a second chaplain; the chaplain concerned had not responded at publication. The site does not name him in its own text.',
+    checked: '2026-12-22',
   },
   'ihe-2026-wexner-osu': {
     title: 'Wexner Steps Down as Ohio State Medical Center Board Chair Amid Epstein Lawsuits',
@@ -1162,6 +1169,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Relays a report by The Lantern, Ohio State’s student newspaper, and carries a university spokesperson’s emailed statement to Inside Higher Ed.',
+    checked: '2026-12-22',
   },
   'ihe-2026-osu-keeps-wexner': {
     title: 'Ohio State Keeps Wexner’s Name on Buildings',
@@ -1172,6 +1180,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Reports documents Ohio State released on 6 November 2026 and quotes the interim provost’s written response. The documents themselves were not read.',
+    checked: '2026-12-22',
   },
   'crimson-2024-hesma': {
     title: 'Prevalence of Sexual Misconduct Drops Sharply at Harvard, Survey Finds',
@@ -1182,6 +1191,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Campus safety',
     note: 'The Crimson’s figures from the 2024 survey report. Not checked against the published tables. Carries corrections dated 21 and 23 October 2024.',
+    checked: '2026-12-22',
   },
   'crimson-2025-hupd-report': {
     title: 'Harvard University Police Department Reports Falling Campus Crime in 2024',
@@ -1192,6 +1202,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Campus safety',
     note: 'The Crimson’s reading of the annual security report for calendar year 2024. Its 2024 domestic-violence figure differs from the one in crimson-2026-hupd-report; the site prints neither.',
+    checked: '2026-12-22',
   },
   'crimson-2026-hupd-report': {
     title: 'Hate Crimes, Violent Crime at Harvard Rose in 2025, According to HUPD Annual Report',
@@ -1202,6 +1213,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Campus safety',
     note: 'The Crimson’s reading of the annual security report for calendar year 2025. The report itself could not be opened.',
+    checked: '2026-12-22',
   },
   'crimson-2025-csndr': {
     title: 'Harvard Merges Gender Equity and Community Conduct Offices',
@@ -1212,6 +1224,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Campus safety',
     note: 'The article says Harvard “announced Monday”; with the web address dated 5 August 2025 that is 4 August 2025.',
+    checked: '2026-12-22',
   },
   'crimson-2025-arbitration': {
     title: 'Rejecting Grad Union’s Title IX Request, Harvard Asks To Ban External Arbitration in All Discrimination Cases',
@@ -1222,6 +1235,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Campus safety',
     note: 'A report of a bargaining counterproposal, with a University spokesperson’s statement and union members’ comments.',
+    checked: '2026-12-22',
   },
   'crimson-2026-ndab-report': {
     title: 'Harvard Investigated 10 of 48 Discrimination Complaints, Found No Violations, Report Shows',
@@ -1232,6 +1246,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Campus safety',
     note: 'Mostly about discrimination and bullying complaints, which this site does not cover. Used only for its statement that Harvard is reviewing those policies with a view to consolidating them with its sexual misconduct procedures.',
+    checked: '2026-12-22',
   },
   'crimson-2026-haw-tentative': {
     title: 'Harvard Academic Workers Reach Tentative Agreement on First Contract',
@@ -1242,6 +1257,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Campus safety',
     note: 'Reports a tentative agreement reached on Friday 18 December 2026, before the ratification vote closed. Carries a correction dated 20 December 2026.',
+    checked: '2026-12-22',
   },
   // ------------------------------------------------------------------ Added 22 December 2026: Congress, releases, donors
   'crimson-2025-epstein-birthday-album': {
@@ -1253,6 +1269,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address; the article says the album was released “on Monday”. Used only for the fact of the release, for the Crimson’s statement about which faculty members were listed as contributors, and for the responses it records. This site does not describe the content of any entry in the album.',
+    checked: '2026-12-22',
   },
   'doj-2026-3-5-million-pages-release': {
     title: 'Department of Justice Publishes 3.5 Million Responsive Pages in Compliance with the Epstein Files Transparency Act',
@@ -1262,6 +1279,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Law and background',
     note: 'A press release, number 26-84. The page says it was updated on 1 February 2026. It counts pages, not documents.',
+    checked: '2026-12-22',
   },
   'cnn-2026-comer-oversight-epstein-report': {
     title: 'Outgoing Republican chairman to DOJ and Democrats: Keep investigating Jeffrey Epstein',
@@ -1272,6 +1290,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'CNN’s account of a report issued by the chair of the House Oversight Committee. The report itself was not read. CNN’s article does not mention Harvard.',
+    checked: '2026-12-22',
   },
   'globe-2026-epstein-veto-override-ap': {
     title: 'Rebuke of Trump’s Epstein veto is a preview how his influence may wane as a lame duck',
@@ -1282,6 +1301,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Law and background',
     note: 'An Associated Press report carried by the Globe. Date taken from the web address; the saved text shows no byline. The article does not name the bill or give its deadlines, and does not mention Harvard.',
+    checked: '2026-12-22',
   },
   'cnn-2026-leon-black-lawsuit': {
     title: 'Billionaire investor Leon Black sues and declines to testify in House committee’s Epstein investigation',
@@ -1292,6 +1312,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Does not mention Harvard. Used only for the lawsuit, the missed deposition and the statements of Mr Black’s attorneys and of the committee’s chair. Statements about Mr Black by other members of Congress quoted in the article are their assertions, not findings, and are not repeated on this site.',
+    checked: '2026-12-22',
   },
   'cnn-2026-leon-black-contempt': {
     title: 'House holds billionaire investor Leon Black in contempt over Epstein probe',
@@ -1302,6 +1323,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Does not mention Harvard. Carries the statement of Mr Black’s lawyers that this site quotes. A contempt resolution concerns compliance with subpoenas and is not a finding about anything else.',
+    checked: '2026-12-22',
   },
   'globe-2026-leon-black-contempt-ap': {
     title: 'House holds billionaire Leon Black in contempt of Congress over Epstein investigation',
@@ -1312,6 +1334,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'An Associated Press report carried by the Globe. Does not mention Harvard. It describes the House’s action as taken without a formal vote, where CNN describes a vote by the full House.',
+    checked: '2026-12-22',
   },
   'globe-2026-hasty-pudding-farkas-nyt': {
     title: 'Should Epstein’s friends be punished? An elite Harvard club is torn.',
@@ -1321,6 +1344,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'The page states: “This article originally appeared in The New York Times.” Date taken from the web address; the saved text shows no byline. Statements from it are attributed on this site to the Times.',
+    checked: '2026-12-22',
   },
   'globe-2025-doj-files-harvard-summers': {
     title: 'DOJ files further tie Jeffrey Epstein to Harvard University, former president Larry Summers',
@@ -1331,6 +1355,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Date taken from the web address. Used for one statement, drawn from Justice Department documents, that Epstein named an alternate executor two years before 2014, and for the reply of Mr Summers’s spokesperson.',
+    checked: '2026-12-22',
   },
   'hks-2026-wexner-building-denaming-update': {
     title: 'Wexner Building Denaming Update',
@@ -1341,6 +1366,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Donors',
     note: 'Published on the School’s website on 18 June 2026. The page says the dean shared the message with the School’s community on 17 June. It is the School’s own text of the message that the Crimson reported.',
+    checked: '2026-12-22',
   },
   'harvard-2025-denaming-proposals-page': {
     title: 'Denaming proposals',
@@ -1350,6 +1376,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Harvard',
     note: 'The page says it was last updated on 27 August 2025; read as saved on 22 December 2026. It describes the process in general and is not an account of any one request.',
+    checked: '2026-12-22',
   },
   'cnn-2026-wexner-fbi-interest': {
     title: 'Epstein files offer new clues about FBI interest in his billionaire benefactor',
@@ -1360,6 +1387,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Used only for CNN’s description of two 2019 FBI documents and for the statement of a spokesperson for Mr Wexner. The article also reports allegations recorded in FBI files, which Mr Wexner denies. They are not findings and are not repeated on this site.',
+    checked: '2026-12-22',
   },
   'crimson-2025-hmc-new-directors-erdoes': {
     title: 'Harvard Endowment Appoints 3 New Directors, Including JPMorgan Exec Who Managed Epstein’s Bank Accounts',
@@ -1370,6 +1398,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Date taken from the web address. Used only for one sentence about a gift from Leon Black. The article’s main subject is not covered on this site.',
+    checked: '2026-12-22',
   },
   'crimson-2026-rally-against-sexual-violence': {
     title: 'More Than 100 Rally at Harvard, Demand Stronger Protections Against Sexual Violence',
@@ -1380,6 +1409,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address. Used for the demands the rally’s organisers made concerning Epstein, which are demands and not findings, and for its description of Professor Nowak’s leave.',
+    checked: '2026-12-22',
   },
   'globe-2026-dershowitz-house-testimony': {
     title: 'Dershowitz: House committee asks attorney to testify about Epstein',
@@ -1390,6 +1420,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address. Used only for the wording of the committee’s request and for Mr Dershowitz’s reply to the Globe.',
+    checked: '2026-12-22',
   },
   'crimson-2025-summers-openai': {
     title: 'Summers Resigns From OpenAI Board Amid Backlash Over Epstein Emails',
@@ -1400,6 +1431,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address. Used only for Mr Summers’s own statement on leaving the OpenAI board. The rest of the article is not carried on this site.',
+    checked: '2026-12-22',
   },
   'crimson-2025-summers-g30': {
     title: 'Summers Withdraws From Group of 30 Amid Epstein Scrutiny',
@@ -1410,6 +1442,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the page’s metadata; the web address is dated 22 November. The article says the withdrawal was “on Friday”, which we read as 21 November 2025.',
+    checked: '2026-12-22',
   },
   'crimson-2026-garber-faculty-emeritus': {
     title: 'Garber Tells Faculty DOJ Antisemitism Suit Has ‘Meritless’ Claims, Overlooks Harvard’s Efforts',
@@ -1419,7 +1452,8 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/4/9/garber-doj-lawsuit/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Date taken from the web address. Used only for one paragraph about Mr Summers’s emeritus status. The article’s main subject, a lawsuit, is not covered on this site. The article describes the spokesperson’s statement and does not quote it. The page’s metadata gives 8 April 2026 as the publication date and the web address is dated 9 April; the article places the session “on Tuesday”, 7 April.',
+    note: 'Date taken from the page’s metadata (8 April 2026); the web address is dated 9 April. The article places the session “on Tuesday”, 7 April. Used only for one paragraph about Mr Summers’s emeritus status. The article’s main subject, a lawsuit, is not covered on this site. The article describes the spokesperson’s statement and does not quote it.',
+    checked: '2026-12-22',
   },
   'crimson-2026-cafh-investigations': {
     title: 'Faculty Group Pushes Top Administrators To Reform Faculty Investigations',
@@ -1430,6 +1464,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Date taken from the web address. Used for the working group’s stated concerns, Harvard’s non-response, and the article’s description of the Faculty Conduct Committee. Other investigations the article lists are not carried on this site.',
+    checked: '2026-12-22',
   },
   'crimson-2026-endowment-investments': {
     title: 'Oil, Lawsuits, AI: Inside Harvard’s Increasingly Opaque $57 Billion Endowment',
@@ -1440,5 +1475,6 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'Date taken from the web address. Used only for one holding the article reports from Harvard’s tax filings. The article does not say that the investment is connected to Epstein. We have not read the filings.',
+    checked: '2026-12-22',
   },
 };

@@ -48,7 +48,7 @@ Also rests on: globe-2026-spotlight, cnn-2026-donations
 
 **1. /document-releases/**
 
-> The outlets that reported on these documents attached their own cautions. The Boston Globe wrote: “Authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes.” Inside Higher Ed wrote of the academics it listed: “None of the higher education figures included here have been implicated in any of Epstein’s criminal activities, but they did maintain correspondence with him after his 2008 conviction.” CNN wrote of two Harvard professors: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.”
+> The outlets that reported on these documents attached their own cautions. The Boston Globe wrote: “Authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes.” Inside Higher Ed wrote of the academics it listed: “None of the higher education figures included here have been implicated in any of Epstein’s criminal activities, but they did maintain correspondence with him after his 2008 conviction.” CNN wrote of two Harvard professors: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” The Justice Department’s press release of 30 January 2026 carries a caution of its own: “This production may include fake or falsely submitted images, documents or videos, as everything that was sent to the FBI by the public was included in the production that is responsive to the Act.”
 
 - [ ] Supported by the document as written.
 

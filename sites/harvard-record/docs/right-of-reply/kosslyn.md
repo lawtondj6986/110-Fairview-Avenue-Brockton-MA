@@ -4,7 +4,7 @@
 > every statement below has been verified against its source.
 
 **Role on the site:** Faculty or researcher  
-**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
+**Verification status of the statements below:** all sources checked  
 **Send to:** ______________________ (a direct, private address; never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
@@ -26,15 +26,15 @@ Chair of the Department of Psychology in 2005; Harvard’s review made findings 
 
 The site summarizes the record as follows:
 
-> The review found he recommended Epstein’s admission, that Epstein had donated $200,000 to support his work between 1998 and 2002, and that the donations were not disclosed in the paperwork. The Crimson reports later emails and a 2003 dinner.
+> The review found he recommended Epstein’s admission, that Epstein had donated $200,000 to support his work between 1998 and 2002, and that the donations were not disclosed in the paperwork. The Crimson reports later emails and a 2003 dinner. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by the House Oversight Committee.
 
 It also states what the record does not say:
 
-> The review’s letter does not say he broke a Harvard rule; it notes the process did not ask about conflicts. No source says he knew of Epstein’s crimes.
+> The review’s letter does not say he broke a Harvard rule; it notes the process did not ask about conflicts. No source says he knew of Epstein’s crimes. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry.
 
 It records this response from you:
 
-> He did not respond to the Crimson’s request for comment on 1 May 2020. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
+> He did not respond to the Crimson’s request for comment on 1 May 2020, or to its request in September 2025 about the birthday album. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
 
 ## The individual statements and their sources
 
@@ -57,7 +57,12 @@ It records this response from you:
    - It adds this caveat: A solicitation, not a gift: the article does not say any gift resulted. Both pre-date the arrest. Dr Kosslyn did not respond to the Crimson’s requests for comment.
    - Source: Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
-These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/
+5. The Crimson reported on 10 September 2025 that the House Oversight Committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, and that Martin Nowak, Alan Dershowitz and Stephen Kosslyn were listed in its table of contents, with letters bearing their signatures.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The headline says the notes were “Apparently Signed”. Contributing to a birthday album in 2003 is not evidence of wrongdoing. The site does not describe any entry. The Crimson wrote of four of the people it named, these three among them, that “None of the four responded to requests for comment”; Dershowitz had said earlier that he “very possibly” sent a card but had “no recollection of it”. A Harvard spokesperson did not respond.
+   - Source: Epstein’s Birthday Album Includes Notes Apparently Signed by Harvard Faculty, Administrators (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/9/10/epstein-birthday-album/
+
+These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 

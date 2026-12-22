@@ -5,50 +5,26 @@
 **File:** `src/content/guides/primer-sexual-misconduct-complaint-process.md`  
 **Page:** `/guides/primer-sexual-misconduct-complaint-process/`  
 **Group:** Primers  
-**Risk score:** 40
+**Risk score:** 25
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (4)
 
-1. This primer uses the framework of the regulations issued in 2020 as its reference point, because that framework set out a detailed, step-by-step process and many university policies still follow its structure.
+1. Part 106 of Title 34 of the Code of Federal Regulations was amended in 2020, in 2024 and again on 29 September 2026.
+   - Flags: Date or year, Recent change (may be out of date), Other number
+   - [ ] Confirmed. Source: ______
+
+2. This primer follows 34 C.F.R. §§ 106.30, 106.44 and 106.45 as they read in December 2026, which set out a detailed, step-by-step process.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. Under the regulations as they read in December 2026, the coordinator must discuss supportive measures and explain how to file a formal complaint.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. A later rule was issued in 2024 and was then vacated by a federal court, and the Department of Education said it would enforce the 2020 rule.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-3. Under the 2020 framework the coordinator must discuss supportive measures and explain how to file a formal complaint.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-4. Under the 2020 framework it is signed by the complainant or by the Title IX coordinator.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-5. The 2020 framework requires both parties' voluntary written consent and does not allow informal resolution where an employee is accused of harassing a student.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-6. Under the 2020 framework both parties get an equal opportunity to present witnesses and evidence and to inspect and respond to the evidence gathered.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-7. Under the 2020 framework the investigator does not decide the outcome.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-8. For universities and colleges, the 2020 framework requires a live hearing.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-9. Under the 2020 framework these include procedural irregularity that affected the outcome, new evidence that was not reasonably available, and a conflict of interest or bias on the part of a Title IX official.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-10. Under the 2020 framework, the materials used to train Title IX staff must be posted on the university's website.
+4. Under the regulations as they read in December 2026, the materials used to train Title IX staff must be posted on the university's website.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

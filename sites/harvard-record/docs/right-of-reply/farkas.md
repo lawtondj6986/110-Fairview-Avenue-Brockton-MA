@@ -26,15 +26,15 @@ Chair of the Hasty Pudding Institute and the donor for whom Farkas Hall is named
 
 The site summarizes the record as follows:
 
-> The Crimson reports a business partnership with Epstein from 2007, nearly 2,000 emails, and that he coordinated Epstein’s donations to the Institute. Petitions in February 2026 asked him to resign as chair and asked Harvard to rename the hall.
+> The Crimson reports a business partnership with Epstein from 2007, nearly 2,000 emails, and that he coordinated Epstein’s donations to the Institute. Petitions in February 2026 asked him to resign as chair and asked Harvard to rename the hall; the New York Times reported in July 2026 that at least 175 people had signed them. The Times also reported that he has overseen investments worth tens of millions of dollars for Harvard, and that documents show several investment entities that he created and manages and the University owns. The Boston Globe reported that Epstein named him as an alternate executor of a will two years before 2014. The Crimson reported in September 2026, from Harvard’s tax filings, that Harvard owned all of one vehicle, with roughly $1.4 million in assets, for which a 2014 securities filing identifies him as an executive officer and promoter.
 
 It also states what the record does not say:
 
-> He is not accused of a crime. No formal denaming request, decision on the hall or change of chair is recorded. Harvard has not said he is within its review.
+> He is not accused of a crime. No formal denaming request, decision on the hall or change of chair is recorded; Harvard said in July 2026 that it had received no official request. Harvard has not said he is within its review. Neither the Times nor the Crimson reports that Epstein had any part in the investments. The Crimson wrote in September 2026 that he “has not been accused of participating in Epstein’s crimes.” The Globe does not say that he knew he had been named in the will or ever acted as executor.
 
 It records this response from you:
 
-> He wrote that his connections to Epstein were “professional, not personal”, that “there has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere”, and: “I regret my association with Mr. Epstein and condemn his crimes.”
+> He wrote that his connections to Epstein were “professional, not personal”, that “there has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere”, and: “I regret my association with Mr. Epstein and condemn his crimes.” He told the New York Times in July 2026: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” On the investments, he said through a representative that his company fully complied with all disclosure requirements and does not discuss client investments. The Globe’s article about the will records no comment from him, and the Crimson’s article about the endowment filings records none.
 
 ## The individual statements and their sources
 
@@ -62,6 +62,26 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.
    - Sources: Epstein Gave $225,000 More to Hasty Pudding Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/2/epstein-hasty-pudding-donations/; Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/
+
+6. The New York Times, as carried by the Boston Globe on 15 July 2026, reported from tax and Securities and Exchange Commission documents that Andrew Farkas has overseen investments worth tens of millions of dollars for Harvard, and that the documents show several investment entities created and managed by him and owned entirely by the University.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Harvard’s representatives said the school does not publicly disclose its individual investments or managers. Farkas said through a representative that his company fully complied with all disclosure requirements and does not discuss client investments. The Times does not report that Epstein had any part in these investments.
+   - Source: Should Epstein’s friends be punished? An elite Harvard club is torn. (The Boston Globe (republishing The New York Times), 2026) https://www.bostonglobe.com/2026/07/15/nation/should-epsteins-friends-be-punished-an-elite-harvard-club-is-torn/
+
+7. The Boston Globe reported on 23 December 2025, from Justice Department documents, that Epstein had named Andrew Farkas as an alternate executor of his will, two years before he named Lawrence Summers in 2014.
+   - The site classes this as: documented activity.
+   - It adds this caveat: An act by Epstein. The article records no comment from Farkas on the point and does not say that he knew of it or ever acted as executor. On the 2014 naming, which the Globe takes from an email written by a Manhattan prosecutor, a spokesperson for Summers told the Globe he “had absolutely no knowledge that he was included in an early version of Epstein’s will and had no involvement in his financial matters or the administration of his estate.”
+   - Source: DOJ files further tie Jeffrey Epstein to Harvard University, former president Larry Summers (The Boston Globe, 2025) https://www.bostonglobe.com/2025/12/23/metro/doj-files-further-tie-jeffrey-epstein-harvard-university-former-president-larry-summers/
+
+8. The New York Times reported in July 2026 that at least 175 people had signed the three petitions concerning Farkas; a Harvard spokesperson said the University played “no role” in the Hasty Pudding Institute’s management or governance, and the University said it had received no official request to remove the name from Farkas Hall.
+   - The site classes this as: documented activity.
+   - It adds this caveat: A petition is not a formal denaming request. Farkas told the Times that naming the hall after his late father “is and always will be one of my proudest moments”; the Times wrote that he “has never been accused of any criminal behavior or charged with any crime.” The Institute’s governing board did not reply to the Times.
+   - Source: Should Epstein’s friends be punished? An elite Harvard club is torn. (The Boston Globe (republishing The New York Times), 2026) https://www.bostonglobe.com/2026/07/15/nation/should-epsteins-friends-be-punished-an-elite-harvard-club-is-torn/
+
+9. The Crimson reported on 11 September 2026, from Harvard’s tax filings, that Harvard owned all of Island C-III Atlantic Holdings LLC in fiscal year 2025, with roughly $1.4 million in end-of-year assets, and that a 2014 securities filing identifies Andrew Farkas as an executive officer and promoter of the investment.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The article does not say the investment is connected to Epstein. The Crimson wrote: “Farkas has not been accused of participating in Epstein’s crimes.” A Harvard Management Company spokesperson declined to comment, writing: “HMC does not comment on individual investments.” The article records no comment from Mr Farkas. We cannot tell whether this is one of the entities in P-23. The filings were not read.
+   - Source: Oil, Lawsuits, AI: Inside Harvard’s Increasingly Opaque $57 Billion Endowment (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/9/11/harvard-endowment-investments/
 
 These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/
 

@@ -92,7 +92,7 @@ Also rests on: globe-2026-spotlight
 
 **4. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 12 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 8 December 2026, and the latest that concerns Epstein is dated 16 November 2026. No source we found through 15 December 2026 reports a published report, interim findings or a completion date.
+> The Crimson described the review as ongoing on 12 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 19 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source we found through 15 December 2026 reports a published report, interim findings or a completion date.
 
 - [ ] Supported by the document as written.
 
@@ -104,7 +104,7 @@ Also rests on: globe-2026-spotlight
 
 **6. /harvard-reviews/**
 
-> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. We found no report that either man has testified.
+> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. We found no report that either man has testified.
 
 - [ ] Supported by the document as written.
 

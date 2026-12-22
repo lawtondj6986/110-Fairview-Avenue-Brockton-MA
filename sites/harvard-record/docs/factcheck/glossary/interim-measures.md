@@ -5,19 +5,19 @@
 **File:** `src/content/glossary/interim-measures.md`  
 **Page:** `/glossary/interim-measures/`  
 **Group:** Campus safety  
-**Risk score:** 8
+**Risk score:** 17
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (2)
 
-1. The term was standard in federal Title IX guidance before 2020 and remains common in campus policies and older documents.
-   - Flags: Date or year, Other number
+1. As 34 C.F.R. §§ 106.30 and 106.44 read in December 2026, supportive measures are non-disciplinary and non-punitive and are available to both parties.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The 2020 Title IX regulations replaced the term with supportive measures and drew a firmer line.
-   - Flags: Date or year, Other number
+2. Part 106 was amended in 2020, 2024 and on 29 September 2026, so check the current text.
+   - Flags: Date or year, Recent change (may be out of date), Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

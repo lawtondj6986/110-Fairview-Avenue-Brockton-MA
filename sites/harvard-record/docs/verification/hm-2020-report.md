@@ -183,7 +183,7 @@ Also rests on: bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (26)
+## Sentences on the site that cite this source (27)
 
 **1. /before-2008/**
 
@@ -239,103 +239,109 @@ Also rests on: bacow-2020
 
 - [ ] Supported by the document as written.
 
-**10. /program-for-evolutionary-dynamics/**
+**10. /**
 
-> Harvard’s 2020 report could not be retrieved for this edition. Statements about it rest on three documents that reproduce or quote it: the President’s message, which appends the General Counsel’s cover letter, Harvard Magazine’s account, which reproduces three letters and quotes the report, and the Crimson’s account. Where a detail comes from only one of them, the text says which.
+> The review understood that he visited one research program’s offices more than 40 times between 2010 and 2018. Harvard Magazine quotes the report as saying he and his assistants had access cards, the keypad code and a key to an office there.
 
 - [ ] Supported by the document as written.
 
 **11. /program-for-evolutionary-dynamics/**
 
-> The Program for Evolutionary Dynamics was a program within Harvard’s Faculty of Arts and Sciences, directed by Professor Martin Nowak, a professor of mathematics and of biology. The General Counsel’s cover letter says Epstein “initially funded the program in 2003 with a gift of $6.5 million”. Harvard Magazine’s account of the report places its offices at One Brattle Square in Harvard Square.
+> Harvard’s 2020 report could not be retrieved for this edition. Statements about it rest on three documents that reproduce or quote it: the President’s message, which appends the General Counsel’s cover letter, Harvard Magazine’s account, which reproduces three letters and quotes the report, and the Crimson’s account. Where a detail comes from only one of them, the text says which.
 
 - [ ] Supported by the document as written.
 
 **12. /program-for-evolutionary-dynamics/**
 
-> Entry. Harvard Magazine quotes the report: “Before 2017, Professor Nowak had authorized PED to give Epstein and his assistants proximity cards, which permitted them to gain access to the building whenever they wished. PED also gave Epstein and his assistants the keypad code to enter the PED offices at any time.” The report said these arrangements, with a key to an individual office, gave Epstein “unlimited access to PED”. It added: “It appears that this circumvented rules designed to limit access to Harvard space to individuals with legitimate reasons to be there.” It recommended that the Faculty consider whether these actions violated Harvard rules.
+> The Program for Evolutionary Dynamics was a program within Harvard’s Faculty of Arts and Sciences, directed by Professor Martin Nowak, a professor of mathematics and of biology. The General Counsel’s cover letter says Epstein “initially funded the program in 2003 with a gift of $6.5 million”. Harvard Magazine’s account of the report places its offices at One Brattle Square in Harvard Square.
 
 - [ ] Supported by the document as written.
 
 **13. /program-for-evolutionary-dynamics/**
 
-> An office. The report says Epstein and his assistants had a key to Office 610, “which PED referred to as ‘Jeffrey’s Office’”. It records two accounts of the room. The Crimson quotes it: “PED made Office 610 available to other visitors from time to time, and Professor Nowak informed us that, in his view, the office was only nominally Epstein’s and that it was simply a visitor’s office”. It continues: “But others who worked at PED, where office space was often scarce, generally did not view it as interchangeable with other offices, and believed it was reserved for Epstein’s use when he came.” The report adds that until 2017 the Program kept a Harvard telephone line in that office identified as Epstein’s, and removed it that year to cut costs.
+> Entry. Harvard Magazine quotes the report: “Before 2017, Professor Nowak had authorized PED to give Epstein and his assistants proximity cards, which permitted them to gain access to the building whenever they wished. PED also gave Epstein and his assistants the keypad code to enter the PED offices at any time.” The report said these arrangements, with a key to an individual office, gave Epstein “unlimited access to PED”. It added: “It appears that this circumvented rules designed to limit access to Harvard space to individuals with legitimate reasons to be there.” It recommended that the Faculty consider whether these actions violated Harvard rules.
 
 - [ ] Supported by the document as written.
 
 **14. /program-for-evolutionary-dynamics/**
 
-> A web presence. The Crimson reported, from the report, that Epstein’s publicist asked the Program to post links to the websites of Epstein’s charitable foundations on its Harvard website, and in 2014 asked that Epstein be featured on a full page, and that Professor Nowak approved both requests. The sources read do not give the year the links were posted. The report says the page “included his photograph, a biography, and links to Epstein’s own websites” and was reached by a tab labelled “Friends”, on which Epstein was the only entry. Harvard Magazine quotes the report: “In October 2014, sexual assault survivor advocates contacted both PED and President Faust’s office about Epstein’s page on the PED site. In response, PED took the page down.” The Crimson reported that the investigators found no evidence that University or Faculty of Arts and Sciences administrators knew about the postings.
+> An office. The report says Epstein and his assistants had a key to Office 610, “which PED referred to as ‘Jeffrey’s Office’”. It records two accounts of the room. The Crimson quotes it: “PED made Office 610 available to other visitors from time to time, and Professor Nowak informed us that, in his view, the office was only nominally Epstein’s and that it was simply a visitor’s office”. It continues: “But others who worked at PED, where office space was often scarce, generally did not view it as interchangeable with other offices, and believed it was reserved for Epstein’s use when he came.” The report adds that until 2017 the Program kept a Harvard telephone line in that office identified as Epstein’s, and removed it that year to cut costs.
 
 - [ ] Supported by the document as written.
 
 **15. /program-for-evolutionary-dynamics/**
 
-> 1 May 2020 Report released. Professor Nowak placed on paid administrative leave pending a Faculty review. A separate review found $200,937 of Epstein’s gifts unspent; it was divided between two organisations that support victims of human trafficking and sexual assault.
+> A web presence. The Crimson reported, from the report, that Epstein’s publicist asked the Program to post links to the websites of Epstein’s charitable foundations on its Harvard website, and in 2014 asked that Epstein be featured on a full page, and that Professor Nowak approved both requests. The sources read do not give the year the links were posted. The report says the page “included his photograph, a biography, and links to Epstein’s own websites” and was reached by a tab labelled “Friends”, on which Epstein was the only entry. Harvard Magazine quotes the report: “In October 2014, sexual assault survivor advocates contacted both PED and President Faust’s office about Epstein’s page on the PED site. In response, PED took the page down.” The Crimson reported that the investigators found no evidence that University or Faculty of Arts and Sciences administrators knew about the postings.
 
 - [ ] Supported by the document as written.
 
 **16. /program-for-evolutionary-dynamics/**
 
+> 1 May 2020 Report released. Professor Nowak placed on paid administrative leave pending a Faculty review. A separate review found $200,937 of Epstein’s gifts unspent; it was divided between two organisations that support victims of human trafficking and sexual assault.
+
+- [ ] Supported by the document as written.
+
+**17. /program-for-evolutionary-dynamics/**
+
 > The same day Dean Claudine Gay wrote that the actions of Professor Nowak “as described in the report warrant review to determine whether FAS policies and standards of professional conduct were violated”, and that he had been placed on paid administrative leave. She wrote that she had “assured him that he will be afforded appropriate participation in the FAS process”. The leave was pending that review. It was not a finding. The Crimson reported that Professor Nowak did not respond to a request for comment.
 
 - [ ] Supported by the document as written.
 
-**17. /program-for-evolutionary-dynamics/ (Timeline: 2003)**
+**18. /program-for-evolutionary-dynamics/ (Timeline: 2003)**
 
 > A $6.5 million gift helps create the Program. The cover letter says Epstein made one gift of $6.5 million in 2003 “to help create” the Program for Evolutionary Dynamics, directed by Professor Martin Nowak. Harvard Magazine’s account of the report places the Program’s offices at One Brattle Square in Harvard Square.
 
 - [ ] Supported by the document as written.
 
-**18. /program-for-evolutionary-dynamics/ (Timeline: 2010 to 2018)**
+**19. /program-for-evolutionary-dynamics/ (Timeline: 2010 to 2018)**
 
 > More than 40 visits; access cards, keypad code and an office key. The review could not determine a precise number but understood that Epstein visited the Program’s offices more than 40 times in this period. The Crimson reported, from the report, six visits in 2018, at least one in October. Harvard Magazine quotes the report: before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and the Program also gave them the keypad code; they also had a key to Office 610, which it called “Jeffrey’s Office”. Professor Nowak told the review the office was only nominally Epstein’s and was a visitor’s office. The report records that others who worked there believed it was reserved for Epstein’s use.
 
 - [ ] Supported by the document as written.
 
-**19. /program-for-evolutionary-dynamics/ (Timeline: 2014)**
+**20. /program-for-evolutionary-dynamics/ (Timeline: 2014)**
 
 > Program website carries a page about Epstein. The Crimson reported, from the report, that Epstein’s publicist asked the Program to post links to his foundations’ websites, and in 2014 asked for a full page about him, and that Professor Nowak approved both requests. The sources read do not date the links. In October 2014 sexual assault survivor advocates contacted the Program and President Faust’s office about the page, and the Program took it down. The Crimson reported that the investigators found no evidence that University or Faculty administrators knew about the postings.
 
 - [ ] Supported by the document as written.
 
-**20. /program-for-evolutionary-dynamics/ (Timeline: 1 May 2020)**
+**21. /program-for-evolutionary-dynamics/ (Timeline: 1 May 2020)**
 
 > Report released; Nowak placed on paid leave. The General Counsel’s report was released. Dean Claudine Gay placed Professor Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated, and wrote that he would be afforded appropriate participation in that process. The President’s letter said a separate review had found $200,937 of Epstein’s gifts unspent, and that the money had been divided equally between two organisations that support victims of human trafficking and sexual assault. Professor Nowak did not respond to the Crimson’s request for comment.
 
 - [ ] Supported by the document as written.
 
-**21. /harvard-reviews/ (Timeline: 1 May 2020)**
+**22. /harvard-reviews/ (Timeline: 1 May 2020)**
 
 > Harvard publishes the report. The General Counsel, working with outside counsel, reported after interviewing more than 40 individuals and a search of more than 250,000 pages. The review counted $9,179,000 in gifts before the 2008 conviction and none after it, and made four recommendations. Unspent gifts of $200,937 were divided between two organizations.
 
 - [ ] Supported by the document as written.
 
-**22. /before-2008/ (Timeline: 1998 to 2007)**
+**23. /before-2008/ (Timeline: 1998 to 2007)**
 
 > Gifts to Harvard total $9,179,000. Harvard’s review determined that Epstein donated $9,179,000 to support Harvard faculty and programs in gifts made between 1998 and 2007, most of them between $10,000 and $200,000. The President’s letter gives the total as $9.1 million between 1998 and 2008.
 
 - [ ] Supported by the document as written.
 
-**23. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard)**
+**24. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard)**
 
 > $6.5 million in 2003 to help create the Program, within $9,179,000 given to Harvard between 1998 and 2007.
 
 - [ ] Supported by the document as written.
 
-**24. /comparison/ (Access; Harvard)**
+**25. /comparison/ (Access; Harvard)**
 
 > Proximity cards, the keypad code and a key to an office, as Harvard Magazine quotes the report; more than 40 visits between 2010 and 2018, by the review’s estimate.
 
 - [ ] Supported by the document as written.
 
-**25. /comparison/ (Institutional response; Harvard)**
+**26. /comparison/ (Institutional response; Harvard)**
 
 > Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation. He did not respond to the Crimson’s requests for comment.
 
 - [ ] Supported by the document as written.
 
-**26. /comparison/ (What this column rests on; Harvard)**
+**27. /comparison/ (What this column rests on; Harvard)**
 
 > Harvard’s 2020 report, read through the President’s message, which reproduces the General Counsel’s cover letter, and through Harvard Magazine and the Crimson.
 

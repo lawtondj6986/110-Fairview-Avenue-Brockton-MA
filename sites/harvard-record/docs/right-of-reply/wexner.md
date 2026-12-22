@@ -26,7 +26,7 @@ A major donor to Harvard Kennedy School whose name is on one of its buildings, n
 
 The site summarizes the record as follows:
 
-> Epstein was his financial adviser until 2007. The Crimson reports that an internal FBI document from 2019 lists him as a “co-conspirator” and that another FBI email of the same day cited “limited evidence”. Harvard declined in June 2026 to remove his name from the building, citing legal obligations.
+> Epstein was his financial adviser until 2007. The Crimson reports that an internal FBI document from 2019 lists him as a “co-conspirator” and that another FBI email of the same day cited “limited evidence”. CNN reports that a 2019 FBI document listed him among eight “co-conspirators” without saying why, and that another lists him as a “secondary” co-conspirator with the note “There is limited evidence regarding his involvement.” Harvard declined in June 2026 to remove his name from the building, citing legal obligations. Inside Higher Ed reported in August 2026 that he had stepped down as chair of the Ohio State University Wexner Medical Center board, remaining as chair emeritus, and reported in November 2026 that Ohio State’s interim provost had declined to move forward on a review of his ties to Epstein.
 
 It also states what the record does not say:
 
@@ -34,7 +34,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> He has repeatedly denied wrongdoing. He told the Crimson he was “never a co-conspirator”, knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception, and that “the only thing that I was guilty of is being stupid.”
+> He has repeatedly denied wrongdoing. He told the Crimson he was “never a co-conspirator”, knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception, and that “the only thing that I was guilty of is being stupid.” A spokesperson told CNN in February 2026 that he cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” Ohio State’s interim provost wrote in November 2026 that he “has denied these allegations, including under oath”.
 
 ## The individual statements and their sources
 
@@ -87,6 +87,31 @@ It records this response from you:
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: The Center gave rotation as the reason; no other reason is established. Wexner’s spokespeople did not respond.
    - Source: Epstein-Linked Donors Dubin and Wexner Depart from HKS Leadership Council (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/3/17/dubin-wexner-harvard-kennedy-school-departures/
+
+11. Inside Higher Ed reported on 27 August 2026, citing Ohio State’s student newspaper, that Leslie Wexner had stepped down as chair of the board of the Ohio State University Wexner Medical Center and would remain on the board as chair emeritus.
+   - The site classes this as: documented activity.
+   - It adds this caveat: A university spokesperson said “new board chairs always refresh the committee structure and appointments” and that he stepped back as part of that process. No other reason is established. Concerns another university, not Harvard.
+   - Source: Wexner Steps Down as Ohio State Medical Center Board Chair Amid Epstein Lawsuits (Inside Higher Ed, 2026) https://www.insidehighered.com/news/quick-takes/2026/08/27/wexner-steps-down-ohio-state-medical-center-board-chair
+
+12. Inside Higher Ed reported on 9 November 2026 that Ohio State University’s interim provost declined to move forward on a review of Leslie Wexner’s ties to Epstein, after a university committee had determined that three of nine allegations raised in requests to remove his name should get a full review.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: Must travel with the interim provost’s words: “Mr. Wexner has faced allegations of misconduct but has never been charged with or convicted of a crime”, and that he has denied the allegations, including under oath. Inside Higher Ed wrote that the committee’s recommendation did not reflect the allegations’ merit. The university said the matter could return to the committee if substantive evidence became public. Read through one news report, not the released documents. Concerns another university, not Harvard.
+   - Source: Ohio State Keeps Wexner’s Name on Buildings (Inside Higher Ed, 2026) https://www.insidehighered.com/news/quick-takes/2026/11/09/ohio-state-keeps-wexners-name-buildings
+
+13. The Kennedy School published the dean’s message of 17 June 2026 on its website: the Office of the President had informed him and the submitters that “the University’s legal obligations prohibit such a denaming”, and he announced an annual named lecture, a leader in residence, two research seminars, listening sessions from 9 July, and a process from the fall to explore ways to contextualise the history.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: The published message does not say what the legal obligations are and does not mention the proposed endowed chair. It records no response from Wexner; his reaction, as the Crimson reported it, is in the caveat to P-06.
+   - Source: Wexner Building Denaming Update (Harvard Kennedy School, 2026) https://www.hks.harvard.edu/announcements/wexner-building-denaming-update
+
+14. CNN reported in February 2026 that one 2019 FBI document listed Wexner among eight “co-conspirators” without saying why, and that another 2019 FBI document lists him as a “secondary” co-conspirator and notes: “There is limited evidence regarding his involvement.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: The wording of internal government documents as CNN reports them; not a charge or a finding, and the site does not adopt it. The Crimson places the “limited evidence” wording in an internal FBI email (P-03). A spokesperson told CNN that Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” CNN wrote that he has never been charged with a crime.
+   - Source: Epstein files offer new clues about FBI interest in his billionaire benefactor (CNN, 2026) https://www.cnn.com/2026/02/18/us/les-wexner-epstein-files-ohio-invs
+
+15. Harvard’s web page on denaming proposals says the initial review considers whether a gift or other legal agreement bears on the ability to dename, that a submission “contrary to legal obligations” does not go to full review, and that in such cases the Office of the President and Provost “will provide an explanation to the party or parties making the request.”
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: A description of the process in general, last updated on 27 August 2025, before the Wexner proposal was filed. It is not an account of that request, and the sources checked do not show what the submitters were told.
+   - Source: Denaming proposals (Harvard University, 2025) https://www.harvard.edu/denamingproposals
 
 These statements appear on: https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/donors-and-community/
 

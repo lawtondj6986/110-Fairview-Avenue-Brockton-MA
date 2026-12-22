@@ -20,17 +20,17 @@ The site refers to Council on Academic Freedom at Harvard. Before it is publishe
 
 ## Why your name appears
 
-Five of its co-presidents replied to the July 2026 open letter.
+Five of its co-presidents replied to the July 2026 open letter. A working group within it was reported in April 2026 to be pressing for changes to how Harvard investigates professors.
 
 ## What the site says
 
 The site summarizes the record as follows:
 
-> They argued that sanctioning people for “legitimizing” Epstein would threaten freedom of speech and association.
+> They argued that sanctioning people for “legitimizing” Epstein would threaten freedom of speech and association. The Crimson reported on 17 April 2026 that the working group was gathering information, and a co-president said: “It is not a formal Harvard process.”
 
 It also states what the record does not say:
 
-> The letter says it represents the writers’ own views and not necessarily the Council’s.
+> The letter says it represents the writers’ own views and not necessarily the Council’s. The statements the Crimson quoted in April 2026 name no particular investigation.
 
 ## The individual statements and their sources
 
@@ -39,7 +39,12 @@ It also states what the record does not say:
    - It adds this caveat: The letter states that it represents the writers’ own views and not necessarily those of the Council.
    - Source: To the Editor: On Epstein and Freedom of Association (The Harvard Crimson (opinion), 2026) https://www.thecrimson.com/article/2026/7/30/letter-cafh-epstein-freedom-of-association/
 
-These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/
+2. The Crimson reported on 17 April 2026 that a working group within the Council on Academic Freedom at Harvard was pressing senior administrators to change how the University investigates professors, after investigations that the Crimson said included “inquiries tied to faculty connections with” Epstein; a co-president said: “It is not a formal Harvard process.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: A faculty group’s effort, described as at an early stage, not a University process. The quoted statements name no particular investigation and the article reports no finding that any investigation was unfair. A Harvard spokesperson did not respond to the Crimson’s request for comment.
+   - Source: Faculty Group Pushes Top Administrators To Reform Faculty Investigations (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/17/cafh-faculty-investigations/
+
+These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/, https://www.harvarduniversityalumni.com/harvard-reviews/
 
 ## What I am asking
 

@@ -26,15 +26,15 @@ Professor at Harvard Medical School who leads the Personal Genome Project; outle
 
 The site summarizes the record as follows:
 
-> STAT reports a 2005 to 2007 donation to his lab and his 2019 apology. The Crimson reports that Harvard’s review recorded $2 million for his work from donors Epstein introduced, with no evidence Epstein directed the donations. CNN reports 2014 emails about an investment company and found no evidence of any investment. STAT reports a 2013 dispute over Epstein’s sample in his lab.
+> STAT reports a 2005 to 2007 donation to his lab and his 2019 apology. The Crimson reports that Harvard’s review recorded $2 million for his work from donors Epstein introduced, with no evidence Epstein directed the donations. CNN reports 2014 emails about an investment company and found no evidence of any investment. STAT reports a 2013 dispute over Epstein’s sample in his lab. The Crimson, relaying Bloomberg News, reports that an itemised budget found in Epstein’s email, described alongside a 2006 email about funding the project, showed plans to spend $1 million on the Personal Genome Project.
 
 It also states what the record does not say:
 
-> CNN states he has not been accused of any wrongdoing related to Epstein. The sources read report no finding by Harvard about him, do not say who asked for the 2013 sample to be prioritised, and do not give the amount of the 2005 to 2007 donation.
+> CNN states he has not been accused of any wrongdoing related to Epstein. The sources read report no finding by Harvard about him, do not say who asked for the 2013 sample to be prioritised, and do not give the amount of the 2005 to 2007 donation. No source read reports that the $1 million in that budget was paid.
 
 It records this response from you:
 
-> In 2019 he told STAT: “I certainly apologize for my poor awareness and judgment.” The Globe quotes him telling STAT in 2026: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s requests for comment or respond to the Globe’s questions. Any reply in the two 2026 STAT articles is in the part that could not be read.
+> In 2019 he told STAT: “I certainly apologize for my poor awareness and judgment.” The Globe quotes him telling STAT in 2026: “I felt he had served his time, and that was bad judgment.” STAT reported in February 2026, in an excerpt published by the Globe, that he verified the details of the 2013 incident and “clarified that he had not personally pushed for Epstein to receive any special treatment within his study”. Of the staff who objected he said: “I made a decision that was contrary to their particular points of view. And in retrospect they were right.” He also said: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”. He did not return CNN’s requests for comment or respond to the Globe’s questions, and the Crimson wrote in September 2025 that he did not respond to its requests for comment. Anything further in the two 2026 STAT articles is in the part that could not be read.
 
 ## The individual statements and their sources
 
@@ -55,7 +55,7 @@ It records this response from you:
 
 4. STAT reported, from interviews with lab members and emails it obtained, that in summer 2013 a push to prioritise Epstein’s Personal Genome Project sample set off a crisis in the Church lab and that internal pushback stopped any special treatment.
    - The site classes this as: documented activity.
-   - It adds this caveat: Article read only in part. The visible text does not say who asked for priority and carries no response from George Church.
+   - It adds this caveat: Article read only in part. Neither the visible text nor the Globe’s excerpt says who asked for priority. George Church’s response, from the Globe’s excerpt, is in G-23.
    - Source: Jeffrey Epstein’s tissue samples ignited a furor in the Harvard lab of George Church (STAT, 2026) https://www.statnews.com/2026/02/24/epstein-cell-line-george-church-harvard-personal-genome-project/
 
 5. STAT reported that documents in the Justice Department release showed that cell lines containing Epstein’s DNA were created in 2013 as part of the Personal Genome Project; a STAT subheading says the whereabouts of the cells are a mystery.
@@ -80,7 +80,7 @@ It records this response from you:
 
 9. STAT stated that Justice Department files show George Church received funding from Epstein or through his associates in the years immediately following 2013.
    - The site classes this as: documented activity.
-   - It adds this caveat: Must travel with what is known of his response: the article’s remainder, including any reply, could not be read; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible.
+   - It adds this caveat: Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible.
    - Sources: Jeffrey Epstein’s tissue samples ignited a furor in the Harvard lab of George Church (STAT, 2026) https://www.statnews.com/2026/02/24/epstein-cell-line-george-church-harvard-personal-genome-project/; Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/
 
 10. The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
@@ -88,7 +88,22 @@ It records this response from you:
    - It adds this caveat: No finding by Harvard about Church or Thakuria is reported in the sources read.
    - Sources: Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive
 
-11. STAT reported that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007; Professor Church apologised for his “poor awareness and judgment”.
+11. STAT reported, in an excerpt published by the Boston Globe, that in an interview in February 2026 George Church verified the details of the 2013 incident, clarified that he had not personally pushed for Epstein to receive any special treatment within his study, and said of the project staff who objected: “in retrospect they were right.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: His own account, read in the Globe’s excerpt and not in the full STAT article. The clarification is STAT’s paraphrase. The excerpt does not say who asked for the sample to be prioritised.
+   - Source: Jeffrey Epstein’s tissue samples ignited a furor in the Harvard lab of George Church (The Boston Globe (excerpt of a STAT article), 2026) https://www.bostonglobe.com/2026/02/24/business/jeffrey-epstein-george-church-harvard-tissue-samples-lab/
+
+12. STAT wrote, in the excerpt published by the Globe, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”; it reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The hedge “suggest” is STAT’s. The excerpt does not set out what the details were. Must travel with his statement: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”.
+   - Source: Jeffrey Epstein’s tissue samples ignited a furor in the Harvard lab of George Church (The Boston Globe (excerpt of a STAT article), 2026) https://www.bostonglobe.com/2026/02/24/business/jeffrey-epstein-george-church-harvard-tissue-samples-lab/
+
+13. The Crimson reported, from Bloomberg News’s account of emails from Epstein’s inbox, that a few weeks before his 2006 indictment Epstein wrote of plans to fund the Harvard Personal Genome Project and that an itemised budget found in his email showed plans to spend $1 million on the project.
+   - The site classes this as: stated intent or allegation.
+   - It adds this caveat: Second-hand: the Crimson did not review the emails and Bloomberg’s article was not read. A plan in a budget is not a gift; no source read reports that the sum was paid. The Crimson wrote that George Church did not respond to its requests for comment.
+   - Source: Jeffrey Epstein’s Emails Reveal Close Correspondence With Harvard Professors, Bloomberg Reports (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/9/30/epstein-harvard-emails-bloomberg/
+
+14. STAT reported that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007; Professor Church apologised for his “poor awareness and judgment”.
    - The site classes this as: documented activity.
    - It adds this caveat: The source gives no amount. CNN reported in 2026 that Professor Church has not been accused of wrongdoing in relation to Epstein’s crimes.
    - Source: Biologist George Church apologizes for contacts with Jeffrey Epstein (STAT, 2019) https://www.statnews.com/2019/08/05/citing-nerd-tunnel-vision-biologist-george-church-apologizes-for-contacts-with-jeffrey-epstein/

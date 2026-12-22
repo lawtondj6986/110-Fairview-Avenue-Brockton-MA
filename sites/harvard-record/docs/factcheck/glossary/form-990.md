@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-2. Private foundations file a different version, Form 990-PF, which lists every grant paid during the year with the recipient and amount.
+2. Private foundations file a different version, Form 990-PF, which lists the grants paid during the year with the recipient and amount.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

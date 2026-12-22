@@ -44,35 +44,41 @@ Caveat that must travel with it: The panel did not find that he tried to circumv
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+## Sentences on the site that cite this source (6)
 
-**1. /donor-pathways/**
+**1. /comparison/**
 
-> Harvard’s 2020 report itself could not be downloaded for this edition. Statements about it rest on three documents that were read: the President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, and the accounts of the report in Harvard Magazine and the Crimson. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020.
+> MIT is the only one of the three where an institutional review found that Epstein’s own gifts were accepted after the conviction with the knowledge of senior administrators. MIT’s news release about that review quotes the report as finding that no member of the senior team violated any law or breached any MIT policy, and that certain of them “made significant mistakes of judgment”. That phrase is quoted here from MIT’s news release, not from the report, which we have not read. The release also quotes the report as saying the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the words “collective and significant errors in judgment” from the report. The report’s finding about Professor Seth Lloyd is disputed by him. He wrote in January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that the accusation that he accepted money from Epstein “is true and I stand by my previous apology for this lapse of judgment”. The investigating lawyers told The Tech that they were “fully confident” in the report’s findings. The faculty panel that later reviewed the matter found policy violations by a majority, and did not find that he sought to conceal the donor’s name.
 
 - [ ] Supported by the document as written.
 
 **2. /donor-pathways/**
 
+> Harvard’s 2020 report itself could not be downloaded for this edition. Statements about it rest on three documents that were read: the President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, and the accounts of the report in Harvard Magazine and the Crimson. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020.
+
+- [ ] Supported by the document as written.
+
+**3. /donor-pathways/**
+
 > MIT’s Provost announced the outcome on 18 December 2020. A majority of a five-member faculty panel found that, in connection with the 2012 donations, Professor Lloyd violated MIT’s conflict of interest policy by failing to inform MIT that Epstein was a convicted sex offender, and in doing so violated its policy on faculty misconduct. A minority “could not conclude one way or the other” that the conflict of interest policy was violated. The full panel found that he violated no policy in accepting the 2005–2006 gift or the 2017 donation. It did not find that he tried to circumvent MIT’s vetting process or that he sought to conceal the donor’s name. The Provost imposed five years of restrictions on his compensation, on soliciting donors and foundations, on advising first-year undergraduates and on other faculty privileges, and required him to undergo training on professional conduct “before resuming certain activities on campus, including teaching.” The Provost wrote that Professor Lloyd knew the outcome would be made public and “understands and accepts” that it should be.
 
 - [ ] Supported by the document as written.
 
-**3. /comparison/ (Institutional finding; MIT)**
+**4. /comparison/ (Institutional finding; MIT)**
 
-> No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. A majority of a faculty panel found that Professor Lloyd violated two policies over the 2012 gifts; a minority could not conclude either way.
-
-- [ ] Supported by the document as written.
-
-**4. /comparison/ (Institutional response; MIT)**
-
-> The Media Lab’s director resigned on 7 September 2019. Professor Lloyd was placed on paid leave in January 2020; in December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. Both apologised to survivors.
+> No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. These are the report’s words as MIT’s news release quotes them. The release says the report concluded that Professor Lloyd purposefully failed to inform MIT that Epstein was the source of the 2012 gifts. Professor Lloyd disputed that in January 2020: The Tech and Inside Higher Ed reported that he wrote that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT “knew that the donor was Epstein and fully approved the donation with this knowledge”. The lawyers who led the investigation replied that they were “fully confident the findings in the Report are consistent with the evidence and information that we collected”. In December 2020 a majority of a faculty panel found that he violated two policies over the 2012 gifts by failing to tell MIT that Epstein was a convicted sex offender; a minority could not conclude either way. The panel did not find that he tried to circumvent MIT’s vetting or sought to conceal the donor’s name.
 
 - [ ] Supported by the document as written.
 
-**5. /comparison/ (What this column rests on; MIT)**
+**5. /comparison/ (Institutional response; MIT)**
 
-> Goodwin Procter’s 2020 report, read through MIT’s news release, and the Provost’s letter of December 2020.
+> The Media Lab’s director resigned on 7 September 2019. Professor Lloyd was placed on paid leave in January 2020; in December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. Both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT.
+
+- [ ] Supported by the document as written.
+
+**6. /comparison/ (What this column rests on; MIT)**
+
+> Goodwin Procter’s 2020 report, read through MIT’s news release, and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.
 
 - [ ] Supported by the document as written.
 

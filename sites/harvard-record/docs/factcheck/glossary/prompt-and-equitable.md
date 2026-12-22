@@ -5,15 +5,19 @@
 **File:** `src/content/glossary/prompt-and-equitable.md`  
 **Page:** `/glossary/prompt-and-equitable/`  
 **Group:** Law and compliance  
-**Risk score:** 4
+**Risk score:** 15
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
-1. The 2020 regulations dropped any fixed number and required schools to set their own reasonably prompt time frames.
-   - Flags: Date or year, Other number
+1. Title IX regulations (34 C.F.R. § 106.8) require schools to adopt and publish grievance procedures that provide for the prompt and equitable resolution of complaints of sex discrimination.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+2. The grievance process regulation (34 C.F.R. § 106.45, as it read in December 2026) sets no fixed number of days.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

@@ -4,7 +4,7 @@
 > every statement below has been verified against its source.
 
 **Role on the site:** Institution  
-**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
+**Verification status of the statements below:** all sources checked  
 **Send to:** ______________________ (a direct, private address; never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 

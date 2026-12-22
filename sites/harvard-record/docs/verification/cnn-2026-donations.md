@@ -8,7 +8,7 @@
 **Date:** 2026-02-19  
 **Grade:** A2  
 **Original:** https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive  
-**Status:** PENDING CHECK
+**Status:** checked 2026-12-22
 
 **Note on this source:** Page title: “Exclusive: Harvard cut off Epstein donations, but emails reveal his influence continued years later”.
 
@@ -117,7 +117,7 @@ Caveat that must travel with it: CNN’s statement about the released files. eGe
 
 **2. /document-releases/**
 
-> The outlets that reported on these documents attached their own cautions. The Boston Globe wrote: “Authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes.” Inside Higher Ed wrote of the academics it listed: “None of the higher education figures included here have been implicated in any of Epstein’s criminal activities, but they did maintain correspondence with him after his 2008 conviction.” CNN wrote of two Harvard professors: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.”
+> The outlets that reported on these documents attached their own cautions. The Boston Globe wrote: “Authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes.” Inside Higher Ed wrote of the academics it listed: “None of the higher education figures included here have been implicated in any of Epstein’s criminal activities, but they did maintain correspondence with him after his 2008 conviction.” CNN wrote of two Harvard professors: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” The Justice Department’s press release of 30 January 2026 carries a caution of its own: “This production may include fake or falsely submitted images, documents or videos, as everything that was sent to the FBI by the public was included in the production that is responsive to the Act.”
 
 - [ ] Supported by the document as written.
 
@@ -135,7 +135,7 @@ Caveat that must travel with it: CNN’s statement about the released files. eGe
 
 **5. /harvard-medical-school/**
 
-> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing.
+> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing. STAT reported, in an excerpt published by the Boston Globe, that Professor Church said in February 2026 that he had not personally pushed for Epstein to receive special treatment in the study, and that the staff who objected in 2013 were right.
 
 - [ ] Supported by the document as written.
 

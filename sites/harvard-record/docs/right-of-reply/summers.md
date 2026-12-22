@@ -26,11 +26,11 @@ Former Harvard president and University Professor whose correspondence with Epst
 
 The site summarizes the record as follows:
 
-> The Crimson reported hundreds of messages between 2013 and 5 July 2019. He went on leave from teaching and from a Kennedy School directorship on 19 November 2025, and on 25 February 2026 Harvard announced his resignation from that directorship and his retirement from his appointments at the end of the academic year. Several outside bodies ended their association with him.
+> The Crimson reported hundreds of messages between 2013 and 5 July 2019. He went on leave from teaching and from a Kennedy School directorship on 19 November 2025, and on 25 February 2026 Harvard announced his resignation from that directorship and his retirement from his appointments at the end of the academic year. Several outside bodies ended their association with him. The Crimson reported on 8 April 2026 that a Harvard spokesperson confirmed he would not hold the emeritus title after his retirement.
 
 It also states what the record does not say:
 
-> No authority has accused him of wrongdoing in relation to Epstein’s crimes in the sources checked. The Crimson reported that he does not appear to reference Epstein’s sex crimes in the messages it reviewed. Harvard has published no finding about him. No source checked confirms the retirement took effect.
+> No authority has accused him of wrongdoing in relation to Epstein’s crimes in the sources checked. The Crimson reported that he does not appear to reference Epstein’s sex crimes in the messages it reviewed. Harvard has published no finding about him. No source checked confirms the retirement took effect. The Crimson’s article on his emeritus status gives no reason for the decision, does not say it was made in connection with the review, and records no response from him.
 
 It records this response from you:
 
@@ -125,6 +125,21 @@ It records this response from you:
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: The gift predates Epstein’s 2008 conviction. That players were not told the source rests on the accounts of former players, including the team’s then president. A spokesperson for Lawrence Summers said his fundraising had the full involvement of the development office and due-diligence functions.
    - Source: Women’s Rugby Players Were Told to Keep a $25,000 Gift Quiet. The Donor Was Epstein. (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/30/epstein-rugby-donation/
+
+19. The Crimson reported on 9 October 2026 that organisers of a rally of more than 100 Harvard affiliates called for Harvard to redirect at least $8.9 million toward survivor support and legal assistance, and demanded that affiliates named in the Epstein files, including Lawrence Summers, be barred from teaching or receiving University resources.
+   - The site classes this as: stated intent or allegation.
+   - It adds this caveat: Demands by the rally’s organisers, not findings. A name in the released files is not evidence of wrongdoing. The article records no response from Harvard or from Mr Summers.
+   - Source: More Than 100 Rally at Harvard, Demand Stronger Protections Against Sexual Violence (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/10/9/harvard-rally-against-sexual-violence/
+
+20. The Crimson reported on 8 April 2026, citing attendees of a closed-door session of the Faculty of Arts and Sciences held on 7 April, that President Alan Garber said a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”
+   - The site classes this as: stated intent or allegation.
+   - It adds this caveat: Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source checked confirms that the retirement took effect.
+   - Source: Garber Tells Faculty DOJ Antisemitism Suit Has ‘Meritless’ Claims, Overlooks Harvard’s Efforts (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/9/garber-doj-lawsuit/
+
+21. On resigning from the OpenAI board on 19 November 2025 Lawrence Summers wrote: “In line with my announcement to step away from my public commitments, I have also decided to resign from the board of OpenAI.” The Crimson reported that he withdrew from the Group of 30 on 21 November 2025, according to a spokesperson, having been a member since 1997.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Adds his own statement and a date to N-07. The Group of 30 date is read from “on Friday” in an article whose page metadata gives 21 November 2025 as its publication date; its web address is dated 22 November. That article quotes his statement of 17 November and no new one.
+   - Sources: Summers Resigns From OpenAI Board Amid Backlash Over Epstein Emails (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/summers-resigns-open-ai/; Summers Withdraws From Group of 30 Amid Epstein Scrutiny (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/22/summers-g30/
 
 These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/donors-and-community/
 

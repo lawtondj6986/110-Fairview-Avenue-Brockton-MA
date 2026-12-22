@@ -5,15 +5,19 @@
 **File:** `src/content/glossary/unfounded-crime-report.md`  
 **Page:** `/glossary/unfounded-crime-report/`  
 **Group:** Campus safety  
-**Risk score:** 2
+**Risk score:** 8
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
 1. A report that never led to an arrest, a charge or a finding of responsibility remains in the statistics.
    - Flags: Absolute statement
+   - [ ] Confirmed. Source: ______
+
+2. The rules on unfounding are in 34 C.F.R. § 668.46(c)(2); check the current text.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

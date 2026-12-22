@@ -38,7 +38,7 @@
 
 **2. /campus-safety/**
 
-> 2024 (Higher Education Sexual Misconduct and Awareness survey, ten universities) More than 10 percentage points above the average of the participating universities Harvard’s president reported a statistically significant decline since 2019 and described prevalence as still “alarmingly high.” He added that only a minority of students who experienced harassing, controlling or abusive behavior reported it.
+> 2024 (Higher Education Sexual Misconduct and Awareness survey, ten universities) 35.1 percent of the 24,115 enrolled students invited, as the Crimson reported. Harvard’s president said the rate was more than 10 percentage points above the average of the participating universities. The Crimson reported that the share of female undergraduates who experienced sexual contact involving “physical force, inability to consent or stop what was happening, coercion, or without voluntary agreement” fell from 32.5 percent to 22.1 percent between the 2019 and 2024 surveys. Harvard’s president reported a statistically significant decline since 2019 and described prevalence as still “alarmingly high.” He added that only a minority of students who experienced harassing, controlling or abusive behavior reported it.
 
 - [ ] Supported by the document as written.
 

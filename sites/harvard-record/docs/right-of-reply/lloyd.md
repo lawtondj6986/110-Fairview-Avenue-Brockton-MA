@@ -34,7 +34,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Provost wrote that he “understands and accepts that the outcome of this disciplinary process should be shared openly.”
+> MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Provost wrote that he “understands and accepts that the outcome of this disciplinary process should be shared openly.” He disputed the Goodwin Procter report’s finding in a post of 16 January 2020, as The Tech and Inside Higher Ed reported it: the accusation that he hid Epstein’s identity from MIT was “completely false”, and “I never hid the identity of Epstein as the donor prior to the donation being accepted.” He wrote that the accusation that he accepted money from Epstein “is true and I stand by my previous apology for this lapse of judgment”. The investigating lawyers replied that they were “fully confident” in the report’s findings.
 
 ## The individual statements and their sources
 
@@ -55,6 +55,11 @@ It records this response from you:
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: The panel did not find that he tried to circumvent MIT’s vetting process or sought to conceal the donor’s name.
    - Source: Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
+
+5. Seth Lloyd disputed the Goodwin Procter report’s finding about him: The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false” and that MIT knew the donor was Epstein and approved the donation with that knowledge.
+   - The site classes this as: documented activity.
+   - It adds this caveat: His own statement, read through two news reports; the post itself was not read. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” the findings were consistent with the evidence. For the later faculty panel, see M-09.
+   - Sources: Seth Lloyd denies he hid Epstein’s identity from MIT, says he followed MIT policies (The Tech (MIT), 2020) https://thetech.com/2020/01/23/seth-lloyd-report-comments; Seth Lloyd Pushes Back on MIT’s Epstein Report (Inside Higher Ed, 2020) https://www.insidehighered.com/quicktakes/2020/01/20/seth-lloyd-pushes-back-mits-epstein-report
 
 These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 

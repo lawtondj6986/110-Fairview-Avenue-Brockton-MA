@@ -5,23 +5,19 @@
 **File:** `src/content/glossary/cross-examination-title-ix.md`  
 **Page:** `/glossary/cross-examination-title-ix/`  
 **Group:** Campus safety  
-**Risk score:** 18
+**Risk score:** 19
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (3)
+## Statements to check (2)
 
-1. In campus sexual harassment cases under the 2020 federal Title IX regulations, cross-examination takes place at the live hearing and must be conducted by each party's advisor, never by the party in person.
-   - Flags: Date or year, Absolute statement, Other number
+1. In campus sexual harassment cases at colleges, the federal Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, provides that cross-examination takes place at the live hearing and must be conducted by each party's advisor, never by the party in person.
+   - Flags: Legal citation, Date or year, Absolute statement, Other number
    - [ ] Confirmed. Source: ______
 
-2. Under the 2020 rule as first issued, statements by a person who refused to be cross-examined could not be relied on; that provision was later struck down by a court and the Department stopped enforcing it.
+2. Part 106 was amended in 2020, 2024 and on 29 September 2026, so a document from an earlier year may reflect different rules on cross-examination.
    - Flags: Date or year, Recent change (may be out of date), Other number
-   - [ ] Confirmed. Source: ______
-
-3. Rules issued in 2024 relaxed the requirement, but those rules were themselves vacated in early 2025.
-   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

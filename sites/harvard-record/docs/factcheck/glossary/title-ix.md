@@ -5,21 +5,25 @@
 **File:** `src/content/glossary/title-ix.md`  
 **Page:** `/glossary/title-ix/`  
 **Group:** Law and compliance  
-**Risk score:** 8
+**Risk score:** 18
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
-1. The detailed regulations were rewritten in 2020 and again in 2024, and a federal court set aside the 2024 version in 2025, so readers should check which rules applied on the date of the events they are reading about.
-   - Flags: Date or year, Other number
+1. The detailed regulations, at 34 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+2. Part 106, were amended in 2020, in 2024 and on 29 September 2026.
+   - Flags: Date or year, Recent change (may be out of date), Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
 - [ ] https://www.law.cornell.edu/uscode/text/20/1681
-- [ ] https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-106
+- [ ] https://www.law.cornell.edu/cfr/text/34/part-106
 
 ## Sign-off
 

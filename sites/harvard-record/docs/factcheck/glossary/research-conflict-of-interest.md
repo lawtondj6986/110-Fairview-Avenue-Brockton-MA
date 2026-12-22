@@ -16,7 +16,7 @@ _None flagged._
 
 ## Links to open (1)
 
-- [ ] https://www.ecfr.gov/current/title-42/chapter-I/subchapter-D/part-50/subpart-F
+- [ ] https://www.law.cornell.edu/cfr/text/42/part-50/subpart-F
 
 ## Sign-off
 

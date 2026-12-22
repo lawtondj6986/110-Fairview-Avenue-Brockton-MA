@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-2. Its annual return, Form 990-PF, lists its contributors and each grant it makes, and the public copy includes them.
+2. Its annual return, Form 990-PF, lists its substantial contributors and the grants it pays, and the public copy includes the names of contributors.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

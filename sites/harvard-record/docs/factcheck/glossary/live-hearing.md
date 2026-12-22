@@ -5,28 +5,24 @@
 **File:** `src/content/glossary/live-hearing.md`  
 **Page:** `/glossary/live-hearing/`  
 **Group:** Campus safety  
-**Risk score:** 14
+**Risk score:** 19
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (3)
+## Statements to check (2)
 
-1. Federal Title IX regulations issued in 2020 required postsecondary institutions to hold one in formal complaint cases, with each party's advisor permitted to ask the other party and witnesses relevant questions.
-   - Flags: Date or year, Other number
+1. The federal Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, requires postsecondary institutions to hold one in formal complaint cases, with each party's advisor permitted to ask the other party and witnesses relevant questions.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. Regulations issued in 2024 made a live hearing optional, allowing other ways of assessing credibility.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-3. A federal court vacated the 2024 regulations in early 2025, and the Department of Education announced it would enforce the 2020 rules.
-   - Flags: Date or year, Other number
+2. Part 106 was amended in 2020, 2024 and on 29 September 2026, and a campus policy written in a given year may reflect whichever version was in force then.
+   - Flags: Date or year, Recent change (may be out of date), Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)
 
-- [ ] https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-106
+- [ ] https://www.law.cornell.edu/cfr/text/34/part-106
 
 ## Sign-off
 

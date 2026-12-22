@@ -136,7 +136,7 @@ Also rests on: sfgate-2026-kits
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (30)
+## Sentences on the site that cite this source (31)
 
 **1. /comparison/**
 
@@ -188,13 +188,13 @@ Also rests on: sfgate-2026-kits
 
 **9. /harvard-medical-school/**
 
-> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing.
+> Reporting in 2026, much of it on documents released by the Justice Department, added four things. Epstein had been enrolled in the Personal Genome Project. His sample caused a dispute among the project’s staff in 2013. A physician sent him a priced list of genetic services in June 2014, and his staff paid $2,000 of it. In the same year he and Professor Church exchanged emails about an investment company. CNN states that Professor Church has not been accused of any wrongdoing related to Epstein and that Dr Joseph Thakuria is not accused of any wrongdoing. STAT reported, in an excerpt published by the Boston Globe, that Professor Church said in February 2026 that he had not personally pushed for Epstein to receive special treatment in the study, and that the staff who objected in 2013 were right.
 
 - [ ] Supported by the document as written.
 
 **10. /harvard-medical-school/**
 
-> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. The visible text gives no amounts and no response from Professor Church. What we can set beside it is this. Harvard’s review, as the Crimson reported it, recorded $2 million from donors Epstein had introduced and did not find evidence that Epstein “directed” those donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
+> The same article states that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s review, as the Crimson reported it, recorded $2 million from donors Epstein had introduced and did not find evidence that Epstein “directed” those donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” He did not return CNN’s request for comment.
 
 - [ ] Supported by the document as written.
 
@@ -270,51 +270,57 @@ Also rests on: sfgate-2026-kits
 
 - [ ] Supported by the document as written.
 
-**23. /harvard-medical-school/ (Timeline: February 2014)**
+**23. /**
+
+> CNN reported that a June 2014 invoice from a Massachusetts General Hospital physician included an initial $2,000 for sequencing, which Epstein’s staff paid, and that CNN did not find a record of payment for the larger projects the invoice described.
+
+- [ ] Supported by the document as written.
+
+**24. /harvard-medical-school/ (Timeline: February 2014)**
 
 > A funding proposal from Dr Thakuria. CNN reported that Dr Joseph Thakuria, then a senior doctor at Massachusetts General Hospital, sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes. Dr Thakuria told CNN that early discussions about Epstein funding research “never materialized”. CNN states that he is not accused of any wrongdoing.
 
 - [ ] Supported by the document as written.
 
-**24. /harvard-medical-school/ (Timeline: June 2014)**
+**25. /harvard-medical-school/ (Timeline: June 2014)**
 
 > The invoice and a $2,000 cheque. CNN reported that Dr Thakuria sent an invoice with an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. Epstein’s staff sent a $2,000 cheque the same day, and Dr Thakuria confirmed a cheque for that amount. CNN reported that the full breadth of the projects on the invoice would have cost $193,400, and did not find a record of payment beyond the $2,000. Dr Thakuria told CNN he regrets not having known more about Epstein’s background and crimes.
 
 - [ ] Supported by the document as written.
 
-**25. /harvard-medical-school/ (Timeline: February to May 2026)**
+**26. /harvard-medical-school/ (Timeline: February to May 2026)**
 
 > Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or Dr Thakuria arising from these documents.
 
 - [ ] Supported by the document as written.
 
-**26. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School)**
+**27. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School)**
 
 > No gifts to Harvard, by the 2020 review. CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.
 
 - [ ] Supported by the document as written.
 
-**27. /comparison/ (Access; Harvard Medical School)**
+**28. /comparison/ (Access; Harvard Medical School)**
 
 > Meetings, calls and email with Professor Church; enrolment in the Personal Genome Project, by the physician’s statement to CNN.
 
 - [ ] Supported by the document as written.
 
-**28. /comparison/ (DNA activity; Harvard Medical School)**
+**29. /comparison/ (DNA activity; Harvard Medical School)**
 
 > STAT reported that cell lines containing his DNA were created in 2013 as part of the Personal Genome Project. CNN reported a June 2014 invoice that included $2,000 for exome and fibroblast sequencing, paid by cheque, and further proposals for which CNN found no record of payment.
 
 - [ ] Supported by the document as written.
 
-**29. /comparison/ (Institutional response; Harvard Medical School)**
+**30. /comparison/ (Institutional response; Harvard Medical School)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. STAT reported in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
 
 - [ ] Supported by the document as written.
 
-**30. /comparison/ (What this column rests on; Harvard Medical School)**
+**31. /comparison/ (What this column rests on; Harvard Medical School)**
 
-> The Justice Department’s release, as reported by CNN and in the visible part of two paywalled STAT articles.
+> The Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them.
 
 - [ ] Supported by the document as written.
 

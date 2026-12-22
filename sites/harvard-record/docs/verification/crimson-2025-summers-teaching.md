@@ -39,7 +39,7 @@ Also rests on: cnn-2025-11-19-harvard-review-summers
 
 **2. /document-releases/**
 
-> 19 November 2025 Summers announced that he had resigned from the board of OpenAI. His spokesperson said he would stop teaching for the semester and go on leave as director of the Mossavar-Rahmani Center. A Harvard spokesperson confirmed that he had communicated the decision to the University.
+> 19 November 2025 Summers announced that he had resigned from the board of OpenAI. He wrote: “In line with my announcement to step away from my public commitments, I have also decided to resign from the board of OpenAI.” His spokesperson said he would stop teaching for the semester and go on leave as director of the Mossavar-Rahmani Center. A Harvard spokesperson confirmed that he had communicated the decision to the University.
 
 - [ ] Supported by the document as written.
 

@@ -19,7 +19,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 ## Links to open (2)
 
 - [ ] https://www.law.cornell.edu/uscode/text/20/1232g
-- [ ] https://www.ecfr.gov/current/title-34/subtitle-A/part-99
+- [ ] https://www.law.cornell.edu/cfr/text/34/part-99
 
 ## Sign-off
 

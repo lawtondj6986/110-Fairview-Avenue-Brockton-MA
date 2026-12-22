@@ -5,15 +5,15 @@
 **File:** `src/content/glossary/title-ix-coordinator.md`  
 **Page:** `/glossary/title-ix-coordinator/`  
 **Group:** Law and compliance  
-**Risk score:** 4
+**Risk score:** 9
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (1)
 
-1. Under the 2020 regulations the coordinator can also sign a formal complaint when the person affected chooses not to, if the school decides an investigation is needed.
-   - Flags: Date or year, Other number
+1. Under 34 C.F.R. § 106.30, as it read in December 2026, the coordinator can also sign a formal complaint when the person affected chooses not to.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

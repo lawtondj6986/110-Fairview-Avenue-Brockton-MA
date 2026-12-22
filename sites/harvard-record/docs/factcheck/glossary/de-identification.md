@@ -16,7 +16,7 @@ _None flagged._
 
 ## Links to open (1)
 
-- [ ] https://www.ecfr.gov/current/title-45/section-164.514
+- [ ] https://www.law.cornell.edu/cfr/text/45/164.514
 
 ## Sign-off
 

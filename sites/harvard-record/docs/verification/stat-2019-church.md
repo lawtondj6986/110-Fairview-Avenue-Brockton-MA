@@ -66,7 +66,7 @@ Also rests on: cnn-2026-thakuria
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (10)
+## Sentences on the site that cite this source (11)
 
 **1. /before-2008/**
 
@@ -88,43 +88,49 @@ Also rests on: cnn-2026-thakuria
 
 **4. /dna-genetics/**
 
+> This is stated intent, reported at second hand. The Crimson states that it “did not directly review any of the emails”, and we have not read Bloomberg’s article. A plan in a budget is not a gift. No source read for this page reports that $1 million was paid to the project. STAT separately reported a donation to Professor Church’s laboratory from 2005 to 2007 without giving an amount, and the sources read do not say whether the two are related. The Crimson wrote that Professor Church did not respond to its requests for comment, and that a University spokesperson did not respond either.
+
+- [ ] Supported by the document as written.
+
+**5. /dna-genetics/**
+
 > One of the articles read for this page refers to a report in the New York Times. STAT wrote in August 2019: “According to the New York Times, Epstein hoped that multiple women would be inseminated with his sperm.” STAT dated Epstein’s interest to the early 2000s. Professor Church told STAT that he knew nothing about it: “I never heard anything about it.” CNN wrote in 2026, without naming a source, that Epstein “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.
 
 - [ ] Supported by the document as written.
 
-**5. /harvard-medical-school/**
+**6. /harvard-medical-school/**
 
 > STAT reported in August 2019 that Epstein made a donation to Professor Church’s laboratory from 2005 to 2007. A correction attached to the article says the money was unrestricted funding. Professor Church told STAT that he met Epstein in 2006, confirmed that he had six phone calls and meetings with him in 2014, and said he met him “several times” in each year after that. He said: “I certainly apologize for my poor awareness and judgment.” The sources read for this page do not give the amount of the 2005 to 2007 donation.
 
 - [ ] Supported by the document as written.
 
-**6. /harvard-medical-school/ (Timeline: 2005 to 2007)**
+**7. /harvard-medical-school/ (Timeline: 2005 to 2007)**
 
 > A donation to the Church laboratory. STAT reported that Epstein made a donation to Professor George Church’s laboratory from 2005 to 2007. A correction on the article says it was unrestricted funding. The sources read for this page do not give the amount.
 
 - [ ] Supported by the document as written.
 
-**7. /harvard-medical-school/ (Timeline: August 2019)**
+**8. /harvard-medical-school/ (Timeline: August 2019)**
 
 > Church apologises. Professor Church told STAT: “I certainly apologize for my poor awareness and judgment.” He said he had met and spoken with Epstein after the 2008 conviction, including six phone calls and meetings in 2014.
 
 - [ ] Supported by the document as written.
 
-**8. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard Medical School)**
+**9. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard Medical School)**
 
 > A donation to Professor George Church’s lab from 2005 to 2007, which STAT described as unrestricted funding. The article gives no amount.
 
 - [ ] Supported by the document as written.
 
-**9. /comparison/ (Access; Harvard Medical School)**
+**10. /comparison/ (Access; Harvard Medical School)**
 
 > Meetings, calls and email with Professor Church; enrolment in the Personal Genome Project, by the physician’s statement to CNN.
 
 - [ ] Supported by the document as written.
 
-**10. /comparison/ (Institutional response; Harvard Medical School)**
+**11. /comparison/ (Institutional response; Harvard Medical School)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment. STAT reported in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding.
 
 - [ ] Supported by the document as written.
 

@@ -5,12 +5,12 @@
 **File:** `src/content/law/common-rule.md`  
 **Page:** `/law/common-rule/`  
 **Group:** Federal  
-**Risk score:** 55
+**Risk score:** 268
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (15)
 
 1. The version used by the Department of Health and Human Services is Subpart A of 45 C.F.R.
    - Flags: Legal citation, Other number
@@ -20,17 +20,61 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. The current text, which the rule calls the 2018 Requirements, has a general compliance date of January 21, 2019.
-   - Flags: Date or year, Other number
+3. Agencies accept an assurance on file with the HHS Office for Human Research Protections and approved for federal-wide use (§ 46.103).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. The text is at 45 C.F.R.
+4. An IRB has at least five members, including at least one whose main concerns are scientific, one whose main concerns are nonscientific, and one who is not affiliated with the institution (§ 46.107).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+5. The board may approve research only if risks are minimized and are reasonable in relation to expected benefits, the selection of subjects is equitable, privacy and confidentiality are adequately protected, and consent is properly sought and documented (§ 46.111).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. Third, the investigator must obtain the informed consent of each subject, or of a legally authorized representative, unless the IRB approves a waiver or alteration under the conditions in § 46.116.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The current text, which the rule calls the 2018 Requirements, has a general compliance date of January 21, 2019 (§ 46.101(l)).
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+8. The rule applies to research involving human subjects that is conducted, supported or otherwise regulated by a federal department or agency that has adopted it (§ 46.101(a)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. Two definitions in § 46.102 do most of the work.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. The eight exempt categories in § 46.104(d) include many educational studies, surveys and interviews under stated conditions, and secondary use of identifiable data or specimens under stated conditions.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. A department or agency head may limit, condition or restrict an assurance, and may require that federal support for a project be suspended or terminated when an institution has materially failed to comply (§ 46.123).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. The IRB can suspend or end approval of a study (§ 46.113).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+13. Written procedures must ensure that serious or continuing noncompliance and unanticipated problems involving risks to subjects are reported promptly to the agency and the federal office (§ 46.108).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+14. The rule directs agencies to reexamine the meaning of identifiable private information and identifiable biospecimen at least every four years (§ 46.102(e)(7)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+15. The text is at 45 C.F.R.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)
 
-- [ ] https://www.ecfr.gov/current/title-45/part-46
+- [ ] https://www.law.cornell.edu/cfr/text/45/part-46
 - [ ] https://www.hhs.gov/ohrp/index.html
 
 ## Sign-off

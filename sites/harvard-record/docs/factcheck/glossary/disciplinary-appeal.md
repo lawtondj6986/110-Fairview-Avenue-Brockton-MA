@@ -5,15 +5,15 @@
 **File:** `src/content/glossary/disciplinary-appeal.md`  
 **Page:** `/glossary/disciplinary-appeal/`  
 **Group:** Campus safety  
-**Risk score:** 4
+**Risk score:** 9
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (1)
 
-1. Under the 2020 Title IX regulations, institutions must offer both parties an appeal from a determination or a dismissal on at least three grounds: a procedural irregularity that affected the outcome, new evidence that was not reasonably available before and could affect the outcome, and a conflict of interest or bias on the part of the Title IX coordinator, investigator or decision-maker.
-   - Flags: Date or year, Other number
+1. Under the Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, institutions must offer both parties an appeal from a determination or a dismissal on at least three grounds: a procedural irregularity that affected the outcome, new evidence that was not reasonably available before and could affect the outcome, and a conflict of interest or bias on the part of the Title IX coordinator, investigator or decision-maker that affected the outcome.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

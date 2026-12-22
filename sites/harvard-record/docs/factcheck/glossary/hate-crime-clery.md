@@ -16,7 +16,7 @@ _None flagged._
 
 ## Links to open (1)
 
-- [ ] https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-D/section-668.46
+- [ ] https://www.law.cornell.edu/cfr/text/34/668.46
 
 ## Sign-off
 

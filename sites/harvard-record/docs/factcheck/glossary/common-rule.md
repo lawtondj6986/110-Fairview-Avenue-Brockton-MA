@@ -26,7 +26,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Links to open (1)
 
-- [ ] https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46
+- [ ] https://www.law.cornell.edu/cfr/text/45/part-46
 
 ## Sign-off
 

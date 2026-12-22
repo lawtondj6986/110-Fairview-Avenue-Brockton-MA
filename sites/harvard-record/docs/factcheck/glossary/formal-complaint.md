@@ -5,15 +5,15 @@
 **File:** `src/content/glossary/formal-complaint.md`  
 **Page:** `/glossary/formal-complaint/`  
 **Group:** Law and compliance  
-**Risk score:** 6
+**Risk score:** 11
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (2)
 
-1. In the 2020 Title IX regulations, a formal complaint is a document filed by a complainant, or signed by the Title IX coordinator, that alleges sexual harassment against a named respondent and asks the school to investigate.
-   - Flags: Date or year, Other number
+1. In the Title IX regulation at 34 C.F.R. § 106.30, as it read in December 2026, a formal complaint is a document filed by a complainant, or signed by the Title IX coordinator, that alleges sexual harassment against a respondent and asks the school to investigate.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 2. This is why the number of formal complaints at an institution is always lower than the number of reports, often by a wide margin.

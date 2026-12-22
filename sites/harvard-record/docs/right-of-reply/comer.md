@@ -26,7 +26,7 @@ Chair of the House Oversight Committee.
 
 The site summarizes the record as follows:
 
-> He said he planned to interview Alan Dershowitz.
+> He said he planned to interview Alan Dershowitz. CNN reported that he issued a 137-page report on the committee’s investigation in November 2026, and that he said of Leon Black’s lawsuit that it was “a shame Leon Black is hiding behind litigation”.
 
 It also states what the record does not say:
 
@@ -39,7 +39,22 @@ It also states what the record does not say:
    - It adds this caveat: A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found that either man has testified. The Oversight inquiry is not a review of Harvard.
    - Sources: House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/
 
-These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/
+2. The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: A request and a reply. The sources checked do not report that an interview has taken place (H-22).
+   - Source: Dershowitz: House committee asks attorney to testify about Epstein (The Boston Globe, 2026) https://www.bostonglobe.com/2026/06/16/nation/dershowitz-house-committee-testimony-epstein/
+
+3. CNN reported on 10 November 2026 that the chair of the House Oversight Committee had issued a 137-page report on the committee’s 15-month Epstein investigation; CNN’s account of the report does not mention Harvard.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The report itself was not read. Nothing is inferred from CNN’s account about what the report says or does not say about Harvard. The committee’s ranking Democrat called the work “incomplete.”
+   - Source: Outgoing Republican chairman to DOJ and Democrats: Keep investigating Jeffrey Epstein (CNN, 2026) https://www.cnn.com/2026/11/10/politics/outgoing-republican-chairman-jeffrey-epstein-investigation
+
+4. CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter went to the Justice Department.
+   - The site classes this as: documented activity.
+   - It adds this caveat: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. No decision by the Department and no ruling in the lawsuit is recorded.
+   - Sources: Billionaire investor Leon Black sues and declines to testify in House committee’s Epstein investigation (CNN, 2026) https://www.cnn.com/2026/09/03/politics/leon-black-lawsuit-epstein-investigation; House holds billionaire investor Leon Black in contempt over Epstein probe (CNN, 2026) https://www.cnn.com/2026/09/16/politics/leon-black-epstein-subpoenas; House holds billionaire Leon Black in contempt of Congress over Epstein investigation (The Boston Globe (Associated Press), 2026) https://www.bostonglobe.com/2026/09/16/nation/leon-black-epstein-congress/
+
+These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 

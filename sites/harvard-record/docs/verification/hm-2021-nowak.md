@@ -33,7 +33,7 @@ Also rests on: crimson-2021-nowak
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (9)
+## Sentences on the site that cite this source (10)
 
 **1. /harvard-reviews/**
 
@@ -47,43 +47,49 @@ Also rests on: crimson-2021-nowak
 
 - [ ] Supported by the document as written.
 
-**3. /program-for-evolutionary-dynamics/**
+**3. /**
 
-> 2021 Sanctions and the Program’s closure announced
+> In March 2021 the Faculty of Arts and Sciences found policy violations, restricted a professor’s research and advising for two years and said the Program would close. In November 2025, after new documents were released, Harvard opened a second review, which it widened in February 2026.
 
 - [ ] Supported by the document as written.
 
 **4. /program-for-evolutionary-dynamics/**
 
-> 25 March 2021 Policy violations found; two-year restrictions imposed; closure of the Program announced.
+> 2021 Sanctions and the Program’s closure announced
 
 - [ ] Supported by the document as written.
 
 **5. /program-for-evolutionary-dynamics/**
 
-> On 25 March 2021 Dean Gay wrote that the findings followed “a thorough review by the FAS, in which Professor Nowak had the opportunity to participate”, and that “Professor Nowak’s actions were found to have violated several FAS and Harvard policies”. Harvard Magazine lists them as including professional conduct, campus access, and guidelines for responding to requests for endorsements. The Crimson quotes her further: “In instances where his actions did not constitute policy violations per se, those actions still demonstrated a pattern of blameworthy negligence and unprofessional behavior in his responsibilities as director of PED and as a member of the FAS community”.
+> 25 March 2021 Policy violations found; two-year restrictions imposed; closure of the Program announced.
 
 - [ ] Supported by the document as written.
 
 **6. /program-for-evolutionary-dynamics/**
 
-> For two years Professor Nowak could not serve as principal investigator on new grants or contracts, take new postdoctoral fellows, researchers or graduate students, or advise undergraduate research. His existing graduate advisees were to be co-advised. He continued to teach. At the end of the period the Dean would decide whether to restore some or all of those privileges. A Faculty spokesperson clarified the same day that he would continue to hold appointments in both of his departments. The Program was to be shut down “as soon as it is feasible” and his research moved into the Mathematics department. Dean Gay described the sanctions as “proportionate to the severity of the behavior observed” and as “keeping the way open to productivity and improvement”. Professor Nowak did not respond to the Crimson’s request for comment.
+> On 25 March 2021 Dean Gay wrote that the findings followed “a thorough review by the FAS, in which Professor Nowak had the opportunity to participate”, and that “Professor Nowak’s actions were found to have violated several FAS and Harvard policies”. Harvard Magazine lists them as including professional conduct, campus access, and guidelines for responding to requests for endorsements. The Crimson quotes her further: “In instances where his actions did not constitute policy violations per se, those actions still demonstrated a pattern of blameworthy negligence and unprofessional behavior in his responsibilities as director of PED and as a member of the FAS community”.
 
 - [ ] Supported by the document as written.
 
 **7. /program-for-evolutionary-dynamics/**
 
+> For two years Professor Nowak could not serve as principal investigator on new grants or contracts, take new postdoctoral fellows, researchers or graduate students, or advise undergraduate research. His existing graduate advisees were to be co-advised. He continued to teach. At the end of the period the Dean would decide whether to restore some or all of those privileges. A Faculty spokesperson clarified the same day that he would continue to hold appointments in both of his departments. The Program was to be shut down “as soon as it is feasible” and his research moved into the Mathematics department. Dean Gay described the sanctions as “proportionate to the severity of the behavior observed” and as “keeping the way open to productivity and improvement”. Professor Nowak did not respond to the Crimson’s request for comment.
+
+- [ ] Supported by the document as written.
+
+**8. /program-for-evolutionary-dynamics/**
+
 > The 2021 findings concerned professional conduct, campus access and requests for endorsements. We found no published finding, either way, on research misconduct.
 
 - [ ] Supported by the document as written.
 
-**8. /program-for-evolutionary-dynamics/ (Timeline: 25 March 2021)**
+**9. /program-for-evolutionary-dynamics/ (Timeline: 25 March 2021)**
 
 > Sanctions announced; the Program is to be shut down. Dean Gay wrote that, after a Faculty review in which Professor Nowak had the opportunity to participate, his actions were found to have violated several Faculty and Harvard policies, including those on professional conduct, campus access and responding to requests for endorsements. The Program was to be shut down and his research moved into the Mathematics department. For two years he could not lead new grants or take on new advisees, after which the Dean would decide whether to restore those privileges. He kept his appointments in both departments and continued to teach. He did not respond to the Crimson’s request for comment.
 
 - [ ] Supported by the document as written.
 
-**9. /harvard-reviews/ (Timeline: March 2021)**
+**10. /harvard-reviews/ (Timeline: March 2021)**
 
 > Faculty of Arts and Sciences acts on the report. The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment.
 

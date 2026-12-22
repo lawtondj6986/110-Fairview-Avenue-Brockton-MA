@@ -5,19 +5,23 @@
 **File:** `src/content/glossary/advisor-of-choice.md`  
 **Page:** `/glossary/advisor-of-choice/`  
 **Group:** Campus safety  
-**Risk score:** 8
+**Risk score:** 21
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (3)
 
 1. Under the Clery Act regulations added after the 2013 reauthorization of the Violence Against Women Act, institutions must allow both parties in cases of dating violence, domestic violence, sexual assault and stalking to be accompanied by an advisor of their choice at any related meeting or proceeding.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The 2020 Title IX regulations gave the advisor a larger role in postsecondary hearings: the advisor, not the party, conducts cross-examination, and the institution must provide one at no cost to a party who does not have one for the hearing.
-   - Flags: Date or year, Other number
+2. The Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, gives the advisor a larger role in postsecondary hearings: the advisor, not the party, conducts cross-examination, and the institution must provide one at no cost to a party who does not have one at the hearing.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. Part 106 was amended in 2020, 2024 and on 29 September 2026, and institutions' own policies vary, so check the current text.
+   - Flags: Date or year, Recent change (may be out of date), Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

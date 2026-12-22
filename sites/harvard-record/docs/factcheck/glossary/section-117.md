@@ -5,19 +5,23 @@
 **File:** `src/content/glossary/section-117.md`  
 **Page:** `/glossary/section-117/`  
 **Group:** Law and compliance  
-**Risk score:** 14
+**Risk score:** 18
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (3)
 
 1. Section 117 is a disclosure rule.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-2. The threshold has long stood at $250,000, counted alone or in combination.
+2. The threshold in the statute is $250,000, counted alone or in combination.
    - Flags: Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+3. The statute sets two filing dates a year, January 31 and July 31.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

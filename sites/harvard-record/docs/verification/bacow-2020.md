@@ -494,7 +494,7 @@ Also rests on: crimson-2020-report, harvard-2019-bacow
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (120)
+## Sentences on the site that cite this source (123)
 
 **1. /before-2008/**
 
@@ -774,7 +774,7 @@ Also rests on: crimson-2020-report, harvard-2019-bacow
 
 **47. /harvard-medical-school/**
 
-> Harvard’s President wrote in 2020 that no gifts were received from Epstein following his 2008 conviction. STAT’s statement that Professor Church received funding “from Epstein or through his associates” after 2013 could not be read in full.
+> Harvard’s President wrote in 2020 that no gifts were received from Epstein following his 2008 conviction. STAT’s statement that Professor Church received funding “from Epstein or through his associates” after 2013 could not be read in full. The Globe’s excerpt of the article stops before any detail of that funding.
 
 - [ ] Supported by the document as written.
 
@@ -930,287 +930,305 @@ Also rests on: crimson-2020-report, harvard-2019-bacow
 
 **73. /**
 
-> Jeffrey Epstein was convicted in Florida in 2008. In that year Harvard’s President decided that the University should accept no further gifts from him. Harvard’s 2020 review found that none were accepted after the conviction. It also understood, without being able to fix an exact number, that he visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he continued efforts to interest other donors in supporting research at Harvard.
+> Harvard’s 2020 review determined that Epstein gave $9,179,000 between 1998 and 2007, and that the University accepted no gift from him after his 2008 conviction.
 
 - [ ] Supported by the document as written.
 
 **74. /**
 
+> The review understood that he visited one research program’s offices more than 40 times between 2010 and 2018. Harvard Magazine quotes the report as saying he and his assistants had access cards, the keypad code and a key to an office there.
+
+- [ ] Supported by the document as written.
+
+**75. /**
+
+> The Crimson reported, from the report, that donors Epstein had introduced gave $7.5 million and $2 million to support two professors’ work. The donors told the review that the decisions and the money were their own, and the review found nothing to the contrary.
+
+- [ ] Supported by the document as written.
+
+**76. /**
+
+> Jeffrey Epstein was convicted in Florida in 2008. In that year Harvard’s President decided that the University should accept no further gifts from him. Harvard’s 2020 review found that none were accepted after the conviction. It also understood, without being able to fix an exact number, that he visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he continued efforts to interest other donors in supporting research at Harvard.
+
+- [ ] Supported by the document as written.
+
+**77. /**
+
 > Harvard’s review found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
-
-- [ ] Supported by the document as written.
-
-**75. /program-for-evolutionary-dynamics/**
-
-> $6.5M Epstein’s 2003 gift to help create the Program
-
-- [ ] Supported by the document as written.
-
-**76. /program-for-evolutionary-dynamics/**
-
-> 40+ Visits to the Program’s offices, 2010 to 2018, as the review understood it
-
-- [ ] Supported by the document as written.
-
-**77. /program-for-evolutionary-dynamics/**
-
-> Harvard’s 2020 report could not be retrieved for this edition. Statements about it rest on three documents that reproduce or quote it: the President’s message, which appends the General Counsel’s cover letter, Harvard Magazine’s account, which reproduces three letters and quotes the report, and the Crimson’s account. Where a detail comes from only one of them, the text says which.
 
 - [ ] Supported by the document as written.
 
 **78. /program-for-evolutionary-dynamics/**
 
-> The Program for Evolutionary Dynamics was a program within Harvard’s Faculty of Arts and Sciences, directed by Professor Martin Nowak, a professor of mathematics and of biology. The General Counsel’s cover letter says Epstein “initially funded the program in 2003 with a gift of $6.5 million”. Harvard Magazine’s account of the report places its offices at One Brattle Square in Harvard Square.
+> $6.5M Epstein’s 2003 gift to help create the Program
 
 - [ ] Supported by the document as written.
 
 **79. /program-for-evolutionary-dynamics/**
 
-> The cover letter says that in 2008, shortly after taking office, President Drew Faust was asked to consider a new gift from Epstein and, after being briefed on the allegations against him, determined that Harvard should no longer accept gifts from him. The Crimson, citing the report, places the decision between her inauguration on 1 July 2007 and November 2008. The review found that Harvard did not accept donations from Epstein after his 2008 conviction.
+> 40+ Visits to the Program’s offices, 2010 to 2018, as the review understood it
 
 - [ ] Supported by the document as written.
 
 **80. /program-for-evolutionary-dynamics/**
 
-> The cover letter says Epstein maintained a relationship with Professor Nowak “over the next 15 years, including after Epstein’s release from prison”. It states that some members of the Harvard community continued their relationships with Epstein after his conviction, “but these relationships in and of themselves did not violate Harvard policies”, and that “inviting Epstein to campus did not violate any Harvard policies”. It identifies three aspects of his relationship to the Program that “do implicate Harvard policies”: his access to the Program’s offices, his treatment on its website, and interactions concerning one grant application.
+> Harvard’s 2020 report could not be retrieved for this edition. Statements about it rest on three documents that reproduce or quote it: the President’s message, which appends the General Counsel’s cover letter, Harvard Magazine’s account, which reproduces three letters and quotes the report, and the Crimson’s account. Where a detail comes from only one of them, the text says which.
 
 - [ ] Supported by the document as written.
 
 **81. /program-for-evolutionary-dynamics/**
 
-> The General Counsel’s cover letter gives the review’s figure: Epstein donated $9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007. The President’s letter, published with it, gives the total as “$9.1 million in gifts from Epstein between 1998 and 2008”. Both are Harvard’s own wording. This site uses $9,179,000 and 1998 to 2007, because that is the reviewers’ statement.
+> The Program for Evolutionary Dynamics was a program within Harvard’s Faculty of Arts and Sciences, directed by Professor Martin Nowak, a professor of mathematics and of biology. The General Counsel’s cover letter says Epstein “initially funded the program in 2003 with a gift of $6.5 million”. Harvard Magazine’s account of the report places its offices at One Brattle Square in Harvard Square.
 
 - [ ] Supported by the document as written.
 
 **82. /program-for-evolutionary-dynamics/**
 
-> The figure is the total for all of Harvard. It is not the amount given to this Program. The Crimson reported, from the report, that it comprised 22 gifts and included $736,000 given after Epstein’s 2006 arrest and before his 2008 conviction. The cover letter says the vast majority of the donations came before the 2006 arrest.
+> The cover letter says that in 2008, shortly after taking office, President Drew Faust was asked to consider a new gift from Epstein and, after being briefed on the allegations against him, determined that Harvard should no longer accept gifts from him. The Crimson, citing the report, places the decision between her inauguration on 1 July 2007 and November 2008. The review found that Harvard did not accept donations from Epstein after his 2008 conviction.
 
 - [ ] Supported by the document as written.
 
 **83. /program-for-evolutionary-dynamics/**
 
-> Visits. The cover letter says: “While we have not been able to determine the precise number of campus visits, we understand that Epstein visited the offices of PED in Harvard Square more than 40 times between 2010 and 2018.” The Crimson reported, from the report, that the reviewers lacked records to identify any visits between 2003 and 2009, and that the report counts six visits in 2018, at least one as recent as October of that year.
+> The cover letter says Epstein maintained a relationship with Professor Nowak “over the next 15 years, including after Epstein’s release from prison”. It states that some members of the Harvard community continued their relationships with Epstein after his conviction, “but these relationships in and of themselves did not violate Harvard policies”, and that “inviting Epstein to campus did not violate any Harvard policies”. It identifies three aspects of his relationship to the Program that “do implicate Harvard policies”: his access to the Program’s offices, his treatment on its website, and interactions concerning one grant application.
 
 - [ ] Supported by the document as written.
 
 **84. /program-for-evolutionary-dynamics/**
 
-> On the purpose of the visits, the cover letter says Epstein used them “principally as opportunities to speak with prominent faculty from the Cambridge area, many of them Harvard faculty”. The Crimson quotes one sentence of the report about who came with him: Epstein “was routinely accompanied on these visits by young women, described as being in their 20s, who acted as his assistants”. The sources read quote nothing further from the report on that point.
+> The General Counsel’s cover letter gives the review’s figure: Epstein donated $9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007. The President’s letter, published with it, gives the total as “$9.1 million in gifts from Epstein between 1998 and 2008”. Both are Harvard’s own wording. This site uses $9,179,000 and 1998 to 2007, because that is the reviewers’ statement.
 
 - [ ] Supported by the document as written.
 
 **85. /program-for-evolutionary-dynamics/**
 
-> The cover letter says: “We did not find evidence that Epstein engaged with undergraduate students during these visits (or during his time as a Visiting Fellow).” That sentence is limited to undergraduates and to what the review could find. A Crimson article of 2 May 2020 describes the report as finding “no evidence that Epstein interacted with Harvard students during his approximately 40 visits, though he did attend one of Nowak’s undergraduate math classes”. It gives no date for the class.
+> The figure is the total for all of Harvard. It is not the amount given to this Program. The Crimson reported, from the report, that it comprised 22 gifts and included $736,000 given after Epstein’s 2006 arrest and before his 2008 conviction. The cover letter says the vast majority of the donations came before the 2006 arrest.
 
 - [ ] Supported by the document as written.
 
 **86. /program-for-evolutionary-dynamics/**
 
-> The cover letter says that after his 2008 conviction Epstein “did continue efforts to interest other donors in supporting research at Harvard”, and that a Faculty of Arts and Sciences faculty member and a Harvard Medical School faculty member both received funding from donors he had introduced to them. The Crimson reported that the donors gave $7.5 million to support Professor Nowak’s work and $2 million to support the Medical School professor’s, and that the review did not find evidence that Epstein “directed” those donations. The sources read do not give the dates of these gifts.
+> Visits. The cover letter says: “While we have not been able to determine the precise number of campus visits, we understand that Epstein visited the offices of PED in Harvard Square more than 40 times between 2010 and 2018.” The Crimson reported, from the report, that the reviewers lacked records to identify any visits between 2003 and 2009, and that the report counts six visits in 2018, at least one as recent as October of that year.
 
 - [ ] Supported by the document as written.
 
 **87. /program-for-evolutionary-dynamics/**
 
-> For one of the two donors, the letter says, “we established that Epstein or his associates helped to facilitate the gift transactions”. Both donors cooperated with the review and “told us their donations were based on their independent decisions to support the research and that the gifts were made with their own money”. The letter adds: “Our review did not reveal information that would establish anything to the contrary.”
+> On the purpose of the visits, the cover letter says Epstein used them “principally as opportunities to speak with prominent faculty from the Cambridge area, many of them Harvard faculty”. The Crimson quotes one sentence of the report about who came with him: Epstein “was routinely accompanied on these visits by young women, described as being in their 20s, who acted as his assistants”. The sources read quote nothing further from the report on that point.
 
 - [ ] Supported by the document as written.
 
 **88. /program-for-evolutionary-dynamics/**
 
-> On who knew, the letter says: “development officers at Harvard knew about Epstein’s continued involvement in encouraging others to donate to Harvard and did not take steps to discourage these efforts despite knowing that gifts would not be welcome from him. No one violated any Harvard policy in this regard, as there is none; a matter we recommend be rectified.”
+> The cover letter says: “We did not find evidence that Epstein engaged with undergraduate students during these visits (or during his time as a Visiting Fellow).” That sentence is limited to undergraduates and to what the review could find. A Crimson article of 2 May 2020 describes the report as finding “no evidence that Epstein interacted with Harvard students during his approximately 40 visits, though he did attend one of Nowak’s undergraduate math classes”. It gives no date for the class.
 
 - [ ] Supported by the document as written.
 
 **89. /program-for-evolutionary-dynamics/**
 
-> The Crimson reported that, according to the report, Epstein played an “indirect but significant role” in facilitating a grant from the John Templeton Foundation to the Program in 2015. Separately, the Crimson reported that the report “cites an incident in which Nowak falsely informed a grant-making foundation that matching funds for a PED grant came from a foundation run by Epstein”, and suggested that Harvard report the incident to the Faculty Affairs Office. That is the Crimson’s summary. The cover letter refers only to “interactions concerning one grant application”. Professor Nowak did not respond to the Crimson’s request for comment on that article.
+> The cover letter says that after his 2008 conviction Epstein “did continue efforts to interest other donors in supporting research at Harvard”, and that a Faculty of Arts and Sciences faculty member and a Harvard Medical School faculty member both received funding from donors he had introduced to them. The Crimson reported that the donors gave $7.5 million to support Professor Nowak’s work and $2 million to support the Medical School professor’s, and that the review did not find evidence that Epstein “directed” those donations. The sources read do not give the dates of these gifts.
 
 - [ ] Supported by the document as written.
 
 **90. /program-for-evolutionary-dynamics/**
 
-> 2008 President Faust determined that Harvard should no longer accept gifts from Epstein. The review found none were accepted after his 2008 conviction.
+> For one of the two donors, the letter says, “we established that Epstein or his associates helped to facilitate the gift transactions”. Both donors cooperated with the review and “told us their donations were based on their independent decisions to support the research and that the gifts were made with their own money”. The letter adds: “Our review did not reveal information that would establish anything to the contrary.”
 
 - [ ] Supported by the document as written.
 
 **91. /program-for-evolutionary-dynamics/**
 
-> 2013 Dean Michael D. Smith denied a request from several faculty members to reconsider.
+> On who knew, the letter says: “development officers at Harvard knew about Epstein’s continued involvement in encouraging others to donate to Harvard and did not take steps to discourage these efforts despite knowing that gifts would not be welcome from him. No one violated any Harvard policy in this regard, as there is none; a matter we recommend be rectified.”
 
 - [ ] Supported by the document as written.
 
 **92. /program-for-evolutionary-dynamics/**
 
-> 1 May 2020 Report released. Professor Nowak placed on paid administrative leave pending a Faculty review. A separate review found $200,937 of Epstein’s gifts unspent; it was divided between two organisations that support victims of human trafficking and sexual assault.
+> The Crimson reported that, according to the report, Epstein played an “indirect but significant role” in facilitating a grant from the John Templeton Foundation to the Program in 2015. Separately, the Crimson reported that the report “cites an incident in which Nowak falsely informed a grant-making foundation that matching funds for a PED grant came from a foundation run by Epstein”, and suggested that Harvard report the incident to the Faculty Affairs Office. That is the Crimson’s summary. The cover letter refers only to “interactions concerning one grant application”. Professor Nowak did not respond to the Crimson’s request for comment on that article.
 
 - [ ] Supported by the document as written.
 
 **93. /program-for-evolutionary-dynamics/**
 
-> The cover letter says that in 2013 “several faculty members requested that Harvard reconsider accepting donations from Epstein”, and that Michael D. Smith, then Dean of the Faculty of Arts and Sciences, denied the request after being briefed. Harvard Magazine’s 2026 account of the report says Professor Nowak and other mathematics department professors were the ones who asked.
+> 2008 President Faust determined that Harvard should no longer accept gifts from Epstein. The review found none were accepted after his 2008 conviction.
 
 - [ ] Supported by the document as written.
 
 **94. /program-for-evolutionary-dynamics/**
 
+> 2013 Dean Michael D. Smith denied a request from several faculty members to reconsider.
+
+- [ ] Supported by the document as written.
+
+**95. /program-for-evolutionary-dynamics/**
+
+> 1 May 2020 Report released. Professor Nowak placed on paid administrative leave pending a Faculty review. A separate review found $200,937 of Epstein’s gifts unspent; it was divided between two organisations that support victims of human trafficking and sexual assault.
+
+- [ ] Supported by the document as written.
+
+**96. /program-for-evolutionary-dynamics/**
+
+> The cover letter says that in 2013 “several faculty members requested that Harvard reconsider accepting donations from Epstein”, and that Michael D. Smith, then Dean of the Faculty of Arts and Sciences, denied the request after being briefed. Harvard Magazine’s 2026 account of the report says Professor Nowak and other mathematics department professors were the ones who asked.
+
+- [ ] Supported by the document as written.
+
+**97. /program-for-evolutionary-dynamics/**
+
 > The President’s letter and the report were released on 1 May 2020. The President wrote: “A separate review found that $200,937 of gifts received from Epstein remained unspent.” He wrote that the funds had been divided equally between My Life My Choice, in Boston, and Girls Educational Mentoring Services, in New York. The figure therefore comes from that separate review and not from the General Counsel’s report.
 
 - [ ] Supported by the document as written.
 
-**95. /program-for-evolutionary-dynamics/ (Timeline: 1998 to 2007)**
+**98. /program-for-evolutionary-dynamics/ (Timeline: 1998 to 2007)**
 
 > Gifts to Harvard total $9,179,000. The General Counsel’s cover letter says Epstein donated $9,179,000 to support Harvard faculty and programs, in gifts made between 1998 and 2007, typically between $10,000 and $200,000. The President’s letter gives the same total as “$9.1 million” between 1998 and 2008. This is the figure for all of Harvard, not for the Program alone. The Crimson reported, from the report, that there were 22 gifts and that $736,000 was given after his 2006 arrest and before his 2008 conviction.
 
 - [ ] Supported by the document as written.
 
-**96. /program-for-evolutionary-dynamics/ (Timeline: 2003)**
+**99. /program-for-evolutionary-dynamics/ (Timeline: 2003)**
 
 > A $6.5 million gift helps create the Program. The cover letter says Epstein made one gift of $6.5 million in 2003 “to help create” the Program for Evolutionary Dynamics, directed by Professor Martin Nowak. Harvard Magazine’s account of the report places the Program’s offices at One Brattle Square in Harvard Square.
 
 - [ ] Supported by the document as written.
 
-**97. /program-for-evolutionary-dynamics/ (Timeline: 2005 to 2006)**
+**100. /program-for-evolutionary-dynamics/ (Timeline: 2005 to 2006)**
 
 > Visiting Fellow in the Department of Psychology. Epstein was appointed a Visiting Fellow in 2005 on a department chair’s recommendation. The review concluded that he lacked the academic qualifications Visiting Fellows typically have. He was readmitted for 2006–07 and withdrew following his arrest.
 
 - [ ] Supported by the document as written.
 
-**98. /program-for-evolutionary-dynamics/ (Timeline: 2008)**
+**101. /program-for-evolutionary-dynamics/ (Timeline: 2008)**
 
 > President Faust decides Harvard should take no more gifts. The cover letter says that in 2008, shortly after taking office, President Drew Faust was asked to consider a new gift from Epstein and, after being briefed on the allegations against him, determined that Harvard should no longer accept gifts from him. The Crimson, citing the report, places the decision between 1 July 2007 and November 2008. The review found that Harvard accepted no donations from Epstein after his 2008 conviction.
 
 - [ ] Supported by the document as written.
 
-**99. /program-for-evolutionary-dynamics/ (Timeline: After 2008)**
+**102. /program-for-evolutionary-dynamics/ (Timeline: After 2008)**
 
 > Donors Epstein introduced give $7.5 million for Nowak’s work. The review found that after his conviction Epstein continued efforts to interest other donors in research at Harvard. The Crimson reported that donors he introduced gave $7.5 million to support Professor Nowak’s work and $2 million to support a Harvard Medical School professor’s. The sources read give no dates for these gifts. For one donor, the review established that Epstein or his associates helped to facilitate the gift transactions. Both donors told the review that the decisions and the money were their own, and the review found nothing to establish the contrary. It also found that development officers knew of Epstein’s continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.
 
 - [ ] Supported by the document as written.
 
-**100. /program-for-evolutionary-dynamics/ (Timeline: 2010 to 2018)**
+**103. /program-for-evolutionary-dynamics/ (Timeline: 2010 to 2018)**
 
 > More than 40 visits; access cards, keypad code and an office key. The review could not determine a precise number but understood that Epstein visited the Program’s offices more than 40 times in this period. The Crimson reported, from the report, six visits in 2018, at least one in October. Harvard Magazine quotes the report: before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and the Program also gave them the keypad code; they also had a key to Office 610, which it called “Jeffrey’s Office”. Professor Nowak told the review the office was only nominally Epstein’s and was a visitor’s office. The report records that others who worked there believed it was reserved for Epstein’s use.
 
 - [ ] Supported by the document as written.
 
-**101. /program-for-evolutionary-dynamics/ (Timeline: 2013)**
+**104. /program-for-evolutionary-dynamics/ (Timeline: 2013)**
 
 > Dean declines a faculty request to reconsider. Several faculty members asked Harvard to reconsider accepting donations from Epstein. Michael D. Smith, then Dean of the Faculty of Arts and Sciences, reached the same conclusion as President Faust and denied the request.
 
 - [ ] Supported by the document as written.
 
-**102. /program-for-evolutionary-dynamics/ (Timeline: 12 September 2019)**
+**105. /program-for-evolutionary-dynamics/ (Timeline: 12 September 2019)**
 
 > Harvard’s President asks for a review. President Lawrence Bacow issued a message to the Harvard community about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.
 
 - [ ] Supported by the document as written.
 
-**103. /program-for-evolutionary-dynamics/ (Timeline: 1 May 2020)**
+**106. /program-for-evolutionary-dynamics/ (Timeline: 1 May 2020)**
 
 > Report released; Nowak placed on paid leave. The General Counsel’s report was released. Dean Claudine Gay placed Professor Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated, and wrote that he would be afforded appropriate participation in that process. The President’s letter said a separate review had found $200,937 of Epstein’s gifts unspent, and that the money had been divided equally between two organisations that support victims of human trafficking and sexual assault. Professor Nowak did not respond to the Crimson’s request for comment.
 
 - [ ] Supported by the document as written.
 
-**104. /harvard-medical-school/ (Timeline: After 2008)**
+**107. /harvard-medical-school/ (Timeline: After 2008)**
 
 > $2 million from introduced donors. The Crimson reported that, according to Harvard’s 2020 review, donors whom Epstein had introduced gave $2 million to support Professor Church’s work, and that the review did not find evidence that Epstein “directed” those donations. The General Counsel’s cover letter says the donors told the review the gifts were their own independent decisions and made with their own money. The sources read do not give the date of the gift, except that the Boston Globe places it in 2014.
 
 - [ ] Supported by the document as written.
 
-**105. /harvard-reviews/ (Timeline: 1 May 2020)**
+**108. /harvard-reviews/ (Timeline: 1 May 2020)**
 
 > Harvard publishes the report. The General Counsel, working with outside counsel, reported after interviewing more than 40 individuals and a search of more than 250,000 pages. The review counted $9,179,000 in gifts before the 2008 conviction and none after it, and made four recommendations. Unspent gifts of $200,937 were divided between two organizations.
 
 - [ ] Supported by the document as written.
 
-**106. /before-2008/ (Timeline: 1998 to 2007)**
+**109. /before-2008/ (Timeline: 1998 to 2007)**
 
 > Gifts to Harvard total $9,179,000. Harvard’s review determined that Epstein donated $9,179,000 to support Harvard faculty and programs in gifts made between 1998 and 2007, most of them between $10,000 and $200,000. The President’s letter gives the total as $9.1 million between 1998 and 2008.
 
 - [ ] Supported by the document as written.
 
-**107. /before-2008/ (Timeline: 1998 to 2002)**
+**110. /before-2008/ (Timeline: 1998 to 2002)**
 
 > $200,000 to support a psychology professor’s work. The review found that Epstein donated $200,000 between 1998 and 2002 to support the work of Stephen Kosslyn, who was chair of the Department of Psychology in 2005.
 
 - [ ] Supported by the document as written.
 
-**108. /before-2008/ (Timeline: 2003)**
+**111. /before-2008/ (Timeline: 2003)**
 
 > $6.5 million for the Program for Evolutionary Dynamics. The largest gift, $6.5 million, helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak.
 
 - [ ] Supported by the document as written.
 
-**109. /before-2008/ (Timeline: 2005 to 2006)**
+**112. /before-2008/ (Timeline: 2005 to 2006)**
 
 > Visiting Fellow in the Department of Psychology. Epstein was admitted as a Visiting Fellow on the recommendation of the department’s chair, Dr Kosslyn. The review concluded that he lacked the academic qualifications Visiting Fellows typically possess, and that his earlier donations were not disclosed in the paperwork. He was readmitted for 2006–07 and withdrew after his arrest.
 
 - [ ] Supported by the document as written.
 
-**110. /before-2008/ (Timeline: 2006)**
+**113. /before-2008/ (Timeline: 2006)**
 
 > Arrest in Florida. The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson’s account of the report says he was first charged in 2006 and dates the arrest to September 2006. The Crimson reported in 2019 that Harvard at that time declined to return the $6.5 million gift, citing “important research”.
 
 - [ ] Supported by the document as written.
 
-**111. /before-2008/ (Timeline: 2008)**
+**114. /before-2008/ (Timeline: 2008)**
 
 > Conviction; Harvard decides to accept no further gifts. Epstein pleaded guilty in June 2008. The General Counsel’s letter says that “In 2008, shortly after taking office as President”, Drew Faust was asked to consider a new gift and determined that Harvard should no longer accept gifts from him. The Crimson places the decision between 1 July 2007 and November 2008. The review found that no gifts were accepted after the conviction.
 
 - [ ] Supported by the document as written.
 
-**112. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard)**
+**115. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard)**
 
 > $6.5 million in 2003 to help create the Program, within $9,179,000 given to Harvard between 1998 and 2007.
 
 - [ ] Supported by the document as written.
 
-**113. /comparison/ (Epstein’s own money after the conviction; Harvard)**
+**116. /comparison/ (Epstein’s own money after the conviction; Harvard)**
 
 > None. Harvard’s review found that the University accepted no gifts from him after the conviction.
 
 - [ ] Supported by the document as written.
 
-**114. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School)**
+**117. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School)**
 
 > No gifts to Harvard, by the 2020 review. CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.
 
 - [ ] Supported by the document as written.
 
-**115. /comparison/ (Gifts from other donors; Harvard)**
+**118. /comparison/ (Gifts from other donors; Harvard)**
 
 > $7.5 million to support Professor Martin Nowak’s work from donors Epstein introduced, as the Crimson reported from the review. The donors told the review the gifts were their own decisions and their own money.
 
 - [ ] Supported by the document as written.
 
-**116. /comparison/ (Gifts from other donors; Harvard Medical School)**
+**119. /comparison/ (Gifts from other donors; Harvard Medical School)**
 
 > $2 million to support Professor Church’s work from donors Epstein introduced, as the Crimson reported from the review. The donors told the review the gifts were their own decisions and their own money.
 
 - [ ] Supported by the document as written.
 
-**117. /comparison/ (Access; Harvard)**
+**120. /comparison/ (Access; Harvard)**
 
 > Proximity cards, the keypad code and a key to an office, as Harvard Magazine quotes the report; more than 40 visits between 2010 and 2018, by the review’s estimate.
 
 - [ ] Supported by the document as written.
 
-**118. /comparison/ (Who inside the institution knew; Harvard)**
+**121. /comparison/ (Who inside the institution knew; Harvard)**
 
 > Development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it. The Crimson reported that the review found no evidence that University or Faculty administrators knew of the website postings about him.
 
 - [ ] Supported by the document as written.
 
-**119. /comparison/ (Institutional finding; Harvard)**
+**122. /comparison/ (Institutional finding; Harvard)**
 
 > No policy was violated over the introduced gifts, because there was none. Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies.
 
 - [ ] Supported by the document as written.
 
-**120. /comparison/ (What this column rests on; Harvard)**
+**123. /comparison/ (What this column rests on; Harvard)**
 
 > Harvard’s 2020 report, read through the President’s message, which reproduces the General Counsel’s cover letter, and through Harvard Magazine and the Crimson.
 

@@ -20,7 +20,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. Public universities are usually exempt on a different footing, as arms of state government, though many also have affiliated 501(c)(3) foundations.
+3. Public universities are usually exempt on a different footing, as arms of state government, though some also hold 501(c)(3) status or have affiliated 501(c)(3) foundations.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

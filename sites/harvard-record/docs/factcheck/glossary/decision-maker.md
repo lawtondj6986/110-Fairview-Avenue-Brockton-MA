@@ -5,19 +5,19 @@
 **File:** `src/content/glossary/decision-maker.md`  
 **Page:** `/glossary/decision-maker/`  
 **Group:** Campus safety  
-**Risk score:** 8
+**Risk score:** 17
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (2)
 
-1. The 2020 Title IX regulations required that the decision-maker be a different person from the Title IX coordinator and the investigator, ending what was called the single-investigator model for those cases.
-   - Flags: Date or year, Other number
+1. The Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, requires that the decision-maker be a different person from the Title IX coordinator and the investigator.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The 2024 regulations would have allowed one person to investigate and decide again, but they were vacated in early 2025.
-   - Flags: Date or year, Other number
+2. Part 106 was amended in 2020, 2024 and on 29 September 2026, so an older policy may reflect a different rule.
+   - Flags: Date or year, Recent change (may be out of date), Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

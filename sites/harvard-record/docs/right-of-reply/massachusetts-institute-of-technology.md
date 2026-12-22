@@ -26,11 +26,15 @@ Compared with Harvard on the donor pathways and comparison pages.
 
 The site summarizes the record as follows:
 
-> Its 2020 review found ten gifts from Epstein totalling $850,000, nine after his conviction, and nine campus visits.
+> Its 2020 review found ten gifts from Epstein totalling $850,000, nine after his conviction, and nine campus visits. The Tech reported that its president said on 11 February 2026 that the administration was not then running an internal investigation into the files released in 2026.
 
 It also states what the record does not say:
 
-> The review found that no senior team member violated any law or MIT policy, and that MIT’s president was not aware of the donations.
+> The review found that no senior team member violated any law or MIT policy, and that MIT’s president was not aware of the donations. The sources read report no decision by MIT, after February 2026, on whether to open a new review.
+
+It records this response from you:
+
+> An MIT spokesperson told The Tech in February 2026 that the Prajnopaya Institute, which received a $50,000 donation from an Epstein-funded nonprofit in 2017, is not an “MIT entity”.
 
 ## The individual statements and their sources
 
@@ -57,6 +61,21 @@ It also states what the record does not say:
    - It adds this caveat: The review also concluded that MIT’s president was not aware of the donations and had no role in approving them.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
 
+6. The Tech reported that MIT’s president, Sally Kornbluth, said in an interview on 11 February 2026 that the Institute’s administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”.
+   - The site classes this as: documented activity.
+   - It adds this caveat: A statement of the position as of 11 February 2026. She said it was “premature to say how we’re going to proceed” and declined to comment on individual cases. The sources read report no later decision by MIT.
+   - Source: MIT to “monitor” the release of Epstein files before probe decision, President Kornbluth says (The Tech (MIT), 2026) https://thetech.com/2026/02/19/kornbluth-interview-02-11-26
+
+7. The Tech reported that in 2017 Education Advance, which it describes as a nonprofit funded primarily by Epstein, donated $50,000 to the Prajnopaya Institute, a Buddhist nonprofit founded by MIT’s Buddhist chaplain whose 2017 tax form gave MIT’s address, and that the 2020 Goodwin Procter report does not mention the donation.
+   - The site classes this as: documented activity.
+   - It adds this caveat: One outlet. Must travel with the responses: an MIT spokesperson said the institute is not an “MIT entity” and that the chaplain is not an MIT employee; a second chaplain denied that he solicited funding from Epstein and said the $50,000 was returned in 2019 “in its entirety”. The Tech wrote that the denial is contradicted by emails in the Epstein Library. The chaplain had not responded to The Tech at publication. Not a gift to MIT on MIT’s account.
+   - Source: MIT Buddhist Chaplain Tenzin Priyadarshi corresponded with Jeffrey Epstein about donations in 2017 (The Tech (MIT), 2026) https://thetech.com/2026/02/19/epstein-mit-2026-docs-tenzin
+
+8. MIT’s news release quotes the Goodwin Procter report as saying that certain Senior Team members “made significant mistakes of judgment” and that the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the words “collective and significant errors in judgment” from the report.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: Both phrases are quoted from the report in MIT’s news release: “collective and significant errors in judgment” of the decision to accept the post-conviction donations, and “significant mistakes of judgment” of certain Senior Team members. The Tech quotes the first. The report itself was not read.
+   - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Goodwin Procter report says senior members of MIT’s administration approved Epstein’s donations to MIT (The Tech (MIT), 2020) https://thetech.com/2020/01/10/goodwin-procter-report
+
 These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 
 ## What I am asking
@@ -64,7 +83,7 @@ These statements appear on: https://www.harvarduniversityalumni.com/donor-pathwa
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

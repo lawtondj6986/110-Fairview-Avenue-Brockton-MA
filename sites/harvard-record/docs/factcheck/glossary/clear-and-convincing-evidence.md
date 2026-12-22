@@ -5,15 +5,15 @@
 **File:** `src/content/glossary/clear-and-convincing-evidence.md`  
 **Page:** `/glossary/clear-and-convincing-evidence/`  
 **Group:** Law and compliance  
-**Risk score:** 4
+**Risk score:** 9
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (1)
 
-1. The 2020 Title IX regulations allow a school to adopt it for sexual harassment complaints, as long as the same standard applies whether the accused person is a student or an employee.
-   - Flags: Date or year, Other number
+1. The Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, lets a school adopt it for sexual harassment complaints, as long as the same standard applies whether the accused person is a student or an employee.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

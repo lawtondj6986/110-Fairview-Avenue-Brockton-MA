@@ -24,7 +24,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-4. A Form 990 is labeled by the tax year in which the fiscal year began, which can make a filing appear to be a year older than the period it mostly covers.
+4. A Form 990 covers the organization's fiscal year, so read the beginning and ending dates stated on the return and do not rely on the year in its label alone.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
