@@ -45,7 +45,7 @@ Laid out by date, the items in the current ledger are these.
   benefits (Ledger V-03) [@usvi-2022-settlement]. Stated intent. No court ruled on the allegation.
 - Undated. STAT and CNN describe a 2019 New York Times report that Epstein hoped multiple women
   would be inseminated with his sperm (Ledger G-09) [@stat-2019-church]. Stated intent, graded B2,
-  because the site has not yet checked the Times article against the original. Professor Church told
+  because it rests only on a second-hand account: the Times article was not read. Professor Church told
   STAT he never heard anything about it. Neither source reports that anything was done.
 
 ## Step 2: ask what the items share

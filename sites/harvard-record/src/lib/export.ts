@@ -1,6 +1,6 @@
 /** Serialisers for the downloadable data files. Pure functions, unit-tested. */
 
-/** Carried at the head of every downloadable file and in the feed, so that it travels with the data. */
+/** Carried in the JSON and BibTeX downloads and in the feed. The two CSV files are data only; the notice is on the pages that offer them. */
 export const exportNotice =
   'Independent project; not affiliated with Harvard University. Each claim should be read with the response printed beside it on the site.';
 

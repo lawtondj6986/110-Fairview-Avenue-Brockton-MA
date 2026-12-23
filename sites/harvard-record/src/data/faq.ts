@@ -89,7 +89,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Is Harvard’s review finished?',
-        a: '<p>The 2020 review is complete and was published on 1 May 2020. A second review opened in November 2025, after a House committee released a batch of Epstein’s emails, and was widened in February 2026 to include donors, after the Justice Department’s release of 30 January 2026. Harvard has not said which donors or affiliates it covers. No source found through 15 December 2026 reports a published report, interim findings or a completion date for it; the most recent news reports of its status that we found, dated 11 and 17 June 2026, describe it as ongoing. An open review is not a finding about any person. Each page shows its own “last reviewed” date.</p>',
+        a: '<p>The 2020 review is complete and was published on 1 May 2020. A second review opened in November 2025, after a House committee released a batch of Epstein’s emails, and was widened in February 2026 to include donors, after the Justice Department’s release of 30 January 2026. Harvard has not said which donors or affiliates it covers. As of 17 June 2026, the date of the latest article that reports on the matter, no source found reports a published report, interim findings or a completion date for it; a search of the Crimson to 22 December 2026 found nothing later. The most recent news reports of its status that we found, dated 11 and 17 June 2026, describe it as ongoing. An open review is not a finding about any person. Each page shows its own “last reviewed” date.</p>',
       },
       {
         q: 'How does Harvard compare with MIT?',

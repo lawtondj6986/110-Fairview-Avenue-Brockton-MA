@@ -115,8 +115,8 @@ export const before2008: TimelineEvent[] = [
     cites: [{ id: 'harvard-2020-report', loc: 'p. 10' }],
   },
   {
-    date: '2008', iso: '2008',
-    title: 'Conviction; Harvard decides to accept no further gifts',
+    date: '2007 to 2008', iso: '2008',
+    title: 'Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts',
     body: 'The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.',
     kind: 'response', state: 'verified',
     cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 10' }, { id: 'bacow-2020' }, { id: 'harvard-2019-bacow' }],

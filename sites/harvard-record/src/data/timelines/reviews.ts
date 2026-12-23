@@ -104,14 +104,14 @@ export const reviews: TimelineEvent[] = [
     date: '18 November 2025', iso: '2025-11-18',
     title: 'Harvard opens a new review',
     body: 'After a House committee released Epstein emails, a Harvard spokesperson said the University was reviewing “information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.”',
-    kind: 'response', state: 'verified',
+    kind: 'response', state: 'activity',
     cites: [{ id: 'crimson-2025-review' }, { id: 'hm-2026-probe' }],
   },
   {
     date: '11 February 2026', iso: '2026-02-11',
     title: 'The review is widened to donors',
     body: 'Following the Department of Justice release of 30 January 2026, a spokesperson confirmed that the review would include major donors and further professors identified in those records. The spokesperson did not say which donors, or how long the review would continue.',
-    kind: 'response', state: 'verified',
+    kind: 'response', state: 'activity',
     cites: [{ id: 'crimson-2026-probe' }, { id: 'hm-2026-probe' }],
   },
   {
@@ -171,9 +171,9 @@ export const reviews: TimelineEvent[] = [
     cites: [{ id: 'cnn-2026-comer-oversight-epstein-report' }],
   },
   {
-    date: '15 December 2026', iso: '2026-12-15',
+    date: '22 December 2026', iso: '2026-12-22',
     title: 'No findings published',
-    body: 'No source we found through this date reports a published report, interim findings or a completion date for the review opened in 2025. The most recent news report of its status that we found is dated 17 June 2026.',
+    body: 'As of 17 June 2026, the date of the latest article that reports on the matter, no source we found reports a published report, interim findings or a completion date for the review opened in 2025; a search of the Crimson to 22 December 2026 found nothing later.',
     kind: 'record', state: 'none',
     cites: [{ id: 'crimson-2026-raskin' }],
   },
