@@ -4,6 +4,7 @@ import Cite from '../components/Cite.astro';
 import State from '../components/State.astro';
 import Callout from '../components/Callout.astro';
 import FundingChart from '../components/FundingChart.astro';
+import '../styles/home.css';
 import { site } from '../config';
 import { getCollection } from 'astro:content';
 import { sources } from '../data/sources';
@@ -35,14 +36,14 @@ const fmt = (n: number) => n.toLocaleString('en-US');
   toc={false}
   article={false}
 >
-  <p class="hero-actions sans">
+  <p slot="head-actions" class="hero-actions sans">
     <a class="btn primary" href="/briefing/">The record on one page</a>
     <a class="btn" href="/chronology/">Chronology</a>
     <a class="btn" href="/start/">Start here</a>
     <a class="btn" href="/methodology/#checks">How it was checked</a>
   </p>
 
-  <ul class="figures full" aria-label="Headline figures from Harvard’s 2020 report">
+  <ul class="figures figures-4 full" aria-label="Headline figures from Harvard’s 2020 report">
     <li><span class="num">$9.18M</span><span class="lbl">Epstein’s gifts to Harvard, 1998 to 2007: $9,179,000 by the report’s count, “$9.1 million” in the President’s letter<Cite id="harvard-2020-report" loc="p. 3" /><Cite id="bacow-2020" /></span></li>
     <li><span class="num">$0</span><span class="lbl">Gifts the report found Harvard accepted from him after his 2008 conviction<Cite id="harvard-2020-report" loc="p. 3" /></span></li>
     <li><span class="num">40+</span><span class="lbl">Likely visits to one research program’s offices, 2010 to 2018, by the report’s estimate<Cite id="harvard-2020-report" loc="pp. 4, 18" /></span></li>
@@ -50,7 +51,7 @@ const fmt = (n: number) => n.toLocaleString('en-US');
   </ul>
 
 
-  <section class="research full" aria-labelledby="research-h">
+  <section slot="head-aside" class="research" aria-labelledby="research-h">
     <h2 id="research-h">The research behind this site</h2>
     <p class="research-intro">
       This is a reference work, not a commentary. Each figure below is counted from the site’s own registers, which
@@ -117,6 +118,17 @@ const fmt = (n: number) => n.toLocaleString('en-US');
   </ol>
   <p class="sans small"><a href="/methodology/">Full methodology</a> · <a href="/ledger/">Claim ledger</a> · <a href="/named/">Fairness index</a> · <a href="/updates/">Corrections and update log</a></p>
 
+  <h2 id="how-to-read">How to read this site</h2>
+  <p>Three rules apply on every page.</p>
+  <ol>
+    <li><strong>Every factual claim has a numbered source.</strong> Sources carry a reliability grade from A1 (primary official record) to B2 (thin or unverified). The <a href="/methodology/">methodology</a> explains the grades.</li>
+    <li>
+      <strong>Three states are kept apart.</strong> A plan is not an act, and an act is not a result.
+      <span class="state-row"><State s="intent" /><State s="activity" /><State s="verified" /></span>
+    </li>
+    <li><strong>Nothing goes beyond the public record.</strong> Where the record is silent, the page says so. Being named here does not imply wrongdoing unless a cited record says so.</li>
+  </ol>
+
   <h2 id="scope">Scope</h2>
   <p>
     Jeffrey Epstein was convicted in Florida in 2008.<Cite id="hm-2026-probe" /> By November of that year Harvard’s President
@@ -137,26 +149,6 @@ const fmt = (n: number) => n.toLocaleString('en-US');
     the Massachusetts Institute of Technology, and, separately, the University’s public record on sexual misconduct and campus safety.
   </p>
 
-  <h2 id="money">The documented money, on one scale</h2>
-  <p>
-    Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The
-    gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and
-    the money were their own.<Cite id="harvard-2020-report" loc="pp. 3, 14" /><Cite id="bacow-2020" /> MIT’s review found that MIT accepted nine gifts from him after the
-    conviction.<Cite id="mit-2020-report" /> Caveats are on the <a href="/donor-pathways/">donor pathways</a> page.
-  </p>
-  <FundingChart />
-
-  <h2 id="how-to-read">How to read this site</h2>
-  <p>Three rules apply on every page.</p>
-  <ol>
-    <li><strong>Every factual claim has a numbered source.</strong> Sources carry a reliability grade from A1 (primary official record) to B2 (thin or unverified). The <a href="/methodology/">methodology</a> explains the grades.</li>
-    <li>
-      <strong>Three states are kept apart.</strong> A plan is not an act, and an act is not a result.
-      <span style="display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin-top:.5rem"><State s="intent" /><State s="activity" /><State s="verified" /></span>
-    </li>
-    <li><strong>Nothing goes beyond the public record.</strong> Where the record is silent, the page says so. Being named here does not imply wrongdoing unless a cited record says so.</li>
-  </ol>
-
   <h2 id="findings">The record, page by page</h2>
   <ul class="cards full">
     <li><a class="card" href="/program-for-evolutionary-dynamics/"><h3>Program for Evolutionary Dynamics</h3><p>The $6.5 million gift of 2003, access to the Program’s offices, the visits the review counted after the conviction, and what the Faculty of Arts and Sciences did afterwards.</p><span class="more">Timeline and sources</span></a></li>
@@ -173,6 +165,14 @@ const fmt = (n: number) => n.toLocaleString('en-US');
     <li><a class="card" href="/chronology/"><h3>Chronology</h3><p>The dated events from every page in one sequence.</p><span class="more">Dates and sources</span></a></li>
   </ul>
 
+  <h2 id="money">The documented money, on one scale</h2>
+  <p>
+    Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The
+    gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and
+    the money were their own.<Cite id="harvard-2020-report" loc="pp. 3, 14" /><Cite id="bacow-2020" /> MIT’s review found that MIT accepted nine gifts from him after the
+    conviction.<Cite id="mit-2020-report" /> Caveats are on the <a href="/donor-pathways/">donor pathways</a> page.
+  </p>
+  <FundingChart />
 
   <h2 id="status">Status of this edition</h2>
   <p>

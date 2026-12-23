@@ -1,0 +1,98 @@
+/* ------------------------------------------------------------------
+   Print. A4 and US Letter, portrait. Black on white whatever the screen
+   theme. The non-affiliation notice stays at the top of the first page,
+   navigation and controls are dropped, each reference prints its address
+   and is not split across pages.
+------------------------------------------------------------------- */
+@page { margin: 16mm 15mm 18mm; }
+
+@media print {
+  :root {
+    --navy: #14233b; --navy-2: #24395c; --ink: #000; --muted: #333; --paper: #fff; --surface: #fff;
+    --tint: #f1f1f1; --rule: #999; --accent: #333; --link: #000; --fill: #24395c; --fill-strong: #14233b; --on-fill: #fff;
+    --bar: #000; --track: #e4e4e4;
+  }
+  html { scroll-behavior: auto; }
+  body { background: #fff; color: #000; font-size: 10.5pt; line-height: 1.45; }
+
+  /* Dropped: navigation, on-page contents, filters, buttons, back-links. */
+  .skip, .nav, .toc, .tl-filter, .ledger-filter, .filter-input, .no-print, .print-btn,
+  .refs .back, .footer .cols, .pager, form[role='search'] { display: none !important; }
+  .print-only { display: block; }
+
+  /* First page: the notice, then the site name, then the page heading. */
+  .notice { background: none; color: #000; border: 0.75pt solid #000; border-radius: 0; padding: 4pt 0; margin: 0 0 8pt; font-size: 8.5pt; font-weight: 600; }
+  .notice .wrap { padding: 0 6pt; }
+  .notice a { text-decoration: none; font-weight: 400; }
+  .masthead { background: none; border-bottom: 0.75pt solid #000; }
+  .masthead .wrap { padding-top: 0; padding-bottom: 5pt; }
+  .wordmark strong { font-size: 12pt; }
+  .wordmark span { font-size: 7pt; color: #333; }
+  .wrap { max-width: none; padding: 0; }
+  .page-head, .page-head.has-aside { display: block; padding: 12pt 0 6pt; }
+  .page-head h1, .page-head.has-aside h1 { font-size: 20pt; margin-bottom: 6pt; }
+  .lede, .page-head.has-aside .lede { font-size: 11.5pt; max-width: none; }
+  .eyebrow { margin-bottom: 4pt; }
+  .meta { margin-top: 6pt; font-size: 8pt; }
+  .meta li:last-child { display: none; }
+  .print-url { font-family: var(--sans); font-size: 8pt; color: #333; margin: 4pt 0 0; overflow-wrap: anywhere; }
+  .head-aside { margin-top: 10pt; }
+
+  /* Body. */
+  .layout, .layout.has-toc { display: block; padding-bottom: 0; }
+  .prose > * { max-width: none; }
+  a { color: inherit; text-decoration: none; }
+  a.term { text-decoration: none; }
+  h1, h2, h3, h4, caption, .callout-title, .tq-topic { break-after: avoid; }
+  h2 { font-size: 14pt; margin: 16pt 0 5pt; padding-top: 7pt; }
+  h3 { font-size: 11.5pt; margin: 11pt 0 3pt; }
+  p, li, dd, blockquote { orphans: 3; widows: 3; }
+  .callout, .named, .card, .figures li, blockquote, pre,
+  ol.briefing li, ol.path li, .timeline > li, dl.terms > div, details.faq { break-inside: avoid; }
+  .callout { border-color: #999; }
+  ol.briefing li { padding: 0.4rem 0; }
+  sup.cite a { padding: 0; }
+
+  /* Tables: the header row repeats on each page. A long row may run on to the next page rather than leave half a page blank. */
+  .table-wrap { overflow: visible; border-color: #999; }
+  table { font-size: 9pt; }
+  thead { display: table-header-group; }
+  thead th { white-space: normal; letter-spacing: 0.04em; }
+  td { overflow-wrap: anywhere; }
+  th { overflow-wrap: break-word; }
+  tbody th :is(a, span) { overflow-wrap: anywhere; }
+  tbody th { min-width: 6em; }
+  th, td { padding: 4pt 6pt; }
+
+  /* A table of five or more columns does not fit a portrait page: it prints as labelled entries, as on a phone. */
+  table.stack:has(thead th:nth-child(5)) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  table.stack:has(thead th:nth-child(5)), table.stack:has(thead th:nth-child(5)) :is(tbody, tr, th, td) { display: block; width: 100%; }
+  table.stack:has(thead th:nth-child(5)) caption { display: block; }
+  table.stack:has(thead th:nth-child(5)) tr { border-bottom: 0.75pt solid #999; padding: 3pt 0; break-inside: avoid; }
+  table.stack:has(thead th:nth-child(5)) :is(th, td) { border: 0; padding: 1.5pt 6pt; min-width: 0; }
+  table.stack:has(thead th:nth-child(5)) td[data-label]::before {
+    content: attr(data-label) ': '; font-family: var(--sans); font-size: 7pt; letter-spacing: 0.06em; text-transform: uppercase; color: #333; font-weight: 600;
+  }
+
+  /* Shapes that carry meaning keep their fill. */
+  .grade, .state i, .fc-bar, .fc-track, .meter, .meter > span, .timeline > li::before, .tl-legend i {
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .figures { background: #999; border-color: #999; }
+  .figures .num { font-size: 15pt; }
+  .figures .lbl { font-size: 8pt; color: #000; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6pt; }
+  .card { padding: 6pt 8pt; }
+
+  /* References: each entry prints its address and stays on one page. */
+  .refs { margin-top: 18pt; }
+  .refs ol { font-size: 9pt; }
+  .refs li { break-inside: avoid; padding: 4pt 0; }
+  .refs li:target { background: none; outline: 0; }
+  .refs a.src-title[href^='http']::after { content: ' <' attr(href) '>'; font-family: var(--sans); font-size: 7.5pt; font-weight: 400; overflow-wrap: anywhere; word-break: break-all; }
+  .refs .src-meta, .refs .src-note { font-size: 8pt; }
+
+  /* Foot of the last page: the full disclaimer only. */
+  .footer { background: none; color: #000; margin-top: 14pt; padding: 0; break-inside: avoid; }
+  .footer .legal { border-top: 0.75pt solid #000; margin-top: 0; padding-top: 6pt; font-size: 8pt; color: #000; max-width: none; }
+}

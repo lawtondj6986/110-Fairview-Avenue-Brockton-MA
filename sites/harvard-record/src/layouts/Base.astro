@@ -1,7 +1,9 @@
 ---
-import '@fontsource-variable/source-serif-4';
-import '@fontsource-variable/inter';
+import '../styles/fonts.css';
 import '../styles/global.css';
+import '../styles/print.css';
+import serifLatin from '@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2?url';
+import sansLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import { site, nav } from '../config';
 import { sources } from '../data/sources';
 import { grades } from '../data/grades';
@@ -51,41 +53,87 @@ if (terms) {
   const glossary = (await getCollection('glossary')).map((e) => ({ id: e.id, term: e.data.term, short: e.data.short, aliases: e.data.aliases }));
   body = linkTerms(body, glossary, { exclude: termExclude }).html;
 }
+// A marker that directly follows another gets a separating comma. CSS alone cannot tell "directly follows"
+// from "is the next element after some text", so the layout marks the run here.
+body = body.replace(/<\/sup>(\s*)<sup class="cite"/g, '</sup>$1<sup class="cite seq"');
+// Tables: every header cell says whether it heads a column or a row, and a table with no caption takes its
+// name from the heading it sits under, so a screen reader announces what the table is.
+{
+  const addScope = (html: string, scope: string) => html.replace(/<th(?![^>]*\sscope=)(?=[\s>])/g, `<th scope="${scope}"`);
+  let lastHeading: string | null = null;
+  body = body.replace(/<h[23]\b[^>]*\sid="([^"]+)"[^>]*>|<table\b[\s\S]*?<\/table>/g, (m: string, id?: string) => {
+    if (id !== undefined) { lastHeading = id; return m; }
+    // An empty corner cell heads nothing, so it is a plain cell.
+    let t = m.replace(/<th\b[^>]*>\s*<\/th>/g, '<td></td>');
+    t = t.split(/(<thead[\s\S]*?<\/thead>)/).map((part, i) => addScope(part, i % 2 ? 'col' : 'row')).join('');
+    if (!/<caption/.test(t) && !/^<table[^>]*\saria-label/.test(t)) {
+      t = t.replace(/^<table/, lastHeading ? `<table aria-labelledby="${lastHeading}"` : `<table aria-label="${title.replace(/"/g, '&quot;')}"`);
+    }
+    return t;
+  });
+}
 const headings = toc ? [...found] : [];
 if (order.length && toc) headings.push({ id: 'references', text: 'References' });
 const showToc = headings.length > 2;
 const fmt = formatDate;
 
-// Breadcrumb trail for search engines, on pages below a section index.
+// ---- Machine-readable description of the page (schema.org JSON-LD) ----
+// One graph per page: the site, its publisher, the page, and the trail back to the overview.
+// The publisher's name comes from src/config.ts and nowhere else. No type here rates a claim about a person.
 const sectionNames: Record<string, string> = { glossary: 'Glossary', law: 'Law explainers', guides: 'Guides', sources: 'Source register', tools: 'Tools' };
 const parts = path.split('/').filter(Boolean);
-const crumbs = parts.length === 2 && sectionNames[parts[0]]
-  ? {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: site.name, item: site.url + '/' },
-        { '@type': 'ListItem', position: 2, name: sectionNames[parts[0]], item: `${site.url}/${parts[0]}/` },
-        { '@type': 'ListItem', position: 3, name: title, item: canonical },
-      ],
-    }
-  : null;
-
-const jsonld = {
-  '@context': 'https://schema.org',
-  '@type': article && !isHome ? 'Article' : 'WebSite',
-  ...(article && !isHome
-    ? { headline: title, dateModified: reviewed, mainEntityOfPage: canonical, author: { '@type': 'Organization', name: site.name }, publisher: { '@type': 'Organization', name: site.name } }
-    : { name: site.name, url: site.url }),
-  description,
-  ...(article && !isHome ? { image: ogImage, isAccessibleForFree: true } : {}),
-  ...(isHome
-    ? {
-        publisher: { '@type': 'Organization', name: site.name, url: site.url },
-        potentialAction: { '@type': 'SearchAction', target: `${site.url}/search/?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
-      }
-    : {}),
-};
+const isNotFound = parts[0] === '404' || parts[0] === '404.html';
+const robots = noindex || isNotFound ? 'noindex' : null;
+const siteId = `${site.url}/#website`;
+const publisherId = `${site.url}/#publisher`;
+const pageId = `${canonical}#page`;
+const isArticle = article && !isHome;
+const trail = isHome || isNotFound
+  ? []
+  : [
+      { name: 'Overview', item: `${site.url}/` },
+      ...(parts.length === 2 && sectionNames[parts[0]] ? [{ name: sectionNames[parts[0]], item: `${site.url}/${parts[0]}/` }] : []),
+      { name: title, item: canonical },
+    ];
+const graph: Record<string, unknown>[] = [
+  {
+    '@type': 'WebSite',
+    '@id': siteId,
+    name: site.name,
+    alternateName: site.shortName,
+    url: `${site.url}/`,
+    description: site.tagline,
+    inLanguage: 'en-US',
+    publisher: { '@id': publisherId },
+    ...(isHome
+      ? { potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${site.url}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } }
+      : {}),
+  },
+  { '@type': 'Organization', '@id': publisherId, name: site.publisher, url: `${site.url}/`, email: site.correctionsEmail },
+  {
+    '@type': isArticle ? 'Article' : 'WebPage',
+    '@id': pageId,
+    url: canonical,
+    ...(isArticle ? { headline: title, mainEntityOfPage: canonical, author: { '@id': publisherId }, image: ogImage } : { name: title }),
+    description,
+    inLanguage: 'en-US',
+    isPartOf: { '@id': siteId },
+    publisher: { '@id': publisherId },
+    isAccessibleForFree: true,
+    ...(reviewed ? { dateModified: reviewed } : {}),
+    ...(trail.length ? { breadcrumb: { '@id': `${canonical}#breadcrumb` } } : {}),
+  },
+  ...(trail.length
+    ? [{
+        '@type': 'BreadcrumbList',
+        '@id': `${canonical}#breadcrumb`,
+        itemListElement: trail.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, item: t.item })),
+      }]
+    : []),
+];
+const jsonld = { '@context': 'https://schema.org', '@graph': graph };
+const ogAlt = 'Harvard and Jeffrey Epstein: what the public record shows. Harvard Public Record Project, not affiliated with Harvard University.';
+const hasAside = Astro.slots.has('head-aside');
 ---
 <!doctype html>
 <html lang="en">
@@ -94,11 +142,15 @@ const jsonld = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {robots && <meta name="robots" content={robots} />}
+    <meta name="color-scheme" content="light dark" />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title="Update log" href="/updates.xml" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#14233b" />
+    <meta name="theme-color" content="#14233b" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e1828" media="(prefers-color-scheme: dark)" />
+    <link rel="preload" href={serifLatin} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={sansLatin} as="font" type="font/woff2" crossorigin />
     <meta property="og:type" content={isHome ? 'website' : 'article'} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
@@ -107,21 +159,23 @@ const jsonld = {
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Harvard and Jeffrey Epstein: what the public record shows. Harvard Public Record Project, not affiliated with Harvard University." />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content={ogAlt} />
+    {isArticle && reviewed && <meta property="article:modified_time" content={reviewed} />}
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogAlt} />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
-    {crumbs && <script type="application/ld+json" set:html={JSON.stringify(crumbs)} />}
+    <script type="application/ld+json" set:html={JSON.stringify(jsonld).replace(/</g, '\\u003c')} />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <div class="notice" role="note" aria-label="Non-affiliation notice">
+    <aside class="notice" aria-label="Non-affiliation notice">
       <div class="wrap">{site.disclaimerShort} <a href="/about/#disclaimer">Read the full disclaimer</a>.</div>
-    </div>
+    </aside>
     <header class="masthead">
       <div class="wrap">
         <a class="wordmark" href="/">
@@ -145,12 +199,14 @@ const jsonld = {
       </div>
     </header>
 
-    <main id="main">
+    <main id="main" tabindex="-1">
       <div class="wrap">
-        <header class="page-head">
+        <header class:list={['page-head', { 'has-aside': hasAside }]}>
+          <div class="head-main">
           {eyebrow && <p class="eyebrow">{eyebrow}</p>}
           <h1>{title}</h1>
           {lede && <p class="lede">{lede}</p>}
+          <slot name="head-actions" />
           {(reviewed || basis) && (
             <ul class="meta">
               {reviewed && <li><b>Last reviewed</b> <time datetime={reviewed}>{fmt(reviewed)}</time></li>}
@@ -158,6 +214,9 @@ const jsonld = {
               <li><a href="/about/#corrections">Report an error</a></li>
             </ul>
           )}
+          <p class="print-only print-url">Printed from {canonical}</p>
+          </div>
+          {hasAside && <div class="head-aside"><slot name="head-aside" /></div>}
         </header>
 
         <div class:list={['layout', { 'has-toc': showToc }]}>
@@ -213,12 +272,12 @@ const jsonld = {
             <h2>{site.name}</h2>
             <p>{site.tagline}</p>
           </div>
-          <div>
-            <h2>Sections</h2>
+          <nav aria-labelledby="footer-sections">
+            <h2 id="footer-sections">Sections</h2>
             <ul>{nav.slice(1).map((n) => <li><a href={n.href}>{n.long ?? n.label}</a></li>)}</ul>
-          </div>
-          <div>
-            <h2>Standards</h2>
+          </nav>
+          <nav aria-labelledby="footer-standards">
+            <h2 id="footer-standards">Standards</h2>
             <ul>
               <li><a href="/methodology/">How sources are graded</a></li>
               <li><a href="/sources/">Full source register</a></li>
@@ -236,7 +295,7 @@ const jsonld = {
               <li><a href="/about/#corrections">Corrections policy</a></li>
               <li><a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a></li>
             </ul>
-          </div>
+          </nav>
         </div>
         <p class="legal" id="site-disclaimer">{site.disclaimerLong}</p>
       </div>
