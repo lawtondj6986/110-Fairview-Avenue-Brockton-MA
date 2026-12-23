@@ -176,6 +176,13 @@ sup.cite { font-family: var(--sans); font-size: 0.68em; line-height: 0; font-wei
 sup.cite a { text-decoration: none; padding: 0.1em 0.2em; border-radius: 2px; }
 sup.cite a:hover, sup.cite a:focus-visible { background: var(--tint); text-decoration: underline; }
 sup.cite.seq::before { content: ', '; color: var(--muted); }
+/* In table cells, where markers sit close together, each marker is a larger target: 24px wide and 20px tall.
+   The lines of a cell are about 21.6px apart, so a taller box would overlap the links on the lines above and
+   below. The negative margins keep the row height unchanged and place the box within its own line. */
+td sup.cite a, th sup.cite a { display: inline-block; box-sizing: border-box; min-width: 24px; height: 20px; line-height: 20px; padding: 0 0.2em; margin-block: -5px -15px; text-align: center; }
+/* A grade badge is taller than a line of cell text. Where markers follow one and may wrap beneath it, the lines are set further apart. */
+td:has(> .grade ~ sup.cite) { line-height: 1.9; }
+td:has(> .grade ~ sup.cite) sup.cite a { height: 24px; padding-bottom: 4px; margin-block: -5px -19px; }
 
 .refs { margin-top: 3.5rem; }
 .refs ol { list-style: none; padding: 0; margin: 0; counter-reset: none; font-size: 0.95rem; }
@@ -279,9 +286,9 @@ tbody tr:last-child > * { border-bottom: 0; }
 .cards li { margin: 0; }
 .card { display: flex; flex-direction: column; height: 100%; background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.2rem 1.25rem 1.1rem; text-decoration: none; color: var(--ink); }
 .card:hover { border-color: var(--link); }
-.card:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.card:hover h2, .card:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 .card:focus-visible { outline-offset: 3px; }
-.card h3 { margin: 0 0 0.45rem; font-size: 1.15rem; color: var(--link); }
+.card h2, .card h3 { margin: 0 0 0.45rem; padding: 0; border: 0; font-size: 1.15rem; color: var(--link); }
 .card p { font-size: 0.95rem; line-height: 1.55; margin: 0 0 0.9rem; color: var(--ink); }
 .card .more { margin-top: auto; padding-top: 0.6rem; border-top: 1px solid var(--rule); font-family: var(--sans); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; color: var(--muted); }
 
@@ -385,3 +392,8 @@ ol.briefing p { margin: 0; }
 /* ---------- Status meters ---------- */
 .meter { display: block; height: 0.7rem; min-width: 6rem; background: var(--track); border-radius: 4px; overflow: hidden; }
 .meter > span { display: block; height: 100%; background: var(--bar); border-radius: 0 4px 4px 0; }
+
+/* Claim ledger rows */
+.lg-id { white-space: nowrap; }
+.lg-sub { display: block; margin-top: .3rem; }
+.lg-src a { display: block; font-family: var(--sans); font-size: 0.875rem; padding-block: 0.16rem; }

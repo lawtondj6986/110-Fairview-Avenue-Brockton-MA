@@ -689,10 +689,9 @@ export const sources: Record<string, Source> = {
     publisher: 'The Harvard Crimson',
     author: 'Ema R. Schumer',
     date: '2020-03-16',
-    url: 'https://www.thecrimson.com/article/2020/3/17/dubin-wexner-harvard-kennedy-school-departures/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Published 16 March 2020 according to the page’s metadata; the web address is dated 17 March 2020. Used only for the 2020 advisory-council change and student response. The article relays a court-filing allegation about another donor that this site does not repeat.',
+    note: 'Published 16 March 2020 according to the page’s metadata; the web address is dated 17 March 2020. Used only for the 2020 advisory-council change and student response. The article relays a court-filing allegation about another donor that this site does not repeat. The web address is not given because it repeats the headline; the article can be found by its date and authors.',
     checked: '2026-12-18',
   },
   'crimson-2025-pudding-gratitude': {

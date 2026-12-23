@@ -191,10 +191,10 @@ const hasAside = Astro.slots.has('head-aside');
               ))}
             </ul>
           </details>
-          <script is:inline>
-            // Collapsed by default on small screens; without JavaScript the list simply stays open.
-            if (matchMedia('(max-width: 61.99rem)').matches) document.getElementById('site-nav').removeAttribute('open');
-          </script>
+          {/* Collapsed by default on small screens; without JavaScript the list simply stays open.
+              A separate file in public/, loaded here so that it runs before the list is painted: the
+              Content-Security-Policy allows no inline script. */}
+          <script is:inline src="/nav.js"></script>
         </nav>
       </div>
     </header>

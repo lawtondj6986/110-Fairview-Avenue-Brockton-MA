@@ -54,8 +54,8 @@ export function draftLetter(n) {
     `${salutation},`,
     '',
     `I am writing on behalf of ${site.name}, an independent reference site that summarizes what public`,
-    'records and published reporting show about donor influence and institutional access at Harvard',
-    'University. The site is not affiliated with the University.',
+    'records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access',
+    'to it and the University’s response. The site is not affiliated with the University.',
     '',
     isBody
       ? `The site refers to ${n.name}. Before it is published, I would like to give you the opportunity to correct any error and to respond.`

@@ -13,7 +13,7 @@ edited. The "accessed on" date in a conventional citation is a simple form of it
 The date matters because sources change. Web pages are edited or removed, court dockets gain new
 entries, articles receive corrections, and reports are superseded. A claim that was accurately
 sourced when written can drift out of date. A verification date tells the reader the point up to
-which the check holds, and tells maintainers which entries are due for review.
+which the check holds, and tells whoever maintains the record which entries are due for review.
 
 On this site, an entry in the source register carries a date once the statements that cite it have
 been compared with the saved text of the source in a separate pass. Entries without a date are

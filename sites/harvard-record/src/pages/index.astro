@@ -59,7 +59,7 @@ const fmt = (n: number) => n.toLocaleString('en-US');
     </p>
     <ul class="research-grid">
       <li><a href="/sources/"><span class="num">{fmt(nSources)}</span><span class="lbl">sources in the register, {nPrimary} of them primary records</span></a></li>
-      <li><a href="/status/"><span class="num">{fmt(nSourcesChecked)}</span><span class="lbl">sources where every statement citing them matched the source text</span></a></li>
+      <li><a href="/status/"><span class="num">{fmt(nSourcesChecked)}</span><span class="lbl">sources whose every citing statement was compared with the source text, and corrected where it differed</span></a></li>
       <li><a href="/methodology/#checks"><span class="num">{fmt(research.pairsChecked)}</span><span class="lbl">statement-and-source pairs read against the source a second time; {research.pairsChanged} were corrected</span></a></li>
       <li><a href="/ledger/"><span class="num">{fmt(nClaims)}</span><span class="lbl">claims in the public ledger, each with its evidence state, grade and caveat; {nClaimsChecked} carry a check date</span></a></li>
       <li><a href="/named/"><span class="num">{fmt(nNamed)}</span><span class="lbl">people and bodies in the fairness index, each with what the record says, what it does not, and their response</span></a></li>

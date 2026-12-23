@@ -9,4 +9,6 @@ export default defineConfig({
   integrations: [sitemap({ filter: (page) => !/\/sources\/[^/]+\/$/.test(page) })],
   // Stylesheets are always separate files: the Content-Security-Policy in vercel.json allows no <style> blocks.
   build: { inlineStylesheets: 'never' },
+  // Scripts are always separate files too: the policy's script-src is 'self' with no 'unsafe-inline'.
+  vite: { build: { assetsInlineLimit: 0 } },
 });

@@ -1,7 +1,7 @@
 /**
  * Source grader: suggests a reliability grade (A1, A2, B1, B2) from a short
  * questionnaire, following the definitions in src/data/grades.ts and the three
- * rules on /methodology/. It suggests; a maintainer decides.
+ * rules on /methodology/. It suggests; whoever maintains the site decides.
  */
 import type { Grade } from '../../data/grades.ts';
 import { type Answers, type Question, YES_NO, answerOf, weakerGrade } from './common.ts';

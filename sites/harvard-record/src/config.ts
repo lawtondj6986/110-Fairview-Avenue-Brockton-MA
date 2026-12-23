@@ -1,11 +1,11 @@
 /**
- * Site-wide settings. Everything a maintainer is likely to change lives here.
+ * Site-wide settings. Everything whoever maintains the site is likely to change lives here.
  */
 export const site = {
   /** Working title. It deliberately does not read as an official Harvard property. */
   name: 'Harvard Public Record Project',
   shortName: 'Public Record Project',
-  tagline: 'An independent, public-source review of donor influence and institutional access at Harvard University.',
+  tagline: 'An independent, public-source review of Jeffrey Epstein’s gifts to Harvard University, his access to it and the University’s response.',
   url: 'https://www.harvarduniversityalumni.com',
   /** TODO: create this mailbox before launch; it is printed on every page. */
   correctionsEmail: 'corrections@harvarduniversityalumni.com',

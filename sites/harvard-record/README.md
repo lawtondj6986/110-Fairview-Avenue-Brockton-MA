@@ -1,7 +1,7 @@
 # Harvard Public Record Project
 
 Source for the site intended for `www.harvarduniversityalumni.com`: an independent, public-source review of
-donor influence and institutional access at Harvard University. **Not affiliated with Harvard University.**
+gifts, access and the University’s response: what public records and published reporting show about Jeffrey Epstein and Harvard University. **Not affiliated with Harvard University.**
 
 This folder is a self-contained [Astro](https://astro.build) project. It shares nothing with the ICS website in
 the repository root.

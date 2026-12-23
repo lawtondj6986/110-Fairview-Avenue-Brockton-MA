@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 ---
 <Base title="Search" description="Search the site’s pages, glossary, law explainers, guides, claims and sources." eyebrow="Reference" toc={false} article={false}>
-  <form role="search" class="full" onsubmit="return false">
+  <form role="search" class="full" id="search-form">
     <label class="sans small" for="q" style="display:block;font-weight:600;margin-bottom:.3rem">Search the site</label>
     <input id="q" name="q" type="search" class="filter-input" autocomplete="off" placeholder="For example: capacity rating, Clery, exome" />
   </form>
@@ -50,6 +50,7 @@ import Base from '../layouts/Base.astro';
         list.append(li);
       }
     }
+    document.getElementById('search-form')!.addEventListener('submit', (e) => e.preventDefault());
     input.addEventListener('input', run);
     const initial = new URLSearchParams(location.search).get('q');
     if (initial) { input.value = initial; run(); }

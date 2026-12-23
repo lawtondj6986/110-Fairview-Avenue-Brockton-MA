@@ -29,7 +29,7 @@ const pending = claims.filter((c) => !c.checked).length;
   </Callout>
   <p class="small sans">Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. The JSON file opens with a notice; the CSV file is data only, and the same notice applies to it: this site is independent and not affiliated with Harvard University, and each claim should be read with the response printed beside it on the site. How to read the columns: <a href="/methodology/">methodology</a>.</p>
 
-  <form class="ledger-filter full" data-ledger-filter hidden onsubmit="return false" aria-label="Filter the claims">
+  <form class="ledger-filter full" data-ledger-filter hidden aria-label="Filter the claims">
     <div>
       <label for="lf-q">Search claims</label>
       <input id="lf-q" type="search" class="filter-input" placeholder="A word, name or figure" autocomplete="off" />
@@ -69,17 +69,17 @@ const pending = claims.filter((c) => !c.checked).length;
           <thead><tr><th>Ref.</th><th>Claim</th><th>State</th><th>Grade</th><th>Sources</th><th>Checked</th></tr></thead>
           <tbody>
             {claims.filter((c) => c.topic === t).map((c) => (
-              <tr id={c.id} data-claim data-state={c.state} data-grade={c.grade} data-topic={slug(t)} data-text={`${c.id} ${c.claim} ${c.caveat ?? ''} ${c.sources.map((id) => sources[id].publisher).join(' ')}`.toLowerCase()}>
-                <th style="white-space:nowrap">{c.id}</th>
+              <tr id={c.id} data-claim data-state={c.state} data-grade={c.grade} data-topic={slug(t)}>
+                <th class="lg-id">{c.id}</th>
                 <td data-label="Claim">
-                  {c.claim}
-                  {c.caveat && <span class="small muted" style="display:block;margin-top:.3rem">Caveat: {c.caveat}</span>}
-                  <span class="small sans" style="display:block;margin-top:.3rem"><a href={c.page}>Where it appears</a></span>
+                  <span class="lg-claim">{c.claim}</span>
+                  {c.caveat && <span class="small muted lg-sub lg-caveat">Caveat: {c.caveat}</span>}
+                  <span class="small sans lg-sub"><a href={c.page}>Where it appears</a></span>
                 </td>
                 <td data-label="State"><State s={c.state} /></td>
                 <td data-label="Grade"><Grade g={c.grade} /></td>
-                <td data-label="Sources">
-                  {c.sources.map((id) => <a class="small sans" style="display:block" href={`/sources/${id}/`}>{sources[id].publisher.split(',')[0]}{sources[id].date ? `, ${sources[id].date!.slice(0, 4)}` : ''}</a>)}
+                <td data-label="Sources" class="lg-src">
+                  {c.sources.map((id) => <a href={`/sources/${id}/`} data-pub={sources[id].publisher.includes(',') ? sources[id].publisher : undefined}>{sources[id].publisher.split(',')[0]}{sources[id].date ? `, ${sources[id].date!.slice(0, 4)}` : ''}</a>)}
                 </td>
                 <td data-label="Checked" class="small sans">{c.checked ?? 'Pending'}</td>
               </tr>
@@ -109,13 +109,21 @@ const pending = claims.filter((c) => !c.checked).length;
       st.value = params.get('state') ?? '';
       gr.value = params.get('grade') ?? '';
       tp.value = params.get('topic') ?? '';
+      // The text a search runs over is the reference, the claim, the caveat and the full publisher names,
+      // read from the row itself so that it is not printed twice in the page.
+      const text = new Map<HTMLElement, string>();
+      for (const r of rows) {
+        const part = (sel: string) => r.querySelector(sel)?.textContent ?? '';
+        const pubs = [...r.querySelectorAll<HTMLElement>('.lg-src a')].map((a) => a.dataset.pub ?? (a.textContent ?? '').replace(/, \d{4}$/, ''));
+        text.set(r, `${r.id} ${part('.lg-claim')} ${part('.lg-caveat').replace(/^Caveat: /, '')} ${pubs.join(' ')}`.toLowerCase());
+      }
       const apply = () => {
         const terms = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
         let n = 0;
         for (const r of rows) {
           const d = r.dataset;
           const hit = (!st.value || d.state === st.value) && (!gr.value || d.grade === gr.value)
-            && (!tp.value || d.topic === tp.value) && terms.every((t) => d.text!.includes(t));
+            && (!tp.value || d.topic === tp.value) && terms.every((t) => text.get(r)!.includes(t));
           r.hidden = !hit;
           if (hit) n++;
         }
@@ -131,6 +139,7 @@ const pending = claims.filter((c) => !c.checked).length;
         const qs = next.toString();
         history.replaceState(null, '', qs ? `?${qs}${location.hash}` : location.pathname + location.hash);
       };
+      form.addEventListener('submit', (e) => e.preventDefault());
       form.addEventListener('input', apply);
       form.addEventListener('change', apply);
       apply();

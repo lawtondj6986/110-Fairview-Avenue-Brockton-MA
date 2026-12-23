@@ -1,7 +1,7 @@
 # Writer's brief for reference content
 
-This site is an independent, carefully sourced public-record reference about donor influence and institutional
-access at a university. The reference sections (glossary, law explainers, guides) exist to help a reader
+This site is an independent, carefully sourced public-record reference about gifts to a university, access to it
+and the university’s response. The reference sections (glossary, law explainers, guides) exist to help a reader
 understand the record. They must be accurate, neutral and useful on their own.
 
 ## Hard rules

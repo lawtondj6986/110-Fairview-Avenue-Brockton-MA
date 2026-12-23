@@ -32,7 +32,7 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
   terms
 >
   <p class="sans small no-print">
-    <button type="button" class="print-btn" onclick="window.print()">Print or save as PDF</button>
+    <button type="button" class="print-btn" data-print hidden>Print or save as PDF</button>
     For the full record, see the <a href="/ledger/">claim ledger</a>.
   </p>
 
@@ -67,4 +67,11 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
       </ol>
     </section>
   ))}
+  <script>
+    // The button is shown only when JavaScript can act on it.
+    for (const b of document.querySelectorAll<HTMLButtonElement>('[data-print]')) {
+      b.hidden = false;
+      b.addEventListener('click', () => window.print());
+    }
+  </script>
 </Base>
