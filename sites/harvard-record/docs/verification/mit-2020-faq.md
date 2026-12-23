@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (2)
 
-### M-15 · Verified implementation · graded A1
+### M-15 · Documented activity · graded A1
 
 > MIT announced on 27 January 2020 that it had selected four nonprofits that serve survivors of sexual abuse and exploitation to receive gifts totalling $850,000, and its review of the year, published on 22 December 2020, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”.
 

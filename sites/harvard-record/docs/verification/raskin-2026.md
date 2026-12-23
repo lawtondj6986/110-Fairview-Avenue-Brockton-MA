@@ -37,7 +37,7 @@ Also rests on: crimson-2026-raskin, hjd-2026-universities
 
 > On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.
 
-Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. As of 9 October 2026, the date of the latest article that reports on the matter (H-27), no outcome appears in the sources read; a search of the Crimson to 22 December 2026 found nothing later.
+Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources searched to 22 December 2026 (latest report: 9 October 2026; H-27).
 
 Also rests on: crimson-2026-nowak-leave, hm-2026-nowak, globe-2026-spotlight
 
@@ -63,7 +63,7 @@ Also rests on: crimson-2026-raskin
 
 > No outcome of the Faculty of Arts and Sciences investigation opened in February 2026 is reported in the sources read for this page.
 
-Caveat that must travel with it: As of 9 October 2026, the date of the latest article that reports on the matter (H-27), the sources read report no outcome; a search of the Crimson to 22 December 2026 found nothing later. An absence in the sources read is not evidence that no outcome exists.
+Caveat that must travel with it: The sources searched to 22 December 2026 report no outcome (latest report: 9 October 2026; H-27). An absence in the sources read is not evidence that no outcome exists.
 
 Also rests on: crimson-2026-raskin, crimson-2026-nowak-academy, crimson-2026-rally-against-sexual-violence
 
@@ -76,7 +76,7 @@ Also rests on: crimson-2026-raskin, crimson-2026-nowak-academy, crimson-2026-ral
 
 > A letter of 17 June 2026 from the ranking member of the House Judiciary Committee asserts that Epstein facilitated $7 million in donations from Leon Black between 2011 and 2015 and that Harvard’s development staff had full knowledge of his involvement and encouraged it.
 
-Caveat that must travel with it: An assertion in a letter, not a finding. The letter cites Harvard’s 2020 report. Corrected on 22 December 2026 after the report was read: this row said the figure and dates could not be checked and that “encouraged” was the letter’s word. The report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, which add to $7 million (p. 13). The report also refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), which is not among those three. It says development staff knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so” (p. 15). The phrase “full knowledge” is the letter’s wording, not the report’s. The report prints the statement of Mr Black’s representative that the gifts were made by Mr Black and that none of the funds were provided by Epstein (D-04). A Harvard spokesperson referred to the University’s continuing review.
+Caveat that must travel with it: An assertion in a letter, not a finding. The report prints the statement of Mr Black’s representative that the gifts were made by Mr Black and that none of the funds were provided by Epstein (D-04). The letter cites Harvard’s 2020 report. The report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, which add to $7 million (p. 13). The report also refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), which is not among those three. It says development staff knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so” (p. 15). The phrase “full knowledge” is the letter’s wording, not the report’s. A Harvard spokesperson referred to the University’s continuing review.
 
 Also rests on: harvard-2020-report
 

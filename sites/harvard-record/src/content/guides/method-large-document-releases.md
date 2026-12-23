@@ -89,7 +89,7 @@ named people](/guides/method-writing-about-named-people/) in this series covers 
 A release mostly contains communications, and communications mostly show stated intent: plans,
 offers, requests, invitations. An invitation is not attendance. A request is not agreement. A draft
 is not a signed document. Move a claim to documented activity only when a page records the act, and
-to verified implementation only when an official finding or independent result confirms it.
+to official finding only when an official finding or independent result confirms it.
 Definitions are on the [methodology page](/methodology/).
 
 ## Wording for counts and scope

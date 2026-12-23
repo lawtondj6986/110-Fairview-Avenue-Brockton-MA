@@ -12,6 +12,32 @@ export const csvCell = (v: unknown): string => {
 export const toCsv = (header: string[], rows: unknown[][]): string =>
   [header, ...rows].map((r) => r.map(csvCell).join(',')).join('\r\n') + '\r\n';
 
+/**
+ * Columns of /claims.csv. The first nine have not changed and keep their order; new columns are only ever added
+ * at the end, so a reader's existing import keeps working.
+ *   state       the evidence state recorded for the row (intent, activity, verified, none)
+ *   checked     the date the row was last compared with every source it cites, or "pending"
+ *   gradeNote   a word the site prints after the grade, such as "transcript"; empty for most rows
+ *   pending     "true" where the row has no check date, otherwise "false"
+ *   stateShown  the label the site prints for the row: the label of its state, or "Not yet checked" where
+ *               pending is true. For a pending row the `state` column is the working label and is not shown.
+ */
+export const CLAIMS_CSV_HEADER = ['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked', 'gradeNote', 'pending', 'stateShown'];
+
+/** The words the site prints in place of an evidence state on a row that has no check date. */
+export const PENDING_LABEL = 'Not yet checked';
+
+export interface CsvClaim { id: string; topic: string; claim: string; state: string; grade: string; sources: string[]; caveat?: string; page: string; checked?: string; gradeNote?: string }
+
+/** One row of /claims.csv, in the order of CLAIMS_CSV_HEADER. `labels` maps a state to the label the site prints. */
+export const claimCsvCells = (c: CsvClaim, labels: Record<string, string>): unknown[] => [
+  c.id, c.topic, c.claim, c.state, c.grade, c.sources.join(' '), c.caveat, c.page, c.checked ?? 'pending',
+  c.gradeNote ?? '', c.checked ? 'false' : 'true', c.checked ? (labels[c.state] ?? c.state) : PENDING_LABEL,
+];
+
+export const claimsCsv = (rows: CsvClaim[], labels: Record<string, string>): string =>
+  toCsv(CLAIMS_CSV_HEADER, rows.map((c) => claimCsvCells(c, labels)));
+
 export const xmlEscape = (s: string): string =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 
@@ -45,10 +71,13 @@ export const rssDate = (iso: string): string => new Date(`${iso}T00:00:00Z`).toU
 export const updateId = (u: { date: string }, index: number, total: number): string => `${u.date}-${total - index}`;
 
 /**
- * Feed title of a log entry: its kind and the opening words of its own text. Nothing is added.
+ * Feed title of a log entry: its kind and its one-line summary where it has one, otherwise the opening
+ * words of its own text. Nothing is added.
  * A first sentence that fits is used whole; otherwise the text is cut at a word and marked with an ellipsis.
  */
-export function updateTitle(u: { kind: string; text: string }, max = 60): string {
+export function updateTitle(u: { kind: string; text: string; summary?: string }, max = 60): string {
+  // An entry that carries its own one-line summary is titled by it, whole.
+  if (u.summary) return `${u.kind}: ${u.summary.trim().replace(/\.$/, '')}`;
   const text = u.text.trim().replace(/\s+/g, ' ');
   const first = text.match(/^(.{12,}?)\.(\s|$)/)?.[1];
   if (first && first.length <= max) return `${u.kind}: ${first}`;

@@ -49,7 +49,7 @@ It also states what the record does not say:
 
 3. Harvard’s 2020 report is 27 pages long, is dated May 2020, and lists three authors on its title page: Harvard’s Vice President and General Counsel, a Harvard University attorney and a lawyer of the firm Foley Hoag. The Boston Globe described it in 2025 as “completed by two Harvard attorneys and an outside lawyer”.
    - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: Report, p. 1. The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03).
+   - It adds this caveat: The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03). Report, p. 1.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Jeffrey Epstein’s Harvard ties were extensive, new report reveals (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/; Jeffrey Epstein helped broker a major gift for Larry Summers’ wife. She said it ‘changed everything’ for her at Harvard. (The Boston Globe, 2025) https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/
 
 These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/

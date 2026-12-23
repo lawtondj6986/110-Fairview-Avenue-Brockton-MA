@@ -11,6 +11,7 @@ import { buildUsage } from '../../lib/usage';
 import { formatDate } from '../../lib/citations';
 import { referenceText } from '../../lib/tools/citation';
 import { toBibtex } from '../../lib/export';
+import { headlineOf } from '../../lib/text';
 
 export function getStaticPaths() {
   return Object.keys(sources).map((id) => ({ params: { id } }));
@@ -22,16 +23,17 @@ const supported = claims.filter((c) => c.sources.includes(id));
 const host = s.url ? new URL(s.url).hostname.replace(/^www\./, '') : undefined;
 const status = s.checked ? 'checked' : s.unreadable ? 'unreadable' : 'pending';
 const statusLabel = { checked: 'Checked', unreadable: 'Could not be opened', pending: 'Pending check' }[status];
-// The page title names the register entry, not the other publisher's headline. The headline stays in the h1.
+// The page title and the h1 name the register entry, not the other publisher's headline. The headline is quoted
+// beneath, in body type and in quotation marks, so that it reads as the outlet's words and not as this site's.
 // Entries that share a publisher and a date are numbered in register order, so that every title is distinct.
 const dated = (x: typeof s) => `${x.publisher}, ${formatDate(x.date) || 'undated'}`;
 const sameDay = Object.keys(sources).filter((k) => dated(sources[k]) === dated(s));
 const recordTitle = `Source record: ${dated(s)}${sameDay.length > 1 ? ` (${sameDay.indexOf(id) + 1} of ${sameDay.length})` : ''}`;
+const head = headlineOf(s.title);
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 ---
 <Base
   title={recordTitle}
-  heading={s.title}
   description="Register entry for a source cited on this site: publisher, date, reliability grade and where it is cited."
   article={false}
   eyebrow={`Source record · ${s.topic}`}
@@ -39,6 +41,10 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
   toc={false}
   noindex
 >
+  <p class="sx-headline">{head.kind === 'headline'
+    ? <><span class="sx-hl-label">Headline as published:</span>“{head.text}”</>
+    : <><span class="sx-hl-label">Description:</span>{head.text}</>}</p>
+  <p class="small muted">{head.kind === 'headline' ? 'The headline is the publisher’s wording. It is given so that the item can be found, and is not a statement by this site.' : 'The publisher’s headline is not reproduced; the description is this site’s.'}</p>
   <p class="sx-bib">
     {s.author && <>{s.author}. </>}<cite>{s.title}</cite>. {s.publisher}{s.date && <>, {formatDate(s.date)}</>}.
     <span class="sx-open">{s.url ? <a href={s.url} rel="noopener external">Open the original at {host}</a> : 'No link recorded'}</span>
@@ -81,7 +87,7 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
             <tr>
               <th><a href={`/ledger/#${c.id}`}>{c.id}</a></th>
               <td data-label="Claim">{c.claim}{c.caveat && <span class="sx-caveat">{c.caveat}</span>}</td>
-              <td data-label="Evidence state"><State s={c.state} /></td>
+              <td data-label="Evidence state"><State s={c.state} pending={!c.checked} />{c.gradeNote && <span class="gnote"> {c.gradeNote}</span>}</td>
             </tr>
           ))}
         </tbody>

@@ -24,7 +24,7 @@
 
 > The Crimson reported on 10 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.
 
-Caveat that must travel with it: The label is wording in an internal government document as reported by the Crimson, not a charge or finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document. Must always travel with his denial and the “limited evidence” email.
+Caveat that must travel with it: He denies wrongdoing and has not been charged, and a second FBI email of the same day cited “limited evidence”; the label is wording in an internal government document as reported by the Crimson, not a charge or a finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document.
 
 Also rests on: crimson-2026-wexner-coconspirator, crimson-2026-wexner-100m
 
@@ -50,7 +50,7 @@ Also rests on: crimson-2026-wexner-denaming-rejected
 
 > Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
 
-Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2026-hms-rating, crimson-2025-summers-emails, globe-2026-spotlight
 

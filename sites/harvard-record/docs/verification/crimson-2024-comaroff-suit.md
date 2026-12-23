@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-12 · Verified implementation · graded A2
+### S-12 · Documented activity · graded A2
 
 > In August 2024 three graduate students who had sued the University over its handling of the allegations settled, and the case was dismissed with prejudice by agreement.
 

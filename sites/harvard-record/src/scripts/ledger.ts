@@ -10,11 +10,11 @@ if (form) {
     for (const row of section.querySelectorAll<HTMLElement>('[data-claim]')) row.dataset.topic = topic;
   }
   const handle = initFilter(form, {
-    // A search runs over the reference, the claim, the caveat and the full names of the publishers.
+    // A search runs over the reference, the claim, its limits and response, and the full names of the publishers.
     text: (row) => {
       const part = (sel: string) => row.querySelector(sel)?.textContent ?? '';
       const pubs = [...row.querySelectorAll<HTMLElement>('.lg-src a')].map((a) => a.dataset.pub ?? (a.textContent ?? '').replace(/, \d{4}$/, ''));
-      return `${row.id} ${part('.lg-claim')} ${part('.lg-caveat').replace(/^Caveat: /, '')} ${pubs.join(' ')}`;
+      return `${row.id} ${part('.lg-claim')} ${part('.lg-caveat').replace(/^Limits and response: /, '')} ${pubs.join(' ')}`;
     },
   });
   initFold(form);

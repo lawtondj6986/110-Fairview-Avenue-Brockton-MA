@@ -58,7 +58,7 @@ Two STAT articles in this material are for subscribers, and the site read only t
 paragraphs. That produces a third kind of absence, which is really a limit on the reader.
 
 Ledger G-01 records that STAT reported that in summer 2013 a push to prioritize Epstein's Personal
-Genome Project sample set off a crisis in George Church's lab, and that internal pushback stopped
+Genome Project sample led to what it called "a crisis in Church's lab", and that internal pushback stopped
 any special treatment [@stat-2026-tissue]. The caveat says the article was read only in part, and
 that the visible text and an excerpt published by the Boston Globe say only that another member of
 the team was pushing to prioritize the sample, without naming that person.

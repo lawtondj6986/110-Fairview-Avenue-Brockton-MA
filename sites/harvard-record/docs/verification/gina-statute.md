@@ -19,7 +19,7 @@
 
 ## Ledger claims resting on this source (2)
 
-### L-01 · Verified implementation · graded A1
+### L-01 · Documented activity · graded A1
 
 > Title II of GINA makes it an unlawful employment practice for an employer to discriminate against an employee because of genetic information, or to request, require or purchase genetic information about an employee or family member, subject to listed exceptions.
 
@@ -51,7 +51,7 @@ Caveat that must travel with it: A statement of absence from a copy that omits T
 
 **2. /dna-genetics/**
 
-> The copy of the statute we read is the one published by the Equal Employment Opportunity Commission, which omits Title I, the part on health insurance. That text does not mention life, disability or long-term-care insurance. The first edition of this page said, citing a fact sheet we have not yet checked against the original, that the Act does not extend to those kinds of insurance. Treat that point as not yet checked.
+> The copy of the statute we read is the one published by the Equal Employment Opportunity Commission, which omits Title I, the part on health insurance. That text does not mention life, disability or long-term-care insurance. Whether the Act extends to those kinds of insurance was not checked against the full text of the Act; treat that point as not yet checked.
 
 - [ ] Supported by the document as written.
 

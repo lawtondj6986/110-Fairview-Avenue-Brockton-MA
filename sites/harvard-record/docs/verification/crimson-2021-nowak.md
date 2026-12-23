@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### R-03 · Verified implementation · graded A2
+### R-03 · Documented activity · graded A2
 
 > On 25 March 2021 Dean Claudine Gay announced that Professor Nowak’s actions had been found to violate several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements; she imposed two-year restrictions on his research and advising and said the Program would be shut down.
 
@@ -43,19 +43,19 @@ Also rests on: hm-2021-nowak
 
 **2. /program-for-evolutionary-dynamics/**
 
-> 25 March 2021 Policy violations found; two-year restrictions imposed; closure of the Program announced.
+> 25 March 2021 Policy violations found; two-year restrictions imposed; closure of the Program announced, as Harvard Magazine and the Crimson reported from the Dean’s letter.
 
 - [ ] Supported by the document as written.
 
 **3. /program-for-evolutionary-dynamics/**
 
-> On 25 March 2021 Dean Gay wrote that the findings followed “a thorough review by the FAS, in which Professor Nowak had the opportunity to participate”, and that “Professor Nowak’s actions were found to have violated several FAS and Harvard policies”. Harvard Magazine lists them as including professional conduct, campus access, and guidelines for responding to requests for endorsements. The Crimson quotes her further: “In instances where his actions did not constitute policy violations per se, those actions still demonstrated a pattern of blameworthy negligence and unprofessional behavior in his responsibilities as director of PED and as a member of the FAS community”.
+> On 25 March 2021 Dean Gay wrote that the findings followed “a thorough review by the FAS, in which Professor Nowak had the opportunity to participate”, and that “Professor Nowak’s actions were found to have violated several FAS and Harvard policies”. Harvard Magazine lists them as including professional conduct, campus access, and guidelines for responding to requests for endorsements. The Crimson quotes her further: “In instances where his actions did not constitute policy violations per se, those actions still demonstrated a pattern of blameworthy negligence and unprofessional behavior in his responsibilities as director of PED and as a member of the FAS community”. He said the next day: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe gives the day; the full wording is as Inside Higher Ed printed it.
 
 - [ ] Supported by the document as written.
 
 **4. /program-for-evolutionary-dynamics/**
 
-> For two years Professor Nowak could not serve as principal investigator on new grants or contracts, take new postdoctoral fellows, researchers or graduate students, or advise undergraduate research. His existing graduate advisees were to be co-advised. He continued to teach. At the end of the period the Dean would decide whether to restore some or all of those privileges. A Faculty spokesperson clarified the same day that he would continue to hold appointments in both of his departments. The Program was to be shut down “as soon as it is feasible” and his research moved into the Mathematics department. Dean Gay described the sanctions as “proportionate to the severity of the behavior observed” and as “keeping the way open to productivity and improvement”.
+> For two years Professor Nowak could not serve as principal investigator on new grants or contracts, take new postdoctoral fellows, researchers or graduate students, or advise undergraduate research. His existing graduate advisees were to be co-advised. He continued to teach. At the end of the period the Dean would decide whether to restore some or all of those privileges. A Faculty spokesperson clarified the same day that he would continue to hold appointments in both of his departments. The Program was to be shut down “as soon as it is feasible” and his research moved into the Mathematics department. Dean Gay described the sanctions as “proportionate to the severity of the behavior observed” and as “keeping the way open to productivity and improvement”. His statement of the next day follows.
 
 - [ ] Supported by the document as written.
 
@@ -79,13 +79,13 @@ Also rests on: hm-2021-nowak
 
 **8. /comparison/ (Institutional finding; Harvard)**
 
-> No policy was violated over the introduced gifts, because there was none: the report says Harvard has no policy on whether a faculty member may ask a donor whose gifts it has decided not to accept to ask others to give (p. 15). Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies.
+> No policy was violated over the introduced gifts, because there was none: the report says Harvard has no policy on whether a faculty member may ask a donor whose gifts it has decided not to accept to ask others to give (p. 15). Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies. He said the next day: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 
 **9. /comparison/ (Institutional response; Harvard)**
 
-> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; as of 9 October 2026, the date of the latest article that reports on the matter, no outcome had been reported in the sources read; a search of the Crimson to 22 December 2026 found nothing later. An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
+> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; no outcome had been reported in the sources searched to 22 December 2026 (latest report: 9 October 2026). An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 

@@ -83,7 +83,7 @@ const latest = updates
     <li>
       <h3>Sanctions in 2021, a second review in 2025</h3>
       <p>In March 2021 the Faculty of Arts and Sciences found policy violations, restricted a professor’s research and advising for two years and said the Program would close.<Cite id="hm-2021-nowak" /> In November 2025, after new documents were released, Harvard opened a second review, which it widened in February 2026.<Cite id="hm-2026-probe" /><Cite id="crimson-2026-probe" /></p>
-      <p class="finding-meta"><State s="verified" /> the 2021 findings and restrictions. <State s="activity" /> the second review, which is known from Harvard’s statements. <a href="/harvard-reviews/">Harvard’s reviews</a> · <a href="/document-releases/">2025–26 releases</a></p>
+      <p class="finding-meta"><State s="activity" /> The 2021 findings and restrictions are known from reports of the Dean’s letter, and the second review from Harvard’s statements. <a href="/harvard-reviews/">Harvard’s reviews</a> · <a href="/document-releases/">2025–26 releases</a></p>
     </li>
     <li>
       <h3>A $2,000 payment, and proposals that went no further</h3>
@@ -92,8 +92,8 @@ const latest = updates
     </li>
     <li>
       <h3>MIT’s record is different</h3>
-      <p>MIT’s 2020 review found ten gifts from Epstein totalling $850,000, nine of them after the 2008 conviction.<Cite id="mit-2020-report" /></p>
-      <p class="finding-meta"><State s="verified" /> <a href="/comparison/">Comparison</a></p>
+      <p>MIT’s news release on its 2020 review says the review found ten gifts from Epstein totalling $850,000, nine of them after the 2008 conviction; the report itself was not read for this site.<Cite id="mit-2020-report" /></p>
+      <p class="finding-meta"><State s="activity" /> <a href="/comparison/">Comparison</a></p>
     </li>
   </ol>
 
@@ -137,7 +137,7 @@ const latest = updates
     <li><a class="card" href="/before-2008/"><h3>Before 2008</h3><p>The gifts and appointments recorded before the conviction.</p><span class="more">The earlier record</span></a></li>
     <li><a class="card" href="/document-releases/"><h3>Document releases</h3><p>What was released in 2025 and 2026, by whom, and how this site uses reporting on it.</p><span class="more">Releases and their limits</span></a></li>
     <li><a class="card" href="/donors-and-community/"><h3>Donors and the wider community</h3><p>What established reporting records about other donors and Harvard-affiliated bodies named in the releases.</p><span class="more">Reported contacts and responses</span></a></li>
-    <li><a class="card" href="/ghislaine-maxwell/"><h3>Ghislaine Maxwell and Harvard</h3><p>What she said about Harvard in her 2025 interview with the Justice Department, how much weight it can bear, and what the record does not show.</p><span class="more">An untested account, with its limits</span></a></li>
+    <li><a class="card" href="/ghislaine-maxwell/"><h3>What Ghislaine Maxwell said about Harvard, and why it is untested</h3><p>What she said about Harvard in her 2025 interview with the Justice Department, how much weight it can bear, and what the record does not show.</p><span class="more">An untested account, with its limits</span></a></li>
     <li><a class="card" href="/dna-genetics/"><h3>DNA and genetics record</h3><p>Each genetics-related item taken separately, with its source and its evidence state.</p><span class="more">Claim-by-claim ledger</span></a></li>
     <li><a class="card" href="/campus-safety/"><h3>Campus safety and sexual misconduct</h3><p>Federal findings, climate surveys, crime statistics and the documented outcomes of faculty cases, with where to find the current numbers.</p><span class="more">Public-record summary</span></a></li>
     <li><a class="card" href="/comparison/"><h3>Cross-institutional comparison</h3><p>Harvard’s program, MIT and Harvard Medical School side by side on gifts, access, DNA activity, who knew and institutional response.</p><span class="more">Comparison table</span></a></li>
@@ -148,7 +148,7 @@ const latest = updates
   <p>
     Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The
     gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and
-    the money were their own.<Cite id="harvard-2020-report" loc="pp. 3, 14" /><Cite id="bacow-2020" /> MIT’s review found that MIT accepted nine gifts from him after the
+    the money were their own.<Cite id="harvard-2020-report" loc="pp. 3, 14" /><Cite id="bacow-2020" /> MIT’s news release says the review found that MIT accepted nine gifts from him after the
     conviction.<Cite id="mit-2020-report" /> Caveats are on the <a href="/donor-pathways/">donor pathways</a> page.
   </p>
   <FundingChart />
@@ -177,16 +177,16 @@ const latest = updates
       <li><a href="/sources/"><span class="num">{fmt(nSources)}</span><span class="lbl">sources in the register, {nPrimary} of them primary records</span></a></li>
       <li><a href="/status/"><span class="num">{fmt(nSourcesChecked)}</span><span class="lbl">sources whose every citing statement was compared with the source text, and corrected where it differed</span></a></li>
       <li><a href="/methodology/#checks"><span class="num">{fmt(research.pairsChecked)}</span><span class="lbl">statement-and-source pairs read against the source a second time; {research.pairsChanged} were corrected</span></a></li>
-      <li><a href="/ledger/"><span class="num">{fmt(nClaims)}</span><span class="lbl">claims in the public ledger, each with its evidence state, grade and caveat; {nClaimsChecked} carry a check date</span></a></li>
+      <li><a href="/ledger/"><span class="num">{fmt(nClaims)}</span><span class="lbl">claims in the public ledger, each with its evidence state and grade, and a caveat where one applies; {nClaimsChecked} carry a check date</span></a></li>
       <li><a href="/named/"><span class="num">{fmt(nNamed)}</span><span class="lbl">people and bodies in the fairness index, each with what the record says, what it does not, and their response</span></a></li>
-      <li><a href="/reference/"><span class="num">{fmt(nGlossary + nLaw + nGuides)}</span><span class="lbl">reference entries: {nGlossary} glossary terms, {nLaw} law explainers and {nGuides} guides</span></a></li>
+      <li><a href="/reference/"><span class="num">{fmt(nGlossary + nLaw + nGuides)}</span><span class="lbl">reference entries ({nGlossary} glossary terms, {nLaw} law explainers, {nGuides} guides and templates): general explanations, with statements still to be checked against an official text</span></a></li>
     </ul>
   </section>
 
   <h2 id="how-to-read">How to read this site</h2>
   <p>Three rules apply on every page.</p>
   <ol class="rules full">
-    <li><strong>Every factual claim has a numbered source.</strong> Sources carry a reliability grade from A1 (primary official record) to B2 (thin or unverified). The <a href="/methodology/">methodology</a> explains the grades.</li>
+    <li><strong>Every factual claim on the record pages has a numbered source.</strong> Sources carry a reliability grade from A1 (primary official record) to B2 (thin or unverified). The <a href="/methodology/">methodology</a> explains the grades.</li>
     <li>
       <strong>Three states are kept apart.</strong> A plan is not an act, and an act is not a result.
       <span class="state-row"><State s="intent" /><State s="activity" /><State s="verified" /></span>

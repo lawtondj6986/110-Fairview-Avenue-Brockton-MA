@@ -24,7 +24,7 @@
 
 > On Friday 20 September 2019 Harvard’s General Counsel, Diane Lopez, e-mailed Harvard affiliates that her office would conduct the review of Epstein’s donations, and said that people with information could e-mail the office or use the Harvard University Anonymous Reporting Hotline.
 
-Caveat that must travel with it: Corrected on 22 December 2026: the page and timeline, following a Crimson article of November 2019, said she made the announcement weeks after the President’s message of 12 September and placed it in autumn 2019. The Crimson’s report of the e-mail and Harvard Magazine both give 20 September 2019. The e-mail itself was not read.
+Caveat that must travel with it: The Crimson’s report of the e-mail and Harvard Magazine both give 20 September 2019. The e-mail itself was not read.
 
 Also rests on: hm-2019-news-briefs-nd19, crimson-2019-gift-review
 

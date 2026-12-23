@@ -18,7 +18,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-09 · Verified implementation · graded A1
+### S-09 · Official finding · graded A1
 
 > On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that Harvard’s Office for Dispute Resolution had concluded that Roland Fryer “engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment”; he was placed on administrative leave for two years and his lab was closed.
 

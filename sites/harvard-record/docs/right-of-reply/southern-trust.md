@@ -43,7 +43,7 @@ It also states what the record does not say:
    - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate Of Jeffrey Epstein And Co-Defendants For Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
 
 2. The settlement announced on 30 November 2022 provides for $105 million in cash plus half the proceeds of the sale of Little St. James, and the release says it will also return more than $80 million in tax benefits.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: The release does not itemise the $80 million separately from the $105 million. It records no admission of liability and no statement from the defendants.
    - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate Of Jeffrey Epstein And Co-Defendants For Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
 

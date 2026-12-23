@@ -18,7 +18,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-03 · Verified implementation · graded A2
+### S-03 · Documented activity · graded A2
 
 > In the 2015 survey, 16 percent of female seniors in Harvard College reported nonconsensual completed or attempted penetration, and 31.2 percent when nonconsensual touching is included.
 

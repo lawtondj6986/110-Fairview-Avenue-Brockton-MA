@@ -42,12 +42,12 @@ It records this response from you:
 ## The individual statements and their sources
 
 1. On 13 March 2026 a group including two Kennedy School professors and several student leaders filed a formal proposal under Harvard’s denaming policy to remove Wexner’s name from the school’s building; earlier that week the Harvard Graduate Council passed a resolution calling for a transparent, time-bound review.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: The Graduate Council resolution did not call directly for removal. Dates derived from the article’s weekdays; the page’s metadata gives Sunday 15 March 2026 as its publication date and its web address is dated 16 March, and the dates of the events are the same on either reading.
    - Source: Harvard Kennedy School Faculty, Students File Denaming Proposal for Wexner Building (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/3/16/wexner-denaming-proposal-filed/
 
 2. On 17 June 2026 the Kennedy School’s dean announced that Harvard’s Office of the President had determined that “the University’s legal obligations prohibit such a denaming”; the proposal was turned down at the first stage and was not examined by a school committee.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: Harvard has not identified the legal obligations. Wexner said Harvard did not contact him and that he had “no idea” what they were.
    - Sources: Harvard Will Not Dename Wexner Building at HKS, Citing ‘Legal Obligations’ (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/17/wexner-denaming-rejected/; Les Wexner Gave $100 Million More to Harvard Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/17/wexner-donor-records-uncovered/
 
@@ -62,7 +62,7 @@ It records this response from you:
    - Source: [Article of 16 March 2020 on changes to a Kennedy School advisory council, cited only for Leslie Wexner’s departure from it and for what the article reports about students and fellowship applicants; headline not reproduced because it names a donor this site does not cover] (The Harvard Crimson, 2020)
 
 5. The Kennedy School published the dean’s message of 17 June 2026 on its website: the Office of the President had informed him and the submitters that “the University’s legal obligations prohibit such a denaming”, and he announced an annual named lecture, a leader in residence, two research seminars, listening sessions from 9 July, and a process from the fall to explore ways to contextualise the history.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: The published message does not say what the legal obligations are and does not mention the proposed endowed chair. It records no response from Wexner; his reaction, as the Crimson reported it, is in the caveat to P-06.
    - Source: Wexner Building Denaming Update (Harvard Kennedy School, 2026) https://www.hks.harvard.edu/announcements/wexner-building-denaming-update
 
@@ -70,6 +70,36 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: The spokesperson’s statement also covered a second donor whom this site does not cover. The Crimson noted that Mr Wexner is not mentioned in Harvard’s 2020 report; the report, read in full on 22 December 2026, does not mention him. Students quoted in the article are not named or described here.
    - Sources: [Article of 13 May 2020 about Kennedy School fellowships and their donors; headline not reproduced] (The Harvard Crimson, 2020); Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
+
+7. Harvard’s 2020 report says the Program’s offices are in Harvard Square “in a private office building located at One Brattle Square”, and that the Harvard Kennedy School leases that space and subleases office space on the sixth floor to the Program.
+   - The site classes this as: confirmed by an official finding.
+   - It adds this caveat: The report also treats the offices as Harvard space for the purposes of Harvard’s access rules (p. 20). Report, p. 19.
+   - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
+
+8. Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift.
+   - Sources: Les Wexner Gave $100 Million More to Harvard Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/17/wexner-donor-records-uncovered/; Article of 9 February 2020 about Leslie Wexner and his company (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/2/10/wexner-l-brands/
+
+9. On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named a new director of the Mossavar-Rahmani Center, an economist.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The Crimson reported that Summers did not immediately respond to a request for comment on the Bureau’s decision.
+   - Sources: NBER Severs Ties with Summers Over Relationship with Epstein (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/3/10/nber-cuts-ties-summers/; Jason Furman to Lead Kennedy School's Mossavar-Rahmani Center After Summers’ Resignation (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/30/furman-mossavar-rahmani-director/
+
+10. David Gergen, a Harvard Kennedy School professor, told the Crimson in December 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was eventually dropped.
+   - The site classes this as: documented activity.
+   - It adds this caveat: One person’s recollection, given in 2018, of events about fourteen years earlier. The due-diligence report was not seen and no other source read mentions it. No gift to the Kennedy School is itemised in the sources read. For the same article a University spokesperson declined to comment on any questions about Epstein.
+   - Source: Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/
+
+11. On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted and that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”
+   - Sources: Summers Will Retire as Harvard Professor (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/larry-summers-retire-harvard-epstein-probe-kennedy-school; Harvard Places Math Professor Martin Nowak on Paid Administrative Leave Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/25/nowak-leave-epstein/
+
+12. Harvard Kennedy School’s announcement of the Debra and Leon Black Family Foundation’s 2018 gift of $7.5 million for military and veteran fellowships does not mention Epstein.
+   - The site classes this as: a statement that no record was found.
+   - It adds this caveat: A statement of absence, and all that the announcement shows. This site found no source connecting the fellowship gift to Epstein. It is a different $7.5 million from the sum in D-01. The statement of Mr Black’s representative printed in Harvard’s 2020 report describes this pledge separately from the gifts in support of Professors Church and Nowak (report, p. 14).
+   - Sources: $7.5 Million Gift from Debra and Leon Black Family Foundation to Support U.S. Military and Veteran Fellowship Program (Harvard Kennedy School, 2018) https://www.hks.harvard.edu/announcements/75-million-gift-debra-and-leon-black-family-foundation-support-us-military-and; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
 These statements appear on: https://harvard-public-record.vercel.app/donors-and-community/
 

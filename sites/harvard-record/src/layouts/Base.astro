@@ -4,11 +4,12 @@ import '../styles/global.css';
 import '../styles/print.css';
 import serifLatin from '@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2?url';
 import sansLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
-import { site, nav } from '../config';
+import { site, nav, recordOrder } from '../config';
 import { sources } from '../data/sources';
 import { grades } from '../data/grades';
 import { processCitations, formatDate, slugify } from '../lib/citations';
 import { linkTerms } from '../lib/terms';
+import { metaDescription } from '../lib/text';
 import { getCollection } from 'astro:content';
 
 interface Props {
@@ -30,15 +31,9 @@ interface Props {
 }
 const { title, heading, crumb, published, description: rawDescription, eyebrow, lede, reviewed, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
 
-// Every description ends with the non-affiliation sentence, so that it travels with search results and link previews.
-const TAIL = 'Independent; not affiliated with Harvard University.';
-const description = (() => {
-  let d = rawDescription.trim();
-  if (d.endsWith(TAIL)) return d;
-  const max = 300 - TAIL.length - 1;
-  if (d.length > max) d = d.slice(0, max - 1).replace(/\s+\S*$/, '').replace(/[,;:]$/, '') + '…';
-  return `${d} ${TAIL}`;
-})();
+// Every description opens with the non-affiliation sentence, so that it travels with search results and link previews
+// and is still there when a preview is cut short.
+const description = metaDescription(rawDescription);
 
 const path = Astro.url.pathname;
 const canonical = new URL(path, site.url).href;
@@ -162,6 +157,10 @@ const hasAside = Astro.slots.has('head-aside');
 // ---- Navigation: the record pages in one row, the pages about the site in a second, smaller group ----
 const utilHrefs = ['/reference/', '/methodology/', '/about/'];
 const recordNav = nav.filter((n) => !utilHrefs.includes(n.href));
+// The header list holds every record page in reading order. A page that is not in the header row is marked
+// `more`: it shows in the phone menu, which has room, and is left out of the row on a wide screen.
+const headerHrefs = new Set(recordNav.map((n) => n.href));
+const menuNav = [recordNav[0], ...recordOrder].map((n) => ({ ...n, more: !headerHrefs.has(n.href) }));
 const utilNav = [
   { href: '/start/', label: 'Start here', long: 'Reading paths through the site' },
   ...nav.filter((n) => utilHrefs.includes(n.href)),
@@ -171,8 +170,8 @@ const current = (href: string) =>
   path === href ? 'page'
   : href === '/reference/' && /^\/(glossary|law|guides|ledger|faq|sources|updates|named|briefing|tools)\//.test(path) ? 'true'
   : undefined;
-// Previous and next, for the record pages only, in the order the navigation lists them.
-const seq = recordNav.filter((n) => n.href !== '/');
+// Previous and next, for the record pages only, in reading order (recordOrder in src/config.ts).
+const seq = recordOrder;
 const at = seq.findIndex((n) => n.href === path);
 const prevPage = at > 0 ? seq[at - 1] : at === 0 ? { href: '/', label: 'Overview', long: 'Overview' } : null;
 const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.length - 1 ? { href: '/chronology/', label: 'Chronology', long: 'Chronology' } : null;
@@ -222,7 +221,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
       <div class="wrap">
         <a class="wordmark" href="/">
           <strong>{site.name}</strong>
-          <span>Independent · Public sources only</span>
+          <span class="strap">Independent<span class="strap-sep"> · </span><span class="strap-2">Not affiliated with Harvard University</span></span>
         </a>
         <nav class="util" aria-label="About this site">
           <ul>
@@ -233,7 +232,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
           <details open id="site-nav">
             <summary>Sections</summary>
             <ul>
-              {recordNav.map((n) => <li><a href={n.href} aria-current={current(n.href)} title={n.long}><span class="lbl-s">{n.label}</span>{n.long && <span class="lbl-l">{n.long}</span>}</a></li>)}
+              {menuNav.map((n) => <li class:list={{ 'nav-more': n.more }}><a href={n.href} aria-current={current(n.href)} title={n.long}><span class="lbl-s">{n.label}</span>{n.long && <span class="lbl-l">{n.long}</span>}</a></li>)}
             </ul>
           </details>
           {/* Collapsed by default on small screens; without JavaScript the list simply stays open.
@@ -341,7 +340,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
           </div>
           <nav aria-labelledby="footer-sections">
             <h2 id="footer-sections">The record</h2>
-            <ul>{recordNav.slice(1).map((n) => <li><a href={n.href}>{n.long ?? n.label}</a></li>)}</ul>
+            <ul>{recordOrder.map((n) => <li><a href={n.href}>{n.long}</a></li>)}</ul>
           </nav>
           <nav aria-labelledby="footer-find">
             <h2 id="footer-find">Find and check</h2>

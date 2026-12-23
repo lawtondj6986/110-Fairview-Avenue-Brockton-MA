@@ -23,7 +23,7 @@
 
 > The Justice Department published, on a page marked “Updated August 22, 2025”, redacted transcripts of a two-day interview with Ghislaine Maxwell that the Deputy Attorney General conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT.
 
-Caveat that must travel with it: Corrected on 22 December 2026: this row said the transcript had not been read. Both days were read in full that day, except the word index after each. The questions about Harvard and MIT are on day 2, pp. 277 to 281. The Crimson reported the release on 2 September 2025. The grade describes the document, not the truth of what she says in it. The fuller account is on the page about Ghislaine Maxwell, rows X-04 to X-25 (there are no rows X-13 or X-18).
+Caveat that must travel with it: Both days of the transcript were read in full on 22 December 2026, except the word index after each. The questions about Harvard and MIT are on day 2, pp. 277 to 281. The Crimson reported the release on 2 September 2025. The grade describes the document, not the truth of what she says in it. The fuller account is on the page about Ghislaine Maxwell, rows X-04 to X-25 (there are no rows X-13 or X-18).
 
 Also rests on: doj-2025-maxwell-interview-page, doj-2025-maxwell-interview-day2, crimson-2025-maxwell-interview
 
@@ -34,9 +34,9 @@ Also rests on: doj-2025-maxwell-interview-page, doj-2025-maxwell-interview-day2,
 
 ### N-30 · Stated intent · graded A1
 
-> The transcript records Ghislaine Maxwell saying that Epstein “had a group of scientists that he was very, very friendly with, all centered around Harvard.”, naming “Martin Nowak, who’s a mathematician.”; saying of Lawrence Summers and Epstein “I think they were friends. They were friendly.”; and saying of Epstein’s relationships with Harvard and MIT “So I think that that may have come with Wexner. I’m not sure”.
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell said, as the transcript records: “He had a group of scientists that he was very, very friendly with, all centered around Harvard.” (the transcript does not make clear who “He” is); named “Martin Nowak, who’s a mathematician.”; said of Lawrence Summers and Epstein “I think they were friends. They were friendly.”; and said of Epstein’s relationships with Harvard and MIT “So I think that that may have come with Wexner. I’m not sure”.
 
-Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, not the truth of what she says. Corrected on 22 December 2026: this row quoted the Crimson’s paraphrase and said the article did not say whether she was under oath. It now quotes the transcript (day 2, pp. 272, 276 to 277 and 281). The transcript records no oath on either day; the transcript calls the interview “a proffer”; the Deputy Attorney General told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted (day 1, pp. 2 to 4). The Crimson’s words “Harvard faculty” and “did not recall seeing Summers travel on Epstein’s plane” are its paraphrase; her words on the second point were “He may have, but I don’t think, if he did, I was on any of the flights.” Must always travel with the Crimson’s caution: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges”. The Crimson wrote that “Summers did not respond to a request for comment”; it records no response from Professor Nowak or Mr Wexner and does not say whether they were asked. The site does not adopt these statements. Nothing she said about sexual conduct, accusers or people who have died is used.
+Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, not the truth of what she says. The Crimson wrote of the interview: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges”. The Crimson wrote that “Summers did not respond to a request for comment”; it records no response from Professor Nowak or Mr Wexner and does not say whether they were asked. The site does not adopt these statements. The transcript records no oath on either day; the transcript calls the interview “a proffer”; the Deputy Attorney General told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted (day 1, pp. 2 to 4). The Crimson’s words “Harvard faculty” and “did not recall seeing Summers travel on Epstein’s plane” are its paraphrase; her words on the second point were “He may have, but I don’t think, if he did, I was on any of the flights.” The sentence beginning “He had a group of scientists” follows directly on the name of a person who has died, whom this site omits; the transcript does not make clear whether “He” is that person or Epstein, and this site does not say which. Nothing she said about sexual conduct, accusers or people who have died is used. The quotations are from the transcript, day 2, pp. 272, 276 to 277 and 281.
 
 Also rests on: doj-2025-maxwell-interview-day2, crimson-2025-maxwell-interview
 
@@ -49,7 +49,7 @@ Also rests on: doj-2025-maxwell-interview-day2, crimson-2025-maxwell-interview
 
 > The Deputy Attorney General interviewed Ghislaine Maxwell on 24 and 25 July 2025, and the Justice Department published redacted transcripts of both days, of 338 pages in all, on a page marked “Updated August 22, 2025”.
 
-Caveat that must travel with it: Transcript pp. 1 to 2 and 216 to 217. Both transcripts were read in full on 22 December 2026 except the word index after each; the audio was not listened to. The place of the interview, “a Florida courthouse”, is as the Associated Press reported it. The Department’s page says: “Redactions of victim names and other identifying information have been applied.”
+Caveat that must travel with it: Both transcripts were read in full on 22 December 2026 except the word index after each; the audio was not listened to. The place of the interview, “a Florida courthouse”, is as the Associated Press reported it. The Department’s page says: “Redactions of victim names and other identifying information have been applied.” Transcript pp. 1 to 2 and 216 to 217.
 
 Also rests on: doj-2025-maxwell-interview-page, doj-2025-maxwell-interview-day2, globe-2025-maxwell-transfer-ap
 
@@ -99,7 +99,7 @@ Also rests on: doj-2025-maxwell-interview-day2, doj-2025-maxwell-interview-page
 
 ### X-08 · Stated intent · graded A1
 
-> In the interview Ghislaine Maxwell gave answers about Epstein’s business and about his links with scientists that pull in different directions, saying both “I was not part of Epstein’s business world, except tangentially and obviously.” and “I ran that office. I mean, ran. I didn’t -- I was responsible for the staff.”
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell gave answers about Epstein’s business and about his links with scientists that pull in different directions, saying both “I was not part of Epstein’s business world, except tangentially and obviously.” and “I ran that office. I mean, ran. I didn’t -- I was responsible for the staff.”
 
 Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 59 and 74. Also: “Epstein wouldn’t really let me meet his clients.” (day 1, p. 69) beside “So I was present for some of their meetings in some of their business, and I listened.” (day 2, p. 282); and “I was not responsible for these -- for this area of interest.” beside “Those -- that relationship came through me, so I -- that’s me.” (day 2, p. 279), the second limited by her to one research institute that this site does not name. The site does not choose between them.
 
@@ -112,7 +112,7 @@ Also rests on: doj-2025-maxwell-interview-day2
 
 ### X-15 · Stated intent · graded A1
 
-> Ghislaine Maxwell said in the interview that Leslie Wexner “was a very important client” of Epstein’s, and of their falling out: “I think -- I wasn’t there and I don’t know how it happened. I only know what Les has said in the press.”
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell said that Leslie Wexner “was a very important client” of Epstein’s, and of their falling out: “I think -- I wasn’t there and I don’t know how it happened. I only know what Les has said in the press.”
 
 Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 59 to 63; day 2, pp. 229 and 282 to 283. She prefaced her account with “And there’s some bits that I’ll be improvising --”. On day 2 she called him, “in my opinion”, Epstein’s “closest friend”. No response from Mr Wexner to the interview is recorded in the sources read; his own statements are at P-04.
 
@@ -125,7 +125,7 @@ Also rests on: doj-2025-maxwell-interview-day2
 
 ### X-16 · Stated intent · graded A1
 
-> Ghislaine Maxwell said in the interview “Oh, I did meet Leon. I do know Leon.”, said “How Leon and Epstein became really good friends, I don’t -- I’m not sure.”, and, asked what work Epstein did for Mr Black, said: “Same as what he did for Wexner.”
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell said “Oh, I did meet Leon. I do know Leon.”, said “How Leon and Epstein became really good friends, I don’t -- I’m not sure.”, and, asked what work Epstein did for Mr Black, said: “Same as what he did for Wexner.”
 
 Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 63 to 64. She gave no detail of the work and had said she was not part of Epstein’s business world. Asked whether the two met through her, she said: “No. Not through me as far as I know.” No response from Mr Black to the interview is recorded in the sources read; his lawyers said in September 2026, on another matter, that “he regrets ever doing business with Epstein”.
 
@@ -138,7 +138,7 @@ Also rests on: cnn-2026-leon-black-contempt
 
 ### X-17 · Stated intent · graded A1
 
-> Asked whether Alan Dershowitz knew Epstein, Ghislaine Maxwell said in the interview: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually.” She then said she thought they met through a mutual acquaintance, and, asked why she thought so, said: “Because it just popped into my head.”
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell, asked whether Alan Dershowitz knew Epstein, said: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually.” She then said she thought they met through a mutual acquaintance, and, asked why she thought so, said: “Because it just popped into my head.”
 
 Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 155 to 156. The acquaintance is not named on this site. Nothing else she said about him is used. The Crimson reported in 2003 that he said he met Epstein through “mutual friends.” No response from him to the interview is recorded in the sources read.
 
@@ -151,7 +151,7 @@ Also rests on: crimson-2003-mogul-donor
 
 ### X-19 · Stated intent · graded A1
 
-> Ghislaine Maxwell said in the interview “I met Mr. Epstein in 1991.”, described her role “as a general manager”, said “by 1999, our relationship had foundered.”, and said of her pay “He had never stopped paying me.” until “2008, or ’09.”
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell said “I met Mr. Epstein in 1991.”, described her role “as a general manager”, said “by 1999, our relationship had foundered.”, and said of her pay “He had never stopped paying me.” until “2008, or ’09.”
 
 Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 8, 26 to 27, 30, 47 and 48. Her own description of her role; the jury’s verdict is the tested finding about her conduct. She also said she “definitively knew that it was over after 9/11” (p. 31), that when she learned of the Florida case “I was -- I was still around.” (p. 42), and that her role was then “very, very diminished.” (p. 49). Nothing in these statements is about Harvard.
 
@@ -162,7 +162,7 @@ Caveat that must travel with it: Her account in a proffer interview; untested. T
 
 ### X-20 · Stated intent · graded A1
 
-> Asked about the 2003 birthday album, Ghislaine Maxwell said in the interview: “I coordinated the putting together of the book.”, that Epstein “called a lot of the people himself.”, and, asked for names of contributors: “It’s been so long. I want to tell you, but I don’t remember.”
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell, asked about the 2003 birthday album, said: “I coordinated the putting together of the book.”, that Epstein “called a lot of the people himself.”, and, asked for names of contributors: “It’s been so long. I want to tell you, but I don’t remember.”
 
 Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 177 to 178. She named no one from Harvard as a contributor on either day. Asked on day 2 about a letter attributed to her, she said: “So, I don’t remember the letter.” (pp. 331 to 334). The site does not describe the content of any entry in the album.
 
@@ -175,7 +175,7 @@ Also rests on: doj-2025-maxwell-interview-day2
 
 ### X-23 · Stated intent · graded A1
 
-> Ghislaine Maxwell said in the interview of the TerraMar Project: “I founded TerraMar in -- well, the idea of TerraMar came, I think in 2010.”, and of its dates: “2010, ’11 is when it started. And then I ran it all the way up until whenever the Epstein drama struck and then I just shut it down.”
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell said of the TerraMar Project: “I founded TerraMar in -- well, the idea of TerraMar came, I think in 2010.”, and of its dates: “2010, ’11 is when it started. And then I ran it all the way up until whenever the Epstein drama struck and then I just shut it down.”
 
 Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 157 to 159. No source read reports any involvement by Harvard or MIT, or by anyone at either, in TerraMar; this is an absence in the sources read.
 
@@ -201,7 +201,7 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day2
 
 **1. /document-releases/**
 
-> 22 August 2025, Department of Justice. The Department published redacted transcripts of a two-day interview with Ghislaine Maxwell, conducted by the Deputy Attorney General on 24 and 25 July 2025. She had been convicted in 2021 and was serving a 20-year sentence. This site read both transcripts in full on 22 December 2026, and the account of them is now on its own page: Ghislaine Maxwell and Harvard . In short: the transcript calls the interview “a proffer”; the Deputy Attorney General told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted; and neither day’s transcript records an oath. Her statements are those of a person convicted in the case. They have not been tested, and this site does not adopt them. The Crimson, reporting on the interview on 2 September 2025, cautioned: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.” Subject to all of that, she said three things about people already named on this site. Listing people Epstein knew, she said: “He had a group of scientists that he was very, very friendly with, all centered around Harvard.” and, in the same answer, “Martin Nowak, who’s a mathematician.” She said nothing else about Nowak, and no response from him to the interview is recorded in the sources read. Asked about Lawrence Summers, she said “I met Mr. Summers through Mr. Epstein.” and “I think he spoke to Mr. Epstein about business a lot, but I think they were friends. They were friendly.” Asked whether he ever travelled on Epstein’s planes to any of Epstein’s properties, she said: “He may have, but I don’t think, if he did, I was on any of the flights.” The Crimson wrote: “Summers did not respond to a request for comment.” Asked why Epstein had his relationships with Harvard and MIT, she said: “So I think that that may have come with Wexner. I’m not sure, but that’s something that I think that Wexner maybe had a relationship with Harvard”; the answer ends “or I don’t know.” No response from Leslie Wexner to the interview is recorded in the sources read. This page does not repeat what she said about sexual conduct, about accusers or about people who have died.
+> 22 August 2025 Department of Justice The Department published redacted transcripts of a two-day interview with Ghislaine Maxwell, conducted by the Deputy Attorney General on 24 and 25 July 2025. She had been convicted in 2021 and was serving a 20-year sentence. This site read both transcripts in full on 22 December 2026, and the account of them is now on its own page: what Ghislaine Maxwell said about Harvard, and why it is untested . In short: the transcript calls the interview “a proffer”; the Deputy Attorney General told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted; and neither day’s transcript records an oath. Her statements are those of a person convicted in the case. They have not been tested, and this site does not adopt them. The Crimson, reporting on the interview on 2 September 2025, cautioned: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.” What she said about people named on this site is set out on that page, with its limits, and is not repeated here.
 
 - [ ] Supported by the document as written.
 

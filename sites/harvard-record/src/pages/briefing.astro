@@ -15,7 +15,7 @@ const sections: { id: string; title: string; ids: string[] }[] = [
   { id: 'access', title: 'Access', ids: ['A-01', 'A-02', 'A-04', 'A-06'] },
   { id: 'genetics', title: 'Genetics', ids: ['G-01', 'G-03', 'G-04'] },
   { id: 'response', title: 'What the institutions did', ids: ['R-02', 'R-03', 'R-05', 'R-06', 'D-11', 'M-07', 'M-05'] },
-  { id: 'absent', title: 'What the record does not show', ids: ['G-10', 'D-06', 'M-08', 'S-14', 'L-03'] },
+  { id: 'absent', title: 'What the record does not show', ids: ['G-10', 'M-08', 'S-14', 'L-03'] },
 ];
 const byId = new Map(claims.map((c) => [c.id, c]));
 const missing = sections.flatMap((s) => s.ids).filter((id) => !byId.has(id));
@@ -27,7 +27,7 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
   title="The record on one page"
   description="A printable one-page briefing: the main documented facts about gifts, introduced donors and access at Harvard, each with its evidence state, caveat and source."
   eyebrow="Briefing"
-  lede={`${total} points from the claim ledger, chosen to give the shape of the record quickly. Each keeps its evidence state, its caveat and its sources, and each is worded as carefully as the page it comes from. Nothing here goes beyond the ledger.`}
+  lede={`${total} points from the claim ledger, chosen to give the shape of the record quickly. Each keeps its evidence state, its caveat and its sources, and is the ledger row word for word.`}
   reviewed="2026-12-23"
   published="2026-11-24"
   terms
@@ -58,7 +58,7 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
             <li>
               <p class="b-claim">{c.claim}{c.sources.map((sid) => <Cite id={sid} />)}</p>
               <p class="b-meta">
-                <State s={c.state} />
+                <State s={c.state} pending={!c.checked} />
                 <a href={`/ledger/#${c.id}`}>Ledger {c.id}</a>
               </p>
               {c.caveat && <p class="b-caveat">{c.caveat}</p>}

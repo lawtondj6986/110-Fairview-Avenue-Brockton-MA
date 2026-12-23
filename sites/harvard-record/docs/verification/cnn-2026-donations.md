@@ -37,7 +37,7 @@ Also rests on: globe-2026-spotlight
 
 > The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
 
-Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read as of 17 June 2026, the date of the latest article that reports on the review; a search of the Crimson to 22 December 2026 found nothing later.
+Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 22 December 2026 (latest report on the review: 17 June 2026).
 
 Also rests on: crimson-2026-probe
 
@@ -76,7 +76,7 @@ Also rests on: globe-2026-spotlight, ihe-2026-names
 
 > CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
 
-Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18.
+Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. See G-18 for what CNN found about investment.
 
 Also rests on: globe-2026-spotlight
 
@@ -111,9 +111,9 @@ Caveat that must travel with it: CNN’s statement about the released files. eGe
 
 ### G-21 · Documented activity · graded A2
 
-> STAT stated that Justice Department files show George Church received funding from Epstein or through his associates in the years immediately following 2013.
+> STAT wrote in 2026, in the part of a paywalled article that could be read, that Justice Department files show George Church “received funding from Epstein or through his associates” in the years after 2013.
 
-Caveat that must travel with it: Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible in the STAT text or the Globe’s excerpt of it.
+Caveat that must travel with it: Not yet checked: the article could be read only in part. No amount or detail was read, and the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records (G-20); Harvard’s report found no gift from Epstein himself after 2008 (F-03). CNN states he has not been accused of any wrongdoing related to Epstein. What is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN.
 
 Also rests on: stat-2026-tissue, globe-2026-church-tissue, globe-2026-spotlight
 
@@ -174,7 +174,7 @@ Also rests on: stat-2026-tissue, globe-2026-church-tissue, globe-2026-spotlight
 
 **9. /harvard-medical-school/**
 
-> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, as of 17 June 2026, the date of the latest article that reports on the review; a search of the Crimson to 22 December 2026 found nothing later. Harvard’s review was open at that date. An open review is not a finding.
+> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, in the sources searched to 22 December 2026 (latest report on the review: 17 June 2026). Harvard’s review was open at the date of that report. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

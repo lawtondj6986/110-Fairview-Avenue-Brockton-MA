@@ -4,12 +4,12 @@
  * CSV row in the same column order as /claims.csv.
  */
 import type { EvidenceState, Grade } from '../../data/grades.ts';
-import { csvCell } from '../export.ts';
+import { csvCell, CLAIMS_CSV_HEADER, PENDING_LABEL } from '../export.ts';
 import { gradeRank, isGrade, strongestGrade, tsString } from './common.ts';
 
 export const CLAIM_TOPICS = ['Funding', 'Access', 'Institutional response', 'Introduced donors', 'Genetics', 'U.S. Virgin Islands', 'MIT', 'Campus safety', 'Law'] as const;
 export const CLAIM_STATES: EvidenceState[] = ['intent', 'activity', 'verified', 'none'];
-export const CSV_HEADER = ['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked'];
+export const CSV_HEADER = CLAIMS_CSV_HEADER;
 
 /** Words the style guide says overclaim. */
 export const OVERCLAIM = ['proves', 'proved', 'reveals', 'revealed', 'exposes', 'exposed', 'linked to', 'tied to', 'connected to', 'associated with', 'part of a network'];
@@ -104,9 +104,9 @@ export function claimObject(d: ClaimDraft, refs: SourceRef[]): string {
   ].join('\n');
 }
 
-/** One CSV row in the /claims.csv column order, with "pending" in the checked column. */
+/** One CSV row in the /claims.csv column order. A draft has no check date, so it is written as a pending row. */
 export function claimCsvRow(d: ClaimDraft, refs: SourceRef[]): string {
-  return [d.id.trim(), d.topic, d.claim.trim(), d.state, d.grade, refs.map((r) => r.id).join(' '), (d.caveat ?? '').trim(), d.page.trim(), 'pending']
+  return [d.id.trim(), d.topic, d.claim.trim(), d.state, d.grade, refs.map((r) => r.id).join(' '), (d.caveat ?? '').trim(), d.page.trim(), 'pending', '', 'true', PENDING_LABEL]
     .map(csvCell).join(',');
 }
 

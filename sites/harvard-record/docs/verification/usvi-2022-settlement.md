@@ -30,7 +30,7 @@ Caveat that must travel with it: An allegation in a settled case, taken from the
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### V-04 · Verified implementation · graded A1
+### V-04 · Documented activity · graded A1
 
 > The settlement announced on 30 November 2022 provides for $105 million in cash plus half the proceeds of the sale of Little St. James, and the release says it will also return more than $80 million in tax benefits.
 

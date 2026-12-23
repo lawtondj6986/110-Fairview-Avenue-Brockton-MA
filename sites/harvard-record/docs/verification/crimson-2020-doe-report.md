@@ -35,7 +35,7 @@ Caveat that must travel with it: The Department’s report, as quoted by the Cri
 
 > The Crimson reported on 22 October 2020 that “Harvard is one of 12 institutions currently under investigation.” by the Department of Education, and that federal investigators wrote that their review of the donation records Harvard had turned over was “ongoing”.
 
-Caveat that must travel with it: The position in October 2020. Corrected on 23 December 2026: this row also said that no Crimson article read for the period to 31 December 2021 reported an outcome of the inquiry. Later Crimson articles report that the inquiry was closed in December 2024; see rows H-47 and H-48. The Department’s documents were not read.
+Caveat that must travel with it: The position in October 2020. Later Crimson articles report that the inquiry was closed in December 2024; see rows H-47 and H-48. The Department’s documents were not read.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

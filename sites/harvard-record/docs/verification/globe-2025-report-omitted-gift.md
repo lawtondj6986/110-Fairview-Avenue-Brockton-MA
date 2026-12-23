@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Cited on /harvard-reviews/ only for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer. Its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.
+**Note on this source:** Cited on /harvard-reviews/ for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer, and in ledger row N-16 and the index of names for Professor Elisa New’s reply to the Globe: that she did not respond to its detailed questions, her statement of regret, and her 2019 donation. The rest of its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.
 
 ## Before you start
 
@@ -18,13 +18,26 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
-### H-34 · Verified implementation · graded A1
+### N-16 · Documented activity · graded A2
+
+> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation and that she did not respond to the Crimson’s requests for comment; in 2023, as the Crimson relayed it, a spokesperson for Lawrence Summers told the Wall Street Journal that her nonprofit “regrets accepting funding from Epstein” and later made a contribution “exceeding the amount received, to a group working against sex trafficking.”
+
+Caveat that must travel with it: Second-hand as to her statement to the Globe about the bar on gifts: it is relayed by the Crimson, and the Globe article in which it appeared was not read. The 2023 statement was made to the Wall Street Journal by a spokesperson for Lawrence Summers and is given here as the Crimson relayed it; the Journal’s article was not read. That she did not respond to the Crimson is the Crimson’s own report. A Boston Globe article of 18 November 2025, which was read, reported that she did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein and was “deeply sorry for maintaining contact with him.”; it reported that she said she made a personal donation in 2019, exceeding the amount Epstein gave her, to an organization that fights sex trafficking.
+
+Also rests on: crimson-2025-poetry, crimson-2023-summers-wsj
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### H-34 · Official finding · graded A1
 
 > Harvard’s 2020 report is 27 pages long, is dated May 2020, and lists three authors on its title page: Harvard’s Vice President and General Counsel, a Harvard University attorney and a lawyer of the firm Foley Hoag. The Boston Globe described it in 2025 as “completed by two Harvard attorneys and an outside lawyer”.
 
-Caveat that must travel with it: Report, p. 1. The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03).
+Caveat that must travel with it: The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03). Report, p. 1.
 
 Also rests on: harvard-2020-report, globe-2020-report
 

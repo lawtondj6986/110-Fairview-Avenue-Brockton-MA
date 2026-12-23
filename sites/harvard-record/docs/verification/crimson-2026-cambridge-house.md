@@ -35,7 +35,7 @@ Caveat that must travel with it: The Crimson says it is unclear when the rental 
 
 > Second-hand, as relayed by the Crimson in February 2026: a former housekeeper at a house Epstein rented near Harvard Square in the early 1990s said, in the Crimson’s words, that Ghislaine Maxwell “visited the house two or three times, never alone.”
 
-Caveat that must travel with it: Re-graded on 22 December 2026 from documented activity, A2, to B2: a single recollection, about thirty years later, that no other source read supports. The housekeeper is not named on this site. Separately, Ghislaine Maxwell said in the 2025 interview (day 2, pp. 271 to 272): “He had a rental in Boston as well”, and “I only went with him once”. That is her account in a proffer interview and is untested. No source read identifies the two as the same place, and the site does not treat them as the same place or as contradicting each other.
+Caveat that must travel with it: A single recollection, about thirty years later, that no other source read supports. The housekeeper is not named on this site. Separately, Ghislaine Maxwell said in the 2025 interview (day 2, pp. 271 to 272): “He had a rental in Boston as well”, and “I only went with him once”. That is her account in a proffer interview and is untested. No source read identifies the two as the same place, and the site does not treat them as the same place or as contradicting each other.
 
 Also rests on: doj-2025-maxwell-interview-day2
 

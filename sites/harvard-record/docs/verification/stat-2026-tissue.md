@@ -22,7 +22,7 @@
 
 ### G-01 · Documented activity · graded A2
 
-> STAT reported, from interviews with lab members and emails it obtained, that in summer 2013 a push to prioritise Epstein’s Personal Genome Project sample set off a crisis in the Church lab and that internal pushback stopped any special treatment.
+> STAT reported, from interviews with lab members and emails it obtained, that in summer 2013 a push to prioritise Epstein’s Personal Genome Project sample led to what it called “a crisis in Church’s lab”, and that internal pushback stopped any special treatment.
 
 Caveat that must travel with it: Article read only in part. The visible text and the Globe’s excerpt say only that “another member of the team was pushing to prioritize” the sample; neither names that person. George Church’s response, from the Globe’s excerpt, is in G-23.
 
@@ -48,9 +48,9 @@ Also rests on: stat-2026-mystery
 
 ### G-21 · Documented activity · graded A2
 
-> STAT stated that Justice Department files show George Church received funding from Epstein or through his associates in the years immediately following 2013.
+> STAT wrote in 2026, in the part of a paywalled article that could be read, that Justice Department files show George Church “received funding from Epstein or through his associates” in the years after 2013.
 
-Caveat that must travel with it: Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible in the STAT text or the Globe’s excerpt of it.
+Caveat that must travel with it: Not yet checked: the article could be read only in part. No amount or detail was read, and the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records (G-20); Harvard’s report found no gift from Epstein himself after 2008 (F-03). CNN states he has not been accused of any wrongdoing related to Epstein. What is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN.
 
 Also rests on: globe-2026-church-tissue, globe-2026-spotlight, cnn-2026-donations
 
@@ -75,7 +75,7 @@ Also rests on: globe-2026-church-tissue, globe-2026-spotlight, cnn-2026-donation
 
 **3. /harvard-medical-school/**
 
-> STAT reported on 24 February 2026, from interviews with lab members and emails it obtained, that samples given by Personal Genome Project participants can wait in the lab for years until there is funding to sequence them. In the summer of 2013 the project’s director of research learned that another member of the team was pushing to prioritise one sample that had been in the lab for only a few weeks. The director looked up the participant number on the sample and found Epstein’s name. STAT reports that this set off a crisis in the lab, and that “internal pushback succeeded in stopping any special treatment”. Neither the visible text nor the Globe’s excerpt says who asked for the sample to be prioritised.
+> STAT reported on 24 February 2026, from interviews with lab members and emails it obtained, that samples given by Personal Genome Project participants can wait in the lab for years until there is funding to sequence them. In the summer of 2013 the project’s director of research learned that another member of the team was pushing to prioritise one sample that had been in the lab for only a few weeks. The director looked up the participant number on the sample and found Epstein’s name. STAT reports that this set off what it calls “a crisis in Church’s lab”, and that “internal pushback succeeded in stopping any special treatment”. Neither the visible text nor the Globe’s excerpt says who asked for the sample to be prioritised.
 
 - [ ] Supported by the document as written.
 
@@ -93,7 +93,7 @@ Also rests on: globe-2026-church-tissue, globe-2026-spotlight, cnn-2026-donation
 
 **6. /harvard-medical-school/ (Timeline: Summer 2013)**
 
-> A dispute over a sample. STAT reported, from interviews with lab members and emails it obtained, that a push to prioritise one Personal Genome Project sample set off a crisis in the Church lab when the participant was identified as Epstein, and that internal pushback stopped any special treatment. STAT also reported that cell lines containing his DNA were created in 2013 as part of the study. Both articles are readable only in part. In the Boston Globe’s excerpt of the first, STAT reports that Professor Church verified the details and said he had not personally pushed for special treatment.
+> A dispute over a sample. STAT reported, from interviews with lab members and emails it obtained, that a push to prioritise one Personal Genome Project sample set off what STAT called “a crisis in Church’s lab” when the participant was identified as Epstein, and that internal pushback stopped any special treatment. STAT also reported that cell lines containing his DNA were created in 2013 as part of the study. Both articles are readable only in part. In the Boston Globe’s excerpt of the first, STAT reports that Professor Church verified the details and said he had not personally pushed for special treatment.
 
 - [ ] Supported by the document as written.
 
@@ -103,9 +103,9 @@ Also rests on: globe-2026-church-tissue, globe-2026-spotlight, cnn-2026-donation
 
 - [ ] Supported by the document as written.
 
-**8. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School and the Personal Genome Project)**
+**8. /comparison/ (Gifts from other donors; Harvard Medical School and the Personal Genome Project)**
 
-> No gifts to Harvard after the conviction, by the 2020 report (p. 3). CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.
+> $2 million between 2010 and 2015 to support Professor Church’s work from donors Epstein introduced (report, p. 3). The donors denied that Epstein directed the donations, and the report says its review did not reveal anything to establish that the money came from him. Not yet checked: STAT wrote in 2026, in the part of a paywalled article that could be read, that released files show Professor Church “received funding from Epstein or through his associates” after 2013. No amount or detail was read, the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records, and Harvard’s report found no gift from Epstein himself after 2008. The part read records no response from Professor Church on this point in particular.
 
 - [ ] Supported by the document as written.
 

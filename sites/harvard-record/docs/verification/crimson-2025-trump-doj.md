@@ -24,7 +24,7 @@
 
 > On 14 November 2025 the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures including Summers, after the President publicly urged it.
 
-Caveat that must travel with it: A request to investigate is not a finding. As of 11 June 2026, the date of the latest article that refers to the request, the sources checked record no outcome; a search of the Crimson to 22 December 2026 found nothing later. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
+Caveat that must travel with it: A request to investigate is not a finding. The sources searched to 22 December 2026 record no outcome (latest report: 11 June 2026). The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
 
 Also rests on: crimson-2026-house-testimony
 
@@ -37,7 +37,7 @@ Also rests on: crimson-2026-house-testimony
 
 **1. /document-releases/**
 
-> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. As of 11 June 2026, the date of the latest article that refers to the request, the sources checked record no outcome of that inquiry; a search of the Crimson to 22 December 2026 found nothing later. A request to investigate is not a finding.
+> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources searched to 22 December 2026 record no outcome of that inquiry (latest report: 11 June 2026). A request to investigate is not a finding. The same article notes that Summers had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents.
 
 - [ ] Supported by the document as written.
 

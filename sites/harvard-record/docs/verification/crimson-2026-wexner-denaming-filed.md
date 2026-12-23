@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### P-05 · Verified implementation · graded A2
+### P-05 · Documented activity · graded A2
 
 > On 13 March 2026 a group including two Kennedy School professors and several student leaders filed a formal proposal under Harvard’s denaming policy to remove Wexner’s name from the school’s building; earlier that week the Harvard Graduate Council passed a resolution calling for a transparent, time-bound review.
 

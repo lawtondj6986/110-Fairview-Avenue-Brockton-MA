@@ -1,6 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site } from '../config';
+import { claims as ledgerRows } from '../data/claims';
+// Counted from the ledger.
+const b2 = ledgerRows.filter((c) => c.grade === 'B2').length;
+const b2Words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
 ---
 <Base
   article={false}
@@ -8,7 +12,7 @@ import { site } from '../config';
   description="Who publishes this site, its independence from Harvard University, and how to request a correction."
   eyebrow="About"
   lede="An independent reference on what public records show about gifts, introduced donors and institutional access at Harvard University."
-  reviewed="2026-12-22"
+  reviewed="2026-12-23"
 >
   <h2 id="disclaimer">Non-affiliation disclaimer</h2>
   <p><strong>{site.disclaimerLong}</strong></p>
@@ -42,7 +46,7 @@ import { site } from '../config';
     <li>Requests are read by the publisher. Requests from people named on the site are handled first.</li>
     <li>Confirmed errors are corrected on the page and recorded in the <a href="/updates/">update log</a> with a description of what changed.</li>
     <li>A person or institution discussed here may send a response for inclusion. Responses are added alongside the relevant passage.</li>
-    <li>The four ledger rows that rest only on a second-hand account are graded B2 and labelled second-hand in the sentence, and a row found to rest only on such an account is treated the same way. Material that cannot be supported by any public source is removed.</li>
+    <li>The {b2Words[b2] ?? b2} ledger rows that rest only on a second-hand account are graded B2 and labelled second-hand in the sentence, and a row found to rest only on such an account is treated the same way. Material that cannot be supported by any public source is removed.</li>
   </ul>
 
   <h2 id="people">A note on people named</h2>

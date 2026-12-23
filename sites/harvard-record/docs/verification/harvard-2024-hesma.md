@@ -19,7 +19,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-05 · Verified implementation · graded A1
+### S-05 · Documented activity · graded A1
 
 > Harvard reported a statistically significant decline in its 2024 survey and described prevalence as still “alarmingly high.”
 

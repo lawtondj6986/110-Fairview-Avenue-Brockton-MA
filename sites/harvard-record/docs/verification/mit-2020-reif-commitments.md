@@ -25,7 +25,7 @@
 
 > The Tech reported that MIT’s two ad hoc committees had submitted final reports, according to an email of 11 January 2021 from the Chair of the Faculty and the Provost, that the report on gift processes “recommends instating a Gift Acceptance Committee”, and that the president had formed a group to advise on implementing the recommendations; the president had written on 3 December 2020 that implementation of a separate set of whistleblowing recommendations was “now complete or well underway.”
 
-Caveat that must travel with it: A recommendation and a group to advise on implementation, as of January 2021, not completed implementation. Added on 23 December 2026: MIT News wrote on 10 February 2022 that the recommendations of the two committees “are now being implemented”; it does not say which had been carried out (see M-22). The committees’ reports were not read.
+Caveat that must travel with it: A recommendation and a group to advise on implementation, as of January 2021, not completed implementation. MIT News wrote on 10 February 2022 that the recommendations of the two committees “are now being implemented”; it does not say which had been carried out (see M-22). The committees’ reports were not read.
 
 Also rests on: tech-2021-committees, mit-2022-reif-steps-down
 

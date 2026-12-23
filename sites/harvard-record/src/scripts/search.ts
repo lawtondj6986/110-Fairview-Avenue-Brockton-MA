@@ -5,12 +5,15 @@
  * reader without it reaching the site's logs.
  */
 import { fold, queryTerms, unpackGaps } from './search-words';
+import { sentences } from '../lib/text';
 
-type Kind = 'p' | 'c' | 's' | 'g' | 'l' | 'h' | 'q';
+type Kind = 'n' | 'p' | 'c' | 's' | 'g' | 'l' | 'h' | 'q';
 interface Doc { t: string; u: string; k: Kind; d: string; ft: string; fd: string }
 interface Index { docs: Doc[]; vocab: string[]; post: string[] }
 
 const KINDS: { k: Kind; label: string; one: string; many: string }[] = [
+  // First, so that a search for a name opens on the entry that carries the person's response.
+  { k: 'n', label: 'People and bodies named', one: 'entry in the named index', many: 'entries in the named index' },
   { k: 'p', label: 'Pages', one: 'page', many: 'pages' },
   { k: 'c', label: 'Ledger rows', one: 'ledger row', many: 'ledger rows' },
   { k: 's', label: 'Sources', one: 'source', many: 'sources' },
@@ -20,7 +23,6 @@ const KINDS: { k: Kind; label: string; one: string; many: string }[] = [
   { k: 'q', label: 'Questions', one: 'question', many: 'questions' },
 ];
 const PER_GROUP = 6;   // shown per kind until the reader asks for the rest
-const SNIPPET = 260;   // characters of summary shown
 
 const input = document.getElementById('q') as HTMLInputElement;
 const form = document.getElementById('search-form') as HTMLFormElement;
@@ -95,16 +97,20 @@ function marked(text: string, terms: string[]): DocumentFragment {
   return frag;
 }
 
-/** A summary short enough to scan: the part around the first typed word, cut at word boundaries. */
-function snippet(text: string, terms: string[]): string {
-  if (text.length <= SNIPPET) return text;
-  const f = fold(text);
-  const first = Math.min(...terms.map((t) => f.indexOf(t)).filter((n) => n >= 0), Infinity);
-  let start = Number.isFinite(first) && first > SNIPPET * 0.6 ? Math.max(0, first - 80) : 0;
-  if (start > 0) { const sp = text.indexOf(' ', start); start = sp === -1 ? start : sp + 1; }
-  let end = Math.min(text.length, start + SNIPPET);
-  if (end < text.length) { const sp = text.lastIndexOf(' ', end); if (sp > start) end = sp; }
-  return (start > 0 ? '… ' : '') + text.slice(start, end).replace(/[,;:]$/, '') + (end < text.length ? ' …' : '');
+/**
+ * The summary shown under a result, in whole sentences only. The first sentence is always given whole: for a
+ * ledger row that is the first sentence of its caveat, which is where a response or a limit is stated. If
+ * the typed words occur in a later sentence, that sentence follows, whole. Nothing is cut at a character
+ * count, so a summary never stops inside a sentence or inside a quotation. An entry in the named index is
+ * given in full.
+ */
+function snippet(d: Doc, terms: string[]): string {
+  if (d.k === 'n') return d.d;
+  const all = sentences(d.d);
+  if (all.length <= 1) return d.d;
+  const hit = all.findIndex((s, i) => i > 0 && terms.some((t) => fold(s).includes(t)));
+  if (hit === -1 || terms.some((t) => fold(all[0]).includes(t))) return all[0];
+  return `${all[0]}${hit > 1 ? ' …' : ''} ${all[hit]}`;
 }
 
 function item(d: Doc, terms: string[]): HTMLLIElement {
@@ -121,7 +127,7 @@ function item(d: Doc, terms: string[]): HTMLLIElement {
     a.append(b, marked(d.t.slice(ref[0].length), terms));
   } else a.append(marked(d.t, terms));
   li.append(a);
-  if (d.d) { const p = document.createElement('p'); p.append(marked(snippet(d.d, terms), terms)); li.append(p); }
+  if (d.d) { const p = document.createElement('p'); p.append(marked(snippet(d, terms), terms)); li.append(p); }
   const path = document.createElement('span');
   path.className = 'sr-path';
   path.textContent = d.u;
@@ -268,6 +274,7 @@ function fromAddress(): string {
   return (hash ?? new URLSearchParams(location.search).get('q') ?? '').trim();
 }
 
-document.querySelectorAll<HTMLElement>('[data-js-only]').forEach((e) => { e.hidden = false; });
+// The stylesheet already shows these from first paint (see index-pages.css); from here on `hidden` is in charge.
+document.querySelectorAll<HTMLElement>('[data-js-only]').forEach((e) => { e.hidden = false; e.removeAttribute('data-js-only'); });
 const initial = fromAddress();
 if (initial) { input.value = initial; run(); }

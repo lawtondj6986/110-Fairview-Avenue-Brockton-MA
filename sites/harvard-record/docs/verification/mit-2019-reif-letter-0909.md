@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (2)
 
-### M-25 · Verified implementation · graded A1
+### M-25 · Documented activity · graded A1
 
 > MIT’s president wrote on 9 September 2019: “Last Saturday, we retained the law firm Goodwin Procter to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” He wrote that the firm had been asked to explore all donations received by MIT, including “any donations that may have been received at the direction of Jeffrey Epstein”, and that such an investigation “will take time, on the order of a month.” MIT News reported on 31 October 2019 that the firm had told the Executive Committee of the MIT Corporation that its work in conducting interviews and reviewing documents “is nearly complete”. MIT published the findings on 10 January 2020.
 

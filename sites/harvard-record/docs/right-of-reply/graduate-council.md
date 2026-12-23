@@ -38,7 +38,7 @@ It also states what the record does not say:
 ## The individual statements and their sources
 
 1. On 13 March 2026 a group including two Kennedy School professors and several student leaders filed a formal proposal under Harvard’s denaming policy to remove Wexner’s name from the school’s building; earlier that week the Harvard Graduate Council passed a resolution calling for a transparent, time-bound review.
-   - The site classes this as: confirmed by an official finding.
+   - The site classes this as: documented activity.
    - It adds this caveat: The Graduate Council resolution did not call directly for removal. Dates derived from the article’s weekdays; the page’s metadata gives Sunday 15 March 2026 as its publication date and its web address is dated 16 March, and the dates of the events are the same on either reading.
    - Source: Harvard Kennedy School Faculty, Students File Denaming Proposal for Wexner Building (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/3/16/wexner-denaming-proposal-filed/
 

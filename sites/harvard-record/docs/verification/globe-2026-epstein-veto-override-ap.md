@@ -35,7 +35,7 @@ Caveat that must travel with it: The article does not name the bill, give its de
 
 **1. /document-releases/**
 
-> December 2026, Congress. The Associated Press reported, in an article the Boston Globe carried on 18 December 2026, that Congress had overridden the President’s veto of a bill on the release of further Epstein files. It gave the margins as “the House’s 415-5 vote and the Senate’s 98-1 vote” and noted that a bill passed over a veto by two-thirds of both chambers becomes law. It reported that the President had said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims”. The article does not name the bill, does not give its deadlines or say which records it covers, and does not mention Harvard. The sources checked record no release made under it.
+> December 2026 Congress The Associated Press reported, in an article the Boston Globe carried on 18 December 2026, that Congress had overridden the President’s veto of a bill on the release of further Epstein files. It gave the margins as “the House’s 415-5 vote and the Senate’s 98-1 vote” and noted that a bill passed over a veto by two-thirds of both chambers becomes law. It reported that the President had said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims”. The article does not name the bill, does not give its deadlines or say which records it covers, and does not mention Harvard. The sources checked record no release made under it.
 
 - [ ] Supported by the document as written.
 
@@ -47,7 +47,7 @@ Caveat that must travel with it: The article does not name the bill, give its de
 
 **3. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. As of 17 June 2026, the date of the latest article that reports on the matter, no source we found reports a published report, interim findings or a completion date; a search of the Crimson to 22 December 2026 found nothing later.
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 22 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
 
 - [ ] Supported by the document as written.
 

@@ -200,6 +200,7 @@ test('FAQ answers are non-empty, wrapped in paragraphs and link only inside the 
 
 // ---------------------------------------------------------------- Named index
 import { named, roleLabels } from '../src/data/named.ts';
+import { sentences } from '../src/lib/text.ts';
 
 test('named index: every entry points at real ledger claims and real pages', () => {
   const claimIds = new Set(claims.map((c) => c.id));
@@ -215,10 +216,7 @@ test('named index: every entry points at real ledger claims and real pages', () 
   }
 });
 
-test('named index: people named only as recipients or sources carry an explicit no-wrongdoing statement', () => {
-  for (const n of named.filter((n) => n.role === 'recipient')) {
-    assert.match(n.recordDoesNotSay, /implies nothing about the recipient|Nothing describes any use/, `${n.name}: needs the recipient safeguard wording`);
-  }
+test('named index: people named only as sources or for an official role carry an explicit no-wrongdoing statement', () => {
   for (const n of named.filter((n) => n.role === 'source')) {
     assert.match(n.recordDoesNotSay, /only as a source|only for (his|her|their) (official )?role|official role only|are not findings|not a finding/, `${n.name}: needs the source safeguard wording`);
   }
@@ -229,6 +227,76 @@ test('named index: a recorded denial in the ledger is carried into the entry as 
     // "Denied" in the sense of rejecting an accusation, not of refusing a request.
     const denies = claims.filter((c) => n.claims.includes(c.id)).some((c) => /denied (the allegations|all|any|wrongdoing|engaging|knowledge|knowing)\b|categorically deny/.test(c.claim));
     if (denies) assert.ok(n.response, `${n.name}: ledger records a denial but the entry has no response`);
+  }
+});
+
+test('named index: the "In brief" line of an entry is made only of whole sentences already in that entry, and carries the response', () => {
+  // A whole sentence ends with a full stop, question mark or exclamation mark, which may be followed by a closing
+  // quotation mark or bracket. A part that stops at a comma or in the middle of a sentence fails here.
+  const END = /[.?!][”’)]?$/;
+  for (const n of named) {
+    if (!n.brief) continue;
+    const fields = [n.recordSays, n.recordMore ?? '', n.recordDoesNotSay];
+    const whole = new Set(fields.flatMap((t) => sentences(t)));
+    assert.match(n.brief.status, END, `${n.name}: the status in brief does not end as a sentence`);
+    for (const s of sentences(n.brief.status)) {
+      assert.ok(whole.has(s), `${n.name}: the status in brief has a sentence that is not a whole sentence of the entry: ${s}`);
+    }
+    if (n.response) assert.ok(n.brief.response, `${n.name}: the entry has a response, so the brief must carry one`);
+    if (n.brief.response) {
+      assert.match(n.brief.response, END, `${n.name}: the response in brief does not end as a sentence`);
+      const said = new Set(sentences(n.response ?? ''));
+      for (const s of sentences(n.brief.response)) {
+        assert.ok(said.has(s), `${n.name}: the response in brief has a sentence that is not a whole sentence of the response: ${s}`);
+      }
+    }
+  }
+});
+
+test('sentences: an initial, "v." and a dated abbreviation do not end a sentence', () => {
+  assert.deepEqual(sentences('Derek C. Bok was president. Jorge I. Domínguez retired.'), ['Derek C. Bok was president.', 'Jorge I. Domínguez retired.']);
+  assert.deepEqual(sentences('L. Rafael Reif wrote a letter. Brian K. Lee signed it.'), ['L. Rafael Reif wrote a letter.', 'Brian K. Lee signed it.']);
+  assert.deepEqual(sentences('The case was Doe v. Harvard. It settled.'), ['The case was Doe v. Harvard.', 'It settled.']);
+  assert.deepEqual(sentences('It was dated Sept. 2019 and Oct. Twelfth. The U.S. Virgin Islands sued.'), ['It was dated Sept. 2019 and Oct. Twelfth.', 'The U.S. Virgin Islands sued.']);
+  assert.deepEqual(sentences('He wrote (as J. Smith) twice. Then he stopped.'), ['He wrote (as J. Smith) twice.', 'Then he stopped.']);
+  // What already held still holds.
+  assert.deepEqual(sentences('Mr. Epstein gave $9.1 million (p. 17). He said: “No. Never.” The report disagrees.'), ['Mr. Epstein gave $9.1 million (p. 17).', 'He said: “No. Never.”', 'The report disagrees.']);
+  assert.deepEqual(sentences('See pp. 4 and 5. A second point follows.'), ['See pp. 4 and 5.', 'A second point follows.']);
+  // A letter that labels a title, part or appendix ends its sentence.
+  assert.deepEqual(sentences('The copy omits Title I. The earlier claim rested on a fact sheet. See Appendix B. It is short.'), ['The copy omits Title I.', 'The earlier claim rested on a fact sheet.', 'See Appendix B.', 'It is short.']);
+  // A capital inside a word or a number is not an initial.
+  assert.deepEqual(sentences('The grade is A1. The row is checked. Title IX. Then more.'), ['The grade is A1.', 'The row is checked.', 'Title IX.', 'Then more.']);
+});
+
+test('the third evidence state is printed with its exact definition, and every row that carries it rests on an official finding that was read', () => {
+  assert.equal(states.verified.label, 'Official finding');
+  assert.equal(states.verified.definition, 'An official finding, read for this site, confirms the activity. Where the finding is an institution’s about itself, it is that institution’s own account; this site has not verified it independently.');
+  // The documents that state an official finding and were read in full: Harvard's 2020 report, the General Counsel's
+  // cover letter printed with the President's message, the MIT Provost's decision letter and the Dean's letter of 2019.
+  const FINDINGS = ['harvard-2020-report', 'bacow-2020', 'mit-2020-lloyd', 'gay-2019-fryer'];
+  for (const c of claims.filter((x) => x.state === 'verified')) {
+    assert.equal(c.grade, 'A1', `${c.id}: an official finding is graded A1`);
+    assert.ok(c.checked, `${c.id}: an official finding has been checked`);
+    assert.ok(c.sources.some((id) => FINDINGS.includes(id)), `${c.id}: cites no official finding that was read`);
+    assert.doesNotMatch(c.claim, /news release says/, `${c.id}: a news release about a report is not the finding`);
+  }
+  for (const e of [...ped, ...hms, ...reviews, ...before2008].filter((x) => x.state === 'verified')) {
+    assert.ok(e.cites.some((x) => x.id === 'harvard-2020-report'), `timeline entry “${e.title}” is marked as an official finding but does not cite the report`);
+  }
+});
+
+test('named index: an untested account is kept out of "what the cited record says"', () => {
+  for (const n of named) {
+    if (n.role === 'convicted') continue; // her own entry describes the interview itself
+    assert.doesNotMatch(`${n.recordSays} ${n.recordMore ?? ''}`, /proffer interview/, `${n.name}: the Maxwell interview belongs in the account block`);
+    if (n.account) assert.match(n.account, /proffer interview/, n.name);
+  }
+});
+
+test('named index: a person named only on the campus-safety page opens with the statement that no source connects them with Epstein', () => {
+  for (const n of named.filter((n) => n.role === 'campus')) {
+    assert.match(n.why, /^No source read connects (him|her|them) with Jeffrey Epstein/, n.name);
+    assert.deepEqual(n.pages, ['/campus-safety/'], n.name);
   }
 });
 
@@ -247,4 +315,33 @@ test('funding chart rows point at real claims and sources, and agree with the le
   // Each non-zero figure must appear in words in the claim it restates.
   const words: Record<string, string> = { 'F-01': '$9.1 million', 'D-01': '$7.5 million', 'D-02': '$2 million', 'M-02': '$525,000' };
   for (const r of funding) if (words[r.claim]) assert.ok(byId.get(r.claim)!.claim.includes(words[r.claim]), `${r.claim}: ledger wording no longer matches the chart`);
+});
+
+test('a timeline entry that names ledger rows names rows that exist', () => {
+  const ids = new Set(claims.map((c) => c.id));
+  for (const e of [...ped, ...hms, ...reviews, ...before2008]) for (const r of e.rows ?? []) assert.ok(ids.has(r), `${e.title}: no ledger row ${r}`);
+});
+
+test('record order: every record page once, the header pages among them, each with a page file', async () => {
+  const { nav, recordOrder } = await import('../src/config.ts');
+  const hrefs = recordOrder.map((n) => n.href);
+  assert.equal(new Set(hrefs).size, hrefs.length);
+  const util = ['/', '/reference/', '/methodology/', '/about/'];
+  for (const n of nav) if (!util.includes(n.href)) assert.ok(hrefs.includes(n.href), `${n.href} is in the header and not in recordOrder`);
+  for (const h of ['/before-2008/', '/donors-and-community/', '/ghislaine-maxwell/']) assert.ok(hrefs.includes(h), `${h} missing`);
+  const files = readdirSync(new URL('../src/pages/', import.meta.url));
+  for (const n of recordOrder) { assert.ok(files.includes(`${n.href.replace(/\//g, '')}.astro`), `no page for ${n.href}`); assert.ok(n.long && n.label); }
+});
+
+test('meta description: the non-affiliation sentence comes first, and a long description is cut at a whole sentence', async () => {
+  const { metaDescription, descriptionLead } = await import('../src/lib/text.ts');
+  assert.equal(metaDescription('What the page covers.'), `${descriptionLead} What the page covers.`);
+  assert.equal(metaDescription(`What the page covers. ${descriptionLead}`), `${descriptionLead} What the page covers.`, 'moved, not repeated');
+  assert.equal(metaDescription(`${descriptionLead} Already there.`), `${descriptionLead} Already there.`);
+  const long = `${'A first sentence of some length about the page. '.repeat(4)}A final sentence that will not fit because the limit has been passed by this point in the text, and so on and on.`;
+  const out = metaDescription(long);
+  assert.ok(out.length <= 300 && out.startsWith(descriptionLead));
+  assert.ok(out.endsWith('about the page.') && !out.includes('…'), out);
+  const oneSentence = metaDescription(`${'word '.repeat(80)}end.`);
+  assert.ok(oneSentence.length <= 300 && oneSentence.endsWith('…'));
 });

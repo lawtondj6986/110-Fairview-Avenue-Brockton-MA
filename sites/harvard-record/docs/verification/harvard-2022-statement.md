@@ -17,7 +17,7 @@
 
 ## Ledger claims resting on this source (2)
 
-### S-11 · Verified implementation · graded A1
+### S-11 · Documented activity · graded A1
 
 > On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.
 
@@ -30,7 +30,7 @@ Also rests on: crimson-2022-comaroff
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### S-12 · Verified implementation · graded A2
+### S-12 · Documented activity · graded A2
 
 > In August 2024 three graduate students who had sued the University over its handling of the allegations settled, and the case was dismissed with prejudice by agreement.
 

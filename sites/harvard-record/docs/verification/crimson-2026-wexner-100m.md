@@ -22,7 +22,7 @@
 
 > Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
 
-Caveat that must travel with it: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. Caveat added on 22 December 2026: the Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift.
+Caveat that must travel with it: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift.
 
 Also rests on: crimson-2020-wexner-l-brands
 
@@ -35,7 +35,7 @@ Also rests on: crimson-2020-wexner-l-brands
 
 > The Crimson reported on 10 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.
 
-Caveat that must travel with it: The label is wording in an internal government document as reported by the Crimson, not a charge or finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document. Must always travel with his denial and the “limited evidence” email.
+Caveat that must travel with it: He denies wrongdoing and has not been charged, and a second FBI email of the same day cited “limited evidence”; the label is wording in an internal government document as reported by the Crimson, not a charge or a finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document.
 
 Also rests on: crimson-2026-wexner-coconspirator, crimson-2026-wexner-reacts
 
@@ -44,7 +44,7 @@ Also rests on: crimson-2026-wexner-coconspirator, crimson-2026-wexner-reacts
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### P-06 · Verified implementation · graded A2
+### P-06 · Documented activity · graded A2
 
 > On 17 June 2026 the Kennedy School’s dean announced that Harvard’s Office of the President had determined that “the University’s legal obligations prohibit such a denaming”; the proposal was turned down at the first stage and was not examined by a school committee.
 

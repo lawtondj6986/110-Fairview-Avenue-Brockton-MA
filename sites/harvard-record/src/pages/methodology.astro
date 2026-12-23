@@ -5,6 +5,12 @@ import State from '../components/State.astro';
 import Callout from '../components/Callout.astro';
 import { grades, states, type Grade as G, type EvidenceState } from '../data/grades';
 import { sources } from '../data/sources';
+import { claims } from '../data/claims';
+// Counted from the ledger, so that the sentence cannot fall out of step with it.
+const b2 = claims.filter((c) => c.grade === 'B2').map((c) => c.id);
+const numberWords = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
+const b2Count = numberWords[b2.length] ?? String(b2.length);
+const b2List = b2.length > 1 ? `${b2.slice(0, -1).join(', ')} and ${b2[b2.length - 1]}` : b2.join('');
 const order: G[] = ['A1', 'A2', 'B1', 'B2'];
 const stateOrder: EvidenceState[] = ['intent', 'activity', 'verified', 'none'];
 const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson-2020-report', 'crimson-2026-hms-rating', 'raskin-2026', 'cnn-2026-thakuria', 'cnn-2026-donations', 'mit-2020-report', 'mit-2020-lloyd', 'usvi-2022-settlement', 'gina-statute', 'gay-2019-fryer', 'harvard-2022-statement'];
@@ -12,9 +18,9 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
 <Base
   terms
   title="Methodology and sourcing standards"
-  description="How this site grades its sources from A1 to B2, how it separates stated intent from documented activity and verified implementation, and the primary sources it relies on."
+  description="How this site grades its sources from A1 to B2, how it separates stated intent from documented activity and official finding, and the primary sources it relies on."
   eyebrow="Standards"
-  lede="Every claim on this site carries a source, and every source carries a grade. This page explains the grades, the rules for writing about people, and what the site will not do."
+  lede="Every claim on the record pages carries a source, and every source carries a grade. The glossary, law explainers and guides are general explanations; the status page counts the statements in them that still await a check against an official text. This page explains the grades, the rules for writing about people, and what the site will not do."
   reviewed="2026-12-23"
 >
   <h2 id="grades">Reliability grades</h2>
@@ -35,7 +41,7 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
   </div>
   <p>Three rules follow from the grades.</p>
   <ul>
-    <li>A factual claim about a named living person rests on an A1 or A2 source wherever one was found. Four ledger rows rest only on a second-hand account (G-09, G-25, P-32 and X-22): the ledger grades each B2 and labels it second-hand, and the sentence on the page says so (“second-hand” or “as relayed by”). Elsewhere, where one outlet relays another’s reporting, the rule is that the sentence names both.</li>
+    <li>A factual claim about a named living person rests on an A1 or A2 source wherever one was found. {b2Count} ledger rows rest only on a second-hand account ({b2List}): the ledger grades each B2 and labels it second-hand, and the sentence on the page says so (“second-hand” or “as relayed by”). Elsewhere, where one outlet relays another’s reporting, the rule is that the sentence names both.</li>
     <li>A primary record of an allegation, such as a complaint or a congressional letter, is graded A1 for what it says and is always described as an allegation or assertion.</li>
     <li>When a well-sourced article relays a weaker account, the weaker grade applies to that account.</li>
   </ul>
@@ -76,85 +82,6 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
       still that newspaper’s report.
     </p>
   </Callout>
-  <p>
-    <strong>A sweep of one newspaper.</strong> On 22 December 2026 the Harvard Crimson’s coverage was checked for
-    anything this site had missed. The Crimson’s own site index lists 4,457 articles published between 1 September
-    2025 and that date. All but three were searched for Epstein’s name; the three are interactive election and
-    sports pages that could not be opened. One hundred mention Jeffrey Epstein: 69 news
-    articles, 24 opinion pieces and seven other pages. Fifty-one were already in the
-    <a href="/sources/">source register</a>, and four news articles were added that day, which makes 55. The
-    remaining 16 news articles and the seven other pages (three magazine pieces, an arts profile, a blog post, a photo essay and a one-paragraph topic page) were read or, in two cases, checked for the passage that mentions Epstein. None of
-    them is used as a source: each either adds no fact about Harvard and Epstein or reports matters that this site
-    has decided not to carry. Twenty-two opinion pieces were listed but were not used as sources
-    of fact. The two items from the opinion section that are in the register are published letters, cited only as
-    the statements of their signatories. No Crimson news article dated after 16 November 2026 mentions Epstein.
-    Publication dates were taken from each page’s own metadata. A Crimson web address often carries a date one day
-    later than the day of publication, and where a register entry had followed the web address it was corrected.
-  </p>
-  <p>
-    <strong>A second sweep, of 2019 to 2021.</strong> On 22 December 2026 the Crimson’s coverage of the period of
-    Harvard’s first review was checked in the same way. The Crimson’s own site index lists 7,332 articles published
-    between 1 July 2019 and 31 December 2021. The full text of every one was searched for Epstein’s name on that
-    day. Fifty-five mention Jeffrey Epstein. Fifteen were already in the <a href="/sources/">source register</a>.
-    Of the 40 others, 14 are news articles; all 14 were read in full, and seven are now cited. Twenty-one are
-    opinion pieces, which were listed and were not used as sources of fact. The other five (two magazine pieces,
-    two arts pieces and one sports article) were read and are not used. The sweep found no Crimson news article in
-    the period, beyond those already cited, on the cost or the outcome of Harvard’s review. What it did not cover:
-    three index entries that lead to interactive survey pages at another address, which were not opened; text that
-    the Crimson’s pages load by script, such as embedded posts and some captions; and any article that does not
-    use Epstein’s name, which a search for the name cannot find.
-  </p>
-  <p>
-    <strong>A third sweep, of 2022 to 2026.</strong> On 23 December 2026 the Crimson’s coverage of the years since
-    2022 was checked in the same way. This sweep takes in the period of the first one. The Crimson’s own site index
-    lists 15,971 articles published between 1 January 2022 and 22 December 2026. The full text of every one was
-    searched on 23 December 2026 for Epstein’s name and, separately, for the matters this site records as open, so
-    that an article that does not use his name could still be found. One hundred and ten mention Jeffrey Epstein.
-    Fifty-seven were already in the <a href="/sources/">source register</a>. Of the 53 others, 22 are news articles;
-    all 22 were read in full, and two are now cited. Four further news articles that do not mention Epstein, found
-    by the separate search for Section 117 and foreign gifts, are also now cited, which makes six. Twenty-three are
-    opinion pieces, which were listed and were not used as sources of fact. The other eight were read and are not
-    used. What the sweep did not cover: 28 index entries that carry no article metadata, and 362 pages with fewer
-    than 2,500 characters of text, among them banners, photo essays and short pages that lead to interactive
-    features at another address, which was not opened; text that the Crimson’s pages load by script; and anything
-    reported only elsewhere, because no source other than the Crimson was searched. The sweep found one outcome: the
-    Crimson reported that the U.S. Department of Education’s inquiry of 2020 was closed in December 2024, and the
-    <a href="/harvard-reviews/#section-117-2020">page on Harvard’s reviews</a> was corrected. For four other open
-    matters the Crimson reports no outcome. For Harvard’s second review, the latest Crimson news articles that
-    describe it as open are dated 11 and 17 June 2026, and the latest Crimson news article that mentions Epstein
-    at all is dated 16 November 2026. For the investigation concerning Professor Nowak, the latest article is
-    dated 9 October 2026. For the Kennedy School’s working group, the latest is the article of 16 November 2026 that
-    reported it. For the request made to the Justice Department in November 2025, the last Crimson news article
-    that refers to it is dated 11 June 2026. Each of these is an absence in one newspaper’s articles to 22 December
-    2026. None is a statement that nothing has happened.
-  </p>
-  <p>
-    <strong>A sweep of three other outlets, 2019 to 2026.</strong> On 23 December 2026 the same check was made of
-    The Tech, which is MIT’s student newspaper, of Harvard Magazine, and of MIT News, which is MIT’s own news
-    office. The whole text of each page was searched for Epstein’s name, and pages about other people of that
-    surname were set aside. The Tech: its issue index and section listings give 2,772 articles dated 20 January 2019
-    to 16 December 2026. Of these, 2,766 were fetched; six timed out twice and were not read. Sixty-eight mention
-    Jeffrey Epstein. Nine were already in the <a href="/sources/">source register</a>. Of the 59 others, 28 are news
-    articles, 30 are opinion pieces and one is a personal reflection; 18 were read in full and 41 at the passages
-    that mention him. Four are now cited. Harvard Magazine: 3,476 pages listed in its sitemap were fetched, of which
-    3,298 were published from 2019 to 2026. Twenty-four mention Jeffrey Epstein. Nine were already in the register.
-    Of the 15 others, six were read in full and nine at the passages that mention him. Two are now cited. MIT News:
-    all 8,349 items listed for 2019 to 22 December 2026 were fetched. Nineteen mention Jeffrey Epstein. Nine were
-    already in the register. Of the ten others, six were read in full and four at the passages that mention him.
-    Four are now cited. That makes ten new entries in the register. Opinion pieces were listed and were not used
-    as sources of fact. The Tech’s pages carry no publication metadata, and its articles are dated by the date
-    printed under the byline. What the sweep did not cover: the six pages of The Tech that timed out; The Tech’s PDF
-    editions, so anything printed without a web page; MIT pages outside news.mit.edu, among them letters of MIT’s
-    president and provost published elsewhere, the reports of its faculty committees and the Media Lab’s own pages;
-    statements that The Tech quotes from other sites, which were read only as quoted; Harvard Magazine’s class notes
-    and obituaries, which its sitemap does not list; text that pages load by script; and any article that does not
-    use Epstein’s name. The sweep found these absences. No MIT News item published after 10 February 2022 mentions
-    Jeffrey Epstein. None of the items read in the three outlets reports the cost of either of Harvard’s reviews.
-    Harvard Magazine reports no outcome of Harvard’s second review; the last of its items that mentions Jeffrey
-    Epstein is dated 10 June 2026. Each of these is an absence in what was searched on 23 December 2026. None is a
-    statement that nothing has happened.
-  </p>
-
   <h2 id="rules">Editorial rules</h2>
   <ul>
     <li><strong>Public sources only.</strong> No leaked or private material. Two articles behind a paywall could be read only in part; the pages that use them say so in the sentence, and the status page lists them.</li>
@@ -163,6 +90,67 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
     <li><strong>Absence is stated as absence.</strong> “No record found” means we did not find one.</li>
     <li><strong>Unofficial document mirrors and wikis are not cited.</strong> Where a document from the Justice Department release is discussed, it is cited through established reporting until the original can be linked.</li>
     <li><strong>People named only as recipients or bystanders</strong> are named when the cited reporting names them, and the text says plainly that no wrongdoing is implied.</li>
+  </ul>
+
+  <h2 id="searched">What was searched, and what was not</h2>
+  <p>
+    Four searches were made on 22 and 23 December 2026 for anything this site had missed. Each is set out below in
+    the same order: the outlet, the period, how many items were searched, how many mention Jeffrey Epstein, how
+    many are now cited, and what the search did not cover. Opinion pieces were listed and were not used as sources
+    of fact. Each absence reported here is an absence in what was searched on that day. None is a statement that
+    nothing has happened.
+  </p>
+  <p>
+    <strong>How to read “in the sources searched to 22 December 2026 (latest report: …)”.</strong> Where a page says
+    that no outcome appears in the sources searched, it gives two dates. The first is the day up to which the
+    sources were searched. The second is the date of the latest report found on that matter, so that a reader can
+    see how old the newest information is. Where a page says “the sources read” and gives only the date of the
+    latest report, the matter was not searched for again after that report was read.
+  </p>
+
+  <h3 id="sweep-1">1. The Harvard Crimson, 1 September 2025 to 22 December 2026</h3>
+  <ul>
+    <li><strong>Searched:</strong> the Crimson’s own site index lists 4,457 articles. All but three were searched for Epstein’s name on 22 December 2026; the three are interactive election and sports pages that could not be opened.</li>
+    <li><strong>Mention Epstein:</strong> 100, of which 69 are news articles, 24 opinion pieces and seven other pages.</li>
+    <li><strong>Now cited:</strong> 55. Fifty-one were already in the <a href="/sources/">source register</a>, and four news articles were added that day. The two items from the opinion section that are in the register are published letters, cited only as the statements of their signatories.</li>
+    <li><strong>Read and not used:</strong> the remaining 16 news articles and the seven other pages (three magazine pieces, an arts profile, a blog post, a photo essay and a one-paragraph topic page) were read or, in two cases, checked for the passage that mentions Epstein. None is used: each either adds no fact about Harvard and Epstein, or concerns people or allegations outside the limits set out under <a href="#rules">Editorial rules</a>. Twenty-two opinion pieces were listed and not used.</li>
+    <li><strong>Found:</strong> no Crimson news article dated after 16 November 2026 mentions Epstein.</li>
+    <li><strong>Dates:</strong> publication dates were taken from each page’s own metadata. A Crimson web address often carries a date one day later than the day of publication, and where a register entry had followed the web address it was corrected.</li>
+  </ul>
+
+  <h3 id="sweep-2">2. The Harvard Crimson, 1 July 2019 to 31 December 2021</h3>
+  <ul>
+    <li><strong>Searched:</strong> the Crimson’s own site index lists 7,332 articles. The full text of every one was searched for Epstein’s name on 22 December 2026.</li>
+    <li><strong>Mention Epstein:</strong> 55.</li>
+    <li><strong>Now cited:</strong> fifteen were already in the register. Of the 40 others, 14 are news articles; all 14 were read in full, and seven are now cited.</li>
+    <li><strong>Read and not used:</strong> 21 opinion pieces, listed only; and five others (two magazine pieces, two arts pieces and one sports article), read and not used.</li>
+    <li><strong>Found:</strong> no Crimson news article in the period, beyond those already cited, on the cost or the outcome of Harvard’s review.</li>
+    <li><strong>Not covered:</strong> three index entries that lead to interactive survey pages at another address, which were not opened; text that the Crimson’s pages load by script, such as embedded posts and some captions; and any article that does not use Epstein’s name, which a search for the name cannot find.</li>
+  </ul>
+
+  <h3 id="sweep-3">3. The Harvard Crimson, 1 January 2022 to 22 December 2026</h3>
+  <ul>
+    <li><strong>Searched:</strong> the Crimson’s own site index lists 15,971 articles. This search takes in the period of the first one. The full text of every article was searched on 23 December 2026 for Epstein’s name and, separately, for the matters this site records as open, so that an article that does not use his name could still be found.</li>
+    <li><strong>Mention Epstein:</strong> 110.</li>
+    <li><strong>Now cited:</strong> fifty-seven were already in the register. Of the 53 others, 22 are news articles; all 22 were read in full, and two are now cited. Four further news articles that do not mention Epstein, found by the separate search for Section 117 and foreign gifts, are also now cited, which makes six added.</li>
+    <li><strong>Read and not used:</strong> 23 opinion pieces, listed only; and eight others, read and not used.</li>
+    <li><strong>Found:</strong> one outcome. The Crimson reported that the U.S. Department of Education’s inquiry of 2020 was closed in December 2024, and the <a href="/harvard-reviews/#section-117-2020">page on Harvard’s reviews</a> was corrected. For four other open matters the Crimson reports no outcome. For Harvard’s second review, the latest Crimson news articles that describe it as open are dated 11 and 17 June 2026, and the latest Crimson news article that mentions Epstein at all is dated 16 November 2026. For the investigation concerning Professor Nowak, the latest article is dated 9 October 2026. For the Kennedy School’s working group, the latest is the article of 16 November 2026 that reported it. For the request made to the Justice Department in November 2025, the last Crimson news article that refers to it is dated 11 June 2026.</li>
+    <li><strong>Not covered:</strong> 28 index entries that carry no article metadata, and 362 pages with fewer than 2,500 characters of text, among them banners, photo essays and short pages that lead to interactive features at another address, which was not opened; text that the Crimson’s pages load by script; and anything reported only elsewhere, because no source other than the Crimson was searched.</li>
+  </ul>
+
+  <h3 id="sweep-4">4. The Tech, Harvard Magazine and MIT News, 2019 to 2026</h3>
+  <p>
+    On 23 December 2026 the same check was made of The Tech, which is MIT’s student newspaper, of Harvard Magazine,
+    and of MIT News, which is MIT’s own news office. The whole text of each page was searched for Epstein’s name,
+    and pages about other people of that surname were set aside.
+  </p>
+  <ul>
+    <li><strong>The Tech.</strong> Searched: its issue index and section listings give 2,772 articles dated 20 January 2019 to 16 December 2026; 2,766 were fetched, and six timed out twice and were not read. Mention Epstein: 68. Nine were already in the register. Of the 59 others, 28 are news articles, 30 are opinion pieces and one is a personal reflection; 18 were read in full and 41 at the passages that mention him. Now cited: four more. The Tech’s pages carry no publication metadata, and its articles are dated by the date printed under the byline.</li>
+    <li><strong>Harvard Magazine.</strong> Searched: 3,476 pages listed in its sitemap were fetched, of which 3,298 were published from 2019 to 2026. Mention Epstein: 24. Nine were already in the register. Of the 15 others, six were read in full and nine at the passages that mention him. Now cited: two more.</li>
+    <li><strong>MIT News.</strong> Searched: all 8,349 items listed for 2019 to 22 December 2026 were fetched. Mention Epstein: 19. Nine were already in the register. Of the ten others, six were read in full and four at the passages that mention him. Now cited: four more.</li>
+    <li><strong>Together:</strong> ten new entries in the register.</li>
+    <li><strong>Found:</strong> no MIT News item published after 10 February 2022 mentions Jeffrey Epstein. None of the items read in the three outlets reports the cost of either of Harvard’s reviews. Harvard Magazine reports no outcome of Harvard’s second review; the last of its items that mentions Jeffrey Epstein is dated 10 June 2026.</li>
+    <li><strong>Not covered:</strong> the six pages of The Tech that timed out; The Tech’s PDF editions, so anything printed without a web page; MIT pages outside news.mit.edu, among them letters of MIT’s president and provost published elsewhere, the reports of its faculty committees and the Media Lab’s own pages; statements that The Tech quotes from other sites, which were read only as quoted; Harvard Magazine’s class notes and obituaries, which its sitemap does not list; text that pages load by script; and any article that does not use Epstein’s name.</li>
   </ul>
 
   <h2 id="primary">Principal sources</h2>

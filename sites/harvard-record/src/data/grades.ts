@@ -35,8 +35,8 @@ export const states: Record<EvidenceState, { label: string; definition: string }
     definition: 'A record shows that something was done: a payment, a visit, a shipment, an order.',
   },
   verified: {
-    label: 'Verified implementation',
-    definition: 'An official finding or an independent result confirms the activity and what it produced.',
+    label: 'Official finding',
+    definition: 'An official finding, read for this site, confirms the activity. Where the finding is an institution’s about itself, it is that institution’s own account; this site has not verified it independently.',
   },
   none: {
     label: 'Nothing on record',

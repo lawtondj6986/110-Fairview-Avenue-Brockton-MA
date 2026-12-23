@@ -24,7 +24,7 @@
 
 > The Crimson reported on 8 April 2026, citing attendees of a closed-door session of the Faculty of Arts and Sciences held on 7 April, that President Alan Garber said a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”
 
-Caveat that must travel with it: Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. As of 9 October 2026, the date of the latest article that reports on the matter (the article cited at H-27), no source checked confirms that the retirement took effect; a search of the Crimson to 22 December 2026 found nothing later.
+Caveat that must travel with it: Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source searched to 22 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

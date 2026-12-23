@@ -29,7 +29,7 @@ A minimal ledger has these columns.
 
 - ID. A short stable identifier, such as C-014. Never reuse an ID.
 - Wording. The claim exactly as published, or as you intend to publish it.
-- State. Stated intent, documented activity, verified implementation, or nothing on record.
+- State. Stated intent, documented activity, official finding, or nothing on record.
 - Grade. A1, A2, B1 or B2, describing the source. Definitions are on the [methodology
   page](/methodology/).
 - Source. Enough detail for a stranger to find the passage: title, author or issuing body, date,
@@ -78,7 +78,7 @@ move. On each review:
 - look for rows marked pending and either check them or reduce the confidence of the published
   wording;
 - sort by grade and read every B2 row, asking whether the claim needs to be published at all;
-- sort by state and read every "verified implementation" row, asking what official finding or
+- sort by state and read every "official finding" row, asking what official finding or
   independent result supports that label.
 
 ## What the ledger shows you

@@ -27,7 +27,7 @@ const present = (Object.keys(kinds) as (keyof typeof kinds)[]).filter((k) => eve
           <p><Fragment set:html={e.body} />{e.cites.map((c) => <Cite id={c.id} loc={c.loc} />)}</p>
           <div class="tl-tags">
             <span class="tl-kind">{kinds[e.kind]}</span>
-            {e.state && <State s={e.state} />}
+            {e.state && <State s={e.state} row={e.rows} />}
           </div>
         </div>
       </li>

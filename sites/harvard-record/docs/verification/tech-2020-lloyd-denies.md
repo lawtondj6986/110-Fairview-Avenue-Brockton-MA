@@ -24,7 +24,7 @@
 
 > Seth Lloyd disputed the Goodwin Procter report’s finding about him: The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false” and that MIT knew the donor was Epstein and approved the donation with that knowledge.
 
-Caveat that must travel with it: His own statement, read through two news reports; the post itself was not read. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” the findings were consistent with the evidence. For the later faculty panel, see M-09.
+Caveat that must travel with it: His own statement, read through two news reports; the post itself was not read. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. Goodwin Procter said, in a statement MIT released, that while he “disagrees with the report, we are fully confident the findings in the report are consistent with the evidence and information that we collected, including from Professor Lloyd.” For the later faculty panel, see M-09.
 
 Also rests on: ihe-2020-lloyd
 

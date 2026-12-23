@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### M-13 · Verified implementation · graded A2
+### M-13 · Documented activity · graded A2
 
 > MIT’s news release quotes the Goodwin Procter report as saying that certain Senior Team members “made significant mistakes of judgment” and that the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the words “collective and significant errors in judgment” from the report.
 

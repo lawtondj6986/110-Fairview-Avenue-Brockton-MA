@@ -12,6 +12,8 @@ export interface FundingRow {
   amount: number; // US dollars
   display: string; // how the amount is written
   note?: string;
+  /** Label shown beside the period in place of “After conviction”, for rows that are not Epstein’s own money. */
+  flag?: string;
   claim: string; // ledger id
   cites: string[];
 }
@@ -29,15 +31,15 @@ export const funding: FundingRow[] = [
     claim: 'F-03', cites: ['harvard-2020-report', 'bacow-2020'],
   },
   {
-    institution: 'Harvard', route: 'Donors he introduced, to support Martin Nowak’s work', period: '2010 to 2015', after: true,
+    institution: 'Harvard', route: 'Donors he introduced, to support Martin Nowak’s work', period: '2010 to 2015', after: true, flag: 'Other donors’ money, 2010–2015',
     amount: 7_500_000, display: '$7.5M',
-    note: 'The report’s figure and period (p. 3). Its table lists four gifts: $500,000 in September 2010, $2 million in November 2011, $4 million in December 2014 and $1 million in October 2015 (p. 13). The donors denied that Epstein directed their donations, and the report says its review did not reveal anything to establish that the money came from Epstein.',
+    note: 'The donors denied that Epstein directed their donations, and the report says its review did not reveal anything to establish that the money came from Epstein. The report’s figure and period (p. 3). Its table lists four gifts: $500,000 in September 2010, $2 million in November 2011, $4 million in December 2014 and $1 million in October 2015 (p. 13).',
     claim: 'D-01', cites: ['harvard-2020-report', 'bacow-2020'],
   },
   {
-    institution: 'Harvard', route: 'Donors he introduced, to support George Church’s work', period: '2010 to 2015', after: true,
+    institution: 'Harvard', route: 'Donors he introduced, to support George Church’s work', period: '2010 to 2015', after: true, flag: 'Other donors’ money, 2010–2015',
     amount: 2_000_000, display: '$2.0M',
-    note: 'The report’s figure and period (p. 3). The report does not give the date of the gift. The donors denied that Epstein directed their donations, and the report says its review did not reveal anything to establish that the money came from Epstein.',
+    note: 'The donors denied that Epstein directed their donations, and the report says its review did not reveal anything to establish that the money came from Epstein. The report’s figure and period (p. 3). The report does not give the date of the gift.',
     claim: 'D-02', cites: ['harvard-2020-report', 'bacow-2020'],
   },
   {

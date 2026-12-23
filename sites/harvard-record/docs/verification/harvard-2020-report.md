@@ -20,11 +20,11 @@
 
 ## Ledger claims resting on this source (86)
 
-### B-01 · Verified implementation · graded A1
+### B-01 · Official finding · graded A1
 
 > Harvard’s 2020 report found that between 1998 and 2007, before his 2008 conviction, Epstein made $9,179,000 in gifts to Harvard to support Harvard faculty members and programs; the President’s letter gives the total as $9.1 million between 1998 and 2008.
 
-Caveat that must travel with it: Report, pp. 3, 5 and 10. The report says the 22 gifts made between 1998 and 2006 “ranged from $10,000 to $200,000, with the exception of a $6.5 million gift made in 2003”; the cover letter says the gifts “typically ranged between $10,000 to $200,000.” The same finding is row F-01 on the Program’s page.
+Caveat that must travel with it: The report says the 22 gifts made between 1998 and 2006 “ranged from $10,000 to $200,000, with the exception of a $6.5 million gift made in 2003”; the cover letter says the gifts “typically ranged between $10,000 to $200,000.” The same finding is row F-01 on the Program’s page. Report, pp. 3, 5 and 10.
 
 Also rests on: bacow-2020, hm-2020-report
 
@@ -33,11 +33,11 @@ Also rests on: bacow-2020, hm-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-02 · Verified implementation · graded A1
+### B-02 · Official finding · graded A1
 
 > Harvard’s 2020 report counts 26 gifts in two groups: 22 gifts totalling $8,443,000 between 1998 and 2006, “before there was any public notice of criminal charges against Epstein”, and four further gifts totalling $736,000 accepted between July 2006 and 1 July 2007. It dates the gifts from 1998 to 2007. The Crimson’s 2020 account refers to “Epstein’s 22 gifts to Harvard”, and a 2026 Crimson article says the report acknowledged 26 gifts between 1997 and 2008.
 
-Caveat that must travel with it: Report, pp. 3, 5 and 10. Corrected on 22 December 2026 after the report was read: this row said the count was unresolved. The report does not print the number 26; it is the 22 gifts on p. 5 plus the four on p. 10, and $8,443,000 plus $736,000 is the report’s total of $9,179,000. The report says Epstein “first provided support for Harvard faculty members in 1998”; it records no gift in 1997 or 2008.
+Caveat that must travel with it: The report does not print the number 26; it is the 22 gifts on p. 5 plus the four on p. 10, and $8,443,000 plus $736,000 is the report’s total of $9,179,000. The report says Epstein “first provided support for Harvard faculty members in 1998”; it records no gift in 1997 or 2008. Report, pp. 3, 5 and 10.
 
 Also rests on: crimson-2020-report, crimson-2026-rugby, bacow-2020
 
@@ -46,7 +46,7 @@ Also rests on: crimson-2020-report, crimson-2026-rugby, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-03 · Verified implementation · graded A1
+### B-03 · Official finding · graded A1
 
 > The largest gift, $6.5 million in 2003, established the Program for Evolutionary Dynamics, in the report’s summary; its detailed account says the gift was made “to help create” the Program.
 
@@ -63,7 +63,7 @@ Also rests on: bacow-2020, crimson-2020-report
 
 > Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s 2020 report records a $6.5 million gift made in 2003 and says: “The Harvard Crimson and other sources reported at the time that Epstein’s $6.5 million gift was part of a $30M pledge from Epstein. We found no Harvard record of such a pledge.”
 
-Caveat that must travel with it: A pledge is not a gift. The report’s sentence is at p. 5. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s report both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
+Caveat that must travel with it: A pledge is not a gift. The report’s sentence is at p. 5. The Crimson’s article of 13 September 2006 and Harvard’s report both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2019-pudding-new, crimson-2025-faculty-reax, bacow-2020
 
@@ -72,11 +72,11 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-05 · Verified implementation · graded A1
+### B-05 · Official finding · graded A1
 
 > Harvard’s 2020 report states: “Between July 2006, when The Harvard Crimson publicized information about Epstein’s arrest, and July 1, 2007, when Drew Faust became Harvard’s President, Harvard accepted four additional gifts from Epstein totaling $736,000: two to support work at the Medical School totaling $586,000 and two to support FAS faculty, totaling $150,000.”
 
-Caveat that must travel with it: Report, p. 10. Corrected on 22 December 2026 after the report was read: the site said the sources read did not name the recipients or the dates. The report gives the two schools and the period. It does not name the faculty members supported or date each gift. The General Counsel’s letter says only that “the vast majority” of donations came before the arrest, and the Boston Globe’s account of the report also counts four gifts. The report adds: “We found no evidence that these gifts were brought to the attention of the GPC for consideration, but Harvard sent Epstein a letter acknowledging two of these gifts.” The GPC is the Gift Policy Committee. The Crimson’s 2020 account speaks of “a $736,000 donation”; the report counts four gifts.
+Caveat that must travel with it: The report gives the two schools and the period. It does not name the faculty members supported or date each gift. The General Counsel’s letter says only that “the vast majority” of donations came before the arrest, and the Boston Globe’s account of the report also counts four gifts. The report adds: “We found no evidence that these gifts were brought to the attention of the GPC for consideration, but Harvard sent Epstein a letter acknowledging two of these gifts.” The GPC is the Gift Policy Committee. The Crimson’s 2020 account speaks of “a $736,000 donation”; the report counts four gifts. Report, p. 10.
 
 Also rests on: globe-2020-seven-things, crimson-2020-report, bacow-2020
 
@@ -85,7 +85,7 @@ Also rests on: globe-2020-seven-things, crimson-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-06 · Verified implementation · graded A1
+### B-06 · Official finding · graded A1
 
 > Harvard’s 2020 report found that Epstein had given Harvard two gifts, one in 1998 and the other in 2002, totalling $200,000, to support the research of Dr Stephen Kosslyn.
 
@@ -111,11 +111,11 @@ Also rests on: stat-2019-church
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-01 · Verified implementation · graded A1
+### F-01 · Official finding · graded A1
 
 > Harvard’s 2020 report found that between 1998 and 2007 Epstein made $9,179,000 in gifts to Harvard to support Harvard faculty members and programs; the President’s letter gives the total as “$9.1 million” between 1998 and 2008.
 
-Caveat that must travel with it: Report, pp. 3 and 10. University-wide total, not the Program’s. Both wordings are Harvard’s own; the site uses the report’s figure.
+Caveat that must travel with it: University-wide total, not the Program’s. Both wordings are Harvard’s own; the site uses the report’s figure. Report, pp. 3 and 10.
 
 Also rests on: bacow-2020, crimson-2020-report
 
@@ -124,11 +124,11 @@ Also rests on: bacow-2020, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-02 · Verified implementation · graded A1
+### F-02 · Official finding · graded A1
 
 > Epstein made a gift of $6.5 million in 2003 to help create the Program for Evolutionary Dynamics, directed by Professor Martin Nowak.
 
-Caveat that must travel with it: Report, pp. 3 and 5. The report’s summary says the gift “established” the Program and “enabled Harvard and Professor Nowak to create and pay for a separate research facility for PED in a Harvard Square office building leased from a private owner.”
+Caveat that must travel with it: The report’s summary says the gift “established” the Program and “enabled Harvard and Professor Nowak to create and pay for a separate research facility for PED in a Harvard Square office building leased from a private owner.” Report, pp. 3 and 5.
 
 Also rests on: bacow-2020, hm-2020-report
 
@@ -137,11 +137,11 @@ Also rests on: bacow-2020, hm-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-03 · Verified implementation · graded A1
+### F-03 · Official finding · graded A1
 
 > Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. It says that after taking office on 1 July 2007 President Drew Faust decided that Harvard should no longer accept gifts from him, and that records indicate the decision was made no later than November 2008.
 
-Caveat that must travel with it: Report, pp. 3 and 10. Corrected on 22 December 2026 after the report was read: this row dated the decision to 2008, following the cover letter. The report says: “We have been unable to determine precisely when she made that decision, but records indicate it was no later than November 2008.” The finding concerns gifts to Harvard from Epstein himself. The report says no formal record of the decision was made.
+Caveat that must travel with it: The report says: “We have been unable to determine precisely when she made that decision, but records indicate it was no later than November 2008.” The finding concerns gifts to Harvard from Epstein himself. The report says no formal record of the decision was made. Report, pp. 3 and 10.
 
 Also rests on: bacow-2020, crimson-2020-report, hm-2026-nowak
 
@@ -150,11 +150,11 @@ Also rests on: bacow-2020, crimson-2020-report, hm-2026-nowak
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-04 · Verified implementation · graded A1
+### F-04 · Official finding · graded A1
 
 > Harvard’s 2020 report found that in 2013 “a few faculty members asked Harvard to reconsider the decision not to accept contributions”, and that Michael D. Smith, then Dean of the Faculty of Arts and Sciences, rejected the request.
 
-Caveat that must travel with it: Report, pp. 3 and 11 to 12. The cover letter says “several faculty members”. The report’s detailed account says that the chair of the Mathematics Department approached the development office about soliciting Epstein for additional support for Professor Nowak’s work, that he and the Divisional Dean of the Sciences felt the department should be permitted to do so, and that the Dean declined to bring the request before the Gift Policy Committee. It does not say that Professor Nowak made the request to the Dean; it says that between 2010 and 2014 “Professor Nowak and others sought clarification or reconsideration about whether PED could accept funds from Epstein” (F-12). Harvard Magazine’s 2026 account says he “and other mathematics department professors pressured” the Dean; that wording is the magazine’s.
+Caveat that must travel with it: The cover letter says “several faculty members”. The report’s detailed account says that the chair of the Mathematics Department approached the development office about soliciting Epstein for additional support for Professor Nowak’s work, that he and the Divisional Dean of the Sciences felt the department should be permitted to do so, and that the Dean declined to bring the request before the Gift Policy Committee. It does not say that Professor Nowak made the request to the Dean; it says that between 2010 and 2014 “Professor Nowak and others sought clarification or reconsideration about whether PED could accept funds from Epstein” (F-12). Harvard Magazine’s 2026 account says he “and other mathematics department professors pressured” the Dean; that wording is the magazine’s. Report, pp. 3 and 11 to 12.
 
 Also rests on: bacow-2020, hm-2026-nowak
 
@@ -163,7 +163,7 @@ Also rests on: bacow-2020, hm-2026-nowak
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-05 · Verified implementation · graded A1
+### F-05 · Documented activity · graded A1
 
 > The President’s letter of 1 May 2020 said a separate review had found $200,937 of Epstein’s gifts unspent, and that the money had been divided equally between My Life My Choice and Girls Educational & Mentoring Services.
 
@@ -180,7 +180,7 @@ Also rests on: bacow-2020
 
 > STAT reported that Epstein made a donation of unrestricted funding to George Church’s laboratory from 2005 to 2007. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.”
 
-Caveat that must travel with it: Report, p. 13, footnote 8. Corrected on 22 December 2026 after the report was read: this row said no source read gives the amount and that the first edition’s figure of $686,000 was withdrawn. The figure is the report’s. The report does not date these gifts or say how many there were. STAT’s dates and the report’s figure come from different sources and may not describe exactly the same gifts.
+Caveat that must travel with it: The figure is the report’s. The report does not date these gifts or say how many there were. STAT’s dates and the report’s figure come from different sources and may not describe exactly the same gifts. Report, p. 13, footnote 8.
 
 Also rests on: stat-2019-church
 
@@ -189,11 +189,11 @@ Also rests on: stat-2019-church
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-07 · Verified implementation · graded A1
+### F-07 · Official finding · graded A1
 
 > Harvard’s 2020 report counts 22 gifts from Epstein between 1998 and 2006, totalling $8,443,000, and four further gifts, totalling $736,000, accepted between July 2006 and 1 July 2007, after the Crimson had reported the criminal charges against him.
 
-Caveat that must travel with it: Report, pp. 5 and 10. Corrected on 22 December 2026 after the report was read: this row gave the Crimson’s sentence that “Epstein’s 22 gifts to Harvard include a $736,000 donation”. In the report the 22 gifts are those made before the charges became public, and the $736,000 is four further gifts.
+Caveat that must travel with it: In the report the 22 gifts are those made before the charges became public, and the $736,000 is four further gifts. Report, pp. 5 and 10.
 
 Also rests on: crimson-2020-report, bacow-2020
 
@@ -202,11 +202,11 @@ Also rests on: crimson-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-08 · Verified implementation · graded A1
+### F-08 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “HMS and FAS development staff knew that Epstein played a role in arranging the donations to Professor Nowak and Professor Church; indeed, they encouraged his doing so.” The cover letter says that development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.
 
-Caveat that must travel with it: Report, pp. 3 and 15. Corrected on 22 December 2026 after the report was read: the site gave only the cover letter’s wording. None of the development staff concerned is named. The report says Epstein’s accountant and other staff “played a role in facilitating the Black donations”. Both donors said the money was their own, and the report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.”
+Caveat that must travel with it: Both donors said the money was their own, and the report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.” None of the development staff concerned is named. The report says Epstein’s accountant and other staff “played a role in facilitating the Black donations”. Report, pp. 3 and 15.
 
 Also rests on: bacow-2020, hm-2020-report
 
@@ -215,11 +215,11 @@ Also rests on: bacow-2020, hm-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-09 · Verified implementation · graded A1
+### F-09 · Official finding · graded A1
 
 > Harvard’s 2020 report concluded that Professor Nowak and the Program’s Chief Administrative Officer “provided false information to the Templeton Foundation about the actual source of the ‘additional funding’ the foundation required”. Its recommendations say that he “knowingly approved PED’s supplying false information to a grantor”, and that Harvard should report the finding to the Faculty Affairs Office in the Faculty of Arts and Sciences. The cover letter refers to “interactions concerning one grant application”.
 
-Caveat that must travel with it: Report, pp. 16 to 17 and 27. A conclusion of Harvard’s review, which it referred to the Faculty for decision; the Faculty’s 2021 outcome is R-03. The report says it is not clear whether the foundation knew that Epstein’s gift had long been spent, or whether the precise source of the funds, rather than the existence of sufficient funds, was of significance to it in making the grant. It records that funds given by another donor remained available for the project and that Professor Nowak “had no explanation for this representation”, and says in a footnote, of a statement made to the foundation in 2018: “We understand that the Templeton Foundation has no record of this statement in its files.” Corrected on 22 December 2026: this row said “falsely” was the Crimson’s word and not the report’s; the report uses it (p. 27). The details are at F-13. Professor Nowak did not respond to the Crimson’s request for comment.
+Caveat that must travel with it: A conclusion of Harvard’s review, which it referred to the Faculty for decision; the Faculty’s 2021 outcome is R-03. Professor Nowak did not respond to the Crimson’s request for comment. The report says it is not clear whether the foundation knew that Epstein’s gift had long been spent, or whether the precise source of the funds, rather than the existence of sufficient funds, was of significance to it in making the grant. It records that funds given by another donor remained available for the project and that Professor Nowak “had no explanation for this representation”, and says in a footnote, of a statement made to the foundation in 2018: “We understand that the Templeton Foundation has no record of this statement in its files.” The details are at F-13. Report, pp. 16 to 17 and 27.
 
 Also rests on: crimson-2020-report, bacow-2020
 
@@ -228,11 +228,11 @@ Also rests on: crimson-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-10 · Verified implementation · graded A1
+### F-10 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “In 2015, Epstein played an indirect but significant role in assisting Professor Nowak in securing a $1.5 million grant from the John Templeton Foundation.”
 
-Caveat that must travel with it: Report, p. 16. Corrected on 22 December 2026: this row said the sources read did not say whether this is the grant application referred to in the cover letter. It is the only grant application the report describes (pp. 16 to 17), and the report’s fourth recommendation refers to “the misstatements to a grantor about the source of ‘matching’ funds” (p. 26). See F-09 and F-13.
+Caveat that must travel with it: This is the only grant application the report describes (pp. 16 to 17), and the report’s fourth recommendation refers to “the misstatements to a grantor about the source of ‘matching’ funds” (p. 26). See F-09 and F-13. Report, p. 16.
 
 Also rests on: crimson-2020-nowak-leave
 
@@ -241,11 +241,11 @@ Also rests on: crimson-2020-nowak-leave
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### G-20 · Verified implementation · graded A1
+### G-20 · Official finding · graded A1
 
 > Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein introduced provided $2 million to support Professor George Church’s work. It says: “Our review did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors. The donors denied that Epstein directed their donations to Harvard.”
 
-Caveat that must travel with it: Report, p. 3. Corrected on 22 December 2026 after the report was read: this row gave the Crimson’s wording, that the review did not find evidence that Epstein “directed” the donations. The report’s own sentences are those quoted. The report refers to “Black’s $2 million gift to Church” (p. 15, footnote 10) and says that Epstein’s accountant, “rather than the Blacks or the Black foundation, notified HMS development staff about Black’s intended gift to support Professor Church’s work” (p. 15). It does not give the date of the gift. It quotes an email of 17 December 2014 from a Medical School development staff member about “this gift”, without saying in terms which gift, and says a database flag dated 30 June 2015 came “months after Black’s $2 million gift to Church”. The cover letter does not name the faculty member.
+Caveat that must travel with it: The report’s own sentences are those quoted. The report refers to “Black’s $2 million gift to Church” (p. 15, footnote 10) and says that Epstein’s accountant, “rather than the Blacks or the Black foundation, notified HMS development staff about Black’s intended gift to support Professor Church’s work” (p. 15). It does not give the date of the gift. It quotes an email of 17 December 2014 from a Medical School development staff member about “this gift”, without saying in terms which gift, and says a database flag dated 30 June 2015 came “months after Black’s $2 million gift to Church”. The cover letter does not name the faculty member. Report, p. 3.
 
 Also rests on: crimson-2020-report, bacow-2020
 
@@ -254,11 +254,11 @@ Also rests on: crimson-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-01 · Verified implementation · graded A1
+### A-01 · Official finding · graded A1
 
 > Harvard’s 2020 report says it is likely that Epstein visited the Program’s offices more than 40 times between 2010 and 2018, “including visits as recently as October 2018”.
 
-Caveat that must travel with it: Report, pp. 4 and 17 to 18. An estimate: the report says the existing records did not permit it to determine precisely how many times he visited, that it could not identify visits between 2003 and 2009, and that “the records after that date are not precise.” Its table of likely visits by year is at A-16.
+Caveat that must travel with it: An estimate: the report says the existing records did not permit it to determine precisely how many times he visited, that it could not identify visits between 2003 and 2009, and that “the records after that date are not precise.” Its table of likely visits by year is at A-16. Report, pp. 4 and 17 to 18.
 
 Also rests on: bacow-2020, crimson-2020-report
 
@@ -267,11 +267,11 @@ Also rests on: bacow-2020, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-02 · Verified implementation · graded A1
+### A-02 · Official finding · graded A1
 
 > Harvard’s 2020 report states that before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and that the Program also gave them the keypad code; Epstein and his assistants also had a key to an individual office. It said this appeared to circumvent rules limiting access to Harvard space.
 
-Caveat that must travel with it: Report, pp. 19 to 20. The report framed this as an apparent circumvention for the Faculty to assess; the Faculty’s 2021 finding is R-03. What the report says happened in 2017 is at A-17.
+Caveat that must travel with it: The report framed this as an apparent circumvention for the Faculty to assess; the Faculty’s 2021 finding is R-03. What the report says happened in 2017 is at A-17. Report, pp. 19 to 20.
 
 Also rests on: hm-2020-report, crimson-2020-report
 
@@ -280,11 +280,11 @@ Also rests on: hm-2020-report, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-03 · Verified implementation · graded A1
+### A-03 · Official finding · graded A1
 
 > Harvard’s 2020 report says the Program informally described Office 610 as “Jeffrey’s Office”. Professor Nowak told the review that, in his view, “the office was only nominally Epstein’s” and was a visitor’s office; the report records that others who worked at the Program “believed it was reserved for Epstein’s use when he came.”
 
-Caveat that must travel with it: Report, p. 20. Both accounts must travel together. The report says the Program made the office available to other visitors from time to time, that Epstein did use it when he visited, and that until 2017 the Program maintained a Harvard telephone line in the office identified as Epstein’s, which it removed that year “as a cost-cutting measure.”
+Caveat that must travel with it: The report gives both accounts and does not choose between them. The report says the Program made the office available to other visitors from time to time, that Epstein did use it when he visited, and that until 2017 the Program maintained a Harvard telephone line in the office identified as Epstein’s, which it removed that year “as a cost-cutting measure.” Report, p. 20.
 
 Also rests on: crimson-2020-report, hm-2020-report
 
@@ -293,11 +293,11 @@ Also rests on: crimson-2020-report, hm-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-04 · Verified implementation · graded A1
+### A-04 · Official finding · graded A1
 
 > Harvard’s 2020 report found that in 2013 Epstein’s publicist asked the Program to post on its Harvard website links to his foundations’ websites, and in 2014 asked Professor Nowak to feature Epstein in a full page on that website; “Professor Nowak approved each of these requests.” It says the Program removed the page “after PED and Harvard received complaints in 2014 from a sexual assault survivor’s group”, and dates those contacts to October 2014.
 
-Caveat that must travel with it: Report, pp. 4 and 21 to 23. The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). Corrected on 22 December 2026: this row credited each of these points to a newspaper’s account of the report.
+Caveat that must travel with it: The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). Report, pp. 4 and 21 to 23.
 
 Also rests on: crimson-2020-report, hm-2020-report, globe-2020-seven-things
 
@@ -306,11 +306,11 @@ Also rests on: crimson-2020-report, hm-2020-report, globe-2020-seven-things
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-05 · Verified implementation · graded A1
+### A-05 · Official finding · graded A1
 
 > Epstein was appointed a Visiting Fellow in Harvard’s Department of Psychology in 2005; the review concluded that he lacked the academic qualifications Visiting Fellows typically possess. He was readmitted for 2006–07 and withdrew following his arrest.
 
-Caveat that must travel with it: Report, pp. 3 and 5 to 9. The report says Harvard “admitted Epstein as a Visiting Fellow in Harvard’s Psychology Department for the 2005-2006 academic year”.
+Caveat that must travel with it: The report says Harvard “admitted Epstein as a Visiting Fellow in Harvard’s Psychology Department for the 2005-2006 academic year”. Report, pp. 3 and 5 to 9.
 
 Also rests on: bacow-2020, crimson-2020-report
 
@@ -319,11 +319,11 @@ Also rests on: bacow-2020, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-06 · Verified implementation · graded A1
+### A-06 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “We found no evidence that he engaged with Harvard students as a Visiting Fellow”, and “We have discovered no evidence that Epstein engaged with undergraduates or graduate students when he visited PED.”
 
-Caveat that must travel with it: Report, pp. 3, 4, 8 and 18. Limited to what the review could find. Corrected on 22 December 2026 after the report was read: the site, following the cover letter, said the finding was limited to undergraduates. The report records two occasions on which undergraduates were present. He attended part of one of Professor Nowak’s undergraduate mathematics classes, held at the Program’s offices, “but Nowak recalls him leaving part way through and having no interaction with undergraduates.” Dr Kosslyn recalled his “sitting in the back of one session of a joint Law and Psychology class where undergraduates were present.” The report dates neither.
+Caveat that must travel with it: Limited to what the review could find. The report records two occasions on which undergraduates were present. He attended part of one of Professor Nowak’s undergraduate mathematics classes, held at the Program’s offices, “but Nowak recalls him leaving part way through and having no interaction with undergraduates.” Dr Kosslyn recalled his “sitting in the back of one session of a joint Law and Psychology class where undergraduates were present.” The report dates neither. Report, pp. 3, 4, 8 and 18.
 
 Also rests on: bacow-2020, crimson-2020-nowak-leave
 
@@ -332,11 +332,11 @@ Also rests on: bacow-2020, crimson-2020-nowak-leave
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-08 · Verified implementation · graded A1
+### A-08 · Official finding · graded A1
 
 > Harvard’s 2020 report says the Program’s offices are in Harvard Square “in a private office building located at One Brattle Square”, and that the Harvard Kennedy School leases that space and subleases office space on the sixth floor to the Program.
 
-Caveat that must travel with it: Report, p. 19. Corrected on 22 December 2026 after the report was read: this row said the sources read do not describe the building as private. The report does. It also treats the offices as Harvard space for the purposes of Harvard’s access rules (p. 20).
+Caveat that must travel with it: The report also treats the offices as Harvard space for the purposes of Harvard’s access rules (p. 20). Report, p. 19.
 
 Also rests on: hm-2020-report, bacow-2020
 
@@ -345,11 +345,11 @@ Also rests on: hm-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-09 · Verified implementation · graded A1
+### A-09 · Official finding · graded A1
 
 > Harvard’s 2020 report says Epstein “was routinely accompanied on these visits by young women, described as being in their 20s, who acted as his assistants”.
 
-Caveat that must travel with it: Report, p. 18. One sentence of the report. Do not paraphrase or extend it.
+Caveat that must travel with it: One sentence of the report, quoted in full; the report does not name them or describe them further. Report, p. 18.
 
 Also rests on: crimson-2020-report, crimson-2023-nowak
 
@@ -358,11 +358,11 @@ Also rests on: crimson-2020-report, crimson-2023-nowak
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-11 · Verified implementation · graded A1
+### B-11 · Official finding · graded A1
 
 > Harvard’s 2020 report found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein had earlier given Harvard $200,000 to support Dr Kosslyn’s work, which the application form did not require him to disclose; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.
 
-Caveat that must travel with it: Report, pp. 3, 5 to 8 and 26. The report does not say Dr Kosslyn broke a rule. It records that he told the review “that he recommended Epstein because he believed Epstein could contribute to the intellectual life of the community”, and that he acknowledged Epstein was not qualified to conduct aspects of the research his proposal outlined. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
+Caveat that must travel with it: The report does not say Dr Kosslyn broke a rule. It records that he told the review “that he recommended Epstein because he believed Epstein could contribute to the intellectual life of the community”, and that he acknowledged Epstein was not qualified to conduct aspects of the research his proposal outlined. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known. Report, pp. 3, 5 to 8 and 26.
 
 Also rests on: bacow-2020, crimson-2020-report, crimson-2026-hms-rating
 
@@ -371,11 +371,11 @@ Also rests on: bacow-2020, crimson-2020-report, crimson-2026-hms-rating
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-12 · Verified implementation · graded A1
+### B-12 · Official finding · graded A1
 
 > Harvard’s 2020 report says that an administrator in the Special Students and Visiting Fellows Office of the Graduate School of Arts and Sciences recommended to the School’s Administrative Dean that Harvard not admit Epstein as a Visiting Fellow, and that the administrator recalls that the Administrative Dean spoke to Dr Kosslyn and concluded that Epstein should be admitted.
 
-Caveat that must travel with it: Report, p. 7. The report names neither official. It says neither the Administrative Dean nor Dr Kosslyn recalled the conversation, and that the Administrative Dean said administrative deans “would typically defer to the wishes of the department chair.” It says the magazine profile of Epstein that the administrator had printed “described no criminal conduct on Epstein’s part.”
+Caveat that must travel with it: The report names neither official. It says neither the Administrative Dean nor Dr Kosslyn recalled the conversation, and that the Administrative Dean said administrative deans “would typically defer to the wishes of the department chair.” It says the magazine profile of Epstein that the administrator had printed “described no criminal conduct on Epstein’s part.” Report, p. 7.
 
 Also rests on: crimson-2020-nowak-leave
 
@@ -384,11 +384,11 @@ Also rests on: crimson-2020-nowak-leave
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-13 · Verified implementation · graded A1
+### B-13 · Official finding · graded A1
 
 > Harvard’s 2020 report says Epstein applied on 14 February 2006 for a second year as a Visiting Fellow and that the Graduate School of Arts and Sciences approved the application on 21 April 2006. It says: “We understand that in September 2006, as a result of Epstein’s arrest, Epstein was asked to withdraw as a Visiting Fellow for the 2006-2007 academic year, and he did so.” Harvard refunded his tuition for that year on 15 September 2006.
 
-Caveat that must travel with it: Report, pp. 3, 8 and 9. The sentence dates the request to withdraw, not the arrest.
+Caveat that must travel with it: The sentence dates the request to withdraw, not the arrest. Report, pp. 3, 8 and 9.
 
 Also rests on: bacow-2020, crimson-2020-report
 
@@ -410,11 +410,11 @@ Also rests on: bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-20 · Verified implementation · graded A1
+### B-20 · Official finding · graded A1
 
 > Harvard’s 2020 report says that some time after President Drew Faust took office on 1 July 2007, and no later than November 2008, she learned that Epstein planned to make another donation to Harvard and, after being briefed about him, concluded that Harvard should no longer accept gifts from him. The General Counsel’s letter dates this to 2008, “shortly after taking office”.
 
-Caveat that must travel with it: Report, p. 10. Corrected on 22 December 2026 after the report was read: this row credited the window from 1 July 2007 to November 2008 to the Crimson; it is the report’s. The report says: “We could not determine whether this occurred before or after Epstein’s guilty plea, which took place on June 30, 2008.” It says she reached the decision in consultation with the Vice President for Alumni Affairs and Development, and that Harvard declined the gift that had prompted the question.
+Caveat that must travel with it: The window from 1 July 2007 to November 2008 is the report’s. The report says: “We could not determine whether this occurred before or after Epstein’s guilty plea, which took place on June 30, 2008.” It says she reached the decision in consultation with the Vice President for Alumni Affairs and Development, and that Harvard declined the gift that had prompted the question. Report, p. 10.
 
 Also rests on: bacow-2020, crimson-2020-report
 
@@ -423,11 +423,11 @@ Also rests on: bacow-2020, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-21 · Verified implementation · graded A1
+### B-21 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “No formal record was made of President Faust’s decision”, and “we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It says that afterwards “the development office sent mixed signals on the subject.”
 
-Caveat that must travel with it: Report, pp. 10 and 13. The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money.
+Caveat that must travel with it: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money. Report, pp. 10 and 13.
 
 Also rests on: hm-2026-nowak
 
@@ -436,11 +436,11 @@ Also rests on: hm-2026-nowak
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-11 · Verified implementation · graded A1
+### D-11 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “HMS and FAS development staff knew that Epstein played a role in arranging the donations to Professor Nowak and Professor Church; indeed, they encouraged his doing so.” The cover letter says that development officers knew about his continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.
 
-Caveat that must travel with it: Report, pp. 13 and 15. Corrected on 22 December 2026 after the report was read: the site gave only the cover letter’s wording and said that no document read contained a finding that a development officer encouraged Epstein’s involvement. None of the development staff concerned is named. The report gives two examples: an email of 17 December 2014 from a Medical School development staff member, and a request in February 2017 from a Faculty of Arts and Sciences development office staffer (D-15). It also says the development office invited Epstein in 2013 to the kick-off of the University’s capital campaign, and that its records show he did not attend. The review recommended that the absence of a policy be rectified.
+Caveat that must travel with it: None of the development staff concerned is named. The report gives two examples: an email of 17 December 2014 from a Medical School development staff member, and a request in February 2017 from a Faculty of Arts and Sciences development office staffer (D-15). It also says the development office invited Epstein in 2013 to the kick-off of the University’s capital campaign, and that its records show he did not attend. The review recommended that the absence of a policy be rectified. Report, pp. 13 and 15.
 
 Also rests on: bacow-2020, hm-2020-report
 
@@ -449,7 +449,7 @@ Also rests on: bacow-2020, hm-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-03 · Verified implementation · graded A1
+### H-03 · Official finding · graded A1
 
 > The 2020 review was conducted by Harvard’s Vice President and General Counsel, Diane E. Lopez, with one attorney from her office and outside counsel from the firm Foley Hoag. The report’s title page lists the three as its authors.
 
@@ -462,11 +462,11 @@ Also rests on: bacow-2020, crimson-2020-report, hm-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-05 · Verified implementation · graded A1
+### H-05 · Official finding · graded A1
 
 > The General Counsel’s letter names three areas of focus for the 2020 review (donations, the Visiting Fellow appointment, the Program for Evolutionary Dynamics). The report says the reviewers “interviewed more than 40 individuals” and “collected and conducted targeted searches and reviews of more than 250,000 pages of documents”, and that there were eight reports to a compliance hotline and an email account set up for the purpose.
 
-Caveat that must travel with it: Report, p. 2. The report does not list the people interviewed. It says its findings and conclusions are drawn from, “and therefore necessarily limited by”, the documents reviewed and credible information from those interviewed.
+Caveat that must travel with it: The report does not list the people interviewed. It says its findings and conclusions are drawn from, “and therefore necessarily limited by”, the documents reviewed and credible information from those interviewed. Report, p. 2.
 
 Also rests on: bacow-2020
 
@@ -475,7 +475,7 @@ Also rests on: bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-06 · Verified implementation · graded A1
+### H-06 · Official finding · graded A1
 
 > The 2020 review found that Epstein gave $9,179,000 to Harvard between 1998 and 2007 and that Harvard accepted no gifts from him after his 2008 conviction; the General Counsel’s letter says this was based on deliberate decisions by senior officials.
 
@@ -488,11 +488,11 @@ Also rests on: bacow-2020, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-07 · Verified implementation · graded A1
+### H-07 · Official finding · graded A1
 
 > The 2020 report says that Medical School and Faculty of Arts and Sciences development staff knew that Epstein played a role in arranging donations from others and “indeed, they encouraged his doing so”; the cover letter says they did not take steps to discourage it, and that no policy was violated because none existed.
 
-Caveat that must travel with it: Report, p. 15. Corrected on 22 December 2026 after the report was read: the row gave only the cover letter’s wording.
+Caveat that must travel with it: Report, p. 15.
 
 Also rests on: bacow-2020
 
@@ -501,11 +501,11 @@ Also rests on: bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-08 · Verified implementation · graded A1
+### H-08 · Official finding · graded A1
 
 > The 2020 review found that Dr. Stephen Kosslyn, then chair of the Psychology Department, recommended Epstein’s admission as a Visiting Fellow in 2005, that Epstein had given $200,000 to support his work, that the application form did not require him to disclose that, and that Epstein lacked the usual academic qualifications.
 
-Caveat that must travel with it: Report, pp. 3, 5 to 7 and 26. The report says he told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community”. Dr. Kosslyn did not respond to the Crimson in May 2020; he has said he was unaware of Epstein’s sex trafficking.
+Caveat that must travel with it: The report says he told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community”. Dr. Kosslyn did not respond to the Crimson in May 2020; he has said he was unaware of Epstein’s sex trafficking. Report, pp. 3, 5 to 7 and 26.
 
 Also rests on: bacow-2020, crimson-2020-report, crimson-2026-hms-rating
 
@@ -514,11 +514,11 @@ Also rests on: bacow-2020, crimson-2020-report, crimson-2026-hms-rating
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-10 · Verified implementation · graded A1
+### H-10 · Official finding · graded A1
 
 > The 2020 report made four numbered recommendations: that Harvard develop clearer procedures for reviewing potentially controversial gifts; that it develop clear procedures so that a decision not to accept a gift, or gifts from a specific donor, “is clearly communicated and faithfully executed”; that it revise its procedures for the appointment of Visiting Fellows; and that it consider what further actions should be taken over Epstein’s access to the Program, the use of the Program’s website and “the misstatements to a grantor about the source of ‘matching’ funds.”
 
-Caveat that must travel with it: Report, pp. 24 to 27. Corrected on 22 December 2026 after the report was read: the site listed the recommendations in the order of the cover letter’s summary, which puts the communication of decisions first. The report’s own order is given here, and its headings are quoted in full on the page.
+Caveat that must travel with it: The report’s own order is given here, and its headings are quoted in full on the page. Report, pp. 24 to 27.
 
 Also rests on: bacow-2020
 
@@ -566,7 +566,7 @@ Also rests on: crimson-2026-rugby
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### R-01 · Verified implementation · graded A1
+### R-01 · Documented activity · graded A1
 
 > On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.
 
@@ -592,11 +592,11 @@ Also rests on: crimson-2025-summers-emails
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-01 · Verified implementation · graded A1
+### D-01 · Official finding · graded A1
 
 > Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein introduced to Professor Martin Nowak provided $7.5 million to support his work. It lists four gifts: $500,000 from a foundation on 10 September 2010, and $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015 from Leon and Debra Black or the Black Family Foundation.
 
-Caveat that must travel with it: Report, pp. 3 and 13. The four amounts add to $7.5 million. Corrected on 22 December 2026 after the report was read: this row said no source read dates any single gift. The report names the foundation that gave the first gift; it is not named here. The report says: “Our review did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors. The donors denied that Epstein directed their donations to Harvard.” The General Counsel’s cover letter names neither the faculty member nor the donors.
+Caveat that must travel with it: The report says: “Our review did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors. The donors denied that Epstein directed their donations to Harvard.” The four amounts add to $7.5 million. The report names the foundation that gave the first gift; it is not named here. The General Counsel’s cover letter names neither the faculty member nor the donors. Report, pp. 3 and 13.
 
 Also rests on: crimson-2020-report, globe-2020-seven-things, bacow-2020
 
@@ -605,11 +605,11 @@ Also rests on: crimson-2020-report, globe-2020-seven-things, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-02 · Verified implementation · graded A1
+### D-02 · Official finding · graded A1
 
 > Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein introduced to Professor George Church provided $2 million to support his work.
 
-Caveat that must travel with it: Report, pp. 3 and 15. The report refers to “Black’s $2 million gift to Church” and does not give its date. It says the donors denied that Epstein directed their donations to Harvard, and that its review did not reveal anything to establish that the money came from Epstein. This figure and the $7.5 million are stated separately in the report and are not added together on this site.
+Caveat that must travel with it: The report refers to “Black’s $2 million gift to Church” and does not give its date. It says the donors denied that Epstein directed their donations to Harvard, and that its review did not reveal anything to establish that the money came from Epstein. This figure and the $7.5 million are stated separately in the report and are not added together on this site. Report, pp. 3 and 15.
 
 Also rests on: crimson-2020-report, globe-2020-seven-things, bacow-2020
 
@@ -618,11 +618,11 @@ Also rests on: crimson-2020-report, globe-2020-seven-things, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-03 · Verified implementation · graded A1
+### D-03 · Official finding · graded A1
 
 > Both introduced donors told Harvard’s review, through representatives, that the gifts were made with their own money, and the report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.”
 
-Caveat that must travel with it: Report, pp. 3 and 14 to 15. The cover letter does not name the donors; the report does. The cover letter records that both said the donations were their own independent decisions.
+Caveat that must travel with it: The cover letter does not name the donors; the report does. The cover letter records that both said the donations were their own independent decisions. Report, pp. 3 and 14 to 15.
 
 Also rests on: bacow-2020, hm-2020-report
 
@@ -631,11 +631,11 @@ Also rests on: bacow-2020, hm-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-04 · Verified implementation · graded A1
+### D-04 · Official finding · graded A1
 
 > Harvard’s 2020 report says that Leon Black told the review, through a representative, that after Epstein made introductions he met Professors George Church and Martin Nowak to discuss their research. It prints the representative’s statement, which says: “The gifts made in support of Professor Church’s and Professor Nowak’s research were made by Mr. Black. None of the funds were provided by Mr. Epstein and no attempt was made to conceal the source of these gifts.”
 
-Caveat that must travel with it: Report, pp. 13 to 15. Corrected on 22 December 2026 after the report was read: this row said the documents read contained no statement by Mr Black about gifts to Harvard. The report says records relating to one of the gifts “included a contemporaneous email from Epstein’s accountant corroborating that the Blacks and the Black Foundation, not Epstein, funded the gift”, and that its review “did not reveal any evidence showing that the Blacks used Epstein’s money to make these donations.” It also says that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (D-10). The amounts and dates are at D-01 and D-02.
+Caveat that must travel with it: The report says records relating to one of the gifts “included a contemporaneous email from Epstein’s accountant corroborating that the Blacks and the Black Foundation, not Epstein, funded the gift”, and that its review “did not reveal any evidence showing that the Blacks used Epstein’s money to make these donations.” It also says that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (D-10). The amounts and dates are at D-01 and D-02. Report, pp. 13 to 15.
 
 Also rests on: hm-2020-report
 
@@ -661,7 +661,7 @@ Also rests on: hks-2018-black
 
 > A letter of 17 June 2026 from the ranking member of the House Judiciary Committee asserts that Epstein facilitated $7 million in donations from Leon Black between 2011 and 2015 and that Harvard’s development staff had full knowledge of his involvement and encouraged it.
 
-Caveat that must travel with it: An assertion in a letter, not a finding. The letter cites Harvard’s 2020 report. Corrected on 22 December 2026 after the report was read: this row said the figure and dates could not be checked and that “encouraged” was the letter’s word. The report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, which add to $7 million (p. 13). The report also refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), which is not among those three. It says development staff knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so” (p. 15). The phrase “full knowledge” is the letter’s wording, not the report’s. The report prints the statement of Mr Black’s representative that the gifts were made by Mr Black and that none of the funds were provided by Epstein (D-04). A Harvard spokesperson referred to the University’s continuing review.
+Caveat that must travel with it: An assertion in a letter, not a finding. The report prints the statement of Mr Black’s representative that the gifts were made by Mr Black and that none of the funds were provided by Epstein (D-04). The letter cites Harvard’s 2020 report. The report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, which add to $7 million (p. 13). The report also refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), which is not among those three. It says development staff knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so” (p. 15). The phrase “full knowledge” is the letter’s wording, not the report’s. A Harvard spokesperson referred to the University’s continuing review.
 
 Also rests on: raskin-2026
 
@@ -670,11 +670,11 @@ Also rests on: raskin-2026
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-10 · Verified implementation · graded A1
+### D-10 · Official finding · graded A1
 
 > Harvard’s 2020 report says that Epstein’s accountant and other staff “played a role in facilitating the Black donations”, acting as an intermediary between Professors Nowak and Church and the donor. The cover letter says that for one of the two introduced donors the review established that Epstein or his associates helped to facilitate the gift transactions.
 
-Caveat that must travel with it: Report, p. 15. The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04).
+Caveat that must travel with it: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, p. 15.
 
 Also rests on: bacow-2020, hm-2020-report
 
@@ -707,7 +707,7 @@ Caveat that must travel with it: A statement of absence across the sources revie
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-19 · Verified implementation · graded A1
+### B-19 · Official finding · graded A1
 
 > Epstein was arrested in 2006 and convicted in 2008. Harvard’s 2020 report dates his guilty plea to 30 June 2008 and says: “In August 2008, Epstein received an 18-month sentence after he pleaded guilty to charges involving solicitation of minors for prostitution. He was released in 2009, and was required to register as a Level III sex offender in Florida and New York.” The Crimson gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18.
 
@@ -750,7 +750,7 @@ Also rests on: crimson-2006-keep-gift, crimson-2006-donor-arrested, crimson-2006
 
 > The Crimson reported on 31 July 2006 that Epstein “has been charged with soliciting sex from prostitutes” under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and “last month pled not guilty”; its 2020 account of Harvard’s report refers to “his September 2006 arrest”. The report itself gives the year of the arrest (“his 2006 arrest”, p. 3) but no day or month: it says the Crimson “reported the news of criminal charges against Epstein on July 31, 2006” (p. 9), that the Crimson “publicized information about Epstein’s arrest” in July 2006 (p. 10), and that in September 2006 he was asked to withdraw as a Visiting Fellow “as a result of Epstein’s arrest” (p. 3).
 
-Caveat that must travel with it: Report, pp. 3, 9 and 10. Corrected on 22 December 2026 after the report was read: the site said the Crimson’s 2020 account of the report dated the arrest to September 2006 and set that against the Crimson’s 2006 articles. In the report, September 2006 is the month of the request to withdraw. The 2006 articles give no date of arrest, although the headline of the first uses the word “Arrested”. The Florida court record was not checked.
+Caveat that must travel with it: In the report, September 2006 is the month of the request to withdraw. The 2006 articles give no date of arrest, although the headline of the first uses the word “Arrested”. The Florida court record was not checked. Report, pp. 3, 9 and 10.
 
 Also rests on: crimson-2006-donor-arrested, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2020-report
 
@@ -763,7 +763,7 @@ Also rests on: crimson-2006-donor-arrested, crimson-2006-keep-gift, crimson-2018
 
 > A Crimson article of 1 May 2003 said the 2003 gift “was one in a series of donations that the elusive magnate has given anonymously to the University over the past decade”. Harvard’s 2020 report says that Harvard “courted Epstein as a potential donor as early as 1992” and that he “first provided support for Harvard faculty members in 1998”.
 
-Caveat that must travel with it: Report, p. 5. The Crimson’s statement is not itemised: it gives no dates or amounts. The report records no gift before 1998. See B-02.
+Caveat that must travel with it: The Crimson’s statement is not itemised: it gives no dates or amounts. The report records no gift before 1998. See B-02. Report, p. 5.
 
 Also rests on: crimson-2003-mogul-donor, bacow-2020
 
@@ -776,7 +776,7 @@ Also rests on: crimson-2003-mogul-donor, bacow-2020
 
 > Harvard’s 2020 report prints the rationale that Epstein attached to his re-application of 14 February 2006 for a second year as a Visiting Fellow. It includes the sentence: “I’m further attempting to find a derivation of ‘power’ (Why does everybody want it?) in an ecological social system that would include variables for reputation, trust or awe and the inherent strategically diverse tactics of deception.”
 
-Caveat that must travel with it: Report, p. 8. Epstein’s own words, as the report reproduces them. Corrected on 22 December 2026 after the report was read: the site gave the passage as the Boston Globe quotes it and said the Globe did not say where it took the words from. They are in the report. The Globe’s version has a comma after “awe” that the report’s does not.
+Caveat that must travel with it: Epstein’s own words, as the report reproduces them. The Globe’s version has a comma after “awe” that the report’s does not. Report, p. 8.
 
 Also rests on: globe-2020-report
 
@@ -785,11 +785,11 @@ Also rests on: globe-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-37 · Verified implementation · graded A1
+### B-37 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “We understand that in September 2006, as a result of Epstein’s arrest, Epstein was asked to withdraw as a Visiting Fellow for the 2006-2007 academic year, and he did so.” Of his time as a Visiting Fellow it says: “We found no evidence that he engaged with Harvard students as a Visiting Fellow.”
 
-Caveat that must travel with it: Report, p. 3. The first sentence dates the request to withdraw, not the arrest. The General Counsel’s letter limits its own sentence to undergraduate students; the report’s sentence does not. See A-06 for the class sessions the report records, one of them from Dr Kosslyn’s recollection.
+Caveat that must travel with it: The first sentence dates the request to withdraw, not the arrest. The General Counsel’s letter limits its own sentence to undergraduate students; the report’s sentence does not. See A-06 for the class sessions the report records, one of them from Dr Kosslyn’s recollection. Report, p. 3.
 
 Also rests on: globe-2020-seven-things
 
@@ -802,7 +802,7 @@ Also rests on: globe-2020-seven-things
 
 > Harvard’s 2020 report says Dr Stephen Kosslyn told the review that Epstein did little of the work his plan outlined and, in Dr Kosslyn’s recollection, “was barely ever around.” The Boston Globe reported that Dr Kosslyn did not respond to its request for comment on 1 May 2020.
 
-Caveat that must travel with it: Report, p. 8. The phrase is the report’s account of what he said.
+Caveat that must travel with it: The phrase is the report’s account of what he said. Report, p. 8.
 
 Also rests on: globe-2020-report
 
@@ -811,11 +811,11 @@ Also rests on: globe-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-13 · Verified implementation · graded A1
+### A-13 · Official finding · graded A1
 
 > Harvard’s 2020 report says of Epstein’s visits to the Program: “He generally gave Professor Nowak the names of the academics he wished to meet, and either he or Professor Nowak invited them to meet with Epstein at PED’s offices.” It says the meetings most often took place on weekends, and: “His visits ended after a number of PED researchers complained to Professor Nowak about Epstein’s continuing relationship with PED.”
 
-Caveat that must travel with it: Report, pp. 4, 18 and 19. The report also says: “Professor Nowak did nothing to hide the fact of these meetings”, and that “Epstein, rather than Professor Nowak, was the driving force behind these meetings.” It does not say when the researchers complained; it says they told Professor Nowak they objected to Epstein’s visits “and, more generally, his relationship with the program.”
+Caveat that must travel with it: The report also says: “Professor Nowak did nothing to hide the fact of these meetings”, and that “Epstein, rather than Professor Nowak, was the driving force behind these meetings.” It does not say when the researchers complained; it says they told Professor Nowak they objected to Epstein’s visits “and, more generally, his relationship with the program.” Report, pp. 4, 18 and 19.
 
 Also rests on: globe-2020-seven-things, globe-2020-report
 
@@ -824,11 +824,11 @@ Also rests on: globe-2020-seven-things, globe-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-14 · Verified implementation · graded A1
+### A-14 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “We found no evidence that Epstein engaged with Harvard students when he came to these meetings, although he did attend one of Professor Nowak’s undergraduate math classes.”
 
-Caveat that must travel with it: Report, pp. 4 and 18. The report does not date the class. It says the classes were held at the Program’s offices, that he attended part of one, and that Professor Nowak “recalls him leaving part way through and having no interaction with undergraduates.” See A-06.
+Caveat that must travel with it: The report does not date the class. It says the classes were held at the Program’s offices, that he attended part of one, and that Professor Nowak “recalls him leaving part way through and having no interaction with undergraduates.” See A-06. Report, pp. 4 and 18.
 
 Also rests on: globe-2020-seven-things, crimson-2020-nowak-leave
 
@@ -837,11 +837,11 @@ Also rests on: globe-2020-seven-things, crimson-2020-nowak-leave
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-15 · Verified implementation · graded A1
+### A-15 · Official finding · graded A1
 
 > Harvard’s 2020 report says of Office 610: “Epstein brought his own rug and hung several photographs on the wall.” Of the visits it says that he “also occasionally used PED’s offices for dinners”, and: “On occasion, Epstein also invited political figures to PED’s office.”
 
-Caveat that must travel with it: Report, pp. 18 and 20. Corrected on 22 December 2026 after the report was read: the site gave the Boston Globe’s wording and said the Globe’s sentence about the rug and photographs carried no attribution. The report names none of the people invited.
+Caveat that must travel with it: The report names none of the people invited. Report, pp. 18 and 20.
 
 Also rests on: globe-2020-report
 
@@ -850,11 +850,11 @@ Also rests on: globe-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-11 · Verified implementation · graded A1
+### F-11 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “Between 2010 and 2015, donors whom Epstein introduced to Professor Nowak and Harvard Medical School Professor George Church provided $7.5 million to support Professor Nowak’s work and $2 million to support Professor Church’s work.” It then says: “The donors denied that Epstein directed their donations to Harvard.”
 
-Caveat that must travel with it: Report, p. 3. The dates and amounts of the gifts for Professor Nowak’s work are at D-01. The cover letter records that both donors said the gifts were their own decisions and their own money. Stated separately; the two sums are not added together on this site.
+Caveat that must travel with it: The dates and amounts of the gifts for Professor Nowak’s work are at D-01. The cover letter records that both donors said the gifts were their own decisions and their own money. Stated separately; the two sums are not added together on this site. Report, p. 3.
 
 Also rests on: globe-2020-seven-things, crimson-2020-report, bacow-2020
 
@@ -863,11 +863,11 @@ Also rests on: globe-2020-seven-things, crimson-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-33 · Verified implementation · graded A1
+### H-33 · Official finding · graded A1
 
 > A footnote of Harvard’s 2020 report reads: “A number of the Harvard faculty members we interviewed also acknowledged that they visited Epstein at his homes in New York, Florida, New Mexico or the Virgin Islands, visited him in jail or on work release, or traveled on one of his planes. Faculty members told us that they undertook these off-campus activities primarily in their personal capacities rather than as representatives of Harvard. These actions did not implicate Harvard rules or policies.”
 
-Caveat that must travel with it: Report, p. 18, footnote 13. Corrected on 22 December 2026 after the report was read: the site gave the footnote as the Boston Globe printed it, without its last sentence, and gave the Globe’s paraphrase that these meetings “did not seem to violate” Harvard’s rules. The footnote names no one and gives no number, and this site does not attach it to any person. Do not paraphrase it more strongly than its own words.
+Caveat that must travel with it: The footnote names no one and gives no number, and this site does not attach it to any person. The footnote is quoted here in full, in its own words; the report says nothing more on the point. Report, p. 18, footnote 13.
 
 Also rests on: globe-2020-report, crimson-2026-hms-rating
 
@@ -876,11 +876,11 @@ Also rests on: globe-2020-report, crimson-2026-hms-rating
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-34 · Verified implementation · graded A1
+### H-34 · Official finding · graded A1
 
 > Harvard’s 2020 report is 27 pages long, is dated May 2020, and lists three authors on its title page: Harvard’s Vice President and General Counsel, a Harvard University attorney and a lawyer of the firm Foley Hoag. The Boston Globe described it in 2025 as “completed by two Harvard attorneys and an outside lawyer”.
 
-Caveat that must travel with it: Report, p. 1. The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03).
+Caveat that must travel with it: The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03). Report, p. 1.
 
 Also rests on: globe-2020-report, globe-2025-report-omitted-gift
 
@@ -889,11 +889,11 @@ Also rests on: globe-2020-report, globe-2025-report-omitted-gift
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-35 · Verified implementation · graded A1
+### H-35 · Official finding · graded A1
 
 > Harvard’s 2020 report says clearer gift-review procedures are needed because “a faculty member’s interest in his own work; a department chair’s interest in his own department; and even the pressure development staff feel to raise money rather than reject it all have the capacity to influence judgments in ways that could be detrimental to Harvard’s interests as an institution.” It says the Gift Policy Committee should identify “triggering criteria”: “The criteria might include the gift’s size, a donor’s lack of prior connection to Harvard, any known concerns about a prospective donor’s actions, including criminal record, and any negative information found in the news media.”
 
-Caveat that must travel with it: Report, pp. 24 to 25. The report adds that it does not think it practical for the Committee “to try to develop a complex set of rules intended to be applicable in all circumstances”.
+Caveat that must travel with it: The report adds that it does not think it practical for the Committee “to try to develop a complex set of rules intended to be applicable in all circumstances”. Report, pp. 24 to 25.
 
 Also rests on: globe-2020-seven-things, crimson-2020-05-13-hks-fellows, crimson-2020-report
 
@@ -906,7 +906,7 @@ Also rests on: globe-2020-seven-things, crimson-2020-05-13-hks-fellows, crimson-
 
 > The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance.
 
-Caveat that must travel with it: Corrected on 22 December 2026: the page said no source describing how the 2020 recommendation on communicating gift decisions was carried out had been found. This is President Bacow’s description as the Crimson reported it; the written policies were not read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
+Caveat that must travel with it: This is President Bacow’s description as the Crimson reported it; the written policies were not read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
 
 Also rests on: crimson-2021-faculty-meeting, bacow-2020
 
@@ -928,154 +928,154 @@ Also rests on: crimson-2020-05-13-hks-fellows
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-16 · Verified implementation · graded A1
+### A-16 · Official finding · graded A1
 
 > Harvard’s 2020 report gives a table of the “Likely Number of Visits” by Epstein to the Program’s offices in each year: four in 2010, five in 2011, two in 2012, three in 2013, four in 2014, eight in 2015, nine in 2016, five in 2017 and six in 2018.
 
-Caveat that must travel with it: Report, p. 18. The report’s own heading calls these likely numbers; it says the records are not precise and that it could not identify visits between 2003 and 2009. The report states the total only as “more than 40”; this site does not print a sum.
+Caveat that must travel with it: The report’s own heading calls these likely numbers; it says the records are not precise and that it could not identify visits between 2003 and 2009. The report states the total only as “more than 40”; this site does not print a sum. Report, p. 18.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-17 · Verified implementation · graded A1
+### A-17 · Official finding · graded A1
 
 > Harvard’s 2020 report says that in 2017 Harvard installed a card reader system that required Harvard identification cards to enter the Program’s offices unaccompanied, and that the Program’s Chief Administrative Officer, instead of seeking a temporary Harvard identification for Epstein, obtained unassigned visitor access cards and sent two of them to an assistant of Epstein. It concludes: “PED’s CAO thus, with Professor Nowak on notice, circumvented Harvard’s efforts to tighten its security procedures and permitted Epstein to continue to have unfettered access to PED’s offices.”
 
-Caveat that must travel with it: Report, pp. 19 to 20. The report does not name the Chief Administrative Officer. It says she told Professor Nowak by email what she had done and that he “did not respond to that email.” The report referred the question of violation to the Faculty of Arts and Sciences; the Faculty’s 2021 finding is R-03. The report also says that no Harvard rule would have forbidden Professor Nowak from inviting Epstein to visit the Program as his guest.
+Caveat that must travel with it: The report does not name the Chief Administrative Officer. It says she told Professor Nowak by email what she had done and that he “did not respond to that email.” The report referred the question of violation to the Faculty of Arts and Sciences; the Faculty’s 2021 finding is R-03. The report also says that no Harvard rule would have forbidden Professor Nowak from inviting Epstein to visit the Program as his guest. Report, pp. 19 to 20.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-18 · Verified implementation · graded A1
+### A-18 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “Professor Nowak took no steps to conceal Epstein’s visits to PED. Epstein’s visits after his conviction were known to at least a dozen Harvard faculty members.” Its recommendations say that “many Harvard faculty and administrators knew of his visits”, and that Professor Nowak “was aware of Epstein’s status as a registered sex offender.”
 
-Caveat that must travel with it: Report, pp. 19 and 26. The report names none of the faculty members or administrators who knew of the visits. It says that Epstein had no Harvard affiliation after he withdrew from his Visiting Fellow appointment in 2006.
+Caveat that must travel with it: The report names none of the faculty members or administrators who knew of the visits. It says that Epstein had no Harvard affiliation after he withdrew from his Visiting Fellow appointment in 2006. Report, pp. 19 and 26.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-19 · Verified implementation · graded A1
+### A-19 · Official finding · graded A1
 
 > Harvard’s 2020 report says that one of the foundation websites to which the Program linked “falsely stated (and continues to falsely state) that Epstein’s foundation ‘established the Program for Evolutionary Dynamics at Harvard University with a $35 million gift to the university.’” It says that when Professor Nowak agreed to the page and the links, “it appears that Professor Nowak failed adequately to consider Harvard’s interest in seeing that its name is well used.”
 
-Caveat that must travel with it: Report, pp. 21 to 23. The report says the page about Epstein was reached by a tab labelled “Friends”, on which he was the only entry, and that evidence suggests the Program temporarily removed the link on at least one occasion and restored the page after the publicist complained. It says it does not appear that the Vice President for Alumni Affairs and Development or other senior Harvard officials knew that Epstein was using the Program’s website in this way. The report referred the question of policy to the Faculty; the Faculty’s 2021 finding is R-03.
+Caveat that must travel with it: The report says the page about Epstein was reached by a tab labelled “Friends”, on which he was the only entry, and that evidence suggests the Program temporarily removed the link on at least one occasion and restored the page after the publicist complained. It says it does not appear that the Vice President for Alumni Affairs and Development or other senior Harvard officials knew that Epstein was using the Program’s website in this way. The report referred the question of policy to the Faculty; the Faculty’s 2021 finding is R-03. Report, pp. 21 to 23.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-12 · Verified implementation · graded A1
+### F-12 · Official finding · graded A1
 
 > Harvard’s 2020 report says that between 2010 and 2014 “Professor Nowak and others sought clarification or reconsideration about whether PED could accept funds from Epstein.” It says Professor Nowak told the review he believed the situation was “unclear” and that President Faust’s decision might be reconsidered, and that the documents corroborate his account of his own understanding, “although there is no evidence that President Faust ever suggested that her decision might be revisited.”
 
-Caveat that must travel with it: Report, pp. 11 to 12. The report says that in March 2014 the chair of the Mathematics Department told Professor Nowak that “there is a temporary hold on contributions from Jeffrey Epstein, although I hope it will be lifted by summer.” It says: “We have found no evidence that Harvard did, in fact, consider lifting its ban on Epstein’s donating to Harvard”. It says he never spoke directly to President Faust about the issue, and that he asked again in December 2014. The report explains that the Program had used Epstein’s unrestricted 2003 gift to pay rent on its offices and needed a gift that could be used for rent (p. 13).
+Caveat that must travel with it: The report says that in March 2014 the chair of the Mathematics Department told Professor Nowak that “there is a temporary hold on contributions from Jeffrey Epstein, although I hope it will be lifted by summer.” It says: “We have found no evidence that Harvard did, in fact, consider lifting its ban on Epstein’s donating to Harvard”. It says he never spoke directly to President Faust about the issue, and that he asked again in December 2014. The report explains that the Program had used Epstein’s unrestricted 2003 gift to pay rent on its offices and needed a gift that could be used for rent (p. 13). Report, pp. 11 to 12.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-13 · Verified implementation · graded A1
+### F-13 · Official finding · graded A1
 
 > Harvard’s 2020 report says that the Program applied in 2014 to the John Templeton Foundation for $3 million, that the foundation would consider granting half and required a letter attesting that the other half had been secured, and that Epstein’s accountant sent a letter from one of Epstein’s foundations saying it had established a gift to the Program in 2003 that would be applied to the project. The report says: “This statement was false in two respects: first, Enhanced Education had never provided support to Nowak’s program and, second, the funds that Epstein had provided had long been spent.”
 
-Caveat that must travel with it: Report, pp. 16 to 17. Enhanced Education is the Epstein foundation that signed the letter. The report says the Program then had money on hand from another donor’s gifts of 2014 and 2015, and that at least one employee of the foundation knew that. It says some foundation staff knew of the connection between Enhanced Education and Epstein. It says that in 2018 the Program’s Chief Administrative Officer told a researcher to state in the final report to the foundation that a gift from Enhanced Education had been used, and that “This statement was also false”; a footnote says the reviewers “understand that the Templeton Foundation has no record of this statement in its files.” The report’s conclusion and its limits are at F-09.
+Caveat that must travel with it: Enhanced Education is the Epstein foundation that signed the letter. The report says the Program then had money on hand from another donor’s gifts of 2014 and 2015, and that at least one employee of the foundation knew that. It says some foundation staff knew of the connection between Enhanced Education and Epstein. It says that in 2018 the Program’s Chief Administrative Officer told a researcher to state in the final report to the foundation that a gift from Enhanced Education had been used, and that “This statement was also false”; a footnote says the reviewers “understand that the Templeton Foundation has no record of this statement in its files.” The report’s conclusion and its limits are at F-09. Report, pp. 16 to 17.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-42 · Verified implementation · graded A1
+### B-42 · Official finding · graded A1
 
 > Harvard’s 2020 report says that on 12 September 2006 Epstein was discussed at a regular meeting of Harvard’s Gift Policy Committee, which is chaired by the Provost. It says the minutes do not describe the discussion or mention his name, that an agenda kept by the Vice President for Alumni Affairs and Development contains a prompt to discuss a possible gift from him, and that some members’ notes indicate the Committee discussed the pending charges.
 
-Caveat that must travel with it: Report, p. 9. The report says none of the Committee members it spoke to recalled a discussion about a possible gift, but several recalled a discussion about Epstein’s access to an office and a telephone at Harvard and his status as a Visiting Fellow. A footnote says the office and telephone were at the Program for Evolutionary Dynamics and unrelated to his status as a Visiting Fellow, “but there is no reason to believe any of the GPC members knew that.” The report names no Committee member.
+Caveat that must travel with it: The report says none of the Committee members it spoke to recalled a discussion about a possible gift, but several recalled a discussion about Epstein’s access to an office and a telephone at Harvard and his status as a Visiting Fellow. A footnote says the office and telephone were at the Program for Evolutionary Dynamics and unrelated to his status as a Visiting Fellow, “but there is no reason to believe any of the GPC members knew that.” The report names no Committee member. Report, p. 9.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-43 · Verified implementation · graded A1
+### B-43 · Official finding · graded A1
 
 > Harvard’s 2020 report says Epstein applied to be a Visiting Fellow on 1 September 2005, that Dr Kosslyn wrote his recommendation on 2 September 2005, that the application was approved on 3 September 2005, and that Epstein paid $10,072 in tuition and fees.
 
-Caveat that must travel with it: Report, pp. 5 to 8. The report prints the application’s summary of his research objective and Dr Kosslyn’s letter of recommendation. It says Visiting Fellow status does not require an undergraduate degree, that Visiting Fellows “do typically have advanced degrees”, and that Epstein had no undergraduate degree. It says he did not have an office in the Psychology Department. Its third recommendation says: “It appears that Harvard should not have permitted Epstein to enroll as a Visiting Fellow” (p. 26).
+Caveat that must travel with it: The report prints the application’s summary of his research objective and Dr Kosslyn’s letter of recommendation. It says Visiting Fellow status does not require an undergraduate degree, that Visiting Fellows “do typically have advanced degrees”, and that Epstein had no undergraduate degree. It says he did not have an office in the Psychology Department. Its third recommendation says: “It appears that Harvard should not have permitted Epstein to enroll as a Visiting Fellow” (p. 26). Report, pp. 5 to 8.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-44 · Verified implementation · graded A1
+### B-44 · Official finding · graded A1
 
 > Harvard’s 2020 report says the 22 gifts made between 1998 and 2006 went “nearly all to support the research aims of Harvard faculty, including faculty in the FAS Departments of Psychology, Economics, Art and Art History, and the Harvard Graduate School of Education.”
 
-Caveat that must travel with it: Report, p. 5. The report does not list the 22 gifts individually. Apart from Dr Kosslyn, Professor Nowak and Professor Church, it does not name the faculty members whose work the gifts supported. It says Epstein had previously supported Professor Nowak’s work at the Institute for Advanced Study in Princeton.
+Caveat that must travel with it: The report does not list the 22 gifts individually. Apart from Dr Kosslyn, Professor Nowak and Professor Church, it does not name the faculty members whose work the gifts supported. It says Epstein had previously supported Professor Nowak’s work at the Institute for Advanced Study in Princeton. Report, p. 5.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-15 · Verified implementation · graded A1
+### D-15 · Official finding · graded A1
 
 > Harvard’s 2020 report says of the gifts for Professor Nowak’s work: “We have found no evidence that Harvard’s development staff played any role in obtaining these gifts.” It says that Epstein’s staff took steps, at Professor Nowak’s direction, to ensure that the letters accompanying the gifts earmarked them for his research and permitted their use to pay rent on the Program’s offices. It quotes a Medical School development staff member writing to Epstein’s accountant on 17 December 2014: “please let Mr. Epstein know that we are so grateful for him for trying to expedite this gift”.
 
-Caveat that must travel with it: Report, pp. 14 to 15. The staff members are not named. The report says that as recently as February 2017 a Faculty of Arts and Sciences development office staffer asked Professor Nowak to “reach out to [the Blacks or Epstein] again soon” to seek further support; the words in brackets are the report’s. It says: “Professors Nowak and Church did nothing to hide Epstein’s facilitation role in the Blacks’ gifts.” It says the earliest flag it saw in the development database recording Epstein’s 2008 conviction was dated 30 June 2015 (footnote 10).
+Caveat that must travel with it: The staff members are not named. The report says that as recently as February 2017 a Faculty of Arts and Sciences development office staffer asked Professor Nowak to “reach out to [the Blacks or Epstein] again soon” to seek further support; the words in brackets are the report’s. It says: “Professors Nowak and Church did nothing to hide Epstein’s facilitation role in the Blacks’ gifts.” It says the earliest flag it saw in the development database recording Epstein’s 2008 conviction was dated 30 June 2015 (footnote 10). Report, pp. 14 to 15.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-16 · Verified implementation · graded A1
+### D-16 · Official finding · graded A1
 
 > A footnote of Harvard’s 2020 report says: “We note that public filings indicate that Epstein was a trustee of the Black Foundation through 2012.” It prints the reply of Mr Black’s representative, which says that Epstein was one of seven trustees, that he “resigned as a Trustee of the Foundation in July 2007, at the family’s request”, and that he “played no operational role at the Foundation and never managed or controlled any funds managed by Mr. Black”.
 
-Caveat that must travel with it: Report, p. 15, footnote 9. The two statements differ on the date and the report does not resolve the difference; both must travel together. The representative’s statement also says Epstein never had discretionary authority to use any funds managed by Mr Black to make charitable donations. The report says its review did not reveal any evidence that Epstein’s money was used for the gifts (D-04).
+Caveat that must travel with it: The two statements differ on the date and the report prints both without resolving the difference. The representative’s statement also says Epstein never had discretionary authority to use any funds managed by Mr Black to make charitable donations. The report says its review did not reveal any evidence that Epstein’s money was used for the gifts (D-04). Report, p. 15, footnote 9.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-39 · Verified implementation · graded A1
+### H-39 · Official finding · graded A1
 
 > Harvard’s 2020 report says in a footnote: “We have chosen not to identify by name any administrative personnel below the rank of vice president.” Another footnote says that two gifts of 2016 from an Epstein foundation, $50,000 to the Hasty Pudding Institute of 1770 and $110,000 to Verse Video Education, were not gifts to Harvard, and that “our review did not examine the circumstances surrounding these gifts.”
 
-Caveat that must travel with it: Report, p. 7, footnote 2, and p. 10, footnote 6. Statements of the report about its own method and scope. The report describes the Hasty Pudding Institute as a student social club and Verse Video Education as a non-profit whose president is a professor at Harvard.
+Caveat that must travel with it: Statements of the report about its own method and scope. The report describes the Hasty Pudding Institute as a student social club and Verse Video Education as a non-profit whose president is a professor at Harvard. Report, p. 7, footnote 2, and p. 10, footnote 6.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-40 · Verified implementation · graded A1
+### H-40 · Official finding · graded A1
 
 > Harvard’s 2020 report recommended that, when Harvard has determined that it should not accept gifts from a donor, it “also should instruct its faculty and development staff not to ask that donor to solicit funds from others”; that the Faculty of Arts and Sciences require a faculty member recommending a Visiting Fellow to disclose whether the candidate has provided financial support for his work; and that Harvard report its findings about the Program to the Faculty Affairs Office and, for the Program’s Chief Administrative Officer, to the Faculty’s Associate Dean for Human Resources.
 
-Caveat that must travel with it: Report, pp. 25 to 27. The report says that where there is a potential conflict of interest, or the candidate has no doctoral degree, the application should be reviewed by a second faculty member. On the Program it says: “accountability for Epstein’s unlimited access must rest in the first instance with PED’s Chief Administrative Officer, and, ultimately, with Nowak”. The recommendations asked the Faculty to determine whether further action should be taken; they are not themselves findings of a policy violation. The Faculty’s 2021 outcome is R-03. The report notes that President Bacow had already given the leaders of the development staff of most Harvard schools a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
+Caveat that must travel with it: The report says that where there is a potential conflict of interest, or the candidate has no doctoral degree, the application should be reviewed by a second faculty member. On the Program it says: “accountability for Epstein’s unlimited access must rest in the first instance with PED’s Chief Administrative Officer, and, ultimately, with Nowak”. The recommendations asked the Faculty to determine whether further action should be taken; they are not themselves findings of a policy violation. The Faculty’s 2021 outcome is R-03. The report notes that President Bacow had already given the leaders of the development staff of most Harvard schools a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24). Report, pp. 25 to 27.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### G-26 · Verified implementation · graded A1
+### G-26 · Official finding · graded A1
 
 > Harvard’s 2020 report says that two of the four gifts Harvard accepted from Epstein between July 2006 and 1 July 2007 were “to support work at the Medical School totaling $586,000”.
 
-Caveat that must travel with it: Report, p. 10. The report does not say whose work at the Medical School the two gifts supported. A separate footnote says Epstein’s gifts in support of Professor Church’s work totalled $686,000 (p. 13, footnote 8); the report does not say how the two figures relate, and this site does not infer it.
+Caveat that must travel with it: The report does not say whose work at the Medical School the two gifts supported. A separate footnote says Epstein’s gifts in support of Professor Church’s work totalled $686,000 (p. 13, footnote 8); the report does not say how the two figures relate, and this site does not infer it. Report, p. 10.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -1376,7 +1376,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **45. /campus-safety/**
 
-> None of the three professors named above is reported, in any source read for this site, to have had any contact with Epstein. Harvard’s 2020 report says: “We found no evidence that he engaged with Harvard students as a Visiting Fellow”, and “We have discovered no evidence that Epstein engaged with undergraduates or graduate students when he visited PED”, the research program whose offices he visited. Those statements are limited to what the review could establish. The report records that he attended part of one undergraduate mathematics class, and that Dr Kosslyn recalled him sitting in the back of one session of another class at which undergraduates were present. No source reviewed here documents an assault or harassment complaint at Harvard arising from his visits.
+> None of the three professors named on this page is reported, in any source read for this site, to have had any contact with Epstein. Harvard’s 2020 report says: “We found no evidence that he engaged with Harvard students as a Visiting Fellow”, and “We have discovered no evidence that Epstein engaged with undergraduates or graduate students when he visited PED”, the research program whose offices he visited. Those statements are limited to what the review could establish. The report records that he attended part of one undergraduate mathematics class, and that Dr Kosslyn recalled him sitting in the back of one session of another class at which undergraduates were present. No source reviewed here documents an assault or harassment complaint at Harvard arising from his visits.
 
 - [ ] Supported by the document as written.
 
@@ -1814,7 +1814,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **118. /**
 
-> Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
+> Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s news release says the review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
 
 - [ ] Supported by the document as written.
 
@@ -1880,7 +1880,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **129. /program-for-evolutionary-dynamics/**
 
-> Entry. The report says: “Before 2017, Professor Nowak had authorized PED to give Epstein and his assistants proximity cards, which permitted them to gain access to the building whenever they wished. PED also gave Epstein and his assistants the keypad code to enter the PED offices at any time.” In 2017 Harvard installed a card reader system that required Harvard identification cards. The report says the Program’s Chief Administrative Officer, whom it does not name, chose not to seek a temporary Harvard identification for Epstein, obtained unassigned visitor access cards from Harvard security, and sent two of them to an assistant of Epstein. She told Professor Nowak by email, and he “did not respond to that email.” The report concludes: “PED’s CAO thus, with Professor Nowak on notice, circumvented Harvard’s efforts to tighten its security procedures and permitted Epstein to continue to have unfettered access to PED’s offices.” It says the card, the passcode and the office key together gave Epstein “unlimited access to PED”, and adds: “It appears that this circumvented rules designed to limit access to Harvard space to individuals with legitimate reasons to be there.” It also says that “no Harvard rule would have forbidden Professor Nowak from inviting Epstein to visit PED as Nowak’s guest”. It recommended that the Faculty consider whether these actions violated Harvard rules.
+> Entry. The report says: “Before 2017, Professor Nowak had authorized PED to give Epstein and his assistants proximity cards, which permitted them to gain access to the building whenever they wished. PED also gave Epstein and his assistants the keypad code to enter the PED offices at any time.” In 2017 Harvard installed a card reader system that required Harvard identification cards. The report says the Program’s Chief Administrative Officer, whom it does not name, chose not to seek a temporary Harvard identification for Epstein, obtained unassigned visitor access cards from Harvard security, and sent two of them to an assistant of Epstein. She told Professor Nowak by email, and he “did not respond to that email.” Professor Nowak did not respond to the Crimson’s request for comment on the day of the report. The report concludes: “PED’s CAO thus, with Professor Nowak on notice, circumvented Harvard’s efforts to tighten its security procedures and permitted Epstein to continue to have unfettered access to PED’s offices.” It says the card, the passcode and the office key together gave Epstein “unlimited access to PED”, and adds: “It appears that this circumvented rules designed to limit access to Harvard space to individuals with legitimate reasons to be there.” It also says that “no Harvard rule would have forbidden Professor Nowak from inviting Epstein to visit PED as Nowak’s guest”. It recommended that the Faculty consider whether these actions violated Harvard rules.
 
 - [ ] Supported by the document as written.
 
@@ -1892,7 +1892,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **131. /program-for-evolutionary-dynamics/**
 
-> A web presence. The report says that in mid-2013 Epstein’s publicist contacted Professor Nowak, and that “At the publicist’s request, and with Professor Nowak’s approval, the Program’s website added links to two websites maintained by Epstein’s foundations.” It says one of those sites “falsely stated (and continues to falsely state)” that Epstein’s foundation had established the Program with “a $35 million gift to the university.” In 2014 the publicist asked for more, and the Program added a page that “included his photograph, a biography, and links to Epstein’s own websites”, reached by a tab labelled “Friends”, on which Epstein was the only entry. The Program also linked to an article the publicist had written, which repeated the $35 million figure. The Chief Administrative Officer told the review that she and Professor Nowak planned for the links to be temporary; he had no recollection of that plan, and the report says evidence suggests the link was removed at least once and restored after the publicist complained. “In October 2014, sexual assault survivor advocates contacted both PED and President Faust’s office about Epstein’s page on the PED site. In response, PED took the page down.” The report says that in agreeing to the page and the links “it appears that Professor Nowak failed adequately to consider Harvard’s interest in seeing that its name is well used.” Its summary says: “Professor Nowak approved each of these requests. We found no evidence that University or FAS leadership knew about these postings.” The report does not give the day on which the links first appeared.
+> A web presence. The report says that in mid-2013 Epstein’s publicist contacted Professor Nowak, and that “At the publicist’s request, and with Professor Nowak’s approval, the Program’s website added links to two websites maintained by Epstein’s foundations.” The report says one of those sites “falsely stated (and continues to falsely state)” that Epstein’s foundation had established the Program with “a $35 million gift to the university.” In 2014 the publicist asked for more, and the Program added a page that “included his photograph, a biography, and links to Epstein’s own websites”, reached by a tab labelled “Friends”, on which Epstein was the only entry. The Program also linked to an article the publicist had written, which repeated the $35 million figure. The Chief Administrative Officer told the review that she and Professor Nowak planned for the links to be temporary; he had no recollection of that plan, and the report says evidence suggests the link was removed at least once and restored after the publicist complained. “In October 2014, sexual assault survivor advocates contacted both PED and President Faust’s office about Epstein’s page on the PED site. In response, PED took the page down.” The report says that in agreeing to the page and the links “it appears that Professor Nowak failed adequately to consider Harvard’s interest in seeing that its name is well used.” Its summary says: “Professor Nowak approved each of these requests. We found no evidence that University or FAS leadership knew about these postings.” The report does not give the day on which the links first appeared. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
@@ -2024,7 +2024,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **153. /program-for-evolutionary-dynamics/ (Timeline: 2010 to 2018)**
 
-> Likely more than 40 visits; access cards, keypad code and an office key. The report could not determine a precise number but says it is likely that Epstein visited the Program’s offices more than 40 times in this period, including visits as recently as October 2018; its table gives six likely visits in 2018. Before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and the Program also gave them the keypad code; they also had a key to Office 610, which the Program informally called “Jeffrey’s Office”. In 2017, when Harvard installed a card reader system, the Program’s Chief Administrative Officer sent two visitor access cards to an assistant of Epstein. Professor Nowak told the review the office was only nominally Epstein’s and was a visitor’s office. The report records that others who worked there believed it was reserved for Epstein’s use.
+> Likely more than 40 visits; access cards, keypad code and an office key. The report could not determine a precise number but says it is likely that Epstein visited the Program’s offices more than 40 times in this period, including visits as recently as October 2018; its table gives six likely visits in 2018. Before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and the Program also gave them the keypad code; they also had a key to Office 610, which the Program informally called “Jeffrey’s Office”. In 2017, when Harvard installed a card reader system, the Program’s Chief Administrative Officer sent two visitor access cards to an assistant of Epstein. Professor Nowak told the review the office was only nominally Epstein’s and was a visitor’s office. The report records that others who worked there believed it was reserved for Epstein’s use. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
@@ -2036,7 +2036,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **155. /program-for-evolutionary-dynamics/ (Timeline: 2013 to 2014)**
 
-> Program website carries a page about Epstein. The report found that in 2013 Epstein’s publicist asked the Program to post links to his foundations’ websites on its Harvard website, and in 2014 asked Professor Nowak to feature Epstein in a full page, and that Professor Nowak approved each request. It says one of the linked sites falsely stated that Epstein’s foundation had given Harvard $35 million. In October 2014 sexual assault survivor advocates contacted the Program and President Faust’s office about the page, and the Program took it down. The report found no evidence that University or Faculty leadership knew about the postings.
+> Program website carries a page about Epstein. The report found that in 2013 Epstein’s publicist asked the Program to post links to his foundations’ websites on its Harvard website, and in 2014 asked Professor Nowak to feature Epstein in a full page, and that Professor Nowak approved each request. It says one of the linked sites falsely stated that Epstein’s foundation had given Harvard $35 million. In October 2014 sexual assault survivor advocates contacted the Program and President Faust’s office about the page, and the Program took it down. The report found no evidence that University or Faculty leadership knew about the postings. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
@@ -2066,7 +2066,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **160. /before-2008/ (Timeline: 1998 to 2002)**
 
-> $200,000 to support a psychology professor’s work. The report found that Epstein gave Harvard two gifts, one in 1998 and the other in 2002, totalling $200,000, to support the research of Stephen Kosslyn, who was chair of the Department of Psychology in 2005.
+> $200,000 to support a psychology professor’s work. The report found that Epstein gave Harvard two gifts, one in 1998 and the other in 2002, totalling $200,000, to support the research of Stephen Kosslyn, who was chair of the Department of Psychology in 2005. Dr Kosslyn did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
@@ -2084,7 +2084,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **163. /before-2008/ (Timeline: 2005 to 2006)**
 
-> Visiting Fellow in the Department of Psychology. Epstein applied on 1 September 2005 and was admitted on 3 September as a Visiting Fellow, on the recommendation of the department’s chair, Dr Kosslyn. The report concluded that he lacked the academic qualifications Visiting Fellows typically possess, and says the application form did not require Dr Kosslyn to disclose Epstein’s earlier support for his work. An administrator had recommended against admission. He was admitted again for 2006–07 on 21 April 2006. The report understood that in September 2006, as a result of his arrest, he was asked to withdraw, and did so; Harvard refunded his tuition on 15 September 2006.
+> Visiting Fellow in the Department of Psychology. Epstein applied on 1 September 2005 and was admitted on 3 September as a Visiting Fellow, on the recommendation of the department’s chair, Dr Kosslyn. The report concluded that he lacked the academic qualifications Visiting Fellows typically possess, and says the application form did not require Dr Kosslyn to disclose Epstein’s earlier support for his work. An administrator had recommended against admission. He was admitted again for 2006–07 on 21 April 2006. The report understood that in September 2006, as a result of his arrest, he was asked to withdraw, and did so; Harvard refunded his tuition on 15 September 2006. Dr Kosslyn did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
@@ -2132,7 +2132,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **171. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School and the Personal Genome Project)**
 
-> No gifts to Harvard after the conviction, by the 2020 report (p. 3). CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing. STAT wrote in 2026 that released files show Professor Church “received funding from Epstein or through his associates” in the years after 2013; the detail is behind a paywall and was not read.
+> No gifts to Harvard after the conviction, by the 2020 report (p. 3). CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing.
 
 - [ ] Supported by the document as written.
 
@@ -2144,7 +2144,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **173. /comparison/ (Gifts from other donors; Harvard Medical School and the Personal Genome Project)**
 
-> $2 million between 2010 and 2015 to support Professor Church’s work from donors Epstein introduced (report, p. 3). The donors denied that Epstein directed the donations, and the report says its review did not reveal anything to establish that the money came from him.
+> $2 million between 2010 and 2015 to support Professor Church’s work from donors Epstein introduced (report, p. 3). The donors denied that Epstein directed the donations, and the report says its review did not reveal anything to establish that the money came from him. Not yet checked: STAT wrote in 2026, in the part of a paywalled article that could be read, that released files show Professor Church “received funding from Epstein or through his associates” after 2013. No amount or detail was read, the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records, and Harvard’s report found no gift from Epstein himself after 2008. The part read records no response from Professor Church on this point in particular.
 
 - [ ] Supported by the document as written.
 
@@ -2162,7 +2162,7 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 **176. /comparison/ (Institutional finding; Harvard)**
 
-> No policy was violated over the introduced gifts, because there was none: the report says Harvard has no policy on whether a faculty member may ask a donor whose gifts it has decided not to accept to ask others to give (p. 15). Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies.
+> No policy was violated over the introduced gifts, because there was none: the report says Harvard has no policy on whether a faculty member may ask a donor whose gifts it has decided not to accept to ask others to give (p. 15). Access to the Program’s offices and its website postings were referred for review; in March 2021 the Dean determined that Professor Nowak had violated several policies. He said the next day: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 

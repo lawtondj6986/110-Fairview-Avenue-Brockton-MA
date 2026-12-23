@@ -24,7 +24,7 @@
 
 > Professor Nowak made a statement on 26 March 2021. The Boston Globe reported that he said the events of the past year had “caused great and productive reflection on my part,” and Inside Higher Ed, in a short item that credits the Associated Press for the news of the sanctions, printed the sentence: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
-Caveat that must travel with it: Added on 22 December 2026 as a correction: the site had recorded only that he did not respond to the Crimson in March 2021. A record of what he said. The Globe prints the sentence with an omission; Inside Higher Ed prints it in full. Its item credits the Associated Press for the sanctions but does not say where it took the statement from; the Associated Press report was not read.
+Caveat that must travel with it: A record of what he said. The Globe prints the sentence with an omission; Inside Higher Ed prints it in full. Its item credits the Associated Press for the sanctions but does not say where it took the statement from; the Associated Press report was not read.
 
 Also rests on: globe-2021-nowak-sanctions
 
@@ -33,7 +33,7 @@ Also rests on: globe-2021-nowak-sanctions
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+## Sentences on the site that cite this source (6)
 
 **1. /harvard-reviews/**
 
@@ -43,25 +43,31 @@ Also rests on: globe-2021-nowak-sanctions
 
 **2. /program-for-evolutionary-dynamics/**
 
+> On 25 March 2021 Dean Gay wrote that the findings followed “a thorough review by the FAS, in which Professor Nowak had the opportunity to participate”, and that “Professor Nowak’s actions were found to have violated several FAS and Harvard policies”. Harvard Magazine lists them as including professional conduct, campus access, and guidelines for responding to requests for endorsements. The Crimson quotes her further: “In instances where his actions did not constitute policy violations per se, those actions still demonstrated a pattern of blameworthy negligence and unprofessional behavior in his responsibilities as director of PED and as a member of the FAS community”. He said the next day: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe gives the day; the full wording is as Inside Higher Ed printed it.
+
+- [ ] Supported by the document as written.
+
+**3. /program-for-evolutionary-dynamics/**
+
 > His statement. Professor Nowak did not respond to the Crimson’s request for comment. He did make a public statement. The Boston Globe reported that he said on Friday 26 March 2021 that the events of the past year had “caused great and productive reflection on my part,” and quoted the statement: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of … and the hurt that it has caused,” and “I will take the lessons from this time with me as I move forward. Now, I am humbled to be able to return to my work at Harvard and immerse myself once again in this most remarkable of academic communities.” The omission in the first sentence is the Globe’s. Inside Higher Ed, in a short item that credits the Associated Press for the news of the sanctions, printed that sentence in full: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 
-**3. /program-for-evolutionary-dynamics/ (Timeline: 25 March 2021)**
+**4. /program-for-evolutionary-dynamics/ (Timeline: 25 March 2021)**
 
 > Sanctions announced; the Program is to be shut down. Dean Gay wrote that, after a Faculty review in which Professor Nowak had the opportunity to participate, his actions were found to have violated several Faculty and Harvard policies, including those on professional conduct, campus access and responding to requests for endorsements. The Program was to be shut down and his research moved into the Mathematics department. For two years he could not lead new grants or take on new advisees, after which the Dean would decide whether to restore those privileges. He kept his appointments in both departments and continued to teach. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe wrote that his lawyer “suggested Harvard unfairly blamed Nowak for the university’s ties to Epstein”.
 
 - [ ] Supported by the document as written.
 
-**4. /harvard-reviews/ (Timeline: March 2021)**
+**5. /harvard-reviews/ (Timeline: March 2021)**
 
 > Faculty of Arts and Sciences acts on the report. The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 
-**5. /comparison/ (Institutional response; Harvard)**
+**6. /comparison/ (Institutional response; Harvard)**
 
-> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; as of 9 October 2026, the date of the latest article that reports on the matter, no outcome had been reported in the sources read; a search of the Crimson to 22 December 2026 found nothing later. An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
+> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; no outcome had been reported in the sources searched to 22 December 2026 (latest report: 9 October 2026). An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 

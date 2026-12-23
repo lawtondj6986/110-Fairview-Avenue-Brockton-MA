@@ -12,7 +12,7 @@ step further along than any document supports.
 
 ## What you will learn
 
-- The three evidence states: stated intent, documented activity and verified implementation
+- The three evidence states: stated intent, documented activity and official finding
 - The fourth label, nothing on record, and why it is not the same as "did not happen"
 - Which verbs fit each state
 - How a claim gets upgraded by accident as it is retold
@@ -27,7 +27,7 @@ Documented activity means a record shows that something was done. A signed agree
 financial statement, an appointment letter or a published policy shows the act. It does not show
 what the act produced.
 
-Verified implementation means an official finding or an independent result confirms both the
+The third state, official finding, means that an official finding or an independent result confirms both the
 activity and what came of it. An audit, a court finding, an agency's monitoring report or a
 commissioned review that traced what happened belongs here.
 
@@ -69,7 +69,7 @@ The discipline shows up in verbs.
 
 - For stated intent: proposed, offered, planned, announced, pledged, said it would.
 - For documented activity: signed, paid, received, appointed, adopted, published.
-- For verified implementation: an audit found, the review reported, the court held, the agency
+- For official finding: an audit found, the review reported, the court held, the agency
   confirmed.
 - For nothing on record: "A search of the following sources on this date found no record of".
 

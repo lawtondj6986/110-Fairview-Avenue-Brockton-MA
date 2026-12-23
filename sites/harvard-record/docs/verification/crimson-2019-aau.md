@@ -18,7 +18,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-04 · Verified implementation · graded A2
+### S-04 · Documented activity · graded A2
 
 > In the 2019 survey, roughly 33 percent of all undergraduate women surveyed reported some form of nonconsensual sexual contact.
 

@@ -74,9 +74,8 @@ document's is logged as a correction.
 [Ledger R-03](/ledger/#R-03) records that on 25 March 2021 Dean Claudine Gay announced that
 Professor Nowak's actions had been found to violate several Faculty and Harvard policies, imposed
 two-year restrictions on his research and advising, and said the Program would be shut down
-[@hm-2021-nowak] [@crimson-2021-nowak]. The finding belongs to a Faculty of the University, and its
-state is verified. The row is still A2, because the site read two news accounts and not the
-announcement. The caveat adds that he had the opportunity to participate in the review, kept his
+[@hm-2021-nowak] [@crimson-2021-nowak]. The site read two news accounts and not the
+announcement, so the row is A2 and its state is documented activity. The caveat adds that he had the opportunity to participate in the review, kept his
 appointments, continued to teach, and did not respond to the Crimson's request for comment. It also
 records that he made a statement the next day, which the Boston Globe and Inside Higher Ed carried
 (Ledger R-13) [@globe-2021-nowak-sanctions] [@ihe-2021-nowak-punished], and that the Globe reported
@@ -86,7 +85,7 @@ Ledger R-04 shows why the distinction matters. The Crimson reported in May 2023 
 chair had confirmed that his advising and research privileges were restored in March 2023
 [@crimson-2023-nowak]. The caveat says this rests on a department chair's recollection, that no
 University announcement was found, and that Harvard and Professor Nowak declined to comment. The
-state is documented activity, not verified.
+state is documented activity too.
 
 Ledger R-06 records that on 25 February 2026 he was placed on paid administrative leave a second
 time and that Dean Hopi Hoekstra wrote that the Faculty would conduct a formal investigation

@@ -1962,7 +1962,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Cited on /harvard-reviews/ only for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer. Its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.',
+    note: 'Cited on /harvard-reviews/ for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer, and in ledger row N-16 and the index of names for Professor Elisa New’s reply to the Globe: that she did not respond to its detailed questions, her statement of regret, and her 2019 donation. The rest of its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.',
     checked: '2026-12-22',
   },
   'crimson-2025-maxwell-interview': {

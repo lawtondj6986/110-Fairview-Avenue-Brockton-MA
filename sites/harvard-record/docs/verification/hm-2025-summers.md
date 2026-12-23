@@ -46,7 +46,7 @@ Also rests on: crimson-2025-summers-steps-back, cnn-2025-11-19-harvard-review-su
 
 **1. /document-releases/**
 
-> December 2025, Department of Justice. Harvard Magazine reported that Congress passed, and the President signed on 19 November 2025, legislation calling on the Department to release its Epstein files within 30 days. The Crimson reported that the Department made public “thousands of files” on 19 December 2025, and that on 22 December more than 6,000 further files appeared briefly on the Department’s website before being removed.
+> December 2025 Department of Justice Harvard Magazine reported that Congress passed, and the President signed on 19 November 2025, legislation calling on the Department to release its Epstein files within 30 days. The Crimson reported that the Department made public “thousands of files” on 19 December 2025, and that on 22 December more than 6,000 further files appeared briefly on the Department’s website before being removed.
 
 - [ ] Supported by the document as written.
 

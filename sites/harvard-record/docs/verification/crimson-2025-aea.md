@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### N-08 · Verified implementation · graded A2
+### N-08 · Documented activity · graded A2
 
 > On 2 December 2025 the American Economic Association accepted Summers’s voluntary resignation and banned him from membership for life, citing conduct reflected in publicly reported communications; the Crimson reported that he did not immediately respond to a request for comment.
 

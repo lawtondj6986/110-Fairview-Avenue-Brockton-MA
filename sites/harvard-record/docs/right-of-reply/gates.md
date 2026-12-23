@@ -29,7 +29,7 @@ Named in MIT’s 2020 news release and in The Tech’s 2026 report as the donor 
 
 The site summarizes the record as follows:
 
-> MIT’s news release says Epstein said in 2014 that he had arranged an anonymous $2 million gift from him. MIT’s review found no evidence that the money was Epstein’s. The Tech reported on 19 February 2026 that released emails “appear to contradict” his representatives’ 2020 statement. That is The Tech’s reading; the emails were not read for this site.
+> MIT’s news release says Epstein said in 2014 that he had arranged an anonymous $2 million gift from him. It says the review found no evidence that the money was Epstein’s. The Tech reported on 19 February 2026 that released emails “appear to contradict” his representatives’ 2020 statement. That is The Tech’s reading; the emails were not read for this site.
 
 It also states what the record does not say:
 
@@ -46,7 +46,7 @@ It records this response from you:
    - It adds this caveat: The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response from either donor. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. It does not report that the money was Epstein’s.
    - Source: New emails show Epstein’s ties to MIT donations from Bill Gates, Leon Black, previously missed by 2020 investigation (The Tech (MIT), 2026) https://thetech.com/2026/02/19/epstein-mit-26-gates-black
 
-2. MIT’s 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
+2. MIT’s news release says the 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
    - The site classes this as: a statement that no record was found.
    - It adds this caveat: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/

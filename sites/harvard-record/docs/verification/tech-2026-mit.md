@@ -47,7 +47,7 @@ Caveat that must travel with it: The Tech’s hedges are kept. It records no new
 
 **3. /comparison/ (Gifts from other donors; MIT)**
 
-> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
+> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The release says the 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
 
 - [ ] Supported by the document as written.
 

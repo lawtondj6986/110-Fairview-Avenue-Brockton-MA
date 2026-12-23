@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (2)
 
-### M-16 · Verified implementation · graded A1
+### M-16 · Documented activity · graded A1
 
 > MIT’s president wrote on 7 September 2019 that Joi Ito had resigned “as Director of the Media Lab and as a professor and employee of the Institute.”
 

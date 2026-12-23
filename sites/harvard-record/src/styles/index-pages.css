@@ -8,6 +8,14 @@
 
 /* A filtered-out row must stay out, whatever display the layout gives its kind of element. */
 [hidden] { display: none !important; }
+/* Controls that only work with JavaScript are `hidden` in the markup and revealed by their script. The script
+   runs after first paint, so revealing them then moved everything below. public/nav.js, which runs before the
+   page body is painted, puts `js` on <html>; with it the controls take their place from the first paint, and
+   without JavaScript they stay hidden. The search page's script removes `data-js-only` when it starts, after
+   which `hidden` on those three elements means hidden again. */
+.js form[data-lf][hidden] { display: grid !important; }
+.js [data-lf-reveal][hidden],
+.js :is(#search-form, #status, #search-idle)[data-js-only][hidden] { display: block !important; }
 
 /* ---------- Filter bar (sticky) ---------- */
 .lbar {
@@ -188,6 +196,16 @@ table.sx-claims th a { white-space: nowrap; }
 .named.nx .nx-resp { border-left: 3px solid var(--accent); background: var(--tint); padding: 0.7rem 1rem 0.8rem; border-radius: 0 0 4px 0; }
 .named.nx .nx-resp dt { color: var(--ink); }
 /* What the record does not say: a separate block, with the broken edge the site uses for "nothing on record". */
+.named.nx .nx-brief { border: 1px solid var(--rule); border-left: 3px solid var(--ink); background: var(--surface); padding: 0.6rem 1rem 0.7rem; margin: 0 0 0.85rem; border-radius: 0 4px 4px 0; }
+.named.nx .nx-brief dt { color: var(--ink); }
+.named.nx .nx-brief-r { display: block; margin-top: 0.3rem; }
+.named.nx .nx-brief-r b { font-family: var(--sans); font-size: 0.8rem; font-weight: 700; }
+.named.nx .nx-more { margin-top: 0.6rem; }
+.named.nx .nx-more > summary { cursor: pointer; font-family: var(--sans); font-size: 0.85rem; font-weight: 600; color: var(--accent); padding: 0.35rem 0; min-height: 1.5rem; }
+.named.nx .nx-more[open] > summary { color: var(--muted); }
+.named.nx .nx-more p { margin: 0.4rem 0 0; font-size: inherit; line-height: inherit; }
+.named.nx .nx-acct { border: 1px dotted var(--muted); border-left-width: 3px; padding: 0.7rem 1rem 0.8rem; margin-top: 0.75rem; border-radius: 0 4px 4px 0; }
+.named.nx .nx-acct-note { display: block; font-family: var(--sans); font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 0.25rem; }
 .named.nx .nx-not { border: 1px dashed var(--muted); border-left-width: 3px; padding: 0.7rem 1rem 0.8rem; margin-top: 0.75rem; border-radius: 0 4px 4px 0; }
 .named.nx .nx-where { padding: 0.75rem 0 0; }
 .named.nx .nx-where dt { display: inline; margin-right: 0.5rem; }
@@ -242,7 +260,39 @@ dl.terms.gx dd { margin-top: 0.3rem; font-size: 0.9rem; line-height: 1.5; color:
 @media print {
   .lbar, .jump, .chips, .az, .lg-copy, .copy-btn { display: none !important; }
   .legend, .nx-dir { border: 0.75pt solid #999; }
-  .named.nx .nx-says, .named.nx .nx-resp { background: none; }
+  /* The key prints whole on one page, so its box is never cut and left with an open side. */
+  .legend { break-inside: avoid; margin-top: 8pt; font-size: 8pt; }
+  .legend > summary { padding: 3pt 6pt; font-size: 7pt; list-style: none; break-after: avoid; }
+  .legend > summary::-webkit-details-marker { display: none; }
+  .legend-cols { padding: 3pt 6pt 4pt; gap: 2pt 14pt; grid-template-columns: 1fr; }
+  .legend dl > div { grid-template-columns: 13.5rem minmax(0, 1fr); padding: 2pt 0; gap: 0 8pt; }
+  .legend dt, .legend dd { font-size: 7.5pt; line-height: 1.3; }
+  .legend-h { font-size: 7pt; margin-bottom: 1pt; }
+  .legend .grade { font-size: 7pt; }
+
+  /* The source register prints as a real table, whatever the screen width it was opened at: five columns fit a
+     portrait page at this size. The header row repeats on each page and a long entry may run on to the next. */
+  .sx-group > .table-wrap { border: 0; background: none; border-radius: 0; margin-top: 4pt; }
+  .sx-group h2 { margin-top: 12pt; }
+  table.sx { display: table; width: 100%; table-layout: fixed; font-size: 8pt; border-collapse: collapse; }
+  table.sx thead { display: table-header-group; position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+  table.sx tbody { display: table-row-group; width: auto; }
+  table.sx tr { display: table-row; padding: 0; border: 0; break-inside: auto; }
+  table.sx th, table.sx td { display: table-cell; width: auto; padding: 2.5pt 5pt 2.5pt 0; border: 0; border-bottom: 0.5pt solid #999; vertical-align: top; font-size: 8pt; line-height: 1.3; background: none; }
+  table.sx thead th { font-size: 6.5pt; border-bottom: 0.75pt solid #000; padding-bottom: 1.5pt; }
+  table.sx tbody th { font-size: 8.5pt; }
+  table.sx .c-pub { width: 34mm; }
+  table.sx .c-date { width: 22mm; }
+  table.sx .c-grade { width: 11mm; }
+  table.sx .c-chk { width: 21mm; }
+  table.sx td.sx-grade { justify-self: auto; }
+  table.sx td[data-label]::before { content: none; }
+  table.sx .sx-note { font-size: 7.5pt; line-height: 1.3; margin-top: 1pt; max-width: none; color: #333; }
+  table.sx .grade { font-size: 7pt; }
+  .named.nx .nx-says, .named.nx .nx-resp, .named.nx .nx-brief { background: none; }
+  .named.nx .nx-more > summary { display: none; }
+  .named.nx .nx-more::details-content { content-visibility: visible; display: block; }
+  .named.nx .nx-more > p { display: block; }
 }
 
 /* A filter that stays where it is: on the reference page the list is short, and on the named index a bar that
@@ -251,7 +301,7 @@ dl.terms.gx dd { margin-top: 0.3rem; font-size: 0.9rem; line-height: 1.5; color:
 .lbar.ref-filter { margin-top: 0; border: 0; background: none; padding: 0; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); align-items: end; }
 .lbar.ref-filter .lbar-count { grid-column: auto; min-height: 2.6rem; }
 .lbar.ref-filter .filter-input { background: var(--surface); }
-@media (max-width: 40rem) { .lbar.ref-filter { grid-template-columns: minmax(0, 1fr); margin-inline: 0; } .lbar.ref-filter .lbar-count { min-height: 0; } }
+@media (max-width: 40rem) { .lbar.ref-filter { grid-template-columns: minmax(0, 1fr); margin-inline: 0; } .lbar.ref-filter .lbar-count { min-height: 1.75rem; } }
 /* A to Z inside a sticky bar on a narrow screen: one line that scrolls sideways, so the bar stays short. */
 @media (max-width: 63.99rem) {
   .lbar .az { flex-wrap: nowrap; overflow-x: auto; padding: 2px 2px 0.4rem; margin-inline: -2px; scrollbar-width: thin; }
@@ -262,3 +312,10 @@ dl.terms.gx dd { margin-top: 0.3rem; font-size: 0.9rem; line-height: 1.5; color:
   .named.nx { padding: 0.9rem 0.85rem 0.8rem; }
   .named.nx .nx-says, .named.nx .nx-resp, .named.nx .nx-not { padding: 0.6rem 0.75rem 0.7rem; }
 }
+
+.gnote { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); white-space: nowrap; }
+/* The ledger, sources, named index and search jump to a row at once; a smooth scroll over a long list is slow. */
+html:root { scroll-behavior: auto; }
+/* Source record page: the outlet's headline is quoted in body type under the site's own heading. */
+.sx-headline { font-size: 1.05rem; line-height: 1.5; margin: 0 0 1rem; }
+.sx-headline .sx-hl-label { font-family: var(--sans); font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-right: 0.35rem; }

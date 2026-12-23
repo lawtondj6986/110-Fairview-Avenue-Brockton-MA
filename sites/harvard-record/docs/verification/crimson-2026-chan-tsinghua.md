@@ -49,7 +49,7 @@ Also rests on: crimson-2026-probe
 
 **3. /donors-and-community/**
 
-> His response. The Crimson reported that Chan did not immediately respond to its request for comment on 30 January 2026, the day the emails were released. The sources checked record no later statement from him. The professor who made the introduction, who left Harvard in 2022, had told the Crimson in an earlier email that his “only interaction” with Epstein had been through another professor and that he “did not know his background whatsoever.”
+> His response. The Crimson reported that Chan did not immediately respond to its request for comment on 30 January 2026, the day the emails were released. The sources checked record no later statement from him. The professor who made the introduction, who left Harvard in 2022, also did not immediately respond to the Crimson’s request that day; he had told the Crimson in an earlier email that his “only interaction” with Epstein had been through another professor and that he “did not know his background whatsoever.”
 
 - [ ] Supported by the document as written.
 

@@ -13,7 +13,7 @@ export const reviews: TimelineEvent[] = [
     date: '12 September 2019', iso: '2019-09-12',
     title: 'The President announces a review of Epstein’s donations',
     body: 'President Lawrence Bacow wrote that he had asked for the review two weeks earlier and that it was continuing. He reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after the June 2008 guilty plea, and an unspent balance of $186,000 that Harvard would redirect to organizations supporting victims.',
-    kind: 'response', state: 'verified',
+    kind: 'response', state: 'activity',
     cites: [{ id: 'harvard-2019-bacow' }, { id: 'crimson-2019-bacow-announce' }],
   },
   {
@@ -48,7 +48,7 @@ export const reviews: TimelineEvent[] = [
     date: 'Mid-2020', iso: '2020-06-30',
     title: 'Gift policy guide released',
     body: 'Harvard released a gift policy guide. The Crimson reported the release on 30 June 2020, the day it says the guide was released; a later Crimson article dates the guide to late May, and a third, of May 2021, to May 2020.',
-    kind: 'response', state: 'verified',
+    kind: 'response', state: 'activity',
     cites: [{ id: 'crimson-2020-gift-guide' }, { id: 'crimson-2020-gift-letter' }, { id: 'crimson-2021-faculty-meeting' }],
   },
   {
@@ -69,7 +69,7 @@ export const reviews: TimelineEvent[] = [
     date: 'March 2021', iso: '2021-03-25',
     title: 'Faculty of Arts and Sciences acts on the report',
     body: 'The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”',
-    kind: 'response', state: 'verified',
+    kind: 'response', state: 'activity',
     cites: [{ id: 'hm-2021-nowak' }, { id: 'crimson-2021-nowak' }, { id: 'globe-2021-nowak-sanctions' }, { id: 'ihe-2021-nowak-punished' }],
   },
   {
@@ -117,8 +117,8 @@ export const reviews: TimelineEvent[] = [
   {
     date: '25 February 2026', iso: '2026-02-25',
     title: 'Two actions connected to the review',
-    body: 'Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted and that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review.',
-    kind: 'response', state: 'verified',
+    body: 'Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted and that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day.',
+    kind: 'response', state: 'activity',
     cites: [{ id: 'hm-2026-summers' }, { id: 'crimson-2026-nowak-leave' }],
   },
   {
@@ -173,7 +173,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: '22 December 2026', iso: '2026-12-22',
     title: 'No findings published',
-    body: 'As of 17 June 2026, the date of the latest article that reports on the matter, no source we found reports a published report, interim findings or a completion date for the review opened in 2025; a search of the Crimson to 22 December 2026 found nothing later.',
+    body: 'No source searched to 22 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 17 June 2026).',
     kind: 'record', state: 'none',
     cites: [{ id: 'crimson-2026-raskin' }],
   },

@@ -78,7 +78,7 @@ E. WHAT THE DOCUMENT IS
 [ ] Who is speaking: [the issuer / a party / a third party quoted
     within it]
 [ ] Highest evidence state it can support: [stated intent /
-    documented activity / verified implementation]
+    documented activity / official finding]
 [ ] Grade assigned: [A1 / A2 / B1 / B2] because [one line]
 [ ] Scope limits stated by the document itself: [note]
 

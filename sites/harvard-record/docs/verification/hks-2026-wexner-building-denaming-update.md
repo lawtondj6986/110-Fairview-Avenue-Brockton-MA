@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### P-26 · Verified implementation · graded A1
+### P-26 · Documented activity · graded A1
 
 > The Kennedy School published the dean’s message of 17 June 2026 on its website: the Office of the President had informed him and the submitters that “the University’s legal obligations prohibit such a denaming”, and he announced an annual named lecture, a leader in residence, two research seminars, listening sessions from 9 July, and a process from the fall to explore ways to contextualise the history.
 

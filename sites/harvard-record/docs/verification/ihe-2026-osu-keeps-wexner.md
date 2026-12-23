@@ -24,7 +24,7 @@
 
 > Inside Higher Ed reported on 9 November 2026 that Ohio State University’s interim provost declined to move forward on a review of Leslie Wexner’s ties to Epstein, after a university committee had determined that three of nine allegations raised in requests to remove his name should get a full review.
 
-Caveat that must travel with it: Must travel with the interim provost’s words: “Mr. Wexner has faced allegations of misconduct but has never been charged with or convicted of a crime”, and that he has denied the allegations, including under oath. Inside Higher Ed wrote that the committee’s recommendation did not reflect the allegations’ merit. The university said the matter could return to the committee if substantive evidence became public. Read through one news report, not the released documents. Concerns another university, not Harvard.
+Caveat that must travel with it: The interim provost wrote: “Mr. Wexner has faced allegations of misconduct but has never been charged with or convicted of a crime”, and that he has denied the allegations, including under oath. Inside Higher Ed wrote that the committee’s recommendation did not reflect the allegations’ merit. The university said the matter could return to the committee if substantive evidence became public. Read through one news report, not the released documents. Concerns another university, not Harvard.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

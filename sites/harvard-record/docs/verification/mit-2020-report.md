@@ -20,9 +20,9 @@
 
 ## Ledger claims resting on this source (11)
 
-### M-01 · Verified implementation · graded A1
+### M-01 · Documented activity · graded A1
 
-> MIT’s 2020 review found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, the earliest being $100,000 in 2002.
+> MIT’s news release says the 2020 review found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, the earliest being $100,000 in 2002.
 
 Caveat that must travel with it: Read from MIT’s news release about the Goodwin Procter report, not from the report itself.
 
@@ -33,18 +33,18 @@ Also rests on: techreview-2020-mit
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-02 · Verified implementation · graded A1
+### M-02 · Documented activity · graded A1
 
-> Nine of the ten gifts were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
+> MIT’s news release says nine of Epstein’s ten gifts to MIT were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
 
-Caveat that must travel with it: MIT’s news release says the three donations of 2012 and 2017 were “all to support Lloyd’s work”. For the review’s finding about him, his dispute of it and the later faculty panel, see M-09 and M-10.
+Caveat that must travel with it: Professor Lloyd disputed the review’s finding about him (M-10); for the later faculty panel, see M-09. MIT’s news release says the three donations of 2012 and 2017 were “all to support Lloyd’s work”.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-03 · Verified implementation · graded A1
+### M-03 · Documented activity · graded A1
 
 > Three MIT vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender, and approved later gifts under an informal framework that kept them relatively small and unpublicized.
 
@@ -57,9 +57,9 @@ Also rests on: techreview-2020-mit
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-04 · Verified implementation · graded A1
+### M-04 · Documented activity · graded A1
 
-> Epstein visited MIT nine times between 2013 and 2017; the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
+> MIT’s news release says Epstein visited MIT nine times between 2013 and 2017, and that the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
 
 Caveat that must travel with it: Read from MIT’s news release, not from the report itself. The release does not say which visits each man arranged. Professor Lloyd’s dispute of the report’s finding about him is at M-10, and the faculty panel’s outcome at M-09.
 
@@ -70,11 +70,11 @@ Also rests on: techreview-2020-mit
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-05 · Verified implementation · graded A1
+### M-05 · Documented activity · graded A1
 
 > Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
 
-Caveat that must travel with it: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly. Cross-references added on 22 December 2026: MIT’s president wrote that Mr Ito resigned as a professor and employee as well as director (M-16); MIT said donations totalling $850,000 were made (M-15); Professor Lloyd disputed the report’s finding about him (M-10); and The Tech reported in 2026 that he has continued to teach (M-18).
+Caveat that must travel with it: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly. MIT’s president wrote that Mr Ito resigned as a professor and employee as well as director (M-16); MIT said donations totalling $850,000 were made (M-15); Professor Lloyd disputed the report’s finding about him (M-10); and The Tech reported in 2026 that he has continued to teach (M-18).
 
 Also rests on: mit-2020-lloyd
 
@@ -83,11 +83,11 @@ Also rests on: mit-2020-lloyd
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-07 · Verified implementation · graded A1
+### M-07 · Documented activity · graded A1
 
-> MIT’s 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
+> MIT’s news release says the 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
 
-Caveat that must travel with it: MIT’s news release says the review also concluded that MIT’s president “was not aware that the Institute was accepting donations from a convicted sex offender and accused pedophile, and had no role in approving MIT’s acceptance of the donations.” Reworded on 22 December 2026: this caveat said he “was not aware of the donations”, which is wider than the release’s sentence. For his own statements of September 2019, see M-17.
+Caveat that must travel with it: MIT’s news release says the review also concluded that MIT’s president “was not aware that the Institute was accepting donations from a convicted sex offender and accused pedophile, and had no role in approving MIT’s acceptance of the donations.” For his own statements of September 2019, see M-17.
 
 Also rests on: techreview-2020-mit
 
@@ -98,7 +98,7 @@ Also rests on: techreview-2020-mit
 
 ### M-08 · Nothing on record · graded A1
 
-> MIT’s 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
+> MIT’s news release says the 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
 
 Caveat that must travel with it: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
 
@@ -109,7 +109,7 @@ Also rests on: techreview-2020-mit
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-13 · Verified implementation · graded A2
+### M-13 · Documented activity · graded A2
 
 > MIT’s news release quotes the Goodwin Procter report as saying that certain Senior Team members “made significant mistakes of judgment” and that the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the words “collective and significant errors in judgment” from the report.
 
@@ -122,7 +122,7 @@ Also rests on: tech-2020-goodwin-procter
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-17 · Verified implementation · graded A1
+### M-17 · Documented activity · graded A1
 
 > MIT’s president, L. Rafael Reif, wrote on 12 September 2019 that he “apparently signed” on 16 August 2012 a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd, which he did not recall; that Epstein gifts “were discussed at at least one of MIT’s regular senior team meetings, and I was present”; that “we could and should have asked more questions about Jeffrey Epstein and about his interactions with Joi”; and, of those failures: “I take responsibility for those errors.”
 
@@ -148,7 +148,7 @@ Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-02-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-25 · Verified implementation · graded A1
+### M-25 · Documented activity · graded A1
 
 > MIT’s president wrote on 9 September 2019: “Last Saturday, we retained the law firm Goodwin Procter to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” He wrote that the firm had been asked to explore all donations received by MIT, including “any donations that may have been received at the direction of Jeffrey Epstein”, and that such an investigation “will take time, on the order of a month.” MIT News reported on 31 October 2019 that the firm had told the Executive Committee of the MIT Corporation that its work in conducting interviews and reviewing documents “is nearly complete”. MIT published the findings on 10 January 2020.
 
@@ -243,13 +243,13 @@ Also rests on: mit-2019-reif-letter-0909, mit-2019-updates-1031
 
 **14. /**
 
-> MIT’s 2020 review found ten gifts from Epstein totalling $850,000, nine of them after the 2008 conviction.
+> MIT’s news release on its 2020 review says the review found ten gifts from Epstein totalling $850,000, nine of them after the 2008 conviction; the report itself was not read for this site.
 
 - [ ] Supported by the document as written.
 
 **15. /**
 
-> Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
+> Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s news release says the review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
 
 - [ ] Supported by the document as written.
 
@@ -261,19 +261,19 @@ Also rests on: mit-2019-reif-letter-0909, mit-2019-updates-1031
 
 **17. /comparison/ (Epstein’s own money after the conviction; MIT)**
 
-> Nine gifts, including $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work. The Media Lab turned down a further $25,000 in February 2019.
+> Nine gifts, including $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work. The Media Lab turned down a further $25,000 in February 2019. The Media Lab’s director and Professor Lloyd both apologised; Professor Lloyd disputed the review’s finding about him (see the row “Institutional finding”).
 
 - [ ] Supported by the document as written.
 
 **18. /comparison/ (Gifts from other donors; MIT)**
 
-> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
+> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The release says the 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
 
 - [ ] Supported by the document as written.
 
 **19. /comparison/ (Access; MIT)**
 
-> Nine campus visits between 2013 and 2017, driven by the Media Lab’s director or by Professor Lloyd and unknown to MIT’s senior leadership.
+> Nine campus visits between 2013 and 2017, driven by the Media Lab’s director or by Professor Lloyd and unknown to MIT’s senior leadership, by MIT’s news release. Both apologised; Professor Lloyd disputed the review’s finding about him (see the row “Institutional finding”).
 
 - [ ] Supported by the document as written.
 

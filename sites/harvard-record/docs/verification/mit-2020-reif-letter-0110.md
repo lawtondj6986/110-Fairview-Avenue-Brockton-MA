@@ -34,7 +34,7 @@ Also rests on: mit-2020-report, tech-2020-lloyd-physics, tech-2026-02-10-lloyd-t
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-20 · Verified implementation · graded A1
+### M-20 · Documented activity · graded A1
 
 > MIT’s president wrote on 10 January 2020 that MIT had “instituted an additional process, overseen by the provost, vice president for research and vice president for finance, to make sure all relevant information is reviewed before any reasonably significant gift is accepted”, pending the recommendations of two ad hoc committees.
 

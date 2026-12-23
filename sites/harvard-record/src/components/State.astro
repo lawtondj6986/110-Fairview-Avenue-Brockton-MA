@@ -1,6 +1,20 @@
 ---
 import { states, type EvidenceState } from '../data/grades';
-interface Props { s: EvidenceState }
-const { s } = Astro.props;
+import { claims } from '../data/claims';
+/**
+ * An evidence-state badge.
+ * `pending` prints “Not yet checked” in place of the state: a ledger row that has not been compared with
+ * every source it cites shows no evidence state until it has.
+ * `row` names the ledger row (or rows) a hand-typed badge restates; the badge is then pending for as long
+ * as any of those rows carries no check date, and shows the state again once they all do.
+ */
+interface Props { s: EvidenceState; pending?: boolean; row?: string | string[] }
+const { s, pending = false, row } = Astro.props;
+const rows = row ? [row].flat() : [];
+for (const id of rows) if (!claims.some((c) => c.id === id)) throw new Error(`State: no ledger row ${id}`);
+const isPending = pending || rows.some((id) => !claims.find((c) => c.id === id)!.checked);
+const pendingTitle = 'This row has not yet been compared with every source it cites; no evidence state is shown until it has.';
 ---
-<span class={`state state-${s}`} title={states[s].definition}><i aria-hidden="true"></i>{states[s].label}</span>
+{isPending
+  ? <span class="state state-pending" title={pendingTitle}><i aria-hidden="true"></i>Not yet checked</span>
+  : <span class={`state state-${s}`} title={states[s].definition}><i aria-hidden="true"></i>{states[s].label}</span>}

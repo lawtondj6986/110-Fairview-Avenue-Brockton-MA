@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import '../styles/index-pages.css';
 ---
-<Base title="Search" description="Search the site’s pages, glossary, law explainers, guides, claims and sources." eyebrow="Reference" toc={false} article={false}>
+<Base title="Search" description="Search the site’s named index, pages, glossary, law explainers, guides, claims and sources." eyebrow="Reference" toc={false} article={false}>
   <form role="search" class="full sr-form" id="search-form" data-index="/search-index.json" data-js-only hidden>
     <label class="sr-label" for="q">Search the site</label>
     <div class="sr-box">
@@ -20,7 +20,7 @@ import '../styles/index-pages.css';
   </div>
 
   <div id="search-idle" class="sr-panel" data-js-only hidden>
-    <p>Search covers the site’s pages, every row of the claim ledger, every source in the register, the glossary, the law explainers, the guides and the questions. Results are grouped by kind.</p>
+    <p>Search covers the index of people and bodies named, the site’s pages, every row of the claim ledger, every source in the register, the glossary, the law explainers, the guides and the questions. Results are grouped by kind. A search for a name shows the entry in the named index first, with the person’s response. A source is listed by its publisher and date; its headline is quoted beneath, in the outlet’s words, and is not a statement by this site.</p>
     <p class="sr-try">Try: <button type="button" class="chip" data-try="capacity rating">capacity rating</button> <button type="button" class="chip" data-try="Clery">Clery</button> <button type="button" class="chip" data-try="exome">exome</button></p>
     <p class="small muted">Search runs in your browser. What you type is not sent to this site or to anyone else. See <a href="/privacy/#search">privacy</a>.</p>
   </div>

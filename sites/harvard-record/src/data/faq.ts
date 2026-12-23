@@ -1,5 +1,10 @@
 /** Frequently asked questions. `a` is HTML: keep it to paragraphs and links. */
+import { claims } from './claims.ts';
+
 export interface Faq { q: string; a: string }
+
+/** Ledger rows that rest only on a second-hand account, counted from the ledger. */
+const b2Rows = claims.filter((c) => c.grade === 'B2').length;
 
 export const faq: { section: string; items: Faq[] }[] = [
   {
@@ -27,7 +32,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Does the site contain private or leaked material?',
-        a: '<p>No. Everything comes from public sources: institutional reports, court filings, government releases, statutes, and published reporting. The <a href="/methodology/#rules">editorial rules</a> set this out.</p>',
+        a: '<p>No. The site itself holds and publishes nothing private or leaked. Everything comes from public sources: institutional reports, court filings, government releases, statutes, and published reporting. Some of the published reporting it cites is based on documents the outlet obtained; where that is so, the sentence says so. The <a href="/methodology/#rules">editorial rules</a> set this out.</p>',
       },
     ],
   },
@@ -44,7 +49,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'What are the three evidence states?',
-        a: '<p><strong>Stated intent</strong> means something was proposed or said. <strong>Documented activity</strong> means a record shows something was done. <strong>Verified implementation</strong> means an official finding or independent result confirms the act and its outcome. A fourth label, <strong>nothing on record</strong>, marks a statement that no record was found.</p>',
+        a: '<p><strong>Stated intent</strong> means something was proposed or said. <strong>Documented activity</strong> means a record shows something was done. <strong>Official finding</strong> means an official finding, read for this site, confirms the activity; where the finding is an institution’s about itself, it is that institution’s own account. A fourth label, <strong>nothing on record</strong>, marks a statement that no record was found.</p>',
       },
       {
         q: 'Why keep a proposal separate from an act?',
@@ -89,11 +94,11 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Is Harvard’s review finished?',
-        a: '<p>The 2020 review is complete and was published on 1 May 2020. A second review opened in November 2025, after a House committee released a batch of Epstein’s emails, and was widened in February 2026 to include donors, after the Justice Department’s release of 30 January 2026. Harvard has not said which donors or affiliates it covers. As of 17 June 2026, the date of the latest article that reports on the matter, no source found reports a published report, interim findings or a completion date for it; a search of the Crimson to 22 December 2026 found nothing later. The most recent news reports of its status that we found, dated 11 and 17 June 2026, describe it as ongoing. An open review is not a finding about any person. Each page shows its own “last reviewed” date.</p>',
+        a: '<p>The 2020 review is complete and was published on 1 May 2020. A second review opened in November 2025, after a House committee released a batch of Epstein’s emails, and was widened in February 2026 to include donors, after the Justice Department’s release of 30 January 2026. Harvard has not said which donors or affiliates it covers. No report, interim findings or completion date had been published in the sources searched to 22 December 2026. The latest reports found, of 11 and 17 June 2026, describe the review as ongoing. An open review is not a finding about any person. Each page shows its own “last reviewed” date.</p>',
       },
       {
         q: 'How does Harvard compare with MIT?',
-        a: '<p>The records differ. MIT’s 2020 review found that MIT accepted nine gifts from Epstein after his conviction, that three vice presidents knew of his gifts and his conviction from 2013, and that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. It found that no senior team member violated any law or MIT policy, and that some made “significant mistakes of judgment”. Harvard’s report found that Harvard accepted no gifts from him after the conviction, that he continued to visit one program’s offices, and that development staff knew he played a role in arranging donations from others and encouraged it (pp. 3, 4 and 15). The <a href="/comparison/">comparison table</a> sets the records side by side.</p>',
+        a: '<p>The records differ. MIT’s news release says its 2020 review found that MIT accepted nine gifts from Epstein after his conviction, that three vice presidents knew of his gifts and his conviction from 2013, and that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. It found that no senior team member violated any law or MIT policy, and that some made “significant mistakes of judgment”. Harvard’s report found that Harvard accepted no gifts from him after the conviction, that he continued to visit one program’s offices, and that development staff knew he played a role in arranging donations from others and encouraged it (pp. 3, 4 and 15). The <a href="/comparison/">comparison table</a> sets the records side by side.</p>',
       },
     ],
   },
@@ -131,7 +136,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'I am named on the site. Can I respond?',
-        a: '<p>Yes. Requests from people named on the site are handled first. A response can be added alongside the relevant passage, a ledger row found to rest only on a second-hand account is graded B2 and labelled second-hand in the sentence (four rows are at present), and material that cannot be supported by any public source is removed.</p>',
+        a: `<p>Yes. Requests from people named on the site are handled first. A response can be added alongside the relevant passage, a ledger row found to rest only on a second-hand account is graded B2 and labelled second-hand in the sentence (${b2Rows} ${b2Rows === 1 ? 'row is' : 'rows are'} at present), and material that cannot be supported by any public source is removed.</p>`,
       },
       {
         q: 'How often is the site updated?',

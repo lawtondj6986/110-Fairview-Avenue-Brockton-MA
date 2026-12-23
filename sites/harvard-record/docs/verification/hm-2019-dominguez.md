@@ -18,7 +18,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-06 · Verified implementation · graded A2
+### S-06 · Documented activity · graded A2
 
 > On 9 May 2019 Harvard announced a finding that Jorge Domínguez “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades,” and removed his emeritus status.
 

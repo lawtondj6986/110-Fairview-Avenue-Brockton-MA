@@ -33,13 +33,17 @@ const pages = [...new Set(claims.map((c) => c.page))].map((p) => {
 const claimsDone = claims.filter((c) => c.checked).length;
 
 const [glossary, law, guides] = await Promise.all([getCollection('glossary'), getCollection('law'), getCollection('guides')]);
+// A law explainer that carries a check date has been compared with the legal text, so its statements are no
+// longer queued. The worked examples among the guides restate ledger rows and are checked with the ledger.
+const lawChecked = law.filter((e) => e.data.checked).length;
+const worked = guides.filter((g) => g.data.series === 'Worked examples').length;
 const reference = [
-  { name: 'Law explainers', href: '/law/', entries: law },
-  { name: 'Glossary', href: '/glossary/', entries: glossary },
-  { name: 'Guides', href: '/guides/', entries: guides.filter((g) => g.data.series !== 'Worked examples') },
+  { name: 'Law explainers', href: '/law/', all: law.length, entries: law.filter((e) => !e.data.checked), note: `${lawChecked} of ${law.length} carry a check date; the statements counted are in the other ${law.length - lawChecked}` },
+  { name: 'Glossary', href: '/glossary/', all: glossary.length, entries: glossary, note: '' },
+  { name: 'Guides', href: '/guides/', all: guides.length, entries: guides.filter((g) => g.data.series !== 'Worked examples'), note: `${guides.length - worked} counted; the ${worked} worked examples restate ledger rows and are checked with the ledger` },
 ].map((c) => {
   const statements = c.entries.reduce((n, e) => n + sentences(e.body ?? '').filter((s: string) => flags(s).length).length, 0);
-  return { ...c, count: c.entries.length, statements };
+  return { ...c, count: c.all, statements };
 });
 
 const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
@@ -50,6 +54,7 @@ const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
   description="How much of this site has been checked against original documents: sources, claims by page, and the reference content's factual statements."
   eyebrow="Standards"
   lede="This page is computed from the site’s own records every time it is built. It shows how much has been checked against the original documents, and how much has not."
+  reviewed="2026-12-23"
 >
   <ul class="figures full">
     <li><span class="num">{srcChecked} of {srcList.length}</span><span class="lbl">Sources checked against the original</span></li>
@@ -118,16 +123,18 @@ const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
 
   <h2 id="reference">Reference content</h2>
   <p>
-    The glossary, law explainers and guides explain how things generally work. They were written without
-    access to the statutes, so every sentence that states a number, date, threshold, deadline, citation or
-    absolute rule is queued for checking against an official text.
+    The glossary, law explainers and guides explain how things generally work. They were first written without
+    access to the statutes. On 23 December 2026 the law explainers were compared with the statute and regulation
+    text that could be opened: {lawChecked} of {law.length} carry a check date and {law.length - lawChecked} are
+    checked in part. Every sentence in the glossary and guides that states a number, date, threshold, deadline,
+    citation or absolute rule is still queued, as is every such sentence in a law explainer without a check date.
   </p>
   <div class="table-wrap full">
     <table class="stack">
       <thead><tr><th>Section</th><th>Entries</th><th>Statements to check</th></tr></thead>
       <tbody>
         {reference.map((r) => (
-          <tr><th><a href={r.href}>{r.name}</a></th><td data-label="Entries">{r.count}</td><td data-label="Statements to check">{r.statements}</td></tr>
+          <tr><th><a href={r.href}>{r.name}</a></th><td data-label="Entries">{r.count}{r.note && <span class="small muted"> ({r.note})</span>}</td><td data-label="Statements to check">{r.statements}</td></tr>
         ))}
       </tbody>
     </table>

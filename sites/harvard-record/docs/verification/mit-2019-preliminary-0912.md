@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### M-17 · Verified implementation · graded A1
+### M-17 · Documented activity · graded A1
 
 > MIT’s president, L. Rafael Reif, wrote on 12 September 2019 that he “apparently signed” on 16 August 2012 a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd, which he did not recall; that Epstein gifts “were discussed at at least one of MIT’s regular senior team meetings, and I was present”; that “we could and should have asked more questions about Jeffrey Epstein and about his interactions with Joi”; and, of those failures: “I take responsibility for those errors.”
 

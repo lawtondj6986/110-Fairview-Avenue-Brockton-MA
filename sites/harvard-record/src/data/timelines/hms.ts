@@ -33,8 +33,8 @@ export const hms: TimelineEvent[] = [
   {
     date: 'Summer 2013', iso: '2013-06',
     title: 'A dispute over a sample',
-    body: 'STAT reported, from interviews with lab members and emails it obtained, that a push to prioritise one Personal Genome Project sample set off a crisis in the Church lab when the participant was identified as Epstein, and that internal pushback stopped any special treatment. STAT also reported that cell lines containing his DNA were created in 2013 as part of the study. Both articles are readable only in part. In the Boston Globe’s excerpt of the first, STAT reports that Professor Church verified the details and said he had not personally pushed for special treatment.',
-    kind: 'access', state: 'activity',
+    body: 'STAT reported, from interviews with lab members and emails it obtained, that a push to prioritise one Personal Genome Project sample set off what STAT called “a crisis in Church’s lab” when the participant was identified as Epstein, and that internal pushback stopped any special treatment. STAT also reported that cell lines containing his DNA were created in 2013 as part of the study. Both articles are readable only in part. In the Boston Globe’s excerpt of the first, STAT reports that Professor Church verified the details and said he had not personally pushed for special treatment.',
+    kind: 'access', state: 'activity', rows: ['G-01', 'G-02'],
     cites: [{ id: 'stat-2026-tissue' }, { id: 'stat-2026-mystery' }, { id: 'globe-2026-church-tissue' }],
   },
   {

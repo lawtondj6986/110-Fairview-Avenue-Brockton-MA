@@ -4,17 +4,18 @@ import Callout from '../components/Callout.astro';
 import '../styles/index-pages.css';
 import { named, roleLabels, type Named } from '../data/named';
 import { pageTitles } from '../lib/usage';
+import { anchor } from '../lib/text';
 const roles = Object.keys(roleLabels) as Named['role'][];
 const sorted = [...named].sort((a, b) => a.sort.localeCompare(b.sort));
-const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slug = anchor;
 const shown = roles.filter((r) => sorted.some((n) => n.role === r));
 ---
 <Base
   article={false}
   title="People and bodies named on this site"
-  description="An index of the people and organisations named on the site: why each appears, what the cited record says, what it does not say, and any response."
+  description="An index of the people and organisations named on the site: why each appears, what the cited record says, the response, and what the record does not say."
   eyebrow="Reference"
-  lede="Many names appear in the underlying records for ordinary reasons. This index states, for each one, why it appears here, the strongest thing the cited record says, and what the record does not say."
+  lede="Many names appear in the underlying records for ordinary reasons. This index states, for each one, why it appears here, what the cited record says, the person’s response, and what the record does not say."
   reviewed="2026-12-23"
 >
   <p class="nx-first full"><strong>Being listed here is not a finding about anyone.</strong></p>
@@ -26,6 +27,13 @@ const shown = roles.filter((r) => sorted.some((n) => n.role === r));
       response, where one is on record, is printed directly under what the record says. Entries add nothing beyond the
       <a href="/ledger/">claim ledger</a>; the <a href="/status/">status page</a> lists the statements not yet compared with their source.
       To request a correction or add a response, see the <a href="/about/#corrections">corrections policy</a>. Requests are read by the publisher.
+    </p>
+    <p>
+      The index lists people, and organisations whose own conduct the site describes. A body named only in passing,
+      such as a newspaper cited as a source, has no entry. A long entry opens with a line headed “In brief”, made only
+      of sentences from the entry itself, and folds the rest of the record under “Show the full entry”; nothing is
+      left out of the printed page. What Ghislaine Maxwell said about a person in a 2025 interview is printed
+      apart, after the response, and is not part of the record.
     </p>
   </Callout>
 
@@ -56,9 +64,11 @@ const shown = roles.filter((r) => sorted.some((n) => n.role === r));
         <section class="named nx" id={slug(n.sort)}>
           <h3>{n.name}</h3>
           <dl>
+            {n.brief && <div class="nx-brief"><dt>In brief</dt><dd>{n.brief.status}{n.brief.response && <> <span class="nx-brief-r"><b>Response:</b> {n.brief.response}</span></>}</dd></div>}
             <div class="nx-why"><dt>Why the name appears</dt><dd>{n.why}</dd></div>
-            <div class="nx-says"><dt>What the cited record says</dt><dd>{n.recordSays}</dd></div>
+            <div class="nx-says"><dt>What the cited record says</dt><dd>{n.recordSays}{n.recordMore && <details class="nx-more"><summary>Show the full entry</summary><p>{n.recordMore}</p></details>}</dd></div>
             {n.response && <div class="nx-resp"><dt>Response</dt><dd>{n.response}</dd></div>}
+            {n.account && <div class="nx-acct"><dt>An untested account (Maxwell interview, 2025)</dt><dd><span class="nx-acct-note">Her account in a proffer interview; untested; not a finding of this site.</span> {n.account}</dd></div>}
             <div class="nx-not"><dt>What the record does not say</dt><dd>{n.recordDoesNotSay}</dd></div>
             <div class="nx-where">
               <dt>Where</dt>

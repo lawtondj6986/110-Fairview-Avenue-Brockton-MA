@@ -19,7 +19,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### N-24 · Verified implementation · graded A1
+### N-24 · Documented activity · graded A1
 
 > The Justice Department’s press release of 30 January 2026 says it published over 3 million additional pages that day and that, with earlier releases, the total production was nearly 3.5 million pages.
 
@@ -34,13 +34,13 @@ Caveat that must travel with it: The Department counts pages; the Boston Globe w
 
 **1. /document-releases/**
 
-> 30 January 2026, Department of Justice. Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed.
+> The outlets that reported on these documents attached their own cautions. The Boston Globe wrote: “Authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes.” Inside Higher Ed wrote of the academics it listed: “None of the higher education figures included here have been implicated in any of Epstein’s criminal activities, but they did maintain correspondence with him after his 2008 conviction.” CNN wrote of two Harvard professors: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” The Justice Department’s press release of 30 January 2026 carries a caution of its own: “This production may include fake or falsely submitted images, documents or videos, as everything that was sent to the FBI by the public was included in the production that is responsive to the Act.”
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> The outlets that reported on these documents attached their own cautions. The Boston Globe wrote: “Authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes.” Inside Higher Ed wrote of the academics it listed: “None of the higher education figures included here have been implicated in any of Epstein’s criminal activities, but they did maintain correspondence with him after his 2008 conviction.” CNN wrote of two Harvard professors: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” The Justice Department’s press release of 30 January 2026 carries a caution of its own: “This production may include fake or falsely submitted images, documents or videos, as everything that was sent to the FBI by the public was included in the production that is responsive to the Act.”
+> 30 January 2026 Department of Justice Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed.
 
 - [ ] Supported by the document as written.
 

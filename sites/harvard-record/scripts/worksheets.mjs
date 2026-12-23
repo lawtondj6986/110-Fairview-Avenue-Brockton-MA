@@ -25,7 +25,7 @@ const uses = collectUses(root, { ped, hms, comparison, reviews, before2008 });
 if (existsSync(outDir)) rmSync(outDir, { recursive: true });
 mkdirSync(outDir, { recursive: true });
 
-const stateLabel = { intent: 'Stated intent', activity: 'Documented activity', verified: 'Verified implementation', none: 'Nothing on record' };
+const stateLabel = { intent: 'Stated intent', activity: 'Documented activity', verified: 'Official finding', none: 'Nothing on record' };
 const index = [];
 
 for (const [id, s] of Object.entries(sources)) {

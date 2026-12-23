@@ -38,8 +38,8 @@ It also states what the record does not say:
 ## The individual statements and their sources
 
 1. Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
-   - The site classes this as: confirmed by an official finding.
-   - It adds this caveat: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. Corrected on 22 December 2026: the page said the difference between the first two was unresolved; it now gives the third account. A dated copy of the guide was not seen.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. A dated copy of the guide was not seen.
    - Sources: Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/; Student Groups Call For Increased Transparency in Harvard’s New Gift Policies (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/; Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/
 
 2. In a letter of 17 June 2026 the ranking Democrat on the House Judiciary Committee asserted that Harvard’s earlier investigations were incomplete and asked Harvard for seven categories of records, including any review reports, by 1 July 2026.
@@ -51,6 +51,11 @@ It also states what the record does not say:
    - The site classes this as: documented activity.
    - It adds this caveat: The Crimson reported that the spokesperson had declined in May 2019 to provide a copy of the gift policy or the names of the committee’s members. The spokesperson is not named on this site.
    - Source: Provost Garber Calls for ‘Principled Approach’ to Reviewing Gifts (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/29/garber-gift-review/
+
+4. The Crimson reported on 8 April 2026, citing attendees of a closed-door session of the Faculty of Arts and Sciences held on 7 April, that President Alan Garber said a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”
+   - The site classes this as: stated intent or allegation.
+   - It adds this caveat: Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source searched to 22 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).
+   - Source: Garber Tells Faculty DOJ Antisemitism Suit Has ‘Meritless’ Claims, Overlooks Harvard’s Efforts (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/9/garber-doj-lawsuit/
 
 These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/
 

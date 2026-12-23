@@ -76,7 +76,7 @@ Also rests on: crimson-2025-poetry
 
 > The Crimson reported that at the same meeting the Dean of the Graduate School of Arts and Sciences, Emma Dench, said of Visiting Fellow appointments: “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean, and the GSAS Dean may consult with other faculty as the Dean deems appropriate,”.
 
-Caveat that must travel with it: Corrected on 22 December 2026: the page said no source describing the revised Visiting Fellow procedures had been found. This is the Dean’s description as the Crimson reported it; the written policy was not read.
+Caveat that must travel with it: This is the Dean’s description as the Crimson reported it; the written policy was not read.
 
 Also rests on: crimson-2021-faculty-meeting
 
@@ -108,7 +108,7 @@ Also rests on: hm-2025-in-the-news, harvard-2020-report
 
 **2. /document-releases/**
 
-> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard has published no finding about him in the sources checked, as of 19 June 2026, the date of the latest article about him read for this page.
+> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard had published no finding about him in the sources searched to 22 December 2026 (latest report on the review: 17 June 2026).
 
 - [ ] Supported by the document as written.
 

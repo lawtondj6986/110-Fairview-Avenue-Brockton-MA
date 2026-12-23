@@ -19,7 +19,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### P-28 · Verified implementation · graded A1
+### P-28 · Documented activity · graded A1
 
 > Harvard’s web page on denaming proposals says the initial review considers whether a gift or other legal agreement bears on the ability to dename, that a submission “contrary to legal obligations” does not go to full review, and that in such cases the Office of the President and Provost “will provide an explanation to the party or parties making the request.”
 

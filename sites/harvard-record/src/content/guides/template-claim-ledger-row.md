@@ -12,7 +12,7 @@ described in [the guide on keeping a claim ledger](/guides/method-keeping-a-clai
 This page provides the row itself.
 
 Two values are recorded separately for each claim. The evidence state says how far the record goes:
-stated intent, documented activity, verified implementation, or nothing on record. The grade says
+stated intent, documented activity, official finding, or nothing on record. The grade says
 what kind of source supports it: A1, A2, B1 or B2. Both are defined on the [methodology
 page](/methodology/).
 

@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (5)
 
-### N-01 · Verified implementation · graded A2
+### N-01 · Documented activity · graded A2
 
 > On 12 November 2025 the House Oversight Committee released documents received from Epstein’s estate; CNN describes the release as an additional 20,000 pages and the Crimson as more than 20,000 documents in one article and 23,000 documents in another.
 
@@ -74,7 +74,7 @@ Also rests on: harvard-2020-report
 
 > Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
 
-Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2026-hms-rating, globe-2026-spotlight, crimson-2026-wexner-reacts
 
@@ -87,7 +87,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **1. /document-releases/**
 
-> 12 November 2025, House Oversight Committee. The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The sources differ on the count and on the unit, and this page does not choose between them.
+> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The sources differ on the count and on the unit, and this page does not choose between them.
 
 - [ ] Supported by the document as written.
 

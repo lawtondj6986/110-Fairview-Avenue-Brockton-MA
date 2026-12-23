@@ -101,7 +101,8 @@ const pages = nav.map((n) => n.href).filter((h) => h !== '/');
   </p>
   <p>
     The TypeScript output follows the layout of the existing rows. The CSV output escapes commas and quotation marks,
-    joins sources with spaces and puts “pending” in the checked column, as the download does. The logic is in
+    joins sources with spaces and writes the draft as a row not yet checked (“pending” in the checked column, “true”
+    in the pending column and “Not yet checked” as the state shown), as the download does for such a row. The logic is in
     <code>src/lib/tools/claim-row.ts</code> and is unit-tested. To decide the state and grade in the first place, use
     the <a href="/tools/evidence-state/">evidence-state classifier</a> and the <a href="/tools/source-grader/">source grader</a>.
   </p>

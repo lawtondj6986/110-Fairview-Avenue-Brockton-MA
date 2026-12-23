@@ -29,7 +29,7 @@ const { comparison } = await import('../src/data/comparison.ts');
 const { named } = await import('../src/data/named.ts');
 
 const uses = collectUses(root, { ped, hms, comparison, reviews, before2008 });
-const stateLabel = { intent: 'Stated intent', activity: 'Documented activity', verified: 'Verified implementation', none: 'Nothing on record' };
+const stateLabel = { intent: 'Stated intent', activity: 'Documented activity', verified: 'Official finding', none: 'Nothing on record' };
 const peopleNames = named.filter((n) => n.role !== 'institution').flatMap((n) => n.name.split(' and ')).map((n) => n.trim().split(' ').pop());
 
 /** The data the console works from. Also used by apply-verification.mjs to know what was expected. */

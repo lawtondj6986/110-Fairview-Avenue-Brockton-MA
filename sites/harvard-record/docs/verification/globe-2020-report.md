@@ -24,7 +24,7 @@
 
 > Harvard’s 2020 report prints the rationale that Epstein attached to his re-application of 14 February 2006 for a second year as a Visiting Fellow. It includes the sentence: “I’m further attempting to find a derivation of ‘power’ (Why does everybody want it?) in an ecological social system that would include variables for reputation, trust or awe and the inherent strategically diverse tactics of deception.”
 
-Caveat that must travel with it: Report, p. 8. Epstein’s own words, as the report reproduces them. Corrected on 22 December 2026 after the report was read: the site gave the passage as the Boston Globe quotes it and said the Globe did not say where it took the words from. They are in the report. The Globe’s version has a comma after “awe” that the report’s does not.
+Caveat that must travel with it: Epstein’s own words, as the report reproduces them. The Globe’s version has a comma after “awe” that the report’s does not. Report, p. 8.
 
 Also rests on: harvard-2020-report
 
@@ -37,7 +37,7 @@ Also rests on: harvard-2020-report
 
 > Harvard’s 2020 report says Dr Stephen Kosslyn told the review that Epstein did little of the work his plan outlined and, in Dr Kosslyn’s recollection, “was barely ever around.” The Boston Globe reported that Dr Kosslyn did not respond to its request for comment on 1 May 2020.
 
-Caveat that must travel with it: Report, p. 8. The phrase is the report’s account of what he said.
+Caveat that must travel with it: The phrase is the report’s account of what he said. Report, p. 8.
 
 Also rests on: harvard-2020-report
 
@@ -46,11 +46,11 @@ Also rests on: harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-13 · Verified implementation · graded A1
+### A-13 · Official finding · graded A1
 
 > Harvard’s 2020 report says of Epstein’s visits to the Program: “He generally gave Professor Nowak the names of the academics he wished to meet, and either he or Professor Nowak invited them to meet with Epstein at PED’s offices.” It says the meetings most often took place on weekends, and: “His visits ended after a number of PED researchers complained to Professor Nowak about Epstein’s continuing relationship with PED.”
 
-Caveat that must travel with it: Report, pp. 4, 18 and 19. The report also says: “Professor Nowak did nothing to hide the fact of these meetings”, and that “Epstein, rather than Professor Nowak, was the driving force behind these meetings.” It does not say when the researchers complained; it says they told Professor Nowak they objected to Epstein’s visits “and, more generally, his relationship with the program.”
+Caveat that must travel with it: The report also says: “Professor Nowak did nothing to hide the fact of these meetings”, and that “Epstein, rather than Professor Nowak, was the driving force behind these meetings.” It does not say when the researchers complained; it says they told Professor Nowak they objected to Epstein’s visits “and, more generally, his relationship with the program.” Report, pp. 4, 18 and 19.
 
 Also rests on: harvard-2020-report, globe-2020-seven-things
 
@@ -59,11 +59,11 @@ Also rests on: harvard-2020-report, globe-2020-seven-things
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-15 · Verified implementation · graded A1
+### A-15 · Official finding · graded A1
 
 > Harvard’s 2020 report says of Office 610: “Epstein brought his own rug and hung several photographs on the wall.” Of the visits it says that he “also occasionally used PED’s offices for dinners”, and: “On occasion, Epstein also invited political figures to PED’s office.”
 
-Caveat that must travel with it: Report, pp. 18 and 20. Corrected on 22 December 2026 after the report was read: the site gave the Boston Globe’s wording and said the Globe’s sentence about the rug and photographs carried no attribution. The report names none of the people invited.
+Caveat that must travel with it: The report names none of the people invited. Report, pp. 18 and 20.
 
 Also rests on: harvard-2020-report
 
@@ -72,11 +72,11 @@ Also rests on: harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-33 · Verified implementation · graded A1
+### H-33 · Official finding · graded A1
 
 > A footnote of Harvard’s 2020 report reads: “A number of the Harvard faculty members we interviewed also acknowledged that they visited Epstein at his homes in New York, Florida, New Mexico or the Virgin Islands, visited him in jail or on work release, or traveled on one of his planes. Faculty members told us that they undertook these off-campus activities primarily in their personal capacities rather than as representatives of Harvard. These actions did not implicate Harvard rules or policies.”
 
-Caveat that must travel with it: Report, p. 18, footnote 13. Corrected on 22 December 2026 after the report was read: the site gave the footnote as the Boston Globe printed it, without its last sentence, and gave the Globe’s paraphrase that these meetings “did not seem to violate” Harvard’s rules. The footnote names no one and gives no number, and this site does not attach it to any person. Do not paraphrase it more strongly than its own words.
+Caveat that must travel with it: The footnote names no one and gives no number, and this site does not attach it to any person. The footnote is quoted here in full, in its own words; the report says nothing more on the point. Report, p. 18, footnote 13.
 
 Also rests on: harvard-2020-report, crimson-2026-hms-rating
 
@@ -85,11 +85,11 @@ Also rests on: harvard-2020-report, crimson-2026-hms-rating
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-34 · Verified implementation · graded A1
+### H-34 · Official finding · graded A1
 
 > Harvard’s 2020 report is 27 pages long, is dated May 2020, and lists three authors on its title page: Harvard’s Vice President and General Counsel, a Harvard University attorney and a lawyer of the firm Foley Hoag. The Boston Globe described it in 2025 as “completed by two Harvard attorneys and an outside lawyer”.
 
-Caveat that must travel with it: Report, p. 1. The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03).
+Caveat that must travel with it: The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03). Report, p. 1.
 
 Also rests on: harvard-2020-report, globe-2025-report-omitted-gift
 

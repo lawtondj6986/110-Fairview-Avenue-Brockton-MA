@@ -1,8 +1,7 @@
 import type { APIRoute } from 'astro';
 import { claims } from '../data/claims';
-import { toCsv, csvCell } from '../lib/export';
+import { states } from '../data/grades';
+import { claimsCsv } from '../lib/export';
+const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
 export const GET: APIRoute = () =>
-  new Response(
-    '\uFEFF' + toCsv(['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked'],
-      claims.map((c) => [c.id, c.topic, c.claim, c.state, c.grade, c.sources.join(' '), c.caveat, c.page, c.checked ?? 'pending'])),
-    { headers: { 'Content-Type': 'text/csv; charset=utf-8' } });
+  new Response('\uFEFF' + claimsCsv(claims, labels), { headers: { 'Content-Type': 'text/csv; charset=utf-8' } });

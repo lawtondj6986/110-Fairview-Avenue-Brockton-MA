@@ -20,11 +20,11 @@
 
 ## Ledger claims resting on this source (4)
 
-### B-02 · Verified implementation · graded A1
+### B-02 · Official finding · graded A1
 
 > Harvard’s 2020 report counts 26 gifts in two groups: 22 gifts totalling $8,443,000 between 1998 and 2006, “before there was any public notice of criminal charges against Epstein”, and four further gifts totalling $736,000 accepted between July 2006 and 1 July 2007. It dates the gifts from 1998 to 2007. The Crimson’s 2020 account refers to “Epstein’s 22 gifts to Harvard”, and a 2026 Crimson article says the report acknowledged 26 gifts between 1997 and 2008.
 
-Caveat that must travel with it: Report, pp. 3, 5 and 10. Corrected on 22 December 2026 after the report was read: this row said the count was unresolved. The report does not print the number 26; it is the 22 gifts on p. 5 plus the four on p. 10, and $8,443,000 plus $736,000 is the report’s total of $9,179,000. The report says Epstein “first provided support for Harvard faculty members in 1998”; it records no gift in 1997 or 2008.
+Caveat that must travel with it: The report does not print the number 26; it is the 22 gifts on p. 5 plus the four on p. 10, and $8,443,000 plus $736,000 is the report’s total of $9,179,000. The report says Epstein “first provided support for Harvard faculty members in 1998”; it records no gift in 1997 or 2008. Report, pp. 3, 5 and 10.
 
 Also rests on: harvard-2020-report, crimson-2020-report, bacow-2020
 
@@ -86,7 +86,7 @@ Caveat that must travel with it: The gift predates Epstein’s 2008 conviction. 
 
 **3. /before-2008/**
 
-> Women’s athletics. The Crimson reported in April 2026, from documents obtained with Pablo Torre Finds Out, that in June 2004 Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics,” a $25,000 gift with a preference for women’s rugby, and that one month later President Lawrence Summers wrote to Epstein: “Your generosity does not go unnoticed.” Former players told the Crimson they were not told the money came from Epstein. A spokesperson for Mr Summers said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions,” and reflected the Athletics Department’s wish “to expand women’s club sports to bring them on par with men’s club athletics.” A Harvard spokesperson confirmed that the gift was included in the review’s total and declined to comment further.
+> Women’s athletics. The Crimson reported in April 2026, from documents obtained with Pablo Torre Finds Out, that in June 2004 Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics,” a $25,000 gift with a preference for women’s rugby, and that one month later President Lawrence Summers wrote to Epstein: “Your generosity does not go unnoticed.” Former players told the Crimson they were not told the money came from Epstein. A spokesperson for Mr Summers said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions”, and reflected the Athletics Department’s wish “to expand women’s club sports to bring them on par with men’s club athletics.” A Harvard spokesperson confirmed that the gift was included in the review’s total and declined to comment further.
 
 - [ ] Supported by the document as written.
 
@@ -104,13 +104,13 @@ Caveat that must travel with it: The gift predates Epstein’s 2008 conviction. 
 
 **6. /donors-and-community/**
 
-> On 30 April 2026 the Crimson reported, from documents it obtained, that in June 2004 Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics” with $25,000 and a stated preference for women’s rugby, and that Lawrence Summers, then Harvard’s president, wrote to Epstein the following month to thank him. A former player, whom a lawyer hired by Harvard addressed in 2019 as the club’s president in the year of the gift, and her teammates told the Crimson that the team was never told the money originated with Epstein. The Crimson reported that she said she had told the lawyer that Epstein’s name had never come up, and that the team had been told to keep the gift quiet. The article does not say who told the team to keep it quiet. A Harvard spokesperson confirmed that the gift was among the 26 gifts counted in Harvard’s 2020 report (the report counts 22 gifts and four more, and does not list them one by one) and that in 2020 Harvard donated the fund’s unspent balance, with interest, as part of a donation of more than $200,000 to two organisations supporting victims of human trafficking and sexual assault. The spokesperson declined to comment further.
+> On 30 April 2026 the Crimson reported, from documents it obtained, that in June 2004 Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics” with $25,000 and a stated preference for women’s rugby, and that Lawrence Summers, then Harvard’s president, wrote to Epstein the following month to thank him. A former player, whom a lawyer hired by Harvard addressed in 2019 as the club’s president in the year of the gift, and her teammates told the Crimson that the team was never told the money originated with Epstein. A spokesperson for Summers replied, and the reply is in the next paragraph. The Crimson reported that she said she had told the lawyer that Epstein’s name had never come up, and that the team had been told to keep the gift quiet. The article does not say who told the team to keep it quiet. A Harvard spokesperson confirmed that the gift was among the 26 gifts counted in Harvard’s 2020 report (the report counts 22 gifts and four more, and does not list them one by one) and that in 2020 Harvard donated the fund’s unspent balance, with interest, as part of a donation of more than $200,000 to two organisations supporting victims of human trafficking and sexual assault. The spokesperson declined to comment further.
 
 - [ ] Supported by the document as written.
 
 **7. /donors-and-community/**
 
-> A spokesperson for Summers said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions,” and reflected the Athletics Department’s wish “to expand women’s club sports to bring them on par with men’s club athletics.” The statement, as the article quotes it, does not address what the players were told. The gift predates Epstein’s 2008 conviction.
+> A spokesperson for Summers said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions”, and reflected the Athletics Department’s wish “to expand women’s club sports to bring them on par with men’s club athletics.” The statement, as the article quotes it, does not address what the players were told. The gift predates Epstein’s 2008 conviction.
 
 - [ ] Supported by the document as written.
 
@@ -122,7 +122,7 @@ Caveat that must travel with it: The gift predates Epstein’s 2008 conviction. 
 
 **9. /before-2008/ (Timeline: June 2004)**
 
-> A $25,000 fund for women’s athletics. The Crimson reported, from documents it obtained, that Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics”, with a preference for women’s rugby, and that Mr Summers wrote to thank Epstein a month later. A Harvard spokesperson confirmed the gift is counted in the review’s total.
+> A $25,000 fund for women’s athletics. The Crimson reported, from documents it obtained, that Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics”, with a preference for women’s rugby, and that Mr Summers wrote to thank Epstein a month later. A Harvard spokesperson confirmed the gift is counted in the review’s total. A spokesperson for Mr Summers said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions.”
 
 - [ ] Supported by the document as written.
 

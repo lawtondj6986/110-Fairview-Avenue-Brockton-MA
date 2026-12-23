@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### N-06 · Verified implementation · graded A2
+### N-06 · Documented activity · graded A2
 
 > On 19 November 2025 a spokesperson for Summers said he would not finish the semester’s teaching and would go on leave as director of the Mossavar-Rahmani Center while Harvard undertook its review; a Harvard spokesperson confirmed he had communicated the decision.
 

@@ -35,7 +35,7 @@ Also rests on: cnn-2026-leon-black-lawsuit, globe-2026-leon-black-contempt-ap
 
 ### X-16 · Stated intent · graded A1
 
-> Ghislaine Maxwell said in the interview “Oh, I did meet Leon. I do know Leon.”, said “How Leon and Epstein became really good friends, I don’t -- I’m not sure.”, and, asked what work Epstein did for Mr Black, said: “Same as what he did for Wexner.”
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell said “Oh, I did meet Leon. I do know Leon.”, said “How Leon and Epstein became really good friends, I don’t -- I’m not sure.”, and, asked what work Epstein did for Mr Black, said: “Same as what he did for Wexner.”
 
 Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 63 to 64. She gave no detail of the work and had said she was not part of Epstein’s business world. Asked whether the two met through her, she said: “No. Not through me as far as I know.” No response from Mr Black to the interview is recorded in the sources read; his lawyers said in September 2026, on another matter, that “he regrets ever doing business with Epstein”.
 
@@ -50,7 +50,7 @@ Also rests on: doj-2025-maxwell-interview-day1
 
 **1. /document-releases/**
 
-> On 16 September 2026 the House of Representatives held Black in contempt of Congress for refusing to comply with the committee’s subpoenas, CNN and the Associated Press reported. Both reported that the committee had voted unanimously for contempt the day before. The two accounts describe the action of the full House differently. CNN called it a “vote by the full House”. The Associated Press, as carried by the Boston Globe, wrote that the House “approved a resolution” and that the action was “swift, and without a formal vote”. This page does not choose between them. Both reported that the matter now goes to the Justice Department, which decides whether to prosecute. As of 16 September 2026, the date of the latest articles read on the matter, the sources checked record no decision by the Department and no ruling in the lawsuit. Contempt of Congress here concerns non-compliance with a subpoena; it is not a finding about his dealings with Epstein.
+> On 16 September 2026 the House of Representatives held Black in contempt of Congress for refusing to comply with the committee’s subpoenas, CNN and the Associated Press reported. Both reported that the committee had voted unanimously for contempt the day before. The two accounts describe the action of the full House differently. CNN called it a “vote by the full House”. The Associated Press, as carried by the Boston Globe, wrote that the House “approved a resolution” and that the action was “swift, and without a formal vote”. This page does not choose between them. Both reported that the matter now goes to the Justice Department, which decides whether to prosecute. The sources read record no decision by the Department and no ruling in the lawsuit (latest report: 16 September 2026). Contempt of Congress here concerns non-compliance with a subpoena; it is not a finding about his dealings with Epstein.
 
 - [ ] Supported by the document as written.
 

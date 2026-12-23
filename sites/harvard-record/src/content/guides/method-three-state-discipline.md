@@ -1,5 +1,5 @@
 ---
-title: "The three-state discipline: stated intent, documented activity, verified implementation"
+title: "The three-state discipline: stated intent, documented activity, official finding"
 description: "A method for sorting every claim by what the record actually shows: that something was said, that something was done, or that an official finding confirms it and its result."
 audience: "Researchers"
 series: "Research methods"
@@ -22,7 +22,7 @@ Documented activity means a record shows that something was done. Examples inclu
 ledger, a signed agreement, a visitor log entry, a shipping record, or an appointment letter. The
 record shows the act. It does not by itself show what the act produced.
 
-Verified implementation means an official finding or an independent result confirms the activity and
+The third state, official finding, means that an official finding or an independent result confirms the activity and
 what came of it. Examples include an institutional review that traced the money and reported how it
 was spent, a court finding, an audit, or a published result that an independent party has confirmed.
 
@@ -52,7 +52,7 @@ The state should be visible in the sentence, not only in a label beside it.
 
 - Stated intent: proposed, offered, discussed, planned, said he would, described a plan to.
 - Documented activity: paid, signed, visited, shipped, was appointed, according to the ledger.
-- Verified implementation: the review found, the court found, the audit confirmed.
+- Official finding: the review found, the court found, the audit confirmed.
 - Nothing on record: we found no public record of, the report does not address.
 
 Avoid verbs that blur the line. "Was involved in", "was linked to" and "had ties to" describe no

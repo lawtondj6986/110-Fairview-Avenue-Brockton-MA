@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (3)
 
 ### B-08 · Documented activity · graded A2
 
@@ -37,7 +37,7 @@ Also rests on: harvard-2020-report
 
 > STAT reported that Epstein made a donation of unrestricted funding to George Church’s laboratory from 2005 to 2007. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.”
 
-Caveat that must travel with it: Report, p. 13, footnote 8. Corrected on 22 December 2026 after the report was read: this row said no source read gives the amount and that the first edition’s figure of $686,000 was withdrawn. The figure is the report’s. The report does not date these gifts or say how many there were. STAT’s dates and the report’s figure come from different sources and may not describe exactly the same gifts.
+Caveat that must travel with it: The figure is the report’s. The report does not date these gifts or say how many there were. STAT’s dates and the report’s figure come from different sources and may not describe exactly the same gifts. Report, p. 13, footnote 8.
 
 Also rests on: harvard-2020-report
 
@@ -57,20 +57,7 @@ Caveat that must travel with it: Article date is taken from its URL.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### G-09 · Stated intent · graded B2
-
-> Second-hand: STAT relays a New York Times report, which was not read for this site, that Epstein hoped multiple women would be inseminated with his sperm; CNN wrote, without naming a source, that he “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.
-
-Caveat that must travel with it: Second-hand: the Times article was not read. The item is not about Harvard. George Church told STAT he never heard anything about it. Neither source reports that anything was done.
-
-Also rests on: cnn-2026-thakuria
-
-- [ ] Found in the document. Page or section: ______
-- [ ] The document says no less and no more than the claim.
-- [ ] Figures, dates and names match exactly.
-- [ ] The evidence state is right, and not stronger than the document supports.
-
-## Sentences on the site that cite this source (10)
+## Sentences on the site that cite this source (9)
 
 **1. /before-2008/**
 
@@ -90,45 +77,39 @@ Also rests on: cnn-2026-thakuria
 
 - [ ] Supported by the document as written.
 
-**4. /dna-genetics/**
-
-> One of the articles read for this page refers to a report in the New York Times. STAT wrote in August 2019: “According to the New York Times, Epstein hoped that multiple women would be inseminated with his sperm.” STAT dated Epstein’s interest to the early 2000s. Professor Church told STAT that he knew nothing about it: “I never heard anything about it.” CNN wrote in 2026, without naming a source, that Epstein “reportedly had discussions with scientists where he mulled using his own genes to seed a new human race”.
-
-- [ ] Supported by the document as written.
-
-**5. /harvard-medical-school/**
+**4. /harvard-medical-school/**
 
 > STAT reported in August 2019 that Epstein made a donation to Professor Church’s laboratory from 2005 to 2007. A correction attached to the article says the money was unrestricted funding. Professor Church told STAT that he met Epstein in 2006, confirmed that he had six phone calls and meetings with him in 2014, and said he met him “several times” in each year after that. He said: “I certainly apologize for my poor awareness and judgment.” STAT gives no amount. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.” The report does not date those gifts. Separately, it says that two of the four gifts Harvard accepted from Epstein between July 2006 and 1 July 2007 were “to support work at the Medical School totaling $586,000”, without saying whose work; it does not say how the two figures relate, and this site does not infer it.
 
 - [ ] Supported by the document as written.
 
-**6. /harvard-medical-school/ (Timeline: 2005 to 2007)**
+**5. /harvard-medical-school/ (Timeline: 2005 to 2007)**
 
 > A donation to the Church laboratory. STAT reported that Epstein made a donation to Professor George Church’s laboratory from 2005 to 2007. A correction on the article says it was unrestricted funding. STAT gives no amount. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.” The report does not date those gifts or say how many there were, and STAT’s dates and the report’s figure may not describe exactly the same gifts.
 
 - [ ] Supported by the document as written.
 
-**7. /harvard-medical-school/ (Timeline: August 2019)**
+**6. /harvard-medical-school/ (Timeline: August 2019)**
 
 > Church apologises. Professor Church told STAT: “I certainly apologize for my poor awareness and judgment.” He said he had met and spoken with Epstein after the 2008 conviction, including six phone calls and meetings in 2014.
 
 - [ ] Supported by the document as written.
 
-**8. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard Medical School and the Personal Genome Project)**
+**7. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard Medical School and the Personal Genome Project)**
 
 > A donation to Professor George Church’s lab from 2005 to 2007, which STAT described as unrestricted funding. STAT gives no amount. A footnote of Harvard’s 2020 report (p. 13) gives $686,000 as the total of Epstein’s earlier gifts to support Professor Church’s work, without dates.
 
 - [ ] Supported by the document as written.
 
-**9. /comparison/ (Access; Harvard Medical School and the Personal Genome Project)**
+**8. /comparison/ (Access; Harvard Medical School and the Personal Genome Project)**
 
 > Meetings, calls and email with Professor Church; enrolment in the Personal Genome Project, by the physician’s statement to CNN.
 
 - [ ] Supported by the document as written.
 
-**10. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
+**9. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding as of 17 June 2026, the date of the latest article that reports on the review; a search of the Crimson to 22 December 2026 found nothing later. An open review is not a finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and no finding had been reported in the sources searched to 22 December 2026 (latest report: 17 June 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

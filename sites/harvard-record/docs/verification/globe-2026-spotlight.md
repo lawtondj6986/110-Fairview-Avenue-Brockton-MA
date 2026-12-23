@@ -46,7 +46,7 @@ Also rests on: cnn-2026-donations
 
 > On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.
 
-Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. As of 9 October 2026, the date of the latest article that reports on the matter (H-27), no outcome appears in the sources read; a search of the Crimson to 22 December 2026 found nothing later.
+Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources searched to 22 December 2026 (latest report: 9 October 2026; H-27).
 
 Also rests on: crimson-2026-nowak-leave, hm-2026-nowak, raskin-2026
 
@@ -68,7 +68,7 @@ Also rests on: cnn-2026-donations
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### N-02 · Verified implementation · graded A2
+### N-02 · Documented activity · graded A2
 
 > Harvard Magazine dates a Justice Department release of Epstein files to 30 January 2026 and says the Department’s most recent release includes millions of pages; the Boston Globe puts the Department’s release at 3.5 million documents.
 
@@ -122,7 +122,7 @@ Also rests on: crimson-2026-house-testimony
 
 > CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
 
-Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. Must travel with G-18.
+Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. See G-18 for what CNN found about investment.
 
 Also rests on: cnn-2026-donations
 
@@ -133,9 +133,9 @@ Also rests on: cnn-2026-donations
 
 ### G-21 · Documented activity · graded A2
 
-> STAT stated that Justice Department files show George Church received funding from Epstein or through his associates in the years immediately following 2013.
+> STAT wrote in 2026, in the part of a paywalled article that could be read, that Justice Department files show George Church “received funding from Epstein or through his associates” in the years after 2013.
 
-Caveat that must travel with it: Must travel with what is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN. No amounts are visible in the STAT text or the Globe’s excerpt of it.
+Caveat that must travel with it: Not yet checked: the article could be read only in part. No amount or detail was read, and the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records (G-20); Harvard’s report found no gift from Epstein himself after 2008 (F-03). CNN states he has not been accused of any wrongdoing related to Epstein. What is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN.
 
 Also rests on: stat-2026-tissue, globe-2026-church-tissue, cnn-2026-donations
 
@@ -148,7 +148,7 @@ Also rests on: stat-2026-tissue, globe-2026-church-tissue, cnn-2026-donations
 
 > Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
 
-Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2026-hms-rating, crimson-2025-summers-emails, crimson-2026-wexner-reacts
 
@@ -161,13 +161,13 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **1. /document-releases/**
 
-> 30 January 2026, Department of Justice. Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed.
+> The outlets that reported on these documents attached their own cautions. The Boston Globe wrote: “Authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes.” Inside Higher Ed wrote of the academics it listed: “None of the higher education figures included here have been implicated in any of Epstein’s criminal activities, but they did maintain correspondence with him after his 2008 conviction.” CNN wrote of two Harvard professors: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” The Justice Department’s press release of 30 January 2026 carries a caution of its own: “This production may include fake or falsely submitted images, documents or videos, as everything that was sent to the FBI by the public was included in the production that is responsive to the Act.”
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> The outlets that reported on these documents attached their own cautions. The Boston Globe wrote: “Authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes.” Inside Higher Ed wrote of the academics it listed: “None of the higher education figures included here have been implicated in any of Epstein’s criminal activities, but they did maintain correspondence with him after his 2008 conviction.” CNN wrote of two Harvard professors: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” The Justice Department’s press release of 30 January 2026 carries a caution of its own: “This production may include fake or falsely submitted images, documents or videos, as everything that was sent to the FBI by the public was included in the production that is responsive to the Act.”
+> 30 January 2026 Department of Justice Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed.
 
 - [ ] Supported by the document as written.
 
@@ -257,13 +257,13 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **17. /program-for-evolutionary-dynamics/**
 
-> On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to its request for comment for that article of 25 February 2026. Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above. As of 9 October 2026, the date of the latest article that reports on the matter, no outcome had been reported in the sources read; a search of the Crimson to 22 December 2026 found nothing later. An investigation is not a finding.
+> On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to its request for comment for that article of 25 February 2026. Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above. No outcome had been reported in the sources searched to 22 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
 
 - [ ] Supported by the document as written.
 
 **18. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
 
-> Nowak placed on paid leave a second time. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson’s report of that day says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. It reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. As of 9 October 2026, the date of the latest article that reports on the matter, no outcome had been reported in the sources read; a search of the Crimson to 22 December 2026 found nothing later. An investigation is not a finding.
+> Nowak placed on paid leave a second time. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson’s report of that day says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. It reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. No outcome had been reported in the sources searched to 22 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -281,7 +281,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **21. /comparison/ (Institutional response; Harvard)**
 
-> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; as of 9 October 2026, the date of the latest article that reports on the matter, no outcome had been reported in the sources read; a search of the Crimson to 22 December 2026 found nothing later. An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
+> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; no outcome had been reported in the sources searched to 22 December 2026 (latest report: 9 October 2026). An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 

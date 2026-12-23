@@ -27,7 +27,7 @@ const groups = ['Harvard', 'MIT'] as const;
               {r.route}
               {r.note && <span class="fc-note">{r.note}</span>}
             </th>
-            <td class="fc-period">{r.period}{r.after && <span class="fc-flag">After conviction</span>}</td>
+            <td class="fc-period">{r.period}{r.after && <span class="fc-flag">{r.flag ?? 'After conviction'}</span>}</td>
             <td class="fc-amount">
               <span class="fc-track" aria-hidden="true">{r.amount > 0 && <span class="fc-bar" style={`width:${pct(r.amount)}`}></span>}</span>
               <span class="fc-value">{r.display}{r.cites.map((id) => <Cite id={id} />)}</span>

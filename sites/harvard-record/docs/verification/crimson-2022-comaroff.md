@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-11 · Verified implementation · graded A1
+### S-11 · Documented activity · graded A1
 
 > On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.
 

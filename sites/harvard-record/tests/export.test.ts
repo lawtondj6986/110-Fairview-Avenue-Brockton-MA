@@ -1,6 +1,33 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { csvCell, toCsv, xmlEscape, bibEscape, toBibtex, rssDate, updateId, updateTitle } from '../src/lib/export.ts';
+import { csvCell, toCsv, xmlEscape, bibEscape, toBibtex, rssDate, updateId, updateTitle, claimsCsv, claimCsvCells, CLAIMS_CSV_HEADER, PENDING_LABEL } from '../src/lib/export.ts';
+import { claims } from '../src/data/claims.ts';
+import { states } from '../src/data/grades.ts';
+
+test('claims.csv: the first nine columns are unchanged, and a pending row is exported as the site shows it', () => {
+  assert.deepEqual(CLAIMS_CSV_HEADER.slice(0, 9), ['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked']);
+  assert.deepEqual(CLAIMS_CSV_HEADER.slice(9), ['gradeNote', 'pending', 'stateShown']);
+  const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
+  const col = (name: string) => CLAIMS_CSV_HEADER.indexOf(name);
+  for (const c of claims) {
+    const cells = claimCsvCells(c, labels);
+    assert.equal(cells.length, CLAIMS_CSV_HEADER.length);
+    assert.equal(cells[col('gradeNote')], c.gradeNote ?? '');
+    if (c.checked) {
+      assert.equal(cells[col('pending')], 'false');
+      assert.equal(cells[col('stateShown')], states[c.state].label);
+      assert.equal(cells[col('checked')], c.checked);
+    } else {
+      assert.equal(cells[col('pending')], 'true');
+      assert.equal(cells[col('stateShown')], PENDING_LABEL, `${c.id}: a pending row is shown as “Not yet checked”`);
+      assert.equal(cells[col('checked')], 'pending');
+    }
+  }
+  assert.ok(claims.some((c) => !c.checked) && claims.some((c) => c.gradeNote), 'the ledger has pending rows and rows with a grade note to export');
+  const out = claimsCsv(claims.slice(0, 3), labels);
+  assert.equal(out.split('\r\n')[0], CLAIMS_CSV_HEADER.join(','));
+  assert.equal(PENDING_LABEL, 'Not yet checked');
+});
 
 test('csvCell quotes only when needed and doubles embedded quotes', () => {
   assert.equal(csvCell('plain'), 'plain');
@@ -64,4 +91,18 @@ test('updateTitle gives the kind and the opening words of the entry, cut at a wo
   const t = updateTitle({ kind: 'Update', text: long });
   assert.equal(t, 'Update: The law explainers were compared with the text of the…');
   assert.ok(long.startsWith(t.slice('Update: '.length, -1)));
+  // An entry with its own summary is titled by it, whole, however long.
+  assert.equal(updateTitle({ kind: 'Correction', text: long, summary: 'A review by three readers: what was renamed, cut and moved, and how search results changed.' }), 'Correction: A review by three readers: what was renamed, cut and moved, and how search results changed');
+});
+
+test('the real update log: newest first, and every entry id (page anchor and feed guid) is unique', async () => {
+  const { updates } = await import('../src/data/updates.ts');
+  const ids = updates.map((u, i) => updateId(u, i, updates.length));
+  assert.equal(new Set(ids).size, ids.length, 'duplicate update id');
+  for (let i = 1; i < updates.length; i++) assert.ok(updates[i - 1].date >= updates[i].date, `entry ${i} is newer than the one above it`);
+  // Several entries share a date; the number after the date counts from the oldest entry in the whole log,
+  // so a new entry at the top takes the next number and renumbers nothing.
+  const grown = [{ date: updates[0].date }, ...updates];
+  assert.deepEqual(grown.slice(1).map((u, i) => updateId(u, i + 1, grown.length)), ids);
+  assert.ok(!ids.includes(updateId(grown[0], 0, grown.length)));
 });

@@ -18,11 +18,11 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-01 · Verified implementation · graded A2
+### S-01 · Documented activity · graded A2
 
-> In December 2014 the federal Office for Civil Rights found Harvard Law School in violation of Title IX, and a resolution agreement was reached.
+> The Crimson reported that in December 2014 the federal Office for Civil Rights found Harvard Law School in violation of Title IX, and a resolution agreement was reached.
 
-Caveat that must travel with it: Checked against the Crimson’s report. The findings letter and agreement themselves could not be opened.
+Caveat that must travel with it: Not yet checked against the finding itself: this is the Crimson’s report. The findings letter and agreement themselves could not be opened.
 
 Also rests on: crimson-2014-ocr, ocr-2014-letter
 

@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-19 · Verified implementation · graded A2
+### S-19 · Documented activity · graded A2
 
 > On 4 August 2025 Harvard announced that it would combine its Office for Gender Equity and Office for Community Conduct in a new Office for Community Support, Non-Discrimination, Rights, and Responsibilities, led by the University’s Title IX coordinator.
 

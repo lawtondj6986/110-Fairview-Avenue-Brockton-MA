@@ -20,7 +20,7 @@
 
 ### H-19 · Nothing on record · graded A2
 
-> As of 17 June 2026, the date of the latest article that reports on the matter, no source found reports a published report, interim findings or a completion date for the review Harvard opened in November 2025; a search of the Crimson to 22 December 2026 found nothing later. The most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.
+> No source searched to 22 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026). The most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.
 
 Caveat that must travel with it: An absence in the sources searched (the Crimson to 22 December 2026, and Harvard Magazine as searched on 23 December 2026; the methodology page describes both searches), not proof that nothing exists. An open review is not a finding about any person.
 
@@ -70,7 +70,7 @@ Also rests on: raskin-2026
 
 > No outcome of the Faculty of Arts and Sciences investigation opened in February 2026 is reported in the sources read for this page.
 
-Caveat that must travel with it: As of 9 October 2026, the date of the latest article that reports on the matter (H-27), the sources read report no outcome; a search of the Crimson to 22 December 2026 found nothing later. An absence in the sources read is not evidence that no outcome exists.
+Caveat that must travel with it: The sources searched to 22 December 2026 report no outcome (latest report: 9 October 2026; H-27). An absence in the sources read is not evidence that no outcome exists.
 
 Also rests on: raskin-2026, crimson-2026-nowak-academy, crimson-2026-rally-against-sexual-violence
 
@@ -89,7 +89,7 @@ Also rests on: raskin-2026, crimson-2026-nowak-academy, crimson-2026-rally-again
 
 **2. /document-releases/**
 
-> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. As of 17 June 2026, the date of the latest article that reports on the matter, the review had published no finding; a search of the Crimson to 22 December 2026 found nothing later. An open review is not a finding.
+> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The review had published no finding in the sources searched to 22 December 2026 (latest report: 17 June 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -113,7 +113,7 @@ Also rests on: raskin-2026, crimson-2026-nowak-academy, crimson-2026-rally-again
 
 **6. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. As of 17 June 2026, the date of the latest article that reports on the matter, no source we found reports a published report, interim findings or a completion date; a search of the Crimson to 22 December 2026 found nothing later.
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 22 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
 
 - [ ] Supported by the document as written.
 
@@ -131,7 +131,7 @@ Also rests on: raskin-2026, crimson-2026-nowak-academy, crimson-2026-rally-again
 
 **9. /program-for-evolutionary-dynamics/**
 
-> 25 February 2026 Second paid leave, with a formal investigation into whether policies or standards of professional conduct were violated. As of 9 October 2026, the date of the latest article that reports on the matter, no outcome had been reported in the sources read; a search of the Crimson to 22 December 2026 found nothing later. An investigation is not a finding.
+> 25 February 2026 Second paid leave, with a formal investigation into whether policies or standards of professional conduct were violated. No outcome had been reported in the sources searched to 22 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -155,7 +155,7 @@ Also rests on: raskin-2026, crimson-2026-nowak-academy, crimson-2026-rally-again
 
 **13. /harvard-reviews/ (Timeline: 22 December 2026)**
 
-> No findings published. As of 17 June 2026, the date of the latest article that reports on the matter, no source we found reports a published report, interim findings or a completion date for the review opened in 2025; a search of the Crimson to 22 December 2026 found nothing later.
+> No findings published. No source searched to 22 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 17 June 2026).
 
 - [ ] Supported by the document as written.
 

@@ -91,17 +91,17 @@ export function classifyState(input: Answers): StateResult {
   reasons.push('A record shows that it was done, which is the condition for documented activity.');
   if (!conf) return done(null, 'confirmed');
   if (conf !== 'yes') {
-    reasons.push(`The condition for verified implementation (an official finding or independent result) ${notMet(conf)}.`);
+    reasons.push(`The condition for the third state, official finding (a finding by an official body or an independent result), ${notMet(conf)}.`);
     return done('activity');
   }
   if (!out) return done(null, 'outcome');
   if (out !== 'yes') {
     reasons.push('A finding confirms that it was done.');
-    reasons.push(`Verified implementation also needs confirmation of what the activity produced, and that ${notMet(out)}. The claim stays at documented activity.`);
+    reasons.push(`Official finding also needs confirmation of what the activity produced, and that ${notMet(out)}. The claim stays at documented activity.`);
     flags.push('If a claim sits between two states, use the weaker.');
     return done('activity');
   }
-  reasons.push('An official finding or independent result confirms both the activity and what it produced: verified implementation.');
+  reasons.push('An official finding or independent result confirms both the activity and what it produced: official finding.');
   if (a('allegation') === 'yes') flags.push('Make sure the finding, not the allegation, is the record you cite for the verified claim.');
   return done('verified');
 }

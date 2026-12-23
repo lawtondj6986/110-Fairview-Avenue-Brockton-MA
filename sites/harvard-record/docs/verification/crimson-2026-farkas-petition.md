@@ -45,7 +45,7 @@ Caveat that must travel with it: Petitions, not formal denaming requests. No dec
 
 **3. /donors-and-community/**
 
-> February 2026, three petitions. The Crimson reported on 18 February 2026 that undergraduate members of Hasty Pudding Theatricals had sent a petition to the Institute’s graduate council asking Farkas to resign as chair. A majority of the current company had signed it and its elected student leadership backed it. An alumni petition asked for his resignation, for Farkas Hall to be renamed, and for the Epstein donations to be redirected to an organisation supporting survivors of sex trafficking. A third petition, from faculty, staff, students and other affiliates of the Theater, Dance and Media department, asked Harvard to reconsider the building’s name. Members of the graduate council did not respond to the Crimson.
+> February 2026, three petitions. The Crimson reported on 18 February 2026 that undergraduate members of Hasty Pudding Theatricals had sent a petition to the Institute’s graduate council asking Farkas to resign as chair. A majority of the current company had signed it and its elected student leadership backed it. An alumni petition asked for his resignation, for Farkas Hall to be renamed, and for the Epstein donations to be redirected to an organisation supporting survivors of sex trafficking. A third petition, from faculty, staff, students and other affiliates of the Theater, Dance and Media department, asked Harvard to reconsider the building’s name. Farkas did not respond to the Crimson’s repeated requests for comment, and members of the graduate council did not respond either.
 
 - [ ] Supported by the document as written.
 

@@ -1,16 +1,17 @@
 ---
-term: "Stated intent, documented activity and verified implementation"
+term: "Stated intent, documented activity and official finding"
 short: "Three levels of evidence about a plan: that it was proposed or discussed, that a record shows steps were taken, and that the outcome was independently confirmed."
 category: "Records and sourcing"
-aliases: ["evidence state", "stated intent", "documented activity", "verified implementation", "proposal versus action"]
+aliases: ["evidence state", "stated intent", "documented activity", "official finding", "proposal versus action"]
 related: ["reliability-grade", "inference", "authenticity-vs-accuracy", "no-evidence-of-vs-evidence-of-no", "corroboration"]
 ---
 
 These three terms mark how far the evidence for something extends. Stated intent means that
 something was proposed, pitched, promised or discussed. The record shows the words and does not show
 that anything followed. Documented activity means that a record shows a concrete step was taken: a
-payment made, a visit logged, a sample shipped, an order placed. Verified implementation means that
-an official finding or an independent result confirms the activity and what it produced.
+payment made, a visit logged, a sample shipped, an order placed. The third state, official finding, means that
+an official finding, read for this site, confirms the activity. Where the finding is an institution's
+about itself, it is that institution's own account.
 
 The distinction matters because the levels are easy to blur. Emails propose projects that are never
 funded. Funded projects are never carried out, and completed projects do not produce what was

@@ -24,7 +24,7 @@
 
 > The Deputy Attorney General interviewed Ghislaine Maxwell on 24 and 25 July 2025, and the Justice Department published redacted transcripts of both days, of 338 pages in all, on a page marked “Updated August 22, 2025”.
 
-Caveat that must travel with it: Transcript pp. 1 to 2 and 216 to 217. Both transcripts were read in full on 22 December 2026 except the word index after each; the audio was not listened to. The place of the interview, “a Florida courthouse”, is as the Associated Press reported it. The Department’s page says: “Redactions of victim names and other identifying information have been applied.”
+Caveat that must travel with it: Both transcripts were read in full on 22 December 2026 except the word index after each; the audio was not listened to. The place of the interview, “a Florida courthouse”, is as the Associated Press reported it. The Department’s page says: “Redactions of victim names and other identifying information have been applied.” Transcript pp. 1 to 2 and 216 to 217.
 
 Also rests on: doj-2025-maxwell-interview-page, doj-2025-maxwell-interview-day1, doj-2025-maxwell-interview-day2
 

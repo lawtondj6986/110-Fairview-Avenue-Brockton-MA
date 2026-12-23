@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### S-13 · Verified implementation · graded A2
+### S-13 · Documented activity · graded A2
 
 > John Comaroff retired on 30 June 2024 without emeritus status.
 

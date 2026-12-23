@@ -143,6 +143,16 @@ small, .small { font-size: 0.875rem; }
 :is(.nav, .util) a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
 .nav summary:focus-visible, :is(.nav, .util) a:focus-visible { outline-offset: 3px; }
 .nav summary, .lbl-l { display: none; }
+/* Record pages that are not in the full header row: shown in the phone menu only. */
+@media (min-width: 62rem) { .nav .nav-more { display: none; } }
+/* The strapline is one line where it fits; on a narrow phone it is set on two lines on purpose. */
+.wordmark .strap span { font-size: inherit; }
+@media (max-width: 30rem) {
+  .wordmark .strap { letter-spacing: 0.05em; line-height: 1.35; margin-top: 0.1rem; font-size: min(0.75rem, 3.3vw); }
+  .wordmark .strap-2 { white-space: nowrap; }
+  .wordmark .strap-sep { display: none; }
+  .wordmark .strap-2 { display: block; letter-spacing: inherit; }
+}
 @media (max-width: 61.99rem) {
   .masthead .wrap { padding-bottom: 0.8rem; }
   .wordmark { width: 100%; }
@@ -285,6 +295,10 @@ td > a.small.sans { padding-block: 0.16rem; }
 .state-verified i { background: var(--ink); }
 .state-none i { border-style: dashed; border-color: var(--muted); }
 .state-none { color: var(--muted); }
+/* A ledger row not yet compared with its sources shows this in place of an evidence state: the same weight as
+   "nothing on record", told apart by its words and by a dotted ring with a dot in it. */
+.state-pending { color: var(--muted); }
+.state-pending i { border-style: dotted; border-color: var(--muted); background: radial-gradient(circle, var(--muted) 0 22%, transparent 26%); }
 
 /* ---------- Callouts, key figures ---------- */
 .callout { background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: 1rem 1.2rem; margin: 1.75rem 0; font-size: 0.97rem; overflow-wrap: anywhere; }

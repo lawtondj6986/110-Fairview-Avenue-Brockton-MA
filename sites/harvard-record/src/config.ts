@@ -34,3 +34,25 @@ export const nav = [
   { href: '/methodology/', label: 'Methodology', long: 'Methodology and sourcing standards' },
   { href: '/about/', label: 'About', long: 'About, disclaimer and corrections' },
 ];
+
+/**
+ * The record pages in reading order: roughly chronological, then by theme. The layout uses this list for the
+ * footer's “The record” column, for the previous and next links at the foot of each record page, and for the
+ * phone “Sections” menu, which has room for every page. The header row on a wide screen is full, so it shows
+ * only the pages that are also in `nav`; a page listed here and not there is reached from the footer, the
+ * pager, the overview and the phone menu.
+ */
+const byHref = (href: string) => nav.find((n) => n.href === href)!;
+export const recordOrder: { href: string; label: string; long: string }[] = [
+  { href: '/before-2008/', label: 'Before 2008', long: 'Before the conviction: gifts, appointments and contacts, 1992 to 2008' },
+  byHref('/program-for-evolutionary-dynamics/'),
+  byHref('/harvard-medical-school/'),
+  byHref('/donor-pathways/'),
+  byHref('/harvard-reviews/'),
+  byHref('/document-releases/'),
+  { href: '/donors-and-community/', label: 'Donors and community', long: 'Donors named in the releases, and how the Harvard community responded' },
+  { href: '/ghislaine-maxwell/', label: 'Maxwell interview', long: 'What Ghislaine Maxwell said about Harvard, and why it is untested' },
+  byHref('/dna-genetics/'),
+  byHref('/campus-safety/'),
+  byHref('/comparison/'),
+] as { href: string; label: string; long: string }[];

@@ -18,11 +18,11 @@
 
 ## Ledger claims resting on this source (3)
 
-### H-11 · Verified implementation · graded A2
+### H-11 · Documented activity · graded A2
 
 > Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
 
-Caveat that must travel with it: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. Corrected on 22 December 2026: the page said the difference between the first two was unresolved; it now gives the third account. A dated copy of the guide was not seen.
+Caveat that must travel with it: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. A dated copy of the guide was not seen.
 
 Also rests on: crimson-2020-gift-guide, crimson-2021-faculty-meeting
 
@@ -31,7 +31,7 @@ Also rests on: crimson-2020-gift-guide, crimson-2021-faculty-meeting
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### P-17 · Verified implementation · graded A2
+### P-17 · Documented activity · graded A2
 
 > Harvard released a gift policy guide in 2020 after its Epstein report recommended clearer procedures; the guide says naming recognition may be revoked where a donor’s conduct makes continued use of the name damaging to the University, with norms ordinarily assessed at the time of the gift.
 
@@ -44,7 +44,7 @@ Also rests on: crimson-2020-gift-guide, crimson-2021-faculty-meeting
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### P-18 · Verified implementation · graded A2
+### P-18 · Documented activity · graded A2
 
 > Seven student groups wrote to Harvard on 13 July 2020 asking for donor vetting and student seats on the Gift Policy Committee; the provost and the vice president for alumni affairs replied on 7 August 2020 that the committee’s membership must remain confidential.
 

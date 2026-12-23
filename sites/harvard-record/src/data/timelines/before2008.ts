@@ -5,21 +5,21 @@ export const before2008: TimelineEvent[] = [
   {
     date: '1990 or 1991 (accounts differ)', iso: '1990',
     title: 'A donation for Harvard Hillel’s building',
-    body: 'The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year.',
+    body: 'The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year. Mr Wexner did not respond to the Crimson’s request for comment in September 2019.',
     kind: 'funding',
     cites: [{ id: 'crimson-2026-hillel' }, { id: 'crimson-2019-bacow-announce' }, { id: 'crimson-2003-mogul-donor' }, { id: 'crimson-2018-epstein-ties' }, { id: 'crimson-2019-wexner-hillel' }],
   },
   {
     date: 'October 1992', iso: '1992-10',
     title: 'Earliest contact report in Harvard’s development database',
-    body: 'The Crimson reported, from Harvard’s development database, that President Neil Rudenstine met briefly with Epstein during a four-day “Harvard tour”, and that Epstein also met Henry Rosovsky and several unnamed faculty members. This is 14 years before the arrest.',
+    body: 'The Crimson reported, from Harvard’s development database, that President Neil Rudenstine met briefly with Epstein during a four-day “Harvard tour”, and that Epstein also met Henry Rosovsky and several unnamed faculty members. This is 14 years before the arrest. The article records no response from Mr Rudenstine and does not say whether he was asked.',
     kind: 'access',
     cites: [{ id: 'crimson-2026-hms-rating' }],
   },
   {
     date: 'March to October 1993', iso: '1993-03',
     title: 'Meetings about seeking gifts from another donor',
-    body: 'The same records, as the Crimson reported them, show a March dinner of Mr Rudenstine, Epstein and Mr Rosovsky at which a “cultivation strategy” for Leslie Wexner was discussed, a June lunch about “funding possibilities” involving Mr Wexner, and an October meeting about a draft of priorities for a capital campaign.',
+    body: 'The same records, as the Crimson reported them, show a March dinner of Mr Rudenstine, Epstein and Mr Rosovsky at which a “cultivation strategy” for Leslie Wexner was discussed, a June lunch about “funding possibilities” involving Mr Wexner, and an October meeting about a draft of priorities for a capital campaign. The article records no response from Mr Rudenstine and does not say whether he was asked. The entries describe Harvard’s plans to seek gifts from Mr Wexner, not any act by him, and the article records no response from him on this point.',
     kind: 'access',
     cites: [{ id: 'crimson-2026-hms-rating' }],
   },
@@ -40,9 +40,9 @@ export const before2008: TimelineEvent[] = [
   {
     date: '1998 to 2002', iso: '1998-01',
     title: '$200,000 to support a psychology professor’s work',
-    body: 'The report found that Epstein gave Harvard two gifts, one in 1998 and the other in 2002, totalling $200,000, to support the research of Stephen Kosslyn, who was chair of the Department of Psychology in 2005.',
+    body: 'The report found that Epstein gave Harvard two gifts, one in 1998 and the other in 2002, totalling $200,000, to support the research of Stephen Kosslyn, who was chair of the Department of Psychology in 2005. Dr Kosslyn did not respond to the Crimson’s request for comment on the day of the report.',
     kind: 'funding', state: 'verified',
-    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 5' }, { id: 'bacow-2020' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 5' }, { id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
   },
   {
     date: 'Late January 2003', iso: '2003-01',
@@ -75,16 +75,16 @@ export const before2008: TimelineEvent[] = [
   {
     date: 'June 2004', iso: '2004-06',
     title: 'A $25,000 fund for women’s athletics',
-    body: 'The Crimson reported, from documents it obtained, that Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics”, with a preference for women’s rugby, and that Mr Summers wrote to thank Epstein a month later. A Harvard spokesperson confirmed the gift is counted in the review’s total.',
+    body: 'The Crimson reported, from documents it obtained, that Harvard established the “Jeffrey E. Epstein Fund for Women’s Athletics”, with a preference for women’s rugby, and that Mr Summers wrote to thank Epstein a month later. A Harvard spokesperson confirmed the gift is counted in the review’s total. A spokesperson for Mr Summers said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions.”',
     kind: 'funding',
     cites: [{ id: 'crimson-2026-rugby' }],
   },
   {
     date: '2005 to 2006', iso: '2005',
     title: 'Visiting Fellow in the Department of Psychology',
-    body: 'Epstein applied on 1 September 2005 and was admitted on 3 September as a Visiting Fellow, on the recommendation of the department’s chair, Dr Kosslyn. The report concluded that he lacked the academic qualifications Visiting Fellows typically possess, and says the application form did not require Dr Kosslyn to disclose Epstein’s earlier support for his work. An administrator had recommended against admission. He was admitted again for 2006–07 on 21 April 2006. The report understood that in September 2006, as a result of his arrest, he was asked to withdraw, and did so; Harvard refunded his tuition on 15 September 2006.',
+    body: 'Epstein applied on 1 September 2005 and was admitted on 3 September as a Visiting Fellow, on the recommendation of the department’s chair, Dr Kosslyn. The report concluded that he lacked the academic qualifications Visiting Fellows typically possess, and says the application form did not require Dr Kosslyn to disclose Epstein’s earlier support for his work. An administrator had recommended against admission. He was admitted again for 2006–07 on 21 April 2006. The report understood that in September 2006, as a result of his arrest, he was asked to withdraw, and did so; Harvard refunded his tuition on 15 September 2006. Dr Kosslyn did not respond to the Crimson’s request for comment on the day of the report.',
     kind: 'access', state: 'verified',
-    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 5–9, 26' }, { id: 'bacow-2020' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 5–9, 26' }, { id: 'bacow-2020' }, { id: 'crimson-2020-report' }],
   },
   {
     date: '2006', iso: '2006',

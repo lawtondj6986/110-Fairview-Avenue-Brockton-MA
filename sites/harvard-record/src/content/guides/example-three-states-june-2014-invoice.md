@@ -1,6 +1,6 @@
 ---
 title: "Applying the three-state discipline to the June 2014 invoice"
-description: "A step-by-step reading of one invoice already in this site's record: which lines are documented activity, which are stated intent, and why no line reaches verified implementation."
+description: "A step-by-step reading of one invoice already in this site's record: which lines are documented activity, which are stated intent, and why no line reaches official finding."
 audience: "Researchers"
 series: "Worked examples"
 order: 10
@@ -67,9 +67,9 @@ research "never materialized."
 A priced proposal is not a payment. A $160,000 line on an invoice is a figure someone wrote down. It
 is not $160,000 of work, and it is not evidence that work began.
 
-## Step 4: test each line against verified implementation
+## Step 4: test each line against the third state, official finding
 
-Verified implementation needs an official finding or an independent result that confirms the
+The third state needs an official finding or an independent result that confirms the
 activity and what it produced. Apply each half of that test in turn.
 
 - An official finding. None of the ledger rows about the invoice cites one. The hospital's position,

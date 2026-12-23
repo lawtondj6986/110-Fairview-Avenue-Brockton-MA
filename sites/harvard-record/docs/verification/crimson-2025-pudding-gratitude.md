@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (3)
 
-### P-08 · Verified implementation · graded A2
+### P-08 · Documented activity · graded A2
 
 > As of February 2026, the date of the later source, Andrew Farkas had chaired the Hasty Pudding Institute since 2012, and a theatre was renamed Farkas Hall in 2011 in recognition of his financial support.
 
@@ -37,7 +37,7 @@ Also rests on: crimson-2026-probe
 
 > The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged. In November 2025 it described the gifts of 2018 and 2019 as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” Its reporting of September 2019 says of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.”
 
-Caveat that must travel with it: Corrected on 22 December 2026: the page said, without qualification, that the Institute had not disclosed the gifts of 2018 and 2019. The Crimson’s review of the year, of 29 December 2019, says the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A listing among donors who gave more than $50,000 does not state the exact amount given or the charity through which a gift came, and the sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. The president of the Theatricals did not respond to the Crimson’s requests for comment in September 2019. The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.
+Caveat that must travel with it: The Crimson’s review of the year, of 29 December 2019, says the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A listing among donors who gave more than $50,000 does not state the exact amount given or the charity through which a gift came, and the sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. The president of the Theatricals did not respond to the Crimson’s requests for comment in September 2019. The Institute’s graduate board says it has given more than that amount to “worthy organizations” but has not named recipients, amounts or dates beyond one $50,000 donation.
 
 Also rests on: crimson-2026-pudding, crimson-2019-pudding-petition, crimson-2019-year-in-review-epstein
 
@@ -50,7 +50,7 @@ Also rests on: crimson-2026-pudding, crimson-2019-pudding-petition, crimson-2019
 
 > The Crimson reported that on Monday 7 October 2019, after an August 2019 petition by undergraduates in Hasty Pudding Theatricals, the Hasty Pudding Institute announced a $50,000 donation to Girls Educational and Mentoring Services.
 
-Caveat that must travel with it: Corrected on 22 December 2026: the page said only that the Institute disclosed a $50,000 donation to an anti-trafficking organisation after a petition, without the recipient or the date. The Institute’s spokesperson and the Theatricals’ president did not respond to the Crimson’s requests for comment on whether criticism prompted the announcement. The press release was not read.
+Caveat that must travel with it: The Institute’s spokesperson and the Theatricals’ president did not respond to the Crimson’s requests for comment on whether criticism prompted the announcement. The press release was not read.
 
 Also rests on: crimson-2019-hpt-donates
 

@@ -22,11 +22,11 @@
 
 ### N-16 · Documented activity · graded A2
 
-> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation and that she did not respond to the Crimson’s requests for comment; a spokesperson said in 2023 that her nonprofit regrets accepting the funding and later gave more than the amount received to a group working against sex trafficking.
+> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation and that she did not respond to the Crimson’s requests for comment; in 2023, as the Crimson relayed it, a spokesperson for Lawrence Summers told the Wall Street Journal that her nonprofit “regrets accepting funding from Epstein” and later made a contribution “exceeding the amount received, to a group working against sex trafficking.”
 
-Caveat that must travel with it: Second-hand as to her statement to the Globe: it is relayed by the Crimson, and the Globe article in which it appeared was not read. The 2023 statement was made to the Wall Street Journal by a spokesperson for Lawrence Summers and is given here as the Crimson relayed it; the Journal’s article was not read. That she did not respond to the Crimson is the Crimson’s own report.
+Caveat that must travel with it: Second-hand as to her statement to the Globe about the bar on gifts: it is relayed by the Crimson, and the Globe article in which it appeared was not read. The 2023 statement was made to the Wall Street Journal by a spokesperson for Lawrence Summers and is given here as the Crimson relayed it; the Journal’s article was not read. That she did not respond to the Crimson is the Crimson’s own report. A Boston Globe article of 18 November 2025, which was read, reported that she did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein and was “deeply sorry for maintaining contact with him.”; it reported that she said she made a personal donation in 2019, exceeding the amount Epstein gave her, to an organization that fights sex trafficking.
 
-Also rests on: crimson-2023-summers-wsj
+Also rests on: crimson-2023-summers-wsj, globe-2025-report-omitted-gift
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

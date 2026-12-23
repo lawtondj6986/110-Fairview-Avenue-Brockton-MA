@@ -19,9 +19,9 @@
 
 ## Ledger claims resting on this source (5)
 
-### M-01 · Verified implementation · graded A1
+### M-01 · Documented activity · graded A1
 
-> MIT’s 2020 review found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, the earliest being $100,000 in 2002.
+> MIT’s news release says the 2020 review found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, the earliest being $100,000 in 2002.
 
 Caveat that must travel with it: Read from MIT’s news release about the Goodwin Procter report, not from the report itself.
 
@@ -32,7 +32,7 @@ Also rests on: mit-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-03 · Verified implementation · graded A1
+### M-03 · Documented activity · graded A1
 
 > Three MIT vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender, and approved later gifts under an informal framework that kept them relatively small and unpublicized.
 
@@ -45,9 +45,9 @@ Also rests on: mit-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-04 · Verified implementation · graded A1
+### M-04 · Documented activity · graded A1
 
-> Epstein visited MIT nine times between 2013 and 2017; the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
+> MIT’s news release says Epstein visited MIT nine times between 2013 and 2017, and that the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
 
 Caveat that must travel with it: Read from MIT’s news release, not from the report itself. The release does not say which visits each man arranged. Professor Lloyd’s dispute of the report’s finding about him is at M-10, and the faculty panel’s outcome at M-09.
 
@@ -58,11 +58,11 @@ Also rests on: mit-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### M-07 · Verified implementation · graded A1
+### M-07 · Documented activity · graded A1
 
-> MIT’s 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
+> MIT’s news release says the 2020 review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
 
-Caveat that must travel with it: MIT’s news release says the review also concluded that MIT’s president “was not aware that the Institute was accepting donations from a convicted sex offender and accused pedophile, and had no role in approving MIT’s acceptance of the donations.” Reworded on 22 December 2026: this caveat said he “was not aware of the donations”, which is wider than the release’s sentence. For his own statements of September 2019, see M-17.
+Caveat that must travel with it: MIT’s news release says the review also concluded that MIT’s president “was not aware that the Institute was accepting donations from a convicted sex offender and accused pedophile, and had no role in approving MIT’s acceptance of the donations.” For his own statements of September 2019, see M-17.
 
 Also rests on: mit-2020-report
 
@@ -73,7 +73,7 @@ Also rests on: mit-2020-report
 
 ### M-08 · Nothing on record · graded A1
 
-> MIT’s 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
+> MIT’s news release says the 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
 
 Caveat that must travel with it: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
 

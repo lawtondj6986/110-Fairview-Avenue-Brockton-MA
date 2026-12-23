@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (4)
 
-### B-10 · Verified implementation · graded A1
+### B-10 · Documented activity · graded A1
 
 > In September 2019 Harvard’s interim count was the $6.5 million gift plus about $2.4 million in other gifts, with $186,000 unspent; on 1 May 2020 the President reported $200,937 unspent, divided equally between My Life My Choice and Girls Educational & Mentoring Services.
 
@@ -33,7 +33,7 @@ Also rests on: bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-01 · Verified implementation · graded A1
+### H-01 · Documented activity · graded A1
 
 > On 12 September 2019 President Lawrence Bacow told the Harvard community that he had asked two weeks earlier for a review of Epstein’s donations and that the review was continuing.
 
@@ -44,7 +44,7 @@ Also rests on: crimson-2019-bacow-announce
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-02 · Verified implementation · graded A1
+### H-02 · Documented activity · graded A1
 
 > The September 2019 message reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after Epstein’s June 2008 guilty plea, a gift rejected after his conviction, and an unspent balance of $186,000 to be redirected to organizations supporting victims.
 
@@ -55,7 +55,7 @@ Caveat that must travel with it: These were interim figures “based on current 
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-19 · Verified implementation · graded A1
+### B-19 · Official finding · graded A1
 
 > Epstein was arrested in 2006 and convicted in 2008. Harvard’s 2020 report dates his guilty plea to 30 June 2008 and says: “In August 2008, Epstein received an 18-month sentence after he pleaded guilty to charges involving solicitation of minors for prostitution. He was released in 2009, and was required to register as a Level III sex offender in Florida and New York.” The Crimson gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18.
 

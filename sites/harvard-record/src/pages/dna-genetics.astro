@@ -10,8 +10,8 @@ import Callout from '../components/Callout.astro';
   title="The DNA and genetics record"
   description="A claim-by-claim ledger of the DNA-related material in the sources we have read, including the 2014 sequencing invoice and enrolment in the Personal Genome Project. Each claim is marked with its evidence state."
   eyebrow="DNA and genetics: what the sources report"
-  lede="Several DNA-related items appear in the record. This page takes them one at a time and says what each source reports: a $2,000 payment for sequencing, enrolment in a research study, orders of consumer test kits, an allegation about a company’s tax benefits, and a remark reported at second hand."
-  reviewed="2026-12-22"
+  lede="Several DNA-related items appear in the record. This page takes them one at a time and says what each source reports: a $2,000 payment for sequencing, enrolment in a research study, orders of consumer test kits, an allegation about a company’s tax benefits, and a budget line reported at second hand."
+  reviewed="2026-12-23"
   basis="CNN, STAT and SFGate reporting on Justice Department releases; a Harvard Crimson report of Bloomberg News reporting; a U.S. Virgin Islands Department of Justice press release; the statute text"
 >
   <h2 id="discipline">The three-state discipline</h2>
@@ -19,19 +19,9 @@ import Callout from '../components/Callout.astro';
   <ul>
     <li><State s="intent" />: something was proposed or said.</li>
     <li><State s="activity" />: a record shows something was done.</li>
-    <li><State s="verified" />: an official finding or independent result confirms the act and its outcome.</li>
+    <li><State s="verified" />: an official finding, read for this site, confirms the activity.</li>
   </ul>
   <p>No DNA-related item on this page reaches the third state.</p>
-
-  <Callout title="What changed in this edition" plain>
-    <p>
-      This page was rewritten on 15 December 2026 after each source was checked against its original text. Several
-      items in the first edition rested on sources we could not open: a syndicated New York Post article about test
-      kits sent to named individuals (the link no longer works), the New York Times article that STAT describes, a book used
-      for comparison, the U.S. Virgin Islands complaint and a local news report. Statements that depended only on
-      those sources have been removed until the originals can be checked.
-    </p>
-  </Callout>
 
   <h2 id="ledger">Ledger</h2>
   <div class="table-wrap full">
@@ -42,8 +32,8 @@ import Callout from '../components/Callout.astro';
         <tr><th>A budget line for the Personal Genome Project</th><td data-label="Date">Not dated in the source; a related email is from 2006</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">Second-hand: Epstein’s stated plan, as relayed by the Crimson from Bloomberg News’s account of emails from his inbox. The Crimson wrote that an itemised budget found in his email “showed plans to spend $1 million on the project”. Neither the email nor Bloomberg’s article was read for this site, and the Crimson did not review the emails. The sources read do not say that Professor Church knew of the budget, and none reports that this sum was paid.<Cite id="crimson-2025-bloomberg-emails" /></td><td data-label="Grade"><Grade g="B2" /></td></tr>
         <tr><th>Payment for exome and fibroblast sequencing</th><td data-label="Date">June 2014</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">An initial $2,000 on an invoice from a Massachusetts General Hospital physician. CNN reports that Epstein’s staff sent a $2,000 cheque the same day, and the physician confirmed a cheque for that amount. CNN states that he “is not accused of any wrongdoing”.<Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
         <tr><th>Stem-cell, whole-genome, gene-editing and “Venus” proposals</th><td data-label="Date">June 2014</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">CNN reports that the full breadth of the projects on the invoice would have cost $193,400. CNN did not find a record of payment for them.<Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>Enrolment in the Personal Genome Project</th><td data-label="Date">By summer 2013</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">The physician told CNN that Epstein was enrolled as a research subject. STAT reported a dispute over his sample among the project’s staff in summer 2013.<Cite id="cnn-2026-thakuria" /><Cite id="stat-2026-tissue" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>Cell lines containing his DNA</th><td data-label="Date">2013</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">STAT reported that documents in the Justice Department release showed the cell lines were created as part of the study. The article is readable only in part.<Cite id="stat-2026-mystery" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
+        <tr><th>Enrolment in the Personal Genome Project</th><td data-label="Date">By summer 2013</td><td data-label="Evidence state"><State s="activity" row="G-12" /></td><td data-label="What the source reports">The physician told CNN that Epstein was enrolled as a research subject. STAT reported a dispute over his sample among the project’s staff in summer 2013.<Cite id="cnn-2026-thakuria" /><Cite id="stat-2026-tissue" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
+        <tr><th>Cell lines containing his DNA</th><td data-label="Date">2013</td><td data-label="Evidence state"><State s="activity" row="G-02" /></td><td data-label="What the source reports">STAT reported that documents in the Justice Department release showed the cell lines were created as part of the study. The article is readable only in part.<Cite id="stat-2026-mystery" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
         <tr><th>23andMe kits ordered from Amazon</th><td data-label="Date">March 2017</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">Ordered by an assistant, with a note that they were “for Jeffrey to give as gifts”. SFGate says it is unclear who received them.<Cite id="sfgate-2026-kits" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
         <tr><th>Attempted order of 30 kits for a business executive</th><td data-label="Date">Summer 2017</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">An assistant attempted the order. The company asked about it and cancelled it around July 2017.<Cite id="sfgate-2026-kits" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
         <tr><th>Southern Trust Company’s tax benefits</th><td data-label="Date">Settled November 2022</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">The Government of the Virgin Islands alleged that the company made fraudulent misrepresentations about its qualifications for the benefits. The case settled. No court ruled on the allegation.<Cite id="usvi-2022-settlement" /></td><td data-label="Grade"><Grade g="A1" /></td></tr>
@@ -121,11 +111,6 @@ import Callout from '../components/Callout.astro';
       The executive appears on this page only as the person for whom an order was placed. Being offered or sent a
       consumer test kit implies nothing about the person who receives it.
     </p>
-    <p>
-      The first edition of this page named other people as recipients of kits, on the strength of an article we can
-      no longer open. Neither SFGate nor the Boston Globe’s February 2026 report mentions them in this connection.
-      Those statements have been removed.
-    </p>
   </Callout>
 
   <h2 id="southern-trust">Southern Trust Company</h2>
@@ -144,25 +129,8 @@ import Callout from '../components/Callout.astro';
     defendants admitted liability, and it carries no statement from them.
   </p>
   <p>
-    The release does not describe Southern Trust’s business. The first edition of this page gave further detail about
-    how the company described its work and about what the complaint alleged. That detail came from the complaint and
-    from a local news report, neither of which we have yet been able to check against the original. It has been
-    removed until we can. Nothing in the sources read for this page reports that Southern Trust carried out genetic
+    The release does not describe Southern Trust’s business. Nothing in the sources read for this page reports that Southern Trust carried out genetic
     work.
-  </p>
-
-  <h2 id="reported-remark">A reported idea, at second hand</h2>
-  <p>
-    One of the articles read for this page refers to a report in the New York Times. STAT wrote in August
-    2019: “According to the New York Times, Epstein hoped that multiple women would be inseminated with his sperm.”
-    STAT dated Epstein’s interest to the early 2000s. Professor Church told STAT that he knew nothing about it: “I never heard
-    anything about it.”<Cite id="stat-2019-church" /> CNN wrote in 2026, without naming a source, that Epstein “reportedly had discussions with
-    scientists where he mulled using his own genes to seed a new human race”.<Cite id="cnn-2026-thakuria" />
-  </p>
-  <p>
-    This is second-hand: the Times article was not read for this site, so this page gives only what STAT and CNN say
-    about it, and grades the item B2. It is not about Harvard, and it is kept out of the table above for that reason. It is a report of something said. Neither STAT nor CNN reports that anything
-    was done.
   </p>
 
   <h2 id="law">The legal boundary: GINA</h2>
@@ -178,8 +146,7 @@ import Callout from '../components/Callout.astro';
   <p>
     The copy of the statute we read is the one published by the Equal Employment Opportunity Commission, which omits
     Title I, the part on health insurance. That text does not mention life, disability or long-term-care insurance.
-    The first edition of this page said, citing a fact sheet we have not yet checked against the original, that the
-    Act does not extend to those kinds of insurance. Treat that point as not yet checked.<Cite id="gina-statute" />
+    Whether the Act extends to those kinds of insurance was not checked against the full text of the Act; treat that point as not yet checked.<Cite id="gina-statute" />
   </p>
   <p>
     None of the sources read for this page alleges a violation of the Act in connection with the material here.
@@ -192,6 +159,7 @@ import Callout from '../components/Callout.astro';
     reports a shared database, a research output or an operating programme. What they report is a $2,000 payment for
     sequencing, further proposals for which CNN found no record of payment, enrolment in a research study in which
     cell lines were created, two orders of retail test kits, an allegation about a company’s tax benefits that ended
-    in a settlement, and a budget line reported at second hand. A remark reported at second hand, which is not about Harvard, is set out separately above.
+    in a settlement, and a budget line reported at second hand.
   </p>
+  <p class="small">Earlier statements that could not be checked were removed on 15 December 2026; see the <a href="/updates/">update log</a>.</p>
 </Base>

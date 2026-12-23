@@ -20,7 +20,7 @@ pulling out one entry per event. Each entry should hold:
 - one plain sentence saying what happened, using the document's own level of certainty;
 - the source, with a page or paragraph number;
 - the source's grade (A1 to B2) and the claim's evidence state (stated intent, documented activity,
-  verified implementation);
+  official finding);
 - the date you opened the source and checked it.
 
 A fill-in version is in the [chronology entry template](/guides/template-chronology-entry/).

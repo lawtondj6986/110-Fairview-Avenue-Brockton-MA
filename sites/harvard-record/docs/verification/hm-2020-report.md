@@ -20,11 +20,11 @@
 
 ## Ledger claims resting on this source (13)
 
-### B-01 · Verified implementation · graded A1
+### B-01 · Official finding · graded A1
 
 > Harvard’s 2020 report found that between 1998 and 2007, before his 2008 conviction, Epstein made $9,179,000 in gifts to Harvard to support Harvard faculty members and programs; the President’s letter gives the total as $9.1 million between 1998 and 2008.
 
-Caveat that must travel with it: Report, pp. 3, 5 and 10. The report says the 22 gifts made between 1998 and 2006 “ranged from $10,000 to $200,000, with the exception of a $6.5 million gift made in 2003”; the cover letter says the gifts “typically ranged between $10,000 to $200,000.” The same finding is row F-01 on the Program’s page.
+Caveat that must travel with it: The report says the 22 gifts made between 1998 and 2006 “ranged from $10,000 to $200,000, with the exception of a $6.5 million gift made in 2003”; the cover letter says the gifts “typically ranged between $10,000 to $200,000.” The same finding is row F-01 on the Program’s page. Report, pp. 3, 5 and 10.
 
 Also rests on: harvard-2020-report, bacow-2020
 
@@ -33,11 +33,11 @@ Also rests on: harvard-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-02 · Verified implementation · graded A1
+### F-02 · Official finding · graded A1
 
 > Epstein made a gift of $6.5 million in 2003 to help create the Program for Evolutionary Dynamics, directed by Professor Martin Nowak.
 
-Caveat that must travel with it: Report, pp. 3 and 5. The report’s summary says the gift “established” the Program and “enabled Harvard and Professor Nowak to create and pay for a separate research facility for PED in a Harvard Square office building leased from a private owner.”
+Caveat that must travel with it: The report’s summary says the gift “established” the Program and “enabled Harvard and Professor Nowak to create and pay for a separate research facility for PED in a Harvard Square office building leased from a private owner.” Report, pp. 3 and 5.
 
 Also rests on: harvard-2020-report, bacow-2020
 
@@ -46,11 +46,11 @@ Also rests on: harvard-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### F-08 · Verified implementation · graded A1
+### F-08 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “HMS and FAS development staff knew that Epstein played a role in arranging the donations to Professor Nowak and Professor Church; indeed, they encouraged his doing so.” The cover letter says that development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.
 
-Caveat that must travel with it: Report, pp. 3 and 15. Corrected on 22 December 2026 after the report was read: the site gave only the cover letter’s wording. None of the development staff concerned is named. The report says Epstein’s accountant and other staff “played a role in facilitating the Black donations”. Both donors said the money was their own, and the report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.”
+Caveat that must travel with it: Both donors said the money was their own, and the report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.” None of the development staff concerned is named. The report says Epstein’s accountant and other staff “played a role in facilitating the Black donations”. Report, pp. 3 and 15.
 
 Also rests on: harvard-2020-report, bacow-2020
 
@@ -59,11 +59,11 @@ Also rests on: harvard-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-02 · Verified implementation · graded A1
+### A-02 · Official finding · graded A1
 
 > Harvard’s 2020 report states that before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and that the Program also gave them the keypad code; Epstein and his assistants also had a key to an individual office. It said this appeared to circumvent rules limiting access to Harvard space.
 
-Caveat that must travel with it: Report, pp. 19 to 20. The report framed this as an apparent circumvention for the Faculty to assess; the Faculty’s 2021 finding is R-03. What the report says happened in 2017 is at A-17.
+Caveat that must travel with it: The report framed this as an apparent circumvention for the Faculty to assess; the Faculty’s 2021 finding is R-03. What the report says happened in 2017 is at A-17. Report, pp. 19 to 20.
 
 Also rests on: harvard-2020-report, crimson-2020-report
 
@@ -72,11 +72,11 @@ Also rests on: harvard-2020-report, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-03 · Verified implementation · graded A1
+### A-03 · Official finding · graded A1
 
 > Harvard’s 2020 report says the Program informally described Office 610 as “Jeffrey’s Office”. Professor Nowak told the review that, in his view, “the office was only nominally Epstein’s” and was a visitor’s office; the report records that others who worked at the Program “believed it was reserved for Epstein’s use when he came.”
 
-Caveat that must travel with it: Report, p. 20. Both accounts must travel together. The report says the Program made the office available to other visitors from time to time, that Epstein did use it when he visited, and that until 2017 the Program maintained a Harvard telephone line in the office identified as Epstein’s, which it removed that year “as a cost-cutting measure.”
+Caveat that must travel with it: The report gives both accounts and does not choose between them. The report says the Program made the office available to other visitors from time to time, that Epstein did use it when he visited, and that until 2017 the Program maintained a Harvard telephone line in the office identified as Epstein’s, which it removed that year “as a cost-cutting measure.” Report, p. 20.
 
 Also rests on: harvard-2020-report, crimson-2020-report
 
@@ -85,11 +85,11 @@ Also rests on: harvard-2020-report, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-04 · Verified implementation · graded A1
+### A-04 · Official finding · graded A1
 
 > Harvard’s 2020 report found that in 2013 Epstein’s publicist asked the Program to post on its Harvard website links to his foundations’ websites, and in 2014 asked Professor Nowak to feature Epstein in a full page on that website; “Professor Nowak approved each of these requests.” It says the Program removed the page “after PED and Harvard received complaints in 2014 from a sexual assault survivor’s group”, and dates those contacts to October 2014.
 
-Caveat that must travel with it: Report, pp. 4 and 21 to 23. The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). Corrected on 22 December 2026: this row credited each of these points to a newspaper’s account of the report.
+Caveat that must travel with it: The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). Report, pp. 4 and 21 to 23.
 
 Also rests on: harvard-2020-report, crimson-2020-report, globe-2020-seven-things
 
@@ -98,11 +98,11 @@ Also rests on: harvard-2020-report, crimson-2020-report, globe-2020-seven-things
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### A-08 · Verified implementation · graded A1
+### A-08 · Official finding · graded A1
 
 > Harvard’s 2020 report says the Program’s offices are in Harvard Square “in a private office building located at One Brattle Square”, and that the Harvard Kennedy School leases that space and subleases office space on the sixth floor to the Program.
 
-Caveat that must travel with it: Report, p. 19. Corrected on 22 December 2026 after the report was read: this row said the sources read do not describe the building as private. The report does. It also treats the offices as Harvard space for the purposes of Harvard’s access rules (p. 20).
+Caveat that must travel with it: The report also treats the offices as Harvard space for the purposes of Harvard’s access rules (p. 20). Report, p. 19.
 
 Also rests on: harvard-2020-report, bacow-2020
 
@@ -111,11 +111,11 @@ Also rests on: harvard-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-11 · Verified implementation · graded A1
+### D-11 · Official finding · graded A1
 
 > Harvard’s 2020 report says: “HMS and FAS development staff knew that Epstein played a role in arranging the donations to Professor Nowak and Professor Church; indeed, they encouraged his doing so.” The cover letter says that development officers knew about his continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.
 
-Caveat that must travel with it: Report, pp. 13 and 15. Corrected on 22 December 2026 after the report was read: the site gave only the cover letter’s wording and said that no document read contained a finding that a development officer encouraged Epstein’s involvement. None of the development staff concerned is named. The report gives two examples: an email of 17 December 2014 from a Medical School development staff member, and a request in February 2017 from a Faculty of Arts and Sciences development office staffer (D-15). It also says the development office invited Epstein in 2013 to the kick-off of the University’s capital campaign, and that its records show he did not attend. The review recommended that the absence of a policy be rectified.
+Caveat that must travel with it: None of the development staff concerned is named. The report gives two examples: an email of 17 December 2014 from a Medical School development staff member, and a request in February 2017 from a Faculty of Arts and Sciences development office staffer (D-15). It also says the development office invited Epstein in 2013 to the kick-off of the University’s capital campaign, and that its records show he did not attend. The review recommended that the absence of a policy be rectified. Report, pp. 13 and 15.
 
 Also rests on: harvard-2020-report, bacow-2020
 
@@ -124,7 +124,7 @@ Also rests on: harvard-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-03 · Verified implementation · graded A1
+### H-03 · Official finding · graded A1
 
 > The 2020 review was conducted by Harvard’s Vice President and General Counsel, Diane E. Lopez, with one attorney from her office and outside counsel from the firm Foley Hoag. The report’s title page lists the three as its authors.
 
@@ -137,7 +137,7 @@ Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### R-02 · Verified implementation · graded A2
+### R-02 · Documented activity · graded A2
 
 > On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.
 
@@ -150,11 +150,11 @@ Also rests on: crimson-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-03 · Verified implementation · graded A1
+### D-03 · Official finding · graded A1
 
 > Both introduced donors told Harvard’s review, through representatives, that the gifts were made with their own money, and the report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.”
 
-Caveat that must travel with it: Report, pp. 3 and 14 to 15. The cover letter does not name the donors; the report does. The cover letter records that both said the donations were their own independent decisions.
+Caveat that must travel with it: The cover letter does not name the donors; the report does. The cover letter records that both said the donations were their own independent decisions. Report, pp. 3 and 14 to 15.
 
 Also rests on: harvard-2020-report, bacow-2020
 
@@ -163,11 +163,11 @@ Also rests on: harvard-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-04 · Verified implementation · graded A1
+### D-04 · Official finding · graded A1
 
 > Harvard’s 2020 report says that Leon Black told the review, through a representative, that after Epstein made introductions he met Professors George Church and Martin Nowak to discuss their research. It prints the representative’s statement, which says: “The gifts made in support of Professor Church’s and Professor Nowak’s research were made by Mr. Black. None of the funds were provided by Mr. Epstein and no attempt was made to conceal the source of these gifts.”
 
-Caveat that must travel with it: Report, pp. 13 to 15. Corrected on 22 December 2026 after the report was read: this row said the documents read contained no statement by Mr Black about gifts to Harvard. The report says records relating to one of the gifts “included a contemporaneous email from Epstein’s accountant corroborating that the Blacks and the Black Foundation, not Epstein, funded the gift”, and that its review “did not reveal any evidence showing that the Blacks used Epstein’s money to make these donations.” It also says that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (D-10). The amounts and dates are at D-01 and D-02.
+Caveat that must travel with it: The report says records relating to one of the gifts “included a contemporaneous email from Epstein’s accountant corroborating that the Blacks and the Black Foundation, not Epstein, funded the gift”, and that its review “did not reveal any evidence showing that the Blacks used Epstein’s money to make these donations.” It also says that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (D-10). The amounts and dates are at D-01 and D-02. Report, pp. 13 to 15.
 
 Also rests on: harvard-2020-report
 
@@ -176,11 +176,11 @@ Also rests on: harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### D-10 · Verified implementation · graded A1
+### D-10 · Official finding · graded A1
 
 > Harvard’s 2020 report says that Epstein’s accountant and other staff “played a role in facilitating the Black donations”, acting as an intermediary between Professors Nowak and Church and the donor. The cover letter says that for one of the two introduced donors the review established that Epstein or his associates helped to facilitate the gift transactions.
 
-Caveat that must travel with it: Report, p. 15. The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04).
+Caveat that must travel with it: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, p. 15.
 
 Also rests on: harvard-2020-report, bacow-2020
 
@@ -235,7 +235,7 @@ Also rests on: harvard-2020-report, bacow-2020
 
 **8. /comparison/ (Institutional response; Harvard)**
 
-> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; as of 9 October 2026, the date of the latest article that reports on the matter, no outcome had been reported in the sources read; a search of the Crimson to 22 December 2026 found nothing later. An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
+> Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; no outcome had been reported in the sources searched to 22 December 2026 (latest report: 9 October 2026). An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 

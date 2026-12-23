@@ -89,7 +89,7 @@ The Lanham Act is at 15 U.S.C. § 1051 and following. Infringement of registered
 Unregistered marks and cybersquatting are addressed in § 1125, which also covers dilution of famous
 marks. Statutory defenses are in § 1115. Nominative fair use is found mainly in court decisions,
 which this page does not summarize case by case. This explainer describes general principles and is
-not advice on any particular use. See the [methodology page](/methodology/) for this site's
+not advice on any particular use. See the [About page](/about/#disclaimer) for this site's
 statement of independence.
 
 The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117,

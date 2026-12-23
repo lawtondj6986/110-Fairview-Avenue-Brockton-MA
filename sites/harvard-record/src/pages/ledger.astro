@@ -19,7 +19,7 @@ const gradeOrder = Object.keys(grades) as G[];
 <Base
   article={false}
   title="Claim ledger"
-  description="Every factual claim the site makes, one row each, with its evidence state, reliability grade, sources, caveats and verification status."
+  description="The factual claims behind the site’s record pages, one row each, with its evidence state, reliability grade, sources, limits and response, and verification status."
   eyebrow="Reference"
   lede={`The ${claims.length} factual claims behind the site’s pages, one row each. Each row shows how strong the evidence is, what it rests on, and the limits that should travel with it.`}
   reviewed="2026-12-23"
@@ -27,15 +27,15 @@ const gradeOrder = Object.keys(grades) as G[];
 >
   <ul class="figures full">
     <li><span class="num">{claims.length}</span><span class="lbl">Claims in the ledger</span></li>
-    <li><span class="num">{count('verified')}</span><span class="lbl">Verified implementation</span></li>
+    <li><span class="num">{count('verified')}</span><span class="lbl">{states.verified.label}</span></li>
     <li><span class="num">{count('activity')}</span><span class="lbl">Documented activity</span></li>
     <li><span class="num">{count('intent')}</span><span class="lbl">Stated intent</span></li>
     <li><span class="num">{count('none')}</span><span class="lbl">Statements of absence</span></li>
   </ul>
   <Callout title="Verification status">
-    <p>{pending} of {claims.length} claims are pending a check against the original documents. A claim is marked checked only when it has been compared with every source listed for it, in the copy or excerpt the row’s caveat describes.</p>
+    <p>{pending} of {claims.length} claims are pending a check against the original documents. A claim is marked checked only when it has been compared with every source listed for it, in the copy or excerpt the row describes. A pending row is labelled “Not yet checked” in place of an evidence state. Where a grade is followed by the word “transcript”, the grade describes the document, a published transcript, and not the truth of the account given in it.</p>
   </Callout>
-  <p class="small sans">Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. The JSON file opens with a notice; the CSV file is data only, and the same notice applies to it: this site is independent and not affiliated with Harvard University, and each claim should be read with the response printed beside it on the site. How to read the columns: <a href="/methodology/">methodology</a>.</p>
+  <p class="small sans">Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. The JSON file opens with a notice; the CSV file is data only, and the same notice applies to it: this site is independent and not affiliated with Harvard University, and each claim should be read with the response printed beside it on the site. The CSV columns are id, topic, claim, state, grade, sources, caveat, page, checked, gradeNote, pending and stateShown. “gradeNote” is the word printed after a grade, such as “transcript”. “pending” is true for a row with no check date; for such a row “stateShown” reads “Not yet checked”, as the row does on this page, and the “state” column holds a working label that the site does not print. The JSON file carries the same fields, with the history line of each row. How to read the grades and states: <a href="/methodology/">methodology</a>.</p>
 
   <details class="legend full" open data-legend>
     <summary>Key to the evidence states and grades</summary>
@@ -80,7 +80,7 @@ const gradeOrder = Object.keys(grades) as G[];
         <label for="lf-state">Evidence state</label>
         <select id="lf-state" name="state">
           <option value="">All states</option>
-          <option value="verified">Verified implementation</option>
+          <option value="verified">{states.verified.label}</option>
           <option value="activity">Documented activity</option>
           <option value="intent">Stated intent</option>
           <option value="none">Statement of absence</option>
@@ -106,7 +106,7 @@ const gradeOrder = Object.keys(grades) as G[];
   </form>
   <p class="visually-hidden" data-copy-status role="status" aria-live="polite"></p>
 
-  {/* Markup weight: a row does not repeat its topic (ledger.ts reads it from the section's data-topic-section), and only
+  {/* A row's own edit history is printed last, as a small "History" line; it is kept out of the limits. Markup weight: a row does not repeat its topic (ledger.ts reads it from the section's data-topic-section), and only
       the Sources and Checked cells carry data-label, the two the stylesheet prints as a label on a narrow screen. */}
   {topics.map((t) => (
     <section class="full lx-topic" data-topic-section={slug(t)}>
@@ -120,11 +120,12 @@ const gradeOrder = Object.keys(grades) as G[];
                 <th class="lg-id"><a href={`#${c.id}`} title={`Link to row ${c.id}`}>{c.id}</a></th>
                 <td class="lg-main">
                   <span class="lg-claim">{c.claim}</span>
-                  {c.caveat && <span class="small muted lg-sub lg-caveat">Caveat: {c.caveat}</span>}
+                  {c.caveat && <span class="lg-sub lg-caveat"><span class="lg-label">Limits and response: </span>{c.caveat}</span>}
                   <span class="small sans lg-sub lg-tools"><span>Where it appears: <a href={c.page}>{pageTitles[c.page] ?? c.page}</a></span></span>
+                  {c.history && <span class="small muted lg-sub lg-history"><span class="lg-label">History: </span>{c.history}</span>}
                 </td>
-                <td class="lg-state"><State s={c.state} /></td>
-                <td class="lg-grade"><Grade g={c.grade} /></td>
+                <td class="lg-state"><State s={c.state} pending={!c.checked} /></td>
+                <td class="lg-grade"><Grade g={c.grade} />{c.gradeNote && <span class="lg-gnote"> {c.gradeNote}</span>}</td>
                 <td data-label="Sources" class="lg-src">
                   {c.sources.map((id) => <a href={`/sources/${id}/`} data-pub={sources[id].publisher.includes(',') ? sources[id].publisher : undefined}>{sources[id].publisher.split(',')[0]}{sources[id].date ? `, ${sources[id].date!.slice(0, 4)}` : ''}</a>)}
                 </td>

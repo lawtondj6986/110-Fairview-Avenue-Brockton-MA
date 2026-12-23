@@ -4,6 +4,7 @@
  *   - every internal link resolves to a built page or file
  *   - every in-page and cross-page #anchor exists
  *   - every page has exactly one <h1>, a <title>, a meta description and a canonical link
+ *   - the meta, Open Graph and Twitter descriptions open with the non-affiliation sentence and end on a whole sentence
  *   - every page carries the non-affiliation notice
  *   - no unprocessed citation markers remain
  *   - ids are unique within a page
@@ -53,6 +54,13 @@ for (const [url, { html, ids }] of pages) {
   if (h1 !== 1) fail(url, `has ${h1} <h1> elements`);
   if (!/<title>[^<]{5,}<\/title>/.test(html)) fail(url, 'missing or empty <title>');
   if (!/<meta name="description" content="[^"]{20,}"/.test(html)) fail(url, 'missing or short meta description');
+  // The non-affiliation sentence opens the description a search result shows and the two a link preview shows.
+  for (const m of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
+    const d = html.match(new RegExp(`<meta ${m} content="([^"]*)"`))?.[1];
+    if (d === undefined) fail(url, `missing <meta ${m}>`);
+    else if (!d.startsWith('Independent; not affiliated with Harvard University. ')) fail(url, `<meta ${m}> does not open with the non-affiliation sentence`);
+    else if (!/[.?!][”’)]?$/.test(d.replace(/&#34;|&quot;/g, '”').replace(/&#39;/g, '’'))) fail(url, `<meta ${m}> does not end on a whole sentence`);
+  }
   // The not-found page is served at whatever address was asked for, so it names no canonical address.
   if (is404) { if (/<link rel="canonical"/.test(html)) fail(url, 'the not-found page should carry no canonical link'); }
   else if (!/<link rel="canonical" href="https:\/\//.test(html)) fail(url, 'missing canonical link');

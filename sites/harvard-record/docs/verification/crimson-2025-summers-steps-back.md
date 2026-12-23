@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (4)
 
-### N-01 · Verified implementation · graded A2
+### N-01 · Documented activity · graded A2
 
 > On 12 November 2025 the House Oversight Committee released documents received from Epstein’s estate; CNN describes the release as an additional 20,000 pages and the Crimson as more than 20,000 documents in one article and 23,000 documents in another.
 
@@ -76,7 +76,7 @@ Also rests on: crimson-2025-warren-summers, cnn-2025-11-17-summers-ashamed
 
 **1. /document-releases/**
 
-> 12 November 2025, House Oversight Committee. The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The sources differ on the count and on the unit, and this page does not choose between them.
+> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The sources differ on the count and on the unit, and this page does not choose between them.
 
 - [ ] Supported by the document as written.
 

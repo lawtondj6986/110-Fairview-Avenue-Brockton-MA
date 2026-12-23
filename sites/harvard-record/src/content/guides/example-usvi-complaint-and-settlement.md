@@ -37,7 +37,7 @@ complaint itself has not been read.
 [Ledger V-04](/ledger/#V-04) records that the settlement announced on 30 November 2022 provides for
 $105 million in cash plus half the proceeds of the sale of Little St. James, and that the release
 says it will also return more than $80 million in tax benefits [@usvi-2022-settlement]. Graded A1.
-State: verified. Caveat: the release does not itemize the $80 million separately from the $105
+State: documented activity. Caveat: the release does not itemize the $80 million separately from the $105
 million. It records no admission of liability and no statement from the defendants.
 
 ## Step 3: separate the grade of the release from the truth of the allegation
@@ -69,7 +69,7 @@ on V-04 is explicit that the release records no admission of liability.
 
 ## Step 5: read the settlement for what it records
 
-V-04 is the only row here at the verified state. What it verifies is the settlement: the date of the
+V-04 is the only row here at documented activity. What it records is the settlement: the date of the
 announcement, $105 million in cash, and half the proceeds of a property sale. Those are facts about
 how the case ended, recorded by the government that brought it.
 

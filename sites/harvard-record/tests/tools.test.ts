@@ -415,6 +415,6 @@ test('claim: TypeScript object and CSV row', () => {
   ].join('\n'));
   assert.doesNotMatch(claimObject(draft, refs), /caveat/);
   const row = claimCsvRow({ ...draft, claim: 'A, "quoted" claim.' }, refs);
-  assert.equal(row, 'F-07,Funding,"A, ""quoted"" claim.",activity,A2,hm-2020-report harvard-2020-report,,/program-for-evolutionary-dynamics/,pending');
+  assert.equal(row, 'F-07,Funding,"A, ""quoted"" claim.",activity,A2,hm-2020-report harvard-2020-report,,/program-for-evolutionary-dynamics/,pending,,true,Not yet checked');
   assert.equal(CSV_HEADER.length, row.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).length);
 });

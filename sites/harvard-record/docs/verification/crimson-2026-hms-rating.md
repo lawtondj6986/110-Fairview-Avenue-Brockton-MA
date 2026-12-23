@@ -44,11 +44,11 @@ Caveat that must travel with it: A solicitation, not a gift: the article does no
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### B-11 · Verified implementation · graded A1
+### B-11 · Official finding · graded A1
 
 > Harvard’s 2020 report found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein had earlier given Harvard $200,000 to support Dr Kosslyn’s work, which the application form did not require him to disclose; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.
 
-Caveat that must travel with it: Report, pp. 3, 5 to 8 and 26. The report does not say Dr Kosslyn broke a rule. It records that he told the review “that he recommended Epstein because he believed Epstein could contribute to the intellectual life of the community”, and that he acknowledged Epstein was not qualified to conduct aspects of the research his proposal outlined. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
+Caveat that must travel with it: The report does not say Dr Kosslyn broke a rule. It records that he told the review “that he recommended Epstein because he believed Epstein could contribute to the intellectual life of the community”, and that he acknowledged Epstein was not qualified to conduct aspects of the research his proposal outlined. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known. Report, pp. 3, 5 to 8 and 26.
 
 Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
@@ -90,11 +90,11 @@ Caveat that must travel with it: Attendance at a dinner is all that is reported.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-08 · Verified implementation · graded A1
+### H-08 · Official finding · graded A1
 
 > The 2020 review found that Dr. Stephen Kosslyn, then chair of the Psychology Department, recommended Epstein’s admission as a Visiting Fellow in 2005, that Epstein had given $200,000 to support his work, that the application form did not require him to disclose that, and that Epstein lacked the usual academic qualifications.
 
-Caveat that must travel with it: Report, pp. 3, 5 to 7 and 26. The report says he told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community”. Dr. Kosslyn did not respond to the Crimson in May 2020; he has said he was unaware of Epstein’s sex trafficking.
+Caveat that must travel with it: The report says he told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community”. Dr. Kosslyn did not respond to the Crimson in May 2020; he has said he was unaware of Epstein’s sex trafficking. Report, pp. 3, 5 to 7 and 26.
 
 Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
@@ -164,7 +164,7 @@ Caveat that must travel with it: One joint investigation.
 
 > Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
 
-Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2025-summers-emails, globe-2026-spotlight, crimson-2026-wexner-reacts
 
@@ -173,11 +173,11 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-33 · Verified implementation · graded A1
+### H-33 · Official finding · graded A1
 
 > A footnote of Harvard’s 2020 report reads: “A number of the Harvard faculty members we interviewed also acknowledged that they visited Epstein at his homes in New York, Florida, New Mexico or the Virgin Islands, visited him in jail or on work release, or traveled on one of his planes. Faculty members told us that they undertook these off-campus activities primarily in their personal capacities rather than as representatives of Harvard. These actions did not implicate Harvard rules or policies.”
 
-Caveat that must travel with it: Report, p. 18, footnote 13. Corrected on 22 December 2026 after the report was read: the site gave the footnote as the Boston Globe printed it, without its last sentence, and gave the Globe’s paraphrase that these meetings “did not seem to violate” Harvard’s rules. The footnote names no one and gives no number, and this site does not attach it to any person. Do not paraphrase it more strongly than its own words.
+Caveat that must travel with it: The footnote names no one and gives no number, and this site does not attach it to any person. The footnote is quoted here in full, in its own words; the report says nothing more on the point. Report, p. 18, footnote 13.
 
 Also rests on: harvard-2020-report, globe-2020-report
 
@@ -202,7 +202,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **3. /before-2008/**
 
-> The Crimson reported that the earliest contact report dates to October 1992, when Neil Rudenstine, then Harvard’s president, “met briefly with Epstein during a four-day ‘Harvard tour.’” The same entry says Epstein also met Henry Rosovsky, the former dean of the Faculty of Arts and Sciences, and several unnamed faculty members. Over the next year Mr Rudenstine met Epstein at least three more times. In March 1993 he had dinner with Epstein and Mr Rosovsky, “where they discussed a cultivation strategy for Leslie H. Wexner,” whom the Crimson describes as “a Harvard megadonor and one of Epstein’s most public clients.” In June 1993 the two met over lunch to continue a conversation about “funding possibilities” involving Mr Wexner. In October 1993 Mr Rudenstine met Epstein “to get feedback on an early draft of priorities” for a $2 billion capital campaign.
+> The Crimson reported that the earliest contact report dates to October 1992, when Neil Rudenstine, then Harvard’s president, “met briefly with Epstein during a four-day ‘Harvard tour.’” The same entry says Epstein also met Henry Rosovsky, the former dean of the Faculty of Arts and Sciences, and several unnamed faculty members. Over the next year Mr Rudenstine met Epstein at least three more times. In March 1993 he had dinner with Epstein and Mr Rosovsky, “where they discussed a cultivation strategy for Leslie H. Wexner,” whom the Crimson describes as “a Harvard megadonor and one of Epstein’s most public clients.” In June 1993 the two met over lunch to continue a conversation about “funding possibilities” involving Mr Wexner. In October 1993 Mr Rudenstine met Epstein “to get feedback on an early draft of priorities” for a $2 billion capital campaign. The article records no response from Mr Rudenstine and does not say whether he was asked.
 
 - [ ] Supported by the document as written.
 
@@ -220,7 +220,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **6. /before-2008/**
 
-> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the gifts ).
+> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. His spokesperson’s response is given below. An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the gifts ).
 
 - [ ] Supported by the document as written.
 
@@ -238,7 +238,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **9. /before-2008/**
 
-> The same article describes approaches to Epstein for research funding. In August 2004 members of the Mind, Brain, and Behavior advisory committee wrote to him seeking support for a brain imaging facility, asking for his “personal help and generosity.” In an October 2005 email chain Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.” A memo from a March 2006 “brain storming session” with Dr Kosslyn and Epstein referred to possible support for a “portfolio of possibilities.” All three pre-date the arrest as the sources date it. The article does not say that any gift resulted.
+> The same article describes approaches to Epstein for research funding. In August 2004 members of the Mind, Brain, and Behavior advisory committee wrote to him seeking support for a brain imaging facility, asking for his “personal help and generosity.” In an October 2005 email chain Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.” A memo from a March 2006 “brain storming session” with Dr Kosslyn and Epstein referred to possible support for a “portfolio of possibilities.” All three pre-date the arrest as the sources date it. The article does not say that any gift resulted. Dr Kosslyn did not respond to the Crimson’s requests for comment.
 
 - [ ] Supported by the document as written.
 
@@ -364,13 +364,13 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **30. /before-2008/ (Timeline: October 1992)**
 
-> Earliest contact report in Harvard’s development database. The Crimson reported, from Harvard’s development database, that President Neil Rudenstine met briefly with Epstein during a four-day “Harvard tour”, and that Epstein also met Henry Rosovsky and several unnamed faculty members. This is 14 years before the arrest.
+> Earliest contact report in Harvard’s development database. The Crimson reported, from Harvard’s development database, that President Neil Rudenstine met briefly with Epstein during a four-day “Harvard tour”, and that Epstein also met Henry Rosovsky and several unnamed faculty members. This is 14 years before the arrest. The article records no response from Mr Rudenstine and does not say whether he was asked.
 
 - [ ] Supported by the document as written.
 
 **31. /before-2008/ (Timeline: March to October 1993)**
 
-> Meetings about seeking gifts from another donor. The same records, as the Crimson reported them, show a March dinner of Mr Rudenstine, Epstein and Mr Rosovsky at which a “cultivation strategy” for Leslie Wexner was discussed, a June lunch about “funding possibilities” involving Mr Wexner, and an October meeting about a draft of priorities for a capital campaign.
+> Meetings about seeking gifts from another donor. The same records, as the Crimson reported them, show a March dinner of Mr Rudenstine, Epstein and Mr Rosovsky at which a “cultivation strategy” for Leslie Wexner was discussed, a June lunch about “funding possibilities” involving Mr Wexner, and an October meeting about a draft of priorities for a capital campaign. The article records no response from Mr Rudenstine and does not say whether he was asked. The entries describe Harvard’s plans to seek gifts from Mr Wexner, not any act by him, and the article records no response from him on this point.
 
 - [ ] Supported by the document as written.
 

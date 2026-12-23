@@ -42,7 +42,7 @@ Caveat that must travel with it: The Crimson’s figures from the survey report,
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### S-19 · Verified implementation · graded A2
+### S-19 · Documented activity · graded A2
 
 > On 4 August 2025 Harvard announced that it would combine its Office for Gender Equity and Office for Community Conduct in a new Office for Community Support, Non-Discrimination, Rights, and Responsibilities, led by the University’s Title IX coordinator.
 

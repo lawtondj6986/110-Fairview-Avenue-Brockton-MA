@@ -24,7 +24,7 @@
 
 > Crimson articles describe $30 million in two ways. Articles of 2003 and of July and August 2006 say Epstein “donated” or gave $30 million, and one of 2025 refers to “a $30 million gift in 2003”; articles of 2018 and 2019 describe it as “pledged”; and one of 13 September 2006 reports a cheque of $6.5 million with a total of $30 million to be considered after a review. Harvard’s 2020 report records a $6.5 million gift made in 2003 and says: “The Harvard Crimson and other sources reported at the time that Epstein’s $6.5 million gift was part of a $30M pledge from Epstein. We found no Harvard record of such a pledge.”
 
-Caveat that must travel with it: A pledge is not a gift. The report’s sentence is at p. 5. Corrected on 22 December 2026: this row said that no source read records $30 million as received; the Crimson’s 2003 and mid-2006 articles do describe it as donated. The Crimson’s article of 13 September 2006 and Harvard’s report both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
+Caveat that must travel with it: A pledge is not a gift. The report’s sentence is at p. 5. The Crimson’s article of 13 September 2006 and Harvard’s report both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2019-pudding-new, crimson-2025-faculty-reax, bacow-2020, harvard-2020-report
 
@@ -50,7 +50,7 @@ Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-magnate-30m, cri
 
 > The Crimson reported in February 2003 that Martin Nowak “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” Separately, Henry Rosovsky told the Crimson in May 2003 that discussions about the 2003 gift began the previous spring, “with a final decision coming in late January.”
 
-Caveat that must travel with it: Reworded on 22 December 2026 after a fairness read: the row no longer sets the date of the tenure offer beside the date of the pledge. Dates of the 2003 articles are taken from their web addresses.
+Caveat that must travel with it: Dates of the 2003 articles are taken from their web addresses.
 
 Also rests on: crimson-2003-magnate-30m
 
@@ -74,7 +74,7 @@ Caveat that must travel with it: Rests on a friend of Epstein and two unnamed so
 
 > Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
 
-Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Must travel with the later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2026-hms-rating, crimson-2025-summers-emails, globe-2026-spotlight, crimson-2026-wexner-reacts
 
@@ -87,7 +87,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-people-in-news, crimson-20
 
 > The Crimson’s accounts of the gift for Harvard Hillel’s building differ: in 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; in 2018 that Epstein “partnered” with Mr Wexner to fund it in 1990; in September 2019 it reported the statement of Hillel’s executive director that Epstein “facilitated” the gift, which “was donated by the Wexners”; and in 2026 that he arranged a $2 million donation from Mr Wexner in 1991.
 
-Caveat that must travel with it: Corrected on 22 December 2026: this row said the site does not choose between the accounts and cited the 2019 statement only at second hand. The page now gives Hillel’s own 2019 statement, made from its records, as Hillel’s statement, beside the earlier descriptions. The accounts still differ on the year. The plaque and Hillel’s records were not seen. See B-09 and B-41.
+Caveat that must travel with it: The page gives Hillel’s own 2019 statement, made from its records, as Hillel’s statement, beside the earlier descriptions. The accounts still differ on the year. The plaque and Hillel’s records were not seen. See B-09 and B-41.
 
 Also rests on: crimson-2018-epstein-ties, crimson-2019-wexner-hillel, crimson-2019-bacow-announce, crimson-2026-hillel
 
@@ -100,7 +100,7 @@ Also rests on: crimson-2018-epstein-ties, crimson-2019-wexner-hillel, crimson-20
 
 > A Crimson article of 1 May 2003 said the 2003 gift “was one in a series of donations that the elusive magnate has given anonymously to the University over the past decade”. Harvard’s 2020 report says that Harvard “courted Epstein as a potential donor as early as 1992” and that he “first provided support for Harvard faculty members in 1998”.
 
-Caveat that must travel with it: Report, p. 5. The Crimson’s statement is not itemised: it gives no dates or amounts. The report records no gift before 1998. See B-02.
+Caveat that must travel with it: The Crimson’s statement is not itemised: it gives no dates or amounts. The report records no gift before 1998. See B-02. Report, p. 5.
 
 Also rests on: bacow-2020, harvard-2020-report
 
@@ -124,7 +124,7 @@ Also rests on: crimson-2003-magnate-30m
 
 ### X-17 · Stated intent · graded A1
 
-> Asked whether Alan Dershowitz knew Epstein, Ghislaine Maxwell said in the interview: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually.” She then said she thought they met through a mutual acquaintance, and, asked why she thought so, said: “Because it just popped into my head.”
+> In an untested account given in a 2025 proffer interview, Ghislaine Maxwell, asked whether Alan Dershowitz knew Epstein, said: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually.” She then said she thought they met through a mutual acquaintance, and, asked why she thought so, said: “Because it just popped into my head.”
 
 Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 155 to 156. The acquaintance is not named on this site. Nothing else she said about him is used. The Crimson reported in 2003 that he said he met Epstein through “mutual friends.” No response from him to the interview is recorded in the sources read.
 
@@ -217,7 +217,7 @@ Also rests on: doj-2025-maxwell-interview-day1
 
 **14. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
-> A donation for Harvard Hillel’s building. The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year.
+> A donation for Harvard Hillel’s building. The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year. Mr Wexner did not respond to the Crimson’s request for comment in September 2019.
 
 - [ ] Supported by the document as written.
 

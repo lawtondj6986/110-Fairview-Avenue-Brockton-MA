@@ -64,7 +64,7 @@ shows the fields this site uses. At a minimum, each row needs the following.
 
 - An identifier, so the claim can be referred to and corrected later.
 - The claim, worded exactly as you would publish it.
-- The evidence state: stated intent, documented activity, verified implementation, or nothing on
+- The evidence state: stated intent, documented activity, official finding, or nothing on
   record.
 - The source and pinpoint, with the source grade from Lesson 1.
 - What the source does not show. This is the column that prevents overreach.

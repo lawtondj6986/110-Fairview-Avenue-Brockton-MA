@@ -31,7 +31,7 @@ Also rests on: crimson-2026-wexner-reacts
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### P-06 · Verified implementation · graded A2
+### P-06 · Documented activity · graded A2
 
 > On 17 June 2026 the Kennedy School’s dean announced that Harvard’s Office of the President had determined that “the University’s legal obligations prohibit such a denaming”; the proposal was turned down at the first stage and was not examined by a school committee.
 

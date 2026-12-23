@@ -20,11 +20,11 @@
 
 ## Ledger claims resting on this source (2)
 
-### H-35 · Verified implementation · graded A1
+### H-35 · Official finding · graded A1
 
 > Harvard’s 2020 report says clearer gift-review procedures are needed because “a faculty member’s interest in his own work; a department chair’s interest in his own department; and even the pressure development staff feel to raise money rather than reject it all have the capacity to influence judgments in ways that could be detrimental to Harvard’s interests as an institution.” It says the Gift Policy Committee should identify “triggering criteria”: “The criteria might include the gift’s size, a donor’s lack of prior connection to Harvard, any known concerns about a prospective donor’s actions, including criminal record, and any negative information found in the news media.”
 
-Caveat that must travel with it: Report, pp. 24 to 25. The report adds that it does not think it practical for the Committee “to try to develop a complex set of rules intended to be applicable in all circumstances”.
+Caveat that must travel with it: The report adds that it does not think it practical for the Committee “to try to develop a complex set of rules intended to be applicable in all circumstances”. Report, pp. 24 to 25.
 
 Also rests on: harvard-2020-report, globe-2020-seven-things, crimson-2020-report
 

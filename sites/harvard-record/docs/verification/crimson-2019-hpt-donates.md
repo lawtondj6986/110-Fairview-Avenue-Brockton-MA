@@ -24,7 +24,7 @@
 
 > The Crimson reported that on Monday 7 October 2019, after an August 2019 petition by undergraduates in Hasty Pudding Theatricals, the Hasty Pudding Institute announced a $50,000 donation to Girls Educational and Mentoring Services.
 
-Caveat that must travel with it: Corrected on 22 December 2026: the page said only that the Institute disclosed a $50,000 donation to an anti-trafficking organisation after a petition, without the recipient or the date. The Institute’s spokesperson and the Theatricals’ president did not respond to the Crimson’s requests for comment on whether criticism prompted the announcement. The press release was not read.
+Caveat that must travel with it: The Institute’s spokesperson and the Theatricals’ president did not respond to the Crimson’s requests for comment on whether criticism prompted the announcement. The press release was not read.
 
 Also rests on: crimson-2025-pudding-gratitude
 

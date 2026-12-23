@@ -18,7 +18,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### N-10 · Verified implementation · graded A2
+### N-10 · Documented activity · graded A2
 
 > On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named a new director of the Mossavar-Rahmani Center, an economist.
 

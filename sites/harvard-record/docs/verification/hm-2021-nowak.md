@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (1)
 
-### R-03 · Verified implementation · graded A2
+### R-03 · Documented activity · graded A2
 
 > On 25 March 2021 Dean Claudine Gay announced that Professor Nowak’s actions had been found to violate several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements; she imposed two-year restrictions on his research and advising and said the Program would be shut down.
 
@@ -61,19 +61,19 @@ Also rests on: crimson-2021-nowak
 
 **5. /program-for-evolutionary-dynamics/**
 
-> 25 March 2021 Policy violations found; two-year restrictions imposed; closure of the Program announced.
+> 25 March 2021 Policy violations found; two-year restrictions imposed; closure of the Program announced, as Harvard Magazine and the Crimson reported from the Dean’s letter.
 
 - [ ] Supported by the document as written.
 
 **6. /program-for-evolutionary-dynamics/**
 
-> On 25 March 2021 Dean Gay wrote that the findings followed “a thorough review by the FAS, in which Professor Nowak had the opportunity to participate”, and that “Professor Nowak’s actions were found to have violated several FAS and Harvard policies”. Harvard Magazine lists them as including professional conduct, campus access, and guidelines for responding to requests for endorsements. The Crimson quotes her further: “In instances where his actions did not constitute policy violations per se, those actions still demonstrated a pattern of blameworthy negligence and unprofessional behavior in his responsibilities as director of PED and as a member of the FAS community”.
+> On 25 March 2021 Dean Gay wrote that the findings followed “a thorough review by the FAS, in which Professor Nowak had the opportunity to participate”, and that “Professor Nowak’s actions were found to have violated several FAS and Harvard policies”. Harvard Magazine lists them as including professional conduct, campus access, and guidelines for responding to requests for endorsements. The Crimson quotes her further: “In instances where his actions did not constitute policy violations per se, those actions still demonstrated a pattern of blameworthy negligence and unprofessional behavior in his responsibilities as director of PED and as a member of the FAS community”. He said the next day: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe gives the day; the full wording is as Inside Higher Ed printed it.
 
 - [ ] Supported by the document as written.
 
 **7. /program-for-evolutionary-dynamics/**
 
-> For two years Professor Nowak could not serve as principal investigator on new grants or contracts, take new postdoctoral fellows, researchers or graduate students, or advise undergraduate research. His existing graduate advisees were to be co-advised. He continued to teach. At the end of the period the Dean would decide whether to restore some or all of those privileges. A Faculty spokesperson clarified the same day that he would continue to hold appointments in both of his departments. The Program was to be shut down “as soon as it is feasible” and his research moved into the Mathematics department. Dean Gay described the sanctions as “proportionate to the severity of the behavior observed” and as “keeping the way open to productivity and improvement”.
+> For two years Professor Nowak could not serve as principal investigator on new grants or contracts, take new postdoctoral fellows, researchers or graduate students, or advise undergraduate research. His existing graduate advisees were to be co-advised. He continued to teach. At the end of the period the Dean would decide whether to restore some or all of those privileges. A Faculty spokesperson clarified the same day that he would continue to hold appointments in both of his departments. The Program was to be shut down “as soon as it is feasible” and his research moved into the Mathematics department. Dean Gay described the sanctions as “proportionate to the severity of the behavior observed” and as “keeping the way open to productivity and improvement”. His statement of the next day follows.
 
 - [ ] Supported by the document as written.
 

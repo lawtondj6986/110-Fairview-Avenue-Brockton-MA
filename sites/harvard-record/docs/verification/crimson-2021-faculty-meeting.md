@@ -20,11 +20,11 @@
 
 ## Ledger claims resting on this source (4)
 
-### H-11 · Verified implementation · graded A2
+### H-11 · Documented activity · graded A2
 
 > Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
 
-Caveat that must travel with it: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. Corrected on 22 December 2026: the page said the difference between the first two was unresolved; it now gives the third account. A dated copy of the guide was not seen.
+Caveat that must travel with it: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. A dated copy of the guide was not seen.
 
 Also rests on: crimson-2020-gift-guide, crimson-2020-gift-letter
 
@@ -33,7 +33,7 @@ Also rests on: crimson-2020-gift-guide, crimson-2020-gift-letter
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### P-17 · Verified implementation · graded A2
+### P-17 · Documented activity · graded A2
 
 > Harvard released a gift policy guide in 2020 after its Epstein report recommended clearer procedures; the guide says naming recognition may be revoked where a donor’s conduct makes continued use of the name damaging to the University, with norms ordinarily assessed at the time of the gift.
 
@@ -50,7 +50,7 @@ Also rests on: crimson-2020-gift-guide, crimson-2020-gift-letter
 
 > The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance.
 
-Caveat that must travel with it: Corrected on 22 December 2026: the page said no source describing how the 2020 recommendation on communicating gift decisions was carried out had been found. This is President Bacow’s description as the Crimson reported it; the written policies were not read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
+Caveat that must travel with it: This is President Bacow’s description as the Crimson reported it; the written policies were not read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
 
 Also rests on: bacow-2020, harvard-2020-report
 
@@ -63,7 +63,7 @@ Also rests on: bacow-2020, harvard-2020-report
 
 > The Crimson reported that at the same meeting the Dean of the Graduate School of Arts and Sciences, Emma Dench, said of Visiting Fellow appointments: “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean, and the GSAS Dean may consult with other faculty as the Dean deems appropriate,”.
 
-Caveat that must travel with it: Corrected on 22 December 2026: the page said no source describing the revised Visiting Fellow procedures had been found. This is the Dean’s description as the Crimson reported it; the written policy was not read.
+Caveat that must travel with it: This is the Dean’s description as the Crimson reported it; the written policy was not read.
 
 Also rests on: crimson-2025-review
 

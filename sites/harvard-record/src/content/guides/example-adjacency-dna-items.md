@@ -19,8 +19,8 @@ Laid out by date, the items in the current ledger are these.
 - By summer 2013. A physician, whom the Medical School page names once, told CNN that Epstein was enrolled in the Personal Genome Project
   as a research subject, and STAT reported that released documents showed he had been a participant
   (Ledger G-12) [@cnn-2026-thakuria]. Documented activity.
-- Summer 2013. STAT reported that a push to prioritize his sample set off a crisis in George
-  Church's lab, and that internal pushback stopped any special treatment (Ledger G-01)
+- Summer 2013. STAT reported that a push to prioritize his sample led to what it called "a crisis
+  in Church's lab", and that internal pushback stopped any special treatment (Ledger G-01)
   [@stat-2026-tissue]. Documented activity. The article was read only in part. The visible text does
   not say who asked for priority. Professor Church's response, read in an excerpt published by the
   Boston Globe, is in Ledger G-23: he verified the details of the incident and clarified that he had
@@ -43,10 +43,6 @@ Laid out by date, the items in the current ledger are these.
 - November 2022. The Government of the Virgin Islands, announcing a settlement, said it had alleged
   that Southern Trust Company made fraudulent misrepresentations about its qualifications for tax
   benefits (Ledger V-03) [@usvi-2022-settlement]. Stated intent. No court ruled on the allegation.
-- Undated. STAT and CNN describe a 2019 New York Times report that Epstein hoped multiple women
-  would be inseminated with his sperm (Ledger G-09) [@stat-2019-church]. Stated intent, graded B2,
-  because it rests only on a second-hand account: the Times article was not read. Professor Church told
-  STAT he never heard anything about it. Neither source reports that anything was done.
 
 ## Step 2: ask what the items share
 
@@ -56,8 +52,8 @@ itself shows.
 They do not share a date: they spread over about nine years. They do not share actors. The kits were
 ordered by an office assistant. The sequencing involved a hospital physician. The sample dispute
 involved a university laboratory. The allegation was made by a government about a company's tax
-benefits. They do not share an evidence state either. Some are documented activity, some are stated
-intent, and one is a second-hand report graded B2.
+benefits. They do not share an evidence state either. Some are documented activity and some are stated
+intent.
 
 ## Step 3: look for a source that joins them
 

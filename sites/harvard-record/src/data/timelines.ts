@@ -7,6 +7,8 @@ export interface TimelineEvent {
   body: string;          // plain text or simple inline HTML
   kind: 'funding' | 'access' | 'response' | 'record';
   state?: EvidenceState;
+  /** Ledger rows the entry restates. Its badge reads “Not yet checked” while any of them has no check date. */
+  rows?: string[];
   cites: { id: string; loc?: string }[];
 }
 
