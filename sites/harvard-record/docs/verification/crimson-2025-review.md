@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (6)
 
-### H-15 · Verified implementation · graded A2
+### H-15 · Documented activity · graded A2
 
 > On 18 November 2025 Harvard said it was reviewing information concerning individuals at Harvard included in newly released Epstein documents “to evaluate what actions may be warranted.”
 
@@ -33,7 +33,7 @@ Also rests on: hm-2026-probe
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### N-21 · Verified implementation · graded A2
+### N-21 · Documented activity · graded A2
 
 > Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 11 June 2026.
 

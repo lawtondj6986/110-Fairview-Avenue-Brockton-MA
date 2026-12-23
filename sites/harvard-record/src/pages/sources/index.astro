@@ -18,6 +18,7 @@ const kind = (s: Source) => (s.grade === 'A1' ? 'primary' : 'reporting');
 const status = (s: Source) => (s.checked ? 'checked' : s.unreadable ? 'unreadable' : 'pending');
 ---
 <Base
+  article={false}
   title="Source register"
   description="Every source cited on this site, with publisher, date, reliability grade and verification status."
   eyebrow="Standards"

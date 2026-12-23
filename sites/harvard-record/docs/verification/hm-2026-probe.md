@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (5)
 
-### H-15 · Verified implementation · graded A2
+### H-15 · Documented activity · graded A2
 
 > On 18 November 2025 Harvard said it was reviewing information concerning individuals at Harvard included in newly released Epstein documents “to evaluate what actions may be warranted.”
 
@@ -33,7 +33,7 @@ Also rests on: crimson-2025-review
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-16 · Verified implementation · graded A2
+### H-16 · Documented activity · graded A2
 
 > On 11 February 2026 a Harvard spokesperson confirmed that the review would expand to include major donors and further professors identified in Department of Justice records released on 30 January 2026, without saying which donors or giving a timeline.
 
@@ -213,7 +213,7 @@ Also rests on: globe-2026-spotlight
 
 **22. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding as of 17 June 2026, the date of the latest article that reports on the review; a search of the Crimson to 22 December 2026 found nothing later. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

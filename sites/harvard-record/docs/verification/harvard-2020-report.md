@@ -553,7 +553,7 @@ Also rests on: crimson-2026-hms-rating
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-24 · Verified implementation · graded A2
+### H-24 · Documented activity · graded A2
 
 > The Crimson reported that a $25,000 gift from Epstein in 2004 for women’s athletics was not described individually in the 2020 report; a Harvard spokesperson confirmed it was included in the report’s total.
 
@@ -635,7 +635,7 @@ Also rests on: bacow-2020, hm-2020-report
 
 > Harvard’s 2020 report says that Leon Black told the review, through a representative, that after Epstein made introductions he met Professors George Church and Martin Nowak to discuss their research. It prints the representative’s statement, which says: “The gifts made in support of Professor Church’s and Professor Nowak’s research were made by Mr. Black. None of the funds were provided by Mr. Epstein and no attempt was made to conceal the source of these gifts.”
 
-Caveat that must travel with it: Report, pp. 13 to 15. Corrected on 22 December 2026 after the report was read: this row said the documents read contained no statement by Mr Black about gifts to Harvard. The report says records relating to one of the gifts “included a contemporaneous email from Epstein’s accountant corroborating that the Blacks and the Black Foundation, not Epstein, funded the gift”, and that its review “did not reveal any evidence showing that the Blacks used Epstein’s money to make these donations.” It also says that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (D-15). The amounts and dates are at D-01 and D-02.
+Caveat that must travel with it: Report, pp. 13 to 15. Corrected on 22 December 2026 after the report was read: this row said the documents read contained no statement by Mr Black about gifts to Harvard. The report says records relating to one of the gifts “included a contemporaneous email from Epstein’s accountant corroborating that the Blacks and the Black Foundation, not Epstein, funded the gift”, and that its review “did not reveal any evidence showing that the Blacks used Epstein’s money to make these donations.” It also says that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (D-10). The amounts and dates are at D-01 and D-02.
 
 Also rests on: hm-2020-report
 
@@ -2106,9 +2106,9 @@ Also rests on: hm-2025-in-the-news, crimson-2025-review
 
 - [ ] Supported by the document as written.
 
-**167. /before-2008/ (Timeline: 2008)**
+**167. /before-2008/ (Timeline: 2007 to 2008)**
 
-> Conviction; Harvard decides to accept no further gifts. The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.
+> Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts. The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.
 
 - [ ] Supported by the document as written.
 

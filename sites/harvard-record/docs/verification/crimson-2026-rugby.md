@@ -46,7 +46,7 @@ Also rests on: crimson-2026-hms-rating
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-### H-24 · Verified implementation · graded A2
+### H-24 · Documented activity · graded A2
 
 > The Crimson reported that a $25,000 gift from Epstein in 2004 for women’s athletics was not described individually in the 2020 report; a Harvard spokesperson confirmed it was included in the report’s total.
 

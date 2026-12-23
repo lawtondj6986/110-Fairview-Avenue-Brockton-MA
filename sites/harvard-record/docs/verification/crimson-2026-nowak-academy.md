@@ -48,9 +48,9 @@ Caveat that must travel with it: The Academy made no finding. Professor Nowak di
 
 > No outcome of the Faculty of Arts and Sciences investigation opened in February 2026 is reported in the sources read for this page.
 
-Caveat that must travel with it: An absence in the sources read, the latest dated 17 June 2026; the coverage search found nothing later about him through 15 December 2026. It is not evidence that no outcome exists.
+Caveat that must travel with it: As of 9 October 2026, the date of the latest article that reports on the matter (H-27), the sources read report no outcome; a search of the Crimson to 22 December 2026 found nothing later. An absence in the sources read is not evidence that no outcome exists.
 
-Also rests on: crimson-2026-raskin, raskin-2026
+Also rests on: crimson-2026-raskin, raskin-2026, crimson-2026-rally-against-sexual-violence
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

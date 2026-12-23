@@ -316,7 +316,7 @@ Also rests on: sfgate-2026-kits
 
 **30. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and the sources read report no finding as of 17 June 2026, the date of the latest article that reports on the review; a search of the Crimson to 22 December 2026 found nothing later. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

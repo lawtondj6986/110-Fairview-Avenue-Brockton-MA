@@ -24,7 +24,9 @@
 
 > On 14 November 2025 the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures including Summers, after the President publicly urged it.
 
-Caveat that must travel with it: A request to investigate is not a finding. The sources checked record no outcome as of 18 December 2026, when this row was last checked. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
+Caveat that must travel with it: A request to investigate is not a finding. As of 11 June 2026, the date of the latest article that refers to the request, the sources checked record no outcome; a search of the Crimson to 22 December 2026 found nothing later. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
+
+Also rests on: crimson-2026-house-testimony
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,7 +37,7 @@ Caveat that must travel with it: A request to investigate is not a finding. The 
 
 **1. /document-releases/**
 
-> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources checked record no outcome of that inquiry as of 19 June 2026, the date of the latest article about him read for this page. A request to investigate is not a finding.
+> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. As of 11 June 2026, the date of the latest article that refers to the request, the sources checked record no outcome of that inquiry; a search of the Crimson to 22 December 2026 found nothing later. A request to investigate is not a finding.
 
 - [ ] Supported by the document as written.
 

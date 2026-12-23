@@ -37,7 +37,7 @@ Also rests on: globe-2026-spotlight
 
 > The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
 
-Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read as of 17 June 2026, the date of the latest report on the review read.
+Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read as of 17 June 2026, the date of the latest article that reports on the review; a search of the Crimson to 22 December 2026 found nothing later.
 
 Also rests on: crimson-2026-probe
 
@@ -50,7 +50,7 @@ Also rests on: crimson-2026-probe
 
 > CNN reported that Professor Nowak expressed regret for helping develop the relationship between Harvard and Epstein; in a statement to the Boston Globe on 25 February 2026 he wrote that he had no knowledge of Epstein’s crimes and had been urged to cultivate Epstein to continue his financial support of academic endeavours.
 
-Caveat that must travel with it: Verified only as to what he said. CNN does not date or quote the expression of regret. The Globe statement answered that newspaper’s questions about material in the released files. He did not reply to CNN’s request for comment.
+Caveat that must travel with it: Recorded only as to what he said. CNN does not date or quote the expression of regret. The Globe statement answered that newspaper’s questions about material in the released files. He did not reply to CNN’s request for comment.
 
 Also rests on: globe-2026-spotlight
 
@@ -174,7 +174,7 @@ Also rests on: stat-2026-tissue, globe-2026-church-tissue, globe-2026-spotlight
 
 **9. /harvard-medical-school/**
 
-> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, as of 1 May 2026, the date of the latest of them. Harvard’s review was open at that date. An open review is not a finding.
+> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, as of 17 June 2026, the date of the latest article that reports on the review; a search of the Crimson to 22 December 2026 found nothing later. Harvard’s review was open at that date. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

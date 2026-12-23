@@ -37,7 +37,7 @@ Also rests on: crimson-2026-raskin, hjd-2026-universities
 
 > On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.
 
-Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources read as of 9 October 2026, the date of the latest of them (H-27), or in the coverage search to 15 December 2026.
+Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. As of 9 October 2026, the date of the latest article that reports on the matter (H-27), no outcome appears in the sources read; a search of the Crimson to 22 December 2026 found nothing later.
 
 Also rests on: crimson-2026-nowak-leave, hm-2026-nowak, globe-2026-spotlight
 
@@ -63,9 +63,9 @@ Also rests on: crimson-2026-raskin
 
 > No outcome of the Faculty of Arts and Sciences investigation opened in February 2026 is reported in the sources read for this page.
 
-Caveat that must travel with it: An absence in the sources read, the latest dated 17 June 2026; the coverage search found nothing later about him through 15 December 2026. It is not evidence that no outcome exists.
+Caveat that must travel with it: As of 9 October 2026, the date of the latest article that reports on the matter (H-27), the sources read report no outcome; a search of the Crimson to 22 December 2026 found nothing later. An absence in the sources read is not evidence that no outcome exists.
 
-Also rests on: crimson-2026-raskin, crimson-2026-nowak-academy
+Also rests on: crimson-2026-raskin, crimson-2026-nowak-academy, crimson-2026-rally-against-sexual-violence
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

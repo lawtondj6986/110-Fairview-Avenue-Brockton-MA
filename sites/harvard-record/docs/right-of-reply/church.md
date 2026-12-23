@@ -85,7 +85,7 @@ It records this response from you:
 
 10. The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
    - The site classes this as: documented activity.
-   - It adds this caveat: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read as of 17 June 2026, the date of the latest report on the review read.
+   - It adds this caveat: No finding by Harvard about Church or the physician named at G-05 is reported in the sources read as of 17 June 2026, the date of the latest article that reports on the review; a search of the Crimson to 22 December 2026 found nothing later.
    - Sources: Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive
 
 11. STAT reported, in an excerpt published by the Boston Globe, that in an interview in February 2026 George Church verified the details of the 2013 incident, clarified that he had not personally pushed for Epstein to receive any special treatment within his study, and said of the project staff who objected: “in retrospect they were right.”

@@ -30,7 +30,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> His 2003 remarks were made three years before the 2006 charges. The Crimson has reported that he was never charged with wrongdoing related to Epstein. The sources checked record no finding or action by Harvard concerning him, and, as of 18 July 2026, the date of the latest article read on the matter, do not report that an interview has taken place. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry. Maxwell’s statement about how he met Epstein is her account in a proffer interview, untested, and is not a finding of this site; nothing else she said about him is used. No response from him to the interview is recorded in the sources read.
+> His 2003 remarks were made three years before the 2006 charges. The Crimson has reported that he was never charged with wrongdoing related to Epstein. The sources checked record no finding or action by Harvard concerning him. As of 18 July 2026, the date of the latest article that reports on the matter, the sources checked do not report that an interview has taken place; a search of the Crimson to 22 December 2026 found nothing later. The latest source read about the committee, dated 10 November 2026, does not report one. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry. Maxwell’s statement about how he met Epstein is her account in a proffer interview, untested, and is not a finding of this site; nothing else she said about him is used. No response from him to the interview is recorded in the sources read.
 
 It records this response from you:
 
@@ -55,7 +55,7 @@ It records this response from you:
 
 4. On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that the committee was seeking to reschedule.
    - The site classes this as: documented activity.
-   - It adds this caveat: The Crimson wrote that it was unclear what legal obligations stood in the way. The sources checked, the latest of which on the committee is dated 10 November 2026, do not report that an interview has taken place.
+   - It adds this caveat: The Crimson wrote that it was unclear what legal obligations stood in the way. As of 18 July 2026, the date of the latest article that reports on the matter, the sources checked do not report that an interview has taken place; a search of the Crimson to 22 December 2026 found nothing later. The latest source read about the committee, dated 10 November 2026, does not report one.
    - Sources: Dershowitz Asked to Testify Before House Oversight Committee in July on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/
 
 5. The Crimson reported on 10 September 2025 that the House Oversight Committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, and that Martin Nowak, Alan Dershowitz and Stephen Kosslyn were listed in its table of contents, with letters bearing their signatures.

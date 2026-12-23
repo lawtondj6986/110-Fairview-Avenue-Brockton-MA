@@ -9,6 +9,7 @@ const order: Grade[] = ['A1', 'A2', 'B1', 'B2'];
 const pages = nav.map((n) => n.href).filter((h) => h !== '/');
 ---
 <Base
+  article={false}
   title="Claim ledger row builder"
   description="Draft a row for the claim ledger, check it against the ledger’s rules on punctuation, caveats and grades, and copy it as a TypeScript object or a CSV row."
   eyebrow="Tools"

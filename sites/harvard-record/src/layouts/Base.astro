@@ -12,7 +12,10 @@ import { linkTerms } from '../lib/terms';
 import { getCollection } from 'astro:content';
 
 interface Props {
-  title: string;
+  title: string;         // the <title>, link-preview title, breadcrumb and structured-data name
+  heading?: string;      // the h1, when it differs from the title (a source record's headline, a glossary term)
+  crumb?: string;        // the last breadcrumb, when it differs from the title
+  published?: string;    // ISO date the page was first published, when later than the first edition
   description: string;
   eyebrow?: string;
   lede?: string;
@@ -25,7 +28,7 @@ interface Props {
   noindex?: boolean;      // ask search engines not to index the page (source record pages)
   tocColumns?: boolean;   // set the on-page contents in columns: for a long list of short entries, such as years
 }
-const { title, description: rawDescription, eyebrow, lede, reviewed, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
+const { title, heading, crumb, published, description: rawDescription, eyebrow, lede, reviewed, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
 
 // Every description ends with the non-affiliation sentence, so that it travels with search results and link previews.
 const TAIL = 'Independent; not affiliated with Harvard University.';
@@ -40,7 +43,8 @@ const description = (() => {
 const path = Astro.url.pathname;
 const canonical = new URL(path, site.url).href;
 const isHome = path === '/';
-const fullTitle = `${title} | ${site.name}`;
+// A long page title takes the short site name, so that the whole title is more likely to fit in a search result.
+const fullTitle = `${title} | ${title.length > 40 ? site.shortName : site.name}`;
 const ogImage = new URL('/og.png', site.url).href;
 
 // ---- Render the page body, then number citations and build the reference list ----
@@ -105,14 +109,14 @@ const isNotFound = parts[0] === '404' || parts[0] === '404.html';
 const robots = noindex || isNotFound ? 'noindex' : null;
 const siteId = `${site.url}/#website`;
 const publisherId = `${site.url}/#publisher`;
-const pageId = `${canonical}#page`;
+const pageId = isNotFound ? `${site.url}/#not-found` : `${canonical}#page`;
 const isArticle = article && !isHome;
 const trail = isHome || isNotFound
   ? []
   : [
       { name: 'Overview', item: `${site.url}/` },
       ...(parts.length === 2 && sectionNames[parts[0]] ? [{ name: sectionNames[parts[0]], item: `${site.url}/${parts[0]}/` }] : []),
-      { name: title, item: canonical },
+      { name: crumb ?? title, item: canonical },
     ];
 const graph: Record<string, unknown>[] = [
   {
@@ -132,13 +136,14 @@ const graph: Record<string, unknown>[] = [
   {
     '@type': isArticle ? 'Article' : 'WebPage',
     '@id': pageId,
-    url: canonical,
+    ...(isNotFound ? {} : { url: canonical }),
     ...(isArticle ? { headline: title, mainEntityOfPage: canonical, author: { '@id': publisherId }, image: ogImage } : { name: title }),
     description,
     inLanguage: 'en-US',
     isPartOf: { '@id': siteId },
     publisher: { '@id': publisherId },
     isAccessibleForFree: true,
+    ...(isArticle ? { datePublished: published ?? site.firstPublished } : {}),
     ...(reviewed ? { dateModified: reviewed } : {}),
     ...(trail.length ? { breadcrumb: { '@id': `${canonical}#breadcrumb` } } : {}),
   },
@@ -181,18 +186,18 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
     <meta name="description" content={description} />
     {robots && <meta name="robots" content={robots} />}
     <meta name="color-scheme" content="light dark" />
-    <link rel="canonical" href={canonical} />
+    {!isNotFound && <link rel="canonical" href={canonical} />}
     <link rel="alternate" type="application/rss+xml" title="Update log" href="/updates.xml" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#14233b" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0e1828" media="(prefers-color-scheme: dark)" />
     <link rel="preload" href={serifLatin} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={sansLatin} as="font" type="font/woff2" crossorigin />
-    <meta property="og:type" content={isHome ? 'website' : 'article'} />
+    <meta property="og:type" content={isArticle ? 'article' : 'website'} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
+    {!isNotFound && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -253,7 +258,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
             </nav>
           )}
           {eyebrow && <p class="eyebrow">{eyebrow}</p>}
-          <h1>{title}</h1>
+          <h1>{heading ?? title}</h1>
           {lede && <p class="lede">{lede}</p>}
           <slot name="head-actions" />
           {(reviewed || basis) && (

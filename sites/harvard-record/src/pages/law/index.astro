@@ -5,6 +5,7 @@ const laws = (await getCollection('law')).sort((a, b) => a.data.title.localeComp
 const groups = ['Federal', 'Massachusetts', 'Other'].filter((j) => laws.some((l) => l.data.jurisdiction === j));
 ---
 <Base
+  article={false}
   title="Law explainers"
   description="Plain-language explainers of the statutes and regulations that frame the public record on campus safety, research, genetic privacy and charitable giving."
   eyebrow="Reference"

@@ -136,9 +136,9 @@ Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
 - [ ] Supported by the document as written.
 
-**12. /before-2008/ (Timeline: 2008)**
+**12. /before-2008/ (Timeline: 2007 to 2008)**
 
-> Conviction; Harvard decides to accept no further gifts. The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.
+> Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts. The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.
 
 - [ ] Supported by the document as written.
 

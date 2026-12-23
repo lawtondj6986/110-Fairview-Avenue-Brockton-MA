@@ -22,11 +22,18 @@ const supported = claims.filter((c) => c.sources.includes(id));
 const host = s.url ? new URL(s.url).hostname.replace(/^www\./, '') : undefined;
 const status = s.checked ? 'checked' : s.unreadable ? 'unreadable' : 'pending';
 const statusLabel = { checked: 'Checked', unreadable: 'Could not be opened', pending: 'Pending check' }[status];
+// The page title names the register entry, not the other publisher's headline. The headline stays in the h1.
+// Entries that share a publisher and a date are numbered in register order, so that every title is distinct.
+const dated = (x: typeof s) => `${x.publisher}, ${formatDate(x.date) || 'undated'}`;
+const sameDay = Object.keys(sources).filter((k) => dated(sources[k]) === dated(s));
+const recordTitle = `Source record: ${dated(s)}${sameDay.length > 1 ? ` (${sameDay.indexOf(id) + 1} of ${sameDay.length})` : ''}`;
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 ---
 <Base
-  title={s.title}
-  description={`Source record: ${s.title}. ${s.publisher}. Reliability grade ${s.grade}.`}
+  title={recordTitle}
+  heading={s.title}
+  description="Register entry for a source cited on this site: publisher, date, reliability grade and where it is cited."
+  article={false}
   eyebrow={`Source record · ${s.topic}`}
   reviewed={s.checked}
   toc={false}

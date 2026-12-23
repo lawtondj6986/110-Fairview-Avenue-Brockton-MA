@@ -36,3 +36,26 @@ export function toBibtex(id: string, s: BibSource): string {
 
 /** RFC 822 date for RSS, from an ISO date (UTC midnight). */
 export const rssDate = (iso: string): string => new Date(`${iso}T00:00:00Z`).toUTCString();
+
+/**
+ * Anchor of one entry in the update log, used by the page and by the feed (as link and guid).
+ * The log is newest first and entries are only ever added at the top, so counting from the oldest gives
+ * each entry a number that does not change.
+ */
+export const updateId = (u: { date: string }, index: number, total: number): string => `${u.date}-${total - index}`;
+
+/**
+ * Feed title of a log entry: its kind and the opening words of its own text. Nothing is added.
+ * A first sentence that fits is used whole; otherwise the text is cut at a word and marked with an ellipsis.
+ */
+export function updateTitle(u: { kind: string; text: string }, max = 60): string {
+  const text = u.text.trim().replace(/\s+/g, ' ');
+  const first = text.match(/^(.{12,}?)\.(\s|$)/)?.[1];
+  if (first && first.length <= max) return `${u.kind}: ${first}`;
+  if (text.length <= max) return `${u.kind}: ${text}`;
+  let cut = text.slice(0, max + 1).replace(/\s+\S*$/, '');
+  // A quotation that would be left open is dropped rather than cut in the middle.
+  if (cut.split('“').length > cut.split('”').length) cut = cut.slice(0, cut.lastIndexOf('“'));
+  cut = cut.trim().replace(/[.:;,(“‘]+$/, '');
+  return `${u.kind}: ${cut}…`;
+}

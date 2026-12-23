@@ -13,7 +13,7 @@ const related = entry.data.related.map((r: string) => byId.get(r)).filter(Boolea
 const term = { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: entry.data.term, description: entry.data.short, ...(entry.data.aliases.length ? { alternateName: entry.data.aliases } : {}), inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Harvard Public Record Project glossary', url: 'https://www.harvarduniversityalumni.com/glossary/' } };
 const inbound = all.filter((e) => e.data.related.includes(entry.id) && !entry.data.related.includes(e.id));
 ---
-<Base title={entry.data.term} description={entry.data.short} eyebrow={`Glossary · ${entry.data.category}`} lede={entry.data.short} toc={false}>
+<Base title={`${entry.data.term}: definition`} heading={entry.data.term} crumb={entry.data.term} article={false} description={entry.data.short} eyebrow={`Glossary · ${entry.data.category}`} lede={entry.data.short} toc={false}>
   {entry.data.aliases.length > 0 && <p class="small sans muted">Also called: {entry.data.aliases.join(', ')}</p>}
   <Content />
   <script type="application/ld+json" set:html={JSON.stringify(term)} />

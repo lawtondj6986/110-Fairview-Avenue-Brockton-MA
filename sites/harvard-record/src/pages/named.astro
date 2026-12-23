@@ -10,6 +10,7 @@ const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g
 const shown = roles.filter((r) => sorted.some((n) => n.role === r));
 ---
 <Base
+  article={false}
   title="People and bodies named on this site"
   description="An index of the people and organisations named on the site: why each appears, what the cited record says, what it does not say, and any response."
   eyebrow="Reference"

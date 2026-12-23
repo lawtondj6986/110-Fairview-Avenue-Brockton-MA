@@ -7,7 +7,7 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 ---
-<Base title={entry.data.title} description={entry.data.short} eyebrow={`Law explainer · ${entry.data.jurisdiction}`} lede={entry.data.short}>
+<Base title={entry.data.title} published="2026-11-21" description={entry.data.short} eyebrow={`Law explainer · ${entry.data.jurisdiction}`} lede={entry.data.short}>
   <div class="table-wrap full">
     <table class="stack"><tbody>
       <tr><th>Citation</th><td>{entry.data.citation}</td></tr>

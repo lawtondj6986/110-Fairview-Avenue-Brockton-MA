@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (2)
 
-### H-23 · Documented activity · graded B1
+### H-23 · Documented activity · graded A2
 
 > In July 2026 an open letter from 156 Harvard affiliates called for an independent investigation of Harvard’s Epstein connections, and five professors replied that its proposed consequences for faculty were “deeply misguided.”
 

@@ -7,6 +7,8 @@ export const site = {
   shortName: 'Public Record Project',
   tagline: 'An independent, public-source review of Jeffrey Epstein’s gifts to Harvard University, his access to it and the University’s response.',
   url: 'https://www.harvarduniversityalumni.com',
+  /** Date of the first edition. Pages published later pass their own date to the layout. */
+  firstPublished: '2026-11-20',
   /** TODO: create this mailbox before launch; it is printed on every page. */
   correctionsEmail: 'corrections@harvarduniversityalumni.com',
   /** TODO: name the publisher (person or entity) responsible for the site. */

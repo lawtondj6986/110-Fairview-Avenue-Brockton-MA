@@ -46,6 +46,8 @@ const guides = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().max(280),
+    /** A shorter description for search results and link previews, when the one above is too long to be shown whole. */
+    metaDescription: z.string().max(247).optional(),
     audience: z.enum(['Prospective students', 'Students', 'Alumni', 'Researchers', 'Everyone']),
     series: z.enum(['Course', 'Primers', 'Evaluating an institution', 'Reading documents', 'Research methods', 'Worked examples', 'Templates']),
     order: z.number().default(50),

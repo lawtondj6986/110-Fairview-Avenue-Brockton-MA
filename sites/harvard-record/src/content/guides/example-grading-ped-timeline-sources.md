@@ -1,6 +1,7 @@
 ---
 title: "Grading the sources behind the Program for Evolutionary Dynamics timeline"
 description: "Why a statement read in an official report or its cover letter is graded A1 and the same report read only through a newspaper or magazine is graded A2, and what changed when the report itself was read, worked through the ledger rows behind one timeline."
+metaDescription: "Why a statement read in an official report or its cover letter is graded A1 and the same report read only through a newspaper or magazine is graded A2, worked through the ledger rows behind one timeline."
 audience: "Researchers"
 series: "Worked examples"
 order: 20

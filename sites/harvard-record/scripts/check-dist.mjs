@@ -42,7 +42,9 @@ for (const [url, { html, ids }] of pages) {
   if (h1 !== 1) fail(url, `has ${h1} <h1> elements`);
   if (!/<title>[^<]{5,}<\/title>/.test(html)) fail(url, 'missing or empty <title>');
   if (!/<meta name="description" content="[^"]{20,}"/.test(html)) fail(url, 'missing or short meta description');
-  if (!/<link rel="canonical" href="https:\/\//.test(html)) fail(url, 'missing canonical link');
+  // The not-found page is served at whatever address was asked for, so it names no canonical address.
+  if (is404) { if (/<link rel="canonical"/.test(html)) fail(url, 'the not-found page should carry no canonical link'); }
+  else if (!/<link rel="canonical" href="https:\/\//.test(html)) fail(url, 'missing canonical link');
   if (!/Not affiliated with, endorsed by, or sponsored by Harvard University/.test(html)) fail(url, 'missing non-affiliation notice');
   if (/data-cite="/.test(html)) fail(url, 'unprocessed citation marker');
   if (/\[@[a-z0-9-]+\]/.test(html.replace(/<pre[\s\S]*?<\/pre>/g, ''))) fail(url, 'unprocessed [@citation] token');

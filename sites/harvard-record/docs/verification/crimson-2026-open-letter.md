@@ -20,7 +20,7 @@
 
 ## Ledger claims resting on this source (2)
 
-### H-23 · Documented activity · graded B1
+### H-23 · Documented activity · graded A2
 
 > In July 2026 an open letter from 156 Harvard affiliates called for an independent investigation of Harvard’s Epstein connections, and five professors replied that its proposed consequences for faculty were “deeply misguided.”
 
@@ -37,7 +37,7 @@ Also rests on: crimson-2026-cafh-letter
 
 > On 23 July 2026 the Crimson published an open letter from 156 Harvard affiliates asking the governing boards for an independent investigation, release of records, accountability with due process, the renaming of the Wexner Building and stronger donor vetting.
 
-Caveat that must travel with it: Verified only as to what the letter asks. Its characterisations of individuals and of the 2020 report are its authors’ assertions, not findings. No reply from the governing boards was found.
+Caveat that must travel with it: Recorded only as to what the letter asks. Its characterisations of individuals and of the 2020 report are its authors’ assertions, not findings. No reply from the governing boards was found.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
