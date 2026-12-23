@@ -2161,6 +2161,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Does not mention Epstein. Cited only for its description, in September 2023, of the U.S. Department of Education’s investigation of 2020 as ongoing. The article describes the grounds of that investigation in other words than the Crimson’s articles of 2020 used; those words are not adopted.',
+    checked: '2026-12-23',
   },
   'crimson-2025-foreign-funding-151m': {
     title: 'Harvard Received $151 Million From Foreign Governments Since January 2020',
@@ -2171,6 +2172,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Does not mention Epstein. Cited only for its sentence that, according to a December 2024 letter from the Department of Education, the investigation opened in 2020 has been closed. This site has not read that letter.',
+    checked: '2026-12-23',
   },
   'crimson-2025-ed-records-request': {
     title: 'Education Department Demands Records on Foreign Funding to Harvard',
@@ -2181,6 +2183,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Published 18 April 2025 according to the page’s metadata; the web address is dated 19 April 2025. Does not mention Epstein. Reports a letter of 18 April 2025 from the U.S. Department of Education and a press release, neither of which this site has read. Cited for the Crimson’s account of how the inquiry of 2020 ended, and for the Department’s new request for records and its allegation that Harvard had breached an agreement. An allegation is not a finding. The article records no response from Harvard.',
+    checked: '2026-12-23',
   },
   'crimson-2026-foreign-funding-breakdown': {
     title: 'Harvard Has Disclosed $163 Million in Foreign Funding So Far in 2026. Here’s Where It Went.',
@@ -2191,6 +2194,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Published 17 September 2026 according to the page’s metadata; the web address is dated 16 September 2026. Here the web address is a day earlier than the metadata, so pages on this site say “September 2026”. Does not mention Epstein. Cited only for its description of the investigation of 2020 as now closed, for its sentence on the records request of 2025, and for a Harvard spokesperson’s declining to comment on the funding data the article reports. The article names companies and countries that appear in Harvard’s foreign-funding disclosures; none of that is used.',
+    checked: '2026-12-23',
   },
   'crimson-2023-nowak-chomsky': {
     title: 'Jeffrey Epstein Met With Harvard Professor Martin Nowak and Noam Chomsky in 2015 in Harvard Office',
@@ -2201,6 +2205,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Relays a Wall Street Journal report on Epstein’s schedules, published on Sunday 30 April 2023, which this site has not read; the article says: “The Journal could not verify whether all scheduled meetings actually occurred.” Cited for the Journal’s report of one meeting in March 2015, as second-hand; for what one participant told the Crimson about that meeting; and for the responses and non-responses the article records. What the article relays from the Journal about other meetings and other people is not used. The article’s descriptions of Epstein and of his arrest of 2006 are not adopted; this site keeps the wording of Harvard’s 2020 report.',
+    checked: '2026-12-23',
   },
   'crimson-2023-lopez-retires': {
     title: 'Harvard’s Top Lawyer Diane Lopez to Retire in February',
@@ -2211,6 +2216,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Published 30 November 2023 according to the page’s metadata; the web address is dated 1 December 2023. Cited only for the General Counsel’s announcement that she would retire at the end of February 2024. Other matters in the article are not used.',
+    checked: '2026-12-23',
   },
   // ------------------------------------------------------------------ Sweep of The Tech, Harvard Magazine and MIT News, 2019 to 2026 (added 23 December 2026; not yet checked)
   'tech-2026-doj-release': {
@@ -2222,16 +2228,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'MIT’s student newspaper. The Tech’s pages carry no publication metadata; the date is the one printed under the byline, which matches the web address. Cited only for one passage, headed “The trust”, about a trust of 2014, which is The Tech’s reading of a document this site has not read. The article is about the Justice Department’s release of 30 January 2026 and files released earlier by a committee of the House of Representatives; it does not say in so many words which of them contains the trust. It records no comment from MIT. It carries a correction dated 6 February 2026, which concerns its background section and not the passage cited. The rest of the article relays released emails that involve named people; none of that is used.',
-  },
-  'tech-2020-openag': {
-    title: '[Article of 28 May 2020 about the closing of a Media Lab research initiative, cited only for one sentence about Epstein’s last known visit to the Media Lab]',
-    publisher: 'The Tech (MIT)',
-    author: 'Kylee Carden',
-    date: '2020-05-28',
-    url: 'https://thetech.com/2020/05/28/openag-initiative-closed',
-    grade: 'A2',
-    topic: 'MIT',
-    note: 'MIT’s student newspaper. The Tech’s pages carry no publication metadata; the date is the one printed under the byline, which matches the web address. The headline is not reproduced here because the article is chiefly about allegations concerning a research initiative and the researcher who led it. This site does not cover those allegations, has not examined them and does not name the researcher; nothing about them is used. Cited only for one sentence, which The Tech attributes to the Goodwin Procter report: that Epstein’s last known visit to the Media Lab, in April 2017, included a meeting at which a potential $1.5 million donation was discussed. The report itself was not read. The article does not say that any such donation was made, and it records no comment on the meeting.',
+    checked: '2026-12-23',
   },
   'tech-2019-reif-apologizes': {
     title: 'President Reif apologizes to Epstein victims',
@@ -2242,6 +2239,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'MIT’s student newspaper. The Tech’s pages carry no publication metadata; the date is the one printed under the byline, which matches the web address. Cited for Professor Seth Lloyd’s description of his acceptance of grants from Epstein, which The Tech quotes from a public statement of his that this site has not read; for the Provost’s statement to The Tech about how Epstein’s gifts were accepted; and for the fact that Professor Lloyd declined The Tech’s request for comment. The article also relays, from the same statement, his account of his earlier contacts with Epstein; that is not used. A reader’s comment and what the article says about two other people are not used.',
+    checked: '2026-12-23',
   },
   'tech-2019-epstein-donation': {
     title: 'MIT received thousands in donations from Epstein Interests',
@@ -2252,6 +2250,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'MIT’s student newspaper. The Tech’s pages carry no publication metadata; the date is the one printed under the byline, which matches the web address. Cited for what The Tech reports from Joi Ito’s apology of 15 August 2019, which this site has not read in the original, and for the reply of MIT’s media relations office. The article attributes its account of a donation of 2012 to another outlet and relays a third outlet’s reporting about other people; none of that is used, and nothing the article says about any other person is used.',
+    checked: '2026-12-23',
   },
   'tech-2019-faculty-meeting': {
     title: 'President Reif addresses ties between MIT and Epstein at faculty meeting',
@@ -2262,6 +2261,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'MIT',
     note: 'MIT’s student newspaper, reporting the faculty meeting of 18 September 2019. The Tech’s pages carry no publication metadata; the date is the one printed under the byline, which matches the web address. Cited only for one sentence: that faculty members raised concerns about previous close connections between MIT and the law firm that conducted the fact-finding. The article gives no detail of the concerns, does not say who raised them, and records no response from the firm or from MIT on the point. A reported concern is not a finding. What named members of the faculty and students said at the meeting is not used. The article carries an update of 19 September 2019 that corrects the name of one speaker.',
+    checked: '2026-12-23',
   },
   'mit-2019-reif-letter-0909': {
     title: 'Letter regarding updates on the Media Lab',
@@ -2272,6 +2272,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'The president’s email to the MIT community, as published by MIT. Published 9 September 2019 according to the page’s metadata and its printed date; the web address ends in 0910. The metadata gives 23:27 UTC, which is the evening of 9 September in Boston. “Last Saturday” in the letter was 7 September 2019. Cited for the day the law firm was retained, the scope it was given, to whom it was to report and the time the president expected the work to take.',
+    checked: '2026-12-23',
   },
   'mit-2019-reif-remarks-0918': {
     title: 'Remarks by President Reif at Institute faculty meeting',
@@ -2282,6 +2283,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'The president’s remarks to the faculty meeting of 18 September 2019, “as prepared for delivery”, as published by MIT that day. What he said in the room may have differed. Cited for his explanation of the 2012 acknowledgment letter and for what he said about the last of his letters to the community.',
+    checked: '2026-12-23',
   },
   'mit-2019-updates-1031': {
     title: 'MIT announces updates on fact-finding and reviews of external engagements',
@@ -2292,6 +2294,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'MIT’s own news account. Cited only for the state of the fact-finding on 31 October 2019, as the law firm had reported it to the Executive Committee of the MIT Corporation. The lists of committee members in the article are not used.',
+    checked: '2026-12-23',
   },
   'mit-2022-reif-steps-down': {
     title: 'L. Rafael Reif to step down as MIT president',
@@ -2302,6 +2305,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'MIT',
     note: 'MIT’s own news account of its president’s decision to step down. Cited for two sentences about the events of 2019: that the recommendations of two committees “are now being implemented”, and its summary of what the 2020 review concluded about him. It does not name a Gift Acceptance Committee and does not say which recommendations had been carried out. It is the latest MIT News item found, in a search of 23 December 2026, that mentions Jeffrey Epstein.',
+    checked: '2026-12-23',
   },
   'hm-2025-in-the-news': {
     title: 'Harvard in the News',
@@ -2311,6 +2315,7 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Harvard',
     note: 'Unsigned briefs for the January–February 2026 issue, posted on 10 December 2025 according to the page’s metadata and its printed date. Cited only for one sentence about Harvard’s 2020 report. The sentence is the magazine’s characterisation and “apparently” is its word. The brief records no response from Professor New or from Harvard on that point. What the brief says about other matters and other people is not used, and its descriptions of Epstein are not adopted.',
+    checked: '2026-12-23',
   },
   'hm-2020-giving-guidelines': {
     title: 'Professor arrested, giving guidelines, and a grad-student union update',
@@ -2320,6 +2325,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvardmagazine.com/2020/02/news-briefs-professor-arrested-grad-student-union',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'News Briefs for the March–April 2020 issue, posted on 7 February 2020 according to the page’s metadata and its printed date. The item cited is headed “Giving Guidelines” and is signed by John S. Rosenberg. It reports a conversation with President Bacow in December 2019. The statements cited are the magazine’s account of what he said, not direct quotations of him. The other items on the page concern other matters and are not used.',
+    note: 'News Briefs for the March–April 2020 issue, posted on 7 February 2020 according to the page’s metadata and its printed date. The page carries three items; the one cited is headed “Giving Guidelines” and is signed by John S. Rosenberg, who also signed the first, and the third is signed by another writer. It reports a conversation with President Bacow in December 2019. The statements cited are the magazine’s account of what he said, not direct quotations of him. The other items on the page concern other matters and are not used.',
+    checked: '2026-12-23',
   },
 };
