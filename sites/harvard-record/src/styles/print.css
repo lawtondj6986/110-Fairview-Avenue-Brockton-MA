@@ -53,10 +53,15 @@
   h3 { font-size: 11.5pt; margin: 11pt 0 3pt; }
   p, li, dd, blockquote { orphans: 3; widows: 3; }
   .callout, .named, .card, .figures li, blockquote, pre,
-  ol.briefing li, ol.path li, .timeline > li, dl.terms > div, details.faq { break-inside: avoid; }
+  ol.briefing li, ol.path li, dl.terms > div, details.faq { break-inside: avoid; }
   .callout { border-color: #999; }
   ol.briefing li { padding: 0.4rem 0; }
-  sup.cite a { padding: 0; }
+  /* Citation markers are not tap targets on paper: in table cells they return to plain raised numbers. */
+  sup.cite a, :is(td, th) sup.cite a { display: inline; min-width: 0; height: auto; line-height: inherit; margin: 0; padding: 0; }
+  :is(td, th):has(sup.cite), td:has(> .grade ~ sup.cite) { line-height: inherit; }
+  /* A long timeline entry may run on to the next page; its heading stays with its first lines. */
+  .timeline > li { break-inside: auto; }
+  .timeline .tl-tags { break-before: avoid; }
 
   /* Tables: the header row repeats on each page. A long row may run on to the next page rather than leave half a page blank. */
   .table-wrap { overflow: visible; border-color: #999; }

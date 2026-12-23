@@ -2,7 +2,6 @@
 import Base from '../layouts/Base.astro';
 import Cite from '../components/Cite.astro';
 import State from '../components/State.astro';
-import Callout from '../components/Callout.astro';
 import FundingChart from '../components/FundingChart.astro';
 import '../styles/home.css';
 import { site } from '../config';
@@ -11,6 +10,9 @@ import { sources } from '../data/sources';
 import { claims } from '../data/claims';
 import { named } from '../data/named';
 import { research } from '../data/research';
+import { updates } from '../data/updates';
+import { updateId } from '../lib/export';
+import { formatDate } from '../lib/citations';
 
 const srcList = Object.values(sources);
 const nSources = srcList.length;
@@ -26,6 +28,12 @@ const nGlossary = (await getCollection('glossary')).length;
 const nLaw = (await getCollection('law')).length;
 const nGuides = (await getCollection('guides')).length;
 const fmt = (n: number) => n.toLocaleString('en-US');
+// The three newest corrections, each shown by its own opening sentence. Nothing is reworded.
+const firstSentence = (t: string) => t.match(/^.*?[a-z0-9”)]\.(?=\s+[A-Z“])/)?.[0] ?? t;
+const latest = updates
+  .map((u, i) => ({ ...u, id: updateId(u, i, updates.length) }))
+  .filter((u) => u.kind === 'Correction')
+  .slice(0, 3);
 ---
 <Base
   title="Harvard and Jeffrey Epstein: what the public record shows"
@@ -36,36 +44,24 @@ const fmt = (n: number) => n.toLocaleString('en-US');
   toc={false}
   article={false}
 >
-  <p slot="head-actions" class="hero-actions sans">
-    <a class="btn primary" href="/briefing/">The record on one page</a>
-    <a class="btn" href="/chronology/">Chronology</a>
-    <a class="btn" href="/start/">Start here</a>
-    <a class="btn" href="/methodology/#checks">How it was checked</a>
-  </p>
+  <nav slot="head-aside" class="start" aria-labelledby="start-h">
+    <h2 id="start-h">Where to start</h2>
+    <ul>
+      <li><a href="/briefing/"><b>The record on one page</b><span>A printable briefing from the claim ledger</span></a></li>
+      <li><a href="/chronology/"><b>Chronology</b><span>The dated events in one sequence</span></a></li>
+      <li><a href="/start/"><b>Start here</b><span>Reading paths through the site</span></a></li>
+      <li><a href="/methodology/#checks"><b>How it was checked</b><span>The method and its checks</span></a></li>
+    </ul>
+  </nav>
 
-  <ul class="figures figures-4 full" aria-label="Headline figures from Harvard’s 2020 report">
+  <p class="kicker" id="figures-h">Headline figures from Harvard’s 2020 report</p>
+  <ul class="figures figures-4 full" aria-labelledby="figures-h">
     <li><span class="num">$9.18M</span><span class="lbl">Epstein’s gifts to Harvard, 1998 to 2007: $9,179,000 by the report’s count, “$9.1 million” in the President’s letter<Cite id="harvard-2020-report" loc="p. 3" /><Cite id="bacow-2020" /></span></li>
     <li><span class="num">$0</span><span class="lbl">Gifts the report found Harvard accepted from him after his 2008 conviction<Cite id="harvard-2020-report" loc="p. 3" /></span></li>
     <li><span class="num">40+</span><span class="lbl">Likely visits to one research program’s offices, 2010 to 2018, by the report’s estimate<Cite id="harvard-2020-report" loc="pp. 4, 18" /></span></li>
     <li><span class="num">$7.5M</span><span class="lbl">Given to support one professor’s work by donors he introduced, with a further $2 million for a second professor’s, between 2010 and 2015<Cite id="harvard-2020-report" loc="p. 3" /></span></li>
   </ul>
 
-
-  <section slot="head-aside" class="research" aria-labelledby="research-h">
-    <h2 id="research-h">The research behind this site</h2>
-    <p class="research-intro">
-      This is a reference work, not a commentary. Each figure below is counted from the site’s own registers, which
-      are open for inspection.
-    </p>
-    <ul class="research-grid">
-      <li><a href="/sources/"><span class="num">{fmt(nSources)}</span><span class="lbl">sources in the register, {nPrimary} of them primary records</span></a></li>
-      <li><a href="/status/"><span class="num">{fmt(nSourcesChecked)}</span><span class="lbl">sources whose every citing statement was compared with the source text, and corrected where it differed</span></a></li>
-      <li><a href="/methodology/#checks"><span class="num">{fmt(research.pairsChecked)}</span><span class="lbl">statement-and-source pairs read against the source a second time; {research.pairsChanged} were corrected</span></a></li>
-      <li><a href="/ledger/"><span class="num">{fmt(nClaims)}</span><span class="lbl">claims in the public ledger, each with its evidence state, grade and caveat; {nClaimsChecked} carry a check date</span></a></li>
-      <li><a href="/named/"><span class="num">{fmt(nNamed)}</span><span class="lbl">people and bodies in the fairness index, each with what the record says, what it does not, and their response</span></a></li>
-      <li><a href="/reference/"><span class="num">{fmt(nGlossary + nLaw + nGuides)}</span><span class="lbl">reference entries: {nGlossary} glossary terms, {nLaw} law explainers and {nGuides} guides</span></a></li>
-    </ul>
-  </section>
 
   <h2 id="shows">What the record shows</h2>
   <ol class="findings full">
@@ -101,35 +97,17 @@ const fmt = (n: number) => n.toLocaleString('en-US');
     </li>
   </ol>
 
-  <Callout title="What the record does not show" plain>
+  <section class="not-shown full" aria-labelledby="not-shown">
+    <h2 id="not-shown">What the record does not show</h2>
     <p>
       The Boston Globe reported in February 2026 that authorities have not accused any Harvard employee of wrongdoing
       in relation to Epstein’s crimes.<Cite id="globe-2026-spotlight" /> None of the sources read for the <a href="/dna-genetics/">DNA record</a> reports a shared genetic database, a research output or an operating program relating the DNA-related items; those sources do not themselves address the question. Appearing in a
       released document, or on this site, is not evidence of wrongdoing.
     </p>
-  </Callout>
-
-  <h2 id="checked">How it was checked</h2>
-  <ol class="steps full">
-    <li><h3>Written from the source</h3><p>Each record page was written from the saved text of the documents it cites, not from summaries of them.</p></li>
-    <li><h3>Quotations compared with the source</h3><p>Quotations were compared with the saved text of the source by a program, and again in a separate pass made with the help of AI research tools. Where the saved text was partial, the status page says so.</p></li>
-    <li><h3>Read again in a separate pass</h3><p>The comparisons were made with the help of AI research tools, in separate passes, so that the pass that checks a statement is not the pass that wrote it. About one in nine statements needed a change, and each was changed and read again. The publisher is responsible for the result and for every correction.</p></li>
-    <li><h3>Gaps are labelled</h3><p>Sources that could not be opened are listed on the <a href="/status/">status page</a>, and a source is dated as checked only when the statements citing it have passed.</p></li>
-  </ol>
-  <p class="sans small"><a href="/methodology/">Full methodology</a> · <a href="/ledger/">Claim ledger</a> · <a href="/named/">Fairness index</a> · <a href="/updates/">Corrections and update log</a></p>
-
-  <h2 id="how-to-read">How to read this site</h2>
-  <p>Three rules apply on every page.</p>
-  <ol>
-    <li><strong>Every factual claim has a numbered source.</strong> Sources carry a reliability grade from A1 (primary official record) to B2 (thin or unverified). The <a href="/methodology/">methodology</a> explains the grades.</li>
-    <li>
-      <strong>Three states are kept apart.</strong> A plan is not an act, and an act is not a result.
-      <span class="state-row"><State s="intent" /><State s="activity" /><State s="verified" /></span>
-    </li>
-    <li><strong>Nothing goes beyond the public record.</strong> Where the record is silent, the page says so. Being named here does not imply wrongdoing unless a cited record says so.</li>
-  </ol>
+  </section>
 
   <h2 id="scope">Scope</h2>
+  <div class="scope full">
   <p>
     Jeffrey Epstein was convicted in Florida in 2008.<Cite id="hm-2026-probe" /> By November of that year Harvard’s President
     had decided that the University should accept no further gifts from him. Harvard’s 2020 report found that none were
@@ -148,6 +126,7 @@ const fmt = (n: number) => n.toLocaleString('en-US');
     The pages below set out the record section by section. They cover what happened at Harvard, how it compares with
     the Massachusetts Institute of Technology, and, separately, the University’s public record on sexual misconduct and campus safety.
   </p>
+  </div>
 
   <h2 id="findings">The record, page by page</h2>
   <ul class="cards full">
@@ -173,6 +152,59 @@ const fmt = (n: number) => n.toLocaleString('en-US');
     conviction.<Cite id="mit-2020-report" /> Caveats are on the <a href="/donor-pathways/">donor pathways</a> page.
   </p>
   <FundingChart />
+
+  <h2 id="checked">How it was checked</h2>
+  <ul class="standards full">
+    <li><a href="/methodology/#grades">Sources graded</a><span>Each source carries a reliability grade, A1 to B2.</span></li>
+    <li><a href="/named/">Responses printed</a><span>Where a response is on record, it is printed with what the record says.</span></li>
+    <li><a href="/updates/">Corrections logged</a><span>Corrections are logged publicly, newest first.</span></li>
+  </ul>
+  <ol class="steps full">
+    <li><h3>Written from the source</h3><p>Each record page was written from the saved text of the documents it cites, not from summaries of them.</p></li>
+    <li><h3>Quotations compared with the source</h3><p>Quotations were compared with the saved text of the source by a program, and again in a separate pass made with the help of AI research tools. Where the saved text was partial, the status page says so.</p></li>
+    <li><h3>Read again in a separate pass</h3><p>The comparisons were made with the help of AI research tools, in separate passes, so that the pass that checks a statement is not the pass that wrote it. About one in nine statements needed a change, and each was changed and read again. The publisher is responsible for the result and for every correction.</p></li>
+    <li><h3>Gaps are labelled</h3><p>Sources that could not be opened are listed on the <a href="/status/">status page</a>, and a source is dated as checked only when the statements citing it have passed.</p></li>
+  </ol>
+  <p class="sans small"><a href="/methodology/">Full methodology</a> · <a href="/ledger/">Claim ledger</a> · <a href="/named/">Fairness index</a> · <a href="/updates/">Corrections and update log</a></p>
+
+  <section class="research full" aria-labelledby="research-h">
+    <h2 id="research-h">The research behind this site</h2>
+    <p class="research-intro">
+      This is a reference work, not a commentary. Each figure below is counted from the site’s own registers, which
+      are open for inspection.
+    </p>
+    <ul class="research-grid">
+      <li><a href="/sources/"><span class="num">{fmt(nSources)}</span><span class="lbl">sources in the register, {nPrimary} of them primary records</span></a></li>
+      <li><a href="/status/"><span class="num">{fmt(nSourcesChecked)}</span><span class="lbl">sources whose every citing statement was compared with the source text, and corrected where it differed</span></a></li>
+      <li><a href="/methodology/#checks"><span class="num">{fmt(research.pairsChecked)}</span><span class="lbl">statement-and-source pairs read against the source a second time; {research.pairsChanged} were corrected</span></a></li>
+      <li><a href="/ledger/"><span class="num">{fmt(nClaims)}</span><span class="lbl">claims in the public ledger, each with its evidence state, grade and caveat; {nClaimsChecked} carry a check date</span></a></li>
+      <li><a href="/named/"><span class="num">{fmt(nNamed)}</span><span class="lbl">people and bodies in the fairness index, each with what the record says, what it does not, and their response</span></a></li>
+      <li><a href="/reference/"><span class="num">{fmt(nGlossary + nLaw + nGuides)}</span><span class="lbl">reference entries: {nGlossary} glossary terms, {nLaw} law explainers and {nGuides} guides</span></a></li>
+    </ul>
+  </section>
+
+  <h2 id="how-to-read">How to read this site</h2>
+  <p>Three rules apply on every page.</p>
+  <ol class="rules full">
+    <li><strong>Every factual claim has a numbered source.</strong> Sources carry a reliability grade from A1 (primary official record) to B2 (thin or unverified). The <a href="/methodology/">methodology</a> explains the grades.</li>
+    <li>
+      <strong>Three states are kept apart.</strong> A plan is not an act, and an act is not a result.
+      <span class="state-row"><State s="intent" /><State s="activity" /><State s="verified" /></span>
+    </li>
+    <li><strong>Nothing goes beyond the public record.</strong> Where the record is silent, the page says so. Being named here does not imply wrongdoing unless a cited record says so.</li>
+  </ol>
+
+  <h2 id="latest">Latest corrections</h2>
+  <ol class="latest full">
+    {latest.map((u) => (
+      <li>
+        <p class="log-head"><time datetime={u.date}>{formatDate(u.date)}</time><span class="kind kind-correction">{u.kind}</span></p>
+        <p class="latest-text">{firstSentence(u.text)}</p>
+        <a class="latest-more" href={`/updates/#${u.id}`}>Read the entry<span class="visually-hidden"> of {formatDate(u.date)} in the update log</span></a>
+      </li>
+    ))}
+  </ol>
+  <p class="sans small"><a href="/updates/">All corrections and updates</a> · <a href="/updates.xml">RSS feed</a> · <a href="/about/#corrections">Report an error</a></p>
 
   <h2 id="status">Status of this edition</h2>
   <p>

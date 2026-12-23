@@ -95,6 +95,8 @@ small, .small { font-size: 0.875rem; }
 
 .wrap { max-width: var(--wide); margin: 0 auto; padding: 0 var(--gutter); }
 .prose > * { max-width: var(--measure); }
+/* The first thing in the text starts level with the contents box beside it. */
+.prose > :first-child { margin-top: 0; }
 .prose > .full, .prose > h2, .prose > .briefing-section, .briefing-section > h2 { max-width: none; }
 .briefing-section > * { max-width: var(--measure); }
 /* Section anchors: a # after the heading, shown when the pointer is over it. */
@@ -240,13 +242,17 @@ sup.cite a { text-decoration: none; padding: 0.1em 0.2em; border-radius: 2px; }
 sup.cite a:hover, sup.cite a:focus-visible { background: var(--tint); text-decoration: underline; }
 sup.cite.seq { margin-left: -0.12em; }
 sup.cite.seq::before { content: ','; color: var(--muted); margin-right: 0.1em; }
-/* In table cells, where markers sit close together, each marker is a larger target: 24px wide and 20px tall.
-   The lines of a cell are about 21.6px apart, so a taller box would overlap the links on the lines above and
-   below. The negative margins keep the row height unchanged and place the box within its own line. */
-td sup.cite a, th sup.cite a { display: inline-block; box-sizing: border-box; min-width: 24px; height: 20px; line-height: 20px; padding: 0 0.2em; margin-block: -5px -15px; text-align: center; }
+/* In table cells, where markers sit close together, each marker is a 24px by 24px target. The lines of a cell are
+   set at least 24px apart, so the targets on neighbouring lines do not overlap. The negative margins keep the box
+   from adding to the height of its line, and the number stays where a raised number sits. */
+:is(td, th):has(sup.cite) { line-height: max(1.45em, 24px); }
+:is(td, th) sup.cite a { display: inline-block; box-sizing: border-box; min-width: 24px; height: 24px; line-height: 14px; padding: 0 0.2em 10px; margin-block: -6px -18px; text-align: center; }
+/* The comma moves inside the target before it, so that it sits against its number. */
+:is(td, th) sup.cite.seq { margin-left: 0; }
+:is(td, th) sup.cite.seq::before { content: none; }
+:is(td, th) sup.cite:has(+ wbr + .seq) a::after { content: ','; color: var(--muted); }
 /* A grade badge is taller than a line of cell text. Where markers follow one and may wrap beneath it, the lines are set further apart. */
 td:has(> .grade ~ sup.cite) { line-height: 1.9; }
-td:has(> .grade ~ sup.cite) sup.cite a { height: 24px; padding-bottom: 4px; margin-block: -5px -19px; }
 
 .refs { margin-top: 3.5rem; }
 .refs ol { list-style: none; padding: 0; margin: 0; counter-reset: none; font-size: 0.95rem; }
@@ -267,7 +273,7 @@ td > a.small.sans { padding-block: 0.16rem; }
   line-height: 1; padding: 0.34rem 0.4rem; border-radius: 3px; vertical-align: 0.05em; white-space: nowrap;
   border: 1px solid var(--navy-2); text-decoration: none;
 }
-.grade-A1 { background: var(--navy-2); color: #fff; }
+.grade-A1 { background: var(--fill); color: var(--on-fill); border-color: var(--fill); }
 .grade-A2 { background: transparent; color: var(--ink); border-color: var(--ink); }
 .grade-B1 { background: var(--tint); color: var(--ink); border-color: var(--rule); }
 .grade-B2 { background: transparent; color: var(--muted); border: 1px dashed var(--muted); }
@@ -284,11 +290,12 @@ td > a.small.sans { padding-block: 0.16rem; }
 .callout { background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: 1rem 1.2rem; margin: 1.75rem 0; font-size: 0.97rem; overflow-wrap: anywhere; }
 .callout > :last-child { margin-bottom: 0; }
 .callout .callout-title { font-family: var(--sans); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.4rem; }
-.callout.plain { border-left-color: var(--navy-2); }
+.callout.plain { border-left-color: var(--fill); }
 .callout.plain .callout-title { color: var(--muted); }
 
-.figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; margin: 1.75rem 0; padding: 0; list-style: none; }
-.figures li { background: var(--surface); padding: 1rem 1.1rem; margin: 0; }
+/* Flex, not grid: the figures of a short last row widen to fill it, so no empty cell shows. */
+.figures { display: flex; flex-wrap: wrap; gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; margin: 1.75rem 0; padding: 0; list-style: none; }
+.figures li { flex: 1 1 11rem; background: var(--surface); padding: 1rem 1.1rem; margin: 0; }
 .figures .num { display: block; font-size: 1.7rem; font-weight: 600; line-height: 1.1; letter-spacing: -0.01em; font-variant-numeric: lining-nums tabular-nums; }
 .figures .lbl { display: block; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-top: 0.35rem; }
 
@@ -301,6 +308,9 @@ thead th { font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.08em;
 thead td { background: var(--tint); }
 tbody th { font-weight: 600; }
 tbody tr:last-child > * { border-bottom: 0; }
+/* A table whose long column headings may wrap, so that it fits the page instead of scrolling. */
+table.fit thead th { white-space: normal; }
+@media (min-width: 48rem) { table.fit { table-layout: fixed; } table.fit thead th:first-child { width: 13%; } }
 
 /* Stack rows into cards on small screens. Cells carry data-label. */
 @media (max-width: 47.99rem) {
@@ -401,7 +411,7 @@ dl.terms dt { font-weight: 600; }
 dl.terms dd { margin: 0.15rem 0 0; font-size: 0.93rem; color: var(--muted); }
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 1rem; font-family: var(--sans); font-size: 0.95rem; }
 .pager a { border: 1px solid var(--rule); border-radius: 4px; padding: 0.8rem 1rem; background: var(--surface); text-decoration: none; color: var(--link); font-weight: 600; }
-.pager a:hover { border-color: var(--navy-2); }
+.pager a:hover { border-color: var(--link); }
 .pager a span { display: block; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .pager .next { text-align: right; }
 .pager a:not(.next) span::before { content: '← '; }
