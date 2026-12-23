@@ -9,12 +9,13 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/20/1092"
   - label: "Regulations (34 C.F.R. § 668.46)"
     url: "https://www.law.cornell.edu/cfr/text/34/668.46"
-checked: "2026-12-18"
+checked: "2026-12-23"
 ---
 
 ## What it does
 
-The Clery Act is a disclosure law. It does not tell a college how safe it must be. It tells a
+The Clery Act is a disclosure law. A 2024 amendment gave it the short title Jeanne Clery Campus
+Safety Act. It does not tell a college how safe it must be. It tells a
 college what it must count, publish and announce, so that students, employees and applicants can
 judge for themselves.
 
@@ -36,6 +37,8 @@ Its main requirements are these.
 - Emergency notification when there is an immediate threat to health or safety on campus.
 - For institutions with on-campus student housing, an annual fire safety report and a procedure for
   missing student notification.
+- Since the 2024 amendment, a Campus Hazing Transparency Report, posted on the institution's
+  website and updated at least twice a year, on findings against recognized student organizations.
 
 Statistics are also sent to the Department of Education, which must make them available to the
 public.
@@ -69,9 +72,9 @@ The Act does not create a right for an individual to sue. The statute says so di
 ## How it is enforced
 
 The Department of Education enforces the Act. It conducts program reviews of institutions that take
-part in federal student aid programs. A review can end in a final report that lists findings. The
-Department may then impose a civil fine for each violation. The maximum fine per violation is
-adjusted for inflation, so check the current figure. The Department may also limit, suspend or end
+part in federal student aid programs. A review can end in a final report that lists findings. The Department
+may then impose a civil fine for each violation. As 34 C.F.R. § 668.84 read in December 2026, the
+maximum was $71,545 per violation, a figure adjusted for inflation, so check the current text. The Department may also limit, suspend or end
 an institution's participation in federal student aid programs.
 
 Where the Department publishes them, program review reports and fine letters are often the most
@@ -104,3 +107,7 @@ report to enrolled students and current employees, and may do so by posting it o
 Department of Education makes the statistics that institutions submit available to the public. See
 the [campus safety page](/campus-safety/) for how this site uses these records, and the [guide to
 reading a campus security report](/guides/read-a-campus-security-report/) for help.
+
+This page was compared with 20 U.S.C. § 1092(f), (i) and (j) and 34 C.F.R. §§ 668.41, 668.46 and
+668.84, as the text read on 23 December 2026 stands. The remarks on how to interpret the statistics
+and on program review practice are not from the text read.

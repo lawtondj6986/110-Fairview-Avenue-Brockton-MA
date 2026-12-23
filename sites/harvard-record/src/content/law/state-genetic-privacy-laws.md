@@ -91,3 +91,8 @@ the labor or civil rights code, and the consumer protection or health code for "
 attorneys general and insurance departments often publish summaries. Because this area changes
 often, treat any summary, including this one, as a starting point and confirm against current law.
 See the [DNA and genetics page](/dna-genetics/) on this site.
+
+This page has not been checked against a primary text. No state statute was among the texts read in
+the check of 23 December 2026, so the statements here remain unconfirmed. The federal cross-
+references (42 U.S.C. §§ 300gg-53, 2000ff, 2000ff-1 and 2000e(b), 45 C.F.R. § 160.103 and 45 C.F.R.
+Part 46) were compared with the federal text, as the text read on 23 December 2026 stands.

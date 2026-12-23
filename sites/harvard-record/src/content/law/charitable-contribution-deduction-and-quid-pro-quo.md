@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/26/170"
   - label: "26 U.S.C. § 6115"
     url: "https://www.law.cornell.edu/uscode/text/26/6115"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -27,8 +28,9 @@ return. From that idea come three practical rules.
 
 The first is the return benefit rule. If a donor receives goods or services in exchange for a
 payment, the deduction is limited to the amount by which the payment exceeds the fair market value
-of what was received. A payment of this mixed kind is called a quid pro quo contribution. Token
-items of small value, and certain intangible religious benefits, are disregarded.
+of what was received. A payment of this mixed kind is called a quid pro quo contribution. The
+regulations disregard goods or services of insubstantial value, as Internal Revenue Service
+guidance defines that, and the statute sets apart certain intangible religious benefits.
 
 The second is substantiation. For any single contribution of $250 or more, the donor may not take a
 deduction without a contemporaneous written acknowledgment from the organization. The acknowledgment
@@ -98,3 +100,8 @@ ascertainable market value.
 The statutes are 26 U.S.C. §§ 170, 6115 and 6714 (the penalty). The regulations are at 26 C.F.R. §
 1.170A-1 and following, and § 1.6115-1. See the [donor pathways page](/donor-pathways/) and the
 [glossary](/glossary/) for related material on this site.
+
+This page was compared with 26 U.S.C. §§ 170, 6115, 6662, 6701 and 6714, 26 C.F.R. §§ 1.170A-13 and
+1.6115-1 and the Internal Revenue Service page on quid pro quo contributions, as the text read on 23
+December 2026 stands. The statements about naming recognition, earmarked gifts, gifts through
+intermediaries, and access or influence as a return benefit are not from the text read.

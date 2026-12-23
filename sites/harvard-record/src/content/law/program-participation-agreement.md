@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/20/1094"
   - label: "Regulations (34 C.F.R. § 668.14)"
     url: "https://www.law.cornell.edu/cfr/text/34/668.14"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -97,3 +97,9 @@ statutes with their own enforcement office and procedures.
 The statutory requirements are in 20 U.S.C. § 1094. The regulation is 34 C.F.R. § 668.14. The fine,
 limitation, suspension and termination procedures are in Subpart G of 34 C.F.R. Part 668. See the
 [Clery Act explainer](/law/clery-act/) and the [campus safety page](/campus-safety/) on this site.
+
+This page was compared with 20 U.S.C. §§ 1094 and 1002, 34 C.F.R. §§ 668.13, 668.14, 668.162 and
+668.175, Subpart G of 34 C.F.R. Part 668 and 31 U.S.C. §§ 3729 and 3730, as the text read on 23
+December 2026 stands. As 34 C.F.R. § 668.84 read on that date, the adjusted maximum fine was $71,545
+per violation. The statements about accrediting agencies, state authorization and research grants
+are not from the text read.

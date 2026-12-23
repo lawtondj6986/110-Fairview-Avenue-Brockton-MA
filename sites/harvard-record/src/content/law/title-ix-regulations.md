@@ -7,7 +7,7 @@ enforcedBy: "U.S. Department of Education, Office for Civil Rights"
 links:
   - label: "Regulation text (34 C.F.R. Part 106)"
     url: "https://www.law.cornell.edu/cfr/text/34/part-106"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -94,3 +94,6 @@ Federal Register notice that last amended it. Key sections are § 106.30 (defini
 (response) and § 106.45 (grievance process). Check the Department of Education's website for current
 statements on which version it enforces. Confirm the text before relying on any summary, including
 this one.
+
+This page was compared with 34 C.F.R. Parts 106 and 100, as the text read on 23 December 2026
+stands. The sentence on private damages suits is not from the text read.

@@ -7,7 +7,7 @@ enforcedBy: "U.S. Department of Health and Human Services, which issues certific
 links:
   - label: "Statute text (42 U.S.C. § 241)"
     url: "https://www.law.cornell.edu/uscode/text/42/241"
-checked: "2026-12-18"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -17,8 +17,8 @@ research. It comes from a provision of the Public Health Service Act. Its purpos
 participants give sensitive information, including genetic information, without fear that
 researchers will be forced to hand it over.
 
-The protection was strengthened by the 21st Century Cures Act of 2016. Before that law, a
-certificate allowed a researcher to refuse to disclose identifying information. Since then, a person
+The protection was rewritten by the 21st Century Cures Act of 2016 (Public Law 114-255). Before
+that law, the Secretary could authorize a researcher to withhold identifying information. Since then, a person
 to whom a certificate is issued is prohibited from disclosing it, subject to listed exceptions.
 
 The core rules are these. A person covered by a certificate may not disclose or provide the name of
@@ -69,9 +69,9 @@ A certificate does not limit a participant's access to information about themsel
 the research, and it does not prevent a participant from consenting to release, for example to an
 insurer or employer.
 
-It does not protect information that was not collected for the research. Records that exist
-independently, such as a person's ordinary medical records held by a clinic, are not shielded merely
-because the person joined a study.
+The prohibition is written for information, documents and biospecimens created or compiled for
+purposes of the research. The text does not extend it to records that exist independently of the
+research, such as a person's ordinary medical records held by a clinic.
 
 It does not substitute for data security. A certificate is a legal bar on disclosure by the people
 it binds. It does nothing against a breach or against re-identification by someone who obtains the
@@ -104,3 +104,7 @@ Service Act. For how certificates are issued and handled in a particular study, 
 agency's current policy and the study's consent form. See the
 [Common Rule explainer](/law/common-rule/) and the [DNA and genetics page](/dna-genetics/) on this
 site.
+
+This page was compared with 42 U.S.C. § 241(d), as the text read on 23 December 2026 stands. The
+remark on genomic data, the remarks on data security and funding agency policy, and the comparison
+with HIPAA are not from the text read.

@@ -7,14 +7,16 @@ enforcedBy: "National Institutes of Health and other Public Health Service fundi
 links:
   - label: "Regulation text (42 C.F.R. Part 50, Subpart F)"
     url: "https://www.law.cornell.edu/cfr/text/42/part-50/subpart-F"
+checked: "2026-12-23"
 ---
 
 ## What it does
 
 Subpart F of 42 C.F.R. Part 50 is titled "Promoting Objectivity in Research." Its aim is to give a
 reasonable expectation that the design, conduct and reporting of research funded by the Public
-Health Service will be free from bias caused by an investigator's financial interests. The current
-text comes from a rule published in the Federal Register on 25 August 2011.
+Health Service will be free from bias caused by an investigator's financial interests. The text
+comes from a rule published in the Federal Register on 25 August 2011 (76 FR 53283). Source notes
+in the subpart record amendments on 20 January 2016 and 2 October 2024.
 
 The system has three steps.
 
@@ -74,10 +76,10 @@ investigator's work.
 It does not count certain income. Excluded are salary and other payments from the investigator's own
 institution, income from mutual funds and retirement accounts where the investigator does not
 control the investment decisions, and income from seminars, lectures, teaching or service on
-advisory or review panels for United States government agencies, United States institutions of
-higher education, academic teaching hospitals, medical centers and affiliated research institutes.
-Payments from foreign institutions and foreign governments are not within these exclusions and must
-be disclosed if they meet the threshold.
+advisory or review panels for a federal, state or local government agency, an institution of higher
+education as defined at 20 U.S.C. § 1001(a), an academic teaching hospital, a medical center or a
+research institute affiliated with such an institution. The exclusion does not name foreign
+governments or foreign institutions.
 
 It does not prohibit financial interests. It requires disclosure and management. Most conflicts are
 managed, not eliminated.
@@ -90,7 +92,9 @@ of senior and key personnel on funded projects fall within the public access pro
 Enforcement runs through the funding agency. If an investigator fails to disclose, or the
 institution fails to review or manage an interest in time, the institution must carry out a
 retrospective review of the research to determine whether it was biased, document the review, and,
-if bias is found, notify the agency and submit a mitigation report.
+if bias is found, notify the agency and submit a mitigation report. The funding agency or the
+Department may inquire into disclosures and the institution's review at any time, and the
+institution must give access to its records (§ 50.606).
 
 ## Common misreadings
 
@@ -106,3 +110,8 @@ The rule is at 42 C.F.R. Part 50, Subpart F, §§ 50.601 to 50.607. The National
 publishes answers to common questions about it. An institution's own policy, which must be posted
 publicly, shows how it applies the rule. See the [donor pathways page](/donor-pathways/) and the
 [glossary](/glossary/) on this site.
+
+This page was compared with 42 C.F.R. Part 50, Subpart F, as the text read on 23 December 2026
+stands. As that text stands, the threshold in § 50.603 is $5,000, measured over the twelve months
+before disclosure. The remarks on institutional conflicts and gifts to an institution describe what
+the text does not contain.

@@ -95,3 +95,7 @@ including the fair report privilege. A state's own cases and statutes control. T
 its own sourcing and attribution practices on the [methodology page](/methodology/) and lists its
 sources on the [sources page](/sources/). This explainer describes general principles and is not
 advice on any publication.
+
+This page has not been checked against a primary text. No statute or court decision on this subject
+was among the texts read in the check of 23 December 2026, so the statements here remain
+unconfirmed.

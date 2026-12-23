@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/29/1182"
   - label: "Public Law 110-233 (Congress.gov)"
     url: "https://www.congress.gov/bill/110th-congress/house-bill/493"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -105,3 +105,7 @@ are 29 U.S.C. § 1182 (employer plans), 42 U.S.C. §§ 300gg-4 and 300gg-53 (gro
 insurance), 26 U.S.C. § 9802 (the tax code parallel) and 42 U.S.C. § 1395ss (Medicare supplemental
 policies). The definitions are in 29 U.S.C. § 1191b. For how genetic topics appear on this site, see
 the [DNA and genetics page](/dna-genetics/).
+
+This page was compared with 29 U.S.C. §§ 1182, 1191, 1191b and 1132(c)(10), 42 U.S.C. §§ 300gg-53,
+300gg-22 and 1320d-9 and 26 U.S.C. § 4980D, as the text read on 23 December 2026 stands. The Medicare supplemental provision (42 U.S.C. § 1395ss), the group market provision (42 U.S.C. § 300gg-4) and the tax code parallel (26 U.S.C. § 9802) were opened and searched to confirm that they carry the genetic information rules, and were not compared line by line. The statements about life, disability and long-term care
+insurance, the Affordable Care Act and state law are not from the text read.

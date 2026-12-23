@@ -7,7 +7,6 @@ enforcedBy: "Each federal funding agency; for most schools, the U.S. Department 
 links:
   - label: "Statute text (42 U.S.C. § 2000d)"
     url: "https://www.law.cornell.edu/uscode/text/42/2000d"
-checked: "2026-12-18"
 ---
 
 ## What it does
@@ -106,3 +105,7 @@ coordinates enforcement across agencies, and the Department of Justice publishes
 on its website. See the [Title IX](/law/title-ix/) and
 [Title VII](/law/title-vii/) explainers, and the [comparison page](/comparison/) for how this site
 sets different frameworks side by side.
+
+This page was compared with 42 U.S.C. §§ 2000d to 2000d-7, 34 C.F.R. Part 100 and 28 C.F.R. §
+42.104, as the text read on 23 December 2026 stands. The statements about court decisions, agency
+fact sheets and Executive Order 12250 are not from the text read.

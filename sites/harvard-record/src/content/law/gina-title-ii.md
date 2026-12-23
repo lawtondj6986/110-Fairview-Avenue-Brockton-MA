@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/42/2000ff"
   - label: "Regulations (29 C.F.R. Part 1635)"
     url: "https://www.law.cornell.edu/cfr/text/29/part-1635"
-checked: "2026-12-18"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -52,13 +52,14 @@ are protected in their employment. Students as students are not within Title II.
 
 The ban on acquiring genetic information has exceptions. The main ones are:
 
-- Inadvertent acquisition, as when a manager overhears an employee discussing a relative's illness.
+- Inadvertent requests for family medical history. The regulations give the example of a manager
+  who overhears an employee discussing a relative's illness.
 - Voluntary health or genetic services offered by the employer, including wellness programs, if the
   employee gives knowing, voluntary, written authorization and the employer receives only aggregate
   data.
 - Family medical history received as part of the certification for family and medical leave.
-- Information from publicly available sources, such as newspapers, though not from sources like
-  court records or medical databases searched for that purpose.
+- Family medical history in documents the employer buys that are commercially and publicly
+  available, such as newspapers, magazines and books, but not medical databases or court records.
 - Genetic monitoring of the biological effects of toxic substances in the workplace, under strict
   conditions.
 - DNA analysis by employers who run forensic laboratories, for quality control to detect sample
@@ -106,3 +107,7 @@ The statute begins at 42 U.S.C. § 2000ff. The Commission's regulations are at 2
 and the Commission publishes plain-language guidance on its website. For related entries see
 the [glossary](/glossary/), and for how genetic topics appear on this site see the
 [DNA and genetics page](/dna-genetics/).
+
+This page was compared with 42 U.S.C. §§ 2000ff to 2000ff-11 and 29 C.F.R. Part 1635, as the text
+read on 23 December 2026 stands. The remarks on what employers do in practice are not from the text
+read.

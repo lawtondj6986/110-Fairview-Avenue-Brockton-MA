@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/42/263a"
   - label: "Regulations (42 C.F.R. Part 493)"
     url: "https://www.law.cornell.edu/cfr/text/42/part-493"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -19,7 +20,7 @@ for laboratory testing of human specimens.
 Under CLIA, a facility needs a federal certificate before it examines materials derived from the
 human body to provide information for the diagnosis, prevention or treatment of disease, or for the
 assessment of health. This applies whether the facility is a hospital laboratory, a commercial
-laboratory, a physician's office or a university core facility, and whether or not it bills anyone.
+laboratory, a physician's office or a university core facility.
 
 The requirements depend on how complex the testing is. Tests are sorted into three levels.
 
@@ -105,3 +106,8 @@ results on an individual's specimen, the laboratory that runs it generally needs
 The statute is 42 U.S.C. § 263a. The regulations are at 42 C.F.R. Part 493, with the exceptions in §
 493.3. See the [DNA and genetics page](/dna-genetics/) and the [glossary](/glossary/) for related
 material on this site.
+
+This page was compared with 42 U.S.C. § 263a and 42 C.F.R. Part 493, as the text read on 23 December
+2026 stands. The statements about the role of the Centers for Disease Control and Prevention, the
+complexity level of genetic sequencing, clinical validity and direct-to-consumer tests are not from
+the text read.

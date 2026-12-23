@@ -7,12 +7,12 @@ enforcedBy: "Federal courts, on motion by the victim or the government; U.S. Dep
 links:
   - label: "Statute text (18 U.S.C. § 3771)"
     url: "https://www.law.cornell.edu/uscode/text/18/3771"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
 
-The Crime Victims' Rights Act, passed in 2004, lists rights that a victim of a federal offense holds
+The Crime Victims' Rights Act, enacted on October 30, 2004, lists rights that a victim of a federal offense holds
 in the criminal justice process. It also lets victims assert those rights in court.
 
 The rights listed in the statute are:
@@ -44,7 +44,8 @@ notified of, and accorded, the rights.
 A crime victim under the Act is a person directly and proximately harmed as a result of the
 commission of a federal offense, or an offense in the District of Columbia. If the victim is under
 18, incompetent, incapacitated or deceased, a guardian, family member or other representative may
-assert the rights. A person accused of the crime may not act as such a representative.
+assert the rights. The defendant may not be named as such a guardian or representative, and a person accused of the
+crime may not obtain any relief under the Act.
 
 ## What it does not do
 
@@ -102,3 +103,6 @@ institutional policy.
 The Act is a single section, 18 U.S.C. § 3771, and it is short enough to read in full. Subsection
 (f) requires the Attorney General to issue regulations on complaints, training and discipline. See
 the [glossary](/glossary/) for related terms of legal procedure.
+
+This page was compared with 18 U.S.C. § 3771, as the text read on 23 December 2026 stands. The
+statements about state law and about campus proceedings are not from the text read.

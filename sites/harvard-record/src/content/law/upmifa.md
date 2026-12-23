@@ -98,3 +98,7 @@ The uniform text and official comments are published by the Uniform Law Commissi
 is the version in your state's code. An institution's audited financial statements describe its
 endowment and spending policy in the notes. See the [donor pathways page](/donor-pathways/) and the
 [glossary](/glossary/) on this site.
+
+This page has not been checked against a primary text. Neither the uniform act nor any state
+enactment of it was among the texts read in the check of 23 December 2026, so the statements here
+remain unconfirmed.

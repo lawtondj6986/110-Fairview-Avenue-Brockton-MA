@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/26/501"
   - label: "IRS: charities and nonprofits"
     url: "https://www.irs.gov/charities-and-nonprofits"
-checked: "2026-12-18"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -17,8 +17,9 @@ checked: "2026-12-18"
 Section 501(c)(3) of the Internal Revenue Code describes a class of organizations that are exempt
 from federal income tax. To qualify, an organization must be organized and operated exclusively for
 one or more listed purposes, which include charitable, educational, scientific and religious
-purposes. In practice "exclusively" is read to mean primarily. An insubstantial amount of other
-activity does not defeat exemption.
+purposes. The regulations read "exclusively" to mean primarily: an organization qualifies if it engages
+primarily in activities that accomplish exempt purposes, and fails if more than an insubstantial
+part of its activities does not further one (26 C.F.R. § 1.501(c)(3)-1(c)(1)).
 
 The section then sets three limits.
 
@@ -111,3 +112,8 @@ benefit rules are in 26 U.S.C. § 4958. The Internal Revenue Service publishes p
 material for exempt organizations on its website. For how to read an institution's public tax
 filings, see the [Form 990 explainer](/law/form-990/) and [the guide to reading a Form
 990](/guides/read-a-form-990/).
+
+This page was compared with 26 U.S.C. §§ 501(c)(3), 170(b)(1)(A)(ii), 513, 4958 and 4968 and 26
+C.F.R. § 1.501(c)(3)-1, as the text read on 23 December 2026 stands. The statements that the
+inurement bar is aimed at insiders, about state universities, about the racial nondiscrimination
+requirement for private schools and about reasonable compensation are not from the text read.

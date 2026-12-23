@@ -95,3 +95,8 @@ Read Chapter 151B on the Legislature's website. Its section headings identify th
 (including that of sexual harassment), the main prohibitions, the policy requirement, the
 Commission's procedure and the court action. The Commission's regulations are in the Code of
 Massachusetts Regulations. See the [Title VII explainer](/law/title-vii/).
+
+This page has not been checked against a primary text. Chapter 151B of the Massachusetts General
+Laws was not among the texts read in the check of 23 December 2026, so the statements here remain
+unconfirmed. The federal cross-references, 42 U.S.C. §§ 2000e(b) and 1981a(b)(3), were compared with
+the federal text, as the text read on 23 December 2026 stands.

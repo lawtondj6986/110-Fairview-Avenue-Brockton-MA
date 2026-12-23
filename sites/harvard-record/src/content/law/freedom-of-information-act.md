@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/5/552"
   - label: "FOIA.gov"
     url: "https://www.foia.gov/"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -23,7 +23,8 @@ Register. They must proactively post other material, such as final opinions, pol
 records that have been requested repeatedly. And they must respond to individual requests for
 records that reasonably describe what is sought.
 
-A requester does not have to give a reason or show any special interest. The agency has 20 working
+The statute makes records available to any person. It does not ask a requester to give a reason or
+show any special interest. The agency has 20 working
 days to decide whether to comply, with extensions in unusual circumstances. In practice many
 requests take much longer. Agencies may charge fees for search, review and copying, depending on the
 type of requester, and fees may be reduced or waived when disclosure is in the public interest.
@@ -57,7 +58,8 @@ governments, which have their own laws. It does not apply to private organizatio
 ## What it does not do
 
 FOIA does not reach a private university's files. The Act applies to agency records, and its
-definition of an agency covers bodies of the federal executive branch (§ 552(f)). A private
+definition of an agency covers bodies of the federal executive branch (§ 552(f)). The underlying
+definition in 5 U.S.C. § 551(1) excludes Congress and the courts of the United States. A private
 university is not one. A narrow provision in federal grant rules (2 C.F.R. § 200.315(e)) allows
 requests, through the funding agency, for research data that relate to published findings produced
 under a federal award and that the government used in developing an agency action that has the force
@@ -69,7 +71,8 @@ records, civil rights complaint files and resolution documents, campus safety pr
 reports, and foreign gift reports. Each is subject to the exemptions. Personal details about
 individuals are commonly redacted under the privacy exemptions.
 
-FOIA does not require an agency to create a record, answer questions, or do research. It requires a
+FOIA.gov, the government's central FOIA site, states that the Act does not require agencies to
+create new records, conduct research, analyze data or answer questions. The statute requires a
 search for existing records.
 
 It does not guarantee speed. Response times vary with the complexity of the request and the agency's
@@ -78,7 +81,7 @@ backlog.
 ## How it is enforced
 
 A requester who is denied, in whole or in part, may file an administrative appeal within the agency.
-The denial letter must explain how. The requester may also ask the agency's FOIA public liaison for
+The agency must tell the requester of that right and allow at least 90 days to appeal. The requester may also ask the agency's FOIA public liaison for
 help, or seek mediation from the Office of Government Information Services at the National Archives.
 
 If the appeal fails, or if the agency misses its deadlines, the requester may sue in federal
@@ -109,3 +112,8 @@ of released records, which is worth searching before filing. The Department of J
 government-wide guidance on the Act, and the government's central site, FOIA.gov, has a request
 portal. See the guides for a [request template](/guides/template-federal-foia-request/) and the
 [sources page](/sources/) for how this site uses released records.
+
+This page was compared with 5 U.S.C. §§ 551 and 552, 2 C.F.R. § 200.315(e) and the FOIA.gov
+questions page, as the text read on 23 December 2026 stands. Statements about practice, such as
+response times, what agencies hold about universities and how redactions are commonly used, are not
+from the text read.

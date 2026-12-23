@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/34/20901"
   - label: "National Sex Offender Public Website"
     url: "https://www.nsopw.gov/"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -105,3 +105,8 @@ conduct for which there was no conviction.
 The Act is at 34 U.S.C. § 20901 and the sections that follow. The Attorney General issues guidelines
 and regulations under § 20912(b). See the [campus safety page](/campus-safety/) and the
 [glossary](/glossary/) on this site.
+
+This page was compared with 34 U.S.C. §§ 20901 to 20927, 20941 and 20945, 18 U.S.C. § 2250 and 20
+U.S.C. § 1092(f)(1)(I), as the text read on 23 December 2026 stands. The statements about state and
+local residency restrictions, state classification systems and college policy are not from the text
+read.

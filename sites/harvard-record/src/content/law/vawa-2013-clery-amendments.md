@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/20/1092"
   - label: "Regulations (34 C.F.R. § 668.46)"
     url: "https://www.law.cornell.edu/cfr/text/34/668.46"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -101,3 +101,6 @@ The statutory text is in 20 U.S.C. § 1092(f). The regulations are in 34 C.F.R. 
 paragraphs (j) and (k) on prevention programs and disciplinary procedures. Check the current text.
 An institution's own statements appear in its annual security report. See [the explainer on the
 Clery Act](/law/clery-act/) and the terms in the [glossary](/glossary/).
+
+This page was compared with 20 U.S.C. § 1092(f), 34 C.F.R. §§ 668.46 and 668.84 and 34 C.F.R. §
+106.30, as the text read on 23 December 2026 stands.

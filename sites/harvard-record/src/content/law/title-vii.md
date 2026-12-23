@@ -9,7 +9,6 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/42/2000e-2"
   - label: "EEOC"
     url: "https://www.eeoc.gov/"
-checked: "2026-12-22"
 ---
 
 ## What it does
@@ -100,3 +99,8 @@ The statute begins at 42 U.S.C. § 2000e. The main prohibitions are in § 2000e-
 provision is in § 2000e-3. The charge procedure is in § 2000e-5. The Commission's guidelines on
 sexual harassment are at 29 C.F.R. § 1604.11. For the Massachusetts counterpart, see the [Chapter
 151B explainer](/law/massachusetts-chapter-151b/).
+
+This page was compared with 42 U.S.C. §§ 2000e, 2000e-2, 2000e-3, 2000e-5 and 1981a, 29 C.F.R. §
+1604.11 and 34 C.F.R. § 106.30, as the text read on 23 December 2026 stands. The statements about
+Supreme Court decisions, including the two patterns of harassment and the rules on employer
+liability, are not from the text read and were not checked against the opinions.

@@ -7,7 +7,7 @@ enforcedBy: "U.S. Department of Education; U.S. Department of Justice by referra
 links:
   - label: "Statute text (20 U.S.C. § 1011f)"
     url: "https://www.law.cornell.edu/uscode/text/20/1011f"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -26,15 +26,16 @@ attributable to each country. For foreign governments, it must give the total re
 government. Where a gift or contract is restricted or conditional, more detail is required,
 including the amount, the date and a description of the conditions or restrictions. A restricted or
 conditional gift or contract, in the statute's terms, is one that includes provisions about the
-employment, assignment or termination of faculty, the establishment of departments, centers,
-programs or faculty positions, the selection or admission of students, or financial aid restricted
+employment, assignment or termination of faculty, the establishment of departments, centers, research or lecture programs, or new faculty
+positions, the selection or admission of students, or financial aid restricted
 to students of a specified country, religion, sex, ethnic origin or political opinion.
 
 An institution that is owned or controlled by a foreign source must also file a report. It must
 identify the source, give the date ownership or control began, and describe any resulting changes in
 program or structure.
 
-The statute says the reports are public records, open to inspection and copying (§ 1011f(e)).
+The statute says the reports are public records, open to inspection and copying during business
+hours (§ 1011f(e)).
 
 ## Who it covers
 
@@ -47,8 +48,10 @@ the laws of a foreign country, an individual who is not a citizen or national of
 and an agent acting on behalf of any of these.
 
 How far reporting extends to affiliated foundations and other related entities that receive money
-for the benefit of an institution has been a subject of agency interpretation. Read the current
-instructions for the reporting system.
+for the benefit of an institution is not addressed in so many words in the statute. The definition of an institution includes one
+that receives support from federal assistance extended to any of its subunits, and the definition
+of a foreign source includes an agent acting on its behalf. Read the current instructions for the
+reporting system.
 
 ## What it does not do
 
@@ -89,9 +92,10 @@ a record of what institutions reported, under the rules and systems in place at 
 reflect the threshold, the definition of foreign source, late filing, or changes in the reporting
 form.
 
-A reported contract is sometimes read as a gift. The data include contracts, such as tuition
-agreements with foreign governments for sponsored students, research agreements and licensing deals.
-These are exchanges, not donations.
+A reported contract is sometimes read as a gift. The statute covers both. It defines a contract as
+an agreement for the acquisition, by purchase, lease or barter, of property or services by the
+foreign source, for the direct benefit or use of either party (§ 1011f(h)(1)). A contract is an
+exchange, not a donation.
 
 A report is sometimes read as evidence of wrongdoing. Reporting is what the law requires. A failure
 to report is the potential violation.
@@ -103,3 +107,8 @@ and the Department of Education's reporting instructions before relying on the f
 For how this site approaches donor records, see the [donor pathways page](/donor-pathways/) and the
 [methodology page](/methodology/). For an example of a Department of Education inquiry under this section, as a
 student newspaper reported it in 2020, see the [page on one university's reviews](/harvard-reviews/#section-117-2020).
+
+This page was compared with 20 U.S.C. § 1011f, as the text read on 23 December 2026 stands. The
+section was added to the Higher Education Act by Public Law 105-244 of October 7, 1998. Statements
+about the Department's reporting system, its public data set and other laws are not from the text
+read.

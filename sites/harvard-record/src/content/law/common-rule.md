@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/cfr/text/45/part-46"
   - label: "HHS Office for Human Research Protections"
     url: "https://www.hhs.gov/ohrp/index.html"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -105,3 +105,6 @@ and some exemptions require a limited IRB review of privacy protections.
 
 The text is at 45 C.F.R. Part 46. See the [DNA and genetics page](/dna-genetics/) for how these
 rules bear on topics covered by this site, and the [glossary](/glossary/) for terms.
+
+This page was compared with 45 C.F.R. Part 46, as the text read on 23 December 2026 stands. The
+remarks on institutional policy are not from the text read.

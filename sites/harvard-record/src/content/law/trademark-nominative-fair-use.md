@@ -91,3 +91,9 @@ marks. Statutory defenses are in § 1115. Nominative fair use is found mainly in
 which this page does not summarize case by case. This explainer describes general principles and is
 not advice on any particular use. See the [methodology page](/methodology/) for this site's
 statement of independence.
+
+The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117,
+1125 and 1127, as the text read on 23 December 2026 stands. The description of nominative fair use
+in infringement cases, the three questions and the remarks on logos, disclaimers and the Patent and
+Trademark Office rest on court decisions and practice. They are not from the text read and were not
+checked.

@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/cfr/text/21/part-50"
   - label: "21 C.F.R. Part 56 (institutional review boards)"
     url: "https://www.law.cornell.edu/cfr/text/21/part-56"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -100,3 +100,7 @@ other federal, state or local law (§ 56.103(c)).
 
 Read Parts 50 and 56 in Title 21 of the Code of Federal Regulations. See the [Common
 Rule](/law/common-rule/) and [CLIA](/law/clia/) explainers.
+
+This page was compared with 21 C.F.R. Parts 50 and 56 and with 21 C.F.R. §§ 312.2, 312.42, 312.68,
+312.70, 812.3, 812.119 and 812.145, as the text read on 23 December 2026 stands. The reference to
+criminal provisions in 21 U.S.C. §§ 331 and 333 was not compared with those sections.

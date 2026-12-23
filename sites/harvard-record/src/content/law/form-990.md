@@ -9,6 +9,7 @@ links:
     url: "https://www.irs.gov/charities-non-profits/tax-exempt-organization-search"
   - label: "26 U.S.C. § 6104"
     url: "https://www.law.cornell.edu/uscode/text/26/6104"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -106,3 +107,8 @@ its schedules and their instructions are on the Internal Revenue Service website
 instructions are the best guide to what each line means. Returns can be found through the Service's
 Tax Exempt Organization Search. See [the guide to reading a Form 990](/guides/read-a-form-990/) for
 a walk through a return and the [sources page](/sources/) for how this site cites filings.
+
+This page was compared with 26 U.S.C. §§ 6033, 6104, 6065, 6652(c) and 6685 and with the Internal
+Revenue Service instructions for Form 990 and for Schedules D, J, L and R, as the text read on 23
+December 2026 stands. The remarks on how to interpret a return, on university systems and on audited
+financial statements are not from the text read.

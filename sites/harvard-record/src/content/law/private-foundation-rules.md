@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/26/4941"
   - label: "26 U.S.C. § 509 (definition)"
     url: "https://www.law.cornell.edu/uscode/text/26/509"
-checked: "2026-12-18"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -103,3 +103,9 @@ The definition is in 26 U.S.C. § 509 and the excise tax rules are in §§ 4940 
 Revenue Service publishes Form 990-PF with instructions, and returns are available through its Tax
 Exempt Organization Search. See the [donor pathways page](/donor-pathways/)
 and the [methodology page](/methodology/) on this site.
+
+This page was compared with 26 U.S.C. §§ 507 to 509, 4940 to 4946, 4966, 6033 and 6104 and 26 C.F.R.
+§ 53.4941(d)-2, as the text read on 23 December 2026 stands. As that text stands, the self-dealing
+tax is 10 percent of the amount involved for each year on the disqualified person and 5 percent on a
+knowing manager, with a second-tier tax of 200 percent, and the tax on net investment income is 1.39
+percent. The description of what Form 990-PF lists was not compared with the form.

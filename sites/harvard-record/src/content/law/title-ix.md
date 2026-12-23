@@ -9,7 +9,6 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/20/1681"
   - label: "Regulations (34 C.F.R. Part 106)"
     url: "https://www.law.cornell.edu/cfr/text/34/part-106"
-checked: "2026-12-22"
 ---
 
 ## What it does
@@ -100,3 +99,7 @@ C.F.R. Part 106. Their source notes record amendments in 2020, 2024 and 2026, so
 text. The statute directs other funding agencies to issue their own rules. For terms used here, see
 the [glossary](/glossary/). For how this site uses such records, see the [methodology
 page](/methodology/).
+
+This page was compared with 20 U.S.C. §§ 1681 to 1689, 34 C.F.R. Part 106 and 34 C.F.R. Part 100, as
+the text read on 23 December 2026 stands. The statements about Supreme Court decisions are not from
+the text read and were not checked against the opinions.

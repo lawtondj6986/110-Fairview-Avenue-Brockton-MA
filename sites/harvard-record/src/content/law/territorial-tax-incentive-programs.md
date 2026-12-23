@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/26/937"
   - label: "26 U.S.C. § 934"
     url: "https://www.law.cornell.edu/uscode/text/26/934"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -91,3 +92,7 @@ income), § 934 (limits on reduction of Virgin Islands tax) and § 937 (residenc
 with regulations under each, including 26 C.F.R. §§ 1.937-1 to 1.937-3. The incentive programs
 themselves are in territorial statutes and agency rules. See the [donor pathways
 page](/donor-pathways/) and the [glossary](/glossary/) on this site.
+
+This page was compared with 26 U.S.C. §§ 932, 933, 934, 937, 6688 and 861(a)(3), as the text read on
+23 December 2026 stands. No territorial statute was read. The statements about territorial programs,
+and the opening statement about worldwide taxation of citizens, are not from the text read.

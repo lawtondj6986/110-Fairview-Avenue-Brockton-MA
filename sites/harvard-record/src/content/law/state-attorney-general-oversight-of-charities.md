@@ -97,3 +97,8 @@ statutes and solicitation act contain the governing text. For Massachusetts, see
 provisions on public charities and on charitable solicitation, and confirm the current chapter
 numbers and text on the legislature's website. See also the [UPMIFA](/law/upmifa/) and [Form
 990](/law/form-990/) explainers.
+
+This page has not been checked against a primary text. No state statute or court decision was among
+the texts read in the check of 23 December 2026, so the statements here remain unconfirmed. The
+federal cross-reference, 26 U.S.C. § 6104(c), was compared with the federal text, as the text read
+on 23 December 2026 stands.

@@ -9,12 +9,11 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/35/202"
   - label: "Regulations (37 C.F.R. Part 401)"
     url: "https://www.law.cornell.edu/cfr/text/37/part-401"
-checked: "2026-12-22"
 ---
 
 ## What it does
 
-The Bayh-Dole Act, as it is popularly known, was enacted in 1980. It sets one policy on who owns
+The Bayh-Dole Act, as it is popularly known, was enacted on December 12, 1980 (Public Law 96-517). It sets one policy on who owns
 an invention made with federal research money by a nonprofit organization or a small business. The
 Act leaves agencies free to let other contractors keep ownership as well, under a
 Statement of Government Patent Policy issued on 18 February 1983 and agency regulations.
@@ -105,3 +104,7 @@ The Act is at 35 U.S.C. §§ 200 to 212. The implementing regulations, issued un
 C.F.R. Part 401, with the standard patent rights clauses in § 401.14. A university's patent policy
 and its technology licensing office's public materials show how it applies these rules. See the
 [glossary](/glossary/) for related terms.
+
+This page was compared with 35 U.S.C. §§ 200 to 212 and 37 C.F.R. Part 401, as the text read on 23
+December 2026 stands. The statements about the Supreme Court decision and about how inventors assign
+rights to universities are not from the text read.

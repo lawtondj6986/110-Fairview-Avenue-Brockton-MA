@@ -9,7 +9,7 @@ links:
     url: "https://www.law.cornell.edu/cfr/text/45/part-164"
   - label: "HHS HIPAA information"
     url: "https://www.hhs.gov/hipaa/index.html"
-checked: "2026-12-22"
+checked: "2026-12-23"
 ---
 
 ## What it does
@@ -78,8 +78,8 @@ It does not override a state law on health privacy that is more stringent than t
 
 The Office for Civil Rights in the Department of Health and Human Services investigates complaints
 and conducts compliance reviews. A matter may be resolved by a corrective action plan, or the
-Department may impose civil money penalties. These fall in four tiers by culpability, and the dollar
-limits are adjusted each year (§ 160.404). State attorneys general may also bring civil actions on
+Department may impose civil money penalties. These fall in four tiers by culpability, and the regulation
+says the dollar amounts are adjusted for inflation (§ 160.404). State attorneys general may also bring civil actions on
 behalf of state residents (42 U.S.C. § 1320d-5(d)). The statute also sets criminal penalties, for
 knowingly obtaining or disclosing identifiable health information in violation of the law (42 U.S.C.
 § 1320d-6).
@@ -104,7 +104,9 @@ The acronym is HIPAA, with one P.
 
 ## Where to read it
 
-The Privacy Rule is in 45 C.F.R. Part 160 and Subparts A and E of Part 164. Several sections,
-including §§ 164.506, 164.512 and 164.514, carry a note of an amendment published on 19 November
-2026 (91 FR 74963), so read the current text. See also the [Common Rule
+The Privacy Rule is in 45 C.F.R. Part 160 and Subparts A and E of Part 164. Several sections of
+Parts 160 and 164 carry a note of an amendment published on 19 November 2026 (91 FR 74962 to
+74968), so read the current text. This page was compared with 45 C.F.R. Parts 160 and 164 and with
+42 U.S.C. §§ 1320d-5 and 1320d-6, as the text read on 23 December 2026 stands. The examples of who
+falls outside the rule are illustrations and are not from the text read. See also the [Common Rule
 explainer](/law/common-rule/).

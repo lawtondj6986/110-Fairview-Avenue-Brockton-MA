@@ -91,3 +91,6 @@ not in the Public Records Law. The Secretary of the Commonwealth publishes a gui
 page describes the law in general terms. Confirm the citations and the current text on the
 Legislature's website before relying on details given here. See the [campus safety
 page](/campus-safety/) and the [sources page](/sources/) on this site.
+
+This page has not been checked against a primary text. The Massachusetts General Laws were not among
+the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
