@@ -1,0 +1,54 @@
+/* ------------------------------------------------------------------
+   Claim ledger. A plain, complete table at any width with scripts off;
+   below 64rem each row is laid out as a card. Loaded only by /ledger/.
+------------------------------------------------------------------- */
+.lx-topic { margin: 0; }
+.lx-topic > .table-wrap { margin-top: 1rem; overflow-x: visible; }
+table.lx { table-layout: fixed; }
+table.lx .c-id { width: 5.25rem; }
+table.lx .c-state { width: 12rem; }
+table.lx .c-grade { width: 4.25rem; }
+table.lx .c-src { width: 11rem; }
+table.lx .c-chk { width: 7.75rem; }
+table.lx th.lg-id a { color: var(--ink); text-decoration: none; display: inline-block; padding-block: 0.15rem; font-variant-numeric: tabular-nums; }
+table.lx th.lg-id a:hover { color: var(--link); text-decoration: underline; }
+table.lx .lg-claim { display: block; font-size: 0.97rem; line-height: 1.5; max-width: 70ch; }
+table.lx .lg-caveat { margin-top: 0.5rem; padding-left: 0.75rem; border-left: 2px solid var(--rule); line-height: 1.5; max-width: 76ch; overflow-wrap: anywhere; }
+table.lx .lg-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1rem; margin-top: 0.55rem; }
+table.lx .lg-tools a { display: inline-block; padding-block: 0.15rem; }
+table.lx .lg-copy { font-size: 0.78rem; min-height: 1.5rem; padding: 0.1rem 0.55rem; }
+table.lx .lg-src a { line-height: 1.35; padding-block: 0.2rem; }
+table.lx .lg-chk { font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.lx tr[data-check='pending'] .lg-chk { color: var(--accent); font-weight: 600; }
+/* The row named in the address. */
+table.lx tr:target > * { background: var(--tint); }
+table.lx tr:target > th { box-shadow: inset 3px 0 0 var(--accent); }
+
+@media (max-width: 63.99rem) {
+  .lx-topic > .table-wrap { border: 0; background: none; border-radius: 0; }
+  table.lx thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  table.lx, table.lx tbody { display: block; width: 100%; }
+  table.lx tr {
+    display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0.6rem 0.75rem;
+    grid-template-areas: 'id state grade' 'main main main' 'src src src' 'chk chk chk';
+    background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 0.85rem 1rem 0.9rem; margin: 0 0 0.75rem;
+  }
+  table.lx th, table.lx td { display: block; border: 0; padding: 0; width: auto; min-width: 0; }
+  table.lx th.lg-id { grid-area: id; font-family: var(--sans); font-size: 0.95rem; }
+  table.lx td.lg-state { grid-area: state; }
+  table.lx td.lg-state .state { white-space: normal; }
+  table.lx td.lg-grade { grid-area: grade; }
+  table.lx td.lg-main { grid-area: main; }
+  table.lx td.lg-src { grid-area: src; border-top: 1px solid var(--rule); padding-top: 0.55rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.9rem; }
+  table.lx td.lg-chk { grid-area: chk; }
+  table.lx td.lg-src::before, table.lx td.lg-chk::before {
+    content: attr(data-label); font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-right: 0.5rem;
+  }
+  table.lx td.lg-src::before { flex-basis: 100%; }
+  table.lx .lg-src a { display: inline-block; }
+  table.lx tr:target { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
+  table.lx tr:target > th { box-shadow: none; }
+}
+@media print {
+  table.lx tr { break-inside: avoid; }
+}

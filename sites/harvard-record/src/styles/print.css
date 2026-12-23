@@ -17,7 +17,12 @@
 
   /* Dropped: navigation, on-page contents, filters, buttons, back-links. */
   .skip, .nav, .toc, .tl-filter, .ledger-filter, .filter-input, .no-print, .print-btn,
-  .refs .back, .footer .cols, .pager, form[role='search'] { display: none !important; }
+  .refs .back, .footer .cols, .pager, form[role='search'], .util, .crumbs, .anchor, .to-top, .tl-count, .chooser { display: none !important; }
+  .tl-filter + .tl-legend { display: flex !important; }
+  .chron h2 { position: static; }
+  /* A closed answer still prints. */
+  details.faq::details-content { content-visibility: visible; display: block; }
+  details.faq summary::after { content: none; }
   .print-only { display: block; }
 
   /* First page: the notice, then the site name, then the page heading. */
@@ -40,7 +45,7 @@
 
   /* Body. */
   .layout, .layout.has-toc { display: block; padding-bottom: 0; }
-  .prose > * { max-width: none; }
+  .prose > *, .briefing-section > *, .tl-body > *, details.faq > :not(summary) { max-width: none; }
   a { color: inherit; text-decoration: none; }
   a.term { text-decoration: none; }
   h1, h2, h3, h4, caption, .callout-title, .tq-topic { break-after: avoid; }

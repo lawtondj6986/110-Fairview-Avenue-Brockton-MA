@@ -5,9 +5,21 @@ import { claims } from '../data/claims';
 import { sources } from '../data/sources';
 import { faq } from '../data/faq';
 import { tools } from '../lib/tools/list';
+import '../styles/index-pages.css';
 const [g, l, gu] = await Promise.all([getCollection('glossary'), getCollection('law'), getCollection('guides')]);
+// The same filing rule as the glossary's own A to Z row.
+const letter = (term: string) => { const c = term.normalize('NFKD').replace(/[^A-Za-z0-9]/g, '').charAt(0).toLowerCase(); return /[a-z]/.test(c) ? c : '0'; };
+const used = new Set(g.map((t) => letter(t.data.term)));
+const alphabet = [...'abcdefghijklmnopqrstuvwxyz'].filter((c) => used.has(c));
 ---
 <Base title="Reference" description="Glossary, law explainers, practical guides, the claim ledger and the source register." eyebrow="Reference" lede="The working material behind the site, and general reference to help you read any university’s public record." toc={false} article={false}>
+  <form class="lbar lbar-one lbar-static ref-filter full no-print" data-lf data-items=".cards > li" data-noun="section|sections" hidden aria-label="Filter the sections">
+    <div class="lbar-q">
+      <label for="rf-q">Filter sections</label>
+      <input id="rf-q" name="q" type="search" class="filter-input" placeholder="For example: sources, law, print" autocomplete="off" />
+    </div>
+    <p class="lbar-count"><span class="lf-count" data-lf-count role="status" aria-live="polite"></span> <button type="button" class="lbar-clear" data-lf-clear hidden>Show all sections</button></p>
+  </form>
   <ul class="cards full">
     <li><a class="card" href="/briefing/"><h2>The record on one page</h2><p>The key documented points with their evidence states and caveats, ready to print.</p><span class="more">Printable briefing</span></a></li>
     <li><a class="card" href="/ledger/"><h2>Claim ledger</h2><p>Every factual claim the site makes, with its evidence state, grade, sources and caveats.</p><span class="more">{claims.length} claims</span></a></li>
@@ -21,4 +33,12 @@ const [g, l, gu] = await Promise.all([getCollection('glossary'), getCollection('
     <li><a class="card" href="/search/"><h2>Search</h2><p>Search pages, glossary terms, explainers, guides, claims and sources.</p><span class="more">Whole site</span></a></li>
     <li><a class="card" href="/updates/"><h2>Update log</h2><p>Every edition, update and correction, newest first.</p><span class="more">Also available as a feed</span></a></li>
   </ul>
+  <p class="lf-empty" data-lf-empty hidden>No section matches. The <a href="/search/">search page</a> covers the whole site.</p>
+  <nav class="ref-az full no-print" aria-label="Glossary, A to Z" data-lf-reveal hidden>
+    <p class="legend-h">Glossary, A to Z</p>
+    <div class="az">
+      {alphabet.map((c) => <a class="chip" href={`/glossary/?letter=${c}`} aria-label={`Glossary terms beginning with ${c.toUpperCase()}`}>{c.toUpperCase()}</a>)}
+    </div>
+  </nav>
+  <script src="../scripts/filter-page.ts"></script>
 </Base>

@@ -1,9 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
+import '../../styles/index-pages.css';
 import { getCollection } from 'astro:content';
 const terms = (await getCollection('glossary')).sort((a, b) => a.data.term.localeCompare(b.data.term));
 const cats = [...new Set(terms.map((t) => t.data.category))].sort();
 const slug = (t: string) => t.toLowerCase().replace(/[^a-z]+/g, '-');
+// The letter an entry files under: its first letter, or "0" for a term that begins with a digit.
+const letter = (term: string) => { const c = term.normalize('NFKD').replace(/[^A-Za-z0-9]/g, '').charAt(0).toLowerCase(); return /[a-z]/.test(c) ? c : '0'; };
+const alphabet = [...'abcdefghijklmnopqrstuvwxyz'];
+const hasDigits = terms.some((t) => letter(t.data.term) === '0');
 ---
 <Base
   title="Glossary"
@@ -11,17 +16,23 @@ const slug = (t: string) => t.toLowerCase().replace(/[^a-z]+/g, '-');
   eyebrow="Reference"
   lede={`${terms.length} terms in plain language, grouped by subject. Definitions are general reference and describe how these things usually work in the United States.`}
 >
-  <p class="full">
-    <label class="sans small" for="gq" style="display:block;font-weight:600;margin-bottom:.3rem">Filter terms</label>
-    <input id="gq" type="search" placeholder="Type to filter, for example “consent”" autocomplete="off" class="filter-input" />
-    <span id="gcount" class="sans small muted" aria-live="polite"></span>
-  </p>
+  <form class="lbar lbar-one full no-print" data-lf data-items="[data-term]" data-groups="[data-cat]" data-noun="term|terms" hidden aria-label="Filter the terms">
+    <div class="lbar-q">
+      <label for="gq">Filter terms</label>
+      <input id="gq" name="q" type="search" placeholder="Type to filter, for example “consent”" autocomplete="off" class="filter-input" />
+    </div>
+    <div class="az" role="group" aria-label="Show terms that begin with a letter">
+      {hasDigits && <button type="button" class="chip" data-lf-letter="0" aria-pressed="false" aria-label="Terms beginning with a number">0–9</button>}
+      {alphabet.map((l) => <button type="button" class="chip" data-lf-letter={l} aria-pressed="false" aria-label={`Terms beginning with ${l.toUpperCase()}`}>{l.toUpperCase()}</button>)}
+    </div>
+    <p class="lbar-count"><span id="gcount" class="lf-count" data-lf-count role="status" aria-live="polite"></span> <button type="button" class="lbar-clear" data-lf-clear hidden>Show all terms</button></p>
+  </form>
   {cats.map((c) => (
-    <section data-cat>
+    <section class="full" data-cat>
       <h2 id={slug(c)}>{c}</h2>
-      <dl class="terms full">
+      <dl class="terms gx">
         {terms.filter((t) => t.data.category === c).map((t) => (
-          <div data-term={`${t.data.term} ${t.data.aliases.join(' ')} ${t.data.short}`.toLowerCase()}>
+          <div data-term data-letter={letter(t.data.term)} data-aliases={t.data.aliases.length ? t.data.aliases.join(' ') : undefined}>
             <dt><a href={`/glossary/${t.id}/`}>{t.data.term}</a></dt>
             <dd>{t.data.short}</dd>
           </div>
@@ -29,16 +40,6 @@ const slug = (t: string) => t.toLowerCase().replace(/[^a-z]+/g, '-');
       </dl>
     </section>
   ))}
-  <script>
-    const q = document.getElementById('gq') as HTMLInputElement | null;
-    const out = document.getElementById('gcount');
-    const rows = [...document.querySelectorAll<HTMLElement>('[data-term]')];
-    q?.addEventListener('input', () => {
-      const v = q.value.trim().toLowerCase();
-      let n = 0;
-      rows.forEach((r) => { const hit = !v || r.dataset.term!.includes(v); r.hidden = !hit; if (hit) n++; });
-      document.querySelectorAll<HTMLElement>('[data-cat]').forEach((s) => { s.hidden = !s.querySelector('[data-term]:not([hidden])'); });
-      if (out) out.textContent = v ? `${n} of ${rows.length} terms` : '';
-    });
-  </script>
+  <p class="lf-empty" data-lf-empty hidden>No terms match. Try a shorter word, or choose “Show all terms”.</p>
+  <script src="../../scripts/filter-page.ts"></script>
 </Base>

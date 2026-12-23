@@ -1,0 +1,35 @@
+/** Claim ledger: filters, a sticky bar, and a "copy link" button on every row. The table is complete without this file. */
+import { initFilter, revealTarget, trackBarHeight, initFold, initCopy } from './list-filter';
+
+const form = document.querySelector<HTMLFormElement>('[data-lf]');
+if (form) {
+  const handle = initFilter(form, {
+    // A search runs over the reference, the claim, the caveat and the full names of the publishers.
+    text: (row) => {
+      const part = (sel: string) => row.querySelector(sel)?.textContent ?? '';
+      const pubs = [...row.querySelectorAll<HTMLElement>('.lg-src a')].map((a) => a.dataset.pub ?? (a.textContent ?? '').replace(/, \d{4}$/, ''));
+      return `${row.id} ${part('.lg-claim')} ${part('.lg-caveat').replace(/^Caveat: /, '')} ${pubs.join(' ')}`;
+    },
+  });
+  initFold(form);
+  trackBarHeight(form);
+  revealTarget(handle);
+  initCopy();
+
+  // One button per row, added here so that a reader without scripts is not shown a button that does nothing.
+  for (const row of handle.items) {
+    const tools = row.querySelector('.lg-tools');
+    if (!tools) continue;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'lg-copy';
+    b.dataset.copy = `#${row.id}`;
+    b.textContent = 'Copy link';
+    b.setAttribute('aria-label', `Copy link to row ${row.id}`);
+    tools.append(b);
+  }
+
+  // The legend starts open; on a phone it starts closed so the first rows are not pushed far down the page.
+  const legend = document.querySelector<HTMLDetailsElement>('[data-legend]');
+  if (legend && window.matchMedia('(max-width: 47.99rem)').matches) legend.open = false;
+}

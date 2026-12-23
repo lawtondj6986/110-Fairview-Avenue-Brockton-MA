@@ -3,19 +3,26 @@ import Base from '../layouts/Base.astro';
 import Grade from '../components/Grade.astro';
 import State from '../components/State.astro';
 import Callout from '../components/Callout.astro';
+import '../styles/index-pages.css';
+import '../styles/ledger.css';
 import { claims } from '../data/claims';
 import { sources } from '../data/sources';
+import { grades, states, type Grade as G, type EvidenceState } from '../data/grades';
+import { pageTitles } from '../lib/usage';
 const topics = [...new Set(claims.map((c) => c.topic))];
 const slug = (t: string) => t.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 const count = (s: string) => claims.filter((c) => c.state === s).length;
 const pending = claims.filter((c) => !c.checked).length;
+const stateOrder: EvidenceState[] = ['verified', 'activity', 'intent', 'none'];
+const gradeOrder = Object.keys(grades) as G[];
 ---
 <Base
   title="Claim ledger"
   description="Every factual claim the site makes, one row each, with its evidence state, reliability grade, sources, caveats and verification status."
   eyebrow="Reference"
   lede={`The ${claims.length} factual claims behind the site’s pages, one row each. Each row shows how strong the evidence is, what it rests on, and the limits that should travel with it.`}
-  reviewed="2026-12-22"
+  reviewed="2026-12-23"
+  toc={false}
 >
   <ul class="figures full">
     <li><span class="num">{claims.length}</span><span class="lbl">Claims in the ledger</span></li>
@@ -29,59 +36,96 @@ const pending = claims.filter((c) => !c.checked).length;
   </Callout>
   <p class="small sans">Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. The JSON file opens with a notice; the CSV file is data only, and the same notice applies to it: this site is independent and not affiliated with Harvard University, and each claim should be read with the response printed beside it on the site. How to read the columns: <a href="/methodology/">methodology</a>.</p>
 
-  <form class="ledger-filter full" data-ledger-filter hidden aria-label="Filter the claims">
-    <div>
+  <details class="legend full" open data-legend>
+    <summary>Key to the evidence states and grades</summary>
+    <div class="legend-cols">
+      <div>
+        <p class="legend-h">Evidence state</p>
+        <dl>
+          {stateOrder.map((s) => <div><dt><State s={s} /></dt><dd>{states[s].definition}</dd></div>)}
+        </dl>
+      </div>
+      <div>
+        <p class="legend-h">Reliability grade</p>
+        <dl>
+          {gradeOrder.map((g) => <div><dt><Grade g={g} link={false} /> {grades[g].label}</dt><dd>{grades[g].definition}</dd></div>)}
+        </dl>
+      </div>
+    </div>
+  </details>
+
+  <nav class="jump full no-print" aria-label="Topics in the ledger">
+    <span class="jump-h" aria-hidden="true">Topics</span>
+    <ul>
+      {topics.map((t) => <li><a href={`#${slug(t)}`}>{t} <span class="chip-n">{claims.filter((c) => c.topic === t).length}</span></a></li>)}
+    </ul>
+  </nav>
+
+  <form class="lbar full no-print" data-lf data-items="[data-claim]" data-groups="[data-topic-section]" data-noun="claim|claims" hidden aria-label="Filter the claims">
+    <div class="lbar-q">
       <label for="lf-q">Search claims</label>
-      <input id="lf-q" type="search" class="filter-input" placeholder="A word, name or figure" autocomplete="off" />
+      <input id="lf-q" name="q" type="search" class="filter-input" placeholder="A word, name or figure" autocomplete="off" />
     </div>
-    <div>
-      <label for="lf-state">Evidence state</label>
-      <select id="lf-state">
-        <option value="">All states</option>
-        <option value="verified">Verified implementation</option>
-        <option value="activity">Documented activity</option>
-        <option value="intent">Stated intent</option>
-        <option value="none">Statement of absence</option>
-      </select>
+    <button type="button" class="lbar-more" data-lf-more aria-expanded="false" aria-controls="lf-panel">Filters</button>
+    <div class="lbar-panel" id="lf-panel" data-lf-panel>
+      <div>
+        <label for="lf-topic">Topic</label>
+        <select id="lf-topic" name="topic">
+          <option value="">All topics</option>
+          {topics.map((t) => <option value={slug(t)}>{t}</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="lf-state">Evidence state</label>
+        <select id="lf-state" name="state">
+          <option value="">All states</option>
+          <option value="verified">Verified implementation</option>
+          <option value="activity">Documented activity</option>
+          <option value="intent">Stated intent</option>
+          <option value="none">Statement of absence</option>
+        </select>
+      </div>
+      <div>
+        <label for="lf-grade">Grade</label>
+        <select id="lf-grade" name="grade">
+          <option value="">All grades</option>
+          {gradeOrder.map((g) => <option value={g}>{g}</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="lf-check">Checked</label>
+        <select id="lf-check" name="check">
+          <option value="">Any</option>
+          <option value="checked">Checked</option>
+          <option value="pending">Pending</option>
+        </select>
+      </div>
     </div>
-    <div>
-      <label for="lf-grade">Grade</label>
-      <select id="lf-grade">
-        <option value="">All grades</option>
-        {['A1', 'A2', 'B1', 'B2'].map((g) => <option value={g}>{g}</option>)}
-      </select>
-    </div>
-    <div>
-      <label for="lf-topic">Topic</label>
-      <select id="lf-topic">
-        <option value="">All topics</option>
-        {topics.map((t) => <option value={slug(t)}>{t}</option>)}
-      </select>
-    </div>
-    <p class="lf-count" aria-live="polite"></p>
+    <p class="lbar-count"><span class="lf-count" data-lf-count role="status" aria-live="polite"></span> <button type="button" class="lbar-clear" data-lf-clear hidden>Clear filters</button></p>
   </form>
+  <p class="visually-hidden" data-copy-status role="status" aria-live="polite"></p>
 
   {topics.map((t) => (
-    <section data-topic-section={slug(t)}>
+    <section class="full lx-topic" data-topic-section={slug(t)}>
       <h2 id={slug(t)}>{t}</h2>
-      <div class="table-wrap full">
-        <table class="stack">
-          <thead><tr><th>Ref.</th><th>Claim</th><th>State</th><th>Grade</th><th>Sources</th><th>Checked</th></tr></thead>
+      <div class="table-wrap">
+        <table class="lx">
+          <thead><tr><th class="c-id">Ref.</th><th>Claim</th><th class="c-state">State</th><th class="c-grade">Grade</th><th class="c-src">Sources</th><th class="c-chk">Checked</th></tr></thead>
           <tbody>
             {claims.filter((c) => c.topic === t).map((c) => (
-              <tr id={c.id} data-claim data-state={c.state} data-grade={c.grade} data-topic={slug(t)}>
-                <th class="lg-id">{c.id}</th>
-                <td data-label="Claim">
+              <tr id={c.id} data-claim data-state={c.state} data-grade={c.grade} data-topic={slug(t)} data-check={c.checked ? 'checked' : 'pending'}>
+                <th class="lg-id"><a href={`#${c.id}`} title={`Link to row ${c.id}`}>{c.id}</a></th>
+                <td data-label="Claim" class="lg-main">
                   <span class="lg-claim">{c.claim}</span>
                   {c.caveat && <span class="small muted lg-sub lg-caveat">Caveat: {c.caveat}</span>}
-                  <span class="small sans lg-sub"><a href={c.page}>Where it appears</a></span>
+                  <span class="small sans lg-sub lg-tools"><span>Where it appears: <a href={c.page}>{pageTitles[c.page] ?? c.page}</a></span></span>
                 </td>
-                <td data-label="State"><State s={c.state} /></td>
-                <td data-label="Grade"><Grade g={c.grade} /></td>
+                <td data-label="State" class="lg-state"><State s={c.state} /></td>
+                <td data-label="Grade" class="lg-grade"><Grade g={c.grade} /></td>
                 <td data-label="Sources" class="lg-src">
                   {c.sources.map((id) => <a href={`/sources/${id}/`} data-pub={sources[id].publisher.includes(',') ? sources[id].publisher : undefined}>{sources[id].publisher.split(',')[0]}{sources[id].date ? `, ${sources[id].date!.slice(0, 4)}` : ''}</a>)}
                 </td>
-                <td data-label="Checked" class="small sans">{c.checked ?? 'Pending'}</td>
+                <td data-label="Checked" class="small sans lg-chk">{c.checked ?? 'Pending'}</td>
               </tr>
             ))}
           </tbody>
@@ -89,60 +133,7 @@ const pending = claims.filter((c) => !c.checked).length;
       </div>
     </section>
   ))}
-  <p class="lf-empty" hidden>No claims match these filters.</p>
+  <p class="lf-empty" data-lf-empty hidden>No claims match these filters.</p>
 
-  <script>
-    // Progressive enhancement: without JavaScript the full ledger is shown.
-    const form = document.querySelector<HTMLFormElement>('[data-ledger-filter]');
-    if (form) {
-      form.hidden = false;
-      const q = form.querySelector<HTMLInputElement>('#lf-q')!;
-      const st = form.querySelector<HTMLSelectElement>('#lf-state')!;
-      const gr = form.querySelector<HTMLSelectElement>('#lf-grade')!;
-      const tp = form.querySelector<HTMLSelectElement>('#lf-topic')!;
-      const count = form.querySelector<HTMLElement>('.lf-count')!;
-      const empty = document.querySelector<HTMLElement>('.lf-empty')!;
-      const rows = [...document.querySelectorAll<HTMLElement>('[data-claim]')];
-      const sections = [...document.querySelectorAll<HTMLElement>('[data-topic-section]')];
-      const params = new URLSearchParams(location.search);
-      q.value = params.get('q') ?? '';
-      st.value = params.get('state') ?? '';
-      gr.value = params.get('grade') ?? '';
-      tp.value = params.get('topic') ?? '';
-      // The text a search runs over is the reference, the claim, the caveat and the full publisher names,
-      // read from the row itself so that it is not printed twice in the page.
-      const text = new Map<HTMLElement, string>();
-      for (const r of rows) {
-        const part = (sel: string) => r.querySelector(sel)?.textContent ?? '';
-        const pubs = [...r.querySelectorAll<HTMLElement>('.lg-src a')].map((a) => a.dataset.pub ?? (a.textContent ?? '').replace(/, \d{4}$/, ''));
-        text.set(r, `${r.id} ${part('.lg-claim')} ${part('.lg-caveat').replace(/^Caveat: /, '')} ${pubs.join(' ')}`.toLowerCase());
-      }
-      const apply = () => {
-        const terms = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-        let n = 0;
-        for (const r of rows) {
-          const d = r.dataset;
-          const hit = (!st.value || d.state === st.value) && (!gr.value || d.grade === gr.value)
-            && (!tp.value || d.topic === tp.value) && terms.every((t) => text.get(r)!.includes(t));
-          r.hidden = !hit;
-          if (hit) n++;
-        }
-        for (const s of sections) s.hidden = !s.querySelector('[data-claim]:not([hidden])');
-        const active = Boolean(terms.length || st.value || gr.value || tp.value);
-        count.textContent = active ? `Showing ${n} of ${rows.length} claims` : `${rows.length} claims`;
-        empty.hidden = n > 0;
-        const next = new URLSearchParams();
-        if (q.value.trim()) next.set('q', q.value.trim());
-        if (st.value) next.set('state', st.value);
-        if (gr.value) next.set('grade', gr.value);
-        if (tp.value) next.set('topic', tp.value);
-        const qs = next.toString();
-        history.replaceState(null, '', qs ? `?${qs}${location.hash}` : location.pathname + location.hash);
-      };
-      form.addEventListener('submit', (e) => e.preventDefault());
-      form.addEventListener('input', apply);
-      form.addEventListener('change', apply);
-      apply();
-    }
-  </script>
+  <script src="../scripts/ledger.ts"></script>
 </Base>

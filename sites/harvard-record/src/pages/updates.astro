@@ -1,13 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
 import { updates } from '../data/updates';
+import { formatDate } from '../lib/citations';
 ---
 <Base title="Update log" description="A public record of every edition, update and correction made to this site." eyebrow="Standards" lede="Every substantive change to the site is listed here, newest first. Corrections state what was wrong." toc={false}>
   <p class="small sans">Subscribe: <a href="/updates.xml">RSS feed</a></p>
-  <div class="table-wrap full">
-    <table class="stack">
-      <thead><tr><th>Date</th><th>Type</th><th>Change</th></tr></thead>
-      <tbody>{updates.map((u) => (<tr><th><time datetime={u.date}>{u.date}</time></th><td data-label="Type">{u.kind}</td><td data-label="Change">{u.text}</td></tr>))}</tbody>
-    </table>
-  </div>
+  <ol class="log full">
+    {updates.map((u) => (
+      <li>
+        <div class="log-head"><time datetime={u.date}>{formatDate(u.date)}</time><span class={`kind kind-${u.kind.toLowerCase()}`}>{u.kind}</span></div>
+        <p>{u.text}</p>
+      </li>
+    ))}
+  </ol>
 </Base>

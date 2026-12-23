@@ -32,8 +32,9 @@ const years = [...new Set(all.map((e) => e.iso.slice(0, 4)))];
   description="Every dated event on the site in one list, from the earliest contacts in the early 1990s to the most recent institutional response, each with its sources and evidence state."
   eyebrow="Overview"
   lede={`${all.length} dated events from across the site in a single list. Each keeps its sources and its evidence state.`}
-  reviewed="2026-12-22"
+  reviewed="2026-12-23"
   terms
+  tocColumns
 >
   <Callout title="How to read the dates" plain>
     <p>
@@ -41,42 +42,38 @@ const years = [...new Set(all.map((e) => e.iso.slice(0, 4)))];
       source allows and no more precisely. The track shows which page carries the detail.
     </p>
   </Callout>
-  <p class="sans small full" data-chron-filter hidden>
-    <label for="chron-kind" style="font-weight:600">Show</label>
-    <select id="chron-kind" class="filter-input" style="max-width:16rem;display:inline-block;margin-left:.5rem">
-      <option value="">All events</option>
-      {Object.entries(kinds).map(([k, v]) => <option value={k}>{v}</option>)}
-    </select>
-  </p>
+  <div class="full chron" data-timeline="chronology">
+    <div class="tl-controls">
+      <div class="tl-filter" role="group" aria-label="Filter the chronology" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        {Object.entries(kinds).map(([k, v]) => <button type="button" data-filter={k} aria-pressed="false"><i class={`k-${k}`} aria-hidden="true"></i>{v}</button>)}
+      </div>
+      <ul class="tl-legend" aria-hidden="true">
+        {Object.entries(kinds).map(([k, v]) => <li><i class={`k-${k}`}></i>{v}</li>)}
+      </ul>
+      <p class="tl-count" aria-live="polite"></p>
+    </div>
 
-  {years.map((y) => (
-    <section data-year>
-      <h2 id={`y${y}`}>{y}</h2>
-      <ol class="timeline">
-        {all.filter((e) => e.iso.startsWith(y)).map((e) => (
-          <li data-kind={e.kind}>
-            <time datetime={e.iso}>{e.date}</time>
-            <h3>{e.title}</h3>
-            <p><Fragment set:html={e.body} />{e.cites.map((c) => <Cite id={c.id} loc={c.loc} />)}</p>
-            <div class="tl-tags">
-              <span class="tl-kind">{kinds[e.kind]}</span>
-              {e.state && <State s={e.state} />}
-              <a href={e.href}>{e.track}</a>
-            </div>
-          </li>
-        ))}
-      </ol>
-    </section>
-  ))}
-  <script>
-    const wrap = document.querySelector<HTMLElement>('[data-chron-filter]');
-    const sel = document.querySelector<HTMLSelectElement>('#chron-kind');
-    if (wrap && sel) {
-      wrap.hidden = false;
-      sel.addEventListener('change', () => {
-        document.querySelectorAll<HTMLElement>('.timeline > li').forEach((li) => { li.hidden = Boolean(sel.value) && li.dataset.kind !== sel.value; });
-        document.querySelectorAll<HTMLElement>('[data-year]').forEach((s) => { s.hidden = !s.querySelector('.timeline > li:not([hidden])'); });
-      });
-    }
-  </script>
+    {years.map((y) => (
+      <section data-year>
+        <h2 id={`y${y}`}>{y}</h2>
+        <ol class="timeline" aria-label={`Events of ${y}`}>
+          {all.filter((e) => e.iso.startsWith(y)).map((e) => (
+            <li data-kind={e.kind}>
+              <time datetime={e.iso}>{e.date}</time>
+              <div class="tl-body">
+                <h3>{e.title}</h3>
+                <p><Fragment set:html={e.body} />{e.cites.map((c) => <Cite id={c.id} loc={c.loc} />)}</p>
+                <div class="tl-tags">
+                  <span class="tl-kind">{kinds[e.kind]}</span>
+                  {e.state && <State s={e.state} />}
+                  <a href={e.href}>{e.track}</a>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
 </Base>

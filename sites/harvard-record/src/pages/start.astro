@@ -45,14 +45,26 @@ const paths = [
   },
 ];
 ---
-<Base title="Start here" description="Reading paths through the site for prospective students, current students, alumni and researchers." eyebrow="Overview" lede="Four short reading paths, depending on why you are here. Each takes about fifteen minutes." article={false}>
-  {paths.map((p) => (
-    <>
-      <h2 id={p.id}>{p.who}</h2>
-      <p>{p.intro}</p>
-      <ol class="path full">
-        {p.steps.map(([href, title, note]) => <li><a href={href}>{title}</a><span>{note}</span></li>)}
-      </ol>
-    </>
-  ))}
+<Base title="Start here" description="Reading paths through the site for prospective students, current students, alumni and researchers." eyebrow="Overview" lede="Four short reading paths, depending on why you are here. Each takes about fifteen minutes." article={false} toc={false}>
+  <nav class="chooser full" aria-label="Choose a reading path">
+    <ul>
+      {paths.map((p) => <li><a href={`#${p.id}`}><b>{p.who}</b><span>{p.steps.length} pages</span></a></li>)}
+    </ul>
+  </nav>
+  <p class="small sans muted">
+    Not sure where to begin? <a href="/briefing/">The record on one page</a> gives the shape of the record,
+    the <a href="/chronology/">chronology</a> puts every dated event in one list, and
+    the <a href="/methodology/">methodology</a> explains how sources are graded.
+  </p>
+  <div class="paths full">
+    {paths.map((p) => (
+      <section aria-labelledby={p.id}>
+        <h2 id={p.id}>{p.who}</h2>
+        <p>{p.intro}</p>
+        <ol class="path">
+          {p.steps.map(([href, title, note]) => <li><a href={href}>{title}</a><span>{note}</span></li>)}
+        </ol>
+      </section>
+    ))}
+  </div>
 </Base>

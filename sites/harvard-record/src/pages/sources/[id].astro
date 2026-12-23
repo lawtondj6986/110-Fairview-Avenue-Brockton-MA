@@ -3,11 +3,14 @@ import Base from '../../layouts/Base.astro';
 import Grade from '../../components/Grade.astro';
 import State from '../../components/State.astro';
 import Callout from '../../components/Callout.astro';
+import '../../styles/index-pages.css';
 import { sources } from '../../data/sources';
 import { grades } from '../../data/grades';
 import { claims } from '../../data/claims';
 import { buildUsage } from '../../lib/usage';
 import { formatDate } from '../../lib/citations';
+import { referenceText } from '../../lib/tools/citation';
+import { toBibtex } from '../../lib/export';
 
 export function getStaticPaths() {
   return Object.keys(sources).map((id) => ({ params: { id } }));
@@ -17,6 +20,9 @@ const s = sources[id];
 const usage = buildUsage()[id] ?? [];
 const supported = claims.filter((c) => c.sources.includes(id));
 const host = s.url ? new URL(s.url).hostname.replace(/^www\./, '') : undefined;
+const status = s.checked ? 'checked' : s.unreadable ? 'unreadable' : 'pending';
+const statusLabel = { checked: 'Checked', unreadable: 'Could not be opened', pending: 'Pending check' }[status];
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 ---
 <Base
   title={s.title}
@@ -26,18 +32,31 @@ const host = s.url ? new URL(s.url).hostname.replace(/^www\./, '') : undefined;
   toc={false}
   noindex
 >
-  <div class="table-wrap full">
-    <table class="stack">
-      <tbody>
-        <tr><th>Publisher</th><td>{s.publisher}</td></tr>
-        {s.author && <tr><th>Author</th><td>{s.author}</td></tr>}
-        <tr><th>Date</th><td>{formatDate(s.date) || 'Undated or recurring'}</td></tr>
-        <tr><th>Grade</th><td><Grade g={s.grade} /> {grades[s.grade].label}</td></tr>
-        <tr><th>Original</th><td>{s.url ? <a href={s.url} rel="noopener external">Open the original at {host}</a> : 'No link recorded'}</td></tr>
-        <tr><th>Verification</th><td>{s.checked ? `Checked against the original on ${formatDate(s.checked)}` : s.unreadable ? `Not yet checked. ${s.unreadable}` : 'Pending check: not yet re-read against the original.'}</td></tr>
-      </tbody>
-    </table>
-  </div>
+  <p class="sx-bib">
+    {s.author && <>{s.author}. </>}<cite>{s.title}</cite>. {s.publisher}{s.date && <>, {formatDate(s.date)}</>}.
+    <span class="sx-open">{s.url ? <a href={s.url} rel="noopener external">Open the original at {host}</a> : 'No link recorded'}</span>
+  </p>
+
+  <dl class="sx-facts full">
+    <div>
+      <dt>Grade</dt>
+      <dd><span class="sx-strong"><Grade g={s.grade} /> {grades[s.grade].label}</span><span class="sx-meaning">{grades[s.grade].definition}</span></dd>
+    </div>
+    <div>
+      <dt>Verification</dt>
+      <dd><span class="sx-strong"><span class={`sx-status is-${status}`}>{statusLabel}</span></span><span class="sx-meaning">{s.checked ? `Checked against the original on ${formatDate(s.checked)}` : s.unreadable ? `Not yet checked. ${s.unreadable}` : 'Pending check: not yet re-read against the original.'}</span></dd>
+    </div>
+    <div>
+      <dt>Used on this site</dt>
+      <dd><span class="sx-strong"><a href="#cited-on">{plural(usage.length, 'page', 'pages')}</a> · <a href="#claims">{plural(supported.length, 'ledger claim', 'ledger claims')}</a></span><span class="sx-meaning">Subject: {s.topic}. Register entry: <a href={`/sources/#${id}`}>{id}</a></span></dd>
+    </div>
+  </dl>
+
+  <dl class="sx-meta">
+    <dt>Publisher</dt><dd>{s.publisher}</dd>
+    {s.author && <><dt>Author</dt><dd>{s.author}</dd></>}
+    <dt>Date</dt><dd>{formatDate(s.date) || 'Undated or recurring'}</dd>
+  </dl>
   {s.note && <Callout title="Note on this source" plain><p>{s.note}</p></Callout>}
 
   <h2 id="cited-on">Where it is cited</h2>
@@ -48,13 +67,13 @@ const host = s.url ? new URL(s.url).hostname.replace(/^www\./, '') : undefined;
   <h2 id="claims">Claims that rest on it</h2>
   {supported.length ? (
     <div class="table-wrap full">
-      <table class="stack">
-        <thead><tr><th>Ref.</th><th>Claim</th><th>Evidence state</th></tr></thead>
+      <table class="stack sx-claims">
+        <thead><tr><th class="c-id">Ref.</th><th>Claim</th><th class="c-state">Evidence state</th></tr></thead>
         <tbody>
           {supported.map((c) => (
             <tr>
-              <th style="white-space:nowrap"><a href={`/ledger/#${c.id}`}>{c.id}</a></th>
-              <td data-label="Claim">{c.claim}{c.caveat && <span class="small muted" style="display:block;margin-top:.25rem">{c.caveat}</span>}</td>
+              <th><a href={`/ledger/#${c.id}`}>{c.id}</a></th>
+              <td data-label="Claim">{c.claim}{c.caveat && <span class="sx-caveat">{c.caveat}</span>}</td>
               <td data-label="Evidence state"><State s={c.state} /></td>
             </tr>
           ))}
@@ -63,5 +82,18 @@ const host = s.url ? new URL(s.url).hostname.replace(/^www\./, '') : undefined;
     </div>
   ) : <p>No ledger claim lists this source directly. It is used for context or corroboration.</p>}
 
+  <h2 id="how-to-cite">How to cite</h2>
+  <p>Cite the original, not this page. The two forms below are built from the register entry above; the first is the form this site’s reference lists use, with the grade first.</p>
+  <div class="cite-box">
+    <div class="cite-head"><span id="cite-ref-h">Reference</span> <button type="button" class="copy-btn" data-copy-from="#cite-ref" data-copied="Reference" data-js-only hidden>Copy</button></div>
+    <p id="cite-ref">{referenceText(s)}</p>
+  </div>
+  <div class="cite-box">
+    <div class="cite-head"><span id="cite-bib-h">BibTeX</span> <button type="button" class="copy-btn" data-copy-from="#cite-bib" data-copied="BibTeX entry" data-js-only hidden>Copy</button></div>
+    <pre id="cite-bib" tabindex="0" role="region" aria-labelledby="cite-bib-h">{toBibtex(id, s)}</pre>
+  </div>
+  <p class="visually-hidden" data-copy-status role="status" aria-live="polite"></p>
+
   <p class="small sans"><a href="/sources/">Back to the full register</a></p>
+  <script src="../../scripts/source-page.ts"></script>
 </Base>

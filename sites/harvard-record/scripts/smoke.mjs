@@ -108,6 +108,7 @@ for (const [label, viewport] of [['phone', { width: 390, height: 800 }], ['deskt
   const terms = await page.locator('[data-term]').count();
   if (terms) {
     await page.fill('#gq', 'consent');
+    await page.waitForTimeout(400); // the filter waits briefly for typing to stop
     const hits = await page.locator('[data-term]:visible').count();
     if (!(hits > 0 && hits < terms)) fail(label, `glossary filter showed ${hits} of ${terms}`);
   }

@@ -23,8 +23,9 @@ interface Props {
   terms?: boolean;        // link the first mention of each glossary term to its definition
   termExclude?: string[]; // glossary ids not to link on this page
   noindex?: boolean;      // ask search engines not to index the page (source record pages)
+  tocColumns?: boolean;   // set the on-page contents in columns: for a long list of short entries, such as years
 }
-const { title, description: rawDescription, eyebrow, lede, reviewed, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false } = Astro.props;
+const { title, description: rawDescription, eyebrow, lede, reviewed, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
 
 // Every description ends with the non-affiliation sentence, so that it travels with search results and link previews.
 const TAIL = 'Independent; not affiliated with Harvard University.';
@@ -55,7 +56,8 @@ if (terms) {
 }
 // A marker that directly follows another gets a separating comma. CSS alone cannot tell "directly follows"
 // from "is the next element after some text", so the layout marks the run here.
-body = body.replace(/<\/sup>(\s*)<sup class="cite"/g, '</sup>$1<sup class="cite seq"');
+// The white space between the two is replaced by a break opportunity, so the comma sits against the number before it.
+body = body.replace(/<\/sup>\s*<sup class="cite"/g, '</sup><wbr><sup class="cite seq"');
 // Tables: every header cell says whether it heads a column or a row, and a table with no caption takes its
 // name from the heading it sits under, so a screen reader announces what the table is.
 {
@@ -70,6 +72,23 @@ body = body.replace(/<\/sup>(\s*)<sup class="cite"/g, '</sup>$1<sup class="cite 
       t = t.replace(/^<table/, lastHeading ? `<table aria-labelledby="${lastHeading}"` : `<table aria-label="${title.replace(/"/g, '&quot;')}"`);
     }
     return t;
+  });
+}
+// Section anchors: each h2 and h3 that has an id gets an empty link to itself, shown on hover by the stylesheet.
+// It is hidden from assistive technology and from the tab order (the contents list does that job), and it is
+// never placed inside another link.
+{
+  let inLink = 0;
+  let pending: string | null = null;
+  body = body.replace(/<a\b[^>]*>|<\/a>|<h[23]\b[^>]*\sid="([^"]+)"[^>]*>|<\/h[23]>/g, (m: string, id?: string) => {
+    if (id !== undefined) { pending = inLink ? null : id; return m; }
+    if (m.startsWith('</h')) {
+      const a = pending && !inLink ? `<a class="anchor" href="#${pending}" aria-hidden="true" tabindex="-1"></a>` : '';
+      pending = null;
+      return a + m;
+    }
+    inLink = m === '</a>' ? Math.max(0, inLink - 1) : inLink + 1;
+    return m;
   });
 }
 const headings = toc ? [...found] : [];
@@ -134,6 +153,24 @@ const graph: Record<string, unknown>[] = [
 const jsonld = { '@context': 'https://schema.org', '@graph': graph };
 const ogAlt = 'Harvard and Jeffrey Epstein: what the public record shows. Harvard Public Record Project, not affiliated with Harvard University.';
 const hasAside = Astro.slots.has('head-aside');
+
+// ---- Navigation: the record pages in one row, the pages about the site in a second, smaller group ----
+const utilHrefs = ['/reference/', '/methodology/', '/about/'];
+const recordNav = nav.filter((n) => !utilHrefs.includes(n.href));
+const utilNav = [
+  { href: '/start/', label: 'Start here', long: 'Reading paths through the site' },
+  ...nav.filter((n) => utilHrefs.includes(n.href)),
+  { href: '/search/', label: 'Search', long: 'Search the site' },
+];
+const current = (href: string) =>
+  path === href ? 'page'
+  : href === '/reference/' && /^\/(glossary|law|guides|ledger|faq|sources|updates|named|briefing|tools)\//.test(path) ? 'true'
+  : undefined;
+// Previous and next, for the record pages only, in the order the navigation lists them.
+const seq = recordNav.filter((n) => n.href !== '/');
+const at = seq.findIndex((n) => n.href === path);
+const prevPage = at > 0 ? seq[at - 1] : at === 0 ? { href: '/', label: 'Overview', long: 'Overview' } : null;
+const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.length - 1 ? { href: '/chronology/', label: 'Chronology', long: 'Chronology' } : null;
 ---
 <!doctype html>
 <html lang="en">
@@ -171,7 +208,7 @@ const hasAside = Astro.slots.has('head-aside');
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonld).replace(/</g, '\\u003c')} />
   </head>
-  <body>
+  <body id="top">
     <a class="skip" href="#main">Skip to content</a>
     <aside class="notice" aria-label="Non-affiliation notice">
       <div class="wrap">{site.disclaimerShort} <a href="/about/#disclaimer">Read the full disclaimer</a>.</div>
@@ -182,13 +219,16 @@ const hasAside = Astro.slots.has('head-aside');
           <strong>{site.name}</strong>
           <span>Independent · Public sources only</span>
         </a>
-        <nav class="nav" aria-label="Primary">
+        <nav class="util" aria-label="About this site">
+          <ul>
+            {utilNav.map((n) => <li><a href={n.href} aria-current={current(n.href)} title={n.long}>{n.label}</a></li>)}
+          </ul>
+        </nav>
+        <nav class="nav" aria-label="Sections">
           <details open id="site-nav">
             <summary>Sections</summary>
             <ul>
-              {nav.map((n) => (
-                <li><a href={n.href} aria-current={path === n.href ? 'page' : (n.href === '/reference/' && /^\/(glossary|law|guides|ledger|faq|search|sources|updates|named|briefing|tools)\//.test(path)) ? 'true' : undefined} title={n.long}>{n.label}</a></li>
-              ))}
+              {recordNav.map((n) => <li><a href={n.href} aria-current={current(n.href)} title={n.long}><span class="lbl-s">{n.label}</span>{n.long && <span class="lbl-l">{n.long}</span>}</a></li>)}
             </ul>
           </details>
           {/* Collapsed by default on small screens; without JavaScript the list simply stays open.
@@ -203,6 +243,15 @@ const hasAside = Astro.slots.has('head-aside');
       <div class="wrap">
         <header class:list={['page-head', { 'has-aside': hasAside }]}>
           <div class="head-main">
+          {trail.length > 1 && (
+            <nav class="crumbs" aria-label="Breadcrumb">
+              <ol>
+                {trail.map((t, i) => i < trail.length - 1
+                  ? <li><a href={new URL(t.item).pathname}>{t.name}</a></li>
+                  : <li aria-current="page">{t.name}</li>)}
+              </ol>
+            </nav>
+          )}
           {eyebrow && <p class="eyebrow">{eyebrow}</p>}
           <h1>{title}</h1>
           {lede && <p class="lede">{lede}</p>}
@@ -221,9 +270,14 @@ const hasAside = Astro.slots.has('head-aside');
 
         <div class:list={['layout', { 'has-toc': showToc }]}>
           {showToc && (
-            <nav class="toc" aria-label="On this page">
-              <h2>On this page</h2>
-              <ol>{headings.map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
+            <nav class:list={['toc', { 'toc-cols': tocColumns }]} aria-label="On this page">
+              {/* Open on a wide screen, collapsed on a phone by the same small file as the section list. */}
+              <details open id="page-toc">
+                <summary>On this page</summary>
+                <ol>{headings.map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
+              </details>
+              <a class="toc-top" href="#top">Back to top</a>
+              <script is:inline src="/nav.js"></script>
             </nav>
           )}
           <div>
@@ -231,7 +285,7 @@ const hasAside = Astro.slots.has('head-aside');
 
             {order.length > 0 && (
               <section class="refs prose" aria-labelledby="references">
-                <h2 id="references">References</h2>
+                <h2 id="references">References<a class="anchor" href="#references" aria-hidden="true" tabindex="-1"></a></h2>
                 <p class="small muted sans">
                   Each source carries a reliability grade. See <a href="/methodology/">how sources are graded</a>.
                   Entries marked “pending check” or “not yet checked” have not been re-read against the original; the rest were checked on the date shown in the source register.
@@ -260,6 +314,13 @@ const hasAside = Astro.slots.has('head-aside');
                 </ol>
               </section>
             )}
+
+            {(prevPage || nextPage) && (
+              <nav class="pager" aria-label="Record pages in order">
+                {prevPage ? <a href={prevPage.href}><span>Previous</span>{prevPage.long}</a> : <span></span>}
+                {nextPage ? <a href={nextPage.href} class="next"><span>Next</span>{nextPage.long}</a> : <span></span>}
+              </nav>
+            )}
           </div>
         </div>
       </div>
@@ -268,37 +329,49 @@ const hasAside = Astro.slots.has('head-aside');
     <footer class="footer">
       <div class="wrap">
         <div class="cols">
-          <div>
+          <div class="foot-about">
             <h2>{site.name}</h2>
             <p>{site.tagline}</p>
+            <p><a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a></p>
           </div>
           <nav aria-labelledby="footer-sections">
-            <h2 id="footer-sections">Sections</h2>
-            <ul>{nav.slice(1).map((n) => <li><a href={n.href}>{n.long ?? n.label}</a></li>)}</ul>
+            <h2 id="footer-sections">The record</h2>
+            <ul>{recordNav.slice(1).map((n) => <li><a href={n.href}>{n.long ?? n.label}</a></li>)}</ul>
+          </nav>
+          <nav aria-labelledby="footer-find">
+            <h2 id="footer-find">Find and check</h2>
+            <ul>
+              <li><a href="/start/">Start here</a></li>
+              <li><a href="/briefing/">The record on one page</a></li>
+              <li><a href="/chronology/">Chronology</a></li>
+              <li><a href="/ledger/">Claim ledger</a></li>
+              <li><a href="/sources/">Full source register</a></li>
+              <li><a href="/named/">People and bodies named</a></li>
+              <li><a href="/reference/">Glossary, law explainers, guides and claim ledger</a></li>
+              <li><a href="/tools/">Tools</a></li>
+              <li><a href="/faq/">Questions and answers</a></li>
+              <li><a href="/search/">Search</a></li>
+            </ul>
           </nav>
           <nav aria-labelledby="footer-standards">
             <h2 id="footer-standards">Standards</h2>
             <ul>
               <li><a href="/methodology/">How sources are graded</a></li>
-              <li><a href="/sources/">Full source register</a></li>
               <li><a href="/status/">Verification status</a></li>
-              <li><a href="/briefing/">The record on one page</a></li>
-              <li><a href="/chronology/">Chronology</a></li>
-              <li><a href="/ledger/">Claim ledger</a></li>
-              <li><a href="/tools/">Tools</a></li>
-              <li><a href="/faq/">Questions and answers</a></li>
-              <li><a href="/named/">People and bodies named</a></li>
-              <li><a href="/search/">Search</a></li>
-              <li><a href="/privacy/">Privacy</a></li>
-              <li><a href="/accessibility/">Accessibility</a></li>
               <li><a href="/updates/">Update log</a></li>
               <li><a href="/about/#corrections">Corrections policy</a></li>
-              <li><a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a></li>
+              <li><a href="/about/">About, disclaimer and corrections</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/accessibility/">Accessibility</a></li>
             </ul>
           </nav>
         </div>
         <p class="legal" id="site-disclaimer">{site.disclaimerLong}</p>
       </div>
+      <a class="to-top" href="#top" hidden>Top</a>
     </footer>
+    <script>
+      import './page.ts';
+    </script>
   </body>
 </html>

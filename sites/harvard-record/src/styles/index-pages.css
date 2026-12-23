@@ -1,0 +1,264 @@
+/* ------------------------------------------------------------------
+   The index pages: claim ledger, source register and its record pages,
+   named index, glossary, reference and search. Loaded only by those
+   pages, after global.css, whose tokens (--surface, --rule, --tint,
+   --muted, --accent, --link, --fill, --on-fill) it uses throughout.
+   Nothing here changes what a page says: only how it is found and read.
+------------------------------------------------------------------- */
+
+/* A filtered-out row must stay out, whatever display the layout gives its kind of element. */
+[hidden] { display: none !important; }
+
+/* ---------- Filter bar (sticky) ---------- */
+.lbar {
+  position: sticky; top: 0; z-index: 5;
+  display: grid; grid-template-columns: minmax(12rem, 1.6fr) minmax(0, 4fr); gap: 0.5rem 1rem; align-items: end;
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 0 0 4px 4px;
+  padding: 0.7rem 1rem 0.6rem; margin: 1.5rem 0 0.5rem; font-family: var(--sans);
+  box-shadow: 0 6px 12px -10px rgb(0 0 0 / 0.35);
+}
+.lbar label { display: block; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 0.25rem; white-space: nowrap; }
+.lbar .filter-input, .lbar select {
+  width: 100%; max-width: none; min-height: 2.6rem; font: inherit; font-size: 0.95rem; padding: 0.5rem 0.65rem;
+  border: 1px solid var(--muted); border-radius: 4px; background: var(--paper); color: var(--ink);
+}
+.lbar select { text-overflow: ellipsis; }
+.lbar-panel { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 0.5rem 0.75rem; align-items: end; min-width: 0; }
+.lbar-panel > div { min-width: 0; }
+.lbar-more { display: none; }
+.lbar-count { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1rem; min-height: 1.75rem; margin: 0; font-size: 0.85rem; color: var(--muted); }
+.lbar.is-filtered .lf-count, .lbar.is-filtered [data-lf-count] { color: var(--ink); font-weight: 600; }
+.lbar-clear, .lbar-more, .sr-more, .copy-btn, .lg-copy {
+  font: inherit; font-family: var(--sans); font-size: 0.82rem; font-weight: 600; cursor: pointer; min-height: 1.75rem;
+  padding: 0.2rem 0.65rem; border: 1px solid var(--muted); border-radius: 4px; background: var(--surface); color: var(--link);
+}
+.lbar-clear:hover, .lbar-more:hover, .sr-more:hover, .copy-btn:hover, .lg-copy:hover { border-color: var(--link); }
+.lbar.lbar-one { grid-template-columns: minmax(0, 1fr); }
+.lbar.lbar-one .lbar-q { max-width: 28rem; }
+.lf-empty { font-family: var(--sans); color: var(--muted); padding: 1.5rem 0; }
+
+/* Wide screens: the count sits at the end of the one row, so the bar that follows the reader is as short as it can be. */
+@media (min-width: 64rem) {
+  .lbar:not(.lbar-one) { grid-template-columns: minmax(11rem, 1.3fr) minmax(0, 4fr) 10.5rem; }
+  .lbar:not(.lbar-one) .lbar-count { grid-column: auto; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 0.2rem; min-height: 2.6rem; line-height: 1.25; }
+  .lbar-panel { grid-template-columns: repeat(auto-fit, minmax(6.25rem, 1fr)); }
+  /* A bar with many selects: the search box and the count on one row, the selects in a row beneath. */
+  .lbar.lbar-wide { grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); row-gap: 0.55rem; }
+  .lbar.lbar-wide .lbar-q { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0 0.75rem; }
+  .lbar.lbar-wide .lbar-q label { margin: 0; }
+  .lbar.lbar-wide .lbar-count { flex-direction: row; align-items: center; justify-content: flex-end; gap: 0.25rem 1rem; }
+  .lbar.lbar-wide .lbar-panel { grid-column: 1 / -1; grid-row: 2; grid-template-columns: 2fr 1fr 1.4fr 1.4fr 1.2fr 1.2fr; }
+  .lbar.lbar-wide .filter-input, .lbar.lbar-wide select { min-height: 2.3rem; padding-block: 0.35rem; }
+}
+@media (max-width: 63.99rem) {
+  .lbar { grid-template-columns: minmax(0, 1fr) auto; margin-inline: calc(var(--gutter) * -1); border-inline: 0; border-radius: 0; padding-inline: var(--gutter); }
+  .lbar-more { display: inline-block; min-height: 2.6rem; padding-inline: 0.9rem; }
+  .lbar-more[aria-expanded='true'] { background: var(--tint); }
+  .lbar-panel { display: none; grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); }
+  .lbar-panel.is-open { display: grid; }
+  .lbar.lbar-one { grid-template-columns: minmax(0, 1fr); }
+}
+/* A short screen held sideways: the bar scrolls away with the page instead of covering it. */
+@media (max-height: 30rem) { .lbar { position: static; } }
+
+/* Anything reached by its anchor stops below the sticky bar. --bar-h is set by the script that shows the bar. */
+[data-claim], [data-source], .lx-topic h2, .sx-group h2, .named, .named-group h2, [data-cat] h2 { scroll-margin-top: calc(var(--bar-h, 0px) + 0.9rem); }
+
+/* ---------- Jump lists and chips ---------- */
+.jump { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 0.9rem; margin: 1.5rem 0 0.5rem; font-family: var(--sans); font-size: 0.85rem; }
+.jump-h { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.jump ul { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; padding: 0; margin: 0; }
+.jump li { margin: 0; }
+.jump a, .chip {
+  display: inline-flex; align-items: center; gap: 0.4rem; min-height: 1.9rem; padding: 0.2rem 0.7rem; border-radius: 999px;
+  border: 1px solid var(--rule); background: var(--surface); color: var(--ink); text-decoration: none;
+  font: inherit; font-family: var(--sans); font-size: 0.82rem; font-weight: 600; line-height: 1.2;
+}
+.chip { cursor: pointer; }
+.jump a:hover, .chip:hover { border-color: var(--link); color: var(--link); }
+.chip[aria-pressed='true'] { background: var(--fill); border-color: var(--fill); color: var(--on-fill); }
+.chip[disabled] { opacity: 0.45; cursor: default; border-style: dashed; }
+.chip[disabled]:hover { border-color: var(--rule); color: var(--ink); }
+.chip-n { font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; }
+.chip[aria-pressed='true'] .chip-n { color: inherit; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0; }
+
+/* A to Z */
+.az { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.6rem 0 0; grid-column: 1 / -1; }
+.az .chip { justify-content: center; min-width: 1.9rem; padding-inline: 0.3rem; border-radius: 4px; }
+.az a.chip { text-decoration: none; }
+
+/* ---------- Key to states and grades ---------- */
+.legend { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; margin: 1.5rem 0 0; font-size: 0.9rem; }
+.legend > summary { cursor: pointer; padding: 0.7rem 1rem; font-family: var(--sans); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.legend[open] > summary { border-bottom: 1px solid var(--rule); }
+.legend-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 0.25rem 2.5rem; padding: 0.8rem 1rem 0.9rem; }
+.legend-h { font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 0.3rem; }
+.legend dl { margin: 0; }
+.legend dl > div { display: grid; grid-template-columns: 13.75rem minmax(0, 1fr); gap: 0.1rem 1rem; padding: 0.4rem 0; border-top: 1px solid var(--rule); align-items: baseline; }
+.legend dt { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; }
+.legend dd { margin: 0; font-family: var(--sans); font-size: 0.82rem; line-height: 1.45; color: var(--ink); }
+@media (max-width: 40rem) { .legend dl > div { grid-template-columns: 1fr; } }
+
+/* ---------- Source register ---------- */
+.sx-group { margin: 0; }
+table.sx { table-layout: fixed; }
+table.sx .c-pub { width: 15rem; }
+table.sx .c-date { width: 7.5rem; }
+table.sx .c-grade { width: 5rem; }
+table.sx .c-chk { width: 8.5rem; }
+table.sx tbody th a { font-weight: 600; }
+.sx-note { display: block; font-weight: 400; margin-top: 0.25rem; font-size: 0.875rem; color: var(--muted); overflow-wrap: anywhere; max-width: 75ch; }
+table.sx td { font-family: var(--sans); font-size: 0.875rem; }
+table.sx .sx-date { font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr[data-source]:target > * { background: var(--tint); }
+tr[data-source]:target > th { box-shadow: inset 3px 0 0 var(--accent); }
+@media (max-width: 63.99rem) {
+  table.sx thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  table.sx, table.sx tbody { display: block; width: 100%; }
+  table.sx tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.3rem 1rem; padding: 0.9rem 1rem; border-bottom: 6px solid var(--tint); }
+  table.sx tr:last-child { border-bottom: 0; }
+  table.sx th, table.sx td { display: block; border: 0; padding: 0; width: auto; }
+  table.sx tbody th { grid-column: 1 / -1; font-size: 1.02rem; }
+  table.sx td.sx-pub { grid-column: 1 / -1; }
+  table.sx td.sx-chk { grid-column: 1 / -1; }
+  table.sx td.sx-grade { justify-self: end; }
+  table.sx td[data-label]::before { content: attr(data-label) ' '; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-right: 0.35rem; }
+  table.sx td.sx-grade::before { content: none; }
+}
+
+/* ---------- Source record page ---------- */
+.sx-bib { font-size: 1.08rem; line-height: 1.5; border-left: 3px solid var(--fill); padding: 0.15rem 0 0.15rem 1rem; margin: 0 0 1.5rem; overflow-wrap: anywhere; }
+.sx-bib cite { font-style: italic; }
+.sx-open { font-family: var(--sans); font-size: 0.9rem; display: block; margin-top: 0.45rem; }
+.sx-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; margin: 1.5rem 0; padding: 0; }
+.sx-facts > div { background: var(--surface); padding: 0.9rem 1.1rem 1rem; }
+.sx-facts dt { font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 0.35rem; }
+.sx-facts dd { margin: 0; font-size: 0.95rem; line-height: 1.5; overflow-wrap: anywhere; }
+.sx-facts .sx-strong { display: block; font-weight: 600; margin-bottom: 0.2rem; }
+.sx-facts .sx-meaning { display: block; font-size: 0.875rem; color: var(--muted); }
+.sx-status { display: inline-flex; align-items: center; gap: 0.45rem; font-family: var(--sans); font-size: 0.85rem; font-weight: 600; }
+.sx-status::before { content: ''; width: 0.72rem; height: 0.72rem; border-radius: 50%; border: 1.5px solid var(--ink); flex: none; }
+.sx-status.is-checked::before { background: var(--ink); }
+.sx-status.is-unreadable::before { border-style: dashed; border-color: var(--muted); }
+.sx-meta { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 0.35rem 1rem; margin: 0 0 1.5rem; font-size: 0.95rem; }
+.sx-meta dt { font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; padding-top: 0.25rem; }
+.sx-meta dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 30rem) { .sx-meta { grid-template-columns: 1fr; gap: 0; } .sx-meta dd { margin-bottom: 0.5rem; } }
+.sx-count { font-family: var(--sans); font-size: 0.8rem; font-weight: 400; color: var(--muted); margin-left: 0.4rem; white-space: nowrap; }
+.cite-box { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; margin: 1rem 0; }
+.cite-box > .cite-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 1rem; padding: 0.5rem 0.9rem; border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.cite-box > .cite-head .copy-btn { text-transform: none; letter-spacing: 0; }
+.cite-box > p, .cite-box > pre { margin: 0; padding: 0.8rem 0.9rem; border: 0; background: none; font-size: 0.92rem; overflow-wrap: anywhere; }
+.cite-box > pre { font-size: 0.8rem; }
+table.sx-claims .c-id { width: 5.5rem; }
+table.sx-claims .c-state { width: 13rem; }
+table.sx-claims { table-layout: fixed; }
+table.sx-claims th a { white-space: nowrap; }
+.sx-caveat { display: block; margin-top: 0.25rem; font-size: 0.875rem; color: var(--muted); }
+@media (max-width: 47.99rem) { table.sx-claims { table-layout: auto; } }
+
+/* ---------- Named index ---------- */
+.nx-first { font-size: clamp(1.25rem, 3vw, 1.55rem); line-height: 1.3; margin: 0 0 1.25rem; padding: 1rem 0 1.05rem; border-block: 2px solid var(--ink); text-wrap: balance; }
+.nx-first strong { font-weight: 600; }
+.nx-dir { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; margin: 1.5rem 0 0; font-family: var(--sans); font-size: 0.85rem; }
+.nx-dir > summary { cursor: pointer; padding: 0.7rem 1rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.nx-dir[open] > summary { border-bottom: 1px solid var(--rule); }
+.nx-dir dl { margin: 0; padding: 0.4rem 1rem 0.6rem; }
+.nx-dir dl > div { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 0.1rem 1rem; padding: 0.45rem 0; border-top: 1px solid var(--rule); }
+.nx-dir dl > div:first-child { border-top: 0; }
+.nx-dir dt a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.nx-dir dt a:hover { text-decoration: underline; }
+.nx-dir dd { margin: 0; display: flex; flex-wrap: wrap; gap: 0.1rem 1.1rem; }
+.nx-dir dd a { display: inline-block; padding: 0.2rem 0; min-height: 1.5rem; }
+@media (max-width: 40rem) { .nx-dir dl > div { grid-template-columns: 1fr; } }
+.named-group { margin: 0; }
+.named-group > h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.75rem; }
+.named.nx { padding: 1.1rem 1.25rem 0.9rem; }
+.named.nx h3 { margin: 0 0 0.75rem; font-size: 1.3rem; }
+.named.nx dl > div { display: block; padding: 0; border-top: 0; }
+.named.nx dt { padding: 0; margin-bottom: 0.2rem; }
+.named.nx dd { font-size: 0.97rem; line-height: 1.55; }
+.named.nx .nx-why { padding: 0 0 0.85rem; }
+.named.nx .nx-why dd { color: var(--ink); }
+/* What the record says, and the response printed directly under it, are one block with one edge. */
+.named.nx .nx-says { border-left: 3px solid var(--fill); background: var(--paper); padding: 0.7rem 1rem 0.8rem; border-radius: 0 4px 0 0; }
+.named.nx .nx-says:not(:has(+ .nx-resp)) { border-radius: 0 4px 4px 0; }
+.named.nx .nx-says dt { color: var(--ink); }
+.named.nx .nx-resp { border-left: 3px solid var(--accent); background: var(--tint); padding: 0.7rem 1rem 0.8rem; border-radius: 0 0 4px 0; }
+.named.nx .nx-resp dt { color: var(--ink); }
+/* What the record does not say: a separate block, with the broken edge the site uses for "nothing on record". */
+.named.nx .nx-not { border: 1px dashed var(--muted); border-left-width: 3px; padding: 0.7rem 1rem 0.8rem; margin-top: 0.75rem; border-radius: 0 4px 4px 0; }
+.named.nx .nx-where { padding: 0.75rem 0 0; }
+.named.nx .nx-where dt { display: inline; margin-right: 0.5rem; }
+.named.nx .nx-where dd { display: inline; }
+.named.nx .nx-where a { display: inline-block; padding-block: 0.15rem; }
+
+/* ---------- Glossary and reference cards ---------- */
+dl.terms.gx { gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); margin-top: 1.25rem; }
+dl.terms.gx > div { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 0.85rem 1rem 0.9rem; position: relative; }
+dl.terms.gx > div:hover { border-color: var(--link); }
+dl.terms.gx dt { font-size: 1.05rem; line-height: 1.3; }
+dl.terms.gx dt a { text-decoration: none; }
+dl.terms.gx dt a::after { content: ''; position: absolute; inset: 0; border-radius: 4px; }
+dl.terms.gx > div:hover dt a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+dl.terms.gx dt a:focus-visible { outline: 0; }
+dl.terms.gx > div:focus-within { outline: 2px solid var(--focus); outline-offset: 2px; }
+dl.terms.gx dd { margin-top: 0.3rem; font-size: 0.9rem; line-height: 1.5; color: var(--ink); }
+.gx-n { font-family: var(--sans); font-size: 0.8rem; font-weight: 400; color: var(--muted); margin-left: 0.5rem; white-space: nowrap; }
+.ref-az { margin: 0.25rem 0 2rem; font-family: var(--sans); }
+.ref-az .legend-h { margin-bottom: 0.4rem; }
+.ref-az .az { margin: 0; }
+
+/* ---------- Search ---------- */
+.sr-form { margin: 0 0 0.5rem; font-family: var(--sans); }
+.sr-label { display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.3rem; }
+.sr-form .filter-input { max-width: 40rem; font-size: 1.1rem; padding: 0.75rem 0.9rem; border-color: var(--muted); }
+.sr-keys { font-size: 0.8rem; color: var(--muted); margin: 0.5rem 0 0; }
+.sr-keys kbd { font: inherit; font-size: 0.75rem; font-weight: 600; border: 1px solid var(--rule); border-bottom-width: 2px; border-radius: 3px; padding: 0.05rem 0.35rem; background: var(--surface); color: var(--ink); }
+@media (hover: none) { .sr-keys { display: none; } }
+.sr-status { margin: 0.9rem 0 0.25rem; min-height: 1.4rem; }
+/* Both sit in .prose, whose own rule for its children would otherwise set their width. */
+.prose > .sr-panel { max-width: 46rem; }
+.prose > .sr-results { max-width: 54rem; }
+.sr-panel { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.1rem 1.25rem; margin: 1rem 0; max-width: 46rem; font-size: 0.97rem; }
+.sr-panel > :last-child { margin-bottom: 0; }
+.sr-try { font-family: var(--sans); font-size: 0.85rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.sr-loading { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); }
+.sr-group { margin: 0 0 1.5rem; }
+.sr-group h2 { font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 1.75rem 0 0; padding: 0 0 0.4rem; border-top: 0; border-bottom: 2px solid var(--rule); }
+.sr-n { color: var(--muted); font-weight: 400; letter-spacing: 0; margin-left: 0.3rem; }
+.sr-group .search-results { margin: 0; }
+.sr-group .search-results li { padding: 0.8rem 0; }
+.sr-group .search-results a { display: inline-block; font-size: 1.05rem; line-height: 1.35; }
+/* A ledger row's title is the whole claim: set as text, with its reference in bold. */
+.sr-group .search-results a.sr-claim { font-weight: 400; font-size: 1rem; line-height: 1.45; }
+.sr-group .search-results a.sr-claim b { font-family: var(--sans); font-size: 0.9rem; font-weight: 700; margin-right: 0.35rem; }
+.sr-group .search-results p { color: var(--ink); line-height: 1.5; overflow-wrap: anywhere; }
+.sr-path { display: block; font-family: var(--sans); font-size: 0.75rem; color: var(--muted); margin-top: 0.2rem; overflow-wrap: anywhere; }
+.sr-more { margin-top: 0.75rem; }
+.sr-results mark { background: color-mix(in srgb, var(--accent) 28%, transparent); color: inherit; border-radius: 2px; padding: 0 0.05em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+@media print {
+  .lbar, .jump, .chips, .az, .lg-copy, .copy-btn { display: none !important; }
+  .legend, .nx-dir { border: 0.75pt solid #999; }
+  .named.nx .nx-says, .named.nx .nx-resp { background: none; }
+}
+
+/* A filter that stays where it is: on the reference page the list is short, and on the named index a bar that
+   followed the reader would cover the name of the entry being read. */
+.lbar.lbar-static { position: static; box-shadow: none; border-radius: 4px; }
+.lbar.ref-filter { margin-top: 0; border: 0; background: none; padding: 0; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); align-items: end; }
+.lbar.ref-filter .lbar-count { grid-column: auto; min-height: 2.6rem; }
+.lbar.ref-filter .filter-input { background: var(--surface); }
+@media (max-width: 40rem) { .lbar.ref-filter { grid-template-columns: minmax(0, 1fr); margin-inline: 0; } .lbar.ref-filter .lbar-count { min-height: 0; } }
+/* A to Z inside a sticky bar on a narrow screen: one line that scrolls sideways, so the bar stays short. */
+@media (max-width: 63.99rem) {
+  .lbar .az { flex-wrap: nowrap; overflow-x: auto; padding: 2px 2px 0.4rem; margin-inline: -2px; scrollbar-width: thin; }
+  .lbar .az .chip { flex: none; min-width: 2.25rem; min-height: 2.25rem; }
+}
+
+@media (max-width: 40rem) {
+  .named.nx { padding: 0.9rem 0.85rem 0.8rem; }
+  .named.nx .nx-says, .named.nx .nx-resp, .named.nx .nx-not { padding: 0.6rem 0.75rem 0.7rem; }
+}

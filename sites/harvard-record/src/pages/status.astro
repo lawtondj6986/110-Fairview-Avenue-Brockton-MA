@@ -75,7 +75,7 @@ const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
           <tr>
             <th><Grade g={r.g} /></th>
             <td data-label="Checked">{r.done} of {r.total}</td>
-            <td data-label="Progress"><span class="meter" role="img" aria-label={`${pct(r.done, r.total)} percent checked`}><span style={`width:${pct(r.done, r.total)}%`}></span></span></td>
+            <td data-label="Progress"><span class="meter-row"><span class="meter" role="img" aria-label={`${pct(r.done, r.total)} percent checked`}><span style={`width:${pct(r.done, r.total)}%`}></span></span><span class="pct" aria-hidden="true">{pct(r.done, r.total)}%</span></span></td>
           </tr>
         ))}
       </tbody>
@@ -108,7 +108,7 @@ const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
             <th><a href={p.path}>{p.title}</a></th>
             <td data-label="Claims checked">{p.claimsDone} of {p.claims}</td>
             <td data-label="Sources checked">{p.sourcesDone} of {p.sources}</td>
-            <td data-label="Progress"><span class="meter" role="img" aria-label={`${pct(p.claimsDone, p.claims)} percent of claims checked`}><span style={`width:${pct(p.claimsDone, p.claims)}%`}></span></span></td>
+            <td data-label="Progress"><span class="meter-row"><span class="meter" role="img" aria-label={`${pct(p.claimsDone, p.claims)} percent of claims checked`}><span style={`width:${pct(p.claimsDone, p.claims)}%`}></span></span><span class="pct" aria-hidden="true">{pct(p.claimsDone, p.claims)}%</span></span></td>
           </tr>
         ))}
       </tbody>

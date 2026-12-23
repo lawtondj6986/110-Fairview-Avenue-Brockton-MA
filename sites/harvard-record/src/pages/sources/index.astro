@@ -1,38 +1,128 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Grade from '../../components/Grade.astro';
+import '../../styles/index-pages.css';
 import { sources, type Source } from '../../data/sources';
+import { grades, type Grade as G } from '../../data/grades';
 const topics = [...new Set(Object.values(sources).map((s) => s.topic))];
 const fmt = (iso?: string) => iso ?? 'undated';
 const entries = Object.entries(sources) as [string, Source][];
+const slug = (t: string) => t.toLowerCase().replace(/[^a-z]+/g, '-');
+const tally = (list: string[]) => [...list.reduce((m, v) => m.set(v, (m.get(v) ?? 0) + 1), new Map<string, number>())];
+const publishers = tally(entries.map(([, s]) => s.publisher)).sort((a, b) => a[0].replace(/^The /, '').localeCompare(b[0].replace(/^The /, '')));
+const years = tally(entries.filter(([, s]) => s.date).map(([, s]) => s.date!.slice(0, 4))).sort((a, b) => b[0].localeCompare(a[0]));
+const undated = entries.filter(([, s]) => !s.date).length;
+const gradeOrder = Object.keys(grades) as G[];
+// A1 is the grade for a primary official record; the other three grades are reporting and analysis.
+const kind = (s: Source) => (s.grade === 'A1' ? 'primary' : 'reporting');
+const status = (s: Source) => (s.checked ? 'checked' : s.unreadable ? 'unreadable' : 'pending');
 ---
 <Base
   title="Source register"
   description="Every source cited on this site, with publisher, date, reliability grade and verification status."
   eyebrow="Standards"
   lede={`All ${entries.length} sources cited on the site, grouped by subject. Each entry opens a page with the link to the original, its grade, and every place it is cited.`}
-  reviewed="2026-12-22"
+  reviewed="2026-12-23"
+  toc={false}
 >
   <p class="small sans">Download the register: <a href="/sources.json">JSON</a> · <a href="/sources.bib">BibTeX</a> · <a href="/sources.csv">CSV</a>. The JSON and BibTeX files open with a notice; the CSV file is data only, and the same notice applies to it: this site is independent and not affiliated with Harvard University, and each claim should be read with the response printed beside it on the site.</p>
+
+  <details class="legend full" data-legend>
+    <summary>Key to the grades</summary>
+    <div class="legend-cols">
+      <dl>
+        {gradeOrder.map((g) => <div><dt><Grade g={g} link={false} /> {grades[g].label}</dt><dd>{grades[g].definition}</dd></div>)}
+      </dl>
+    </div>
+  </details>
+
+  <nav class="jump full no-print" aria-label="Subjects in the register">
+    <span class="jump-h" aria-hidden="true">Subjects</span>
+    <ul>
+      {topics.map((t) => <li><a href={`#${slug(t)}`}>{t} <span class="chip-n">{entries.filter(([, s]) => s.topic === t).length}</span></a></li>)}
+    </ul>
+  </nav>
+
+  <form class="lbar lbar-wide full no-print" data-lf data-items="[data-source]" data-groups="[data-source-group]" data-noun="source|sources" hidden aria-label="Filter and sort the sources">
+    <div class="lbar-q">
+      <label for="sf-q">Search sources</label>
+      <input id="sf-q" name="q" type="search" class="filter-input" placeholder="A title, publisher or word" autocomplete="off" />
+    </div>
+    <button type="button" class="lbar-more" data-lf-more aria-expanded="false" aria-controls="sf-panel">Filters</button>
+    <div class="lbar-panel" id="sf-panel" data-lf-panel>
+      <div>
+        <label for="sf-publisher">Publisher</label>
+        <select id="sf-publisher" name="publisher">
+          <option value="">All publishers</option>
+          {publishers.map(([p, n]) => <option value={p}>{p} ({n})</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="sf-year">Year</label>
+        <select id="sf-year" name="year">
+          <option value="">All years</option>
+          {years.map(([y, n]) => <option value={y}>{y} ({n})</option>)}
+          {undated > 0 && <option value="undated">Undated ({undated})</option>}
+        </select>
+      </div>
+      <div>
+        <label for="sf-grade">Grade</label>
+        <select id="sf-grade" name="grade">
+          <option value="">All grades</option>
+          {gradeOrder.map((g) => <option value={g}>{g}: {grades[g].label}</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="sf-kind">Kind</label>
+        <select id="sf-kind" name="kind">
+          <option value="">Primary and reporting</option>
+          <option value="primary">Primary record (grade A1)</option>
+          <option value="reporting">Reporting and analysis (A2, B1, B2)</option>
+        </select>
+      </div>
+      <div>
+        <label for="sf-status">Checked</label>
+        <select id="sf-status" name="status">
+          <option value="">Any status</option>
+          <option value="checked">Checked</option>
+          <option value="pending">Pending check</option>
+          <option value="unreadable">Could not be opened</option>
+        </select>
+      </div>
+      <div>
+        <label for="sf-sort">Order</label>
+        <select id="sf-sort" name="sort" data-lf-ignore>
+          <option value="">By subject</option>
+          <option value="new">Newest first</option>
+          <option value="old">Oldest first</option>
+        </select>
+      </div>
+    </div>
+    <p class="lbar-count"><span class="lf-count" data-lf-count role="status" aria-live="polite"></span> <button type="button" class="lbar-clear" data-lf-clear hidden>Clear filters</button></p>
+  </form>
+
   {topics.map((t) => (
-    <>
-      <h2 id={t.toLowerCase().replace(/[^a-z]+/g, '-')}>{t}</h2>
-      <div class="table-wrap full">
-        <table class="stack">
-          <thead><tr><th>Source</th><th>Publisher</th><th>Date</th><th>Grade</th><th>Checked</th></tr></thead>
+    <section class="full sx-group" data-source-group>
+      <h2 id={slug(t)}>{t}</h2>
+      <div class="table-wrap">
+        <table class="sx">
+          <thead><tr><th>Source</th><th class="c-pub">Publisher</th><th class="c-date">Date</th><th class="c-grade">Grade</th><th class="c-chk">Checked</th></tr></thead>
           <tbody>
             {entries.filter(([, s]) => s.topic === t).map(([id, s]) => (
-              <tr id={id}>
-                <th><a href={`/sources/${id}/`}>{s.title}</a>{s.note && <span class="small muted" style="display:block;font-weight:400;margin-top:.25rem">{s.note}</span>}</th>
-                <td data-label="Publisher">{s.publisher}</td>
-                <td data-label="Date">{fmt(s.date)}</td>
-                <td data-label="Grade"><Grade g={s.grade} /></td>
-                <td data-label="Checked">{s.checked ?? (s.unreadable ? 'Could not be opened' : 'Pending check')}</td>
+              <tr id={id} data-source data-publisher={s.publisher} data-year={s.date ? s.date.slice(0, 4) : 'undated'} data-date={s.date} data-grade={s.grade} data-kind={kind(s)} data-status={status(s)}>
+                <th><a href={`/sources/${id}/`}>{s.title}</a>{s.note && <span class="sx-note">{s.note}</span>}</th>
+                <td data-label="Publisher" class="sx-pub">{s.publisher}</td>
+                <td data-label="Date" class="sx-date">{fmt(s.date)}</td>
+                <td data-label="Grade" class="sx-grade"><Grade g={s.grade} /></td>
+                <td data-label="Checked" class="sx-chk">{s.checked ?? (s.unreadable ? 'Could not be opened' : 'Pending check')}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-    </>
+    </section>
   ))}
+  <p class="lf-empty" data-lf-empty hidden>No sources match these filters.</p>
+
+  <script src="../../scripts/sources.ts"></script>
 </Base>

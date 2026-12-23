@@ -1,20 +1,22 @@
 ---
 import Base from '../layouts/Base.astro';
 import Callout from '../components/Callout.astro';
+import '../styles/index-pages.css';
 import { named, roleLabels, type Named } from '../data/named';
 import { pageTitles } from '../lib/usage';
 const roles = Object.keys(roleLabels) as Named['role'][];
 const sorted = [...named].sort((a, b) => a.sort.localeCompare(b.sort));
 const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const shown = roles.filter((r) => sorted.some((n) => n.role === r));
 ---
 <Base
   title="People and bodies named on this site"
   description="An index of the people and organisations named on the site: why each appears, what the cited record says, what it does not say, and any response."
   eyebrow="Reference"
   lede="Many names appear in the underlying records for ordinary reasons. This index states, for each one, why it appears here, the strongest thing the cited record says, and what the record does not say."
-  reviewed="2026-12-22"
+  reviewed="2026-12-23"
 >
-  <p><strong>Being listed here is not a finding about anyone.</strong></p>
+  <p class="nx-first full"><strong>Being listed here is not a finding about anyone.</strong></p>
   <Callout title="Read this first">
     <p>
       Appearing in a document, or on this site, is not evidence of wrongdoing. Several people below are named only
@@ -26,18 +28,38 @@ const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g
     </p>
   </Callout>
 
-  {roles.filter((r) => sorted.some((n) => n.role === r)).map((r) => (
-    <>
+  <details class="nx-dir full no-print" open>
+    <summary>Index of entries, by group</summary>
+    <dl>
+      {shown.map((r) => (
+        <div>
+          <dt><a href={`#${slug(roleLabels[r])}`}>{roleLabels[r]}</a></dt>
+          <dd>{sorted.filter((n) => n.role === r).map((n) => <a href={`#${slug(n.sort)}`}>{n.name}</a>)}</dd>
+        </div>
+      ))}
+    </dl>
+  </details>
+
+  <form class="lbar lbar-one lbar-static full no-print" data-lf data-items=".named" data-groups="[data-named-group]" data-noun="entry|entries" hidden aria-label="Filter the entries">
+    <div class="lbar-q">
+      <label for="nf-q">Filter entries</label>
+      <input id="nf-q" name="q" type="search" class="filter-input" placeholder="A name or a word" autocomplete="off" />
+    </div>
+    <p class="lbar-count"><span class="lf-count" data-lf-count role="status" aria-live="polite"></span> <button type="button" class="lbar-clear" data-lf-clear hidden>Clear filter</button></p>
+  </form>
+
+  {shown.map((r) => (
+    <section class="full named-group" data-named-group>
       <h2 id={slug(roleLabels[r])}>{roleLabels[r]}</h2>
       {sorted.filter((n) => n.role === r).map((n) => (
-        <section class="named full" id={slug(n.sort)}>
+        <section class="named nx" id={slug(n.sort)}>
           <h3>{n.name}</h3>
           <dl>
-            <div><dt>Why the name appears</dt><dd>{n.why}</dd></div>
-            <div><dt>What the cited record says</dt><dd>{n.recordSays}</dd></div>
-            {n.response && <div><dt>Response</dt><dd>{n.response}</dd></div>}
-            <div><dt>What the record does not say</dt><dd>{n.recordDoesNotSay}</dd></div>
-            <div>
+            <div class="nx-why"><dt>Why the name appears</dt><dd>{n.why}</dd></div>
+            <div class="nx-says"><dt>What the cited record says</dt><dd>{n.recordSays}</dd></div>
+            {n.response && <div class="nx-resp"><dt>Response</dt><dd>{n.response}</dd></div>}
+            <div class="nx-not"><dt>What the record does not say</dt><dd>{n.recordDoesNotSay}</dd></div>
+            <div class="nx-where">
               <dt>Where</dt>
               <dd class="sans small">
                 {n.pages.map((p, i) => <>{i > 0 && ' · '}<a href={p}>{pageTitles[p] ?? p}</a></>)}
@@ -47,6 +69,9 @@ const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g
           </dl>
         </section>
       ))}
-    </>
+    </section>
   ))}
+  <p class="lf-empty" data-lf-empty hidden>No entries match this filter.</p>
+
+  <script src="../scripts/filter-page.ts"></script>
 </Base>
