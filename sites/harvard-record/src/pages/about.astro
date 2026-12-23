@@ -37,15 +37,16 @@ const b2Words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
     from Harvard University or from any person or organisation discussed on it.
   </p>
   <p>
-    Corrections, responses for publication and legal notices can be sent to
-    <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a>. They are read by the publisher.
+    {site.correctionsEmail
+      ? <Fragment>Corrections, responses for publication and legal notices can be sent to <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a>. They are read by the publisher.</Fragment>
+      : <Fragment>An address for corrections, responses for publication and legal notices is being set up and will be published here. Until then this site has no contact address.</Fragment>}
   </p>
 
   <h2 id="corrections">Corrections policy</h2>
   <p>
-    If something here is wrong, incomplete or unfair, write to
-    <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a>. Please include the page, the sentence, and
-    a public source we can check.
+    {site.correctionsEmail
+      ? <Fragment>If something here is wrong, incomplete or unfair, write to <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a>. Please include the page, the sentence, and a public source we can check.</Fragment>
+      : <Fragment>If something here is wrong, incomplete or unfair, it will be corrected. The address to write to will be published here; a request should include the page, the sentence, and a public source we can check.</Fragment>}
   </p>
   <ul>
     <li>Requests are read by the publisher. Requests from people named on the site are handled first.</li>

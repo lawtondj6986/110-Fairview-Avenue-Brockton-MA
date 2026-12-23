@@ -9,8 +9,8 @@ export const site = {
   url: 'https://www.harvarduniversityalumni.com',
   /** Date of the first edition. Pages published later pass their own date to the layout. */
   firstPublished: '2026-11-20',
-  /** Owner's decision, 23 Dec 2026: keep this address. The owner creates the mailbox before the domain is attached. */
-  correctionsEmail: 'corrections@harvarduniversityalumni.com',
+  /** Owner's decision, 23 Dec 2026: no address is printed for now; the owner will supply one. Set it here and every page shows it. */
+  correctionsEmail: '',
   /** Owner's decision, 23 Dec 2026: project name only; the About page says the publisher is a private individual, not named. */
   publisher: 'Harvard Public Record Project (independent)',
   /** The short non-affiliation line shown at the top of every page. */

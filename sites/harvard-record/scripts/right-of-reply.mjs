@@ -131,7 +131,7 @@ export function draftLetter(n) {
     '- If I do not hear from you, the site will say nothing about that; it will not describe you as having',
     '  declined to comment unless you tell me that is your answer.',
     '',
-    `You can reach me at ${site.correctionsEmail}. The site's corrections policy is at ${base}/about/#corrections.`,
+    (site.correctionsEmail ? `You can reach me at ${site.correctionsEmail}. ` : '') + `The site's corrections policy is at ${base}/about/#corrections.`,
     '',
     'Yours sincerely,',
     '',

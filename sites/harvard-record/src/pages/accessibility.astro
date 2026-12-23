@@ -33,7 +33,7 @@ import { site } from '../config';
   <h2 id="report">Report a barrier</h2>
   <p>
     If something on this site is hard to use, write to
-    <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a> with the page and what happened. Barriers
+    {site.correctionsEmail ? <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a> : <span>an address that will be published on the <a href="/about/#corrections">About page</a></span>} with the page and what happened. Barriers
     are treated like errors: fixed, and recorded in the <a href="/updates/">update log</a>.
   </p>
 </Base>

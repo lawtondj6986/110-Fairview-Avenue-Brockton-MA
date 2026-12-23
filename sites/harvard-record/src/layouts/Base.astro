@@ -127,7 +127,7 @@ const graph: Record<string, unknown>[] = [
       ? { potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${site.url}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } }
       : {}),
   },
-  { '@type': 'Organization', '@id': publisherId, name: site.publisher, url: `${site.url}/`, email: site.correctionsEmail },
+  { '@type': 'Organization', '@id': publisherId, name: site.publisher, url: `${site.url}/`, ...(site.correctionsEmail ? { email: site.correctionsEmail } : {}) },
   {
     '@type': isArticle ? 'Article' : 'WebPage',
     '@id': pageId,
@@ -336,7 +336,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
           <div class="foot-about">
             <h2>{site.name}</h2>
             <p>{site.tagline}</p>
-            <p><a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a></p>
+            {site.correctionsEmail && <p><a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a></p>}
           </div>
           <nav aria-labelledby="footer-sections">
             <h2 id="footer-sections">The record</h2>
