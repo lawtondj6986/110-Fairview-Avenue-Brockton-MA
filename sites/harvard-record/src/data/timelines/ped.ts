@@ -66,6 +66,13 @@ export const ped: TimelineEvent[] = [
     cites: [{ id: 'harvard-2020-report', loc: 'pp. 4, 21–23' }],
   },
   {
+    date: 'March 2015', iso: '2015-03',
+    title: 'A meeting at the Program’s office, as reported in 2023',
+    body: 'The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met Professor Nowak and other academics in March 2015. That part is second-hand: the Journal’s report was not read, and the Crimson wrote: “The Journal could not verify whether all scheduled meetings actually occurred.” The Crimson also reported that one participant, a scholar at other universities, confirmed to it that the meeting took place at Professor Nowak’s Harvard office at 1 Brattle Square. The article reports no gift, payment or wrongdoing by that participant; he is named, with his response, in the section on access. Professor Nowak did not respond to the Crimson’s request for comment for that article. A University spokesperson declined to comment and referred the Crimson to the 2020 report.',
+    kind: 'access', state: 'activity',
+    cites: [{ id: 'crimson-2023-nowak-chomsky' }],
+  },
+  {
     date: '12 September 2019', iso: '2019-09-12',
     title: 'Harvard’s President asks for a review',
     body: 'President Lawrence Bacow issued a message to the Harvard community about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.',

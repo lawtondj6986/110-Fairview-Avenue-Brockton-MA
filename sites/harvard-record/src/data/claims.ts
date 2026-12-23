@@ -2223,9 +2223,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'H-46', page: '/harvard-reviews/', topic: 'Harvard reviews',
-    claim: 'The Crimson reported on 22 October 2020 that “Harvard is one of 12 institutions currently under investigation.” by the Department of Education, and that federal investigators wrote that their review of the donation records Harvard had turned over was “ongoing”. No Crimson article read for the period to 31 December 2021 reports an outcome of the inquiry.',
+    claim: 'The Crimson reported on 22 October 2020 that “Harvard is one of 12 institutions currently under investigation.” by the Department of Education, and that federal investigators wrote that their review of the donation records Harvard had turned over was “ongoing”.',
     state: 'activity', grade: 'A2', sources: ['crimson-2020-doe-report'],
-    caveat: 'An absence in the sources read, not a statement that there was no outcome. The Crimson’s articles from 1 July 2019 to 31 December 2021 were searched for Epstein’s name on 22 December 2026 (see the methodology page); a report of the outcome that did not mention him would not have been found. The Department’s documents were not read.',
+    caveat: 'The position in October 2020. Corrected on 23 December 2026: this row also said that no Crimson article read for the period to 31 December 2021 reported an outcome of the inquiry. Later Crimson articles report that the inquiry was closed in December 2024; see rows H-47 and H-48. The Department’s documents were not read.',
     checked: '2026-12-22',
   },
   {
@@ -2234,5 +2234,30 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['crimson-2020-lessig-nyt-suit', 'crimson-2020-lessig-suit'],
     caveat: 'Neither article says which Harvard school the appointment was in or when it ended, and neither records a comment from Mr Ito. Both articles are chiefly about a lawsuit that this site does not cover. They were published on 15 January and 15 April 2020 according to the pages’ metadata; their web addresses are dated a day later.',
     checked: '2026-12-22',
+  },
+  // ------------------------------------------------------------ Crimson sweep of 2022 to 2026 (added 23 December 2026; not yet checked)
+  {
+    id: 'H-47', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'The Crimson reported on 28 February 2025: “According to a December 2024 letter from the Department of Education, the investigation has been closed.” It reported on 18 April 2025 that the inquiry “ended in December 2024, with Harvard agreeing to provide updated disclosures for gifts between 2014 and 2019 and implement new “procedures and systems” to comply with Section 117”. In September 2023 it had described the investigation as ongoing, and in September 2026 it described it as now closed.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-foreign-funding-151m', 'crimson-2025-ed-records-request', 'crimson-2023-foreign-funding-218m', 'crimson-2026-foreign-funding-breakdown'],
+    caveat: 'None of the four articles mentions Epstein, and none says that the closure involved any finding about his gifts. The Department’s letter of December 2024 and the agreement the Crimson describes were not read; the account of both is the Crimson’s. The 2023 article’s words are “an ongoing investigation by the Department of Education that began in 2020”; the 2026 article’s are “a now-closed investigation into Harvard’s foreign funding”. The 2026 article records that a Harvard spokesperson declined to comment on the funding data it reports; it records no comment from Harvard on the investigation. The article of 18 April 2025 is dated by its page’s metadata; its web address is dated 19 April. The 2026 article’s metadata dates it 17 September 2026 and its web address 16 September. Found on 23 December 2026 by searching the Crimson’s articles of 1 January 2022 to 22 December 2026 for Section 117 and foreign gifts as well as for Epstein’s name (see the methodology page).',
+  },
+  {
+    id: 'H-48', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'The Crimson reported that on Friday 18 April 2025 the Department of Education asked Harvard for records on donations from foreign sources, in a letter alleging that Harvard’s disclosures of foreign funding were “incomplete and inaccurate.”; that “on Friday the Department alleged that Harvard had breached that agreement”; and that “Harvard has until May 17, 2025 to provide the requested documents.” No Crimson article found for the period to 22 December 2026 reports an outcome of that request.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-ed-records-request', 'crimson-2026-foreign-funding-breakdown'],
+    caveat: 'An allegation by the Department, not a finding. The agreement referred to is the one with which, in the Crimson’s account, the inquiry of 2020 ended (row H-47). The article does not mention Epstein. It records no response from Harvard and does not say whether Harvard was asked for one. The Department’s letter and press release were not read. The statement that no outcome is reported is an absence in the Crimson articles searched on 23 December 2026, not a statement that there was no outcome; no source other than the Crimson was searched. The latest Crimson article found that refers to the request, published in September 2026, says only that the Department “sent Harvard a new records request in 2025, alleging that the University’s disclosures were “incomplete and inaccurate.””',
+  },
+  {
+    id: 'H-49', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'The Crimson reported on 30 November 2023 that Diane Lopez, Harvard’s Vice President and General Counsel and the first-named author of the 2020 report, had announced that she “will retire at the end of February” after 30 years as an attorney for the University.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2023-lopez-retires'],
+    caveat: 'The February is that of 2024. The article reports an announcement; no later report of the retirement itself was read. This site draws no inference from the retirement. The article is dated by its page’s metadata; its web address is dated 1 December 2023.',
+  },
+  {
+    id: 'A-20', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
+    claim: 'The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met Professor Martin Nowak, Noam Chomsky and “other unidentified academics” in March 2015; and that the meeting “took place at Nowak’s Harvard office at 1 Brattle Square, Chomsky confirmed Tuesday.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2023-nowak-chomsky'],
+    caveat: 'Second-hand as to the Wall Street Journal, whose report on Epstein’s schedules was not read; the Crimson wrote: “The Journal could not verify whether all scheduled meetings actually occurred.” That this meeting took place, and where, rests on what Professor Chomsky told the Crimson; Tuesday was 2 May 2023. The Crimson described him as a professor at the University of Arizona and an emeritus professor at MIT. He is named only as the person who confirmed the meeting. He wrote that the group discussed neuroscience and computer science, and that he and his wife “knew him and met with him a number of times.” He wrote: “Like all of those in Cambridge who met and knew him, we knew that he had been convicted and served his time, which means that he re-enters society under prevailing norms”. Asked whether he regretted the association, he wrote: “I’ve met [all] sorts of people, including major war criminals. I don’t regret having met any of them.” (the square brackets are the Crimson’s). He declined to name the other Harvard faculty present. The article reports no gift, payment or wrongdoing by him, and this site draws none. Professor Nowak “did not respond to a request for comment for this article.” A University spokesperson declined to comment and referred the Crimson to the 2020 report. Another Harvard spokesperson “declined to comment on Nowak’s current status or whether Gay had made a decision on restoring his privileges.” The article’s descriptions of Epstein and of his arrest of 2006 are not adopted.',
   },
 ];

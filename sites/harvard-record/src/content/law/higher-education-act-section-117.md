@@ -106,7 +106,7 @@ The statute is 20 U.S.C. § 1011f. The law or its implementation may change, so 
 and the Department of Education's reporting instructions before relying on the figures given here.
 For how this site approaches donor records, see the [donor pathways page](/donor-pathways/) and the
 [methodology page](/methodology/). For an example of a Department of Education inquiry under this section, as a
-student newspaper reported it in 2020, see the [page on one university's reviews](/harvard-reviews/#section-117-2020).
+student newspaper reported it from 2020 to 2026, see the [page on one university's reviews](/harvard-reviews/#section-117-2020).
 
 This page was compared with 20 U.S.C. § 1011f, as the text read on 23 December 2026 stands. The
 section was added to the Higher Education Act by Public Law 105-244 of October 7, 1998. Statements

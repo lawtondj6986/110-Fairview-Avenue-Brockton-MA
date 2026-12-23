@@ -61,7 +61,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: '20 October 2020', iso: '2020-10-20',
     title: 'A Department of Education report on foreign funding refers to Harvard’s financial links to Epstein',
-    body: 'The Crimson reported on 22 October that a Department of Education report on universities’ compliance with foreign-funding rules, released on 20 October, called Harvard’s financial links to Epstein “a high-profile example illustrating the presence of unexamined “dark money” in the U.S. education system.” and noted that it was “unclear” whether the funds should have been reported under Section 117. That is the Department’s report as quoted by the Crimson; the report itself was not read. A University spokesperson wrote: “Harvard has filed Section 117 reports for decades and will continue to do so.” The Crimson reported that the Department’s review of Harvard’s records was “ongoing”. No Crimson article read for the period to 31 December 2021 reports an outcome.',
+    body: 'The Crimson reported on 22 October that a Department of Education report on universities’ compliance with foreign-funding rules, released on 20 October, called Harvard’s financial links to Epstein “a high-profile example illustrating the presence of unexamined “dark money” in the U.S. education system.” and noted that it was “unclear” whether the funds should have been reported under Section 117. That is the Department’s report as quoted by the Crimson; the report itself was not read. A University spokesperson wrote: “Harvard has filed Section 117 reports for decades and will continue to do so.” The Crimson reported that the Department’s review of Harvard’s records was “ongoing”. The Crimson later reported that the inquiry was closed in December 2024; see the entry for that month.',
     kind: 'record', state: 'activity',
     cites: [{ id: 'crimson-2020-doe-report' }],
   },
@@ -78,6 +78,20 @@ export const reviews: TimelineEvent[] = [
     body: 'The Crimson reported that President Bacow told a meeting of the Faculty of Arts and Sciences that fundraising deans across Harvard’s schools now report to the Vice President for Alumni Affairs and Development, so that decisions to reject a donor’s gifts can be “easily and directly communicated”. The Dean of the Graduate School of Arts and Sciences said requested exceptions to the written policy on visiting fellows “must be personally reviewed and decided by the GSAS Dean”.',
     kind: 'response',
     cites: [{ id: 'crimson-2021-faculty-meeting' }],
+  },
+  {
+    date: 'December 2024', iso: '2024-12',
+    title: 'The Department of Education’s inquiry of 2020 is closed, as the Crimson reported',
+    body: 'The Crimson reported on 28 February 2025: “According to a December 2024 letter from the Department of Education, the investigation has been closed.” On 18 April 2025 it reported that the inquiry “ended in December 2024, with Harvard agreeing to provide updated disclosures for gifts between 2014 and 2019 and implement new “procedures and systems” to comply with Section 117”. Neither article mentions Epstein, and neither says that the closure involved any finding about his gifts. This site has read neither the letter nor the agreement.',
+    kind: 'record', state: 'activity',
+    cites: [{ id: 'crimson-2025-foreign-funding-151m' }, { id: 'crimson-2025-ed-records-request' }],
+  },
+  {
+    date: '18 April 2025', iso: '2025-04-18',
+    title: 'The Department of Education asks Harvard for records and alleges a breach',
+    body: 'The Crimson reported that the Department asked Harvard for records on donations from foreign sources, alleged that Harvard’s disclosures of foreign funding were “incomplete and inaccurate.”, and “alleged that Harvard had breached that agreement”, the agreement being the one with which, in the Crimson’s account, the inquiry of 2020 ended. An allegation of breach is not a finding. The article does not mention Epstein and records no response from Harvard. It gives 17 May 2025 as the date by which Harvard was to provide the records. No outcome of the request is reported in the Crimson as of 22 December 2026.',
+    kind: 'record', state: 'activity',
+    cites: [{ id: 'crimson-2025-ed-records-request' }],
   },
   {
     date: '22 August 2025', iso: '2025-08-22',
