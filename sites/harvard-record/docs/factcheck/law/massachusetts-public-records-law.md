@@ -5,12 +5,12 @@
 **File:** `src/content/law/massachusetts-public-records-law.md`  
 **Page:** `/law/massachusetts-public-records-law/`  
 **Group:** Massachusetts  
-**Risk score:** 11
+**Risk score:** 23
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (3)
+## Statements to check (4)
 
 1. The right of access is in Chapter 66 of the General Laws.
    - Flags: Other number
@@ -22,6 +22,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 3. Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the Legislature's website.
    - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+4. The Massachusetts General Laws were not among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

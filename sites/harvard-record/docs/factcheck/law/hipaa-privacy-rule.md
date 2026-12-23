@@ -5,12 +5,12 @@
 **File:** `src/content/law/hipaa-privacy-rule.md`  
 **Page:** `/law/hipaa-privacy-rule/`  
 **Group:** Federal  
-**Risk score:** 394
+**Risk score:** 424
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (21)
+## Statements to check (23)
 
 1. The Health Insurance Portability and Accountability Act of 1996 (HIPAA) told the Department of Health and Human Services to write national standards for the privacy of health information.
    - Flags: Date or year, Other number
@@ -64,7 +64,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-14. These fall in four tiers by culpability, and the dollar limits are adjusted each year (§ 160.404).
+14. These fall in four tiers by culpability, and the regulation says the dollar amounts are adjusted for inflation (§ 160.404).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
@@ -92,7 +92,15 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-21. Several sections, including §§ 164.506, 164.512 and 164.514, carry a note of an amendment published on 19 November 2026 (91 FR 74963), so read the current text.
+21. Several sections of Parts 160 and 164 carry a note of an amendment published on 19 November 2026 (91 FR 74962 to 74968), so read the current text.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+22. This page was compared with 45 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+23. Parts 160 and 164 and with 42 U.S.C. §§ 1320d-5 and 1320d-6, as the text read on 23 December 2026 stands.
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 

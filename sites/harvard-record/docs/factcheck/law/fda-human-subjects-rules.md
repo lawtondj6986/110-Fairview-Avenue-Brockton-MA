@@ -5,12 +5,12 @@
 **File:** `src/content/law/fda-human-subjects-rules.md`  
 **Page:** `/law/fda-human-subjects-rules/`  
 **Group:** Federal  
-**Risk score:** 250
+**Risk score:** 313
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (16)
+## Statements to check (19)
 
 1. Part 50 of Title 21 of the Code of Federal Regulations covers informed consent, with added safeguards for children.
    - Flags: Other number
@@ -74,6 +74,18 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 16. Read Parts 50 and 56 in Title 21 of the Code of Federal Regulations.
    - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+17. This page was compared with 21 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+18. Parts 50 and 56 and with 21 C.F.R. §§ 312.2, 312.42, 312.68, 312.70, 812.3, 812.119 and 812.145, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+19. The reference to criminal provisions in 21 U.S.C. §§ 331 and 333 was not compared with those sections.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

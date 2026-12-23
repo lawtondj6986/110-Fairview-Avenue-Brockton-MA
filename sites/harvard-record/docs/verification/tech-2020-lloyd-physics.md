@@ -26,7 +26,7 @@
 
 Caveat that must travel with it: The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-09) have ended. The 2026 article records no comment from him; his dispute of the report’s finding is at M-10. Nothing else in that article is used.
 
-Also rests on: mit-2020-reif-letter-0110, mit-2020-report, tech-2026-reilly
+Also rests on: mit-2020-reif-letter-0110, mit-2020-report, tech-2026-02-10-lloyd-teaching
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

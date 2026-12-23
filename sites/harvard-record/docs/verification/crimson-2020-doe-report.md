@@ -33,9 +33,9 @@ Caveat that must travel with it: The Department’s report, as quoted by the Cri
 
 ### H-46 · Documented activity · graded A2
 
-> The Crimson reported on 22 October 2020 that “Harvard is one of 12 institutions currently under investigation.” by the Department of Education, and that federal investigators wrote that their review of the donation records Harvard had turned over was “ongoing”. No Crimson article read for the period to 31 December 2021 reports an outcome of the inquiry.
+> The Crimson reported on 22 October 2020 that “Harvard is one of 12 institutions currently under investigation.” by the Department of Education, and that federal investigators wrote that their review of the donation records Harvard had turned over was “ongoing”.
 
-Caveat that must travel with it: An absence in the sources read, not a statement that there was no outcome. The Crimson’s articles from 1 July 2019 to 31 December 2021 were searched for Epstein’s name on 22 December 2026 (see the methodology page); a report of the outcome that did not mention him would not have been found. The Department’s documents were not read.
+Caveat that must travel with it: The position in October 2020. Corrected on 23 December 2026: this row also said that no Crimson article read for the period to 31 December 2021 reported an outcome of the inquiry. Later Crimson articles report that the inquiry was closed in December 2024; see rows H-47 and H-48. The Department’s documents were not read.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -64,13 +64,13 @@ Caveat that must travel with it: An absence in the sources read, not a statement
 
 **4. /harvard-reviews/**
 
-> Status. The Crimson wrote: “Harvard is one of 12 institutions currently under investigation.” It reported that, in Harvard’s case, federal investigators wrote that their review of the donation records the University had turned over was “ongoing” at the time of publication. No Crimson article that we read for the period to 31 December 2021 reports an outcome of the inquiry. That is an absence in the sources read, not a statement that there was no outcome. The articles of that period were found by searching for Epstein’s name, so a report of the outcome that did not mention him would not have been found (see the methodology page).
+> Status in October 2020. The Crimson wrote: “Harvard is one of 12 institutions currently under investigation.” It reported that, in Harvard’s case, federal investigators wrote that their review of the donation records the University had turned over was “ongoing” at the time of publication.
 
 - [ ] Supported by the document as written.
 
 **5. /harvard-reviews/ (Timeline: 20 October 2020)**
 
-> A Department of Education report on foreign funding refers to Harvard’s financial links to Epstein. The Crimson reported on 22 October that a Department of Education report on universities’ compliance with foreign-funding rules, released on 20 October, called Harvard’s financial links to Epstein “a high-profile example illustrating the presence of unexamined “dark money” in the U.S. education system.” and noted that it was “unclear” whether the funds should have been reported under Section 117. That is the Department’s report as quoted by the Crimson; the report itself was not read. A University spokesperson wrote: “Harvard has filed Section 117 reports for decades and will continue to do so.” The Crimson reported that the Department’s review of Harvard’s records was “ongoing”. No Crimson article read for the period to 31 December 2021 reports an outcome.
+> A Department of Education report on foreign funding refers to Harvard’s financial links to Epstein. The Crimson reported on 22 October that a Department of Education report on universities’ compliance with foreign-funding rules, released on 20 October, called Harvard’s financial links to Epstein “a high-profile example illustrating the presence of unexamined “dark money” in the U.S. education system.” and noted that it was “unclear” whether the funds should have been reported under Section 117. That is the Department’s report as quoted by the Crimson; the report itself was not read. A University spokesperson wrote: “Harvard has filed Section 117 reports for decades and will continue to do so.” The Crimson reported that the Department’s review of Harvard’s records was “ongoing”. The Crimson later reported that the inquiry was closed in December 2024; see the entry for that month.
 
 - [ ] Supported by the document as written.
 

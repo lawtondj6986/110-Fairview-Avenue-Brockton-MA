@@ -95,7 +95,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **2. /document-releases/**
 
-> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. As of 17 June 2026, the date of the latest report on it read, the review had published no finding. An open review is not a finding.
+> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. As of 17 June 2026, the date of the latest report on it read, the review had published no finding; a search of the Crimson to 22 December 2026 found no later report of its status or of any finding. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

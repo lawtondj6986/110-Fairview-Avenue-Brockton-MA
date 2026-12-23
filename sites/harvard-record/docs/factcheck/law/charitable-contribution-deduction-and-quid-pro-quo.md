@@ -5,12 +5,12 @@
 **File:** `src/content/law/charitable-contribution-deduction-and-quid-pro-quo.md`  
 **Page:** `/law/charitable-contribution-deduction-and-quid-pro-quo/`  
 **Group:** Federal  
-**Risk score:** 292
+**Risk score:** 319
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (13)
+## Statements to check (14)
 
 1. Section 170 of the Internal Revenue Code allows a taxpayer to deduct contributions made to qualifying organizations, which include universities and other 501(c)(3) charities.
    - Flags: Legal citation, Other number
@@ -62,6 +62,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 13. The regulations are at 26 C.F.R. § 1.170A-1 and following, and § 1.6115-1.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+14. This page was compared with 26 U.S.C. §§ 170, 6115, 6662, 6701 and 6714, 26 C.F.R. §§ 1.170A-13 and 1.6115-1 and the Internal Revenue Service page on quid pro quo contributions, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

@@ -5,12 +5,12 @@
 **File:** `src/content/law/freedom-of-information-act.md`  
 **Page:** `/law/freedom-of-information-act/`  
 **Group:** Federal  
-**Risk score:** 103
+**Risk score:** 175
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (10)
 
 1. The Freedom of Information Act (FOIA), first enacted in 1966, gives any person the right to request records from a federal agency.
    - Flags: Date or year, Other number
@@ -28,16 +28,28 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. A narrow provision in federal grant rules (2 C.F.R. § 200.315(e)) allows requests, through the funding agency, for research data that relate to published findings produced under a federal award and that the government used in developing an agency action that has the force and effect of law.
+5. The underlying definition in 5 U.S.C. § 551(1) excludes Congress and the courts of the United States.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. A response of "no records" is sometimes read as proof that something never happened.
+6. A narrow provision in federal grant rules (2 C.F.R. § 200.315(e)) allows requests, through the funding agency, for research data that relate to published findings produced under a federal award and that the government used in developing an agency action that has the force and effect of law.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The agency must tell the requester of that right and allow at least 90 days to appeal.
+   - Flags: Deadline or period, Threshold or count, Other number
+   - [ ] Confirmed. Source: ______
+
+8. A response of "no records" is sometimes read as proof that something never happened.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-7. The statute is 5 U.S.C. § 552.
+9. The statute is 5 U.S.C. § 552.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. This page was compared with 5 U.S.C. §§ 551 and 552, 2 C.F.R. § 200.315(e) and the FOIA.gov questions page, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

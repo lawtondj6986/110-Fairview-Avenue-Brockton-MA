@@ -5,12 +5,12 @@
 **File:** `src/content/law/title-vii.md`  
 **Page:** `/law/title-vii/`  
 **Group:** Federal  
-**Risk score:** 241
+**Risk score:** 268
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (12)
+## Statements to check (13)
 
 1. The Commission's guidelines apply a knew-or-should-have-known test to harassment by coworkers and by non-employees (29 C.F.R. § 1604.11(d) and (e)).
    - Flags: Legal citation, Other number
@@ -58,6 +58,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 12. The Commission's guidelines on sexual harassment are at 29 C.F.R. § 1604.11.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+13. This page was compared with 42 U.S.C. §§ 2000e, 2000e-2, 2000e-3, 2000e-5 and 1981a, 29 C.F.R. § 1604.11 and 34 C.F.R. § 106.30, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

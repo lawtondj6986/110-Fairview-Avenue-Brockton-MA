@@ -5,12 +5,12 @@
 **File:** `src/content/law/common-rule.md`  
 **Page:** `/law/common-rule/`  
 **Group:** Federal  
-**Risk score:** 268
+**Risk score:** 298
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (15)
+## Statements to check (17)
 
 1. The version used by the Department of Health and Human Services is Subpart A of 45 C.F.R.
    - Flags: Legal citation, Other number
@@ -70,6 +70,14 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 15. The text is at 45 C.F.R.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+16. This page was compared with 45 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+17. Part 46, as the text read on 23 December 2026 stands.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

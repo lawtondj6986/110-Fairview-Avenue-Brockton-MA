@@ -5,12 +5,12 @@
 **File:** `src/content/law/gina-title-ii.md`  
 **Page:** `/law/gina-title-ii/`  
 **Group:** Federal  
-**Risk score:** 130
+**Risk score:** 160
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (12)
 
 1. Title II of the Genetic Information Nondiscrimination Act of 2008 applies to the workplace.
    - Flags: Date or year, Other number
@@ -50,6 +50,14 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 10. Part 1635, and the Commission publishes plain-language guidance on its website.
    - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+11. This page was compared with 42 U.S.C. §§ 2000ff to 2000ff-11 and 29 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. Part 1635, as the text read on 23 December 2026 stands.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

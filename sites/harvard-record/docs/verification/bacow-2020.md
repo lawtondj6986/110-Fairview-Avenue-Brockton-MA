@@ -720,7 +720,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **19. /donor-pathways/**
 
-> Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and is cited here by page. The President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, is cited for the letter’s own wording. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020.
+> Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and is cited here by page. The President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, is cited for the letter’s own wording. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020. Letters and remarks of MIT’s president are cited as MIT News published them. Reporting by The Tech, MIT’s student newspaper, is attributed to it wherever it is used.
 
 - [ ] Supported by the document as written.
 
@@ -768,7 +768,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **27. /donor-pathways/**
 
-> Both reviews found that no written policy covered the situation. Harvard’s General Counsel recommended more formal communication of decisions to refuse a donor and a wider remit for the Gift Policy Committee. At MIT the Executive Committee of the Corporation made recommendations, and the president listed policies and processes for decisions about controversial donors first among five requirements for action. Whether those changes are sufficient is a judgement this site leaves to the reader.
+> Both reviews found that no written policy covered the situation. Harvard’s General Counsel recommended more formal communication of decisions to refuse a donor and a wider remit for the Gift Policy Committee. At MIT the Executive Committee of the Corporation made recommendations, and the president listed policies and processes for decisions about controversial donors first among five requirements for action. MIT News wrote on 10 February 2022 that the recommendations of two committees on MIT’s external engagements and on gifts “are now being implemented”. What the sources read say about how far they were carried out is in the comparison table . Whether those changes are sufficient is a judgement this site leaves to the reader.
 
 - [ ] Supported by the document as written.
 
@@ -798,7 +798,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **32. /harvard-reviews/**
 
-> The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The report is 27 pages long and is dated May 2020. Its title page lists three authors: the General Counsel, a Harvard University attorney, and a lawyer of Foley Hoag. The Boston Globe described it in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. A footnote of the report says: “We have chosen not to identify by name any administrative personnel below the rank of vice president.”
+> The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The report is 27 pages long and is dated May 2020. Its title page lists three authors: the General Counsel, a Harvard University attorney, and a lawyer of Foley Hoag. The Crimson reported on 30 November 2023 that the General Counsel, the first-named of the three, had announced that she “will retire at the end of February”, which was February 2024. The Boston Globe described the report in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. A footnote of the report says: “We have chosen not to identify by name any administrative personnel below the rank of vice president.”
 
 - [ ] Supported by the document as written.
 

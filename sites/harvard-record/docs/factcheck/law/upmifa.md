@@ -5,14 +5,16 @@
 **File:** `src/content/law/upmifa.md`  
 **Page:** `/law/upmifa/`  
 **Group:** Other  
-**Risk score:** 2
+**Risk score:** 14
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (0)
+## Statements to check (1)
 
-_None flagged._
+1. Neither the uniform act nor any state enactment of it was among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
 
 ## Links to open (1)
 

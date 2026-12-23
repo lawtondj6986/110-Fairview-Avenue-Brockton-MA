@@ -5,15 +5,19 @@
 **File:** `src/content/law/defamation-and-fair-report-privilege.md`  
 **Page:** `/law/defamation-and-fair-report-privilege/`  
 **Group:** Other  
-**Risk score:** 6
+**Risk score:** 18
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
 1. The First Amendment to the Constitution sets limits that apply in every state.
    - Flags: Absolute statement
+   - [ ] Confirmed. Source: ______
+
+2. No statute or court decision on this subject was among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

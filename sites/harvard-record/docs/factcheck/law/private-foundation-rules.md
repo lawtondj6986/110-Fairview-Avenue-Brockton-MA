@@ -5,12 +5,12 @@
 **File:** `src/content/law/private-foundation-rules.md`  
 **Page:** `/law/private-foundation-rules/`  
 **Group:** Federal  
-**Risk score:** 82
+**Risk score:** 127
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (13)
+## Statements to check (16)
 
 1. Every 501(c)(3) organization is either a public charity or a private foundation.
    - Flags: Other number
@@ -61,6 +61,18 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - [ ] Confirmed. Source: ______
 
 13. The Internal Revenue Service publishes Form 990-PF with instructions, and returns are available through its Tax Exempt Organization Search.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+14. This page was compared with 26 U.S.C. §§ 507 to 509, 4940 to 4946, 4966, 6033 and 6104 and 26 C.F.R. § 53.4941(d)-2, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+15. As that text stands, the self-dealing tax is 10 percent of the amount involved for each year on the disqualified person and 5 percent on a knowing manager, with a second-tier tax of 200 percent, and the tax on net investment income is 1.39 percent.
+   - Flags: Percentage or rate, Other number
+   - [ ] Confirmed. Source: ______
+
+16. The description of what Form 990-PF lists was not compared with the form.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

@@ -30,7 +30,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> The sources checked do not say the $500,000 contribution was made. They record no finding or action by Harvard concerning her and no accusation of wrongdoing by any authority.
+> The sources checked do not say the $500,000 contribution was made. They record no finding or action by Harvard concerning her and no accusation of wrongdoing by any authority. Harvard Magazine wrote in December 2025 that Harvard’s 2020 report did not mention “the donation Epstein apparently helped secure for” her; that is the magazine’s characterisation, “apparently” is its word, and its brief records no response from her or from Harvard on the point.
 
 It records this response from you:
 
@@ -68,7 +68,12 @@ It records this response from you:
    - It adds this caveat: Report, p. 7, footnote 2, and p. 10, footnote 6. Statements of the report about its own method and scope. The report describes the Hasty Pudding Institute as a student social club and Verse Video Education as a non-profit whose president is a professor at Harvard.
    - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/donors-and-community/
+7. Harvard Magazine wrote of Harvard’s 2020 report, in an unsigned brief posted on 10 December 2025: “Not mentioned was the donation Epstein apparently helped secure for” Professor Elisa New, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The magazine’s characterisation, not a finding; “apparently” is its word. The words between the two quoted passages, which describe her, are left out. The brief does not say who gave the donation. The Crimson reported in November 2025 a gift from Leon Black that she wrote Epstein helped broker (D-13). The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine (report, p. 10). The brief records no response from Professor New or from Harvard on this point. Her statements to other outlets are at N-16. The brief’s descriptions of Epstein are not adopted.
+   - Sources: Harvard in the News (Harvard Magazine, 2025) https://www.harvardmagazine.com/university-news/harvard-summers-epstein-grade-inflation-class-2029; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/
+
+These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/donors-and-community/, https://www.harvarduniversityalumni.com/harvard-reviews/
 
 ## What I am asking
 

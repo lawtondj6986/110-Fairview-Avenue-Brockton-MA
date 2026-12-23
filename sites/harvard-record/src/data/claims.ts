@@ -1230,7 +1230,7 @@ export const claims: Claim[] = [
   {
     id: 'M-12', page: '/comparison/', topic: 'MIT',
     claim: 'The Tech reported that in 2017 Education Advance, which it describes as a nonprofit funded primarily by Epstein, donated $50,000 to the Prajnopaya Institute, a Buddhist nonprofit founded by MIT’s Buddhist chaplain whose 2017 tax form gave MIT’s address, and that the 2020 Goodwin Procter report does not mention the donation.',
-    state: 'activity', grade: 'A2', sources: ['tech-2026-tenzin'],
+    state: 'activity', grade: 'A2', sources: ['tech-2026-02-19-chaplain-donation'],
     caveat: 'One outlet. Must travel with the responses: an MIT spokesperson said the institute is not an “MIT entity” and that the chaplain is not an MIT employee; a second chaplain denied that he solicited funding from Epstein and said the $50,000 was returned in 2019 “in its entirety”. The Tech wrote that the denial is contradicted by emails in the Epstein Library. The chaplain had not responded to The Tech at publication. Not a gift to MIT on MIT’s account.',
     checked: '2026-12-22',
   },
@@ -1668,7 +1668,7 @@ export const claims: Claim[] = [
   {
     id: 'M-18', page: '/comparison/', topic: 'MIT',
     claim: 'After the 2020 report, Professor Seth Lloyd was placed on leave on 10 January 2020 and, The Tech reported, the head of the physics department suspended his secondary appointment in physics, as announced in an email of 4 February 2020; The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”',
-    state: 'activity', grade: 'A2', sources: ['mit-2020-reif-letter-0110', 'mit-2020-report', 'tech-2020-lloyd-physics', 'tech-2026-reilly'],
+    state: 'activity', grade: 'A2', sources: ['mit-2020-reif-letter-0110', 'mit-2020-report', 'tech-2020-lloyd-physics', 'tech-2026-02-10-lloyd-teaching'],
     caveat: 'The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-09) have ended. The 2026 article records no comment from him; his dispute of the report’s finding is at M-10. Nothing else in that article is used.',
     checked: '2026-12-22',
   },
@@ -1822,7 +1822,7 @@ export const claims: Claim[] = [
   {
     id: 'H-35', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'Harvard’s 2020 report says clearer gift-review procedures are needed because “a faculty member’s interest in his own work; a department chair’s interest in his own department; and even the pressure development staff feel to raise money rather than reject it all have the capacity to influence judgments in ways that could be detrimental to Harvard’s interests as an institution.” It says the Gift Policy Committee should identify “triggering criteria”: “The criteria might include the gift’s size, a donor’s lack of prior connection to Harvard, any known concerns about a prospective donor’s actions, including criminal record, and any negative information found in the news media.”',
-    state: 'verified', grade: 'A1', sources: ['harvard-2020-report', 'globe-2020-seven-things', 'crimson-2020-hks-dubin-fellows', 'crimson-2020-report'],
+    state: 'verified', grade: 'A1', sources: ['harvard-2020-report', 'globe-2020-seven-things', 'crimson-2020-05-13-hks-fellows', 'crimson-2020-report'],
     caveat: 'Report, pp. 24 to 25. The report adds that it does not think it practical for the Committee “to try to develop a complex set of rules intended to be applicable in all circumstances”.',
     checked: '2026-12-22',
   },
@@ -1850,7 +1850,7 @@ export const claims: Claim[] = [
   {
     id: 'P-30', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'The Crimson reported on 13 May 2020 that a Kennedy School spokesperson wrote of donors’ gifts, including Leslie Wexner’s: “Their donations have enabled Harvard Kennedy School to provide hundreds of student scholarships, hire additional faculty, and transform the physical campus for 21st century learning,”; a spokesperson for Mr Wexner wrote that he “has condemned Jeffrey Epstein’s abhorrent behavior in the strongest possible terms and severed all ties with him more than a decade ago,”.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2020-hks-dubin-fellows', 'harvard-2020-report'],
+    state: 'activity', grade: 'A2', sources: ['crimson-2020-05-13-hks-fellows', 'harvard-2020-report'],
     caveat: 'The spokesperson’s statement also covered a second donor whom this site does not cover. The Crimson noted that Mr Wexner is not mentioned in Harvard’s 2020 report; the report, read in full on 22 December 2026, does not mention him. Students quoted in the article are not named or described here.',
     checked: '2026-12-22',
   },
@@ -1899,7 +1899,7 @@ export const claims: Claim[] = [
   {
     id: 'N-32', page: '/document-releases/', topic: 'Document releases',
     claim: 'The Crimson reported on 16 November 2025 that a spokesperson for Lawrence Summers “said that the woman described in the exchanges was never Summers’ student, but declined to comment further for this article.”',
-    state: 'activity', grade: 'A2', sources: ['crimson-2025-summers-wing-man-mentee'],
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-11-16-summers-spokesperson'],
     caveat: 'A response to reporting on personal messages that this site does not reproduce. The article names a person whom this site does not name; nothing about that person is used. Publication date from the page’s metadata; the web address is dated 17 November 2025.',
     checked: '2026-12-22',
   },

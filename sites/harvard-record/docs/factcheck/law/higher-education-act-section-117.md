@@ -5,12 +5,12 @@
 **File:** `src/content/law/higher-education-act-section-117.md`  
 **Page:** `/law/higher-education-act-section-117/`  
 **Group:** Federal  
-**Risk score:** 152
+**Risk score:** 206
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (8)
+## Statements to check (11)
 
 1. Section 117 of the Higher Education Act of 1965 is a disclosure law about foreign money.
    - Flags: Legal citation, Date or year, Other number
@@ -24,7 +24,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. The statute says the reports are public records, open to inspection and copying (§ 1011f(e)).
+4. The statute says the reports are public records, open to inspection and copying during business hours (§ 1011f(e)).
    - Flags: Legal citation
    - [ ] Confirmed. Source: ______
 
@@ -36,11 +36,23 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. The statute is 20 U.S.C. § 1011f.
+7. It defines a contract as an agreement for the acquisition, by purchase, lease or barter, of property or services by the foreign source, for the direct benefit or use of either party (§ 1011f(h)(1)).
+   - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+8. The statute is 20 U.S.C. § 1011f.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-8. For an example of a Department of Education inquiry under this section, as a student newspaper reported it in 2020, see the page on one university's reviews.
+9. For an example of a Department of Education inquiry under this section, as a student newspaper reported it from 2020 to 2026, see the page on one university's reviews.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+10. This page was compared with 20 U.S.C. § 1011f, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+11. The section was added to the Higher Education Act by Public Law 105-244 of October 7, 1998.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

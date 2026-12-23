@@ -5,12 +5,12 @@
 **File:** `src/content/law/phs-financial-conflict-of-interest-rules.md`  
 **Page:** `/law/phs-financial-conflict-of-interest-rules/`  
 **Group:** Federal  
-**Risk score:** 107
+**Risk score:** 218
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (13)
 
 1. Subpart F of 42 C.F.R.
    - Flags: Legal citation, Other number
@@ -20,24 +20,48 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. The current text comes from a rule published in the Federal Register on 25 August 2011.
+3. The text comes from a rule published in the Federal Register on 25 August 2011 (76 FR 53283).
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. The figures are in the definitions section, § 50.603.
+4. Source notes in the subpart record amendments on 20 January 2016 and 2 October 2024.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+5. The figures are in the definitions section, § 50.603.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. Read them in the current text of § 50.603 (definitions) and § 50.604 (responsibilities of institutions).
+6. Excluded are salary and other payments from the investigator's own institution, income from mutual funds and retirement accounts where the investigator does not control the investment decisions, and income from seminars, lectures, teaching or service on advisory or review panels for a federal, state or local government agency, an institution of higher education as defined at 20 U.S.C. § 1001(a), an academic teaching hospital, a medical center or a research institute affiliated with such an institution.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. The rule is at 42 C.F.R.
+7. The funding agency or the Department may inquire into disclosures and the institution's review at any time, and the institution must give access to its records (§ 50.606).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. Part 50, Subpart F, §§ 50.601 to 50.607.
+8. Read them in the current text of § 50.603 (definitions) and § 50.604 (responsibilities of institutions).
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. The rule is at 42 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. Part 50, Subpart F, §§ 50.601 to 50.607.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. This page was compared with 42 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. Part 50, Subpart F, as the text read on 23 December 2026 stands.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+13. As that text stands, the threshold in § 50.603 is $5,000, measured over the twelve months before disclosure.
+   - Flags: Legal citation, Dollar amount, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

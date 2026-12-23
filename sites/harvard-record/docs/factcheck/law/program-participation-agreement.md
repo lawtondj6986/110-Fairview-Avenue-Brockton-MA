@@ -5,12 +5,12 @@
 **File:** `src/content/law/program-participation-agreement.md`  
 **Page:** `/law/program-participation-agreement/`  
 **Group:** Federal  
-**Risk score:** 175
+**Risk score:** 253
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (9)
+## Statements to check (12)
 
 1. Title IV of the Higher Education Act of 1965 authorizes the main federal student aid programs, including Pell Grants, federal student loans and federal work-study.
    - Flags: Date or year, Other number
@@ -46,6 +46,18 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 9. The fine, limitation, suspension and termination procedures are in Subpart G of 34 C.F.R.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. This page was compared with 20 U.S.C. §§ 1094 and 1002, 34 C.F.R. §§ 668.13, 668.14, 668.162 and 668.175, Subpart G of 34 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. Part 668 and 31 U.S.C. §§ 3729 and 3730, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+12. As 34 C.F.R. § 668.84 read on that date, the adjusted maximum fine was $71,545 per violation.
+   - Flags: Legal citation, Dollar amount, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

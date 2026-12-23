@@ -5,12 +5,12 @@
 **File:** `src/content/law/form-990.md`  
 **Page:** `/law/form-990/`  
 **Group:** Federal  
-**Risk score:** 112
+**Risk score:** 139
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (11)
+## Statements to check (12)
 
 1. For larger organizations the return is Form 990.
    - Flags: Other number
@@ -54,6 +54,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 11. See the guide to reading a Form 990 for a walk through a return and the sources page for how this site cites filings.
    - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+12. This page was compared with 26 U.S.C. §§ 6033, 6104, 6065, 6652(c) and 6685 and with the Internal Revenue Service instructions for Form 990 and for Schedules D, J, L and R, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

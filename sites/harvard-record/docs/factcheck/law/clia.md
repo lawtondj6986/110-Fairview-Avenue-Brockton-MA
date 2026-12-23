@@ -5,12 +5,12 @@
 **File:** `src/content/law/clia.md`  
 **Page:** `/law/clia/`  
 **Group:** Federal  
-**Risk score:** 163
+**Risk score:** 193
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (9)
+## Statements to check (11)
 
 1. The Clinical Laboratory Improvement Amendments of 1988, known as CLIA, set federal quality standards for laboratory testing of human specimens.
    - Flags: Date or year, Other number
@@ -46,6 +46,14 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 9. Part 493, with the exceptions in § 493.3.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. This page was compared with 42 U.S.C. § 263a and 42 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. Part 493, as the text read on 23 December 2026 stands.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

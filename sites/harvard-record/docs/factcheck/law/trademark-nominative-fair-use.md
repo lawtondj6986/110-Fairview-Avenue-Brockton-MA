@@ -5,12 +5,12 @@
 **File:** `src/content/law/trademark-nominative-fair-use.md`  
 **Page:** `/law/trademark-nominative-fair-use/`  
 **Group:** Federal  
-**Risk score:** 184
+**Risk score:** 211
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (11)
 
 1. A trademark is a word, name, symbol or device used to identify a person's goods and distinguish them from those of others, and to indicate their source (15 U.S.C. § 1127).
    - Flags: Legal citation, Other number
@@ -50,6 +50,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 10. Statutory defenses are in § 1115.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117, 1125 and 1127, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

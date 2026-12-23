@@ -5,12 +5,12 @@
 **File:** `src/content/law/vawa-2013-clery-amendments.md`  
 **Page:** `/law/vawa-2013-clery-amendments/`  
 **Group:** Federal  
-**Risk score:** 193
+**Risk score:** 220
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (8)
+## Statements to check (9)
 
 1. In 2013 Congress reauthorized the Violence Against Women Act (VAWA).
    - Flags: Date or year, Other number
@@ -42,6 +42,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 8. The regulations are in 34 C.F.R. § 668.46, especially paragraphs (j) and (k) on prevention programs and disciplinary procedures.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. This page was compared with 20 U.S.C. § 1092(f), 34 C.F.R. §§ 668.46 and 668.84 and 34 C.F.R. § 106.30, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

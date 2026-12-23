@@ -1263,7 +1263,7 @@ export const sources: Record<string, Source> = {
     note: 'An interview with MIT’s president held on 11 February 2026. Statements from it describe MIT’s position on that date only.',
     checked: '2026-12-22',
   },
-  'tech-2026-tenzin': {
+  'tech-2026-02-19-chaplain-donation': {
     title: '[Article of 19 February 2026 about MIT’s Buddhist chaplain and a 2017 donation; headline not reproduced because it names him]',
     publisher: 'The Tech (MIT)',
     author: 'News Staff',
@@ -1780,15 +1780,14 @@ export const sources: Record<string, Source> = {
     note: 'MIT’s student newspaper, reporting an email of 11 January 2021 from the Chair of the Faculty and the Provost. It reports recommendations and a group to advise on implementing them, not completed implementation. The committees’ reports were not read.',
     checked: '2026-12-22',
   },
-  'tech-2026-reilly': {
+  'tech-2026-02-10-lloyd-teaching': {
     title: '[Article of 10 February 2026 about a former MIT lecturer, cited only for one passage about Professor Seth Lloyd]',
     publisher: 'The Tech (MIT)',
     author: 'News Staff',
     date: '2026-02-10',
-    url: 'https://thetech.com/2026/02/10/epstein-mit-2026-documents-reilly',
     grade: 'A2',
     topic: 'MIT',
-    note: 'The headline is not reproduced here because it names a private individual, a former lecturer, whom this site does not cover; nothing about that person is used. Cited only for two sentences about Professor Lloyd’s tenure and teaching. The article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. It records no comment from him.',
+    note: 'The headline is not reproduced here because it names a private individual, a former lecturer, whom this site does not cover; nothing about that person is used. The web address is not given because it repeats the name; the article can be found by its date. Cited only for two sentences about Professor Lloyd’s tenure and teaching. The article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. It records no comment from him.',
     checked: '2026-12-22',
   },
   'globe-2020-report': {
@@ -1901,15 +1900,14 @@ export const sources: Record<string, Source> = {
     note: 'Published 9 October 2019 according to the page’s metadata; the web address is dated 10 October 2019. Reports the Hasty Pudding Institute’s announcement of Monday 7 October 2019 of a $50,000 donation to Girls Educational and Mentoring Services. The press release was not read.',
     checked: '2026-12-22',
   },
-  'crimson-2020-hks-dubin-fellows': {
-    title: 'For Kennedy School Fellows, Epstein-Linked Donors Present a Moral Dilemma',
+  'crimson-2020-05-13-hks-fellows': {
+    title: '[Article of 13 May 2020 about Kennedy School fellowships and their donors; headline not reproduced]',
     publisher: 'The Harvard Crimson',
     author: 'Michelle G. Kurilla and Ema R. Schumer',
     date: '2020-05-13',
-    url: 'https://www.thecrimson.com/article/2020/5/13/hks-dubin-fellows-wexner-ties/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Cited for a Kennedy School spokesperson’s statement about donors’ gifts, for a statement by Leslie Wexner’s spokesperson, and for two passages it quotes from Harvard’s 2020 report on “triggering criteria”. The article quotes students, who are private individuals and are not named or described here, and concerns a second donor whom this site does not cover; nothing about either is used.',
+    note: 'Cited for a Kennedy School spokesperson’s statement about donors’ gifts, for a statement by Leslie Wexner’s spokesperson, and for two passages it quotes from Harvard’s 2020 report on “triggering criteria”. The article quotes students, who are private individuals and are not named or described here, and concerns a second donor whom this site does not cover; nothing about either is used. The headline is not reproduced because it characterises donors, and the web address is not given because it names the second donor; the article can be found by its date and authors.',
     checked: '2026-12-22',
   },
   'hm-2019-news-briefs-nd19': {
@@ -1977,7 +1975,7 @@ export const sources: Record<string, Source> = {
     note: 'Published 2 September 2025 according to the page’s metadata. The web address is not given because it repeats a part of the article that this site does not use; the article can be found by its date and authors. The headline is not reproduced here because it concerns a part of the article that this site does not use. Cited only for the release of the transcript and for what the article reports Maxwell as saying about Martin Nowak, Lawrence Summers and Leslie Wexner, always with the Crimson’s own caution that her credibility “remains in question”. Nothing else in the article is used. The transcript itself was read in full on 22 December 2026 (doj-2025-maxwell-interview-day1 and doj-2025-maxwell-interview-day2), and where this site gives her words it now quotes the transcript, not the Crimson’s paraphrase.',
     checked: '2026-12-22',
   },
-  'crimson-2025-summers-wing-man-mentee': {
+  'crimson-2025-11-16-summers-spokesperson': {
     title: '[Article of 16 November 2025 about personal messages in the House release, cited only for one sentence giving the response of Mr Summers’s spokesperson; headline not reproduced]',
     publisher: 'The Harvard Crimson',
     author: 'Dhruv T. Patel and Cam N. Srivastava',

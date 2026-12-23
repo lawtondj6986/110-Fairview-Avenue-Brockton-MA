@@ -5,35 +5,51 @@
 **File:** `src/content/law/clery-act.md`  
 **Page:** `/law/clery-act/`  
 **Group:** Federal  
-**Risk score:** 97
+**Risk score:** 190
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (10)
 
-1. An annual security report, published by October 1 each year.
+1. A 2024 amendment gave it the short title Jeanne Clery Campus Safety Act.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+2. An annual security report, published by October 1 each year.
    - Flags: Date or year
    - [ ] Confirmed. Source: ______
 
-2. Amendments in 2013 added dating violence, domestic violence and stalking.
+3. Amendments in 2013 added dating violence, domestic violence and stalking.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-3. Amendments in 2024 added hazing incidents.
+4. Amendments in 2024 added hazing incidents.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. The statute is 20 U.S.C. § 1092(f).
+5. Since the 2024 amendment, a Campus Hazing Transparency Report, posted on the institution's website and updated at least twice a year, on findings against recognized student organizations.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+6. As 34 C.F.R. § 668.84 read in December 2026, the maximum was $71,545 per violation, a figure adjusted for inflation, so check the current text.
+   - Flags: Legal citation, Dollar amount, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The statute is 20 U.S.C. § 1092(f).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. The regulations are at 34 C.F.R. § 668.46, with fire safety rules at § 668.49.
+8. The regulations are at 34 C.F.R. § 668.46, with fire safety rules at § 668.49.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. Congress has amended the Act several times, most recently in late 2024 to add requirements on hazing, so read the current text.
+9. Congress has amended the Act several times, most recently in late 2024 to add requirements on hazing, so read the current text.
    - Flags: Date or year, Recent change (may be out of date), Other number
+   - [ ] Confirmed. Source: ______
+
+10. This page was compared with 20 U.S.C. § 1092(f), (i) and (j) and 34 C.F.R. §§ 668.41, 668.46 and 668.84, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

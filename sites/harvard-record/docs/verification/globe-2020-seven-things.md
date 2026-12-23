@@ -130,7 +130,7 @@ Also rests on: harvard-2020-report, crimson-2020-report, bacow-2020
 
 Caveat that must travel with it: Report, pp. 24 to 25. The report adds that it does not think it practical for the Committee “to try to develop a complex set of rules intended to be applicable in all circumstances”.
 
-Also rests on: harvard-2020-report, crimson-2020-hks-dubin-fellows, crimson-2020-report
+Also rests on: harvard-2020-report, crimson-2020-05-13-hks-fellows, crimson-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

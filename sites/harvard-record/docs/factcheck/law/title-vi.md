@@ -5,12 +5,12 @@
 **File:** `src/content/law/title-vi.md`  
 **Page:** `/law/title-vi/`  
 **Group:** Federal  
-**Risk score:** 146
+**Risk score:** 194
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (9)
+## Statements to check (12)
 
 1. Under a 1988 amendment, coverage extends to all the operations of a covered college or university, not only the part that received the money.
    - Flags: Date or year, Other number
@@ -45,6 +45,18 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - [ ] Confirmed. Source: ______
 
 9. Under Executive Order 12250 the Attorney General coordinates enforcement across agencies, and the Department of Justice publishes Title VI guidance on its website.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+10. This page was compared with 42 U.S.C. §§ 2000d to 2000d-7, 34 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. Part 100 and 28 C.F.R. § 42.104, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+12. The statements about court decisions, agency fact sheets and Executive Order 12250 are not from the text read.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

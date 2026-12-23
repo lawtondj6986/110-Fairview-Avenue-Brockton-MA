@@ -5,14 +5,14 @@
 **File:** `src/content/law/crime-victims-rights-act.md`  
 **Page:** `/law/crime-victims-rights-act/`  
 **Group:** Federal  
-**Risk score:** 119
+**Risk score:** 146
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (8)
+## Statements to check (9)
 
-1. The Crime Victims' Rights Act, passed in 2004, lists rights that a victim of a federal offense holds in the criminal justice process.
+1. The Crime Victims' Rights Act, enacted on October 30, 2004, lists rights that a victim of a federal offense holds in the criminal justice process.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
@@ -42,6 +42,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 8. The Act is a single section, 18 U.S.C. § 3771, and it is short enough to read in full.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. This page was compared with 18 U.S.C. § 3771, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

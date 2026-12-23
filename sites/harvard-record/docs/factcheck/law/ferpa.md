@@ -5,12 +5,12 @@
 **File:** `src/content/law/ferpa.md`  
 **Page:** `/law/ferpa/`  
 **Group:** Federal  
-**Risk score:** 133
+**Risk score:** 190
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (8)
+## Statements to check (11)
 
 1. The Family Educational Rights and Privacy Act of 1974 (FERPA) does two things.
    - Flags: Date or year, Other number
@@ -42,6 +42,18 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 8. Part 99, with the definitions in § 99.3 and the exceptions in § 99.31.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. This page was compared with 20 U.S.C. § 1232g and 34 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. Part 99, and with 34 C.F.R. § 668.46(l) for the Clery point, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+11. The statement about the 2002 Supreme Court decision is not from the text read.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

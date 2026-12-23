@@ -5,19 +5,23 @@
 **File:** `src/content/law/certificates-of-confidentiality.md`  
 **Page:** `/law/certificates-of-confidentiality/`  
 **Group:** Federal  
-**Risk score:** 32
+**Risk score:** 59
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (3)
 
-1. The protection was strengthened by the 21st Century Cures Act of 2016.
+1. The protection was rewritten by the 21st Century Cures Act of 2016 (Public Law 114-255).
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 2. The statute is subsection (d) of 42 U.S.C. § 241, which is section 301(d) of the Public Health Service Act.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+3. This page was compared with 42 U.S.C. § 241(d), as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

@@ -5,12 +5,12 @@
 **File:** `src/content/law/massachusetts-chapter-151b.md`  
 **Page:** `/law/massachusetts-chapter-151b/`  
 **Group:** Massachusetts  
-**Risk score:** 50
+**Risk score:** 89
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (4)
 
 1. Chapter 151B reaches smaller employers than the federal Title VII, which applies to employers with 15 or more employees (42 U.S.C. § 2000e(b)).
    - Flags: Legal citation, Threshold or count, Other number
@@ -18,6 +18,14 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 2. Three questions are often discussed: whether an employer has the affirmative defense that federal law allows for harassment by a supervisor, whether individuals as well as employers can be liable under the provisions on aiding, abetting and interference, and whether damages are capped as they are under federal law (42 U.S.C. § 1981a(b)(3)).
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+3. Chapter 151B of the Massachusetts General Laws was not among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+4. The federal cross-references, 42 U.S.C. §§ 2000e(b) and 1981a(b)(3), were compared with the federal text, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

@@ -5,12 +5,12 @@
 **File:** `src/content/law/title-ix-regulations.md`  
 **Page:** `/law/title-ix-regulations/`  
 **Group:** Federal  
-**Risk score:** 194
+**Risk score:** 224
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (12)
+## Statements to check (14)
 
 1. The regulations in 34 C.F.R.
    - Flags: Legal citation, Other number
@@ -58,6 +58,14 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 12. Key sections are § 106.30 (definitions), § 106.44 (response) and § 106.45 (grievance process).
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+13. This page was compared with 34 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+14. Parts 106 and 100, as the text read on 23 December 2026 stands.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

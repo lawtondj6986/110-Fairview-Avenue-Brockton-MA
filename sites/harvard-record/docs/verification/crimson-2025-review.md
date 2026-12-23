@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (5)
+## Ledger claims resting on this source (6)
 
 ### H-15 · Verified implementation · graded A2
 
@@ -85,7 +85,20 @@ Also rests on: crimson-2021-faculty-meeting
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (14)
+### H-50 · Documented activity · graded A2
+
+> Harvard Magazine wrote of Harvard’s 2020 report, in an unsigned brief posted on 10 December 2025: “Not mentioned was the donation Epstein apparently helped secure for” Professor Elisa New, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”.
+
+Caveat that must travel with it: The magazine’s characterisation, not a finding; “apparently” is its word. The words between the two quoted passages, which describe her, are left out. The brief does not say who gave the donation. The Crimson reported in November 2025 a gift from Leon Black that she wrote Epstein helped broker (D-13). The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine (report, p. 10). The brief records no response from Professor New or from Harvard on this point. Her statements to other outlets are at N-16. The brief’s descriptions of Epstein are not adopted.
+
+Also rests on: hm-2025-in-the-news, harvard-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (15)
 
 **1. /document-releases/**
 
@@ -137,35 +150,41 @@ Also rests on: crimson-2021-faculty-meeting
 
 **9. /harvard-reviews/**
 
-> On 18 November 2025 a Harvard spokesperson said in a statement that “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” The documents were emails released the previous week by a committee of the U.S. House of Representatives. The statement speaks of evaluating what actions may be warranted. It does not allege misconduct by anyone.
+> This item is not part of the Crimson’s investigation of May 2026. In an unsigned brief posted on 10 December 2025 for its issue of January and February 2026, Harvard Magazine wrote of the 2020 report: “Not mentioned was the donation Epstein apparently helped secure for” Elisa New, a professor emerita, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”. The words between the two quoted passages, which describe her, are left out here. The sentence is the magazine’s characterisation, and “apparently” is its word. It is not a finding. The brief does not say who gave the donation. The Crimson had reported in November 2025 that she accepted an unspecified amount of money from the donor Leon Black “in a gift that she wrote Epstein helped broker.” What the report itself says is this. It mentions no gift from Mr. Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. The brief records no response from Professor New or from Harvard on this point. Her statements to other outlets are on the Document releases page.
 
 - [ ] Supported by the document as written.
 
 **10. /harvard-reviews/**
 
-> The subject is “individuals at Harvard” included in the released documents, widened in February 2026 to donors.
+> On 18 November 2025 a Harvard spokesperson said in a statement that “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” The documents were emails released the previous week by a committee of the U.S. House of Representatives. The statement speaks of evaluating what actions may be warranted. It does not allege misconduct by anyone.
 
 - [ ] Supported by the document as written.
 
 **11. /harvard-reviews/**
 
-> Who ran it Harvard’s General Counsel, one attorney from her office, and outside counsel (Foley Hoag). “The University.” Harvard has not said who is conducting it.
+> The subject is “individuals at Harvard” included in the released documents, widened in February 2026 to donors.
 
 - [ ] Supported by the document as written.
 
 **12. /harvard-reviews/**
 
+> Who ran it Harvard’s General Counsel, one attorney from her office, and outside counsel (Foley Hoag). “The University.” Harvard has not said who is conducting it.
+
+- [ ] Supported by the document as written.
+
+**13. /harvard-reviews/**
+
 > Scope Epstein’s donations, his appointment as a Visiting Fellow, and his relationship with the Program for Evolutionary Dynamics. Individuals at Harvard included in the released documents, and from February 2026 major donors identified in them.
 
 - [ ] Supported by the document as written.
 
-**13. /program-for-evolutionary-dynamics/ (Timeline: 18 November 2025)**
+**14. /program-for-evolutionary-dynamics/ (Timeline: 18 November 2025)**
 
 > Harvard opens a new review. After a House of Representatives committee released a batch of Epstein emails, Harvard said it was reviewing information about individuals at Harvard included in them “to evaluate what actions may be warranted”.
 
 - [ ] Supported by the document as written.
 
-**14. /harvard-reviews/ (Timeline: 18 November 2025)**
+**15. /harvard-reviews/ (Timeline: 18 November 2025)**
 
 > Harvard opens a new review. After a House committee released Epstein emails, a Harvard spokesperson said the University was reviewing “information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.”
 

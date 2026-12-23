@@ -34,7 +34,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Tech reported in September 2019 that, according to The New York Times, he said the New Yorker article that preceded his resignation was “full of factual errors.”
+> MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Tech reported in September 2019 that, according to The New York Times, he said the New Yorker article that preceded his resignation was “full of factual errors.” The Tech reported that he wrote in an apology of 15 August 2019: “In all of my interactions with Epstein, I was never involved in, never heard him talk about, and never saw any evidence of the horrific acts that he was accused of. That said, I take full responsibility for my error in judgment.” The Tech also reported that Epstein had invested in several of his technology startup investment funds, and wrote: “Epstein’s investments in Ito’s funds will be returned, Ito wrote.” The sources read do not say whether they were returned.
 
 ## The individual statements and their sources
 
@@ -67,6 +67,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: Neither article says which Harvard school the appointment was in or when it ended, and neither records a comment from Mr Ito. Both articles are chiefly about a lawsuit that this site does not cover. They were published on 15 January and 15 April 2020 according to the pages’ metadata; their web addresses are dated a day later.
    - Sources: Article of 15 January 2020 about a lawsuit brought by a Harvard Law School professor (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/1/16/lessig-nyt-lawsuit/; Article of 15 April 2020 about the end of a lawsuit brought by a Harvard Law School professor (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/4/16/lessig-drop-suit-epstein/
+
+7. The Tech reported on 15 August 2019 that Joi Ito wrote in an apology released that day: “In all of my interactions with Epstein, I was never involved in, never heard him talk about, and never saw any evidence of the horrific acts that he was accused of.” It reported that Epstein had invested in several of Mr Ito’s technology startup investment funds, and wrote: “Epstein’s investments in Ito’s funds will be returned, Ito wrote.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: His own statement, as The Tech quoted it; the apology itself was not read. His next sentence was: “That said, I take full responsibility for my error in judgment.” A statement that money will be returned is a statement of intent, and the sources read do not say whether it was returned. The Tech wrote that the investments were made “with Ito’s permission.” MIT’s director of media relations declined to give The Tech further details of Epstein’s donation to MIT, and wrote that the MIT News Office “does not typically comment on the details of gifts or gift agreements.” For his resignation in September 2019, see M-05 and M-16. Nothing the article says about any other person is used. The date is the one printed under the byline.
+   - Source: MIT received thousands in donations from Epstein Interests (The Tech (MIT), 2019) https://thetech.com/2019/08/15/jeffrey-epstein-mit-donation
 
 These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 

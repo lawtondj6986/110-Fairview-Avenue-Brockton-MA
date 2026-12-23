@@ -108,7 +108,7 @@ It records this response from you:
    - It adds this caveat: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 63 to 64. She gave no detail of the work and had said she was not part of Epstein’s business world. Asked whether the two met through her, she said: “No. Not through me as far as I know.” No response from Mr Black to the interview is recorded in the sources read; his lawyers said in September 2026, on another matter, that “he regrets ever doing business with Epstein”.
    - Sources: Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; House holds billionaire investor Leon Black in contempt over Epstein probe (CNN, 2026) https://www.cnn.com/2026/09/16/politics/leon-black-epstein-subpoenas
 
-These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/ghislaine-maxwell/
+These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/ghislaine-maxwell/, https://www.harvarduniversityalumni.com/harvard-reviews/
 
 ## What I am asking
 

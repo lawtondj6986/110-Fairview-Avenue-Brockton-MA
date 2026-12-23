@@ -24,9 +24,9 @@
 
 > The Tech reported that MIT’s two ad hoc committees had submitted final reports, according to an email of 11 January 2021 from the Chair of the Faculty and the Provost, that the report on gift processes “recommends instating a Gift Acceptance Committee”, and that the president had formed a group to advise on implementing the recommendations; the president had written on 3 December 2020 that implementation of a separate set of whistleblowing recommendations was “now complete or well underway.”
 
-Caveat that must travel with it: A recommendation and a group to advise on implementation, not completed implementation. The committees’ reports were not read.
+Caveat that must travel with it: A recommendation and a group to advise on implementation, as of January 2021, not completed implementation. Added on 23 December 2026: MIT News wrote on 10 February 2022 that the recommendations of the two committees “are now being implemented”; it does not say which had been carried out (see M-22). The committees’ reports were not read.
 
-Also rests on: mit-2020-reif-commitments
+Also rests on: mit-2020-reif-commitments, mit-2022-reif-steps-down
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,11 +35,11 @@ Also rests on: mit-2020-reif-commitments
 
 ### M-22 · Nothing on record · graded A2
 
-> We found no MIT announcement, in the sources read, that the recommended Gift Acceptance Committee was established.
+> We found no MIT announcement, in the sources read, that the recommended Gift Acceptance Committee was established. MIT News wrote on 10 February 2022 that MIT had established two committees on its external engagements and on soliciting and accepting gifts, “the recommendations of which are now being implemented”; the article does not name the committee.
 
-Caveat that must travel with it: An absence in the sources read, not proof that the committee does not exist. The Tech reported in February 2026 that MIT’s president mentioned “vetting at multiple levels”, including a gift acceptance committee; no MIT document establishing it was found.
+Caveat that must travel with it: An absence in the sources read, not proof that the committee does not exist. Reworded on 23 December 2026. The statement of February 2022 is MIT’s own, made in an article about its president’s decision to step down; it does not say which recommendations had been carried out. The Tech reported in February 2026 that MIT’s president mentioned “vetting at multiple levels”, including a gift acceptance committee; no MIT document establishing it was found. A search on 23 December 2026 of the full text of 8,349 MIT News items dated 2019 to 2026 found no use of the words “Gift Acceptance Committee”, and a search of the full text of 2,766 articles of The Tech dated 2019 to 2026 found them only in the two articles cited here. MIT pages outside MIT News, where the committees’ reports may be published, were not searched.
 
-Also rests on: tech-2026-kornbluth
+Also rests on: tech-2026-kornbluth, mit-2022-reif-steps-down
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -50,7 +50,7 @@ Also rests on: tech-2026-kornbluth
 
 **1. /comparison/ (Policy changes, and how far they were reported as carried out; MIT)**
 
-> President Reif wrote on 10 January 2020 that MIT had “instituted an additional process, overseen by the provost, vice president for research and vice president for finance, to make sure all relevant information is reviewed before any reasonably significant gift is accepted”, pending the recommendations of two ad hoc committees. His letter of 3 December 2020 said the committees’ draft reports were being revised and, of a separate set of recommendations on whistleblowing, that “implementation of all of these recommendations is now complete or well underway.” The Tech reported, from an email of 11 January 2021, that the committees had submitted final reports, that the report on gift processes “recommends instating a Gift Acceptance Committee”, and that the president had formed a group to advise on how to implement the recommendations. The Tech reported in February 2026 that President Kornbluth mentioned “vetting at multiple levels”, including a gift acceptance committee. We found no MIT announcement of that committee’s establishment in the sources read.
+> President Reif wrote on 10 January 2020 that MIT had “instituted an additional process, overseen by the provost, vice president for research and vice president for finance, to make sure all relevant information is reviewed before any reasonably significant gift is accepted”, pending the recommendations of two ad hoc committees. His letter of 3 December 2020 said the committees’ draft reports were being revised and, of a separate set of recommendations on whistleblowing, that “implementation of all of these recommendations is now complete or well underway.” The Tech reported, from an email of 11 January 2021, that the committees had submitted final reports, that the report on gift processes “recommends instating a Gift Acceptance Committee”, and that the president had formed a group to advise on how to implement the recommendations. The Tech reported in February 2026 that President Kornbluth mentioned “vetting at multiple levels”, including a gift acceptance committee. MIT News wrote on 10 February 2022 that MIT had established two committees on its external engagements and on soliciting and accepting gifts, “the recommendations of which are now being implemented”; the article does not name the committee or say which recommendations had been carried out. We found no MIT announcement of that committee’s establishment in the sources read. A search on 23 December 2026 of the full text of 8,349 MIT News items dated 2019 to 2026 found no use of the committee’s name, and a search of The Tech’s articles of the same years found it only in the two articles cited here.
 
 - [ ] Supported by the document as written.
 

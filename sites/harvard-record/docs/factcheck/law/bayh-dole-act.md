@@ -5,14 +5,14 @@
 **File:** `src/content/law/bayh-dole-act.md`  
 **Page:** `/law/bayh-dole-act/`  
 **Group:** Federal  
-**Risk score:** 109
+**Risk score:** 139
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (9)
 
-1. The Bayh-Dole Act, as it is popularly known, was enacted in 1980.
+1. The Bayh-Dole Act, as it is popularly known, was enacted on December 12, 1980 (Public Law 96-517).
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
@@ -38,6 +38,14 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 7. Part 401, with the standard patent rights clauses in § 401.14.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. This page was compared with 35 U.S.C. §§ 200 to 212 and 37 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. Part 401, as the text read on 23 December 2026 stands.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

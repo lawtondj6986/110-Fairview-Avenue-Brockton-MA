@@ -56,7 +56,7 @@ It records this response from you:
 4. In March 2020 the Crimson reported that Wexner’s name no longer appeared on the advisory council of the Kennedy School’s Center for Public Leadership; a Center spokesperson said members “often rotate out after a period of time.”
    - The site classes this as: documented activity.
    - It adds this caveat: The Center gave rotation as the reason; no other reason is established. Wexner’s spokespeople did not respond.
-   - Source: [Article of 16 March 2020 on changes to a Kennedy School advisory council, cited only for Leslie Wexner’s departure from it and for what the article reports about students and fellowship applicants; headline not reproduced because it names a donor this site does not cover] (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/3/17/dubin-wexner-harvard-kennedy-school-departures/
+   - Source: [Article of 16 March 2020 on changes to a Kennedy School advisory council, cited only for Leslie Wexner’s departure from it and for what the article reports about students and fellowship applicants; headline not reproduced because it names a donor this site does not cover] (The Harvard Crimson, 2020)
 
 5. The Kennedy School published the dean’s message of 17 June 2026 on its website: the Office of the President had informed him and the submitters that “the University’s legal obligations prohibit such a denaming”, and he announced an annual named lecture, a leader in residence, two research seminars, listening sessions from 9 July, and a process from the fall to explore ways to contextualise the history.
    - The site classes this as: confirmed by an official finding.
@@ -66,7 +66,7 @@ It records this response from you:
 6. The Crimson reported on 13 May 2020 that a Kennedy School spokesperson wrote of donors’ gifts, including Leslie Wexner’s: “Their donations have enabled Harvard Kennedy School to provide hundreds of student scholarships, hire additional faculty, and transform the physical campus for 21st century learning,”; a spokesperson for Mr Wexner wrote that he “has condemned Jeffrey Epstein’s abhorrent behavior in the strongest possible terms and severed all ties with him more than a decade ago,”.
    - The site classes this as: documented activity.
    - It adds this caveat: The spokesperson’s statement also covered a second donor whom this site does not cover. The Crimson noted that Mr Wexner is not mentioned in Harvard’s 2020 report; the report, read in full on 22 December 2026, does not mention him. Students quoted in the article are not named or described here.
-   - Sources: For Kennedy School Fellows, Epstein-Linked Donors Present a Moral Dilemma (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/13/hks-dubin-fellows-wexner-ties/; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
+   - Sources: [Article of 13 May 2020 about Kennedy School fellowships and their donors; headline not reproduced] (The Harvard Crimson, 2020); Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
 These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/
 

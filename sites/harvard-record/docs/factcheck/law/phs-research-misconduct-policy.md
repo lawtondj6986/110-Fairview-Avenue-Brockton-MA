@@ -5,12 +5,12 @@
 **File:** `src/content/law/phs-research-misconduct-policy.md`  
 **Page:** `/law/phs-research-misconduct-policy/`  
 **Group:** Federal  
-**Risk score:** 100
+**Risk score:** 268
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (8)
+## Statements to check (16)
 
 1. Part 93 of Title 42 of the Code of Federal Regulations sets out the Public Health Service policies on research misconduct.
    - Flags: Other number
@@ -24,23 +24,55 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. Proceedings are confidential, and many institutional findings never become public.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-5. The Office of Research Integrity in the Department of Health and Human Services oversees the system (42 U.S.C. § 289b).
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-6. The rule is at 42 C.F.R.
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-7. The current text was published in the Federal Register on 17 September 2024 (89 FR 76295) and replaced an earlier version.
+4. As that section read in December 2026, the rule applies only to misconduct occurring within six years of the date the Department or an institution receives the allegation, with exceptions for later use of the questioned record and for public health or safety.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-8. Section 93.75 deals with how the effective date applies to proceedings.
+5. While proceedings are under way, disclosure of the identity of respondents, complainants and witnesses is limited, to the extent possible, to those who need to know (§ 93.106).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. The Office of Research Integrity in the Department of Health and Human Services oversees the system (42 U.S.C. § 289b).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The rule also provides for settlement (§ 93.409).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. A respondent may contest findings and proposed actions by filing a notice of appeal with an administrative law judge (§ 93.500).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. The rule says the Office may publish notice of research misconduct findings, settlements and administrative actions (§§ 93.411 and 93.414).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. It can also take compliance action against an institution that fails to follow the rule, and may make that public (§ 93.413).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. The rule is at 42 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. The current text was published in the Federal Register on 17 September 2024 (89 FR 76295) and replaced an earlier version.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+13. Under § 93.75, an institution follows the 2005 edition of the rule for allegations it received before 1 January 2026, unless it and the respondent both elect in writing to follow the new text.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+14. This page was compared with 42 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+15. Part 93 and 42 U.S.C. § 289b, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+16. Of the list of matters the rule does not cover, the text addresses authorship and credit disputes (§ 93.227), fiscal improprieties and the treatment of human or animal subjects (§ 93.102).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

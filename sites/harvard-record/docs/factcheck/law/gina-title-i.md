@@ -5,12 +5,12 @@
 **File:** `src/content/law/gina-title-i.md`  
 **Page:** `/law/gina-title-i/`  
 **Group:** Federal  
-**Risk score:** 106
+**Risk score:** 151
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (8)
 
 1. The Genetic Information Nondiscrimination Act of 2008 (GINA) has two main parts.
    - Flags: Date or year, Other number
@@ -33,6 +33,14 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - [ ] Confirmed. Source: ______
 
 6. The definitions are in 29 U.S.C. § 1191b.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. This page was compared with 29 U.S.C. §§ 1182, 1191, 1191b and 1132(c)(10), 42 U.S.C. §§ 300gg-53, 300gg-22 and 1320d-9 and 26 U.S.C. § 4980D, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+8. The Medicare supplemental provision (42 U.S.C. § 1395ss), the group market provision (42 U.S.C. § 300gg-4) and the tax code parallel (26 U.S.C. § 9802) were opened and searched to confirm that they carry the genetic information rules, and were not compared line by line.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

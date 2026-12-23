@@ -5,12 +5,12 @@
 **File:** `src/content/law/state-attorney-general-oversight-of-charities.md`  
 **Page:** `/law/state-attorney-general-oversight-of-charities/`  
 **Group:** Other  
-**Risk score:** 36
+**Risk score:** 81
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (7)
 
 1. To fill that gap, the law of nearly every state gives a public official the power to represent the public's interest in charitable assets.
    - Flags: Absolute statement
@@ -30,6 +30,14 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 5. See also the UPMIFA and Form 990 explainers.
    - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+6. No state statute or court decision was among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+   - Flags: Date or year, Absolute statement, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The federal cross-reference, 26 U.S.C. § 6104(c), was compared with the federal text, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

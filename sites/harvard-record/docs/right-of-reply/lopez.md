@@ -26,11 +26,11 @@ Vice President and General Counsel; led the 2020 review with outside counsel.
 
 The site summarizes the record as follows:
 
-> She conducted the review with one attorney from her office and outside counsel, wrote the cover letter, and is the first of the three authors named on the report’s title page. The Crimson and Harvard Magazine report that she e-mailed Harvard affiliates on 20 September 2019 to say her office would conduct the review, and that information could be given through the University’s anonymous reporting hotline.
+> She conducted the review with one attorney from her office and outside counsel, wrote the cover letter, and is the first of the three authors named on the report’s title page. The Crimson and Harvard Magazine report that she e-mailed Harvard affiliates on 20 September 2019 to say her office would conduct the review, and that information could be given through the University’s anonymous reporting hotline. The Crimson reported on 30 November 2023 that she had announced that she “will retire at the end of February”, which was February 2024, after 30 years as an attorney for the University.
 
 It also states what the record does not say:
 
-> Her letter says she was a line attorney from 1994 to 2011 with no particular responsibility for advising on gift acceptance.
+> Her letter says she was a line attorney from 1994 to 2011 with no particular responsibility for advising on gift acceptance. The 2023 article reports an announcement; no later report of the retirement itself was read, and this site draws no inference from it.
 
 ## The individual statements and their sources
 
@@ -67,6 +67,11 @@ It also states what the record does not say:
    - The site classes this as: confirmed by an official finding.
    - It adds this caveat: Report, p. 1. The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03).
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Jeffrey Epstein’s Harvard ties were extensive, new report reveals (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/; Jeffrey Epstein helped broker a major gift for Larry Summers’ wife. She said it ‘changed everything’ for her at Harvard. (The Boston Globe, 2025) https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/
+
+8. The Crimson reported on 30 November 2023 that Diane Lopez, Harvard’s Vice President and General Counsel and the first-named author of the 2020 report, had announced that she “will retire at the end of February” after 30 years as an attorney for the University.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The February is that of 2024. The article reports an announcement; no later report of the retirement itself was read. This site draws no inference from the retirement. The article is dated by its page’s metadata; its web address is dated 1 December 2023.
+   - Source: Harvard’s Top Lawyer Diane Lopez to Retire in February (The Harvard Crimson, 2023) https://www.thecrimson.com/article/2023/12/1/harvard-general-counsel-retires/
 
 These statements appear on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/
 

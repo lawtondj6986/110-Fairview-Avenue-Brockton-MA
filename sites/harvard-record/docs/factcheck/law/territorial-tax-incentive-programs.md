@@ -5,12 +5,12 @@
 **File:** `src/content/law/territorial-tax-incentive-programs.md`  
 **Page:** `/law/territorial-tax-incentive-programs/`  
 **Group:** Other  
-**Risk score:** 226
+**Risk score:** 253
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (11)
 
 1. Under 26 U.S.C. § 933, an individual who is a bona fide resident of Puerto Rico for the entire tax year excludes from federal gross income the income derived from sources within Puerto Rico.
    - Flags: Legal citation, Other number
@@ -50,6 +50,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 10. The federal provisions are 26 U.S.C. § 932 (Virgin Islands coordination), § 933 (Puerto Rico source income), § 934 (limits on reduction of Virgin Islands tax) and § 937 (residence and source rules), with regulations under each, including 26 C.F.R. §§ 1.937-1 to 1.937-3.
    - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. This page was compared with 26 U.S.C. §§ 932, 933, 934, 937, 6688 and 861(a)(3), as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

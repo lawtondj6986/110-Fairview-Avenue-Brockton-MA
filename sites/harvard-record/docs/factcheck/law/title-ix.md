@@ -5,12 +5,12 @@
 **File:** `src/content/law/title-ix.md`  
 **Page:** `/law/title-ix/`  
 **Group:** Federal  
-**Risk score:** 220
+**Risk score:** 268
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (11)
+## Statements to check (14)
 
 1. Under the Department of Education's regulations (34 C.F.R. § 106.2), federal financial assistance includes grants and loans and, importantly, federal student aid paid to or on behalf of students.
    - Flags: Legal citation, Other number
@@ -53,6 +53,18 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - [ ] Confirmed. Source: ______
 
 11. Their source notes record amendments in 2020, 2024 and 2026, so read the current text.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+12. This page was compared with 20 U.S.C. §§ 1681 to 1689, 34 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+13. Part 106 and 34 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+14. Part 100, as the text read on 23 December 2026 stands.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

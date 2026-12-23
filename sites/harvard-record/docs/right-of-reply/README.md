@@ -17,6 +17,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Todd Blanche | Officials and commentators quoted | [draft](blanche.md) | Statements verified. Ready to review and send. |
 | Derek C. Bok | Harvard officers and staff | [draft](bok.md) | Statements verified. Ready to review and send. |
 | Gerald Chan | Donors | [draft](chan.md) | Statements verified. Ready to review and send. |
+| Noam Chomsky | Researchers at other institutions | [draft](chomsky.md) | Statements verified. Ready to review and send. |
 | George M. Church | Harvard faculty | [draft](church.md) | Statements not yet verified. Do not send. |
 | John Comaroff | Harvard faculty | [draft](comaroff.md) | Statements verified. Ready to review and send. |
 | James Comer | Officials and commentators quoted | [draft](comer.md) | Statements verified. Ready to review and send. |
