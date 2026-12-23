@@ -52,6 +52,7 @@ export const recordOrder: { href: string; label: string; long: string }[] = [
   byHref('/document-releases/'),
   { href: '/donors-and-community/', label: 'Donors and community', long: 'Donors named in the releases, and how the Harvard community responded' },
   { href: '/ghislaine-maxwell/', label: 'Maxwell interview', long: 'What Ghislaine Maxwell said about Harvard, and why it is untested' },
+  { href: '/clintons-and-harvard/', label: 'Clintons and Harvard', long: 'Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources read show and do not show' },
   byHref('/dna-genetics/'),
   byHref('/campus-safety/'),
   byHref('/comparison/'),

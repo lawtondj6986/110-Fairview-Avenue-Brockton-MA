@@ -20,6 +20,8 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Gerald Chan | Donors | [draft](chan.md) | Statements verified. Ready to review and send. |
 | Noam Chomsky | People at other institutions | [draft](chomsky.md) | Statements verified. Ready to review and send. |
 | George M. Church | Current and former Harvard faculty | [draft](church.md) | Statements not yet verified. Do not send. |
+| Bill Clinton | People at other institutions | [draft](clinton-bill.md) | Statements verified. Ready to review and send. |
+| Hillary Clinton | People at other institutions | [draft](clinton-hillary.md) | Statements verified. Ready to review and send. |
 | John Comaroff | Named only on the campus-safety page; no source connects them with Jeffrey Epstein | [draft](comaroff.md) | Statements verified. Ready to review and send. |
 | James Comer | Named as sources or for an official role | [draft](comer.md) | Statements verified. Ready to review and send. |
 | Council on Academic Freedom at Harvard | Institutions | [draft](council-on-academic-freedom.md) | Statements verified. Ready to review and send. |

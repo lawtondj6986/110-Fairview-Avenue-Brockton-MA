@@ -20,6 +20,7 @@ const titles: Record<string, string> = {
   '/document-releases/': 'The 2025–26 document releases',
   '/donors-and-community/': 'Donors named, and the community response',
   '/ghislaine-maxwell/': 'What Ghislaine Maxwell said about Harvard, and why it is untested',
+  '/clintons-and-harvard/': 'Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources read show and do not show',
 };
 
 export interface Usage { path: string; title: string; count: number }

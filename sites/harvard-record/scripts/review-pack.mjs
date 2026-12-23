@@ -35,6 +35,7 @@ export const PAGES = [
   ['REL', '/document-releases/'],
   ['COMM', '/donors-and-community/'],
   ['MAX', '/ghislaine-maxwell/'],
+  ['CLIN', '/clintons-and-harvard/'],
   ['CHRON', '/chronology/'],
   ['COMP', '/comparison/'],
   ['NAMED', '/named/'],

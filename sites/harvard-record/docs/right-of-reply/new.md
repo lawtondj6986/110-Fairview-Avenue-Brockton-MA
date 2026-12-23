@@ -29,11 +29,11 @@ Professor emerita whose correspondence with Epstein about funding for her “Poe
 
 The site summarizes the record as follows:
 
-> An Epstein foundation gave $110,000 to her nonprofit in 2016. Harvard’s 2020 report names her once, in a footnote that records that gift and says it was not a gift to Harvard and that the review did not examine its circumstances (p. 10, footnote 6). The Crimson reported a 2014 discussion with Epstein of a potential $500,000 contribution. The Crimson reported on 11 December 2025 that PBS had stopped airing the programme; her spokesperson’s reply is under her response.
+> An Epstein foundation gave $110,000 to her nonprofit in 2016. Harvard’s 2020 report names her once, in a footnote that records that gift and says it was not a gift to Harvard and that the review did not examine its circumstances (p. 10, footnote 6). The Crimson reported a 2014 discussion with Epstein of a potential $500,000 contribution, and that the proposal said the planned funding “would underwrite interviews with prominent figures — including Bill Clinton” (row C-12). The Crimson reported on 11 December 2025 that PBS had stopped airing the programme; her spokesperson’s reply is under her response.
 
 It also states what the record does not say:
 
-> The sources checked do not say the $500,000 contribution was made. They record no finding or action by Harvard concerning her and no accusation of wrongdoing by any authority. Harvard Magazine wrote in December 2025 that Harvard’s 2020 report did not mention “the donation Epstein apparently helped secure for” her; that is the magazine’s characterisation, “apparently” is its word, and its brief records no response from her or from Harvard on the point.
+> The sources checked do not say the $500,000 contribution was made. The Crimson’s article does not say that Mr Clinton was interviewed, that he knew of the proposal or that he knew who was to pay for it. The sources checked record no finding or action by Harvard concerning her and no accusation of wrongdoing by any authority. Harvard Magazine wrote in December 2025 that Harvard’s 2020 report did not mention “the donation Epstein apparently helped secure for” her; that is the magazine’s characterisation, “apparently” is its word, and its brief records no response from her or from Harvard on the point.
 
 It records this response from you:
 
@@ -76,7 +76,12 @@ It records this response from you:
    - It adds this caveat: The magazine’s characterisation, not a finding; “apparently” is its word. The words between the two quoted passages, which describe her, are left out. The brief does not say who gave the donation. The Crimson reported in November 2025 a gift from Leon Black that she wrote Epstein helped broker (D-13). The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine (report, p. 10). The brief records no response from Professor New or from Harvard on this point. Her statements to other outlets are at N-16. The brief’s descriptions of Epstein are not adopted.
    - Sources: Harvard in the News (Harvard Magazine, 2025) https://www.harvardmagazine.com/university-news/harvard-summers-epstein-grade-inflation-class-2029; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/
 
-These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/harvard-reviews/
+8. The Crimson reported, from the House release, that a proposal for a $500,000 contribution by Epstein to Elisa New’s “Poetry in America” project, which the two discussed in a 2014 thread, said the planned funding “would underwrite interviews with prominent figures — including Bill Clinton”.
+   - The site classes this as: stated intent or allegation.
+   - It adds this caveat: A plan stated in a funding proposal. The article does not say that Mr Clinton was interviewed, that he knew of the proposal or that he knew who was to pay for it, and it records no comment from him. The sources checked do not say that the $500,000 contribution was made (N-15). Professor New’s statements, and the Crimson’s reports that she did not respond, are at N-16. The other people the proposal named are not listed here.
+   - Source: Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/
+
+These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/clintons-and-harvard/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 

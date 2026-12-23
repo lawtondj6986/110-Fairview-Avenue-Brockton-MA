@@ -328,7 +328,7 @@ test('record order: every record page once, the header pages among them, each wi
   assert.equal(new Set(hrefs).size, hrefs.length);
   const util = ['/', '/reference/', '/methodology/', '/about/'];
   for (const n of nav) if (!util.includes(n.href)) assert.ok(hrefs.includes(n.href), `${n.href} is in the header and not in recordOrder`);
-  for (const h of ['/before-2008/', '/donors-and-community/', '/ghislaine-maxwell/']) assert.ok(hrefs.includes(h), `${h} missing`);
+  for (const h of ['/before-2008/', '/donors-and-community/', '/ghislaine-maxwell/', '/clintons-and-harvard/']) assert.ok(hrefs.includes(h), `${h} missing`);
   const files = readdirSync(new URL('../src/pages/', import.meta.url));
   for (const n of recordOrder) { assert.ok(files.includes(`${n.href.replace(/\//g, '')}.astro`), `no page for ${n.href}`); assert.ok(n.long && n.label); }
 });
@@ -344,4 +344,34 @@ test('meta description: the non-affiliation sentence comes first, and a long des
   assert.ok(out.endsWith('about the page.') && !out.includes('…'), out);
   const oneSentence = metaDescription(`${'word '.repeat(80)}end.`);
   assert.ok(oneSentence.length <= 300 && oneSentence.endsWith('…'));
+});
+
+test('the Clintons page: its ledger rows are checked against checked sources, none is an official finding, and the page keeps its limits', () => {
+  const rows = claims.filter((c) => c.page === '/clintons-and-harvard/');
+  assert.equal(rows.length, 27);
+  for (const c of rows) {
+    assert.match(c.id, /^C-\d{2}$/, c.id);
+    assert.equal(c.topic, 'Clintons and Harvard', c.id);
+    assert.equal(c.checked, '2026-12-23', `${c.id}: the row was compared with its sources in the second read of 23 December 2026`);
+    for (const id of c.sources) assert.ok(sources[id].checked, `${c.id}: cites ${id}, which carries no check date`);
+    assert.notEqual(c.state, 'verified', `${c.id}: no row on this page is an official finding`);
+    assert.ok(c.caveat, `${c.id}: every row on this page states its limits`);
+  }
+  const page = readFileSync(new URL('../src/pages/clintons-and-harvard.astro', import.meta.url), 'utf8');
+  // The absences come first, and the speech of 19 November 2001 is never left beside the call without the limit.
+  assert.ok(page.indexOf('id="not-shown"') < page.indexOf('id="mentions"'));
+  assert.match(page, /No source read connects this speech with the call\s+described above\./);
+  assert.match(page, /those are outside this site’s subject and are not set out here\./);
+  // People the page must not name: a professor indexed only for the campus-safety page, and people who have died.
+  // Also people taken off the page in the second read, because their names added nothing to its subject.
+  for (const w of ['Fryer', 'Farmer', 'Bosworth', 'Nye', 'Gergen', 'Broad', 'Feldstein', 'Kissinger', 'Bane', 'Kagan', 'Cutler', 'Tony Podesta']) assert.ok(!page.includes(w), `the page names ${w}`);
+  for (const c of rows) for (const w of ['Broad', 'Bane', 'Kagan', 'Cutler']) assert.ok(!`${c.claim} ${c.caveat}`.includes(w), `${c.id} names ${w}`);
+  // The page does not point from here to a ledger row about a matter that does not concern Harvard.
+  assert.ok(!page.includes('N-13'));
+  // The Podesta section has no entries in the index of names.
+  assert.ok(!named.some((n) => /Podesta/.test(n.name)));
+  // Row N-14 names the witness and carries his own statement beside the account.
+  const n14 = claims.find((c) => c.id === 'N-14')!;
+  assert.match(n14.claim, /^Former President Bill Clinton testified/);
+  assert.match(n14.caveat ?? '', /I never saw anything that I knew was illegal/);
 });

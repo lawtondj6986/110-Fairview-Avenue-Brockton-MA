@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (6)
+## Ledger claims resting on this source (7)
 
 ### B-04 · Documented activity · graded A2
 
@@ -96,7 +96,18 @@ Also rests on: crimson-2003-mogul-donor
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (11)
+### C-10 · Stated intent · graded A2
+
+> The Crimson wrote on 7 February 2003, in an article about Epstein’s gift to Harvard, that Epstein “introduced Nowak to President Bill Clinton”.
+
+Caveat that must travel with it: One clause of one sentence in a newspaper article, written in 2003, three years before the 2006 charges. The article gives no date, place or purpose for the introduction and does not say how the Crimson knew of it. It records no comment from Mr Clinton or from Professor Nowak on the point, and the sources read record no response from either. No other source read repeats the statement. For those reasons it is marked as something said, not as documented activity. The date is taken from the article’s web address.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (12)
 
 **1. /before-2008/**
 
@@ -158,7 +169,13 @@ Also rests on: crimson-2003-mogul-donor
 
 - [ ] Supported by the document as written.
 
-**11. /before-2008/ (Timeline: Late January 2003)**
+**11. /clintons-and-harvard/**
+
+> On 7 February 2003, in an article about Epstein’s gift to Harvard, the Crimson wrote that Epstein had “forged connections with both academics and politicians”, and gave as an example that he “introduced Nowak to President Bill Clinton”. Nowak is Professor Martin Nowak, whose work the gift supported.
+
+- [ ] Supported by the document as written.
+
+**12. /before-2008/ (Timeline: Late January 2003)**
 
 > A pledge at a meeting with President Summers. The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. Harvard’s 2020 report says the Crimson “and other sources” reported at the time that the gift was part of a $30 million pledge, and: “We found no Harvard record of such a pledge.” The 2003 article records no comment from Mr Summers.
 

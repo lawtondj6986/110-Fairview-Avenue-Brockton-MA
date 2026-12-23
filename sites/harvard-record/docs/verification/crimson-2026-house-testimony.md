@@ -98,45 +98,51 @@ Also rests on: crimson-2026-wexner-deposition-interview
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+## Sentences on the site that cite this source (8)
 
-**1. /document-releases/**
+**1. /clintons-and-harvard/**
 
-> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources searched to 22 December 2026 record no outcome of that inquiry (latest report: 11 June 2026). A request to investigate is not a finding. The same article notes that Summers had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents.
+> The sources read record no later response from Lawrence Summers to Bill Clinton’s testimony about a call in 2001 or 2002. The Crimson wrote on 2 March 2026 that he “did not immediately respond”. Its article of 11 June 2026, which mentions the testimony again, records no comment from him on it. This limit is recorded in row N-14 of the ledger.
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> 10 June 2026 The ranking Democrat on the House Oversight Committee said he wanted Summers to testify before the committee. Summers declined, through a spokesperson, to say whether he had been formally asked. On 19 June 2026 the Crimson wrote that the ranking Democrat had “called for” Summers “to also appear before the committee”, and that Summers “declined to comment through a spokesperson on the letter.” The sources checked do not otherwise describe a letter.
+> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources searched to 22 December 2026 record no outcome of that inquiry (latest report: 11 June 2026). A request to investigate is not a finding. The same article notes that Summers had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents.
 
 - [ ] Supported by the document as written.
 
 **3. /document-releases/**
 
-> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The review had published no finding in the sources searched to 22 December 2026 (latest report: 17 June 2026). An open review is not a finding.
+> 10 June 2026 The ranking Democrat on the House Oversight Committee said he wanted Summers to testify before the committee. Summers declined, through a spokesperson, to say whether he had been formally asked. On 19 June 2026 the Crimson wrote that the ranking Democrat had “called for” Summers “to also appear before the committee”, and that Summers “declined to comment through a spokesperson on the letter.” The sources checked do not otherwise describe a letter.
 
 - [ ] Supported by the document as written.
 
 **4. /document-releases/**
 
-> The sources searched to 22 December 2026 do not record the outcome of the Justice Department inquiry requested in November 2025 (latest report: 11 June 2026).
+> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The review had published no finding in the sources searched to 22 December 2026 (latest report: 17 June 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
-**5. /harvard-reviews/**
+**5. /document-releases/**
 
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 22 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
+> The sources searched to 22 December 2026 do not record the outcome of the Justice Department inquiry requested in November 2025 (latest report: 11 June 2026).
 
 - [ ] Supported by the document as written.
 
 **6. /harvard-reviews/**
 
-> A separate committee, House Oversight, has been taking testimony about Epstein. Its inquiry is not a review of Harvard. The Crimson reported in June 2026 that the committee’s ranking Democrat, Representative Robert Garcia, said he wanted Lawrence Summers to testify. Mr. Summers declined, through a spokesperson, to comment on whether he had been formally asked.
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 22 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
 
 - [ ] Supported by the document as written.
 
 **7. /harvard-reviews/**
+
+> A separate committee, House Oversight, has been taking testimony about Epstein. Its inquiry is not a review of Harvard. The Crimson reported in June 2026 that the committee’s ranking Democrat, Representative Robert Garcia, said he wanted Lawrence Summers to testify. Mr. Summers declined, through a spokesperson, to comment on whether he had been formally asked.
+
+- [ ] Supported by the document as written.
+
+**8. /harvard-reviews/**
 
 > The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. The sources searched to 22 December 2026 do not report that either man has testified (latest report: 18 July 2026). The latest source read about the committee, dated 10 November 2026, does not report that either has.
 
