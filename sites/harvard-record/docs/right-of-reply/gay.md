@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -44,7 +47,9 @@ It also states what the record does not say:
    - It adds this caveat: He had the opportunity to participate in the review, kept his appointments in both departments and continued to teach. The Dean was to decide at two years whether to restore privileges. He did not respond to the Crimson’s request for comment. He did make a statement the next day, which the Boston Globe and Inside Higher Ed carried (R-13), and the Globe reported a statement from his lawyer (R-14).
    - Sources: Martin Nowak Sanctioned for Jeffrey Epstein Involvement (Harvard Magazine, 2021) https://www.harvardmagazine.com/2021/03/martin-nowak-sanctioned-for-jeffrey-epstein-involvement; Gay Levies Sanctions Against Prof. Nowak for Contacts With Jeffrey Epstein (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/3/26/gay-sanctions-nowak-epstein/
 
-These statements appear on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/
+These statements appear on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -55,14 +60,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/program-for-
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

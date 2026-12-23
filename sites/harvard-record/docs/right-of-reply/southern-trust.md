@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Southern Trust Company. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+The site refers to Southern Trust Company. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -44,7 +47,9 @@ It also states what the record does not say:
    - It adds this caveat: The release does not itemise the $80 million separately from the $105 million. It records no admission of liability and no statement from the defendants.
    - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate Of Jeffrey Epstein And Co-Defendants For Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
 
-These statements appear on: https://www.harvarduniversityalumni.com/dna-genetics/
+These statements appear on: https://harvard-public-record.vercel.app/dna-genetics/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -55,14 +60,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/dna-genetics
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

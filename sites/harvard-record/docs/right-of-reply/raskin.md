@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -39,7 +42,9 @@ It also states what the record does not say:
    - It adds this caveat: Assertions by the letter’s author, a minority member; not findings and not a subpoena. The letter dates Harvard’s reviews to 2008 and 2019, which differs from Harvard’s account. No report found of whether Harvard provided records.
    - Sources: Letter to Dr. Alan M. Garber, President, Harvard University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf; Raskin Slams Harvard’s Epstein Probes, Demands Records From University (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/17/raskin-slams-harvard-epstein-probes/; Judiciary Democrats Expand Investigation Into How Epstein Leveraged Ties to Universities to Further His Crimes and Lure Victims (U.S. House Committee on the Judiciary, Democrats, 2026) https://democrats-judiciary.house.gov/media-center/press-releases/judiciary-democrats-expand-investigation-into-how-epstein-leveraged-ties-to-universities-to-further-his-crimes-and-lure-victims
 
-These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/
+These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -50,14 +55,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/harvard-revi
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

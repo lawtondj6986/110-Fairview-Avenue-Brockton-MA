@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Massachusetts Institute of Technology. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+The site refers to Massachusetts Institute of Technology. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -128,7 +131,9 @@ It records this response from you:
    - It adds this caveat: A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). Nothing else in the article is used. The date is the one printed under the byline.
    - Sources: President Reif addresses ties between MIT and Epstein at faculty meeting (The Tech (MIT), 2019) https://thetech.com/2019/09/19/faculty-meeting-epstein-ties; Letter regarding updates on the Media Lab (MIT News, 2019) https://news.mit.edu/2019/letter-regarding-updates-media-lab-0910
 
-These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
+These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -139,14 +144,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/donor-pathwa
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

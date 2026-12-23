@@ -5,19 +5,32 @@
  * about the recipient (from the named index and the claim ledger), invites a
  * correction or a response, and says what will happen to a reply.
  *
- *   node scripts/right-of-reply.mjs
+ *   node scripts/right-of-reply.mjs                 writes docs/right-of-reply/ (and clears it first)
+ *   node scripts/right-of-reply.mjs --out <folder>  writes the same files to another folder, to read a sample
+ *                                                   without touching docs/; the folder must be new or empty
+ *
+ * The site is online at a preview address ahead of its launch on its own domain, and the letters say so.
+ * When the domain in src/config.ts is attached, set PREVIEW_URL below to null and regenerate.
  *
  * These are DRAFTS for a person to review, address and send. Nothing is sent
  * by this script. Regenerate after any change to the ledger or named index,
  * and never send a letter whose statements have not yet been verified against
  * their sources: check first, then write to people.
  */
-import { writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const outDir = join(root, 'docs', 'right-of-reply');
+const defaultOut = join(root, 'docs', 'right-of-reply');
+const outArg = process.argv.indexOf('--out');
+const outDir = outArg === -1 ? defaultOut : resolve(process.argv[outArg + 1] ?? '');
+
+/**
+ * Where the site can be read today: the host's own address for the production deployment. The domain in
+ * src/config.ts is not attached yet. Set this to null once it is, so that the letters give the final addresses.
+ */
+export const PREVIEW_URL = 'https://harvard-public-record.vercel.app';
 
 const { named, roleLabels } = await import('../src/data/named.ts');
 const { claims } = await import('../src/data/claims.ts');
@@ -38,6 +51,8 @@ export function draftLetter(n) {
   const mine = n.claims.map((id) => byId.get(id)).filter(Boolean);
   const isBody = n.role === 'institution';
   const salutation = isBody ? `To the press office, ${n.name}` : `Dear ${n.name}`;
+  // Addresses in the letter are ones the recipient can open today.
+  const base = PREVIEW_URL ?? site.url;
   const lines = [
     `# Right of reply: ${n.name}`,
     '',
@@ -57,9 +72,18 @@ export function draftLetter(n) {
     'records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access',
     'to it and the University’s response. The site is not affiliated with the University.',
     '',
-    isBody
-      ? `The site refers to ${n.name}. Before it is published, I would like to give you the opportunity to correct any error and to respond.`
-      : 'You are named on the site. Before it is published, I would like to give you the opportunity to correct any error and to respond.',
+    ...(PREVIEW_URL
+      ? [
+        `${isBody ? `The site refers to ${n.name}.` : 'You are named on the site.'} It is online now at a preview address, ${PREVIEW_URL},`,
+        `ahead of its launch on its own domain, ${site.url}. I am writing to invite you to correct any`,
+        'error and to respond. Any response you send for publication will be printed beside the passages it',
+        'concerns, and every correction is recorded in the site’s public update log.',
+      ]
+      : [
+        `${isBody ? `The site refers to ${n.name}.` : 'You are named on the site.'} I am writing to invite you to correct any error and to respond.`,
+        'Any response you send for publication will be printed beside the passages it concerns, and every',
+        'correction is recorded in the site’s public update log.',
+      ]),
     '',
     '## Why your name appears',
     '',
@@ -85,7 +109,8 @@ export function draftLetter(n) {
       `   - Source${c.sources.length > 1 ? 's' : ''}: ${c.sources.map((id) => `${sources[id].title} (${sources[id].publisher}${sources[id].date ? `, ${sources[id].date.slice(0, 4)}` : ''})${sources[id].url ? ` ${sources[id].url}` : ''}`).join('; ')}`,
       '',
     ]),
-    `These statements appear on: ${n.pages.map((p) => `${site.url}${p}`).join(', ')}`,
+    `These statements appear on: ${n.pages.map((p) => `${base}${p}`).join(', ')}`,
+    ...(PREVIEW_URL ? ['', `After the launch the same pages will be at the same paths under ${site.url}.`] : []),
     '',
     '## What I am asking',
     '',
@@ -98,14 +123,14 @@ export function draftLetter(n) {
     '',
     '## What happens to your reply',
     '',
-    '- A confirmed error will be corrected before publication, and afterwards at any time, with the',
-    '  correction recorded in the site\'s public update log.',
-    '- A response you send for publication will be placed beside the statements it answers.',
+    '- A confirmed error will be corrected, now or at any later time, and the correction recorded in the',
+    '  site\'s public update log.',
+    '- A response you send for publication will be printed beside the passages it concerns.',
     '- Anything you mark as not for publication will not be published or quoted.',
     '- If I do not hear from you, the site will say nothing about that; it will not describe you as having',
     '  declined to comment unless you tell me that is your answer.',
     '',
-    `You can reach me at ${site.correctionsEmail}. The site's corrections policy is at ${site.url}/about/#corrections.`,
+    `You can reach me at ${site.correctionsEmail}. The site's corrections policy is at ${base}/about/#corrections.`,
     '',
     'Yours sincerely,',
     '',
@@ -127,7 +152,11 @@ export function draftLetter(n) {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  if (existsSync(outDir)) rmSync(outDir, { recursive: true });
+  if (outArg !== -1) {
+    // Another folder is never cleared: it has to be new or empty.
+    if (!process.argv[outArg + 1]) { console.error('Usage: node scripts/right-of-reply.mjs --out <folder>'); process.exit(1); }
+    if (existsSync(outDir) && readdirSync(outDir).length) { console.error(`${outDir} is not empty. Give a new or empty folder.`); process.exit(1); }
+  } else if (existsSync(outDir)) rmSync(outDir, { recursive: true });
   mkdirSync(outDir, { recursive: true });
   const rows = [];
   for (const n of [...named].sort((a, b) => a.sort.localeCompare(b.sort))) {
@@ -162,5 +191,5 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     '',
   ].join('\n');
   writeFileSync(join(outDir, 'README.md'), index);
-  console.log(`Right-of-reply drafts: ${rows.length - Object.keys(NO_LETTER).length} letters -> docs/right-of-reply/`);
+  console.log(`Right-of-reply drafts: ${rows.length - Object.keys(NO_LETTER).length} letters -> ${outArg === -1 ? 'docs/right-of-reply/' : outDir}`);
 }

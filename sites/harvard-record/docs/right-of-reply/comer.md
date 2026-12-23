@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -54,7 +57,9 @@ It also states what the record does not say:
    - It adds this caveat: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. As of 16 September 2026, the date of the latest of the three articles, no decision by the Department and no ruling in the lawsuit is recorded.
    - Sources: Billionaire investor Leon Black sues and declines to testify in House committee’s Epstein investigation (CNN, 2026) https://www.cnn.com/2026/09/03/politics/leon-black-lawsuit-epstein-investigation; House holds billionaire investor Leon Black in contempt over Epstein probe (CNN, 2026) https://www.cnn.com/2026/09/16/politics/leon-black-epstein-subpoenas; House holds billionaire Leon Black in contempt of Congress over Epstein investigation (The Boston Globe (Associated Press), 2026) https://www.bostonglobe.com/2026/09/16/nation/leon-black-epstein-congress/
 
-These statements appear on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/document-releases/
+These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -65,14 +70,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/harvard-revi
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

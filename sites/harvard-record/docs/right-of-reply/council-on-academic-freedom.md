@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Council on Academic Freedom at Harvard. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+The site refers to Council on Academic Freedom at Harvard. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -44,7 +47,9 @@ It also states what the record does not say:
    - It adds this caveat: A faculty group’s effort, described as at an early stage, not a University process. The quoted statements name no particular investigation and the article reports no finding that any investigation was unfair. A Harvard spokesperson did not respond to the Crimson’s request for comment.
    - Source: Faculty Group Pushes Top Administrators To Reform Faculty Investigations (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/17/cafh-faculty-investigations/
 
-These statements appear on: https://www.harvarduniversityalumni.com/donors-and-community/, https://www.harvarduniversityalumni.com/harvard-reviews/
+These statements appear on: https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/harvard-reviews/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -55,14 +60,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/donors-and-c
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

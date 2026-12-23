@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -43,7 +46,9 @@ It records this response from you:
    - It adds this caveat: The spokesman is not named. No request by anyone that Harvard return the gift is recorded in the sources read; a 2019 Crimson article says the University “refused to return” it (B-22). In December 2018 a University spokesperson declined to comment on questions about Epstein, including whether Harvard planned to return the donation. Harvard’s 2020 report repeats the spokesman’s statement and Mr Bok’s email as the Crimson reported them (p. 9).
    - Sources: Harvard To Keep Epstein Gift (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/9/13/harvard-to-keep-epstein-gift-after/; Billionaire Harvard Donor Arrested For Soliciting Prostitutes (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/7/31/billionaire-harvard-donor-arrested-for-soliciting/; Donor Charged With Soliciting Sex from Women (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/8/4/donor-charged-with-soliciting-sex-from/; Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/; ‘I Profoundly Regret Harvard's Past Association With Him’: Bacow Announces Univ. Will Donate Unspent Epstein Gifts (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-These statements appear on: https://www.harvarduniversityalumni.com/before-2008/
+These statements appear on: https://harvard-public-record.vercel.app/before-2008/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -54,14 +59,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/before-2008/
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

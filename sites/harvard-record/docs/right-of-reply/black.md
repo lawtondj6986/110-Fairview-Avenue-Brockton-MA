@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -108,7 +111,9 @@ It records this response from you:
    - It adds this caveat: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 63 to 64. She gave no detail of the work and had said she was not part of Epstein’s business world. Asked whether the two met through her, she said: “No. Not through me as far as I know.” No response from Mr Black to the interview is recorded in the sources read; his lawyers said in September 2026, on another matter, that “he regrets ever doing business with Epstein”.
    - Sources: Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; House holds billionaire investor Leon Black in contempt over Epstein probe (CNN, 2026) https://www.cnn.com/2026/09/16/politics/leon-black-epstein-subpoenas
 
-These statements appear on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/ghislaine-maxwell/, https://www.harvarduniversityalumni.com/harvard-reviews/
+These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/ghislaine-maxwell/, https://harvard-public-record.vercel.app/harvard-reviews/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -119,14 +124,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/donor-pathwa
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

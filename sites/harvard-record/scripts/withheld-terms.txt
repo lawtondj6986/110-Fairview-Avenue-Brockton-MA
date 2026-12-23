@@ -1,0 +1,25 @@
+# Words that must not come back into the built site.
+#
+# Some sources are cited without their headline, because the headline names a person the site does not
+# name or states as fact what the site reports only as an allegation. Their ids were once built from those
+# headlines. This file lists the distinguishing words of the old ids, and scripts/check-dist.mjs fails if any
+# of them appears in the build: in HTML, JSON, CSV, BibTeX, XML or text files, or in a file path. The update
+# log (/updates/) and its feed (/updates.xml) are not searched, because they record what was removed.
+#
+# One term per line, matched as a substring without regard to case. "#" starts a comment.
+#   term       banned everywhere
+#   id:term    banned in identifiers only (file paths, addresses, ids, hyphenated slugs). Use this for a word
+#              that the record itself prints in running prose, such as inside a quotation.
+#
+# Add a term here whenever a source id is renamed to remove a word. Do not add a term to make a failure go
+# away: fix the id or the text.
+
+wing-man
+reilly
+tenzin
+dubin
+openag
+
+# "mentee" is printed once, inside a quotation from Harvard Magazine on /document-releases/, so it is banned
+# in identifiers only.
+id:mentee

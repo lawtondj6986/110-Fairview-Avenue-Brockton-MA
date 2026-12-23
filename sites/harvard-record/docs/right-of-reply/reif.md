@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -54,7 +57,9 @@ It also states what the record does not say:
    - It adds this caveat: His own account, in remarks “as prepared for delivery” that MIT published; what was said in the room may have differed. He was answering, in his words, how he could have signed “that acknowledgment letter” without asking questions. He refers to “this last letter”, the last of four he said he had sent since 22 August, and says of it: “The final letter conveyed new information that the factfinders had learned”. He does not give its date; this site takes it to be the letter of 12 September 2019 (M-17). He went on: “In the end, as I have said, I made mistakes of judgment. I take responsibility for those errors.” MIT News, which is MIT’s own news office, wrote on 10 February 2022 that “an independent review of the matter concluded that Reif was not involved in approving MIT’s decision to accept the Epstein donations.” For the 2020 review’s findings as MIT’s news release of January 2020 gives them, see M-07 and M-17.
    - Sources: Remarks by President Reif at Institute faculty meeting (MIT News, 2019) https://news.mit.edu/2019/remarks-president-reif-institute-faculty-meeting-0918; L. Rafael Reif to step down as MIT president (MIT News, 2022) https://news.mit.edu/2022/rafael-reif-to-step-down-mit-president-0210
 
-These statements appear on: https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/donor-pathways/
+These statements appear on: https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/donor-pathways/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -65,14 +70,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/comparison/,
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

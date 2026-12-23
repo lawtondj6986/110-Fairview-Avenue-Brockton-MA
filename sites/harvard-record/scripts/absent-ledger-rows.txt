@@ -1,0 +1,9 @@
+# Ledger rows that were deleted on purpose. Their numbers are not reused, and the site still names them where
+# it explains the gap (the update log, and the notes that say "there are no rows X-13 or X-18").
+# scripts/check-dist.mjs fails if a page names a ledger row that does not exist, unless the row is listed here;
+# it also fails if a row listed here exists. One id per line; "#" starts a comment.
+
+D-14
+M-27
+X-13
+X-18

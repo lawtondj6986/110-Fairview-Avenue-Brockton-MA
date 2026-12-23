@@ -7,14 +7,25 @@
  *   - every page carries the non-affiliation notice
  *   - no unprocessed citation markers remain
  *   - ids are unique within a page
+ *   - no word listed in scripts/withheld-terms.txt appears anywhere outside the update log, and a source with
+ *     a withheld headline or no address has a publisher-year-topic id
+ *   - no source record page carries its source's headline in its <title> or meta descriptions
+ *   - no two indexable pages share a title
+ *   - every sitemap entry has a <lastmod>, names a built indexable page, and no indexable page is left out
+ *   - every ledger row named in text ("row B-01", "(B-01)") exists, except those in scripts/absent-ledger-rows.txt
  * Run after `npm run build`. Exits 1 on any failure.
+ *
+ *   node scripts/check-dist.mjs [folder]     the built site to check; default dist/
  */
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const dist = fileURLToPath(new URL('../dist/', import.meta.url));
-if (!existsSync(dist)) { console.error('No dist/ folder. Run `npm run build` first.'); process.exit(1); }
+import { parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems, sitemapProblems, ledgerRefProblems, TEXT_FILE } from './lib/dist-checks.mjs';
+
+const here = fileURLToPath(new URL('.', import.meta.url));
+const dist = process.argv[2] ? resolve(process.argv[2]) + sep : fileURLToPath(new URL('../dist/', import.meta.url));
+if (!existsSync(dist)) { console.error(`No built site at ${dist}. Run \`npm run build\` first.`); process.exit(1); }
 
 const walk = (dir) => readdirSync(dir).flatMap((f) => {
   const p = join(dir, f);
@@ -83,6 +94,34 @@ for (const [, { html }] of pages) for (const m of html.matchAll(/\shref="(\/[^"#
 for (const url of pages.keys()) {
   if (url === '/' || url === '/404.html') continue;
   if (!linked.has(url)) fail(url, 'orphan page: nothing links to it');
+}
+
+// ---- Resilience checks (scripts/lib/dist-checks.mjs)
+const rel = (f) => relative(dist, f).replace(/\\/g, '/');
+const listFile = (name) => readFileSync(here + name, 'utf8');
+const readJson = (name) => { try { return JSON.parse(readFileSync(join(dist, name), 'utf8')); } catch { fail(`/${name}`, 'missing or not valid JSON'); return null; } };
+const add = (list) => { for (const p of list) fail(p.where, p.msg); };
+const htmlByUrl = new Map([...pages].map(([url, p]) => [url, p.html]));
+
+// A build made with --outDir outside the project also holds Astro's own working files; they are not the site.
+const isSite = (p) => !/^(chunks|collections)\//.test(p) && !/\.mjs$/.test(p);
+const terms = parseTerms(listFile('withheld-terms.txt'));
+if (!terms.length) fail('scripts/withheld-terms.txt', 'lists no terms');
+add(bannedTermProblems(files.map(rel).filter(isSite).map((p) => [p, TEXT_FILE.test(p) ? readFileSync(join(dist, p), 'utf8') : null]), terms));
+
+const sourcesJson = readJson('sources.json');
+if (sourcesJson) {
+  add(withheldIdProblems(sourcesJson.sources));
+  add(sourceHeadProblems(sourcesJson.sources, (id) => htmlByUrl.get(`/sources/${id}/`)));
+}
+add(duplicateTitleProblems(htmlByUrl));
+if (existsSync(join(dist, 'sitemap-0.xml'))) add(sitemapProblems(readFileSync(join(dist, 'sitemap-0.xml'), 'utf8'), new Map([...htmlByUrl].filter(([url]) => url !== '/404.html'))));
+else fail('/sitemap-0.xml', 'missing');
+
+const claimsJson = readJson('claims.json');
+if (claimsJson) {
+  const absent = new Set(listFile('absent-ledger-rows.txt').split('\n').map((l) => l.replace(/#.*$/, '').trim()).filter(Boolean));
+  add(ledgerRefProblems(htmlByUrl, new Set(claimsJson.claims.map((c) => c.id)), absent));
 }
 
 console.log(`Checked ${pages.size} pages and ${linkCount} internal links.`);

@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -278,7 +281,9 @@ It records this response from you:
    - It adds this caveat: Second-hand as to the Wall Street Journal, whose report on Epstein’s schedules was not read; the Crimson wrote: “The Journal could not verify whether all scheduled meetings actually occurred.” That this meeting took place, and where, rests on what Professor Chomsky told the Crimson; Tuesday was 2 May 2023. The Crimson described him as a professor at the University of Arizona and an emeritus professor at MIT. He is named only because the Crimson names him as the participant who confirmed the meeting. He wrote that the group discussed neuroscience and computer science, and that he and his wife “knew him and met with him a number of times.” He wrote: “Like all of those in Cambridge who met and knew him, we knew that he had been convicted and served his time, which means that he re-enters society under prevailing norms”; his sentence continues, and he added: “I’ve had no pause about close friends who spent many years in prison, and were released. That's quite normal in free societies.” Asked whether he regretted the association, he wrote: “I’ve met [all] sorts of people, including major war criminals. I don’t regret having met any of them.” (the square brackets are the Crimson’s). He declined to name the other Harvard faculty present, writing that “it would be improper to subject others to slanderous attacks.” The article reports no gift, payment or wrongdoing by him, and this site draws none. Professor Nowak “did not respond to a request for comment for this article.” A University spokesperson declined to comment and referred the Crimson to the 2020 report. Another Harvard spokesperson “declined to comment on Nowak’s current status or whether Gay had made a decision on restoring his privileges.” The article’s descriptions of Epstein and of his arrest of 2006 are not adopted.
    - Source: Jeffrey Epstein Met With Harvard Professor Martin Nowak and Noam Chomsky in 2015 in Harvard Office (The Harvard Crimson, 2023) https://www.thecrimson.com/article/2023/5/3/epstein-nowak-chomsky-meeting-2015/
 
-These statements appear on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/ghislaine-maxwell/
+These statements appear on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/ghislaine-maxwell/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -289,14 +294,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/program-for-
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

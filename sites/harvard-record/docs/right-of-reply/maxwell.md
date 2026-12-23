@@ -16,7 +16,10 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. Before it is published, I would like to give you the opportunity to correct any error and to respond.
+You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
+error and to respond. Any response you send for publication will be printed beside the passages it
+concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -163,7 +166,9 @@ It records this response from you:
    - It adds this caveat: Her account in a proffer interview; untested. The grade describes the document, not the truth of what she says. Corrected on 22 December 2026: this row quoted the Crimson’s paraphrase and said the article did not say whether she was under oath. It now quotes the transcript (day 2, pp. 272, 276 to 277 and 281). The transcript records no oath on either day; the transcript calls the interview “a proffer”; the Deputy Attorney General told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted (day 1, pp. 2 to 4). The Crimson’s words “Harvard faculty” and “did not recall seeing Summers travel on Epstein’s plane” are its paraphrase; her words on the second point were “He may have, but I don’t think, if he did, I was on any of the flights.” Must always travel with the Crimson’s caution: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges”. The Crimson wrote that “Summers did not respond to a request for comment”; it records no response from Professor Nowak or Mr Wexner and does not say whether they were asked. The site does not adopt these statements. Nothing she said about sexual conduct, accusers or people who have died is used.
    - Sources: Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; Maxwell Interview Transcript Day 2 (Redacted): interview of Ghislaine Maxwell, 25 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25%20(Redacted).pdf; [Article of 2 September 2025 on the Justice Department’s release of the transcript of an interview with Ghislaine Maxwell, cited only for three passages about people already named on this site] (The Harvard Crimson, 2025)
 
-These statements appear on: https://www.harvarduniversityalumni.com/ghislaine-maxwell/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/harvard-reviews/
+These statements appear on: https://harvard-public-record.vercel.app/ghislaine-maxwell/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/harvard-reviews/
+
+After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
 ## What I am asking
 
@@ -174,14 +179,14 @@ These statements appear on: https://www.harvarduniversityalumni.com/ghislaine-ma
 
 ## What happens to your reply
 
-- A confirmed error will be corrected before publication, and afterwards at any time, with the
-  correction recorded in the site's public update log.
-- A response you send for publication will be placed beside the statements it answers.
+- A confirmed error will be corrected, now or at any later time, and the correction recorded in the
+  site's public update log.
+- A response you send for publication will be printed beside the passages it concerns.
 - Anything you mark as not for publication will not be published or quoted.
 - If I do not hear from you, the site will say nothing about that; it will not describe you as having
   declined to comment unless you tell me that is your answer.
 
-You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
+You can reach me at corrections@harvarduniversityalumni.com. The site's corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
 
 Yours sincerely,
 

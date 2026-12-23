@@ -3,6 +3,12 @@ import { initFilter, revealTarget, trackBarHeight, initFold, initCopy } from './
 
 const form = document.querySelector<HTMLFormElement>('[data-lf]');
 if (form) {
+  // A row's topic is its section's: the page prints it once, on the section, and it is copied to the rows here
+  // so that the Topic filter can match it like the other filters.
+  for (const section of document.querySelectorAll<HTMLElement>('[data-topic-section]')) {
+    const topic = section.dataset.topicSection ?? '';
+    for (const row of section.querySelectorAll<HTMLElement>('[data-claim]')) row.dataset.topic = topic;
+  }
   const handle = initFilter(form, {
     // A search runs over the reference, the claim, the caveat and the full names of the publishers.
     text: (row) => {
