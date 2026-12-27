@@ -6,7 +6,8 @@ aliases: ["Schedule O", "Supplemental information to Form 990"]
 related: ["form-990", "schedule-a", "schedule-l", "governing-board", "audit-committee"]
 ---
 
-Schedule O is titled Supplemental Information to Form 990. It has no fixed questions of its own.
+Schedule O is titled Supplemental Information to Form 990 or 990-EZ. It has no fixed questions of
+its own.
 Instead, other parts of the form direct the filer to use Schedule O to explain an answer, and the
 filer can also add any explanation it chooses. For large organizations it can run to many pages.
 

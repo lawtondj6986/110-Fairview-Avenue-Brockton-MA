@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/42/2000e-2"
   - label: "EEOC"
     url: "https://www.eeoc.gov/"
+checked: "2026-12-27"
 ---
 
 ## What it does
@@ -103,4 +104,8 @@ sexual harassment are at 29 C.F.R. § 1604.11. For the Massachusetts counterpart
 This page was compared with 42 U.S.C. §§ 2000e, 2000e-2, 2000e-3, 2000e-5 and 1981a, 29 C.F.R. §
 1604.11 and 34 C.F.R. § 106.30, as the text read on 23 December 2026 stands. The statements about
 Supreme Court decisions, including the two patterns of harassment and the rules on employer
-liability, are not from the text read and were not checked against the opinions.
+liability, were compared on 27 December 2026 with the opinions in Meritor Savings Bank v. Vinson
+(1986), Harris v. Forklift Systems (1993), Oncale v. Sundowner Offshore Services (1998), Faragher v.
+City of Boca Raton (1998), Burlington Industries v. Ellerth (1998), National Railroad Passenger
+Corporation v. Morgan (2002), Vance v. Ball State University (2013) and Bostock v. Clayton County
+(2020).

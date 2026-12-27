@@ -17,9 +17,8 @@ courts require conduct so severe, pervasive and objectively offensive that it ef
 equal access to education. The Title IX regulation's definition of sexual harassment (34 C.F.R.
 § 106.30, as it read in December 2026) uses that stricter wording, while earlier federal guidance
 used a broader formulation. The regulations have been amended more than once, so check the current
-text. In every version,
-the conduct is judged both from the affected person's view and from that of a reasonable person in
-the same position.
+text. The conduct is generally judged both from the affected person's view and from that of a
+reasonable person in the same position.
 
 The term is a legal test, not a description of an unpleasant workplace or department. Rudeness, a
 single offhand remark, or general unfairness usually does not meet it. Conduct that falls short of

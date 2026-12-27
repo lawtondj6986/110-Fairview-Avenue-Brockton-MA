@@ -7,6 +7,7 @@ enforcedBy: "Each federal funding agency; for most schools, the U.S. Department 
 links:
   - label: "Statute text (42 U.S.C. § 2000d)"
     url: "https://www.law.cornell.edu/uscode/text/42/2000d"
+checked: "2026-12-27"
 ---
 
 ## What it does
@@ -107,5 +108,8 @@ on its website. See the [Title IX](/law/title-ix/) and
 sets different frameworks side by side.
 
 This page was compared with 42 U.S.C. §§ 2000d to 2000d-7, 34 C.F.R. Part 100 and 28 C.F.R. §
-42.104, as the text read on 23 December 2026 stands. The statements about court decisions, agency
-fact sheets and Executive Order 12250 are not from the text read.
+42.104, as the text read on 23 December 2026 stands. The statements about Supreme Court decisions
+and Executive Order 12250 were compared on 27 December 2026 with the opinions in Alexander v.
+Sandoval (2001) and Davis v. Monroe County Board of Education (1999) and with the text of the
+order. The statement about agency fact sheets was not
+compared with the fact sheets.

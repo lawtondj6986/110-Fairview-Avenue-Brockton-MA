@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/20/1681"
   - label: "Regulations (34 C.F.R. Part 106)"
     url: "https://www.law.cornell.edu/cfr/text/34/part-106"
+checked: "2026-12-27"
 ---
 
 ## What it does
@@ -101,5 +102,8 @@ the [glossary](/glossary/). For how this site uses such records, see the [method
 page](/methodology/).
 
 This page was compared with 20 U.S.C. §§ 1681 to 1689, 34 C.F.R. Part 106 and 34 C.F.R. Part 100, as
-the text read on 23 December 2026 stands. The statements about Supreme Court decisions are not from
-the text read and were not checked against the opinions.
+the text read on 23 December 2026 stands. The statements about Supreme Court decisions were compared
+on 27 December 2026 with the opinions in Cannon v. University of Chicago (1979), Grove City College
+v. Bell (1984), Franklin v. Gwinnett County Public Schools (1992), Gebser v. Lago Vista Independent
+School District (1998), Davis v. Monroe County Board of Education (1999) and Jackson v. Birmingham
+Board of Education (2005).

@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/35/202"
   - label: "Regulations (37 C.F.R. Part 401)"
     url: "https://www.law.cornell.edu/cfr/text/37/part-401"
+checked: "2026-12-27"
 ---
 
 ## What it does
@@ -107,4 +108,5 @@ and its technology licensing office's public materials show how it applies these
 
 This page was compared with 35 U.S.C. §§ 200 to 212 and 37 C.F.R. Part 401, as the text read on 23
 December 2026 stands. The statements about the Supreme Court decision and about how inventors assign
-rights to universities are not from the text read.
+rights to universities were compared on 27 December 2026 with the syllabus of the Court's 2011
+decision on the Act (No. 09-1159).

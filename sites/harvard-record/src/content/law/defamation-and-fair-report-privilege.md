@@ -33,7 +33,7 @@ without fault.
 
 Several defenses and limits matter to anyone who writes about public records.
 
-Truth. A statement that is true, or substantially true, is not actionable. The Supreme Court has
+Truth. A statement that is true, or substantially true, is generally not actionable. The Supreme Court has
 said that the common law of libel overlooks minor inaccuracies and looks to substantial truth.
 
 Opinion. A statement that cannot reasonably be understood as asserting a provable fact is protected.
@@ -54,7 +54,8 @@ website operator or an individual.
 
 ## What it does not do
 
-Defamation law does not reach true statements, however damaging, or pure opinion, however harsh.
+Defamation law generally does not reach true statements, however damaging, or statements that
+cannot be proved false, however harsh.
 
 The fair report privilege does not cover everything connected with a legal matter. Depending on the
 state, it may not cover documents that have been filed but not yet acted on by a court, statements
@@ -96,6 +97,9 @@ its own sourcing and attribution practices on the [methodology page](/methodolog
 sources on the [sources page](/sources/). This explainer describes general principles and is not
 advice on any publication.
 
-This page has not been checked against a primary text. No statute or court decision on this subject
-was among the texts read in the check of 23 December 2026, so the statements here remain
-unconfirmed.
+The statements about the First Amendment were compared on 27 December 2026 with the Supreme Court's
+opinions in New York Times Co. v. Sullivan, St. Amant v. Thompson, Gertz v. Robert Welch, Inc.,
+Philadelphia Newspapers v. Hepps, Harte-Hanks Communications v. Connaughton, Milkovich v. Lorain
+Journal Co. and Masson v. New Yorker Magazine. The rest of the page, including the elements of a
+claim, the fair report privilege and limitation periods, is state law. It was not compared with the
+law of any state and remains unconfirmed.
