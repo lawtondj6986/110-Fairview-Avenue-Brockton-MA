@@ -4,6 +4,7 @@ short: "The part of a nonprofit's Form 990 that reports certain financial dealin
 category: "Law and compliance"
 aliases: ["Schedule L", "Transactions with interested persons", "Interested person transactions"]
 related: ["form-990", "excess-benefit-transaction", "donor-conflict-of-interest", "governing-board", "schedule-o", "fiduciary-duty"]
+checked: "2026-12-27"
 ---
 
 Schedule L is titled Transactions With Interested Persons. It is where a Form 990 filer reports

@@ -4,6 +4,7 @@ short: "A request that a different official or panel review a campus disciplinar
 category: "Campus safety"
 aliases: ["Sanction appeal", "Academic discipline appeal", "Appeal of determination", "Grounds for appeal"]
 related: ["decision-maker", "outcome-letter", "faculty-sanctions", "faculty-conduct-committee", "grievance", "no-finding-outcome"]
+checked: "2026-12-27"
 ---
 
 An appeal in campus discipline asks a reviewer to change the result of a case. Unlike a new trial,

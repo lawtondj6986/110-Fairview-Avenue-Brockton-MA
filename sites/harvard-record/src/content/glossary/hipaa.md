@@ -7,6 +7,7 @@ related: ["covered-entity", "ferpa", "genetic-information", "safe-harbor", "comm
 links:
   - label: "HHS: HIPAA"
     url: "https://www.hhs.gov/hipaa/index.html"
+checked: "2026-12-27"
 ---
 
 HIPAA is a 1996 federal law. Its best-known effects come from regulations issued under it: the

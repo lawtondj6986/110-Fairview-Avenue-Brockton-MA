@@ -4,6 +4,7 @@ short: "The prohibition, built into federal tax exemption, on any part of a char
 category: "Law and compliance"
 aliases: ["Inurement", "Private benefit", "Inurement prohibition"]
 related: ["tax-exempt-status", "excess-benefit-transaction", "self-dealing", "fiduciary-duty", "attorney-general"]
+checked: "2026-12-27"
 ---
 
 To qualify under section 501(c)(3), an organization must be organized and operated so that no part

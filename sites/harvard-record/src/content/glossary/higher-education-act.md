@@ -7,6 +7,7 @@ related: ["clery-act", "section-117", "negotiated-rulemaking", "title-ix"]
 links:
   - label: "20 U.S.C. § 1001"
     url: "https://www.law.cornell.edu/uscode/text/20/1001"
+checked: "2026-12-27"
 ---
 
 The Higher Education Act of 1965 is the basic federal statute on postsecondary education. Its

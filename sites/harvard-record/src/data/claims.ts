@@ -374,8 +374,8 @@ export const claims: Claim[] = [
     id: 'G-22', page: '/harvard-medical-school/', topic: 'Institutional response',
     claim: 'The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-probe', 'cnn-2026-donations'],
-    caveat: 'No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 22 December 2026 (latest report on the review: 17 June 2026).',
-    checked: '2026-12-23',
+    caveat: 'No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).',
+    checked: '2026-12-27',
   },
   {
     id: 'H-01', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -503,10 +503,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'H-19', page: '/harvard-reviews/', topic: 'Institutional response',
-    claim: 'No source searched to 22 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026). The most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.',
+    claim: 'No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026). The most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.',
     state: 'none', grade: 'A2', sources: ['crimson-2026-house-testimony', 'crimson-2026-raskin'],
-    caveat: 'An absence in the sources searched (the Crimson to 22 December 2026, and Harvard Magazine as searched on 23 December 2026; the methodology page describes both searches), not proof that nothing exists. An open review is not a finding about any person.',
-    checked: '2026-12-23',
+    caveat: 'An absence in the sources searched (the Crimson, Harvard Magazine and Harvard’s own site, as each listed its pages on 27 December 2026; the methodology page describes the searches), not proof that nothing exists. An open review is not a finding about any person.',
+    checked: '2026-12-27',
   },
   {
     id: 'H-20', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -744,8 +744,8 @@ export const claims: Claim[] = [
     id: 'R-06', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-nowak-leave', 'hm-2026-nowak', 'globe-2026-spotlight', 'raskin-2026'],
-    caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources searched to 22 December 2026 (latest report: 9 October 2026; H-27).',
-    checked: '2026-12-23',
+    caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).',
+    checked: '2026-12-27',
   },
   {
     id: 'R-07', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
@@ -779,8 +779,8 @@ export const claims: Claim[] = [
     id: 'R-11', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'No outcome of the Faculty of Arts and Sciences investigation opened in February 2026 is reported in the sources read for this page.',
     state: 'none', grade: 'A2', sources: ['crimson-2026-raskin', 'raskin-2026', 'crimson-2026-nowak-academy', 'crimson-2026-rally-against-sexual-violence'],
-    caveat: 'The sources searched to 22 December 2026 report no outcome (latest report: 9 October 2026; H-27). An absence in the sources read is not evidence that no outcome exists.',
-    checked: '2026-12-23',
+    caveat: 'The sources searched to 27 December 2026 report no outcome (latest report: 9 October 2026; H-27). An absence in the sources read is not evidence that no outcome exists.',
+    checked: '2026-12-27',
   },
 
   // ------------------------------------------------------------ Harvard reviews
@@ -848,8 +848,8 @@ export const claims: Claim[] = [
     id: 'N-09', page: '/document-releases/', topic: 'Document releases',
     claim: 'On 25 February 2026 Harvard announced that Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year, remaining on leave until then; Harvard and Harvard Magazine say “retire”, the Crimson says “resign”.',
     state: 'activity', grade: 'A2', sources: ['hm-2026-summers', 'crimson-2026-summers-resigns'],
-    caveat: 'Harvard described the step as made in connection with its ongoing review. It is not a finding. No source searched to 22 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).',
-    checked: '2026-12-23',
+    caveat: 'Harvard described the step as made in connection with its ongoing review. It is not a finding. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).',
+    checked: '2026-12-27',
   },
   {
     id: 'N-10', page: '/document-releases/', topic: 'Document releases',
@@ -876,16 +876,16 @@ export const claims: Claim[] = [
     id: 'N-13', page: '/document-releases/', topic: 'Document releases',
     claim: 'On 14 November 2025 the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures including Summers, after the President publicly urged it.',
     state: 'activity', grade: 'A2', sources: ['crimson-2025-trump-doj', 'crimson-2026-house-testimony'],
-    caveat: 'A request to investigate is not a finding. The sources searched to 22 December 2026 record no outcome (latest report: 11 June 2026). The Crimson noted that Summers had been a frequent critic of the President’s economic policies.',
-    checked: '2026-12-23',
+    caveat: 'A request to investigate is not a finding. The sources searched to 27 December 2026 record no outcome (latest report: 11 June 2026); the Justice Department’s own site could not be searched. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.',
+    checked: '2026-12-27',
   },
   {
     id: 'N-14', page: '/document-releases/', topic: 'Document releases',
-    claim: 'Former President Bill Clinton testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002; the Crimson reported on 2 March 2026 that Summers did not immediately respond to a request for comment.',
+    claim: 'The Crimson reported on 2 March 2026 that former President Bill Clinton testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002, and that Summers did not immediately respond to a request for comment.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-clinton-summers'],
     caveat: 'This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked, which record no later response from Mr Summers on the point. The Crimson reported that Mr Clinton said he was unaware of Epstein’s crimes at the time, and quoted him: “Honestly, I never saw anything that I knew was illegal.” The committee’s own transcript and recording were not read; the testimony is known here through the Crimson’s report.',
     history: 'Until 23 December 2026 this row described the witness as “A former President of the United States” and did not name him. The source’s headline, printed in the reference list, has named him throughout.',
-    checked: '2026-12-23',
+    checked: '2026-12-27',
   },
   {
     id: 'N-15', page: '/document-releases/', topic: 'Document releases',
@@ -926,8 +926,8 @@ export const claims: Claim[] = [
     id: 'N-20', page: '/document-releases/', topic: 'Document releases',
     claim: 'On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that the committee was seeking to reschedule.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-dershowitz-comer', 'crimson-2026-dershowitz-testimony'],
-    caveat: 'The Crimson wrote that it was unclear what legal obligations stood in the way. The sources searched to 22 December 2026 do not report that an interview has taken place (latest report: 18 July 2026). The latest source read about the committee, dated 10 November 2026, does not report one.',
-    checked: '2026-12-23',
+    caveat: 'The Crimson wrote that it was unclear what legal obligations stood in the way. The sources searched to 27 December 2026 do not report that an interview has taken place (latest report: 18 July 2026). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report one.',
+    checked: '2026-12-27',
   },
   {
     id: 'N-22', page: '/document-releases/', topic: 'Document releases',
@@ -1410,9 +1410,9 @@ export const claims: Claim[] = [
   {
     id: 'S-22', page: '/campus-safety/', topic: 'Campus safety',
     claim: 'The Crimson reported that in a tentative first contract reached on 18 December 2026 Harvard’s union of non-tenure-track faculty and researchers dropped its request for independent arbitration in discrimination and harassment cases, proposing a compromise of “supportive measures” and a right to union representation in meetings.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-haw-tentative'],
-    caveat: 'A tentative agreement: the ratification vote was open at publication and its result is not in the sources read. A University spokesperson did not immediately respond to the Crimson. The article refers to discrimination and harassment cases generally.',
-    checked: '2026-12-22',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-haw-tentative', 'crimson-2026-haw-ratified'],
+    caveat: 'A tentative agreement when the article was published. The Crimson later reported that members voted 987 to 22 on 23 December 2026 to ratify the contract. A University spokesperson did not immediately respond to the Crimson. The article refers to discrimination and harassment cases generally.',
+    checked: '2026-12-27',
   },
   {
     id: 'S-14', page: '/campus-safety/', topic: 'Campus safety',
@@ -1553,8 +1553,8 @@ export const claims: Claim[] = [
     id: 'H-28', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'The Crimson reported on 8 April 2026, citing attendees of a closed-door session of the Faculty of Arts and Sciences held on 7 April, that President Alan Garber said a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”',
     state: 'intent', grade: 'A2', sources: ['crimson-2026-garber-faculty-emeritus'],
-    caveat: 'Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source searched to 22 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).',
-    checked: '2026-12-23',
+    caveat: 'Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).',
+    checked: '2026-12-27',
   },
   {
     id: 'H-29', page: '/harvard-reviews/', topic: 'Harvard reviews',
@@ -1953,6 +1953,21 @@ export const claims: Claim[] = [
     caveat: 'One sentence in an article on another subject. The sources checked do not otherwise describe a letter; the earlier article reports that he declined to say whether he had been formally asked to testify (H-22). A call to testify is not an accusation.',
     checked: '2026-12-22',
   },
+  // ------------------------------------------------------------ Search of 27 December 2026 (added that day; not yet checked)
+  {
+    id: 'N-34', page: '/document-releases/', topic: 'Document releases',
+    claim: 'CNN gives the name of the law enacted over the President’s veto in December 2026 as the Epstein Files Transparency Act II, and reported, in an article it labels analysis, that under it members of Congress must be given access to the unredacted files within seven days of a request and that the Justice Department has 30 days to release documents that members say were unnecessarily redacted or withheld, or to justify withholding them.',
+    state: 'activity', grade: 'A2', sources: ['cnn-2026-second-epstein-law-analysis', 'cnn-2026-epstein-files-bill-veto'],
+    caveat: 'CNN’s description, not the text of the law, which was not read. The name is in both articles; the article of 16 December 2026 was written before the vote to override the veto. The seven days and the 30 days are from the article of 18 December 2026, which CNN labels “Analysis”. CNN’s description gives no date for a general public release. No date or count for earlier releases is taken from either article. Neither article mentions Harvard.',
+    checked: '2026-12-27',
+  },
+  {
+    id: 'N-35', page: '/document-releases/', topic: 'Document releases',
+    claim: 'CNN reported on 25 December 2026 that the Justice Department declined to deliver, by 24 December, records about Epstein that Representative Robert Garcia, the incoming chair of the House Oversight Committee, had requested, and that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them.',
+    state: 'activity', grade: 'A2', sources: ['cnn-2026-doj-oversight-records-deadline'],
+    caveat: 'CNN’s account of an exchange of letters; the letters were not read. As CNN reports it, the Department’s reply said the files had been available to members of Congress un-redacted for months in a reading room at the Department. Each side also criticised the other; those remarks are not set out here. The article reports no new public release of documents and does not mention Harvard.',
+    checked: '2026-12-27',
+  },
   {
     id: 'P-34', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'In an interview with the Crimson on 17 June 2026, published on 19 June, Leslie Wexner said of his February 2026 deposition to the House Oversight Committee: “I didn’t know anything, I wasn’t guilty,” and called it “silly” and “a nothing burger”; he also said: “There was no question that I was afraid they were going to ask, because there was no question that I could be afraid of, because I didn’t do anything wrong,”.',
@@ -2301,10 +2316,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'H-48', page: '/harvard-reviews/', topic: 'Harvard reviews',
-    claim: 'The Crimson reported that on Friday 18 April 2025 the Department of Education asked Harvard for records on donations from foreign sources, in a letter alleging that Harvard’s disclosures of foreign funding were “incomplete and inaccurate.”; that “on Friday the Department alleged that Harvard had breached that agreement”; and that “Harvard has until May 17, 2025 to provide the requested documents.” No Crimson article found for the period to 22 December 2026 reports an outcome of that request.',
+    claim: 'The Crimson reported that on Friday 18 April 2025 the Department of Education asked Harvard for records on donations from foreign sources, in a letter alleging that Harvard’s disclosures of foreign funding were “incomplete and inaccurate.”; that “on Friday the Department alleged that Harvard had breached that agreement”; and that “Harvard has until May 17, 2025 to provide the requested documents.” No Crimson article found for the period to 27 December 2026 reports an outcome of that request.',
     state: 'activity', grade: 'A2', sources: ['crimson-2025-ed-records-request', 'crimson-2026-foreign-funding-breakdown'],
-    caveat: 'An allegation by the Department, not a finding. The agreement referred to is the one with which, in the Crimson’s account, the inquiry of 2020 ended (row H-47). The article does not mention Epstein. It records no response from Harvard and does not say whether Harvard was asked for one. The Department’s letter and press release were not read. The statement that no outcome is reported is an absence in the Crimson articles searched on 23 December 2026, not a statement that there was no outcome; no source other than the Crimson was searched. The latest Crimson article found that refers to the request, published in September 2026, says only that the Department “sent Harvard a new records request in 2025, alleging that the University’s disclosures were “incomplete and inaccurate.””',
-    checked: '2026-12-23',
+    caveat: 'An allegation by the Department, not a finding. The agreement referred to is the one with which, in the Crimson’s account, the inquiry of 2020 ended (row H-47). The article does not mention Epstein. It records no response from Harvard and does not say whether Harvard was asked for one. The Department’s letter and press release were not read. The statement that no outcome is reported is an absence in the Crimson articles searched on 23 December 2026 and in the Crimson’s issues of 20 to 27 December 2026, searched on 27 December 2026, not a statement that there was no outcome. The only other source searched was Inside Higher Ed: its pages changed from 18 to 27 December 2026, the latest of them dated 23 December, and one article of 3 December 2026 on the disclosure of foreign funding do not mention Section 117 in connection with Harvard. The latest Crimson article found that refers to the request, published in September 2026, says only that the Department “sent Harvard a new records request in 2025, alleging that the University’s disclosures were “incomplete and inaccurate.””',
+    checked: '2026-12-27',
   },
   {
     id: 'H-49', page: '/harvard-reviews/', topic: 'Harvard reviews',
@@ -2410,8 +2425,8 @@ export const claims: Claim[] = [
     id: 'C-05', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
     claim: 'No source read for this site reports that Bill Clinton had any part in, or knowledge of, Epstein’s gifts to Harvard, his appointment as a Visiting Fellow or his office at the Program for Evolutionary Dynamics.',
     state: 'none', grade: 'A2', sources: ['harvard-2020-report', 'crimson-2026-clinton-summers'],
-    caveat: 'An absence in the sources read for this page, not proof of absence. It is not a finding. Four statements were found that name him together with Epstein and a person or matter at Harvard: rows N-14, C-10, C-11 and C-12. None of them says that he dealt with Harvard about Epstein. Other sources read mention him and Epstein without any Harvard element; those are outside this site’s subject and are not counted. Harvard’s 2020 report mentions him once (C-11).',
-    checked: '2026-12-23',
+    caveat: 'An absence in the sources read for this page, not proof of absence. It is not a finding. Four statements are set out on the page that concern him and a person or matter at Harvard and in which Epstein figures: rows N-14, C-10, C-11 and C-12. None of them says that the University dealt with him about Epstein. Row N-14 reports a call from Mr Summers, whom he called “the president of Harvard”; the Crimson’s report says Mr Summers told him that Epstein had contributed “several million dollars” to brain research, and does not say that the research was at Harvard or that the call concerned Harvard. Two later Crimson articles report the testimony in row N-14 again. Other sources read name him in reports about Epstein, in some cases in the same passage as a person at Harvard, without reporting any dealing between him and Harvard; those are outside this site’s subject and are not set out or counted. Harvard’s 2020 report mentions him once (C-11).',
+    checked: '2026-12-27',
   },
   {
     id: 'C-06', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
@@ -2508,8 +2523,8 @@ export const claims: Claim[] = [
     id: 'C-19', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
     claim: 'The Crimson reported that Hillary Clinton was at Harvard on Friday 3 March 2017 to be interviewed for the American Secretaries of State Project, a joint project of the Kennedy School, the Law School and the Business School, and that the Institute of Politics held an event with her in Kirkland House that morning.',
     state: 'activity', grade: 'A2', sources: ['crimson-2017-clinton-visit'],
-    caveat: 'A public visit. The article says the project “plans to interview all living former U.S. Secretaries of State”. It does not mention Epstein or a fee.',
-    checked: '2026-12-23',
+    caveat: 'A visit the Crimson reported. The article says the project “plans to interview all living former U.S. Secretaries of State”. It does not mention Epstein or a fee.',
+    checked: '2026-12-27',
   },
   {
     id: 'C-20', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',

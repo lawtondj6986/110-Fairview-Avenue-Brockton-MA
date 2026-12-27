@@ -5,12 +5,12 @@
 **File:** `src/content/law/bayh-dole-act.md`  
 **Page:** `/law/bayh-dole-act/`  
 **Group:** Federal  
-**Risk score:** 139
+**Risk score:** 151
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (9)
+## Statements to check (10)
 
 1. The Bayh-Dole Act, as it is popularly known, was enacted on December 12, 1980 (Public Law 96-517).
    - Flags: Date or year, Other number
@@ -45,6 +45,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - [ ] Confirmed. Source: ______
 
 9. Part 401, as the text read on 23 December 2026 stands.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+10. The statements about the Supreme Court decision and about how inventors assign rights to universities were compared on 27 December 2026 with the syllabus of the Court's 2011 decision on the Act (No. 09-1159).
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

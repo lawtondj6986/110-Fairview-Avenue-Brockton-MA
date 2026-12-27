@@ -4,6 +4,7 @@ short: "The questioning of a party or witness by the other side, which in campus
 category: "Campus safety"
 aliases: ["Cross-examination", "Advisor questioning", "Relevance determination"]
 related: ["live-hearing", "advisor-of-choice", "decision-maker", "title-ix", "trauma-informed"]
+checked: "2026-12-27"
 ---
 
 In a courtroom, cross-examination is the questioning of a witness by the party who did not call

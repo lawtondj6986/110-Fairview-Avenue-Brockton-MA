@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (1)
 
-1. Schedule O is titled Supplemental Information to Form 990.
+1. Schedule O is titled Supplemental Information to Form 990 or 990-EZ.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

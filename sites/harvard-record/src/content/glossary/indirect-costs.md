@@ -7,6 +7,7 @@ related: ["gift-grant-sponsored-research", "sponsored-programs-office", "princip
 links:
   - label: "2 C.F.R. Part 200 (Uniform Guidance)"
     url: "https://www.law.cornell.edu/cfr/text/2/part-200"
+checked: "2026-12-27"
 ---
 
 Indirect costs, formally called facilities and administrative (F&A) costs and informally called

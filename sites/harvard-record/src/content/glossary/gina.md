@@ -7,6 +7,7 @@ related: ["genetic-information", "hipaa", "title-vii", "common-rule"]
 links:
   - label: "42 U.S.C. § 2000ff"
     url: "https://www.law.cornell.edu/uscode/text/42/2000ff"
+checked: "2026-12-27"
 ---
 
 GINA is a federal law with two main parts. Title I bars group health plans and health insurers from

@@ -4,6 +4,7 @@ short: "An institution's policy that sets out how to report suspected wrongdoing
 category: "University governance"
 aliases: ["Non-retaliation policy", "Whistleblower protection policy", "Compliance hotline", "Ethics hotline", "Reporting policy"]
 related: ["audit-committee", "ombuds-office", "professional-conduct-policy", "records-retention-policy", "general-counsel"]
+checked: "2026-12-27"
 ---
 
 A whistleblower policy tells employees and others how to raise concerns about illegal or improper

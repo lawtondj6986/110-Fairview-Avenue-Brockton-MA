@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/20/1681"
   - label: "34 C.F.R. Part 106"
     url: "https://www.law.cornell.edu/cfr/text/34/part-106"
+checked: "2026-12-27"
 ---
 
 Title IX is a federal civil rights law. It says that no person in the United States may, on the

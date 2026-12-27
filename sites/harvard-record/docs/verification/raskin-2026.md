@@ -37,7 +37,7 @@ Also rests on: crimson-2026-raskin, hjd-2026-universities
 
 > On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.
 
-Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources searched to 22 December 2026 (latest report: 9 October 2026; H-27).
+Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).
 
 Also rests on: crimson-2026-nowak-leave, hm-2026-nowak, globe-2026-spotlight
 
@@ -63,7 +63,7 @@ Also rests on: crimson-2026-raskin
 
 > No outcome of the Faculty of Arts and Sciences investigation opened in February 2026 is reported in the sources read for this page.
 
-Caveat that must travel with it: The sources searched to 22 December 2026 report no outcome (latest report: 9 October 2026; H-27). An absence in the sources read is not evidence that no outcome exists.
+Caveat that must travel with it: The sources searched to 27 December 2026 report no outcome (latest report: 9 October 2026; H-27). An absence in the sources read is not evidence that no outcome exists.
 
 Also rests on: crimson-2026-raskin, crimson-2026-nowak-academy, crimson-2026-rally-against-sexual-violence
 

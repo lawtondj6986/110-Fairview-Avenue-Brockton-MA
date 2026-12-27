@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/20/1232g"
   - label: "34 C.F.R. Part 99"
     url: "https://www.law.cornell.edu/cfr/text/34/part-99"
+checked: "2026-12-27"
 ---
 
 FERPA is a 1974 federal law that applies to schools receiving funds from the U.S. Department of

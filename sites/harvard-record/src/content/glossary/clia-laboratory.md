@@ -7,6 +7,7 @@ related: ["clinical-grade-vs-research-grade-sequencing", "incidental-findings", 
 links:
   - label: "42 CFR Part 493 (laboratory requirements)"
     url: "https://www.law.cornell.edu/cfr/text/42/part-493"
+checked: "2026-12-27"
 ---
 
 A CLIA laboratory is one that holds a certificate under the Clinical Laboratory Improvement

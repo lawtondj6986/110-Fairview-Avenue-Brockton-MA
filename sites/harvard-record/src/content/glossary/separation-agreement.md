@@ -4,6 +4,7 @@ short: "A contract that sets the terms on which an employee leaves an organizati
 category: "Legal procedure"
 aliases: ["Severance agreement", "Release agreement", "Negotiated departure", "Exit agreement"]
 related: ["nondisclosure-agreement", "nondisparagement-clause", "settlement", "termination-for-cause", "without-admission-of-liability"]
+checked: "2026-12-27"
 ---
 
 A separation agreement records how an employment relationship ends. In a typical agreement the

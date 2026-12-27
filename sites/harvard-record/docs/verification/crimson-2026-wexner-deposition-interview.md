@@ -54,7 +54,7 @@ Caveat that must travel with it: His own statements. The same article reports th
 
 **2. /document-releases/**
 
-> The sources searched to 22 December 2026 do not include a report confirming that the retirement took effect (latest report: 9 October 2026). That article, which is on another subject, restates the announcement of February 2026 and does not say whether he has left. The latest article before it about Summers that this page relies on is the Crimson’s report of 19 June 2026.
+> The sources searched to 27 December 2026 do not include a report confirming that the retirement took effect (latest report: 9 October 2026). That article, which is on another subject, restates the announcement of February 2026 and does not say whether he has left. The latest article before it about Summers that this page relies on is the Crimson’s report of 19 June 2026.
 
 - [ ] Supported by the document as written.
 

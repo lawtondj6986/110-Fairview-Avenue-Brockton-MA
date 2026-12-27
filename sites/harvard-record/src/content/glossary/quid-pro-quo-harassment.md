@@ -3,6 +3,7 @@ term: "Quid pro quo harassment"
 short: "Harassment in which a person with authority conditions a job or educational benefit on submission to unwelcome sexual conduct."
 category: "Law and compliance"
 related: ["hostile-environment", "title-ix", "title-vii", "quid-pro-quo-contribution"]
+checked: "2026-12-27"
 ---
 
 Quid pro quo is Latin for "something for something." In harassment law it describes a situation

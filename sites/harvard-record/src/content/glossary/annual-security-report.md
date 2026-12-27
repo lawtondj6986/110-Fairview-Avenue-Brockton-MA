@@ -4,6 +4,7 @@ short: "The report every college covered by the Clery Act must publish by Octobe
 category: "Campus safety"
 aliases: ["ASR", "annual security and fire safety report", "Clery report"]
 related: ["clery-act", "clery-geography", "daily-crime-log", "prevalence-vs-reported-incidents", "sex-offender-registration"]
+checked: "2026-12-27"
 ---
 
 The annual security report, or ASR, is the main public document the Clery Act produces. Each covered

@@ -3,6 +3,7 @@ term: "Genetic information (legal definition)"
 short: "In U.S. federal law, information about a person's genetic tests, the genetic tests of family members, and family medical history."
 category: "Law and compliance"
 related: ["gina", "hipaa", "covered-entity"]
+checked: "2026-12-27"
 ---
 
 Genetic information has a specific statutory meaning in the Genetic Information Nondiscrimination

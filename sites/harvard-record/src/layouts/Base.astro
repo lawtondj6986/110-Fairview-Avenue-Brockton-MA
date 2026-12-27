@@ -40,7 +40,15 @@ const canonical = new URL(path, site.url).href;
 const isHome = path === '/';
 // A long page title takes the short site name, so that the whole title is more likely to fit in a search result.
 const fullTitle = `${title} | ${title.length > 40 ? site.shortName : site.name}`;
-const ogImage = new URL('/og.png', site.url).href;
+// Two share cards. The card that names Jeffrey Epstein goes only with the overview and the record pages whose
+// subject is Epstein and Harvard. Every other page (campus safety, the Clintons page, the glossary, the law
+// explainers, guides, tools, indexes and source records) takes the neutral card, which names no person.
+const neutralRecordPages = ['/campus-safety/', '/clintons-and-harvard/'];
+const subjectCard = isHome || recordOrder.some((n) => n.href === path && !neutralRecordPages.includes(n.href));
+const ogImage = new URL(subjectCard ? '/og.png' : '/og-neutral.png', site.url).href;
+const ogAlt = subjectCard
+  ? 'Harvard and Jeffrey Epstein: what the public record shows. Harvard Public Record Project. Not affiliated with Harvard University.'
+  : `${site.name}: an independent public-records reference. Not affiliated with, endorsed by, or sponsored by Harvard University.`;
 
 // ---- Render the page body, then number citations and build the reference list ----
 let rendered = await Astro.slots.render('default');
@@ -106,12 +114,15 @@ const siteId = `${site.url}/#website`;
 const publisherId = `${site.url}/#publisher`;
 const pageId = isNotFound ? `${site.url}/#not-found` : `${canonical}#page`;
 const isArticle = article && !isHome;
+// A record page with a long title takes its short name from recordOrder as its last breadcrumb, so the trail
+// fits one line on a phone. The h1 below it still carries the full title.
+const shortCrumb = title.length > 60 ? recordOrder.find((n) => n.href === path)?.label : undefined;
 const trail = isHome || isNotFound
   ? []
   : [
       { name: 'Overview', item: `${site.url}/` },
       ...(parts.length === 2 && sectionNames[parts[0]] ? [{ name: sectionNames[parts[0]], item: `${site.url}/${parts[0]}/` }] : []),
-      { name: crumb ?? title, item: canonical },
+      { name: crumb ?? shortCrumb ?? title, item: canonical },
     ];
 const graph: Record<string, unknown>[] = [
   {
@@ -151,7 +162,6 @@ const graph: Record<string, unknown>[] = [
     : []),
 ];
 const jsonld = { '@context': 'https://schema.org', '@graph': graph };
-const ogAlt = 'Harvard and Jeffrey Epstein: what the public record shows. Harvard Public Record Project, not affiliated with Harvard University.';
 const hasAside = Astro.slots.has('head-aside');
 
 // ---- Navigation: the record pages in one row, the pages about the site in a second, smaller group ----

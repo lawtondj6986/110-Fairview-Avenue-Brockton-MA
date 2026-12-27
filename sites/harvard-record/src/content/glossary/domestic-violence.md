@@ -4,6 +4,7 @@ short: "Under the Clery Act, a felony or misdemeanor crime of violence committed
 category: "Campus safety"
 aliases: ["family violence", "intimate partner violence"]
 related: ["dating-violence", "stalking", "vawa-amendments", "clery-act"]
+checked: "2026-12-27"
 ---
 
 Domestic violence is one of the categories added to Clery Act reporting in 2013. The regulations

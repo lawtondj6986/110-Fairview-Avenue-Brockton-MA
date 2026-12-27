@@ -89,7 +89,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: '18 April 2025', iso: '2025-04-18',
     title: 'The Department of Education asks Harvard for records and alleges a breach',
-    body: 'The Crimson reported that the Department asked Harvard for records on donations from foreign sources, alleged that Harvard’s disclosures of foreign funding were “incomplete and inaccurate.”, and “alleged that Harvard had breached that agreement”, the agreement being the one with which, in the Crimson’s account, the inquiry of 2020 ended. An allegation of breach is not a finding. The article does not mention Epstein and records no response from Harvard. It gives 17 May 2025 as the date by which Harvard was to provide the records. No outcome of the request is reported in the Crimson as of 22 December 2026.',
+    body: 'The Crimson reported that the Department asked Harvard for records on donations from foreign sources, alleged that Harvard’s disclosures of foreign funding were “incomplete and inaccurate.”, and “alleged that Harvard had breached that agreement”, the agreement being the one with which, in the Crimson’s account, the inquiry of 2020 ended. An allegation of breach is not a finding. The article does not mention Epstein and records no response from Harvard. It gives 17 May 2025 as the date by which Harvard was to provide the records. No outcome of the request is reported in the Crimson as of 27 December 2026.',
     kind: 'record', state: 'activity',
     cites: [{ id: 'crimson-2025-ed-records-request' }],
   },
@@ -171,9 +171,9 @@ export const reviews: TimelineEvent[] = [
     cites: [{ id: 'cnn-2026-comer-oversight-epstein-report' }],
   },
   {
-    date: '22 December 2026', iso: '2026-12-22',
+    date: '27 December 2026', iso: '2026-12-27',
     title: 'No findings published',
-    body: 'No source searched to 22 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 17 June 2026).',
+    body: 'No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 17 June 2026).',
     kind: 'record', state: 'none',
     cites: [{ id: 'crimson-2026-raskin' }],
   },

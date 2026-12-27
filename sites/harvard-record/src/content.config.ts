@@ -22,6 +22,8 @@ const glossary = defineCollection({
     aliases: z.array(z.string()).default([]),
     related: z.array(z.string()).default([]),
     links,
+    /** Date on which every checkable statement was compared with an official text. */
+    checked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   }),
 });
 
@@ -51,6 +53,8 @@ const guides = defineCollection({
     audience: z.enum(['Prospective students', 'Students', 'Alumni', 'Researchers', 'Everyone']),
     series: z.enum(['Course', 'Primers', 'Evaluating an institution', 'Reading documents', 'Research methods', 'Worked examples', 'Templates']),
     order: z.number().default(50),
+    /** Date on which every checkable statement was compared with an official text. */
+    checked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   }),
 });
 

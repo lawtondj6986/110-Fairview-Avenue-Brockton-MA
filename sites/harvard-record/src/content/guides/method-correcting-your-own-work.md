@@ -104,7 +104,7 @@ other and deserves the same care.
 ## Updates are not failures
 
 When a new document moves a claim, say from stated intent to documented activity, record the change
-as an update with its source. Treat downgrades the same way. If a claim you labeled verified turns
+as an update with its source. Treat downgrades the same way. If a claim you labeled official finding turns
 out to rest on less than you thought, lower it and say so. Readers should be able to see the claim's
 history as well as its current state.
 

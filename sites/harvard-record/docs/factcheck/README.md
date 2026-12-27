@@ -7,47 +7,47 @@ statutes or agency pages. This register lists every sentence that makes a checka
 (a number, date, dollar threshold, deadline, legal citation, recent change or absolute claim) and every
 external link. Work from the top: the list is ordered by risk, and law explainers weigh most.
 
-**Scope:** 518 files; 266 have something to check; 707 flagged statements; 116 links.
+**Scope:** 518 files; 266 have something to check; 727 flagged statements; 116 links.
 
 | Flag | Statements |
 |---|---|
-| Legal citation | 288 |
+| Legal citation | 289 |
 | Dollar amount | 19 |
 | Percentage or rate | 10 |
 | Deadline or period | 16 |
 | Threshold or count | 15 |
-| Date or year | 170 |
+| Date or year | 190 |
 | Recent change (may be out of date) | 29 |
 | Absolute statement | 154 |
-| Other number | 522 |
+| Other number | 542 |
 
 | # | File | Group | Statements | Links | Risk |
 |---|---|---|---|---|---|
 | 1 | [law/hipaa-privacy-rule](law/hipaa-privacy-rule.md) | Federal | 23 | 2 | 424 |
-| 2 | [law/charitable-contribution-deduction-and-quid-pro-quo](law/charitable-contribution-deduction-and-quid-pro-quo.md) | Federal | 14 | 2 | 319 |
-| 3 | [law/fda-human-subjects-rules](law/fda-human-subjects-rules.md) | Federal | 19 | 2 | 313 |
-| 4 | [law/common-rule](law/common-rule.md) | Federal | 17 | 2 | 298 |
-| 5 | [law/phs-research-misconduct-policy](law/phs-research-misconduct-policy.md) | Federal | 16 | 2 | 268 |
-| 6 | [law/title-ix](law/title-ix.md) | Federal | 14 | 2 | 268 |
-| 7 | [law/title-vii](law/title-vii.md) | Federal | 13 | 2 | 268 |
+| 2 | [law/title-vii](law/title-vii.md) | Federal | 22 | 2 | 376 |
+| 3 | [law/title-ix](law/title-ix.md) | Federal | 21 | 2 | 352 |
+| 4 | [law/charitable-contribution-deduction-and-quid-pro-quo](law/charitable-contribution-deduction-and-quid-pro-quo.md) | Federal | 14 | 2 | 319 |
+| 5 | [law/fda-human-subjects-rules](law/fda-human-subjects-rules.md) | Federal | 19 | 2 | 313 |
+| 6 | [law/common-rule](law/common-rule.md) | Federal | 17 | 2 | 298 |
+| 7 | [law/phs-research-misconduct-policy](law/phs-research-misconduct-policy.md) | Federal | 16 | 2 | 268 |
 | 8 | [law/program-participation-agreement](law/program-participation-agreement.md) | Federal | 12 | 2 | 253 |
 | 9 | [law/territorial-tax-incentive-programs](law/territorial-tax-incentive-programs.md) | Other | 11 | 2 | 253 |
-| 10 | [law/title-ix-regulations](law/title-ix-regulations.md) | Federal | 14 | 1 | 224 |
-| 11 | [law/vawa-2013-clery-amendments](law/vawa-2013-clery-amendments.md) | Federal | 9 | 2 | 220 |
-| 12 | [law/phs-financial-conflict-of-interest-rules](law/phs-financial-conflict-of-interest-rules.md) | Federal | 13 | 1 | 218 |
-| 13 | [law/sorna-sex-offender-registration](law/sorna-sex-offender-registration.md) | Federal | 11 | 2 | 214 |
-| 14 | [law/trademark-nominative-fair-use](law/trademark-nominative-fair-use.md) | Federal | 11 | 2 | 211 |
-| 15 | [law/higher-education-act-section-117](law/higher-education-act-section-117.md) | Federal | 11 | 1 | 206 |
-| 16 | [law/irc-501c3-tax-exemption](law/irc-501c3-tax-exemption.md) | Federal | 13 | 2 | 199 |
-| 17 | [law/title-vi](law/title-vi.md) | Federal | 12 | 1 | 194 |
+| 10 | [law/trademark-nominative-fair-use](law/trademark-nominative-fair-use.md) | Federal | 12 | 2 | 229 |
+| 11 | [law/title-vi](law/title-vi.md) | Federal | 14 | 1 | 227 |
+| 12 | [law/title-ix-regulations](law/title-ix-regulations.md) | Federal | 14 | 1 | 224 |
+| 13 | [law/vawa-2013-clery-amendments](law/vawa-2013-clery-amendments.md) | Federal | 9 | 2 | 220 |
+| 14 | [law/phs-financial-conflict-of-interest-rules](law/phs-financial-conflict-of-interest-rules.md) | Federal | 13 | 1 | 218 |
+| 15 | [law/sorna-sex-offender-registration](law/sorna-sex-offender-registration.md) | Federal | 11 | 2 | 214 |
+| 16 | [law/higher-education-act-section-117](law/higher-education-act-section-117.md) | Federal | 11 | 1 | 206 |
+| 17 | [law/irc-501c3-tax-exemption](law/irc-501c3-tax-exemption.md) | Federal | 13 | 2 | 199 |
 | 18 | [law/clia](law/clia.md) | Federal | 11 | 2 | 193 |
 | 19 | [law/clery-act](law/clery-act.md) | Federal | 10 | 2 | 190 |
 | 20 | [law/ferpa](law/ferpa.md) | Federal | 11 | 2 | 190 |
 | 21 | [law/freedom-of-information-act](law/freedom-of-information-act.md) | Federal | 10 | 2 | 175 |
 | 22 | [law/gina-title-ii](law/gina-title-ii.md) | Federal | 12 | 2 | 160 |
-| 23 | [law/gina-title-i](law/gina-title-i.md) | Federal | 8 | 2 | 151 |
-| 24 | [law/crime-victims-rights-act](law/crime-victims-rights-act.md) | Federal | 9 | 1 | 146 |
-| 25 | [law/bayh-dole-act](law/bayh-dole-act.md) | Federal | 9 | 2 | 139 |
+| 23 | [law/bayh-dole-act](law/bayh-dole-act.md) | Federal | 10 | 2 | 151 |
+| 24 | [law/gina-title-i](law/gina-title-i.md) | Federal | 8 | 2 | 151 |
+| 25 | [law/crime-victims-rights-act](law/crime-victims-rights-act.md) | Federal | 9 | 1 | 146 |
 | 26 | [law/form-990](law/form-990.md) | Federal | 12 | 2 | 139 |
 | 27 | [law/state-genetic-privacy-laws](law/state-genetic-privacy-laws.md) | Other | 7 | 0 | 132 |
 | 28 | [law/private-foundation-rules](law/private-foundation-rules.md) | Federal | 16 | 2 | 127 |

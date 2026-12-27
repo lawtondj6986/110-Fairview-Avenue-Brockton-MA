@@ -5,12 +5,12 @@
 **File:** `src/content/law/title-vi.md`  
 **Page:** `/law/title-vi/`  
 **Group:** Federal  
-**Risk score:** 194
+**Risk score:** 227
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (12)
+## Statements to check (14)
 
 1. Under a 1988 amendment, coverage extends to all the operations of a covered college or university, not only the part that received the money.
    - Flags: Date or year, Other number
@@ -56,8 +56,16 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-12. The statements about court decisions, agency fact sheets and Executive Order 12250 are not from the text read.
-   - Flags: Other number
+12. The statements about Supreme Court decisions and Executive Order 12250 were compared on 27 December 2026 with the opinions in Alexander v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+13. Sandoval (2001) and Davis v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+14. Monroe County Board of Education (1999) and with the text of the order.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

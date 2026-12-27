@@ -5,12 +5,12 @@
 **File:** `src/content/law/title-ix.md`  
 **Page:** `/law/title-ix/`  
 **Group:** Federal  
-**Risk score:** 268
+**Risk score:** 352
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (14)
+## Statements to check (21)
 
 1. Under the Department of Education's regulations (34 C.F.R. § 106.2), federal financial assistance includes grants and loans and, importantly, federal student aid paid to or on behalf of students.
    - Flags: Legal citation, Other number
@@ -65,6 +65,34 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - [ ] Confirmed. Source: ______
 
 14. Part 100, as the text read on 23 December 2026 stands.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+15. The statements about Supreme Court decisions were compared on 27 December 2026 with the opinions in Cannon v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+16. University of Chicago (1979), Grove City College v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+17. Bell (1984), Franklin v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+18. Gwinnett County Public Schools (1992), Gebser v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+19. Lago Vista Independent School District (1998), Davis v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+20. Monroe County Board of Education (1999) and Jackson v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+21. Birmingham Board of Education (2005).
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

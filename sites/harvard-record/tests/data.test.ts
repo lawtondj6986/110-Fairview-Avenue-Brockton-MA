@@ -352,15 +352,21 @@ test('the Clintons page: its ledger rows are checked against checked sources, no
   for (const c of rows) {
     assert.match(c.id, /^C-\d{2}$/, c.id);
     assert.equal(c.topic, 'Clintons and Harvard', c.id);
-    assert.equal(c.checked, '2026-12-23', `${c.id}: the row was compared with its sources in the second read of 23 December 2026`);
+    assert.ok(['2026-12-23', '2026-12-27'].includes(c.checked ?? ''), `${c.id}: the row was compared with its sources in the second read of 23 December 2026, or again after the independent read of 27 December`);
     for (const id of c.sources) assert.ok(sources[id].checked, `${c.id}: cites ${id}, which carries no check date`);
     assert.notEqual(c.state, 'verified', `${c.id}: no row on this page is an official finding`);
     assert.ok(c.caveat, `${c.id}: every row on this page states its limits`);
   }
   const page = readFileSync(new URL('../src/pages/clintons-and-harvard.astro', import.meta.url), 'utf8');
-  // The absences come first, and the speech of 19 November 2001 is never left beside the call without the limit.
+  // The absences come first, and the section about the testimony does not mention the speech of 19 November 2001:
+  // no source places the speech beside the call, so the page does not either. The speech stays in the table (C-13).
   assert.ok(page.indexOf('id="not-shown"') < page.indexOf('id="mentions"'));
-  assert.match(page, /No source read connects this speech with the call\s+described above\./);
+  const testimony = page.slice(page.indexOf('id="testimony"'), page.indexOf('id="introduction-2003"'));
+  assert.ok(testimony.length > 500 && !/19 November 2001|speech|spoke at Harvard/.test(testimony), 'the testimony section mentions the 2001 speech');
+  assert.ok(page.slice(page.indexOf('id="appearances"')).includes('19 November 2001'), 'the speech is still in the appearances table');
+  for (const n of named.filter((x) => ['Bill Clinton', 'Lawrence H. Summers'].includes(x.name))) assert.ok(!/speech[^.]*with the call/.test(n.recordDoesNotSay ?? ''), `${n.name}: the entry sets the speech beside the call`);
+  // The page does not say its four statements are the only ones that name him with Epstein and a Harvard person.
+  assert.ok(!/statements (were found )?that name/.test(page) && !page.includes('They are the ones found'));
   assert.match(page, /those are outside this site’s subject and are not set out here\./);
   // People the page must not name: a professor indexed only for the campus-safety page, and people who have died.
   // Also people taken off the page in the second read, because their names added nothing to its subject.
@@ -372,6 +378,6 @@ test('the Clintons page: its ledger rows are checked against checked sources, no
   assert.ok(!named.some((n) => /Podesta/.test(n.name)));
   // Row N-14 names the witness and carries his own statement beside the account.
   const n14 = claims.find((c) => c.id === 'N-14')!;
-  assert.match(n14.claim, /^Former President Bill Clinton testified/);
+  assert.match(n14.claim, /^The Crimson reported on 2 March 2026 that former President Bill Clinton testified/);
   assert.match(n14.caveat ?? '', /I never saw anything that I knew was illegal/);
 });

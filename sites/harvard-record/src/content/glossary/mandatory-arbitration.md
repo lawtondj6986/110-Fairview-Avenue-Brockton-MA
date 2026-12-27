@@ -7,6 +7,7 @@ related: ["mediation", "settlement", "nondisclosure-agreement", "grievance", "co
 links:
   - label: "9 U.S.C. (Federal Arbitration Act)"
     url: "https://www.law.cornell.edu/uscode/text/9"
+checked: "2026-12-27"
 ---
 
 Arbitration is a private process in which a neutral arbitrator, not a judge or jury, decides a

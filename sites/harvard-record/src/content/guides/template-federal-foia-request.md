@@ -4,6 +4,7 @@ description: "A fill-in Freedom of Information Act request for a federal agency,
 audience: "Everyone"
 series: "Templates"
 order: 30
+checked: "2026-12-27"
 ---
 
 The Freedom of Information Act (FOIA), 5 U.S.C. § 552, lets any person request records from federal

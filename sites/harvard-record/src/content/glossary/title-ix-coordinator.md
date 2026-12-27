@@ -3,6 +3,7 @@ term: "Title IX coordinator"
 short: "The employee a school must designate to coordinate its compliance with Title IX, including its response to reports of sex discrimination and harassment."
 category: "Law and compliance"
 related: ["title-ix", "supportive-measures", "formal-complaint", "responsible-employee"]
+checked: "2026-12-27"
 ---
 
 Federal regulations require every school that receives federal funds to designate at least one

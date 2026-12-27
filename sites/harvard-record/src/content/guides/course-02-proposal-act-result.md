@@ -27,8 +27,8 @@ Documented activity means a record shows that something was done. A signed agree
 financial statement, an appointment letter or a published policy shows the act. It does not show
 what the act produced.
 
-The third state, official finding, means that an official finding or an independent result confirms both the
-activity and what came of it. An audit, a court finding, an agency's monitoring report or a
+The third state, official finding, means that an official finding, which you have read, confirms the
+activity. An audit, a court finding, an agency's monitoring report or a
 commissioned review that traced what happened belongs here.
 
 The fourth label is nothing on record. You looked in defined places and found no public document.
@@ -56,8 +56,9 @@ That is documented activity. Money was committed or received under an agreement.
 say whether the shared laboratory was built.
 
 Three years later, a published review by the university's research office describes the laboratory,
-its staff and its output, and an outside auditor's report covers the spending. That is verified
-implementation, to the extent the review and audit actually address each point.
+its staff and its output, and an outside auditor's report covers the spending. That is an official
+finding, to the extent the review and audit actually address each point. The review is the
+university's own account of itself, not an independent verification.
 
 Each document is genuine. Each supports a different sentence. A reader who had only the slide deck
 and wrote "the university opened a shared laboratory" would be making a claim that none of the

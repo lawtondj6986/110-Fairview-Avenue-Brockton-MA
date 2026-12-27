@@ -4,6 +4,7 @@ short: "The alert a college must send without delay once it confirms a significa
 category: "Campus safety"
 aliases: ["emergency alert", "mass notification"]
 related: ["timely-warning", "clery-act", "annual-security-report"]
+checked: "2026-12-27"
 ---
 
 Emergency notification is the second alert duty under the Clery Act. An institution must notify the

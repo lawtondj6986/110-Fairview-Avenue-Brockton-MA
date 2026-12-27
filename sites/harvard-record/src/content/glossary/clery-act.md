@@ -9,6 +9,7 @@ links:
     url: "https://www.law.cornell.edu/uscode/text/20/1092"
   - label: "34 C.F.R. § 668.46"
     url: "https://www.law.cornell.edu/cfr/text/34/668.46"
+checked: "2026-12-27"
 ---
 
 The Clery Act is a consumer information law first passed in 1990 and now part of the Higher

@@ -4,6 +4,7 @@ short: "Steps a college takes while a misconduct complaint is pending to protect
 category: "Campus safety"
 aliases: ["interim protective measures", "accommodations", "emergency removal"]
 related: ["supportive-measures", "no-contact-order", "formal-complaint"]
+checked: "2026-12-27"
 ---
 
 Interim measures are temporary arrangements put in place between a report and its resolution. The

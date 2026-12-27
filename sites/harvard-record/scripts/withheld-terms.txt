@@ -23,3 +23,44 @@ openag
 # "mentee" is printed once, inside a quotation from Harvard Magazine on /document-releases/, so it is banned
 # in identifiers only.
 id:mentee
+
+# Added 27 December 2026, from a read of every source in src/data/sources.ts whose title is a description in
+# square brackets or that has no address. Each term below is a distinguishing word or phrase of a withheld
+# headline, or a piece of a withheld address, that the terms above did not cover. None of them matched
+# anything in the build of that day.
+
+# Crimson, 2 March 2020 (crimson-2020-bacow-funding-interview): the headline and the address name a professor
+# whom this site does not name. If a person named Lieberman ever has to be named, narrow this term; do not drop it.
+lieber
+
+# The Tech, 19 February 2026 (tech-2026-02-19-chaplain-donation): the chaplain's family name. "tenzin" above
+# covers his first name and the old address.
+priyadarshi
+
+# CNN, 15 December 2025 (cnn-2025-12-15-oversight-testimony): the address that was dropped, and the words of
+# the headline that describe the dispute the site does not cover.
+clintons-epstein-deposition
+threatens contempt
+new deposition dates
+
+# Crimson, 25 September 2008 (crimson-2008-09-25-education-center): the address and the headline name a backer
+# and a professor whom no source read connects with the page that cites the article. The professor is named
+# elsewhere on the site for another matter, so only the headline's own wording is listed.
+broad-taps
+taps-fryer
+taps fryer
+
+# Crimson, 2 September 2025 (crimson-2025-maxwell-interview): the part of the address that repeats a part of
+# the article the site does not use.
+epstein-massage
+massage-allegations
+
+# Crimson, 13 May 2020 (crimson-2020-05-13-hks-fellows): the headline carries none of the words above.
+present a moral dilemma
+
+# Crimson, 16 November 2025 (crimson-2025-11-16-summers-spokesperson): "wing-man" above is the address; the
+# headline prints the two words apart, inside quotation marks. The bare words "wing man" are not listed,
+# because they also occur inside ordinary text ("allowing many").
+‘wing man’
+“wing man”
+called a mentee

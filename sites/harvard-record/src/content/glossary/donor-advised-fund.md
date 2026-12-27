@@ -4,6 +4,7 @@ short: "A giving account held by a sponsoring charity. The donor gets a tax dedu
 category: "Law and compliance"
 aliases: ["DAF"]
 related: ["private-foundation", "form-990", "tax-exempt-status", "quid-pro-quo-contribution"]
+checked: "2026-12-27"
 ---
 
 A donor-advised fund is a separately identified account at a sponsoring organization, which is

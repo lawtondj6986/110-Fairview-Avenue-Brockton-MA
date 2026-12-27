@@ -8,7 +8,7 @@ import Callout from '../components/Callout.astro';
 <Base
   terms
   title="Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources read show and do not show"
-  description="What the sources read show, and do not show, about Bill and Hillary Clinton, the Clinton Foundation and Harvard. Absences first, each with its limits."
+  description="No source read for this site reports that Bill Clinton, Hillary Clinton or the Clinton Foundation had any part in Jeffrey Epstein’s gifts to Harvard or his access to it. What the sources read show and do not show, each with its limits."
   eyebrow="The Clintons and Harvard"
   lede="This page sets out what the sources read for this site record about Bill Clinton, Hillary Clinton and the Clinton Foundation in relation to Harvard University, and where any of that touches Jeffrey Epstein’s dealings with Harvard. It begins with what the sources do not show, because that is most of the answer."
   reviewed="2026-12-23"
@@ -37,7 +37,7 @@ import Callout from '../components/Callout.astro';
     searched is set out under <a href="#limits">sources and limits</a>. The letter and number after each point is
     its row in the <a href="/ledger/#clintons-and-harvard">claim ledger</a>.
   </p>
-  <ul>
+  <ul class="state-list" role="list">
     <li>
       <State s="none" row="C-01" /> No source read reports a gift, grant or pledge from the Clinton Foundation, the
       Clinton Global Initiative or the Clinton Health Access Initiative to Harvard University or to any of its
@@ -62,9 +62,9 @@ import Callout from '../components/Callout.astro';
     <li>
       <State s="none" row="C-05" /> No source read reports that Bill Clinton had any part in, or knowledge of,
       Epstein’s gifts to Harvard, his appointment as a Visiting Fellow or his office at the Program for Evolutionary
-      Dynamics. Four statements were found that name him together with Epstein and a person or matter at Harvard. They
-      are set out <a href="#mentions">in the next section</a>; none says that he dealt with Harvard about Epstein
-      (C-05).
+      Dynamics. Four statements that concern him and a person or matter at Harvard, and in which Epstein figures,
+      are set out <a href="#mentions">in the next section</a>; none says that the University dealt with him about
+      Epstein (C-05).
     </li>
     <li>
       <State s="none" row="C-06" /> No source read reports that Harvard awarded an honorary degree to Bill Clinton,
@@ -89,7 +89,7 @@ import Callout from '../components/Callout.astro';
     </li>
     <li>
       <State s="none" /> The sources read record no later response from Lawrence Summers to Bill Clinton’s testimony
-      about a call in 2001 or 2002. The Crimson wrote on 2 March 2026 that he “did not immediately respond”. Its
+      about a call in 2001 or 2002. The Crimson wrote on 2 March 2026 that he “did not immediately respond”.<Cite id="crimson-2026-clinton-summers" /> Its
       article of 11 June 2026, which mentions the testimony again, records no comment from him on
       it.<Cite id="crimson-2026-house-testimony" /> This limit is recorded in row N-14 of the ledger.
     </li>
@@ -100,24 +100,28 @@ import Callout from '../components/Callout.astro';
     </li>
   </ul>
 
-  <h2 id="mentions">Four statements that name Bill Clinton together with Epstein and a person or matter at Harvard</h2>
+  <h2 id="mentions">Four statements about Bill Clinton and a person or matter at Harvard in which Epstein figures</h2>
   <p>
-    Four statements are set out here. They are the ones found, in the search described under
-    <a href="#limits">sources and limits</a>, in which a source names Mr Clinton together with Epstein and with a
-    person at Harvard or a Harvard matter. Other sources read mention Mr Clinton and Epstein without any such
-    element; they are outside this site’s subject and are not counted here. None of the four says that Mr Clinton
-    dealt with Harvard about Epstein, gave or raised money for Harvard, or knew of Epstein’s gifts to it.
+    Four statements are set out here. Each either reports something said or done between Mr Clinton and a person at
+    Harvard in which Epstein figures, or is a mention of Mr Clinton in Harvard’s own report or in a Harvard
+    professor’s proposal. Two later Crimson articles report the first of the four again. Other sources read name
+    Mr Clinton in reports about Epstein, in some cases in the same passage as a person at Harvard, without reporting
+    any dealing between him and Harvard or anyone there; they are outside this site’s subject and are not set out or
+    counted here. None of the four says that the University dealt with Mr Clinton about Epstein, or that Mr Clinton gave or raised
+    money for Harvard or knew of Epstein’s gifts to it. The first reports a call from Mr Summers, whom Mr Clinton
+    called “the president of Harvard”; the Crimson’s report does not say that the call was made for Harvard or
+    concerned Harvard.
   </p>
 
   <h3 id="testimony">His testimony about a call from Lawrence Summers</h3>
   <p>
-    On 27 February 2026 former President Bill Clinton gave a deposition to the House Oversight Committee. The Crimson
+    On 27 February 2026 former President Bill Clinton gave a deposition to the House Oversight Committee. <State s="activity" row="N-14" /> The Crimson
     reported it on 2 March 2026, after the committee released a recording. It reported him as testifying that
     Lawrence Summers, in a call in 2001 or 2002, described Epstein as an “information hungry person” who had
     contributed “several million dollars” to brain research, and that he then took trips on Epstein’s aircraft. Of
     that travel the Crimson quoted him: “Larry Summers, the president of Harvard, calls you out of the blue, says this
     guy wants to do it”. It reported: “Beyond the call, Clinton said he had no further communication with Summers
-    related to Epstein.”<Cite id="crimson-2026-clinton-summers" /> <State s="activity" row="N-14" />
+    related to Epstein.”<Cite id="crimson-2026-clinton-summers" />
   </p>
   <p>
     <strong>Mr Summers’s response.</strong> The Crimson wrote: “Summers did not immediately respond to a request for
@@ -140,9 +144,7 @@ import Callout from '../components/Callout.astro';
     relies on the Crimson’s report. That report puts “information hungry person” and “several million dollars” in
     quotation marks as his words; “brain research” is the Crimson’s own summary of his testimony. The report
     does not say that the research was at Harvard, and it does not say that the call concerned Epstein’s gifts to
-    Harvard. The Crimson reported that Mr Clinton spoke at Harvard on 19 November 2001 and that Mr Summers introduced
-    him; that event is listed <a href="#appearances">below</a>. No source read connects this speech with the call
-    described above. The same testimony is reported on the
+    Harvard. The same testimony is reported on the
     <a href="/document-releases/">document releases</a> page.
   </p>
 
@@ -150,7 +152,8 @@ import Callout from '../components/Callout.astro';
   <p>
     On 7 February 2003, in an article about Epstein’s gift to Harvard, the Crimson wrote that Epstein had “forged
     connections with both academics and politicians”, and gave as an example that he “introduced Nowak to President
-    Bill Clinton”.<Cite id="crimson-2003-magnate-30m" /> <State s="intent" row="C-10" /> Nowak is Professor Martin
+    Bill Clinton”.<Cite id="crimson-2003-magnate-30m" /> <State s="intent" row="C-10" /> (marked as something
+    said, not as something shown to have happened). Nowak is Professor Martin
     Nowak, whose work the gift supported.
   </p>
   <p>
@@ -185,10 +188,8 @@ import Callout from '../components/Callout.astro';
   <p>
     <strong>Limits and responses.</strong> This is a plan stated in a funding proposal. Nothing in the article says
     that Mr Clinton was interviewed, that he knew of the proposal, or that he knew who was to pay for it. The article
-    records no comment from him. The sources checked do not say that the $500,000 contribution was made. In the same
-    article the Crimson relayed that a spokesperson for Lawrence Summers told the Wall Street Journal in 2023 that
-    Professor New’s nonprofit “regrets accepting funding from Epstein.”<Cite id="crimson-2025-summers-emails" /> Her
-    other statements are on the <a href="/document-releases/">document releases</a> page (C-12).
+    records no comment from him. The sources checked do not say that the $500,000 contribution was made. Professor
+    New’s statements are on the <a href="/document-releases/">document releases</a> page (C-12).
   </p>
 
   <h3 id="other-matters">Other matters</h3>
@@ -199,12 +200,12 @@ import Callout from '../components/Callout.astro';
 
   <h2 id="appearances">The Clintons’ appearances and honours at Harvard</h2>
   <p>
-    These are ordinary public events of the kind a university holds with former presidents, senators and secretaries
+    These are ordinary events of the kind a university holds with former presidents, senators and secretaries
     of state. No source read connects any of them with Epstein, and none of the articles cited in this table mentions
     him. Where an old article says only “yesterday”, the table gives the month.
   </p>
   <div class="table-wrap full">
-    <table class="stack">
+    <table class="stack dated">
       <thead><tr><th>When</th><th>What the source reports</th><th>Source and ledger row</th></tr></thead>
       <tbody>
         <tr>
@@ -307,7 +308,8 @@ import Callout from '../components/Callout.astro';
       <strong>Margaret “Maggie” Williams.</strong> The Crimson reported in June 2014 that the Kennedy School named
       her director of the Institute of Politics. It described her as a close adviser to Bill and Hillary Clinton for
       more than 20 years and the manager of Hillary Clinton’s 2008 presidential
-      campaign.<Cite id="crimson-2014-williams-iop" /> In August 2016 it reported that she would take an unpaid
+      campaign. It reported that she joined the Clinton White House in 1992 as the First Lady’s chief of
+      staff.<Cite id="crimson-2014-williams-iop" /> In August 2016 it reported that she would take an unpaid
       leave of absence to join a team planning for Hillary Clinton’s possible transition to the White House, and that
       through a Kennedy School spokesperson she “said she was unavailable to
       comment.”<Cite id="crimson-2016-williams-leave" /> In April 2017 it reported that she would step down after
@@ -358,13 +360,16 @@ import Callout from '../components/Callout.astro';
 
   <h2 id="podesta">John Podesta</h2>
   <p>
-    The sources read record John Podesta at Harvard as a guest. The Crimson reported a lecture he gave in March 2006
+    John Podesta, whom the Crimson described in 2010 as “former White House Chief of Staff John
+    Podesta”,<Cite id="crimson-2010-education-panel" /> is listed only because the search for this page covered his
+    name. Nothing is alleged about him. No source read connects him with Epstein’s dealings with Harvard, and none
+    records an appointment, fellowship, degree or gift at Harvard for him. The sources read record him at Harvard as
+    a guest: the Crimson reported a lecture he gave in March 2006
     in a series of the Harvard Center for the Environment,<Cite id="crimson-2006-podesta-energy-lecture" /> and his
     part in a panel on education at the Institute of Politics in November
     2010;<Cite id="crimson-2010-education-panel" /> a Kennedy School blog post of October 2023 reports his part in a
     webinar that one of the School’s projects hosted with another organisation.<Cite id="hks-2023-energy-transition-webinar" />
-    None of the three mentions Epstein. No source read records an appointment, fellowship, degree or gift at Harvard
-    for him, or connects him with Epstein’s dealings with Harvard. That is an absence in what was searched: the texts
+    None of the three mentions Epstein. These are absences in what was searched: the texts
     saved for this site, the full text of the Crimson’s articles of 2019 to 2026, and web searches for his name.
     The Crimson’s own search could not be used, so earlier guest appearances may exist that were not found.
   </p>

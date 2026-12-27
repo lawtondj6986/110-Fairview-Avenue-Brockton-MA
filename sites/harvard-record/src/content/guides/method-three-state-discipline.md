@@ -1,6 +1,6 @@
 ---
 title: "The three-state discipline: stated intent, documented activity, official finding"
-description: "A method for sorting every claim by what the record actually shows: that something was said, that something was done, or that an official finding confirms it and its result."
+description: "A method for sorting every claim by what the record actually shows: that something was said, that something was done, or that an official finding confirms it."
 audience: "Researchers"
 series: "Research methods"
 order: 10
@@ -22,9 +22,11 @@ Documented activity means a record shows that something was done. Examples inclu
 ledger, a signed agreement, a visitor log entry, a shipping record, or an appointment letter. The
 record shows the act. It does not by itself show what the act produced.
 
-The third state, official finding, means that an official finding or an independent result confirms the activity and
-what came of it. Examples include an institutional review that traced the money and reported how it
-was spent, a court finding, an audit, or a published result that an independent party has confirmed.
+The third state, official finding, means that an official finding, which you have read, confirms the activity.
+Examples include an institutional review that traced the money and reported how it was spent, a
+court finding, or an audit. Where the finding is an institution's about itself, it is that
+institution's own account, not an independent verification. A result that is not an official body's
+finding leaves the claim at documented activity.
 
 A fourth label matters as much as the other three: nothing on record. It means you looked and found
 no public record. It does not mean the thing did not happen. A [separate guide in this
@@ -38,12 +40,12 @@ Work one claim at a time. For each, ask three questions in order.
    summary of it. A summary often upgrades the state without saying so.
 2. Who made the record, and when? An account written by the person proposing a project is evidence
    of intent. A bank record or a counterparty's receipt is evidence of activity.
-3. Has anyone independent confirmed the outcome? If not, the claim stops at documented activity,
+3. Does an official finding, which you have read, confirm the activity? If not, the claim stops at documented activity,
    however detailed the paperwork.
 
 Then split compound claims. "A donor funded a research program that produced three papers" contains
 at least three claims: that money was offered, that money arrived, and that the papers resulted from
-it. Each part gets its own state. It is common for the first to be verified, the second to be
+it. Each part gets its own state. It is common for the first to reach official finding, the second to be
 documented activity, and the third to be stated intent or nothing on record.
 
 ## Words that match each state
@@ -76,7 +78,7 @@ the claim returns to stated intent, and the earlier version should be corrected 
 
 The state describes the claim. The grade describes the source. They are assessed separately. A
 primary official record (grade A1) may show only stated intent, as when a court exhibit is an
-unanswered proposal. A thin source (grade B2) may assert a verified outcome that you cannot confirm.
+unanswered proposal. A thin source (grade B2) may report an official finding that you cannot confirm.
 Record both values for every claim, and do not let a high grade stand in for a high state.
 
 ## What the discipline cannot do

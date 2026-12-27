@@ -4,6 +4,7 @@ short: "The unit of the U.S. Department of Education that enforces federal civil
 category: "Law and compliance"
 aliases: ["OCR", "ED OCR"]
 related: ["title-ix", "title-vi", "resolution-agreement", "letter-of-findings", "compliance-review", "dear-colleague-letter"]
+checked: "2026-12-27"
 ---
 
 The Office for Civil Rights, usually shortened to OCR, is the part of the U.S. Department of

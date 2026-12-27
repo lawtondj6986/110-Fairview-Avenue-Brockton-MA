@@ -4,6 +4,7 @@ short: "A person, who may be a lawyer, friend or family member, whom a party in 
 category: "Campus safety"
 aliases: ["Advisor", "Support person", "Process advisor"]
 related: ["live-hearing", "cross-examination-title-ix", "advocate", "vawa-amendments", "decision-maker"]
+checked: "2026-12-27"
 ---
 
 An advisor of choice is someone a complainant or respondent chooses to help them in a campus

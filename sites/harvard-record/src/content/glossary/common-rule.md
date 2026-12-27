@@ -7,6 +7,7 @@ related: ["hipaa", "gina", "covered-entity"]
 links:
   - label: "45 C.F.R. Part 46"
     url: "https://www.law.cornell.edu/cfr/text/45/part-46"
+checked: "2026-12-27"
 ---
 
 The Common Rule is the Federal Policy for the Protection of Human Subjects. It is called common

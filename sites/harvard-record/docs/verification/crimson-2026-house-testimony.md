@@ -22,9 +22,9 @@
 
 ### H-19 · Nothing on record · graded A2
 
-> No source searched to 22 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026). The most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.
+> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026). The most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.
 
-Caveat that must travel with it: An absence in the sources searched (the Crimson to 22 December 2026, and Harvard Magazine as searched on 23 December 2026; the methodology page describes both searches), not proof that nothing exists. An open review is not a finding about any person.
+Caveat that must travel with it: An absence in the sources searched (the Crimson, Harvard Magazine and Harvard’s own site, as each listed its pages on 27 December 2026; the methodology page describes the searches), not proof that nothing exists. An open review is not a finding about any person.
 
 Also rests on: crimson-2026-raskin
 
@@ -63,7 +63,7 @@ Also rests on: crimson-2025-review, crimson-2026-probe
 
 > On 14 November 2025 the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures including Summers, after the President publicly urged it.
 
-Caveat that must travel with it: A request to investigate is not a finding. The sources searched to 22 December 2026 record no outcome (latest report: 11 June 2026). The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
+Caveat that must travel with it: A request to investigate is not a finding. The sources searched to 27 December 2026 record no outcome (latest report: 11 June 2026); the Justice Department’s own site could not be searched. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
 
 Also rests on: crimson-2025-trump-doj
 
@@ -108,7 +108,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **2. /document-releases/**
 
-> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources searched to 22 December 2026 record no outcome of that inquiry (latest report: 11 June 2026). A request to investigate is not a finding. The same article notes that Summers had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents.
+> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources searched to 27 December 2026 record no outcome of that inquiry (latest report: 11 June 2026); the Justice Department’s own site could not be searched. A request to investigate is not a finding. The same article notes that Summers had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents.
 
 - [ ] Supported by the document as written.
 
@@ -120,19 +120,19 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **4. /document-releases/**
 
-> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The review had published no finding in the sources searched to 22 December 2026 (latest report: 17 June 2026). An open review is not a finding.
+> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The review had published no finding in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
 **5. /document-releases/**
 
-> The sources searched to 22 December 2026 do not record the outcome of the Justice Department inquiry requested in November 2025 (latest report: 11 June 2026).
+> The sources searched to 27 December 2026 do not record the outcome of the Justice Department inquiry requested in November 2025 (latest report: 11 June 2026).
 
 - [ ] Supported by the document as written.
 
 **6. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 22 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 27 December 2026. The latest that concerns Epstein is a CNN report of 25 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
 
 - [ ] Supported by the document as written.
 
@@ -144,7 +144,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **8. /harvard-reviews/**
 
-> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. The sources searched to 22 December 2026 do not report that either man has testified (latest report: 18 July 2026). The latest source read about the committee, dated 10 November 2026, does not report that either has.
+> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. The sources searched to 27 December 2026 do not report that either man has testified (latest report: 18 July 2026). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report that either has.
 
 - [ ] Supported by the document as written.
 

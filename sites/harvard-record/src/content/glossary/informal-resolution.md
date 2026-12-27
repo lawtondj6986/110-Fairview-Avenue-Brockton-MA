@@ -4,6 +4,7 @@ short: "A voluntary way of resolving a campus misconduct complaint, such as medi
 category: "Law and compliance"
 aliases: ["alternative resolution", "adaptable resolution"]
 related: ["formal-complaint", "supportive-measures", "settlement"]
+checked: "2026-12-27"
 ---
 
 Informal resolution is any process that settles a complaint without a completed investigation and

@@ -4,6 +4,7 @@ short: "An employee whom a school requires to pass on reports of sexual miscondu
 category: "Law and compliance"
 aliases: ["mandatory reporter", "mandated reporter", "official with authority"]
 related: ["title-ix-coordinator", "confidential-resource", "campus-security-authority", "disclosure-vs-formal-complaint"]
+checked: "2026-12-27"
 ---
 
 A responsible employee is a member of staff who must tell the Title IX coordinator when they learn

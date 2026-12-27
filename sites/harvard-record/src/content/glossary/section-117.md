@@ -7,6 +7,7 @@ related: ["higher-education-act", "form-990", "compliance-review"]
 links:
   - label: "20 U.S.C. § 1011f"
     url: "https://www.law.cornell.edu/uscode/text/20/1011f"
+checked: "2026-12-27"
 ---
 
 Section 117 is a disclosure rule. It requires an institution of higher education that receives

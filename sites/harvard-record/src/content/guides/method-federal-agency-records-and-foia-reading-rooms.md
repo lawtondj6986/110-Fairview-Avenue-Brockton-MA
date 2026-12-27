@@ -4,6 +4,7 @@ description: "Where federal agencies already publish records, how FOIA reading r
 audience: "Researchers"
 series: "Research methods"
 order: 150
+checked: "2026-12-27"
 ---
 
 Federal agencies hold records that bear on universities: grant awards, civil-rights enforcement

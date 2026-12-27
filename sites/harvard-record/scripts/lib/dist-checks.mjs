@@ -163,3 +163,41 @@ export function ledgerRefProblems(pages, ledgerIds, absent) {
   }
   return problems;
 }
+
+// ------------------------------------------------------------------------------------------- (f) share cards
+
+/** The record pages that take the neutral card although they are in the reading order. */
+export const NEUTRAL_RECORD_PAGES = ['/campus-safety/', '/clintons-and-harvard/'];
+export const SUBJECT_CARD = '/og.png';
+export const NEUTRAL_CARD = '/og-neutral.png';
+
+/** The pages that take the card naming Jeffrey Epstein: the overview and the record pages about Epstein and Harvard. */
+export const subjectCardPages = (recordOrder) => new Set(['/', ...recordOrder.map((n) => n.href).filter((h) => !NEUTRAL_RECORD_PAGES.includes(h))]);
+
+/**
+ * Two share cards. The card that names Jeffrey Epstein belongs only to the pages in `subject`; every other page
+ * takes the neutral card, whose image and alternative text name no person. On every page the Open Graph and
+ * Twitter values agree, the alternative text matches the card, and both carry the non-affiliation line.
+ * `pages` maps a page address to its HTML; `built` is the set of files in the build ("/og.png").
+ */
+export function shareCardProblems(pages, subject, built) {
+  const problems = [];
+  const meta = (h, key) => { const m = h.match(new RegExp(`<meta (?:name|property)="${key}" content="([^"]*)"`)); return m ? decode(m[1]) : undefined; };
+  for (const card of [SUBJECT_CARD, NEUTRAL_CARD]) if (built && !built.has(card)) problems.push({ where: card, msg: 'share card is missing from the build' });
+  for (const url of subject) if (!pages.has(url)) problems.push({ where: url, msg: 'listed to take the card that names Epstein, but no such page was built' });
+  for (const [url, html] of pages) {
+    const h = head(html);
+    const want = subject.has(url) ? SUBJECT_CARD : NEUTRAL_CARD;
+    const image = meta(h, 'og:image'), tw = meta(h, 'twitter:image'), alt = meta(h, 'og:image:alt'), twAlt = meta(h, 'twitter:image:alt');
+    if (!image || !alt) { problems.push({ where: url, msg: 'missing og:image or og:image:alt' }); continue; }
+    const path = image.replace(/^https?:\/\/[^/]+/, '');
+    if (path !== want) problems.push({ where: url, msg: `share card is ${path}; this page takes ${want}` });
+    if (tw !== image) problems.push({ where: url, msg: 'twitter:image differs from og:image' });
+    if (twAlt !== alt) problems.push({ where: url, msg: 'twitter:image:alt differs from og:image:alt' });
+    if (!/Not affiliated with/i.test(alt)) problems.push({ where: url, msg: 'og:image:alt does not carry the non-affiliation line' });
+    if (path === NEUTRAL_CARD && /Epstein|Maxwell|Clinton/i.test(alt)) problems.push({ where: url, msg: 'og:image:alt of the neutral card names a person' });
+    if (path === SUBJECT_CARD && !/^Harvard and Jeffrey Epstein: what the public record shows\./.test(alt)) problems.push({ where: url, msg: 'og:image:alt does not match the card that names Epstein' });
+    if (path === NEUTRAL_CARD && !/an independent public-records reference/i.test(alt)) problems.push({ where: url, msg: 'og:image:alt does not match the neutral card' });
+  }
+  return problems;
+}

@@ -4,6 +4,7 @@ short: "The person or panel in a campus disciplinary process who decides whether
 category: "Campus safety"
 aliases: ["Hearing officer", "Adjudicator", "Hearing panel", "Single-investigator model"]
 related: ["live-hearing", "cross-examination-title-ix", "title-ix-coordinator", "fact-finding-report", "preponderance-of-the-evidence", "disciplinary-appeal"]
+checked: "2026-12-27"
 ---
 
 In campus sexual misconduct and other disciplinary proceedings, the decision-maker weighs the

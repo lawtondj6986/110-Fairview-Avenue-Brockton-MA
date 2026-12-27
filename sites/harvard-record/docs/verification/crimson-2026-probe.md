@@ -24,7 +24,7 @@
 
 > The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
 
-Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 22 December 2026 (latest report on the review: 17 June 2026).
+Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).
 
 Also rests on: cnn-2026-donations
 
@@ -161,7 +161,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **9. /harvard-medical-school/**
 
-> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, in the sources searched to 22 December 2026 (latest report on the review: 17 June 2026). Harvard’s review was open at the date of that report. An open review is not a finding.
+> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026). Harvard’s review was open at the date of that report. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -227,7 +227,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **20. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and no finding had been reported in the sources searched to 22 December 2026 (latest report: 17 June 2026). An open review is not a finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and no finding had been reported in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

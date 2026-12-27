@@ -7,6 +7,7 @@ related: ["common-rule", "federalwide-assurance", "institutional-review-board", 
 links:
   - label: "OHRP website"
     url: "https://www.hhs.gov/ohrp"
+checked: "2026-12-27"
 ---
 
 The Office for Human Research Protections, known as OHRP, administers the HHS version of the Common

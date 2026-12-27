@@ -7,6 +7,7 @@ related: ["private-inurement", "self-dealing", "schedule-l", "fiduciary-duty", "
 links:
   - label: "26 U.S.C. § 4958"
     url: "https://www.law.cornell.edu/uscode/text/26/4958"
+checked: "2026-12-27"
 ---
 
 An excess benefit transaction occurs when a public charity, or certain other exempt organizations,

@@ -7,6 +7,7 @@ related: ["title-vi", "title-ix", "hostile-environment", "retaliation", "gina"]
 links:
   - label: "42 U.S.C. § 2000e-2"
     url: "https://www.law.cornell.edu/uscode/text/42/2000e-2"
+checked: "2026-12-27"
 ---
 
 Title VII is the main federal law against discrimination in employment. It bars employers with

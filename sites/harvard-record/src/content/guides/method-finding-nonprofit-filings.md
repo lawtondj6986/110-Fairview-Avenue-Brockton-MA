@@ -4,6 +4,7 @@ description: "How to locate and read the public filings of U.S. tax-exempt organ
 audience: "Researchers"
 series: "Research methods"
 order: 140
+checked: "2026-12-27"
 ---
 
 Most tax-exempt organizations in the United States file an annual information return with the

@@ -7,6 +7,7 @@ related: ["form-990", "private-foundation", "donor-advised-fund", "quid-pro-quo-
 links:
   - label: "26 U.S.C. § 501"
     url: "https://www.law.cornell.edu/uscode/text/26/501"
+checked: "2026-12-27"
 ---
 
 Section 501(c)(3) of the Internal Revenue Code exempts from federal income tax an organization that

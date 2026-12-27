@@ -4,6 +4,7 @@ description: "A guide to the annual return that most tax-exempt organizations fi
 audience: "Researchers"
 series: "Reading documents"
 order: 90
+checked: "2026-12-27"
 ---
 
 Form 990 is the annual information return that most tax-exempt organizations in the United States

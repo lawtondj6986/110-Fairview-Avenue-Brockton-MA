@@ -13,6 +13,8 @@
  *   - no source record page carries its source's headline in its <title> or meta descriptions
  *   - no two indexable pages share a title
  *   - every sitemap entry has a <lastmod>, names a built indexable page, and no indexable page is left out
+ *   - the share card that names Jeffrey Epstein is on the overview and the record pages about Epstein and Harvard
+ *     only; every other page takes the neutral card, and each page's alternative text matches its card
  *   - every ledger row named in text ("row B-01", "(B-01)") exists, except those in scripts/absent-ledger-rows.txt
  * Run after `npm run build`. Exits 1 on any failure.
  *
@@ -22,7 +24,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems, sitemapProblems, ledgerRefProblems, TEXT_FILE } from './lib/dist-checks.mjs';
+import { parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems, sitemapProblems, ledgerRefProblems, shareCardProblems, subjectCardPages, TEXT_FILE } from './lib/dist-checks.mjs';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const dist = process.argv[2] ? resolve(process.argv[2]) + sep : fileURLToPath(new URL('../dist/', import.meta.url));
@@ -125,6 +127,10 @@ if (sourcesJson) {
 add(duplicateTitleProblems(htmlByUrl));
 if (existsSync(join(dist, 'sitemap-0.xml'))) add(sitemapProblems(readFileSync(join(dist, 'sitemap-0.xml'), 'utf8'), new Map([...htmlByUrl].filter(([url]) => url !== '/404.html'))));
 else fail('/sitemap-0.xml', 'missing');
+
+// Share cards: which page takes which is decided from the reading order in src/config.ts.
+const { recordOrder } = await import('../src/config.ts');
+add(shareCardProblems(htmlByUrl, subjectCardPages(recordOrder), built));
 
 const claimsJson = readJson('claims.json');
 if (claimsJson) {

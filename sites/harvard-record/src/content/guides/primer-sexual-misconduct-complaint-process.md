@@ -4,6 +4,7 @@ description: "A plain-language walk through the campus process for a sexual misc
 audience: "Students"
 series: "Primers"
 order: 90
+checked: "2026-12-27"
 ---
 
 When a student or employee tells someone at a university about sexual harassment, sexual assault,

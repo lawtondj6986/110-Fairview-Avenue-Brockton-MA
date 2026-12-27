@@ -4,6 +4,7 @@ short: "The narrative attachment to a Form 990 where an organization explains it
 category: "Law and compliance"
 aliases: ["Schedule O", "Supplemental information to Form 990"]
 related: ["form-990", "schedule-a", "schedule-l", "governing-board", "audit-committee"]
+checked: "2026-12-27"
 ---
 
 Schedule O is titled Supplemental Information to Form 990 or 990-EZ. It has no fixed questions of

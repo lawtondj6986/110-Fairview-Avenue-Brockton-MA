@@ -4,6 +4,7 @@ short: "The annual information return most tax-exempt organizations file with th
 category: "Law and compliance"
 aliases: ["Form 990-PF", "Form 990-T", "Schedule B"]
 related: ["tax-exempt-status", "private-foundation", "donor-advised-fund"]
+checked: "2026-12-27"
 ---
 
 Form 990 is the return that most organizations exempt from federal income tax must file each year.

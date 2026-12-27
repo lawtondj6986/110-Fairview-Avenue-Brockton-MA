@@ -4,6 +4,7 @@ short: "A form of unlawful harassment in which unwelcome conduct is serious enou
 category: "Law and compliance"
 aliases: ["hostile environment harassment", "hostile work environment"]
 related: ["quid-pro-quo-harassment", "title-ix", "title-vii", "title-vi"]
+checked: "2026-12-27"
 ---
 
 Hostile environment is one of the two classic categories of harassment under civil rights law. It

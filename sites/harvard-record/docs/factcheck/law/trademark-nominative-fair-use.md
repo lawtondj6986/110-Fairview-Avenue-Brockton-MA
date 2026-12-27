@@ -5,12 +5,12 @@
 **File:** `src/content/law/trademark-nominative-fair-use.md`  
 **Page:** `/law/trademark-nominative-fair-use/`  
 **Group:** Federal  
-**Risk score:** 211
+**Risk score:** 229
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (11)
+## Statements to check (12)
 
 1. A trademark is a word, name, symbol or device used to identify a person's goods and distinguish them from those of others, and to indicate their source (15 U.S.C. § 1127).
    - Flags: Legal citation, Other number
@@ -28,31 +28,35 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. Remedies include injunctions (15 U.S.C. § 1116) and, under § 1117, the defendant's profits, damages and, in exceptional cases, attorney's fees.
+5. The statute bars the import of goods that copy a registered mark (15 U.S.C. § 1124), and its other remedies are civil actions.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. It is the owner's notice that the mark is registered (15 U.S.C. § 1111).
+6. Remedies include injunctions (15 U.S.C. § 1116) and, under § 1117, the defendant's profits, damages and, in exceptional cases, attorney's fees.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. The Lanham Act is at 15 U.S.C. § 1051 and following.
+7. It is the owner's notice that the mark is registered (15 U.S.C. § 1111).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-8. Infringement of registered marks is in § 1114.
+8. The Lanham Act is at 15 U.S.C. § 1051 and following.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-9. Unregistered marks and cybersquatting are addressed in § 1125, which also covers dilution of famous marks.
+9. Infringement of registered marks is in § 1114.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-10. Statutory defenses are in § 1115.
+10. Unregistered marks and cybersquatting are addressed in § 1125, which also covers dilution of famous marks.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-11. The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117, 1125 and 1127, as the text read on 23 December 2026 stands.
+11. Statutory defenses are in § 1115.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117, 1125 and 1127, as the text read on 23 December 2026 stands, and with § 1124 on 27 December 2026.
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 

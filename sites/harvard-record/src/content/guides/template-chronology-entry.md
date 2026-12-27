@@ -35,8 +35,8 @@ What happened:      [one plain sentence in the past tense, at the level
 Kind of event:      [proposal or statement / act / official finding or
                      decision / filing of an allegation / publication
                      or release]
-Evidence state:     [stated intent / documented activity / verified
-                     implementation]
+Evidence state:     [stated intent / documented activity / official
+                     finding]
 People and bodies:  [who acted and in what capacity: author, recipient,
                      copied, mentioned]
 Place:              [if stated and relevant]

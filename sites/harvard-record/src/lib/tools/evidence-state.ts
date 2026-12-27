@@ -3,6 +3,10 @@
  * src/data/grades.ts. A claim moves up a state only when the condition for that
  * state is met; "unclear" never counts as met, and a claim between two states
  * takes the weaker.
+ *
+ * The third state follows the definition of "Official finding" in src/data/grades.ts: an official finding,
+ * read by the person placing the claim, confirms the activity. A finding known only through someone else's
+ * account of it, or a result that is not an official body's finding, leaves the claim at documented activity.
  */
 import type { EvidenceState } from '../../data/grades.ts';
 import { type Answers, type Question, YES_NO, answerOf } from './common.ts';
@@ -20,11 +24,13 @@ export const stateQuestions: Question[] = [
   },
   {
     id: 'confirmed', topic: 'Confirmation',
-    text: 'Does an official finding or an independent result confirm that it was done?',
+    text: 'Does an official finding confirm that it was done?',
+    help: 'A finding made by an official body: a regulator, a court, an inquiry, or an institution’s own review. A news report, a statement by the person concerned or an allegation is not a finding.',
   },
   {
-    id: 'outcome', topic: 'Confirmation',
-    text: 'Does that finding or result also confirm what the activity produced?',
+    id: 'read', topic: 'Confirmation',
+    text: 'Have you read that finding itself, and not only a report or summary of it?',
+    help: 'A finding known only through someone else’s account of it does not place a claim in the third state.',
   },
   {
     id: 'allegation', topic: 'Confirmation',
@@ -67,7 +73,7 @@ export function classifyState(input: Answers): StateResult {
     return done('none');
   }
 
-  const said = a('said'), did = a('done'), conf = a('confirmed'), out = a('outcome');
+  const said = a('said'), did = a('done'), conf = a('confirmed'), read = a('read');
   if (!said || !did) return done(null, !said ? 'said' : 'done');
 
   if (a('allegation') === 'yes') {
@@ -91,17 +97,19 @@ export function classifyState(input: Answers): StateResult {
   reasons.push('A record shows that it was done, which is the condition for documented activity.');
   if (!conf) return done(null, 'confirmed');
   if (conf !== 'yes') {
-    reasons.push(`The condition for the third state, official finding (a finding by an official body or an independent result), ${notMet(conf)}.`);
+    reasons.push(`The condition for the third state, official finding (a finding by an official body that confirms the activity), ${notMet(conf)}.`);
     return done('activity');
   }
-  if (!out) return done(null, 'outcome');
-  if (out !== 'yes') {
-    reasons.push('A finding confirms that it was done.');
-    reasons.push(`Official finding also needs confirmation of what the activity produced, and that ${notMet(out)}. The claim stays at documented activity.`);
+  if (!read) return done(null, 'read');
+  if (read !== 'yes') {
+    reasons.push('You answered that an official finding confirms that it was done.');
+    reasons.push(`The third state also needs the finding itself to have been read, and that ${notMet(read)}. The claim stays at documented activity.`);
     flags.push('If a claim sits between two states, use the weaker.');
+    flags.push('Read the finding, or cite the report of it as a report: “The newspaper reported that the review found ...”.');
     return done('activity');
   }
-  reasons.push('An official finding or independent result confirms both the activity and what it produced: official finding.');
-  if (a('allegation') === 'yes') flags.push('Make sure the finding, not the allegation, is the record you cite for the verified claim.');
+  reasons.push('An official finding, which you have read, confirms the activity: official finding.');
+  flags.push('Where the finding is an institution’s about itself, it is that institution’s own account, not an independent verification. Say whose finding it is.');
+  if (a('allegation') === 'yes') flags.push('Make sure the finding, not the allegation, is the record you cite for the claim.');
   return done('verified');
 }

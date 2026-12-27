@@ -7,6 +7,7 @@ related: ["freedom-of-information-request", "redaction", "glomar-response", "fee
 links:
   - label: "5 U.S.C. § 552"
     url: "https://www.law.cornell.edu/uscode/text/5/552"
+checked: "2026-12-27"
 ---
 
 The federal Freedom of Information Act lets anyone request records from federal agencies, but it

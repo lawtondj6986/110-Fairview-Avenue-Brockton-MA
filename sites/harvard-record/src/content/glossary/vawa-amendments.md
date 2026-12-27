@@ -4,6 +4,7 @@ short: "Changes made to the Clery Act in 2013 that added dating violence, domest
 category: "Campus safety"
 aliases: ["VAWA amendments to the Clery Act", "Campus SaVE Act", "Campus Sexual Violence Elimination Act", "VAWA 2013"]
 related: ["clery-act", "dating-violence", "domestic-violence", "stalking", "sexual-assault-clery", "bystander-intervention"]
+checked: "2026-12-27"
 ---
 
 The Violence Against Women Reauthorization Act of 2013 amended the Clery Act. The campus provisions

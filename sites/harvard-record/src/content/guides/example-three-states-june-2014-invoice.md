@@ -69,18 +69,20 @@ is not $160,000 of work, and it is not evidence that work began.
 
 ## Step 4: test each line against the third state, official finding
 
-The third state needs an official finding or an independent result that confirms the
-activity and what it produced. Apply each half of that test in turn.
+The third state needs an official finding, read for this site, that confirms the activity. A result
+that is not an official body's finding does not reach it. Check for each in turn.
 
 - An official finding. None of the ledger rows about the invoice cites one. The hospital's position,
   in the caveat to Ledger G-05, is that it has no record of approving him for the studies described.
   That is a statement about the hospital's records. It is not a finding about the work.
-- An independent result. [Ledger G-10](/ledger/#G-10) records that none of the sources read for the
+- A result of the work. A result that is not an official finding would leave a line at documented
+  activity, and the sources read report none. [Ledger G-10](/ledger/#G-10), labelled nothing on
+  record, records that none of the sources read for the
   DNA and genetics page reports a shared genetic database, a research output or an operating program
   relating the DNA-related items [@cnn-2026-thakuria]. Its caveat marks this as a statement of
   absence across the sources read, and adds that the sources do not themselves address the question.
 
-Neither half is met for any line. The sequencing therefore stops at documented activity, and the
+No official finding confirms any line. The sequencing therefore stops at documented activity, and the
 priced proposals stay at stated intent. No line reaches the third state. That is not a judgment that
 nothing happened. It is a statement of how far the sources read go.
 

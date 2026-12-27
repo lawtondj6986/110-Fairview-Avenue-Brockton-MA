@@ -4,6 +4,7 @@ short: "The part of a charity's Form 990 that explains why it is a public charit
 category: "Law and compliance"
 aliases: ["Schedule A", "Public charity status and public support", "Public support test"]
 related: ["form-990", "tax-exempt-status", "private-foundation", "irs-determination-letter", "schedule-l", "schedule-o"]
+checked: "2026-12-27"
 ---
 
 Schedule A is attached to the Form 990 filed by section 501(c)(3) organizations. Its title refers to

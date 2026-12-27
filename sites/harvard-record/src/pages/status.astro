@@ -39,8 +39,8 @@ const lawChecked = law.filter((e) => e.data.checked).length;
 const worked = guides.filter((g) => g.data.series === 'Worked examples').length;
 const reference = [
   { name: 'Law explainers', href: '/law/', all: law.length, entries: law.filter((e) => !e.data.checked), note: `${lawChecked} of ${law.length} carry a check date; the statements counted are in the other ${law.length - lawChecked}` },
-  { name: 'Glossary', href: '/glossary/', all: glossary.length, entries: glossary, note: '' },
-  { name: 'Guides', href: '/guides/', all: guides.length, entries: guides.filter((g) => g.data.series !== 'Worked examples'), note: `${guides.length - worked} counted; the ${worked} worked examples restate ledger rows and are checked with the ledger` },
+  { name: 'Glossary', href: '/glossary/', all: glossary.length, entries: glossary.filter((e) => !e.data.checked), note: `${glossary.filter((e) => e.data.checked).length} of ${glossary.length} carry a check date; the statements counted are in the others` },
+  { name: 'Guides', href: '/guides/', all: guides.length, entries: guides.filter((g) => g.data.series !== 'Worked examples' && !g.data.checked), note: `${guides.filter((g) => g.data.checked).length} carry a check date; the ${worked} worked examples restate ledger rows and are checked with the ledger; the statements counted are in the others` },
 ].map((c) => {
   const statements = c.entries.reduce((n, e) => n + sentences(e.body ?? '').filter((s: string) => flags(s).length).length, 0);
   return { ...c, count: c.all, statements };

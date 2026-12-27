@@ -3,6 +3,7 @@ term: "Clear and convincing evidence"
 short: "A standard of proof that requires a claim to be highly probable, higher than preponderance of the evidence and lower than beyond a reasonable doubt."
 category: "Law and compliance"
 related: ["preponderance-of-the-evidence", "burden-of-proof"]
+checked: "2026-12-27"
 ---
 
 Clear and convincing evidence is the middle standard of proof. To meet it, the evidence must leave

@@ -4,6 +4,7 @@ short: "Under the Clery Act, a course of conduct directed at a specific person t
 category: "Campus safety"
 aliases: ["cyberstalking"]
 related: ["dating-violence", "domestic-violence", "vawa-amendments", "no-contact-order"]
+checked: "2026-12-27"
 ---
 
 Stalking was added to Clery Act reporting in 2013. The regulations define it as engaging in a course

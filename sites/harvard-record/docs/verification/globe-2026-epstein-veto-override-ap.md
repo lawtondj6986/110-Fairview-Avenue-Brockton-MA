@@ -31,23 +31,11 @@ Caveat that must travel with it: The article does not name the bill, give its de
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (1)
 
 **1. /document-releases/**
 
-> December 2026 Congress The Associated Press reported, in an article the Boston Globe carried on 18 December 2026, that Congress had overridden the President’s veto of a bill on the release of further Epstein files. It gave the margins as “the House’s 415-5 vote and the Senate’s 98-1 vote” and noted that a bill passed over a veto by two-thirds of both chambers becomes law. It reported that the President had said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims”. The article does not name the bill, does not give its deadlines or say which records it covers, and does not mention Harvard. The sources checked record no release made under it.
-
-- [ ] Supported by the document as written.
-
-**2. /document-releases/**
-
-> The sources checked do not name the bill that became law in December 2026, or say what it requires to be released and by when.
-
-- [ ] Supported by the document as written.
-
-**3. /harvard-reviews/**
-
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 18 December 2026. The latest that concerns Epstein is an Associated Press report carried by the Boston Globe on 18 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 22 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
+> December 2026 Congress The Associated Press reported, in an article the Boston Globe carried on 18 December 2026, that Congress had overridden the President’s veto of a bill on the release of further Epstein files. It gave the margins as “the House’s 415-5 vote and the Senate’s 98-1 vote” and noted that a bill passed over a veto by two-thirds of both chambers becomes law. It reported that the President had said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims”. The article does not name the bill, does not give its deadlines or say which records it covers, and does not mention Harvard. The sources checked record no release made under it. CNN gives the name of the law as the Epstein Files Transparency Act II. In an article it labels analysis, CNN reported that under the law members of Congress must be given access to the unredacted files within seven days of a request, and that the Justice Department has 30 days to release documents that members say were unnecessarily redacted or withheld, or to justify withholding them. That is CNN’s description, not the text of the law, which this site has not read. CNN reported on 25 December 2026 that the Department declined to deliver, by 24 December, records about Epstein that Representative Robert Garcia, the incoming chair of the House Oversight Committee, had requested. It reported that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them, and said the files had been available to members for months in a reading room at the Department. The article reports no new public release of documents and does not mention Harvard.
 
 - [ ] Supported by the document as written.
 

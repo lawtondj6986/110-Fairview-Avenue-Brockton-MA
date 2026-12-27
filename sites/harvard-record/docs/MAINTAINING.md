@@ -92,7 +92,8 @@ This is the most important job before launch and after any new document appears.
 3. Choose the state conservatively:
    - `intent`: proposed, pitched, said or alleged.
    - `activity`: a record shows it was done.
-   - `verified`: an official finding or independent result confirms it.
+   - `verified` (label “Official finding”): an official finding, read for this site, confirms the activity. Where the
+     finding is an institution’s about itself, it is that institution’s own account.
    - `none`: a statement that no record was found. Always give a caveat.
 4. If the claim names a person not already in `src/data/named.ts`, add an entry there.
 

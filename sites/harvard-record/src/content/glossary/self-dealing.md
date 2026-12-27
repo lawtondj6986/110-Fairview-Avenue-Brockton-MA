@@ -7,6 +7,7 @@ related: ["private-foundation", "family-foundation", "excess-benefit-transaction
 links:
   - label: "26 U.S.C. § 4941"
     url: "https://www.law.cornell.edu/uscode/text/26/4941"
+checked: "2026-12-27"
 ---
 
 Self-dealing, in tax law, refers to transactions between a private foundation and its disqualified

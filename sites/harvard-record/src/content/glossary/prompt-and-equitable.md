@@ -3,6 +3,7 @@ term: "Prompt and equitable"
 short: "The Title IX regulatory requirement that a school's grievance procedures resolve complaints of sex discrimination without undue delay and fairly to both parties."
 category: "Law and compliance"
 related: ["title-ix", "formal-complaint", "office-for-civil-rights"]
+checked: "2026-12-27"
 ---
 
 Title IX regulations (34 C.F.R. § 106.8) require schools to adopt and publish grievance procedures

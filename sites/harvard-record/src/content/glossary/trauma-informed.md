@@ -4,6 +4,7 @@ short: "An approach to services, interviews and investigations that takes accoun
 category: "Campus safety"
 aliases: ["trauma-informed care", "trauma-informed investigation"]
 related: ["advocate", "confidential-resource", "supportive-measures"]
+checked: "2026-12-27"
 ---
 
 Trauma-informed describes a way of working with people who may have experienced violence, abuse or

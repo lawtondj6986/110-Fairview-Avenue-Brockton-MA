@@ -4,6 +4,7 @@ short: "In campus crime statistics, a reported crime that law enforcement has fo
 category: "Campus safety"
 aliases: ["Unfounded", "Unfounding", "Unfounded crimes"]
 related: ["clery-act", "annual-security-report", "daily-crime-log", "hate-crime-clery", "prevalence-vs-reported-incidents"]
+checked: "2026-12-27"
 ---
 
 A Clery crime report can be withdrawn from an institution's statistics only if it is unfounded.

@@ -26,8 +26,8 @@ CLAIM LEDGER ROW
 Claim ID:        [e.g. C-014; never reused]
 Wording:         [the claim exactly as published or as drafted, as one
                   plain sentence]
-State:           [stated intent / documented activity / verified
-                  implementation / nothing on record]
+State:           [stated intent / documented activity / official
+                  finding / nothing on record]
 Grade:           [A1 / A2 / B1 / B2]
 Source:          [Source ID from the source log, plus page, paragraph
                   or docket entry]
@@ -118,8 +118,8 @@ Compare verbs. Put the wording and the source passage side by side. If the passa
 and the wording says "agreed", the wording is wrong, whatever the grade.
 
 Assign the state from the passage. Ask what the most advanced thing is that this passage shows
-directly: that something was said, that something was done, or that an official finding or
-independent result confirms the act and its result. Large numbers of documents about a plan do not
+directly: that something was said, that something was done, or that an official finding, which
+you have read, confirms the act. Large numbers of documents about a plan do not
 turn it into an act.
 
 Assign the grade from the kind of source. Where a claim depends on more than one source, the weakest

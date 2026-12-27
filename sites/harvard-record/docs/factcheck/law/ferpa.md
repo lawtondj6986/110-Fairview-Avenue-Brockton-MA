@@ -52,7 +52,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-11. The statement about the 2002 Supreme Court decision is not from the text read.
+11. The statement about the 2002 Supreme Court decision was compared on 27 December 2026 with the opinion in Gonzaga University v.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

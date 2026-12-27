@@ -4,6 +4,7 @@ description: "How a federal civil-rights office handles a complaint against a sc
 audience: "Everyone"
 series: "Primers"
 order: 100
+checked: "2026-12-27"
 ---
 
 Colleges and universities that receive federal money agree to follow federal civil-rights laws. The

@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
-  parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems,
+  parseTerms, bannedTermProblems, withheldIdProblems, shareCardProblems, subjectCardPages, NEUTRAL_RECORD_PAGES, sourceHeadProblems, duplicateTitleProblems,
   sitemapProblems, ledgerRefs, ledgerRefProblems, WITHHELD_ID,
 } from '../scripts/lib/dist-checks.mjs';
 
@@ -18,7 +18,9 @@ const page = ({ title = 'A page | Site', description = 'A description of the pag
 test('the terms file parses, and holds the seeded terms', () => {
   const terms = parseTerms(readFileSync(root + 'scripts/withheld-terms.txt', 'utf8'));
   const all = terms.filter((t) => t.scope === 'all').map((t) => t.term);
-  for (const t of ['wing-man', 'reilly', 'tenzin', 'dubin', 'openag']) assert.ok(all.includes(t), `${t} should be banned everywhere`);
+  for (const t of ['wing-man', 'reilly', 'tenzin', 'dubin', 'openag', 'lieber', 'priyadarshi', 'clintons-epstein-deposition', 'threatens contempt', 'taps-fryer', 'massage-allegations']) assert.ok(all.includes(t), `${t} should be banned everywhere`);
+  // Words the site prints for good reason are never banned outright: a professor named on /named/, a glossary term.
+  for (const t of ['fryer', 'rosovsky', 'contempt', 'wing man', 'broad']) assert.ok(!all.includes(t), `${t} would match legitimate text`);
   assert.deepEqual(terms.filter((t) => t.scope === 'id').map((t) => t.term), ['mentee']);
   for (const { term } of terms) assert.ok(term.length >= 5, `"${term}" is too short to match safely as a substring`);
   assert.deepEqual(parseTerms('# note\n\n Alpha-Beta  # why\nid: Gamma\n'), [{ term: 'alpha-beta', scope: 'all' }, { term: 'gamma', scope: 'id' }]);
@@ -113,4 +115,69 @@ test('the absent-rows list holds ids only, and none of them is in the ledger', a
   for (const id of absent) assert.match(id, /^[A-Z]{1,2}-\d{2}$/);
   const ledger = readFileSync(root + 'src/data/claims.ts', 'utf8');
   for (const id of absent) assert.ok(!new RegExp(`\\bid:\\s*'${id}'`).test(ledger), `${id} is in the ledger`);
+});
+
+// ---------------------------------------------------------------------------------------------- share cards
+
+const cardPage = (image, alt, { twImage = image, twAlt = alt } = {}) =>
+  `<!DOCTYPE html><html lang="en"><head><title>A page | Site</title><meta property="og:image" content="https://example.org${image}"><meta property="og:image:alt" content="${alt}"><meta name="twitter:image" content="https://example.org${twImage}"><meta name="twitter:image:alt" content="${twAlt}"></head><body></body></html>`;
+const SUBJECT_ALT = 'Harvard and Jeffrey Epstein: what the public record shows. Harvard Public Record Project. Not affiliated with Harvard University.';
+const NEUTRAL_ALT = 'Harvard Public Record Project: an independent public-records reference. Not affiliated with, endorsed by, or sponsored by Harvard University.';
+
+test('the card that names Epstein goes to the overview and the Epstein record pages only', async () => {
+  const { recordOrder } = await import('../src/config.ts');
+  const subject = subjectCardPages(recordOrder);
+  assert.ok(subject.has('/') && subject.has('/program-for-evolutionary-dynamics/') && subject.has('/harvard-reviews/'));
+  for (const url of NEUTRAL_RECORD_PAGES) {
+    assert.ok(recordOrder.some((n) => n.href === url), `${url} is a record page`);
+    assert.ok(!subject.has(url), `${url} takes the neutral card`);
+  }
+  assert.equal(subject.size, recordOrder.length - NEUTRAL_RECORD_PAGES.length + 1);
+  for (const url of ['/named/', '/glossary/', '/tools/', '/law/clery-act/', '/guides/', '/ledger/', '/sources/harvard-2020-report/']) assert.ok(!subject.has(url), url);
+});
+
+test('each page carries the right share card, and alternative text that matches it', () => {
+  const subject = new Set(['/', '/harvard-reviews/']);
+  const built = new Set(['/og.png', '/og-neutral.png']);
+  const run = (pages, b = built) => shareCardProblems(new Map(pages), subject, b).map((p) => `${p.where} ${p.msg}`);
+  const good = [['/', cardPage('/og.png', SUBJECT_ALT)], ['/harvard-reviews/', cardPage('/og.png', SUBJECT_ALT)], ['/campus-safety/', cardPage('/og-neutral.png', NEUTRAL_ALT)]];
+  assert.deepEqual(run(good), []);
+  // A page that is not about Epstein and Harvard must not be branded with his name, in the image or in its text.
+  assert.match(run([...good, ['/named/', cardPage('/og.png', SUBJECT_ALT)]])[0], /^\/named\/ share card is \/og\.png; this page takes \/og-neutral\.png/);
+  assert.match(run([...good, ['/glossary/', cardPage('/og-neutral.png', SUBJECT_ALT)]]).join('\n'), /neutral card names a person/);
+  // An Epstein record page keeps the card that says what it is about.
+  assert.match(run([['/', cardPage('/og-neutral.png', NEUTRAL_ALT)], good[1]])[0], /^\/ share card is \/og-neutral\.png; this page takes \/og\.png/);
+  assert.match(run([good[0], ['/harvard-reviews/', cardPage('/og.png', NEUTRAL_ALT)]]).join('\n'), /does not match the card that names Epstein/);
+  // The two sets of tags agree, the non-affiliation line is in the text, and both files are in the build.
+  assert.match(run([...good, ['/a/', cardPage('/og-neutral.png', NEUTRAL_ALT, { twImage: '/og.png' })]]).join('\n'), /twitter:image differs/);
+  assert.match(run([...good, ['/a/', cardPage('/og-neutral.png', NEUTRAL_ALT, { twAlt: 'Other' })]]).join('\n'), /twitter:image:alt differs/);
+  assert.match(run([...good, ['/a/', cardPage('/og-neutral.png', 'Harvard Public Record Project: an independent public-records reference.')]]).join('\n'), /non-affiliation line/);
+  assert.match(run(good, new Set(['/og.png'])).join('\n'), /\/og-neutral\.png share card is missing from the build/);
+  assert.match(run([good[0], good[2]]).join('\n'), /\/harvard-reviews\/ listed to take the card that names Epstein, but no such page was built/);
+  assert.match(run([...good, ['/b/', '<html><head><title>x</title></head><body></body></html>']]).join('\n'), /missing og:image/);
+});
+
+test('the layout chooses the card from the reading order, and both card files exist at 1200 by 630', () => {
+  const layout = readFileSync(root + 'src/layouts/Base.astro', 'utf8');
+  assert.match(layout, /const neutralRecordPages = \['\/campus-safety\/', '\/clintons-and-harvard\/'\];/);
+  assert.match(layout, /subjectCard \? '\/og\.png' : '\/og-neutral\.png'/);
+  for (const f of ['public/og.png', 'public/og-neutral.png']) {
+    const png = readFileSync(root + f);
+    assert.equal(png.readUInt32BE(16), 1200, `${f} width`);
+    assert.equal(png.readUInt32BE(20), 630, `${f} height`);
+  }
+  // The neutral card's source names the project and the non-affiliation line, and no person.
+  const neutral = readFileSync(root + 'scripts/og-card-neutral.html', 'utf8').replace(/<style[\s\S]*?<\/style>/, '');
+  assert.match(neutral, /Harvard Public Record Project/);
+  assert.match(neutral, /An independent public-records reference/);
+  assert.match(neutral, /Not affiliated with, endorsed by, or sponsored by Harvard University/);
+  assert.doesNotMatch(neutral, /Epstein|Maxwell|Clinton/);
+  // On the card that names Epstein the non-affiliation line is set like the eyebrow: same size, weight, case and colour.
+  const card = readFileSync(root + 'scripts/og-card.html', 'utf8');
+  const rule = (sel) => card.match(new RegExp(`${sel}\\{([^}]*)\\}`))[1];
+  for (const prop of ['font-size:22px', 'letter-spacing:.14em', 'text-transform:uppercase', 'color:#c9a563', 'font-weight:600']) {
+    assert.ok(rule('\\.e').includes(prop), `eyebrow ${prop}`);
+    assert.ok(rule('\\.f \\.n').includes(prop), `non-affiliation line ${prop}`);
+  }
+  assert.match(card, /<span class="n">Not affiliated with Harvard University<\/span>/);
 });

@@ -3,6 +3,7 @@ term: "Quid pro quo contribution"
 short: "In tax law, a payment to a charity made partly as a gift and partly in exchange for goods or services, such as a gala ticket. Only the gift portion is deductible."
 category: "Law and compliance"
 related: ["tax-exempt-status", "form-990", "quid-pro-quo-harassment", "quid-pro-quo-fundraising"]
+checked: "2026-12-27"
 ---
 
 A quid pro quo contribution is a payment to a charitable organization that is part donation and part

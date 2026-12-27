@@ -3,6 +3,7 @@ term: "Deliberate indifference"
 short: "The legal standard under which a school is liable for harassment only if it knew of it and responded in a way that was clearly unreasonable in light of the known circumstances."
 category: "Law and compliance"
 related: ["title-ix", "hostile-environment", "burden-of-proof"]
+checked: "2026-12-27"
 ---
 
 Deliberate indifference is the test courts use to decide whether a school must pay money damages

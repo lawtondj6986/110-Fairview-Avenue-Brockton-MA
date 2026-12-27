@@ -4,6 +4,7 @@ short: "A 501(c)(3) organization, usually funded by one person, family or compan
 category: "Law and compliance"
 aliases: ["family foundation", "non-operating foundation"]
 related: ["form-990", "donor-advised-fund", "tax-exempt-status", "family-foundation"]
+checked: "2026-12-27"
 ---
 
 In federal tax law, every 501(c)(3) organization is either a public charity or a private foundation.

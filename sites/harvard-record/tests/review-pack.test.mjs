@@ -63,22 +63,57 @@ test('right-of-reply drafts warn against sending while statements are unverified
 });
 
 test('right-of-reply drafts describe the site as it is: online at a preview address, not unpublished', async () => {
-  const { PREVIEW_URL } = await import('../scripts/right-of-reply.mjs');
+  const { PREVIEW_URL, PREVIEW_ADDRESS } = await import('../scripts/right-of-reply.mjs');
+  const { site } = await import('../src/config.ts');
+  // Run without the flag or the environment variable, the script drafts for the preview address.
+  if (!process.argv.includes('--domain-live') && !process.env.SITE_DOMAIN_LIVE) assert.equal(PREVIEW_URL, PREVIEW_ADDRESS);
+  for (const n of named) {
+    for (const domainLive of [false, true]) {
+      const letter = draftLetter(n, { domainLive });
+      assert.doesNotMatch(letter, /before it is published|before publication|not yet published/i, n.name);
+      assert.match(letter, /printed beside the passages it\s+concerns/, n.name);
+      assert.match(letter, /public update log/, n.name);
+      assert.ok(letter.includes(`for ${site.publisher}`), `${n.name}: the publisher's name must come from src/config.ts`);
+      // The letter makes no claim about who read or checked the site.
+      assert.doesNotMatch(letter, /\b(reviewed|checked|read) by (a|an|our) (person|editor|lawyer|human)/i, n.name);
+      if (!domainLive) {
+        assert.match(letter, /online now at a preview address/, n.name);
+        for (const p of n.pages) assert.ok(letter.includes(`${PREVIEW_ADDRESS}${p}`), `${n.name}: ${p} should be given at the address that can be opened today`);
+        assert.ok(letter.includes(`ahead of its launch on its own domain, ${site.url}`), n.name);
+        assert.ok(letter.includes(`${PREVIEW_ADDRESS}/about/#corrections`), n.name);
+      } else {
+        // Once the domain is live the letter gives the domain only and says nothing of a preview or a launch.
+        for (const p of n.pages) assert.ok(letter.includes(`${site.url}${p}`), n.name);
+        assert.ok(!letter.includes(PREVIEW_ADDRESS), `${n.name}: the preview address must not appear once the domain is live`);
+        assert.doesNotMatch(letter, /preview address|ahead of its launch|After the launch/, n.name);
+        assert.ok(letter.includes(`${site.url}/about/#corrections`), n.name);
+      }
+    }
+  }
+});
+
+test('the switch to the domain is a flag or an environment variable, not an edit to the script', async () => {
+  const { domainIsLive } = await import('../scripts/right-of-reply.mjs');
+  assert.equal(domainIsLive(['node', 'x'], {}), false);
+  assert.equal(domainIsLive(['node', 'x', '--domain-live'], {}), true);
+  for (const v of ['1', 'true', 'YES']) assert.equal(domainIsLive(['node', 'x'], { SITE_DOMAIN_LIVE: v }), true, v);
+  for (const v of ['', '0', 'false', 'no']) assert.equal(domainIsLive(['node', 'x'], { SITE_DOMAIN_LIVE: v }), false, v);
+});
+
+test('a right-of-reply draft promises a contact address only when src/config.ts has one', async () => {
   const { site } = await import('../src/config.ts');
   for (const n of named) {
-    const letter = draftLetter(n);
-    assert.doesNotMatch(letter, /before it is published|before publication|not yet published/i, n.name);
-    assert.match(letter, /printed beside the passages it\s+concerns/, n.name);
-    assert.match(letter, /public update log/, n.name);
-    assert.ok(letter.includes(`for ${site.publisher}`), `${n.name}: the publisher's name must come from src/config.ts`);
-    // The letter makes no claim about who read or checked the site.
-    assert.doesNotMatch(letter, /\b(reviewed|checked|read) by (a|an|our) (person|editor|lawyer|human)/i, n.name);
-    if (PREVIEW_URL) {
-      assert.match(letter, /online now at a preview address/, n.name);
-      for (const p of n.pages) assert.ok(letter.includes(`${PREVIEW_URL}${p}`), `${n.name}: ${p} should be given at the address that can be opened today`);
-      assert.ok(letter.includes(`ahead of its launch on its own domain, ${site.url}`), n.name);
-    } else {
-      for (const p of n.pages) assert.ok(letter.includes(`${site.url}${p}`), n.name);
-    }
+    const none = draftLetter(n, { correctionsEmail: '' });
+    // No address: the letter asks for a reply to the address it came from, says the site prints none, and tells
+    // whoever sends it why.
+    assert.doesNotMatch(none, /You can reach me at/, n.name);
+    assert.doesNotMatch(none, /mailto:|[\w.+-]+@[\w-]+\.[a-z]{2,}/i, `${n.name}: no e-mail address may appear in a letter when none is set`);
+    assert.match(none, /Please reply to the address this letter was sent from\. The site does not print a contact address at\s+present\./, n.name);
+    assert.match(none, /The site prints no contact address yet/, n.name);
+    const withAddress = draftLetter(n, { correctionsEmail: 'reply@example.org' });
+    assert.match(withAddress, /You can reach me at reply@example\.org\. The site's corrections policy is at /, n.name);
+    assert.doesNotMatch(withAddress, /does not print a contact address|prints no contact address/, n.name);
+    // The default is whatever src/config.ts holds today.
+    assert.equal(draftLetter(n), draftLetter(n, { correctionsEmail: site.correctionsEmail }), n.name);
   }
 });

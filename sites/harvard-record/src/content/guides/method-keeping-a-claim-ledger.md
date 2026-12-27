@@ -78,8 +78,8 @@ move. On each review:
 - look for rows marked pending and either check them or reduce the confidence of the published
   wording;
 - sort by grade and read every B2 row, asking whether the claim needs to be published at all;
-- sort by state and read every "official finding" row, asking what official finding or
-  independent result supports that label.
+- sort by state and read every "official finding" row, asking which official finding supports that
+  label and whether you have read it.
 
 ## What the ledger shows you
 

@@ -129,7 +129,7 @@ test('state: incomplete answers give no state', () => {
   assert.equal(st({}).missing, 'found');
   assert.equal(st({ found: 'yes' }).missing, 'said');
   assert.equal(st({ found: 'yes', said: 'yes', done: 'yes' }).missing, 'confirmed');
-  assert.equal(st({ found: 'yes', said: 'yes', done: 'yes', confirmed: 'yes' }).missing, 'outcome');
+  assert.equal(st({ found: 'yes', said: 'yes', done: 'yes', confirmed: 'yes' }).missing, 'read');
 });
 
 test('state: each state needs its condition', () => {
@@ -137,16 +137,39 @@ test('state: each state needs its condition', () => {
   assert.equal(st({ found: 'yes', said: 'yes', done: 'unclear' }).state, 'intent');
   assert.equal(st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'no' }).state, 'activity');
   assert.equal(st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'unclear' }).state, 'activity');
-  assert.equal(st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'yes', outcome: 'no' }).state, 'activity');
-  assert.equal(st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'yes', outcome: 'unclear' }).state, 'activity');
-  assert.equal(st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'yes', outcome: 'yes' }).state, 'verified');
+  assert.equal(st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'yes', read: 'no' }).state, 'activity');
+  assert.equal(st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'yes', read: 'unclear' }).state, 'activity');
+  assert.equal(st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'yes', read: 'yes' }).state, 'verified');
 });
 
 test('state: never upgrades without a record of the act', () => {
-  const r = st({ found: 'yes', said: 'yes', done: 'no', confirmed: 'yes', outcome: 'yes' });
+  const r = st({ found: 'yes', said: 'yes', done: 'no', confirmed: 'yes', read: 'yes' });
   assert.equal(r.state, 'intent');
   assert.ok(r.flags.some((f) => /revisit question 3/.test(f)));
   assert.equal(st({ found: 'yes', said: 'no', done: 'no' }).state, 'none');
+});
+
+test('state: the third state follows the definition of "Official finding" in src/data/grades.ts', () => {
+  // The label and the definition the tool shows are the site's own.
+  assert.equal(states.verified.label, 'Official finding');
+  assert.match(states.verified.definition, /^An official finding, read for this site, confirms the activity\./);
+  // The questions and every result use the current wording: no "verified implementation", no "independent result",
+  // and no extra condition about what the activity produced.
+  const old = /verified implementation|independent result|what (it|the activity) produced/i;
+  for (const q of stateQuestions) assert.doesNotMatch(`${q.text} ${q.help ?? ''}`, old, q.id);
+  assert.ok(!stateQuestions.some((q) => q.id === 'outcome'));
+  for (const read of ['yes', 'no', 'unclear']) {
+    const r = st({ found: 'yes', said: 'yes', done: 'yes', confirmed: 'yes', read, allegation: 'yes' });
+    assert.doesNotMatch([...r.reasons, ...r.flags, r.wording ?? ''].join(' '), old);
+  }
+  // A finding that confirms the activity and has been read is enough; one that has not been read is not.
+  const v = st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'yes', read: 'yes' });
+  assert.equal(v.state, 'verified');
+  assert.ok(v.reasons.some((x) => /official finding, which you have read, confirms the activity/i.test(x)));
+  assert.ok(v.flags.some((f) => /institution’s own account/.test(f)));
+  const unread = st({ found: 'yes', said: 'no', done: 'yes', confirmed: 'yes', read: 'no' });
+  assert.equal(unread.state, 'activity');
+  assert.ok(unread.reasons.some((x) => /finding itself to have been read/.test(x)));
 });
 
 test('state: allegations are flagged', () => {

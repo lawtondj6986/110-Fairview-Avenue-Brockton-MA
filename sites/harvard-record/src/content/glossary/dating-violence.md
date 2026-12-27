@@ -4,6 +4,7 @@ short: "Under the Clery Act, violence committed by a person who is or has been i
 category: "Campus safety"
 aliases: ["intimate partner violence", "relationship violence"]
 related: ["domestic-violence", "stalking", "vawa-amendments", "clery-act"]
+checked: "2026-12-27"
 ---
 
 Dating violence became a reportable Clery Act category through the 2013 amendments. The regulations

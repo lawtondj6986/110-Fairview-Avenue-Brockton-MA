@@ -94,7 +94,7 @@ Caveat that must travel with it: A plan stated in a funding proposal. The articl
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+## Sentences on the site that cite this source (6)
 
 **1. /clintons-and-harvard/**
 
@@ -102,37 +102,31 @@ Caveat that must travel with it: A plan stated in a funding proposal. The articl
 
 - [ ] Supported by the document as written.
 
-**2. /clintons-and-harvard/**
-
-> Limits and responses. This is a plan stated in a funding proposal. Nothing in the article says that Mr Clinton was interviewed, that he knew of the proposal, or that he knew who was to pay for it. The article records no comment from him. The sources checked do not say that the $500,000 contribution was made. In the same article the Crimson relayed that a spokesperson for Lawrence Summers told the Wall Street Journal in 2023 that Professor New’s nonprofit “regrets accepting funding from Epstein.” Her other statements are on the document releases page (C-12).
-
-- [ ] Supported by the document as written.
-
-**3. /document-releases/**
+**2. /document-releases/**
 
 > 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The sources differ on the count and on the unit, and this page does not choose between them.
 
 - [ ] Supported by the document as written.
 
-**4. /document-releases/**
+**3. /document-releases/**
 
 > The Crimson reported, from the House release, that it had reviewed hundreds of messages between Summers and Epstein spanning 2013 to 2019, and that the two “regularly corresponded about women, politics, and Harvard-linked projects.” It added: “Summers does not appear to reference Epstein’s sex crimes in any of the messages reviewed by The Crimson.” The Crimson reported that the messages continued until 5 July 2019, one day before Epstein was arrested on federal sex-trafficking charges. Epstein had pleaded guilty to Florida state charges in 2008.
 
 - [ ] Supported by the document as written.
 
-**5. /document-releases/**
+**4. /document-releases/**
 
 > 12 November 2025. In a statement to the Crimson: “I have great regrets in my life. As I have said before, my association with Jeffrey Epstein was a major error of judgement.”
 
 - [ ] Supported by the document as written.
 
-**6. /document-releases/**
+**5. /document-releases/**
 
 > Elisa F. New is Cabot professor of American literature, emerita, at Harvard and is married to Summers. She appears here because the House release contained her correspondence with Epstein about funding for “Poetry in America,” a television and digital project she led, which is funded through a nonprofit, Verse Video Education.
 
 - [ ] Supported by the document as written.
 
-**7. /document-releases/**
+**6. /document-releases/**
 
 > The Crimson reported, from the House release, that in a 2014 thread New and Epstein discussed a potential $500,000 contribution to the project, that she asked him for comments on a draft budget, and that she wrote: “It will absolutely be a Harvard gift,” adding that the donation “will count as Campaign success.” The sources checked do not say that a $500,000 gift was made. Harvard Magazine described the new information as “Epstein’s apparent role in soliciting a donation sometime in 2014 or 2015” for the project, and said the 2020 report had not mentioned it. The Crimson also reported that New wrote in the released emails that Epstein had helped broker a gift of an unspecified amount from a private-equity executive, and that the correspondence ran from 2013 to at least 2018. Donors named in the releases are covered at Donors and community .
 

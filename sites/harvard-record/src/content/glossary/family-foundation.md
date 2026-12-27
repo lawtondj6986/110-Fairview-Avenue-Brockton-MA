@@ -7,6 +7,7 @@ related: ["corporate-foundation", "intermediary", "gift", "donor-due-diligence",
 links:
   - label: "IRS: Private foundations"
     url: "https://www.irs.gov/charities-non-profits/private-foundations"
+checked: "2026-12-27"
 ---
 
 A family foundation is a private foundation whose money comes from, and whose board is controlled

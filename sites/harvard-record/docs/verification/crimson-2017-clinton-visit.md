@@ -24,7 +24,7 @@
 
 > The Crimson reported that Hillary Clinton was at Harvard on Friday 3 March 2017 to be interviewed for the American Secretaries of State Project, a joint project of the Kennedy School, the Law School and the Business School, and that the Institute of Politics held an event with her in Kirkland House that morning.
 
-Caveat that must travel with it: A public visit. The article says the project “plans to interview all living former U.S. Secretaries of State”. It does not mention Epstein or a fee.
+Caveat that must travel with it: A visit the Crimson reported. The article says the project “plans to interview all living former U.S. Secretaries of State”. It does not mention Epstein or a fee.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

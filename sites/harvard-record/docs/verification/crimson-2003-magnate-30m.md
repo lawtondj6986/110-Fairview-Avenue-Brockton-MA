@@ -171,7 +171,7 @@ Caveat that must travel with it: One clause of one sentence in a newspaper artic
 
 **11. /clintons-and-harvard/**
 
-> On 7 February 2003, in an article about Epstein’s gift to Harvard, the Crimson wrote that Epstein had “forged connections with both academics and politicians”, and gave as an example that he “introduced Nowak to President Bill Clinton”. Nowak is Professor Martin Nowak, whose work the gift supported.
+> On 7 February 2003, in an article about Epstein’s gift to Harvard, the Crimson wrote that Epstein had “forged connections with both academics and politicians”, and gave as an example that he “introduced Nowak to President Bill Clinton”. (marked as something said, not as something shown to have happened). Nowak is Professor Martin Nowak, whose work the gift supported.
 
 - [ ] Supported by the document as written.
 

@@ -4,6 +4,7 @@ short: "The obligation of a party to prove its claims, together with the level o
 category: "Legal procedure"
 aliases: ["standard of proof", "beyond a reasonable doubt", "burden of persuasion"]
 related: ["preponderance-of-the-evidence", "clear-and-convincing-evidence", "civil-vs-criminal", "finding-vs-allegation"]
+checked: "2026-12-27"
 ---
 
 Burden of proof answers two questions: who must prove a disputed point, and how convincingly. The

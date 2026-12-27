@@ -1,112 +1,157 @@
 # Launch runbook
 
-The steps to put the site on its public address, in order. State on 23 December 2026.
+The steps that remain to put the site on its own domain, in order. State on 27 December 2026.
+`docs/LAUNCH-CHECKLIST.md` carries the same items with boxes to tick.
 
-Where things stand: the site is already public. The Vercel project `harvard-public-record` builds
-production from the branch `ccr-d7651432-x1refx`; every push to that branch is built and goes live at
-`harvard-public-record.vercel.app` with no step in between. What remains is to settle the open items and
-then attach the domain `www.harvarduniversityalumni.com`, which is not attached.
+## Where things stand
 
-Not done: the custom domain is not attached; nothing in `vercel.json` (security headers, the
-trailing-slash redirect, the caching and `noindex` headers) has been confirmed on the live host; the
-corrections mailbox does not exist; the publisher is a project name only; no lawyer has read the pages; no
-right-of-reply letter has been sent, and the drafts need regenerating; five sources are unread; twelve law
-explainers are checked in part.
+- The site is public at `https://harvard-public-record.vercel.app`, and only there. The Vercel project
+  `harvard-public-record` builds production from the branch `ccr-d7651432-x1refx`; every push to that
+  branch goes live with no step in between.
+- `www.harvarduniversityalumni.com` and the bare domain (redirecting to `www`) were attached to the
+  project on 23 December 2026. DNS at the registrar still points to a parking page, so the domain does not
+  show the site.
+- The owner decided on 23 December 2026 to keep the domain and the project name, that the publisher is a
+  private individual who is not named, and that no contact address is printed for now.
+- The owner has said that a lawyer has been consulted. A lawyer's read is not a step below. The review
+  pack (`npm run review-pack`, which writes `docs/review-pack.html`) exists so that the record pages can
+  be sent to a lawyer with numbered paragraphs whenever that is wanted.
+- Neither host could be reached from the machine that wrote this, so nothing in step 3 has been confirmed
+  by this pass.
 
-## 1. Open items, in order
+## Open items, in order
 
-`docs/LAUNCH-CHECKLIST.md` carries the same list with boxes to tick, and the exact commands.
+| Step | What | Who | Blocks |
+|---|---|---|---|
+| 1 | DNS at the registrar | the owner | steps 3 and 4 |
+| 2 | A contact address for corrections and responses | the owner chooses, the maintainer sets | sending letters with an address in them |
+| 3 | Live-host checks | the owner or the maintainer | step 4 |
+| 4 | Switch the letters to the custom domain, then send or decide | the maintainer, then the owner | nothing |
+| 5 | Five unread sources, six ledger rows | the owner, or anyone who can open them | a clean strict audit |
+| 6 | Reference statements still unchecked | the owner, or a person with the statutes | nothing |
 
-1. **Treat every push as a release.** Who: whoever pushes. Run `npm run check` first and push only if it
-   ends with “No problems found.” If a deployment fails (a `vercel.json` the host cannot accept is the
-   likeliest cause), the previous deployment stays live; Vercel → Deployments shows the error, and the fix
-   is a new push.
-2. **Check the live host.** Who: the owner or the maintainer, with a browser or `curl`; ten minutes. The
-   three things never confirmed there are the trailing-slash redirect (`/ledger` should answer `308` to
-   `/ledger/`, and `/claims.csv` should not redirect), the security headers, and the caching and `noindex`
-   headers added on 23 December. The checklist lists what each address should answer.
-3. **Create the corrections mailbox.** Who: the owner. Every page prints
-   `corrections@harvarduniversityalumni.com`, and that address does not exist. Either create it (at the
-   domain registrar, add the address or email forwarding from it to an inbox that is read daily; send a
-   test message and confirm it arrives), or set `site.correctionsEmail` in `src/config.ts` to an address
-   that exists, then run `npm run check` and push.
-4. **Name the publisher.** Who: the owner. `site.publisher` in `src/config.ts` is “Harvard Public Record
-   Project (independent)”, which names no person. Put the responsible person or entity there, run `npm run
-   check` and push. The right-of-reply letters are signed “for” this name, so do this before step 7.
-5. **Get the lawyer’s read, or decide to go on without it.** Who: the owner. `npm run review-pack` builds
-   `docs/review-pack.html` to send. The pages are public while this is open. Record the decision and the
-   date in `docs/progress/` either way.
-6. **Open Harvard’s 2020 report yourself.** Who: the owner. The report was read in full on 22 December
-   2026 in the copy the Boston Globe posted on DocumentCloud (the address is in the register note), and
-   the site’s statements about it cite its pages. Harvard’s own address for the report refuses automated
-   access, so open that address in a browser, confirm it serves the same 27-page document, and read the
-   figures on the home page against it: $9,179,000 (1998 to 2007, p. 3), no gifts accepted after the 2008
-   conviction (p. 3), likely more than 40 visits (2010 to 2018, pp. 4 and 17 to 18), $7.5 million and $2
-   million from introduced donors (2010 to 2015, p. 3). The methodology page says the comparisons were
-   made with the help of AI research tools and are not a substitute for a person opening the documents.
-7. **Send the right-of-reply letters, or decide not to.** Who: the maintainer regenerates, the owner
-   sends. Run `npm run right-of-reply` first: drafts made before 23 December say “Before it is published”,
-   and the template now says the site is online at a preview address ahead of its launch on its own
-   domain, that a response will be printed beside the passages concerned, and that corrections are logged.
-   Then read each draft against its page, fill in the dates, and send from the corrections address. Record
-   a decision not to write, person by person, in `docs/progress/` (not in `docs/right-of-reply/`, which
-   the generator clears each time it runs).
-8. **Read the five unread sources, or leave them marked unread.** Who: the owner, or anyone with access.
-   `npm run audit` lists them: `stat-2026-tissue`, `stat-2026-mystery`, `ocr-2014-letter`,
-   `ocr-2014-agreement`, `hupd-asr`. For each, open the document, compare every statement that cites it,
-   correct what differs, and add a `checked` date in `src/data/sources.ts`. Until then the status page
-   lists them as unread, which is accurate.
-9. **Finish the law explainers, or leave them marked.** Who: the owner, ideally with the lawyer. Twelve
-   of the 34 are marked “checked in part” (the files in `src/content/law/` with no `checked:` line). They
-   rest on state or common law, or on court decisions, that were not read.
-10. **Decide knowingly on the domain.** Who: the owner. It contains the University’s name. Record the
-    decision and the date in `docs/progress/`, then go to section 2.
+Steps 2, 5 and 6 do not wait for step 1 and can be done at any time.
 
-Until the domain is attached the site is still public at the Vercel address. If it should not be, Vercel →
-project → Settings → Deployment Protection can require a login for production as well.
+### 1. DNS at the registrar
 
-## 2. The switch (Vercel)
+Who: the owner, signed in at the registrar that holds `harvarduniversityalumni.com`.
 
-1. Done on 23 December 2026: production branch set to `ccr-d7651432-x1refx`
-   (Settings → Environments → Production → Branch Tracking).
-2. Done on 23 December 2026: production deployment live at `harvard-public-record.vercel.app`. Each push
-   to the branch builds a new production deployment.
-3. Not done. Vercel → project `harvard-public-record` → Settings → Domains → Add. Enter
-   `www.harvarduniversityalumni.com`, then `harvarduniversityalumni.com`, and set the bare domain to
-   redirect to `www`. Add at the registrar the DNS records Vercel shows (usually a CNAME for `www` and an
-   A record for the bare domain; use the values Vercel displays). Wait for both to show “Valid
-   Configuration”.
+1. Open the DNS settings for the domain.
+2. Delete the parking records: every `A`, `CNAME`, `ALIAS` or “URL redirect” record for the host `@` or
+   `www`. Leave `MX` and `TXT` records as they are. Do not change the nameservers.
+3. Add two records:
+
+   | Type | Host | Value |
+   |---|---|---|
+   | `A` | `@` | `216.150.1.1` |
+   | `CNAME` | `www` | `11ad4b21a75dc1d0.vercel-dns-016.com` |
+
+4. Save, then open Vercel → project `harvard-public-record` → Settings → Domains and wait for both names
+   to show “Valid Configuration”. This usually takes under an hour and can take up to two days. Vercel
+   issues the certificate itself. If that page shows values different from the two above, use Vercel's.
+
+To see the change from a terminal: `dig +short www.harvarduniversityalumni.com` should end in an address
+served by Vercel and no longer the registrar's parking address; `dig +short harvarduniversityalumni.com`
+should print `216.150.1.1`.
+
+### 2. A contact address
+
+Who: the owner chooses an address that exists and is read; the maintainer sets it.
+
+1. Send a test message to the address and see it arrive.
+2. Put it in `site.correctionsEmail` in `src/config.ts`. That one line restores the address on the About
+   page, at the foot of every page, in the structured data and in the right-of-reply letters.
+3. `npm run check`, then push.
+
+Until then the About page says the address to write to will be published there, and nothing on the site
+or in a letter promises one.
+
+### 3. Live-host checks
+
+Who: the owner or the maintainer, once step 1 shows “Valid Configuration”. The checklist, item (c), has
+the full table of thirteen commands with the answer expected for each. The short form:
+
+```sh
+D=https://www.harvarduniversityalumni.com
+curl -sI https://harvarduniversityalumni.com/ | grep -iE '^HTTP|^location'   # 308, location: https://www.harvarduniversityalumni.com/
+curl -sI $D/ledger  | grep -iE '^HTTP|^location'                              # 308, location: /ledger/
+curl -sI $D/ledger/ | grep -iE '^HTTP'                                        # 200
+curl -sI $D/ | grep -iE 'content-security-policy|x-frame-options|x-content-type-options|referrer-policy|permissions-policy|cross-origin-opener-policy'   # six lines
+curl -sI $D/sources/harvard-2020-report/ | grep -i x-robots-tag               # x-robots-tag: noindex
+curl -sI $D/sources/ | grep -ci x-robots-tag                                  # 0
+for f in claims.csv claims.json sources.csv sources.json sources.bib search-index.json; do curl -sI $D/$f | grep -iE '^HTTP|x-robots-tag'; done   # 200 and noindex, six times
+curl -sv $D/ -o /dev/null 2>&1 | grep -E 'subject:|expire date:|SSL certificate verify'   # the domain's name, a future date, "verify ok"
+```
+
+Then, in a browser: the home page opens with the non-affiliation notice as its first line; a made-up
+address shows the site's own “not found” page; the Console tab shows no blocked script or style on the
+home page, `/ledger/`, `/search/` and `/briefing/`; three record pages read properly on a phone.
+
+If the first command shows the parking page or a certificate error, DNS has not finished changing. If any
+other answer differs, stop and tell the maintainer: `vercel.json` is not being applied as written.
+
+When all of it passes: submit `https://www.harvarduniversityalumni.com/sitemap-index.xml` in Google Search
+Console and Bing Webmaster Tools, and paste the home page and `/campus-safety/` into a link-preview
+checker. The first should show the card that names the subject; the second the card that carries only the
+project's name.
+
+### 4. Switch the letters to the custom domain
+
+Who: the maintainer regenerates; the owner sends.
+
+1. `npm run right-of-reply -- --domain-live` (or `SITE_DOMAIN_LIVE=1 npm run right-of-reply`). The drafts
+   in `docs/right-of-reply/` then give the domain and no longer mention a preview address. Run without
+   the flag, the script drafts for the preview address, which is right until step 3 passes.
+2. If step 2 is done, the drafts give the contact address. If not, each asks for a reply to the address
+   it was sent from, and must be sent from an address that can receive one.
+3. The owner reads each draft against its page, fills in the dates (reply-by at least ten working days
+   later), and sends it to a direct private address; or records, in `docs/progress/`, a decision not to
+   write to that person, with the reason and the date. The generator clears `docs/right-of-reply/` each
+   time it runs, so notes do not belong there.
+
+### 5. Five unread sources, six ledger rows
+
+Who: the owner, or anyone who can open the documents. `npm run audit` lists them: `stat-2026-tissue` and
+`stat-2026-mystery` (STAT, behind a paywall), `ocr-2014-letter` and `ocr-2014-agreement` (the 2014
+federal letter and agreement), and `hupd-asr` (the police annual report). Ledger rows G-01, G-02, G-12,
+G-16, G-21 and S-01 rest on them and carry no check date.
+
+For each: open the document, compare every statement that cites it, correct what differs, add a `checked`
+date in `src/data/sources.ts` (and in `src/data/claims.ts` for a row whose sources are now all dated),
+`npm run check`, push. Until then the status page lists them as unread, which is accurate.
+
+### 6. Reference statements still unchecked
+
+Who: the owner, or a person with access to the statutes and regulations. The status page counts 375
+statements in the reference content that have not been compared with an official text: 187 in the
+glossary, 151 in the guides and 37 in the 7 law explainers marked “checked in part”.
+`docs/factcheck/README.md` lists them file by file. The pages say what they are until this is done.
+
+## Every push is a release
+
+Run `npm run check` first and push only if it ends with “No problems found.” If a deployment fails (a
+`vercel.json` the host cannot accept is the likeliest cause), the previous deployment stays live; Vercel →
+Deployments shows the error, and the fix is a new push.
+
+## Done already
+
+1. 23 December 2026: production branch set to `ccr-d7651432-x1refx` (Settings → Environments → Production
+   → Branch Tracking); production live at `harvard-public-record.vercel.app`.
+2. 23 December 2026: `www.harvarduniversityalumni.com` and `harvarduniversityalumni.com` added under
+   Settings → Domains, the bare domain redirecting to `www`.
+3. 23 December 2026: the owner's decisions on the domain, the project name, the publisher and the contact
+   address, as set out above.
 4. Settings → Deployment Protection: production must be public; previews can stay protected.
 
-## 3. Checks on the live address
+## Afterwards
 
-- The home page loads at `https://www.harvarduniversityalumni.com/` with the non-affiliation notice as
-  the first line.
-- `/sitemap-index.xml`, `/robots.txt`, `/updates.xml` and `/og.png` load.
-- A made-up address shows the site's own "not found" page.
-- `/ledger` (no slash) redirects to `/ledger/`; `/claims.csv` loads without a redirect.
-- `/sources/harvard-2020-report/` and the downloads (`/claims.csv`, `/claims.json`, `/sources.csv`,
-  `/sources.json`, `/sources.bib`, `/search-index.json`) answer with `x-robots-tag: noindex`; `/sources/`
-  and the other pages do not. Files under `/_astro/` answer with
-  `cache-control: public, max-age=31536000, immutable`.
-- Response headers include `Content-Security-Policy` and `X-Frame-Options` (browser developer tools,
-  Network tab). The policy’s `script-src` should read `'self'` with no `'unsafe-inline'`; the Console tab
-  should show no blocked script on the home page, `/ledger/`, `/search/` and `/briefing/`.
-- Paste the home address into a link-preview checker; the navy card with the title should appear.
-- Read three record pages on a phone.
-
-## 4. Afterwards
-
-- Submit the sitemap in Google Search Console and Bing Webmaster Tools.
-- Set `PREVIEW_URL` to `null` in `scripts/right-of-reply.mjs` and regenerate any letter not yet sent, so
-  that it gives the final addresses.
-- Check the corrections mailbox daily for the first month. Log every correction in
-  `src/data/updates.ts`.
-- If a complaint arrives from the University, a named person, the registrar or the host, do not reply
-  the same day. Take the affected page down if the complaint identifies a factual error, keep a copy of
+- Read the contact address daily for the first month. Log every correction in `src/data/updates.ts`.
+- If a complaint arrives from the University, a named person, the registrar or the host, do not reply the
+  same day. Take the affected page down if the complaint identifies a factual error, keep a copy of
   everything, and take advice.
 
 ## Rolling back
 
-Vercel → Deployments → the previous production deployment → ⋯ → Instant Rollback. To take the site
-offline entirely, remove the domain under Settings → Domains.
+Vercel → Deployments → the previous production deployment → ⋯ → Instant Rollback. To take the site off
+the domain, remove the domain under Settings → Domains; to take it offline at the Vercel address as well,
+turn on Deployment Protection for production.

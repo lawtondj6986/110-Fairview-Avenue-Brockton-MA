@@ -31,27 +31,33 @@ Caveat that must travel with it: The report itself was not read. Nothing is infe
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (4)
+## Sentences on the site that cite this source (5)
 
 **1. /document-releases/**
 
-> On 10 November 2026 CNN reported that Representative Comer had issued a “137-page report, the product of Comer’s 15-month investigation”. As CNN describes it, the report faults federal prosecutors in South Florida over the 2007 non-prosecution agreement, financial institutions and some of Epstein’s employees, and asks the Justice Department to investigate further. CNN reported that the committee’s ranking Democrat, Representative Robert Garcia, criticised the Republicans’ work as “incomplete.”
+> On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview on 9 July. The committee wrote that it believed he had relevant information because of his role as Epstein’s attorney, among other reasons. Dershowitz told the Crimson he was “happy to appear” and said: “This is something I wanted to do, still want to do, and I’m pleased to do it to help with the issue of transparency.” On 18 July 2026 the Crimson reported that Dershowitz said his attorneys had told him he could not legally testify at the interview, by then scheduled for the following Monday, that the committee had contacted his attorney to reschedule, and that he said he remained eager to testify. It reported that he had said he would offer the committee documentation showing that individuals with ties to Epstein should be evaluated “case by case”, and that the full story of Epstein’s connections was “more nuanced and complex than its been presented.” It reported that his attorneys did not immediately respond to a request for comment. The Crimson wrote that it was unclear what legal obligations stood in the way. The sources searched to 27 December 2026 do not report that an interview has taken place (latest report: 18 July 2026). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report one.
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
+> On 10 November 2026 CNN reported that Representative Comer had issued a “137-page report, the product of Comer’s 15-month investigation”. As CNN describes it, the report faults federal prosecutors in South Florida over the 2007 non-prosecution agreement, financial institutions and some of Epstein’s employees, and asks the Justice Department to investigate further. CNN reported that the committee’s ranking Democrat, Representative Robert Garcia, criticised the Republicans’ work as “incomplete.”
+
+- [ ] Supported by the document as written.
+
+**3. /document-releases/**
+
 > The sources checked do not show what the report issued by the House Oversight Committee’s chair in November 2026 says about Harvard, if anything. This site has read only CNN’s account of it.
 
 - [ ] Supported by the document as written.
 
-**3. /harvard-reviews/**
+**4. /harvard-reviews/**
 
 > On 10 November 2026 CNN reported that Representative Comer had issued a 137-page report on the committee’s investigation, and that the committee “will soon be led by” Representative Garcia. CNN’s account of the report does not mention Harvard, Mr. Summers or Professor Dershowitz. We have not read the report itself. CNN’s account is summarised on the document releases page.
 
 - [ ] Supported by the document as written.
 
-**4. /harvard-reviews/ (Timeline: 10 November 2026)**
+**5. /harvard-reviews/ (Timeline: 10 November 2026)**
 
 > House Oversight chair issues a report. CNN reported that the chair of the House Oversight Committee had issued a 137-page report on its Epstein investigation. CNN’s account of the report does not mention Harvard. We have not read the report itself.
 

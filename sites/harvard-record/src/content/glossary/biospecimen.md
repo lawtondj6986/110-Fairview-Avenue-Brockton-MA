@@ -4,6 +4,7 @@ short: "Any biological material taken from a person for research or testing, suc
 category: "Research ethics"
 aliases: ["Biological specimen", "Biosample", "Identifiable biospecimen", "Specimen"]
 related: ["biobank", "saliva-sample", "skin-biopsy", "sample-custody", "consent-withdrawal", "secondary-research-use", "common-rule"]
+checked: "2026-12-27"
 ---
 
 A biospecimen is a sample of human biological material. In research ethics the term covers the

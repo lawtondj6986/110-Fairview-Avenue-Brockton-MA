@@ -74,6 +74,16 @@
   tbody th { min-width: 6em; }
   th, td { padding: 4pt 6pt; }
 
+  /* A table of dated events: the date and the source column keep their words together. */
+  table.dated tbody th { width: 8em; }
+  table.dated td:last-child { white-space: nowrap; overflow-wrap: normal; width: 1%; }
+  table.dated td:last-child wbr { display: none; }
+  td > .grade + sup.cite { margin-left: 0.3em; }
+  ul.state-list { margin: 8pt 0 10pt; }
+  /* A badge is not left at the foot of a page without the entry it labels. */
+  ul.state-list > li { padding: 4pt 0; break-inside: avoid; }
+  ul.state-list > li > .state:first-child { break-after: avoid; }
+
   /* A table of five or more columns does not fit a portrait page: it prints as labelled entries, as on a phone. */
   table.stack:has(thead th:nth-child(5)) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   table.stack:has(thead th:nth-child(5)), table.stack:has(thead th:nth-child(5)) :is(tbody, tr, th, td) { display: block; width: 100%; }

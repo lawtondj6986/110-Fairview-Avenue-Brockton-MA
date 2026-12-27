@@ -5,12 +5,12 @@
 **File:** `src/content/law/title-vii.md`  
 **Page:** `/law/title-vii/`  
 **Group:** Federal  
-**Risk score:** 268
+**Risk score:** 376
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (13)
+## Statements to check (22)
 
 1. The Commission's guidelines apply a knew-or-should-have-known test to harassment by coworkers and by non-employees (29 C.F.R. § 1604.11(d) and (e)).
    - Flags: Legal citation, Other number
@@ -62,6 +62,42 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 13. This page was compared with 42 U.S.C. §§ 2000e, 2000e-2, 2000e-3, 2000e-5 and 1981a, 29 C.F.R. § 1604.11 and 34 C.F.R. § 106.30, as the text read on 23 December 2026 stands.
    - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+14. The statements about Supreme Court decisions, including the two patterns of harassment and the rules on employer liability, were compared on 27 December 2026 with the opinions in Meritor Savings Bank v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+15. Vinson (1986), Harris v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+16. Forklift Systems (1993), Oncale v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+17. Sundowner Offshore Services (1998), Faragher v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+18. City of Boca Raton (1998), Burlington Industries v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+19. Ellerth (1998), National Railroad Passenger Corporation v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+20. Morgan (2002), Vance v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+21. Ball State University (2013) and Bostock v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+22. Clayton County (2020).
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

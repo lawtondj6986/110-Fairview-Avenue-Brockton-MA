@@ -7,6 +7,7 @@ related: ["cross-examination-title-ix", "advisor-of-choice", "decision-maker", "
 links:
   - label: "34 C.F.R. Part 106"
     url: "https://www.law.cornell.edu/cfr/text/34/part-106"
+checked: "2026-12-27"
 ---
 
 A live hearing is a meeting at which a decision-maker hears from the parties and witnesses in a

@@ -3,6 +3,7 @@ term: "Supportive measures"
 short: "Non-disciplinary, individualized services a school offers to someone affected by alleged sex-based harassment, whether or not a formal complaint is filed."
 category: "Law and compliance"
 related: ["interim-measures", "no-contact-order", "formal-complaint", "title-ix-coordinator"]
+checked: "2026-12-27"
 ---
 
 Supportive measures are practical adjustments a school provides to restore or preserve a person's

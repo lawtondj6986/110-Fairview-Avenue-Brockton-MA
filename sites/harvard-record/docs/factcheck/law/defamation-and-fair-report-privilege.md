@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-2. No statute or court decision on this subject was among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+2. The statements about the First Amendment were compared on 27 December 2026 with the Supreme Court's opinions in New York Times Co. v.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

@@ -4,6 +4,7 @@ short: "A contract, or a clause within one, in which a person agrees not to reve
 category: "Legal procedure"
 aliases: ["NDA", "Confidentiality agreement", "Confidentiality clause", "Speak Out Act"]
 related: ["nondisparagement-clause", "separation-agreement", "settlement", "material-transfer-agreement", "protective-order", "whistleblower-policy"]
+checked: "2026-12-27"
 ---
 
 A nondisclosure agreement, or NDA, binds a person to keep certain information confidential. In
