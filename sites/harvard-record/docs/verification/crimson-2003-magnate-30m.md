@@ -107,7 +107,7 @@ Caveat that must travel with it: One clause of one sentence in a newspaper artic
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (12)
+## Sentences on the site that cite this source (11)
 
 **1. /before-2008/**
 
@@ -123,59 +123,53 @@ Caveat that must travel with it: One clause of one sentence in a newspaper artic
 
 **3. /before-2008/**
 
-> The Crimson reported in February 2003 that Professor Nowak “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.”
+> Earlier funding of Professor Nowak. The February 2003 article says Epstein had funded Professor Nowak’s studies before he took up his post at Harvard, “to the tune of $500,000, according to New York Magazine.” The February article attributes the figure to New York Magazine, which we have not read; the Crimson’s May 2003 article attributes the same figure to Professor Nowak: “Nowak says Epstein has been sponsoring his research—to the tune of $500,000—since the two met about three years ago.” Neither article describes it as a gift to Harvard.
 
 - [ ] Supported by the document as written.
 
 **4. /before-2008/**
 
-> Earlier funding of Professor Nowak. The February 2003 article says Epstein had funded Professor Nowak’s studies before he took up his post at Harvard, “to the tune of $500,000, according to New York Magazine.” The February article attributes the figure to New York Magazine, which we have not read; the Crimson’s May 2003 article attributes the same figure to Professor Nowak: “Nowak says Epstein has been sponsoring his research—to the tune of $500,000—since the two met about three years ago.” Neither article describes it as a gift to Harvard.
+> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. His spokesperson’s response is given below. An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the gifts ).
 
 - [ ] Supported by the document as written.
 
 **5. /before-2008/**
 
-> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. His spokesperson’s response is given below. An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the gifts ).
+> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said. The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above.
 
 - [ ] Supported by the document as written.
 
 **6. /before-2008/**
 
-> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said. The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above.
+> Stephen Kosslyn. The February article says: “Kosslyn has also received research money from Epstein.” It quotes an e-mail from him: “Jeffrey Epstein is one of the most intellectual people I’ve ever met,” he wrote. His later statement, that he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known, is given above .
 
 - [ ] Supported by the document as written.
 
 **7. /before-2008/**
 
-> Stephen Kosslyn. The February article says: “Kosslyn has also received research money from Epstein.” It quotes an e-mail from him: “Jeffrey Epstein is one of the most intellectual people I’ve ever met,” he wrote. This was two years before he recommended Epstein as a Visiting Fellow. His later statement, that he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known, is given above .
+> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. He later acted as one of Epstein’s lawyers; see document releases . In December 2018 he told the Crimson: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
 
 - [ ] Supported by the document as written.
 
 **8. /before-2008/**
 
-> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. He later acted as one of Epstein’s lawyers; see document releases . In December 2018 he told the Crimson: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
+> Martin Nowak. The February article says he “first met Epstein four years ago” and that the two “have formed a close friendship”. In May 2003 he told the Crimson: “He is one of the most pleasant philanthropists to deal with,” and “There are not any disadvantages to associating with him.” “He has a company. What exactly he does I don’t know,” he said of Epstein’s business. His later statements, including that he had no knowledge of Epstein’s crimes, are on the Program’s page .
 
 - [ ] Supported by the document as written.
 
 **9. /before-2008/**
 
-> Martin Nowak. The February article says he “first met Epstein four years ago” and that the two “have formed a close friendship”. In May 2003 he told the Crimson: “He is one of the most pleasant philanthropists to deal with,” and “There are not any disadvantages to associating with him.” “He has a company. What exactly he does I don’t know,” he said of Epstein’s business. His later statements, including that he had no knowledge of Epstein’s crimes, are on the Program’s page .
-
-- [ ] Supported by the document as written.
-
-**10. /before-2008/**
-
 > A pledge at a meeting with President Summers in late January 2003, reported as $30 million
 
 - [ ] Supported by the document as written.
 
-**11. /clintons-and-harvard/**
+**10. /clintons-and-harvard/**
 
 > On 7 February 2003, in an article about Epstein’s gift to Harvard, the Crimson wrote that Epstein had “forged connections with both academics and politicians”, and gave as an example that he “introduced Nowak to President Bill Clinton”. (marked as something said, not as something shown to have happened). Nowak is Professor Martin Nowak, whose work the gift supported.
 
 - [ ] Supported by the document as written.
 
-**12. /before-2008/ (Timeline: Late January 2003)**
+**11. /before-2008/ (Timeline: Late January 2003)**
 
 > A pledge at a meeting with President Summers. The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. Harvard’s 2020 report says the Crimson “and other sources” reported at the time that the gift was part of a $30 million pledge, and: “We found no Harvard record of such a pledge.” The 2003 article records no comment from Mr Summers.
 

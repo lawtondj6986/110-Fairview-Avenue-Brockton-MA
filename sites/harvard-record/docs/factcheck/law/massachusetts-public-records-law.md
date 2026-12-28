@@ -5,12 +5,12 @@
 **File:** `src/content/law/massachusetts-public-records-law.md`  
 **Page:** `/law/massachusetts-public-records-law/`  
 **Group:** Massachusetts  
-**Risk score:** 23
+**Risk score:** 76
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (12)
 
 1. The right of access is in Chapter 66 of the General Laws.
    - Flags: Other number
@@ -20,17 +20,50 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the Legislature's website.
+3. A record may be withheld if an exemption or another legally applicable privilege applies (950 CMR 32.02).
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-4. The Massachusetts General Laws were not among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+4. The Supervisor of Records' regulations say that "a records access officer may not require the requester to specify the purpose for a request except: 1. to determine whether the records are requested for a commercial purpose; or 2. to determine whether to grant a request for a fee waiver" (950 CMR 32.06(2)(h)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+5. The Supervisor of Records' regulations apply to a governmental entity, which they define as: "Any agency or municipality as defined in 950 CMR 32.02.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+6. It does not include the legislature and the judiciary." A municipality is "Cities and towns, local housing, redevelopment or similar authorities" (950 CMR 32.02).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+7. They name one private category: an agency "includes any person, corporation, association, partnership or other legal entity which receives or expends public funds for the payment or administration of pensions" of public employees (950 CMR 32.02).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+8. The regulations read do not name such institutions (950 CMR 32.02).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+9. Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the Legislature's website.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+10. The statements on the presumption of access, records access officers, how a request is made, the response time, written denials, extensions, fees, petitions to the Supervisor, notice to the Attorney General and the civil action were compared on 28 December 2026 with the Supervisor of Records' regulations, 950 CMR 32.02 to 32.04 and 32.06 to 32.09, as carried by the Legal Information Institute.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-## Links to open (1)
+11. The regulations require a written response "no later than the tenth business day following the receipt of a request" (32.06(2)(b)) and a petition to the Supervisor within 90 calendar days (32.08(1)).
+   - Flags: Deadline or period, Other number
+   - [ ] Confirmed. Source: ______
+
+12. The governing statutes, M.G.L. c. 66, c. 4, § 7, cl. 26 and c. 41, § 98F, could not be read from here.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+## Links to open (2)
 
 - [ ] https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10
+- [ ] https://www.law.cornell.edu/regulations/massachusetts/950-CMR-32-06
 
 ## Sign-off
 

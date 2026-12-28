@@ -7,19 +7,19 @@ statutes or agency pages. This register lists every sentence that makes a checka
 (a number, date, dollar threshold, deadline, legal citation, recent change or absolute claim) and every
 external link. Work from the top: the list is ordered by risk, and law explainers weigh most.
 
-**Scope:** 518 files; 264 have something to check; 723 flagged statements; 116 links.
+**Scope:** 518 files; 264 have something to check; 755 flagged statements; 118 links.
 
 | Flag | Statements |
 |---|---|
-| Legal citation | 289 |
-| Dollar amount | 19 |
+| Legal citation | 295 |
+| Dollar amount | 20 |
 | Percentage or rate | 10 |
-| Deadline or period | 16 |
-| Threshold or count | 15 |
-| Date or year | 190 |
-| Recent change (may be out of date) | 29 |
+| Deadline or period | 19 |
+| Threshold or count | 18 |
+| Date or year | 193 |
+| Recent change (may be out of date) | 30 |
 | Absolute statement | 150 |
-| Other number | 542 |
+| Other number | 571 |
 
 | # | File | Group | Statements | Links | Risk |
 |---|---|---|---|---|---|
@@ -30,9 +30,9 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | 5 | [law/fda-human-subjects-rules](law/fda-human-subjects-rules.md) | Federal | 19 | 2 | 313 |
 | 6 | [law/common-rule](law/common-rule.md) | Federal | 17 | 2 | 298 |
 | 7 | [law/phs-research-misconduct-policy](law/phs-research-misconduct-policy.md) | Federal | 16 | 2 | 268 |
-| 8 | [law/program-participation-agreement](law/program-participation-agreement.md) | Federal | 12 | 2 | 253 |
-| 9 | [law/territorial-tax-incentive-programs](law/territorial-tax-incentive-programs.md) | Other | 11 | 2 | 253 |
-| 10 | [law/trademark-nominative-fair-use](law/trademark-nominative-fair-use.md) | Federal | 12 | 2 | 229 |
+| 8 | [law/trademark-nominative-fair-use](law/trademark-nominative-fair-use.md) | Federal | 14 | 2 | 259 |
+| 9 | [law/program-participation-agreement](law/program-participation-agreement.md) | Federal | 12 | 2 | 253 |
+| 10 | [law/territorial-tax-incentive-programs](law/territorial-tax-incentive-programs.md) | Other | 11 | 2 | 253 |
 | 11 | [law/title-vi](law/title-vi.md) | Federal | 14 | 1 | 227 |
 | 12 | [law/title-ix-regulations](law/title-ix-regulations.md) | Federal | 14 | 1 | 224 |
 | 13 | [law/vawa-2013-clery-amendments](law/vawa-2013-clery-amendments.md) | Federal | 9 | 2 | 220 |
@@ -43,36 +43,36 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | 18 | [law/clia](law/clia.md) | Federal | 11 | 2 | 193 |
 | 19 | [law/clery-act](law/clery-act.md) | Federal | 10 | 2 | 190 |
 | 20 | [law/ferpa](law/ferpa.md) | Federal | 11 | 2 | 190 |
-| 21 | [law/freedom-of-information-act](law/freedom-of-information-act.md) | Federal | 10 | 2 | 175 |
-| 22 | [law/gina-title-ii](law/gina-title-ii.md) | Federal | 12 | 2 | 160 |
-| 23 | [law/bayh-dole-act](law/bayh-dole-act.md) | Federal | 10 | 2 | 151 |
-| 24 | [law/gina-title-i](law/gina-title-i.md) | Federal | 8 | 2 | 151 |
-| 25 | [law/crime-victims-rights-act](law/crime-victims-rights-act.md) | Federal | 9 | 1 | 146 |
-| 26 | [law/form-990](law/form-990.md) | Federal | 12 | 2 | 139 |
-| 27 | [law/state-genetic-privacy-laws](law/state-genetic-privacy-laws.md) | Other | 7 | 0 | 132 |
-| 28 | [law/private-foundation-rules](law/private-foundation-rules.md) | Federal | 16 | 2 | 127 |
-| 29 | [law/massachusetts-chapter-151b](law/massachusetts-chapter-151b.md) | Massachusetts | 4 | 1 | 89 |
-| 30 | [law/state-attorney-general-oversight-of-charities](law/state-attorney-general-oversight-of-charities.md) | Other | 7 | 0 | 81 |
-| 31 | [law/certificates-of-confidentiality](law/certificates-of-confidentiality.md) | Federal | 3 | 1 | 59 |
-| 32 | [guides/primer-sexual-misconduct-complaint-process](guides/primer-sexual-misconduct-complaint-process.md) | Primers | 4 | 0 | 25 |
-| 33 | [law/massachusetts-public-records-law](law/massachusetts-public-records-law.md) | Massachusetts | 4 | 1 | 23 |
-| 34 | [glossary/advisor-of-choice](glossary/advisor-of-choice.md) | Campus safety | 3 | 0 | 21 |
-| 35 | [glossary/higher-education-act](glossary/higher-education-act.md) | Law and compliance | 4 | 1 | 20 |
-| 36 | [glossary/cross-examination-title-ix](glossary/cross-examination-title-ix.md) | Campus safety | 2 | 0 | 19 |
-| 37 | [glossary/live-hearing](glossary/live-hearing.md) | Campus safety | 2 | 1 | 19 |
-| 38 | [law/defamation-and-fair-report-privilege](law/defamation-and-fair-report-privilege.md) | Other | 2 | 0 | 18 |
-| 39 | [glossary/section-117](glossary/section-117.md) | Law and compliance | 3 | 1 | 18 |
-| 40 | [glossary/title-ix](glossary/title-ix.md) | Law and compliance | 2 | 2 | 18 |
-| 41 | [glossary/decision-maker](glossary/decision-maker.md) | Campus safety | 2 | 0 | 17 |
-| 42 | [glossary/interim-measures](glossary/interim-measures.md) | Campus safety | 2 | 0 | 17 |
-| 43 | [glossary/common-rule](glossary/common-rule.md) | Law and compliance | 3 | 1 | 16 |
-| 44 | [glossary/quid-pro-quo-contribution](glossary/quid-pro-quo-contribution.md) | Law and compliance | 2 | 0 | 16 |
-| 45 | [glossary/clery-act](glossary/clery-act.md) | Campus safety | 3 | 2 | 15 |
-| 46 | [glossary/confidence-interval](glossary/confidence-interval.md) | Records and sourcing | 3 | 0 | 15 |
-| 47 | [glossary/prompt-and-equitable](glossary/prompt-and-equitable.md) | Law and compliance | 2 | 0 | 15 |
-| 48 | [guides/primer-federal-civil-rights-enforcement](guides/primer-federal-civil-rights-enforcement.md) | Primers | 2 | 0 | 15 |
-| 49 | [guides/primer-gift-acceptance-and-vetting](guides/primer-gift-acceptance-and-vetting.md) | Primers | 6 | 0 | 15 |
-| 50 | [law/upmifa](law/upmifa.md) | Other | 1 | 1 | 14 |
+| 21 | [law/massachusetts-chapter-151b](law/massachusetts-chapter-151b.md) | Massachusetts | 15 | 2 | 187 |
+| 22 | [law/freedom-of-information-act](law/freedom-of-information-act.md) | Federal | 10 | 2 | 175 |
+| 23 | [law/state-genetic-privacy-laws](law/state-genetic-privacy-laws.md) | Other | 10 | 0 | 162 |
+| 24 | [law/gina-title-ii](law/gina-title-ii.md) | Federal | 12 | 2 | 160 |
+| 25 | [law/bayh-dole-act](law/bayh-dole-act.md) | Federal | 10 | 2 | 151 |
+| 26 | [law/gina-title-i](law/gina-title-i.md) | Federal | 8 | 2 | 151 |
+| 27 | [law/crime-victims-rights-act](law/crime-victims-rights-act.md) | Federal | 9 | 1 | 146 |
+| 28 | [law/form-990](law/form-990.md) | Federal | 12 | 2 | 139 |
+| 29 | [law/private-foundation-rules](law/private-foundation-rules.md) | Federal | 16 | 2 | 127 |
+| 30 | [law/state-attorney-general-oversight-of-charities](law/state-attorney-general-oversight-of-charities.md) | Other | 10 | 0 | 114 |
+| 31 | [law/massachusetts-public-records-law](law/massachusetts-public-records-law.md) | Massachusetts | 12 | 2 | 76 |
+| 32 | [law/defamation-and-fair-report-privilege](law/defamation-and-fair-report-privilege.md) | Other | 5 | 0 | 63 |
+| 33 | [law/certificates-of-confidentiality](law/certificates-of-confidentiality.md) | Federal | 3 | 1 | 59 |
+| 34 | [law/upmifa](law/upmifa.md) | Other | 3 | 1 | 32 |
+| 35 | [guides/primer-sexual-misconduct-complaint-process](guides/primer-sexual-misconduct-complaint-process.md) | Primers | 4 | 0 | 25 |
+| 36 | [glossary/advisor-of-choice](glossary/advisor-of-choice.md) | Campus safety | 3 | 0 | 21 |
+| 37 | [glossary/higher-education-act](glossary/higher-education-act.md) | Law and compliance | 4 | 1 | 20 |
+| 38 | [glossary/cross-examination-title-ix](glossary/cross-examination-title-ix.md) | Campus safety | 2 | 0 | 19 |
+| 39 | [glossary/live-hearing](glossary/live-hearing.md) | Campus safety | 2 | 1 | 19 |
+| 40 | [glossary/section-117](glossary/section-117.md) | Law and compliance | 3 | 1 | 18 |
+| 41 | [glossary/title-ix](glossary/title-ix.md) | Law and compliance | 2 | 2 | 18 |
+| 42 | [glossary/decision-maker](glossary/decision-maker.md) | Campus safety | 2 | 0 | 17 |
+| 43 | [glossary/interim-measures](glossary/interim-measures.md) | Campus safety | 2 | 0 | 17 |
+| 44 | [glossary/common-rule](glossary/common-rule.md) | Law and compliance | 3 | 1 | 16 |
+| 45 | [glossary/quid-pro-quo-contribution](glossary/quid-pro-quo-contribution.md) | Law and compliance | 2 | 0 | 16 |
+| 46 | [glossary/clery-act](glossary/clery-act.md) | Campus safety | 3 | 2 | 15 |
+| 47 | [glossary/confidence-interval](glossary/confidence-interval.md) | Records and sourcing | 3 | 0 | 15 |
+| 48 | [glossary/prompt-and-equitable](glossary/prompt-and-equitable.md) | Law and compliance | 2 | 0 | 15 |
+| 49 | [guides/primer-federal-civil-rights-enforcement](guides/primer-federal-civil-rights-enforcement.md) | Primers | 2 | 0 | 15 |
+| 50 | [guides/primer-gift-acceptance-and-vetting](guides/primer-gift-acceptance-and-vetting.md) | Primers | 6 | 0 | 15 |
 | 51 | [glossary/heritability](glossary/heritability.md) | Genetics and biomedical research | 3 | 0 | 14 |
 | 52 | [glossary/preponderance-of-the-evidence](glossary/preponderance-of-the-evidence.md) | Law and compliance | 2 | 0 | 14 |
 | 53 | [guides/method-stating-an-absence](guides/method-stating-an-absence.md) | Research methods | 4 | 0 | 14 |

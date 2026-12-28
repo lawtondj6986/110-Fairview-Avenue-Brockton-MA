@@ -244,7 +244,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **10. /before-2008/**
 
-> Stephen Kosslyn. The February article says: “Kosslyn has also received research money from Epstein.” It quotes an e-mail from him: “Jeffrey Epstein is one of the most intellectual people I’ve ever met,” he wrote. This was two years before he recommended Epstein as a Visiting Fellow. His later statement, that he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known, is given above .
+> Stephen Kosslyn. The February article says: “Kosslyn has also received research money from Epstein.” It quotes an e-mail from him: “Jeffrey Epstein is one of the most intellectual people I’ve ever met,” he wrote. His later statement, that he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known, is given above .
 
 - [ ] Supported by the document as written.
 

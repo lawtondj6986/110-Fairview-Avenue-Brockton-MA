@@ -36,7 +36,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> He is not accused of a crime. No formal denaming request, decision on the hall or change of chair is recorded; Harvard said in July 2026 that it had received no official request. Harvard has not said he is within its review. The New York Times and the Crimson have also reported on investments he oversees for Harvard, which petitions cited; neither outlet reports that Epstein had any part in those investments, and they are not set out in this entry. The Crimson wrote in September 2026 that he “has not been accused of participating in Epstein’s crimes.” The Globe does not say that he knew he had been named in the will or ever acted as executor.
+> The New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime”. No formal denaming request, decision on the hall or change of chair is recorded; Harvard said in July 2026 that it had received no official request. Harvard has not said he is within its review. The New York Times and the Crimson have also reported on investments he oversees for Harvard, which petitions cited; neither outlet reports that Epstein had any part in those investments, and they are not set out in this entry. The Crimson wrote in September 2026 that he “has not been accused of participating in Epstein’s crimes.” The Globe does not say that he knew he had been named in the will or ever acted as executor.
 
 It records this response from you:
 

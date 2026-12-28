@@ -5,32 +5,77 @@
 **File:** `src/content/law/massachusetts-chapter-151b.md`  
 **Page:** `/law/massachusetts-chapter-151b/`  
 **Group:** Massachusetts  
-**Risk score:** 89
+**Risk score:** 187
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (15)
 
-1. Chapter 151B reaches smaller employers than the federal Title VII, which applies to employers with 15 or more employees (42 U.S.C. § 2000e(b)).
+1. The Commission's regulations say that protected class status "shall include race, color, religious creed, national origin, sex, sexual orientation, age and ancestry", and that "Qualified handicapped persons shall be deemed as members of a protected class" (804 CMR 3.01).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+2. The Commission's regulations define sexual harassment (804 CMR 3.01) as sexual advances, requests for sexual favors, and other verbal or physical conduct of a sexual nature in two situations.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+3. Chapter 151B reaches smaller employers than the federal Title VII, which applies to employers with 15 or more employees (42 U.S.C. § 2000e(b)).
    - Flags: Legal citation, Threshold or count, Other number
    - [ ] Confirmed. Source: ______
 
-2. Three questions are often discussed: whether an employer has the affirmative defense that federal law allows for harassment by a supervisor, whether individuals as well as employers can be liable under the provisions on aiding, abetting and interference, and whether damages are capped as they are under federal law (42 U.S.C. § 1981a(b)(3)).
+4. The state threshold is in the chapter's definition of employer; the Commission's regulations give it as "having six or more employees" (804 CMR 3.01).
+   - Flags: Threshold or count, Other number
+   - [ ] Confirmed. Source: ______
+
+5. The regulation's definition of employer lists "governments" and "corporations" among others and says that nonprofit corporations "which are not exclusively social are not excluded" (804 CMR 3.01).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+6. Three questions are often discussed: whether an employer has the affirmative defense that federal law allows for harassment by a supervisor, whether individuals as well as employers can be liable under the provisions on aiding, abetting and interference, and whether damages are capped as they are under federal law (42 U.S.C. § 1981a(b)(3)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-3. Chapter 151B of the Massachusetts General Laws was not among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+7. The regulations read describe the court action under section 9 as following a complaint filed with the Commission (804 CMR 1.04(12)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+8. The Commission's regulations say: "A complaint shall be filed within 300 days after the alleged unlawful conduct" (804 CMR 1.04(3)).
+   - Flags: Deadline or period, Other number
+   - [ ] Confirmed. Source: ______
+
+9. For a continuing pattern of conduct, the Commission and the courts have developed rules on when a complaint is timely (804 CMR 1.04(4)(b)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+10. If it finds probable cause, it attempts conciliation (804 CMR 1.09(1)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+11. If that fails, the issues may be certified to a public hearing when the Investigating Commissioner determines that the public interest requires it (804 CMR 1.11(1)), after which remedies may be ordered.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+12. The Commission's regulations say: "After 90 days of filing the complaint, the complainant may withdraw the complaint as of right for any reason, including removal to court pursuant to M.G.L. c. 151B, § 9 upon written notice to the Commission" (804 CMR 1.04(12)(c)).
+   - Flags: Legal citation, Deadline or period, Recent change (may be out of date), Other number
+   - [ ] Confirmed. Source: ______
+
+13. The statements on the definition of sexual harassment, the employer threshold, the filing period, continuing conduct, probable cause, conciliation, the public hearing and withdrawal to court were compared on 28 December 2026 with the Commission's regulations, 804 CMR 1.02, 1.04, 1.09, 1.11 and 3.01, as carried by the Legal Information Institute.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. The federal cross-references, 42 U.S.C. §§ 2000e(b) and 1981a(b)(3), were compared with the federal text, as the text read on 23 December 2026 stands.
+14. The prohibitions on retaliation, interference and aiding and abetting are stated in 804 CMR 3.01.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+15. The federal cross-references, 42 U.S.C. §§ 2000e(b) and 1981a(b)(3), were compared with the federal text, as the text read on 23 December 2026 stands.
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-## Links to open (1)
+## Links to open (2)
 
 - [ ] https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151B
+- [ ] https://www.law.cornell.edu/regulations/massachusetts/804-CMR-1-04
 
 ## Sign-off
 

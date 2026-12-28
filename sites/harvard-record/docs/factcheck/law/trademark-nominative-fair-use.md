@@ -5,12 +5,12 @@
 **File:** `src/content/law/trademark-nominative-fair-use.md`  
 **Page:** `/law/trademark-nominative-fair-use/`  
 **Group:** Federal  
-**Risk score:** 229
+**Risk score:** 259
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (12)
+## Statements to check (14)
 
 1. A trademark is a word, name, symbol or device used to identify a person's goods and distinguish them from those of others, and to indicate their source (15 U.S.C. § 1127).
    - Flags: Legal citation, Other number
@@ -28,7 +28,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. The statute bars the import of goods that copy a registered mark (15 U.S.C. § 1124), and its other remedies are civil actions.
+5. The statute bars the import of goods that copy or simulate a registered mark or the name of a domestic manufacturer or trader (15 U.S.C. § 1124), and its other remedies are civil actions.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
@@ -58,6 +58,14 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 12. The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117, 1125 and 1127, as the text read on 23 December 2026 stands, and with § 1124 on 27 December 2026.
    - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+13. The same sections were read again on 28 December 2026.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+14. Section 1124 also bars imports that "copy or simulate the name of any domestic manufacture, or manufacturer, or trader", which is wider than registered marks.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

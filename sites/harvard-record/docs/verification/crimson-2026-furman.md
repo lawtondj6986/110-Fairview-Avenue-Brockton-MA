@@ -22,9 +22,9 @@
 
 > On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named a new director of the Mossavar-Rahmani Center, an economist.
 
-Caveat that must travel with it: The Crimson reported that Summers did not immediately respond to a request for comment on the Bureau’s decision.
+Caveat that must travel with it: The Crimson reported that Summers did not immediately respond to a request for comment on the Bureau’s decision. The School’s own announcement, dated 30 April 2026, says the new director “will serve alongside” a co-director “who has co-led the center since 2011”; it does not mention Summers or any previous director.
 
-Also rests on: crimson-2026-nber
+Also rests on: crimson-2026-nber, hks-2026-furman-announcement
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,7 +35,7 @@ Also rests on: crimson-2026-nber
 
 **1. /document-releases/**
 
-> 30 April 2026 The Kennedy School announced a new director of the Mossavar-Rahmani Center, an economist, to serve alongside its continuing co-director.
+> 30 April 2026 The Kennedy School announced a new director of the Mossavar-Rahmani Center, an economist, to serve alongside its continuing co-director. The School’s own announcement, dated 30 April 2026, says the new director “will serve alongside” a co-director “who has co-led the center since 2011.” It does not mention Summers.
 
 - [ ] Supported by the document as written.
 

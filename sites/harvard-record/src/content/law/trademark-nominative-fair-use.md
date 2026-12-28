@@ -72,8 +72,8 @@ private arbitration policies.
 ## How it is enforced
 
 For the most part, no agency polices trademark use in the marketplace. The Patent and Trademark
-Office registers marks. The statute bars the import of goods that copy a registered mark (15 U.S.C.
-§ 1124), and its other remedies are civil actions. Owners generally enforce their rights themselves,
+Office registers marks. The statute bars the import of goods that copy or simulate a registered mark or the name of a
+domestic manufacturer or trader (15 U.S.C. § 1124), and its other remedies are civil actions. Owners generally enforce their rights themselves,
 usually first through a demand letter and then, if they choose, a civil suit. Remedies include injunctions (15
 U.S.C. § 1116) and, under § 1117, the defendant's profits, damages and, in exceptional cases,
 attorney's fees. How nominative fair use fits into a case, and who bears the burden of proof, are
@@ -94,7 +94,11 @@ not advice on any particular use. See the [About page](/about/#disclaimer) for t
 statement of independence.
 
 The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117,
-1125 and 1127, as the text read on 23 December 2026 stands, and with § 1124 on 27 December 2026. The description of nominative fair use
-in infringement cases, the three questions and the remarks on logos, disclaimers and the Patent and
-Trademark Office rest on court decisions and practice. They are not from the text read and were not
-checked.
+1125 and 1127, as the text read on 23 December 2026 stands, and with § 1124 on 27 December 2026. The
+same sections were read again on 28 December 2026. Section 1124 also bars imports that "copy or
+simulate the name of any domestic manufacture, or manufacturer, or trader", which is wider than
+registered marks. The description of nominative fair use
+in infringement cases, the three questions, the statements on commentary and criticism, and the remarks on logos,
+disclaimers, demand letters, domain-name arbitration and the Patent and Trademark Office rest on
+court decisions and practice. They are not from the text read and were not
+checked. The court decisions could not be read from here.

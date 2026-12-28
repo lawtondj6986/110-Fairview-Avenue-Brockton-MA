@@ -5,12 +5,12 @@
 **File:** `src/content/law/defamation-and-fair-report-privilege.md`  
 **Page:** `/law/defamation-and-fair-report-privilege/`  
 **Group:** Other  
-**Risk score:** 18
+**Risk score:** 63
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (5)
 
 1. The First Amendment to the Constitution sets limits that apply in every state.
    - Flags: Absolute statement
@@ -18,6 +18,18 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 2. The statements about the First Amendment were compared on 27 December 2026 with the Supreme Court's opinions in New York Times Co. v.
    - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. The statement that orders restraining publication in advance are disfavored was compared on 28 December 2026 with Nebraska Press Assn. v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+4. Stuart, 427 U.S. 539 (1976), which says that "prior restraints on speech and publication are the most serious and the least tolerable infringement on First Amendment rights." A federal statute on foreign judgments, 28 U.S.C. § 4101(1), defines defamation for its own chapter only, as a proceeding for "defamation, libel, slander, or similar claim alleging that forms of speech are false, have caused damage to reputation or emotional distress", among other things; that is broader than the description on this page.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+5. No state's law could be read from here, so it remains unconfirmed.
+   - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

@@ -85,7 +85,7 @@ Also rests on: crimson-2021-nowak
 
 **9. /program-for-evolutionary-dynamics/**
 
-> The 2021 findings concerned professional conduct, campus access and requests for endorsements.
+> Harvard Magazine reported that the policies found in 2021 to have been violated included those on professional conduct, campus access and responding to requests for endorsements; the Dean’s letter itself was not read.
 
 - [ ] Supported by the document as written.
 

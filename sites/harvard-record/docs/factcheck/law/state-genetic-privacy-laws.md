@@ -5,12 +5,12 @@
 **File:** `src/content/law/state-genetic-privacy-laws.md`  
 **Page:** `/law/state-genetic-privacy-laws/`  
 **Group:** Other  
-**Risk score:** 132
+**Risk score:** 162
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (10)
 
 1. The Genetic Information Nondiscrimination Act covers health insurance (for example 42 U.S.C. § 300gg-53) and employment (42 U.S.C. § 2000ff-1).
    - Flags: Legal citation, Other number
@@ -28,16 +28,28 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Threshold or count, Other number
    - [ ] Confirmed. Source: ______
 
-5. No state statute was among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
-   - Flags: Date or year, Absolute statement, Other number
+5. No state statute could be read from here, so the statements about state laws remain unconfirmed.
+   - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-6. The federal cross- references (42 U.S.C. §§ 300gg-53, 2000ff, 2000ff-1 and 2000e(b), 45 C.F.R. § 160.103 and 45 C.F.R.
+6. The federal cross-references (42 U.S.C. §§ 300gg-53, 2000ff, 2000ff-1 and 2000e(b), 45 C.F.R. § 160.103 and 45 C.F.R.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 7. Part 46) were compared with the federal text, as the text read on 23 December 2026 stands.
    - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+8. Two points were compared on 28 December 2026.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+9. The Equal Employment Opportunity Commission's page on genetic information discrimination gives the federal employer coverage as "15 or more employees".
+   - Flags: Threshold or count, Other number
+   - [ ] Confirmed. Source: ______
+
+10. For one state, the Massachusetts Commission Against Discrimination's regulations define an employer as one "having six or more employees" (804 CMR 3.01, as carried by the Legal Information Institute); whether that state's statute covers genetic information was not read.
+   - Flags: Threshold or count, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

@@ -14,3 +14,7 @@ G-09
 # numbers are not used again.
 N-38
 M-34
+
+# Retired on 28 December 2026: the sentence the row recorded (an officer's announced retirement) was removed from
+# /harvard-reviews/ after the fairness read of the same day, so the row no longer had a sentence on the site.
+H-49

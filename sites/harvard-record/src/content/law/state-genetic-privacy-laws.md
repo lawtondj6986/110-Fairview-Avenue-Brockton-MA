@@ -92,7 +92,14 @@ attorneys general and insurance departments often publish summaries. Because thi
 often, treat any summary, including this one, as a starting point and confirm against current law.
 See the [DNA and genetics page](/dna-genetics/) on this site.
 
-This page has not been checked against a primary text. No state statute was among the texts read in
-the check of 23 December 2026, so the statements here remain unconfirmed. The federal cross-
-references (42 U.S.C. §§ 300gg-53, 2000ff, 2000ff-1 and 2000e(b), 45 C.F.R. § 160.103 and 45 C.F.R.
-Part 46) were compared with the federal text, as the text read on 23 December 2026 stands.
+This page has not been checked against a state statute. No state statute could be read from here,
+so the statements about state laws remain unconfirmed. The federal cross-references (42 U.S.C. §§
+300gg-53, 2000ff, 2000ff-1 and 2000e(b), 45 C.F.R. § 160.103 and 45 C.F.R. Part 46) were compared
+with the federal text, as the text read on 23 December 2026 stands. The statement that the federal
+statute does not address life, disability or long-term care insurance was not confirmed: the
+Department of Health and Human Services page on the subject could not be opened. Two points were
+compared on 28 December 2026. The Equal Employment Opportunity Commission's page on genetic information
+discrimination gives the federal employer coverage as "15 or more employees". For one state, the
+Massachusetts Commission Against Discrimination's regulations define an employer as one "having six
+or more employees" (804 CMR 3.01, as carried by the Legal Information Institute); whether that
+state's statute covers genetic information was not read.

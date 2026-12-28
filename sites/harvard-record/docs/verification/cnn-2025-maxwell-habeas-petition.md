@@ -10,7 +10,7 @@
 **Original:** https://www.cnn.com/2025/12/17/politics/maxwell-habeas-corpus-petition  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Date taken from the web address; the page says it was updated on 17 December 2025. Cited for the filing of her petition. No source that could be opened reports its outcome.
+**Note on this source:** Date taken from the web address; the page says it was updated on 17 December 2025. Cited for the filing of her petition. Its outcome is cited from two wire reports of 25 August 2026 (ap-2026-maxwell-habeas-rejected and reuters-2026-maxwell-habeas-rejected).
 
 ## Before you start
 
@@ -22,11 +22,11 @@
 
 ### X-03 · Documented activity · graded A2
 
-> CNN reported that a federal appeals court ruled against Ghislaine Maxwell, that on 6 October 2025 the Supreme Court declined to hear her appeal, and, on 17 December 2025, that she had herself filed a habeas petition in the federal court in Manhattan.
+> CNN reported that a federal appeals court ruled against Ghislaine Maxwell, that on 6 October 2025 the Supreme Court declined to hear her appeal, and, on 17 December 2025, that she had herself filed a habeas petition in the federal court in Manhattan. The Associated Press, as carried by AOL on 25 August 2026, reported that a federal judge rejected the petition.
 
-Caveat that must travel with it: Her lawyer said after the Supreme Court’s decision: “But this fight isn’t over.” No source read as of 22 December 2026 reports the outcome of the petition. CNN gives no date for the appeals court’s ruling.
+Caveat that must travel with it: Her lawyer said after the Supreme Court’s decision: “But this fight isn’t over.” The Associated Press reported that the judge wrote in his ruling that her arguments “all or almost all are frivolous”, and wrote: “A request for comment was sent to lawyers who represented Maxwell in the past.” It reports no reply. Reuters, as carried by AOL the same day, reported that she “represented herself” and that a spokesman for the U.S. Attorney’s office in Manhattan “declined to comment”. The ruling itself was not read. The date of each wire report is the date AOL posted it. CNN gives no date for the appeals court’s ruling.
 
-Also rests on: cnn-2025-maxwell-supreme-court
+Also rests on: cnn-2025-maxwell-supreme-court, ap-2026-maxwell-habeas-rejected, reuters-2026-maxwell-habeas-rejected
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -37,13 +37,13 @@ Also rests on: cnn-2025-maxwell-supreme-court
 
 **1. /ghislaine-maxwell/**
 
-> Appeals. CNN reported that the federal appeals court in New York ruled against her, and that on Monday 6 October 2025 the Supreme Court declined to hear her appeal. Her lawyer said: “We’re, of course, deeply disappointed that the Supreme Court declined to hear Ghislaine Maxwell’s case,” and “But this fight isn’t over.” On 17 December 2025 CNN reported that she had filed a habeas petition in the federal court in Manhattan, without lawyers, seeking to overturn her conviction, and that the Justice Department declined to comment on it. We found no report of the outcome of that petition in the sources read.
+> Appeals. CNN reported that the federal appeals court in New York ruled against her, and that on Monday 6 October 2025 the Supreme Court declined to hear her appeal. Her lawyer said: “We’re, of course, deeply disappointed that the Supreme Court declined to hear Ghislaine Maxwell’s case,” and “But this fight isn’t over.” On 17 December 2025 CNN reported that she had filed a habeas petition in the federal court in Manhattan, without lawyers, seeking to overturn her conviction, and that the Justice Department declined to comment on it. The Associated Press, as carried by AOL on 25 August 2026, reported that a federal judge rejected the petition. It reported that the petition claimed that “exonerating information was withheld and false testimony presented at her trial”, and that the judge wrote in his ruling that her arguments “all or almost all are frivolous” and that the petition’s claims “are demonstrably meritless”. It wrote: “A request for comment was sent to lawyers who represented Maxwell in the past.” It reports no reply. Reuters, as carried by AOL the same day, reported: “Maxwell represented herself.” It reported: “A spokesman for the U.S. Attorney’s office in Manhattan, which prosecuted Maxwell, declined to comment.” The ruling itself was not read.
 
 - [ ] Supported by the document as written.
 
 **2. /ghislaine-maxwell/**
 
-> Supreme Court declined to hear her appeal, 6 October 2025; habeas petition reported 17 December 2025, outcome not found
+> Supreme Court declined to hear her appeal, 6 October 2025; habeas petition reported 17 December 2025; rejected by a federal judge, as the Associated Press reported in a copy carried by AOL on 25 August 2026
 
 - [ ] Supported by the document as written.
 

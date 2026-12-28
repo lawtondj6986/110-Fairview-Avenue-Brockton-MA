@@ -37,7 +37,7 @@ Also rests on: crimson-2001-clinton-addresses
 
 **1. /clintons-and-harvard/**
 
-> 19 November 2001 Former President Bill Clinton spoke to a crowd of over 6,000 in a speech sponsored by the Institute of Politics. University President Lawrence Summers introduced him. The Crimson called it “his first official appearance on campus since he was elected to the nation’s highest office in 1992.” (C-13)
+> 19 November 2001 Former President Bill Clinton spoke to a crowd of over 6,000 in a speech sponsored by the Institute of Politics. The Crimson called it “his first official appearance on campus since he was elected to the nation’s highest office in 1992.” (C-13)
 
 - [ ] Supported by the document as written.
 

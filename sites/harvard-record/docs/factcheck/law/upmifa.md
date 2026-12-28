@@ -5,15 +5,23 @@
 **File:** `src/content/law/upmifa.md`  
 **Page:** `/law/upmifa/`  
 **Group:** Other  
-**Risk score:** 14
+**Risk score:** 32
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (3)
 
-1. Neither the uniform act nor any state enactment of it was among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+1. Neither the uniform act nor any state enactment of it, such as M.G.L. c. 180A, could be read from here, so the statements about the Act's text remain unconfirmed.
+   - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+2. One statement, on board-designated funds, was compared on 28 December 2026 with a federal reporting instruction and not with the Act.
    - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. The Internal Revenue Service's instructions for Schedule D (Form 990), Part V, say that board-designated endowments "result from an internal designation and are generally not donor-restricted", and that "The governing board has the right to decide at any time to expend such funds."
+   - Flags: Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

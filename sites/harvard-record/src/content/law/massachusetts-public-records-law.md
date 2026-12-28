@@ -7,6 +7,8 @@ enforcedBy: "Supervisor of Records (Secretary of the Commonwealth); Massachusett
 links:
   - label: "M.G.L. c. 66, § 10"
     url: "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10"
+  - label: "Regulations (950 CMR 32.06, as carried by the Legal Information Institute)"
+    url: "https://www.law.cornell.edu/regulations/massachusetts/950-CMR-32-06"
 ---
 
 ## What it does
@@ -16,12 +18,16 @@ public records held by state and local government bodies. The right of access is
 the General Laws. The definition of public records, and the list of exemptions, is in clause 26 of
 section 7 of Chapter 4.
 
-The law starts from a presumption that government records are public. A record may be withheld only
-if a specific exemption applies, and the custodian of the record carries the burden of showing that
-it does.
+The law starts from a presumption that government records are public. A record may be withheld if an
+exemption or another legally applicable privilege applies (950 CMR 32.02). Who carries the burden of
+showing that is in the statute, which was not read.
 
 Each agency and municipality must name a records access officer. A request may be made in person, in
-writing or by email, and the requester need not give a reason. After a major revision of the law,
+writing or by email. The requester need not give a reason, with two exceptions. The Supervisor of
+Records' regulations say that "a records access officer may not require the requester to specify the
+purpose for a request except: 1. to determine whether the records are requested for a commercial
+purpose; or 2. to determine whether to grant a request for a fee waiver" (950 CMR 32.06(2)(h)).
+After a major revision of the law,
 the custodian must respond within a set number of business days. The response must either provide
 the records or explain in writing what will be withheld and why, what fees apply, and when the
 records will be produced. The law sets outer time limits for production and allows a custodian to
@@ -36,15 +42,21 @@ list for the exact wording of each exemption.
 
 ## Who it covers
 
-The law covers records made or received by officers and employees of state agencies, executive
-offices, boards, commissions and authorities, and of cities, towns, counties and districts. That
-includes public colleges and universities and municipal police departments.
+The Supervisor of Records' regulations apply to a governmental entity, which they define as: "Any
+agency or municipality as defined in 950 CMR 32.02. It includes any quasi-governmental agency that
+is considered a body politic and corporate or public instrumentality. It does not include the
+legislature and the judiciary." A municipality is "Cities and towns, local housing, redevelopment or
+similar authorities" (950 CMR 32.02). The statute's own definition was not read. Public colleges and
+universities and municipal police departments are usually described as covered; that statement is
+not from the text read.
 
 ## What it does not do
 
-The law does not apply to private organizations. A private college or university is not a government
-body, and its records are not public records under this statute. This is so even though the
-institution may receive public funds, hold a state charter, or exercise powers granted by the state.
+The regulations' definitions cover governmental entities. They name one private category: an agency
+"includes any person, corporation, association, partnership or other legal entity which receives or
+expends public funds for the payment or administration of pensions" of public employees (950 CMR
+32.02). They do not name private colleges or universities. That such an institution's records are
+not public records is the usual description; it was not confirmed from the statute.
 Massachusetts courts have addressed whether a private university's police department is covered.
 Read those decisions and the current statute for the present position.
 
@@ -55,8 +67,7 @@ appointment. The statute sets out what a log must record and which entries are w
 those details. Access to a campus police log is not access to the department's incident reports,
 investigative files or internal records.
 
-Proposals to bring private campus police more fully under the public records law have been made.
-Check whether the law has changed.
+Check whether the law on campus police records has changed.
 
 ## How it is enforced
 
@@ -71,7 +82,7 @@ when a court may award attorney's fees, costs or other relief.
 ## Common misreadings
 
 It is often assumed that a large private university in Massachusetts must answer public records
-requests. It need not. Information about such an institution reaches the public through other
+requests. The regulations read do not name such institutions (950 CMR 32.02). Information about such an institution reaches the public through other
 channels. These include filings the institution makes with government bodies (which are public
 records in the hands of the government body, subject to exemptions), federal disclosures, court
 records, and what the institution chooses to publish.
@@ -87,10 +98,18 @@ It concerns the log.
 
 Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the
 Legislature's website. The daily log requirement is in the General Laws chapter on police officers,
-not in the Public Records Law. The Secretary of the Commonwealth publishes a guide to the law. This
+not in the Public Records Law. This
 page describes the law in general terms. Confirm the citations and the current text on the
 Legislature's website before relying on details given here. See the [campus safety
 page](/campus-safety/) and the [sources page](/sources/) on this site.
 
-This page has not been checked against a primary text. The Massachusetts General Laws were not among
-the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
+The statements on the presumption of access, records access officers, how a request is made, the
+response time, written denials, extensions, fees, petitions to the Supervisor, notice to the
+Attorney General and the civil action were compared on 28 December 2026 with the Supervisor of
+Records' regulations, 950 CMR 32.02 to 32.04 and 32.06 to 32.09, as carried by the Legal Information Institute. The
+regulations require a written response "no later than the tenth business day following the receipt
+of a request" (32.06(2)(b)) and a petition to the Supervisor within 90 calendar days (32.08(1)). The
+governing statutes, M.G.L. c. 66, c. 4, § 7, cl. 26 and c. 41, § 98F, could not be
+read from here. The statements on the burden of proof, the exemptions, private universities, police
+logs, the Attorney General's power to sue, attorney's fees and the revision of the law remain
+unconfirmed.

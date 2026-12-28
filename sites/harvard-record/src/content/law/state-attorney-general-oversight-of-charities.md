@@ -98,7 +98,16 @@ provisions on public charities and on charitable solicitation, and confirm the c
 numbers and text on the legislature's website. See also the [UPMIFA](/law/upmifa/) and [Form
 990](/law/form-990/) explainers.
 
-This page has not been checked against a primary text. No state statute or court decision was among
-the texts read in the check of 23 December 2026, so the statements here remain unconfirmed. The
-federal cross-reference, 26 U.S.C. § 6104(c), was compared with the federal text, as the text read
-on 23 December 2026 stands.
+The federal cross-reference, 26 U.S.C. § 6104(c), was compared with the federal text, as the text
+read on 23 December 2026 stands. For one state, two statements were compared on 28 December 2026
+with the Massachusetts Attorney General's regulations, 940 CMR 2.01 and 2.02, as carried by the
+Legal Information Institute: that audited financial statements are required above a revenue
+threshold, and that some classes of charity need not report. As carried there, 940 CMR 2.02(2)
+applies to public charities "which received more than $100,000 in gross support and revenue during
+the fiscal year", with exceptions; the figure was not compared with the current statute. The
+exceptions to reporting in 940 CMR 2.02(1) do not name educational institutions; the first refers
+to a Treasury regulation that was not read. The governing
+statutes of any state, including M.G.L. c. 12, §§ 8 to 8M and c. 68, §§ 18 to 35, and court
+decisions could not be read from here. The statements on common-law authority, who is covered,
+public access to filings, solicitation, fiduciary oversight, the acceptance of gifts, cy pres,
+fundamental transactions, standing and remedies remain unconfirmed.

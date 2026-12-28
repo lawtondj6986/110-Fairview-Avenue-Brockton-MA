@@ -5,12 +5,12 @@
 **File:** `src/content/law/state-attorney-general-oversight-of-charities.md`  
 **Page:** `/law/state-attorney-general-oversight-of-charities/`  
 **Group:** Other  
-**Risk score:** 81
+**Risk score:** 114
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (7)
+## Statements to check (10)
 
 1. To fill that gap, the law of nearly every state gives a public official the power to represent the public's interest in charitable assets.
    - Flags: Absolute statement
@@ -32,12 +32,24 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-6. No state statute or court decision was among the texts read in the check of 23 December 2026, so the statements here remain unconfirmed.
-   - Flags: Date or year, Absolute statement, Other number
+6. The federal cross-reference, 26 U.S.C. § 6104(c), was compared with the federal text, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-7. The federal cross-reference, 26 U.S.C. § 6104(c), was compared with the federal text, as the text read on 23 December 2026 stands.
-   - Flags: Legal citation, Date or year, Other number
+7. For one state, two statements were compared on 28 December 2026 with the Massachusetts Attorney General's regulations, 940 CMR 2.01 and 2.02, as carried by the Legal Information Institute: that audited financial statements are required above a revenue threshold, and that some classes of charity need not report.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+8. As carried there, 940 CMR 2.02(2) applies to public charities "which received more than $100,000 in gross support and revenue during the fiscal year", with exceptions; the figure was not compared with the current statute.
+   - Flags: Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+9. The exceptions to reporting in 940 CMR 2.02(1) do not name educational institutions; the first refers to a Treasury regulation that was not read.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+10. The governing statutes of any state, including M.G.L. c. 12, §§ 8 to 8M and c. 68, §§ 18 to 35, and court decisions could not be read from here.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

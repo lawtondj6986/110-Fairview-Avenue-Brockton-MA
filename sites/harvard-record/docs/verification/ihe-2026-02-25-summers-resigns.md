@@ -22,9 +22,11 @@
 
 ### N-42 · Nothing on record · graded A2
 
-> Inside Higher Ed wrote on 25 February 2026, in its report of Lawrence Summers’s resignation: “Summers has not been implicated in any of Epstein’s crimes.”
+> Inside Higher Ed wrote on 25 February 2026, in its report of Lawrence Summers’s resignation: “Summers has not been implicated in any of Epstein’s crimes.” Reuters, in a factbox carried by AOL on 17 December 2026, wrote: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.”
 
-Caveat that must travel with it: The outlet’s statement as of that date. It is a statement of absence, not a finding of innocence or guilt by any authority, and later developments may not be reflected.
+Caveat that must travel with it: Each is the outlet’s statement as of its date. Each is a statement of absence, not a finding of innocence or guilt by any authority, and later developments may not be reflected. The date of the Reuters factbox is the date AOL posted it; Reuters’s own page was not read.
+
+Also rests on: reuters-2026-epstein-ties-factbox
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

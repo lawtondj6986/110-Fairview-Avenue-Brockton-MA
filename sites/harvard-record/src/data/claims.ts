@@ -854,9 +854,9 @@ export const claims: Claim[] = [
   {
     id: 'N-10', page: '/document-releases/', topic: 'Document releases',
     claim: 'On 9 March 2026 the president of the National Bureau of Economic Research confirmed that Summers was no longer affiliated with it; on 30 April 2026 the Kennedy School named a new director of the Mossavar-Rahmani Center, an economist.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-nber', 'crimson-2026-furman'],
-    caveat: 'The Crimson reported that Summers did not immediately respond to a request for comment on the Bureau’s decision.',
-    checked: '2026-12-22',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-nber', 'crimson-2026-furman', 'hks-2026-furman-announcement'],
+    caveat: 'The Crimson reported that Summers did not immediately respond to a request for comment on the Bureau’s decision. The School’s own announcement, dated 30 April 2026, says the new director “will serve alongside” a co-director “who has co-led the center since 2011”; it does not mention Summers or any previous director.',
+    checked: '2026-12-28',
   },
   {
     id: 'N-11', page: '/document-releases/', topic: 'Document releases',
@@ -1570,6 +1570,20 @@ export const claims: Claim[] = [
     checked: '2026-12-22',
   },
   {
+    id: 'P-38', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Associated Press, in a report on Ohio State University’s decision that AOL carried on 6 November 2026, wrote: “Both Ohio State and Harvard have said they could revisit the naming issue if additional information arises about Wexner.”',
+    state: 'intent', grade: 'A2', sources: ['ap-2026-osu-wexner-name'],
+    caveat: 'The Associated Press’s statement. It gives no source or date for Harvard’s statement, and the dean’s message of 17 June 2026, as the Kennedy School published it, does not contain such a statement. It wrote in the same report: “A spokesperson for Wexner declined comment.” Inside Higher Ed’s report of the same Ohio State decision is set out at P-22. The date is the date AOL posted the report; the Associated Press’s own page was not read.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'P-39', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'Harvard’s then president wrote to the Harvard community on 9 December 2021 that the Committee to Articulate Principles on Renaming had issued its final report, that he had “asked our Schools to develop their own processes for consideration of such requests”, and that “while naming buildings and other objects at Harvard is a common occurrence, removing such names should be an extraordinary one”.',
+    state: 'activity', grade: 'A1', sources: ['harvard-2021-renaming-message', 'harvard-2020-renaming-charge'],
+    caveat: 'Background on the process. The message and the committee’s charge precede the Wexner proposal and do not mention it. The charge is quoted on the page; the page that carries it prints no date, and its metadata give 26 October 2020. Harvard’s general page on denaming proposals is set out at P-28. The committee’s 2021 report was not read.',
+    checked: '2026-12-28',
+  },
+  {
     id: 'H-25', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”',
     state: 'activity', grade: 'A2', sources: ['globe-2026-dershowitz-house-testimony'],
@@ -1759,18 +1773,18 @@ export const claims: Claim[] = [
   {
     id: 'M-21', page: '/comparison/', topic: 'MIT',
     claim: 'The Tech reported that MIT’s two ad hoc committees had submitted final reports, according to an email of 11 January 2021 from the Chair of the Faculty and the Provost, that the report on gift processes “recommends instating a Gift Acceptance Committee”, and that the president had formed a group to advise on implementing the recommendations; the president had written on 3 December 2020 that implementation of a separate set of whistleblowing recommendations was “now complete or well underway.”',
-    state: 'activity', grade: 'A2', sources: ['tech-2021-committees', 'mit-2020-reif-commitments', 'mit-2022-reif-steps-down'],
-    caveat: 'A recommendation and a group to advise on implementation, as of January 2021, not completed implementation. MIT News wrote on 10 February 2022 that the recommendations of the two committees “are now being implemented”; it does not say which had been carried out (see M-22). The committees’ reports were not read.',
-    history: 'The sentence about MIT News of 10 February 2022 was added on 23 December 2026.',
-    checked: '2026-12-23',
+    state: 'activity', grade: 'A2', sources: ['tech-2021-committees', 'mit-2020-reif-commitments', 'mit-2022-reif-steps-down', 'mit-2021-final-reports-letter', 'mit-2020-draft-reports-letter', 'mit-2021-schmidt-gift-experiment'],
+    caveat: 'A recommendation and a group to advise on implementation, as of January 2021, not completed implementation. The letter of 11 January 2021 itself, on MIT’s organization chart site, says the group would advise “with a particular focus on the charge to a new Gift Acceptance Committee.” The Chair of the Faculty and the Provost had written on 10 September 2020 that “The committees were formed in October 2019”. The Provost wrote on 7 May 2021 that “President Reif has accepted recommendations 1, 2, 3, 6, and 7 (of seven) of the Fisher committee’s report”; the recommendations themselves were not read. MIT News wrote on 10 February 2022 that the recommendations of the two committees “are now being implemented”; it does not say which had been carried out. What followed is at M-22. The committees’ reports were not read; the letter of 10 September 2020 asks readers of the draft reports to “log in via the Touchstone link”.',
+    history: 'The sentence about MIT News of 10 February 2022 was added on 23 December 2026. The three letters from MIT’s organization chart site were added on 28 December 2026.',
+    checked: '2026-12-28',
   },
   {
     id: 'M-22', page: '/comparison/', topic: 'MIT',
-    claim: 'We found no MIT announcement, in the sources read, that the recommended Gift Acceptance Committee was established. MIT News wrote on 10 February 2022 that MIT had established two committees on its external engagements and on soliciting and accepting gifts, “the recommendations of which are now being implemented”; the article does not name the committee.',
-    state: 'none', grade: 'A2', sources: ['tech-2021-committees', 'tech-2026-kornbluth', 'mit-2022-reif-steps-down'],
-    caveat: 'An absence in the sources read, not proof that the committee does not exist. The statement of February 2022 is MIT’s own, made in an article about its president’s decision to step down; it does not say which recommendations had been carried out. The Tech reported in February 2026 that MIT’s president mentioned “vetting at multiple levels”, including a gift acceptance committee; no MIT document establishing it was found. A search on 23 December 2026 of the full text of 8,349 MIT News items dated 2019 to 2026 found no use of the words “Gift Acceptance Committee”, and a search of the full text of 2,766 articles of The Tech dated 2019 to 2026 found them only in the two articles cited here. MIT pages outside MIT News, where the committees’ reports may be published, were not searched.',
-    history: 'Reworded on 23 December 2026.',
-    checked: '2026-12-23',
+    claim: 'MIT’s president, L. Rafael Reif, wrote to faculty and staff on 16 February 2022: “In addition to establishing the Gift Acceptance Committee (GAC) as a standing body, we will make the following changes to MIT’s gift acceptance processes”. The letter says that MIT had established an Interim Gift Acceptance Committee in 2019, that in a six-month experiment “The IGAC reviewed about 150 gifts”, and that “The GAC will conduct an annual self-assessment, with the provost reporting annually to the faculty and Corporation.”',
+    state: 'intent', grade: 'A2', sources: ['mit-2022-reif-gift-acceptance', 'mit-2022-year-review', 'mit-2022-reif-steps-down', 'tech-2026-kornbluth'],
+    caveat: 'A correction. Until 28 December 2026 this row said that no MIT announcement had been found that the recommended committee was established. The letter speaks of “establishing the Gift Acceptance Committee (GAC) as a standing body” among the things MIT would do; it is on MIT’s organization chart site, which the searches of 23 December 2026 did not cover. MIT’s review of 2022 lists “an announcement of the future of gift acceptance for MIT” among the reports and announcements released that year. The letter states what MIT would do; nothing read shows whether the annual self-assessments or the provost’s reports were made. It gives no gift thresholds in figures and names no donor. It describes the interim committee as “comprising the provost (as chair), vice president for research, and executive vice president and treasurer”. The letter of 10 January 2020 (M-20) describes a process overseen by the provost, the vice president for research and the “vice president for finance”, and names no committee; the sources read do not say whether the two descriptions are of the same body. MIT News wrote on 10 February 2022 that the recommendations of the two committees “are now being implemented”, without naming the committee. The Tech reported in February 2026 that MIT’s president mentioned “vetting at multiple levels”, including a gift acceptance committee. The committees’ reports were not read.',
+    history: 'Reworded on 23 December 2026. Corrected on 28 December 2026: the row had recorded an absence, and a letter of 16 February 2022 that speaks of establishing the committee as a standing body was then read.',
+    checked: '2026-12-28',
   },
   {
     id: 'B-36', page: '/before-2008/', topic: 'Access',
@@ -2018,10 +2032,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'N-35', page: '/document-releases/', topic: 'Document releases',
-    claim: 'CNN reported on 25 December 2026 that the Justice Department declined to deliver, by 24 December, records about Epstein that Representative Robert Garcia, the incoming chair of the House Oversight Committee, had requested, and that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them.',
-    state: 'activity', grade: 'A2', sources: ['cnn-2026-doj-oversight-records-deadline'],
-    caveat: 'CNN’s account of an exchange of letters; the letters were not read. As CNN reports it, the Department’s reply said the files had been available to members of Congress un-redacted for months in a reading room at the Department. Each side also criticised the other; those remarks are not set out here. The article reports no new public release of documents and does not mention Harvard.',
-    checked: '2026-12-27',
+    claim: 'CNN reported on 25 December 2026 that the Justice Department declined to deliver, by 24 December, records about Epstein that Representative Robert Garcia, the incoming chair of the House Oversight Committee, had requested, and that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them. NBC News, in an article carried by AOL on 25 December 2026, reported that the Associate Attorney General wrote in a letter to Garcia that the Department had “not refused to comply with its legal obligations to produce the Epstein files”, and quoted a statement by Garcia: “This Christmas, Trump’s Department of Justice has signaled a clear intent to double down on its illegal White House cover-up”. The Guardian, in an article carried by AOL on 26 December 2026, wrote that “No new files have been uploaded to the Justice Department’s Epstein library since the new law was passed earlier this month”.',
+    state: 'activity', grade: 'A2', sources: ['cnn-2026-doj-oversight-records-deadline', 'nbc-2026-epstein-law-doj-garcia', 'guardian-2026-doj-no-new-files'],
+    caveat: 'The outlets’ accounts of an exchange of letters; the letters were not read. As CNN reports it, the Department’s reply said the files had been available to members of Congress un-redacted for months in a reading room at the Department. One quoted statement from each side is given, as NBC News reports them; each is that side’s characterisation and not a finding. Other remarks each side made about the other are not set out here. The Guardian’s sentence is its own statement as of 26 December 2026. The dates of the NBC News and Guardian articles are the dates AOL posted them; the outlets’ own pages were not read. None of the three articles mentions Harvard.',
+    checked: '2026-12-28',
   },
   {
     id: 'N-36', page: '/document-releases/', topic: 'Document releases',
@@ -2187,10 +2201,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'X-03', page: '/ghislaine-maxwell/', topic: 'Document releases',
-    claim: 'CNN reported that a federal appeals court ruled against Ghislaine Maxwell, that on 6 October 2025 the Supreme Court declined to hear her appeal, and, on 17 December 2025, that she had herself filed a habeas petition in the federal court in Manhattan.',
-    state: 'activity', grade: 'A2', sources: ['cnn-2025-maxwell-supreme-court', 'cnn-2025-maxwell-habeas-petition'],
-    caveat: 'Her lawyer said after the Supreme Court’s decision: “But this fight isn’t over.” No source read as of 22 December 2026 reports the outcome of the petition. CNN gives no date for the appeals court’s ruling.',
-    checked: '2026-12-22',
+    claim: 'CNN reported that a federal appeals court ruled against Ghislaine Maxwell, that on 6 October 2025 the Supreme Court declined to hear her appeal, and, on 17 December 2025, that she had herself filed a habeas petition in the federal court in Manhattan. The Associated Press, as carried by AOL on 25 August 2026, reported that a federal judge rejected the petition.',
+    state: 'activity', grade: 'A2', sources: ['cnn-2025-maxwell-supreme-court', 'cnn-2025-maxwell-habeas-petition', 'ap-2026-maxwell-habeas-rejected', 'reuters-2026-maxwell-habeas-rejected'],
+    caveat: 'Her lawyer said after the Supreme Court’s decision: “But this fight isn’t over.” The Associated Press reported that the judge wrote in his ruling that her arguments “all or almost all are frivolous”, and wrote: “A request for comment was sent to lawyers who represented Maxwell in the past.” It reports no reply. Reuters, as carried by AOL the same day, reported that she “represented herself” and that a spokesman for the U.S. Attorney’s office in Manhattan “declined to comment”. The ruling itself was not read. The date of each wire report is the date AOL posted it. CNN gives no date for the appeals court’s ruling.',
+    checked: '2026-12-28',
   },
   {
     id: 'X-04', page: '/ghislaine-maxwell/', topic: 'Document releases',
@@ -2417,13 +2431,6 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['crimson-2025-ed-records-request', 'crimson-2026-foreign-funding-breakdown'],
     caveat: 'An allegation by the Department, not a finding. The agreement referred to is the one with which, in the Crimson’s account, the inquiry of 2020 ended (row H-47). The article does not mention Epstein. It records no response from Harvard and does not say whether Harvard was asked for one. The Department’s letter and press release were not read. The statement that no outcome is reported is an absence in the Crimson articles searched on 23 December 2026 and in the Crimson’s issues of 20 to 27 December 2026, searched on 27 December 2026, not a statement that there was no outcome. The only other source searched was Inside Higher Ed: its pages changed from 18 to 27 December 2026, the latest of them dated 23 December, and one article of 3 December 2026 on the disclosure of foreign funding do not mention Section 117 in connection with Harvard. The latest Crimson article found that refers to the request, published in September 2026, says only that the Department “sent Harvard a new records request in 2025, alleging that the University’s disclosures were “incomplete and inaccurate.””',
     checked: '2026-12-27',
-  },
-  {
-    id: 'H-49', page: '/harvard-reviews/', topic: 'Harvard reviews',
-    claim: 'The Crimson reported on 30 November 2023 that Diane Lopez, Harvard’s Vice President and General Counsel and the first-named author of the 2020 report, had announced that she “will retire at the end of February” after 30 years as an attorney for the University.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2023-lopez-retires'],
-    caveat: 'The February is that of 2024. The article reports an announcement; no later report of the retirement itself was read. This site draws no inference from the retirement. The article is dated by its page’s metadata; its web address is dated 1 December 2023.',
-    checked: '2026-12-23',
   },
   {
     id: 'A-20', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
@@ -2767,9 +2774,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'N-42', page: '/document-releases/', topic: 'Document releases',
-    claim: 'Inside Higher Ed wrote on 25 February 2026, in its report of Lawrence Summers’s resignation: “Summers has not been implicated in any of Epstein’s crimes.”',
-    state: 'none', grade: 'A2', sources: ['ihe-2026-02-25-summers-resigns'],
-    caveat: 'The outlet’s statement as of that date. It is a statement of absence, not a finding of innocence or guilt by any authority, and later developments may not be reflected.',
+    claim: 'Inside Higher Ed wrote on 25 February 2026, in its report of Lawrence Summers’s resignation: “Summers has not been implicated in any of Epstein’s crimes.” Reuters, in a factbox carried by AOL on 17 December 2026, wrote: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.”',
+    state: 'none', grade: 'A2', sources: ['ihe-2026-02-25-summers-resigns', 'reuters-2026-epstein-ties-factbox'],
+    caveat: 'Each is the outlet’s statement as of its date. Each is a statement of absence, not a finding of innocence or guilt by any authority, and later developments may not be reflected. The date of the Reuters factbox is the date AOL posted it; Reuters’s own page was not read.',
     checked: '2026-12-28',
   },
   {

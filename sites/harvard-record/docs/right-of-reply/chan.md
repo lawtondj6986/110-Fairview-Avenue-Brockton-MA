@@ -36,7 +36,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> One outlet. The record does not show that the lunch took place, or any gift, payment or business between him and Epstein. He is not accused of wrongdoing. Harvard has not said he is within its review.
+> One outlet. The record does not show that the lunch took place, or any gift, payment or business between him and Epstein. The Crimson does not report any wrongdoing by him. Harvard has not said he is within its review.
 
 It records this response from you:
 

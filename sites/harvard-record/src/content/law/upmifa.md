@@ -99,6 +99,10 @@ is the version in your state's code. An institution's audited financial statemen
 endowment and spending policy in the notes. See the [donor pathways page](/donor-pathways/) and the
 [glossary](/glossary/) on this site.
 
-This page has not been checked against a primary text. Neither the uniform act nor any state
-enactment of it was among the texts read in the check of 23 December 2026, so the statements here
-remain unconfirmed.
+This page has not been checked against the Act. Neither the uniform act nor any state enactment of
+it, such as M.G.L. c. 180A, could be read from here, so the statements about the Act's text remain
+unconfirmed. One statement, on board-designated funds, was compared on 28 December 2026 with a
+federal reporting instruction and not with the Act. The Internal Revenue Service's instructions for
+Schedule D (Form 990), Part V, say that board-designated endowments "result from an internal
+designation and are generally not donor-restricted", and that "The governing board has the right to
+decide at any time to expend such funds."
