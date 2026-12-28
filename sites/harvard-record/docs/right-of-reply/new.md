@@ -88,6 +88,11 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: A plan stated in a funding proposal. The article does not say that Mr Clinton was interviewed, that he knew of the proposal or that he knew who was to pay for it, and it records no comment from him. The sources checked do not say that the $500,000 contribution was made (N-15). Professor New’s statements, and the Crimson’s reports that she did not respond, are at N-16. The other people the proposal named are not listed here.
    - Source: Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/
 
+9. (Row N-47) The Boston Globe reported in February 2026, from the Justice Department files, that in a November 2014 email exchange about Elisa New’s project Epstein asked Lawrence Summers, her husband, whether Harvard would accept his donation, and that Summers suggested funding options outside Harvard, writing that even “asking will generate much discussion and people who don’t like Lisa and me will go to town.”
+   - The site classes this as: “Documented activity”.
+   - It adds this caveat: One newspaper’s reading of released emails, which were not read for this site. The Globe reported that Summers declined to answer its questions about his financial and personal relationship with Epstein. The sources checked do not say that the $500,000 contribution discussed in 2014 was made (N-15). Professor New’s statements are at N-16.
+   - Source: Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/
+
 The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/clintons-and-harvard/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.

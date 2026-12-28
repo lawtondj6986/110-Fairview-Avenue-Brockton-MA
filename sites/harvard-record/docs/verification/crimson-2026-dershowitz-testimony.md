@@ -22,7 +22,7 @@
 
 > In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
 
-Caveat that must travel with it: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.
+Caveat that must travel with it: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. The sources searched to 27 December 2026 do not report that either man has testified (latest report: 1 September 2026, about Professor Dershowitz only; N-20). The Oversight inquiry is not a review of Harvard.
 
 Also rests on: crimson-2026-house-testimony
 

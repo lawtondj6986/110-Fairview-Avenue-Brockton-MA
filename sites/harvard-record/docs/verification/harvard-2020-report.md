@@ -427,7 +427,7 @@ Also rests on: bacow-2020, crimson-2020-report
 
 > Harvard’s 2020 report says: “No formal record was made of President Faust’s decision”, and “we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It says that afterwards “the development office sent mixed signals on the subject.”
 
-Caveat that must travel with it: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money. Report, pp. 10 and 13.
+Caveat that must travel with it: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money. Report, pp. 10 to 11 and 13.
 
 Also rests on: hm-2026-nowak
 
@@ -568,7 +568,7 @@ Also rests on: crimson-2026-rugby
 
 ### R-01 · Documented activity · graded A1
 
-> On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.
+> On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University. The General Counsel’s letter of May 2020 says that in it he asked for a further review of Epstein’s donations and a review of the circumstances of his appointment as a Visiting Fellow. The President’s own letter of May 2020 says he requested the full review in September, following a partial review of the donations.
 
 Caveat that must travel with it: The report gives the same date for the message and says the General Counsel then engaged outside counsel (p. 2).
 
@@ -674,7 +674,7 @@ Also rests on: raskin-2026, crimson-2026-raskin
 
 > Harvard’s 2020 report says that Epstein’s accountant and other staff “played a role in facilitating the Black donations”, acting as an intermediary between Professors Nowak and Church and the donor. The cover letter says that for one of the two introduced donors the review established that Epstein or his associates helped to facilitate the gift transactions.
 
-Caveat that must travel with it: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, p. 15.
+Caveat that must travel with it: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, pp. 14 to 15.
 
 Also rests on: bacow-2020, hm-2020-report
 
@@ -711,7 +711,7 @@ Caveat that must travel with it: A statement of absence across the sources revie
 
 > Epstein was arrested in 2006 and convicted in 2008. Harvard’s 2020 report dates his guilty plea to 30 June 2008 and says: “In August 2008, Epstein received an 18-month sentence after he pleaded guilty to charges involving solicitation of minors for prostitution. He was released in 2009, and was required to register as a Level III sex offender in Florida and New York.” The Crimson gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18.
 
-Caveat that must travel with it: Report, pp. 4 and 10 (footnote 7). Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The report gives June for the plea and August for the sentence and does not explain the interval. A development office memorandum of 2013 that it quotes refers to “a 13-month prison term”. On the date of the arrest see B-28.
+Caveat that must travel with it: Report, pp. 4 and 10 (footnote 7). Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The report gives June for the plea and August for the sentence and does not explain the interval. A development office memorandum of 2013 that it quotes refers to “a 13-month prison term” (p. 11). On the date of the arrest see B-28.
 
 Also rests on: bacow-2020, crimson-2020-report, harvard-2019-bacow
 
@@ -932,7 +932,7 @@ Also rests on: crimson-2020-05-13-hks-fellows
 
 > Harvard’s 2020 report gives a table of the “Likely Number of Visits” by Epstein to the Program’s offices in each year: four in 2010, five in 2011, two in 2012, three in 2013, four in 2014, eight in 2015, nine in 2016, five in 2017 and six in 2018.
 
-Caveat that must travel with it: The report’s own heading calls these likely numbers; it says the records are not precise and that it could not identify visits between 2003 and 2009. The report states the total only as “more than 40”; this site does not print a sum. Report, p. 18.
+Caveat that must travel with it: The report’s own heading calls these likely numbers; it says the records are not precise and that it could not identify visits between 2003 and 2009. The report states the total only as “more than 40”; this site does not print a sum. Report, pp. 17 to 18.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -2263,7 +2263,7 @@ Caveat that must travel with it: This is the only place where the report mention
 
 **183. /before-2008/ (Timeline: 12 September 2006)**
 
-> The Gift Policy Committee discusses Epstein. Harvard’s 2020 report says Epstein was discussed at a regular meeting of the Gift Policy Committee on this date. The minutes do not describe the discussion or mention his name. None of the members the review spoke to recalled a discussion of a possible gift; several recalled a discussion of his access to an office and a telephone at Harvard and his status as a Visiting Fellow.
+> The Gift Policy Committee discusses Epstein. Harvard’s 2020 report says Epstein was discussed at a regular meeting of the Gift Policy Committee on this date. The minutes do not describe the discussion or mention his name. A copy of the agenda kept by the Vice President for Alumni Affairs and Development contains a prompt for her to discuss a possible gift from him, and some members’ notes indicate that the Committee discussed the pending charges. None of the members the review spoke to recalled a discussion of a possible gift; several recalled a discussion of his access to an office and a telephone at Harvard and his status as a Visiting Fellow.
 
 - [ ] Supported by the document as written.
 
@@ -2275,7 +2275,7 @@ Caveat that must travel with it: This is the only place where the report mention
 
 **185. /before-2008/ (Timeline: 2007 to 2008)**
 
-> Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts. The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.
+> Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts. The report says Epstein “pleaded guilty to charges involving solicitation of minors for prostitution”, and dates the plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. President Lawrence Bacow wrote in September 2019 that Harvard “specifically rejected a gift from Epstein following his conviction in 2008.” The report found that no gifts were accepted after the conviction.
 
 - [ ] Supported by the document as written.
 

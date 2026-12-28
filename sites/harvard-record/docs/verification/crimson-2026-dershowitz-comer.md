@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Cited only for the committee’s request and Mr Dershowitz’s response. The article also repeats a withdrawn allegation that this site does not report. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.
+**Note on this source:** Cited only for the committee’s request, Mr Dershowitz’s response, and the Crimson’s statement that he was never charged with wrongdoing related to Epstein. The article also repeats a withdrawn allegation that this site does not report. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.
 
 ## Before you start
 

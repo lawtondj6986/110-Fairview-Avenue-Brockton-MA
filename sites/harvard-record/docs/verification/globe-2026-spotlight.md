@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (13)
+## Ledger claims resting on this source (14)
 
 ### A-11 · Documented activity · graded A2
 
@@ -57,7 +57,7 @@ Also rests on: cnn-2026-donations
 
 ### H-18 · Documented activity · graded A2
 
-> On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted, and added that he had announced that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.
+> On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted, and added that he had announced that he would retire at the end of the academic year; the same day the Crimson reported that Harvard had placed Professor Martin Nowak on paid leave and that the Faculty of Arts and Sciences would conduct a formal investigation.
 
 Caveat that must travel with it: Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. In a statement to the Boston Globe, in its article of 25 February 2026, he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”
 
@@ -177,6 +177,17 @@ Also rests on: stat-2026-tissue, globe-2026-church-tissue, cnn-2026-donations
 Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes, and the 2003 articles do not say that any of these people knew of them. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2026-hms-rating, crimson-2025-summers-emails, crimson-2026-wexner-reacts
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### N-47 · Documented activity · graded A2
+
+> The Boston Globe reported in February 2026, from the Justice Department files, that in a November 2014 email exchange about Elisa New’s project Epstein asked Lawrence Summers, her husband, whether Harvard would accept his donation, and that Summers suggested funding options outside Harvard, writing that even “asking will generate much discussion and people who don’t like Lisa and me will go to town.”
+
+Caveat that must travel with it: One newspaper’s reading of released emails, which were not read for this site. The Globe reported that Summers declined to answer its questions about his financial and personal relationship with Epstein. The sources checked do not say that the $500,000 contribution discussed in 2014 was made (N-15). Professor New’s statements are at N-16.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -331,7 +342,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **25. /harvard-reviews/ (Timeline: 25 February 2026)**
 
-> A resignation, a planned retirement and a paid leave are announced. Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted. It said in addition that he had announced that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes.”
+> A resignation, a planned retirement and a paid leave are announced. Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted. It said in addition that he had announced that he would retire at the end of the academic year. The Crimson reported the same day that Harvard had placed Professor Nowak on paid leave and that the Faculty of Arts and Sciences would conduct a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes.”
 
 - [ ] Supported by the document as written.
 

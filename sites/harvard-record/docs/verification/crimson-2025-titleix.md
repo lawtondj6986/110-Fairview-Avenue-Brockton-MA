@@ -16,9 +16,19 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (0)
+## Ledger claims resting on this source (1)
 
-_None. This source is used for context or corroboration only._
+### S-30 · Documented activity · graded A2
+
+> The Crimson reported in February 2025 that Harvard had removed “harassment based on sexual orientation and/or gender identity” from the definition of sexual harassment in its Interim Title IX Sexual Harassment Policy, to abide by President Trump’s executive order of 20 January 2025, and that such harassment remains prohibited under its Interim Other Sexual Misconduct Policy.
+
+Caveat that must travel with it: Read through the Crimson; neither policy was read. The Crimson reported that a footnote added to the Title IX policy on 4 February 2025 points to the other policy. It also reported that a federal judge had struck down the previous administration’s Title IX rules on 9 January 2025, and that, according to the University’s Title IX coordinator, revisions Harvard had prepared in accordance with those rules were never implemented. The coordinator wrote that the other policy “maintains protections for our community that are consistent with other laws and policies, including Massachusetts state law.” The article does not mention Epstein.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (1)
 
 **1. /campus-safety/**

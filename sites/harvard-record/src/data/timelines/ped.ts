@@ -59,7 +59,7 @@ export const ped: TimelineEvent[] = [
     cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 11–12' }, { id: 'bacow-2020' }],
   },
   {
-    date: '2013 to 2014', iso: '2014',
+    date: '2013 to 2014', iso: '2013',
     title: 'Program website carries a page about Epstein',
     body: 'The report found that in 2013 Epstein’s publicist asked the Program to post links to his foundations’ websites on its Harvard website, and in 2014 asked Professor Nowak to feature Epstein in a full page, and that Professor Nowak approved each request. It says one of the linked sites falsely stated that Epstein’s foundation had given Harvard $35 million. In October 2014 sexual assault survivor advocates contacted the Program and President Faust’s office about the page, and the Program took it down. The report found no evidence that University or Faculty leadership knew about the postings. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report.',
     kind: 'access', state: 'verified',
@@ -68,16 +68,16 @@ export const ped: TimelineEvent[] = [
   {
     date: 'March 2015', iso: '2015-03',
     title: 'A meeting at the Program’s office, as reported in 2023',
-    body: 'The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met Professor Nowak and other academics in March 2015. That part is second-hand: the Journal’s report was not read, and the Crimson wrote: “The Journal could not verify whether all scheduled meetings actually occurred.” The Crimson also reported that one participant, a scholar at other universities, confirmed to it that the meeting took place at Professor Nowak’s Harvard office at 1 Brattle Square. The article reports no gift, payment or wrongdoing by that participant; he is named, with his response, in the section on access. Professor Nowak did not respond to the Crimson’s request for comment for that article. A University spokesperson declined to comment and referred the Crimson to the 2020 report.',
+    body: 'The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met Professor Nowak and other academics in March 2015. That part is second-hand: the Journal’s report was not read, and the Crimson wrote: “The Journal could not verify whether all scheduled meetings actually occurred.” The Crimson also reported that one participant, a scholar at other universities, confirmed to it that the meeting took place at Professor Nowak’s Harvard office at 1 Brattle Square. The article reports no gift, payment or wrongdoing by that participant; he is named, with his response, in <a href="/program-for-evolutionary-dynamics/#access-march-2015">the account of that meeting on the page about the Program for Evolutionary Dynamics</a>. Professor Nowak did not respond to the Crimson’s request for comment for that article. A University spokesperson declined to comment and referred the Crimson to the 2020 report.',
     kind: 'access', state: 'activity',
     cites: [{ id: 'crimson-2023-nowak-chomsky' }],
   },
   {
     date: '12 September 2019', iso: '2019-09-12',
     title: 'Harvard’s President asks for a review',
-    body: 'President Lawrence Bacow issued a message to the Harvard community about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.',
+    body: 'President Lawrence Bacow issued a message to the Harvard community about Epstein’s relationship with the University. He wrote that he had asked two weeks earlier for a review of Epstein’s donations, that it was continuing, and that Harvard was seeking to learn more about Epstein’s appointment as a Visiting Fellow. The General Counsel’s letter of May 2020 describes the message as asking for a further review of the donations and a review of the circumstances of that appointment. The President’s own letter of May 2020 says he requested the full review “in September following a partial review of his donations to Harvard”.',
     kind: 'response', state: 'activity',
-    cites: [{ id: 'bacow-2020' }],
+    cites: [{ id: 'harvard-2019-bacow' }, { id: 'bacow-2020' }],
   },
   {
     date: '1 May 2020', iso: '2020-05-01',

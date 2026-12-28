@@ -24,7 +24,7 @@
 
 > The Crimson reported, from Justice Department records, that Farkas and Epstein exchanged nearly 2,000 emails over more than a decade, had a business partnership in a Virgin Islands marina and visited each other’s properties; Farkas said his connections to Epstein were “professional, not personal” and that there has never been any allegation or evidence of wrongdoing by him.
 
-Caveat that must travel with it: Newspaper reporting of released records. Other Crimson articles say “thousands” of emails. He is not accused of a crime. He also wrote: “I regret my association with Mr. Epstein and condemn his crimes.”
+Caveat that must travel with it: Newspaper reporting of released records. Other Crimson articles say “thousands” of emails. The Crimson reported on 11 February 2026 that in a 2018 exchange he told Epstein he considered himself to be “amongst your best friends”; his statement quoted here was published on 1 February 2026, before that article. He is not accused of a crime. He also wrote: “I regret my association with Mr. Epstein and condemn his crimes.”
 
 Also rests on: crimson-2026-hpt-resignation
 

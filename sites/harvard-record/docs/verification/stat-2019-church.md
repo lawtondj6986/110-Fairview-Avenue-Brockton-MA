@@ -50,7 +50,7 @@ Also rests on: harvard-2020-report
 
 > George Church told STAT in August 2019: “I certainly apologize for my poor awareness and judgment”, about meetings and phone calls with Epstein after the 2008 conviction.
 
-Caveat that must travel with it: Article date is taken from its URL.
+Caveat that must travel with it: STAT reported that he said he met Epstein in 2006, that he confirmed having six phone calls and meetings with him in 2014, and that he said he met him “several times” in each year after that. More of what he said in the interview is at G-28. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein. The article’s date is taken from its web address.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

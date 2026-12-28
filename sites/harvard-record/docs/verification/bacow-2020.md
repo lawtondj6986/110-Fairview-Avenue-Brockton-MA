@@ -454,7 +454,7 @@ Also rests on: harvard-2020-report
 
 ### R-01 · Documented activity · graded A1
 
-> On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.
+> On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University. The General Counsel’s letter of May 2020 says that in it he asked for a further review of Epstein’s donations and a review of the circumstances of his appointment as a Visiting Fellow. The President’s own letter of May 2020 says he requested the full review in September, following a partial review of the donations.
 
 Caveat that must travel with it: The report gives the same date for the message and says the General Counsel then engaged outside counsel (p. 2).
 
@@ -521,7 +521,7 @@ Also rests on: harvard-2020-report, hm-2020-report
 
 > Harvard’s 2020 report says that Epstein’s accountant and other staff “played a role in facilitating the Black donations”, acting as an intermediary between Professors Nowak and Church and the donor. The cover letter says that for one of the two introduced donors the review established that Epstein or his associates helped to facilitate the gift transactions.
 
-Caveat that must travel with it: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, p. 15.
+Caveat that must travel with it: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, pp. 14 to 15.
 
 Also rests on: harvard-2020-report, hm-2020-report
 
@@ -547,7 +547,7 @@ Also rests on: cnn-2026-donations, harvard-2020-report
 
 > Epstein was arrested in 2006 and convicted in 2008. Harvard’s 2020 report dates his guilty plea to 30 June 2008 and says: “In August 2008, Epstein received an 18-month sentence after he pleaded guilty to charges involving solicitation of minors for prostitution. He was released in 2009, and was required to register as a Level III sex offender in Florida and New York.” The Crimson gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18.
 
-Caveat that must travel with it: Report, pp. 4 and 10 (footnote 7). Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The report gives June for the plea and August for the sentence and does not explain the interval. A development office memorandum of 2013 that it quotes refers to “a 13-month prison term”. On the date of the arrest see B-28.
+Caveat that must travel with it: Report, pp. 4 and 10 (footnote 7). Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The report gives June for the plea and August for the sentence and does not explain the interval. A development office memorandum of 2013 that it quotes refers to “a 13-month prison term” (p. 11). On the date of the arrest see B-28.
 
 Also rests on: harvard-2020-report, crimson-2020-report, harvard-2019-bacow
 
@@ -1074,7 +1074,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **78. /program-for-evolutionary-dynamics/ (Timeline: 12 September 2019)**
 
-> Harvard’s President asks for a review. President Lawrence Bacow issued a message to the Harvard community about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.
+> Harvard’s President asks for a review. President Lawrence Bacow issued a message to the Harvard community about Epstein’s relationship with the University. He wrote that he had asked two weeks earlier for a review of Epstein’s donations, that it was continuing, and that Harvard was seeking to learn more about Epstein’s appointment as a Visiting Fellow. The General Counsel’s letter of May 2020 describes the message as asking for a further review of the donations and a review of the circumstances of that appointment. The President’s own letter of May 2020 says he requested the full review “in September following a partial review of his donations to Harvard”.
 
 - [ ] Supported by the document as written.
 
@@ -1128,7 +1128,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **87. /before-2008/ (Timeline: 2007 to 2008)**
 
-> Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts. The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.
+> Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts. The report says Epstein “pleaded guilty to charges involving solicitation of minors for prostitution”, and dates the plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. President Lawrence Bacow wrote in September 2019 that Harvard “specifically rejected a gift from Epstein following his conviction in 2008.” The report found that no gifts were accepted after the conviction.
 
 - [ ] Supported by the document as written.
 

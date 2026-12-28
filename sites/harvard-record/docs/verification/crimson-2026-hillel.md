@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/2/1/epstein-hillel-donations/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Used for the 2010–11 solicitations and Hillel’s statement. The article relays a second-hand allegation about a deceased former dean that this site does not repeat.
+**Note on this source:** Used for the 2010–11 solicitations and Hillel’s statement, for its account of the $2 million donation from Mr Wexner in 1991 and of Epstein’s own $50,000, and for the year of Mr Rosovsky’s death. The article relays a second-hand allegation about a deceased former dean that this site does not repeat.
 
 ## Before you start
 
@@ -24,7 +24,7 @@
 
 > The Crimson reported, from Justice Department emails, that former leaders of Harvard Hillel solicited donations from Epstein in 2010 and 2011; Hillel’s executive director said it regretted the contact and had since revised its ethics standards.
 
-Caveat that must travel with it: The article does not report that any gift resulted. Hillel’s executive director said that those involved had not been affiliated with Hillel “for over a decade”. On the 1990s building gift, Hillel’s executive director said in 2019 that it was donated by Mr Wexner and his wife and facilitated by Epstein (P-33); Crimson articles give $2 million in 1991 and a $3.6 million building completed in 1994.
+Caveat that must travel with it: The article does not report that any gift resulted. Hillel’s executive director said that those involved had not been affiliated with Hillel “for over a decade”. The article also reports that Henry Rosovsky, a former dean of the Faculty of Arts and Sciences who died in 2022, was scheduled to meet Epstein at least four times in Cambridge between 2011 and 2013, and that he e-mailed Epstein after a meeting of April 2012; apart from that meeting it does not say which of the scheduled meetings took place, it records no comment made for him, and the records were not seen. On the 1990s building gift, Hillel’s executive director said in 2019 that it was donated by Mr Wexner and his wife and facilitated by Epstein (P-33); Crimson articles give $2 million in 1991 and a $3.6 million building completed in 1994.
 
 Also rests on: crimson-2019-wexner-hillel
 

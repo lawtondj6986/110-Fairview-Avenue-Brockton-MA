@@ -55,7 +55,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 2. (Row R-09) George Church told STAT in August 2019: “I certainly apologize for my poor awareness and judgment”, about meetings and phone calls with Epstein after the 2008 conviction.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: Article date is taken from its URL.
+   - It adds this caveat: STAT reported that he said he met Epstein in 2006, that he confirmed having six phone calls and meetings with him in 2014, and that he said he met him “several times” in each year after that. More of what he said in the interview is at G-28. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein. The article’s date is taken from its web address.
    - Source: Biologist George Church apologizes for contacts with Jeffrey Epstein (STAT, 2019) https://www.statnews.com/2019/08/05/citing-nerd-tunnel-vision-biologist-george-church-apologizes-for-contacts-with-jeffrey-epstein/
 
 3. (Row D-09) CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
@@ -150,7 +150,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 21. (Row D-10) Harvard’s 2020 report says that Epstein’s accountant and other staff “played a role in facilitating the Black donations”, acting as an intermediary between Professors Nowak and Church and the donor. The cover letter says that for one of the two introduced donors the review established that Epstein or his associates helped to facilitate the gift transactions.
    - The site classes this as: “Official finding”.
-   - It adds this caveat: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, p. 15.
+   - It adds this caveat: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, pp. 14 to 15.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
 
 22. (Row D-12) CNN reported that Harvard’s 2020 report concluded development staff were aware that Epstein was indirectly orchestrating millions of dollars in donations between 2010 and 2015 and continued to invite him to campus events.

@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (12)
+## Ledger claims resting on this source (13)
 
 ### M-01 · Documented activity · graded A1
 
@@ -168,6 +168,19 @@ Also rests on: mit-2019-reif-letter-0909, mit-2019-updates-1031
 Caveat that must travel with it: His own words, as The Tech quoted them from his opening remarks; the quotation begins part of the way through his sentence, and no recording or transcript was read. The square brackets are MIT’s, and the Executive Committee’s statement itself was not read. What the review found about MIT’s senior team is at M-07; his letter of 12 September 2019 is at M-17.
 
 Also rests on: tech-2019-10-03-student-forum
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### M-42 · Documented activity · graded A1
+
+> MIT’s news release quotes the 2020 review as concluding that Professor Seth Lloyd “purposefully decided not to alert the Institute to Epstein’s criminal record” when two gifts of $50,000 were processed in 2012, and says he was found to have received a personal gift of $60,000 from Epstein in 2005 or 2006 that was not reported to MIT. The release also says the Media Lab rejected an additional $25,000 that Epstein offered in February 2019. Professor Lloyd wrote in January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”.
+
+Caveat that must travel with it: The review’s findings are read from MIT’s news release, not from the report itself. Professor Lloyd’s reply is read through The Tech and Inside Higher Ed and is set out at M-10: he also wrote that MIT knew the donor was Epstein and approved the donation with that knowledge, that the accusation that he accepted money from Epstein was true, and that he stood by his apology. Of the personal gift, The Tech reported that he wrote that, because it preceded Epstein’s 2008 conviction, “accepting an unrestricted personal grant from him for performing scientific research was unproblematic” at the time. The release says he acknowledged that the gift was deposited into a personal bank account. The later faculty panel found no violation over the 2005–2006 gift and did not find that he sought to conceal the donor’s name; a majority found that he violated two MIT policies in connection with the 2012 donations (M-09).
+
+Also rests on: tech-2020-lloyd-denies, ihe-2020-lloyd, mit-2020-lloyd
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

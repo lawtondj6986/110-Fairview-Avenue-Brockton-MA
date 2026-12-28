@@ -38,7 +38,7 @@ Your entry in the site’s index of people and bodies, https://harvard-public-re
 
 It also states what the record does not say:
 
-> Nothing beyond attendance at one dinner.
+> The article names him as a guest at this one dinner and reports no other meeting or dealing between him and Epstein, apart from his own statement about donor receptions.
 
 Under the heading “Response” it prints this:
 

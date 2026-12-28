@@ -22,7 +22,7 @@ same open items as steps in order.
   of that advice and says nothing about what was advised. A lawyer's read is therefore not listed as an
   open item. `npm run review-pack` still builds `docs/review-pack.html`, the record pages with numbered
   paragraphs, for whenever the owner wants to send them to a lawyer.
-- **Size on the evening of 28 December 2026:** 880 pages; 314 sources, 311 with a check date; 399 ledger
+- **Size on the evening of 28 December 2026:** 880 pages; 314 sources, 311 with a check date; 405 ledger
   rows, all with a check date; 231 automated tests. `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
@@ -152,7 +152,7 @@ Seven, in the order they should be done. Each says who does it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (314 sources and 399 claims on 28 December).
+      `public/og.png` are typed into `scripts/og-card.html` (314 sources and 405 claims on 28 December).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 

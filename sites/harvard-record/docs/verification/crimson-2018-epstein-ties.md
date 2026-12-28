@@ -196,7 +196,7 @@ Caveat that must travel with it: His own account, as the Crimson reported it; th
 
 **13. /before-2008/ (Timeline: About 2004 to 2005)**
 
-> An approach to the Kennedy School, by a professor’s later account. David Gergen, a Kennedy School professor, told the Crimson in 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was later dropped. We have not seen the report. A University spokesperson declined to comment for that article.
+> An approach to the Kennedy School, by a professor’s later account. David Gergen, a Kennedy School professor, told the Crimson in 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was later dropped: “serious questions began to arise about his past and at that point, we slowed the conversations way down”, he said. We have not seen the report. A University spokesperson declined to comment for that article.
 
 - [ ] Supported by the document as written.
 

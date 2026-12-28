@@ -76,7 +76,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Used on /before-2008/ only for its two quotations from the 2020 report. Contains an internal error on the date of the first leave; not used for that.',
+    note: 'Cited on /program-for-evolutionary-dynamics/ and /harvard-reviews/ for its count of how often Professor Nowak’s name appears in the released files, its account of the 2013 request to the Dean, its statement that the sanctions were lifted in 2023, and its statements that the reasons for the second leave were not disclosed and that he is not accused of committing any crimes. Also cited in the ledger, including beside the 2020 report, from which it quotes. Contains an internal error on the date of the first leave; not used for that.',
     checked: '2026-12-18',
   },
   'crimson-2026-nowak-academy': {
@@ -462,7 +462,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Cited only for the committee’s request and Mr Dershowitz’s response. The article also repeats a withdrawn allegation that this site does not report. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.',
+    note: 'Cited only for the committee’s request, Mr Dershowitz’s response, and the Crimson’s statement that he was never charged with wrongdoing related to Epstein. The article also repeats a withdrawn allegation that this site does not report. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.',
     checked: '2026-12-18',
   },
   'hm-2025-summers': {
@@ -650,7 +650,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2019/4/19/epstein-donation-hasty-pudding/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Cited on /before-2008/ only for the phrase “pledged donations of up to $30 million”, which describes a pledge, not a gift.  Also cited, from 28 December 2026, for the sentence that the Hasty Pudding Institute’s chair and other representatives did not respond to multiple requests for comment; that use had its second, separate read on 28 December 2026.',
+    note: 'Cited on /before-2008/ only for the phrase “pledged donations of up to $30 million”, which describes a pledge, not a gift. Cited on /donors-and-community/ for the gifts from Gratitude America of $50,000 to the Hasty Pudding and $110,000 to Verse Video Education, and for the statement that Professor New declined to comment on the second. Also cited, from 28 December 2026, for the sentence that the Hasty Pudding Institute’s chair and other representatives did not respond to multiple requests for comment; that use had its second, separate read on 28 December 2026.',
     checked: '2026-12-18',
   },
   'crimson-2025-faculty-reax': {
@@ -672,7 +672,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/2/1/epstein-hillel-donations/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Used for the 2010–11 solicitations and Hillel’s statement. The article relays a second-hand allegation about a deceased former dean that this site does not repeat.',
+    note: 'Used for the 2010–11 solicitations and Hillel’s statement, for its account of the $2 million donation from Mr Wexner in 1991 and of Epstein’s own $50,000, and for the year of Mr Rosovsky’s death. The article relays a second-hand allegation about a deceased former dean that this site does not repeat.',
     checked: '2026-12-18',
   },
   'crimson-2026-wexner-reacts': {
@@ -947,11 +947,12 @@ export const sources: Record<string, Source> = {
   'techreview-2020-mit': {
     title: 'Eight revelations from MIT’s Jeffrey Epstein report',
     publisher: 'MIT Technology Review',
+    author: 'Angela Chen',
     date: '2020-01-10',
     url: 'https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/',
     grade: 'A2',
     topic: 'MIT',
-    note: 'Byline and date do not appear in the text as fetched; the date is from the URL.',
+    note: 'The byline and the date, 10 January 2020, are printed on the page and match its metadata.',
     checked: '2026-12-18',
   },
   'tech-2026-mit': {
@@ -1220,7 +1221,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/9/30/epstein-harvard-emails-bloomberg/',
     grade: 'B2',
     topic: 'HMS and genetics',
-    note: 'Second-hand: the Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox. The Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. Used only for a budget line described alongside a 2006 email, as stated intent. The source does not date the budget.',
+    note: 'Second-hand: the Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox. The Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. Used only for a budget line described alongside a 2006 email, as stated intent, and for the Crimson’s statements that Professor Church and a University spokesperson did not respond to requests for comment. The source does not date the budget.',
     checked: '2026-12-22',
   },
   'tech-2020-goodwin-procter': {
@@ -3182,11 +3183,11 @@ export const sources: Record<string, Source> = {
     title: 'Harvard Closes Fryer’s Research Lab As Sanctions Take Effect',
     publisher: 'The Harvard Crimson',
     author: 'Shera S. Avi-Yonah',
-    date: '2019-10-05',
+    date: '2019-10-04',
     url: 'https://www.thecrimson.com/article/2019/10/5/fryer-edlabs-closes/',
     grade: 'A2',
     topic: 'Campus safety',
-    note: 'Read in a saved copy on 28 December 2026. Date taken from the web address. Cited only for the Crimson’s sentences that Professor Fryer “has repeatedly denied the allegations” and did not respond to a request for comment; the first sentence goes on to give the Crimson’s own label for the allegations, which is not repeated on this site. Nothing else in the article is used.',
+    note: 'Read in a saved copy on 28 December 2026. Published 4 October 2019 according to the page’s metadata; the web address is dated 5 October 2019. Cited only for the Crimson’s sentences that Professor Fryer “has repeatedly denied the allegations” and did not respond to a request for comment; the first sentence goes on to give the Crimson’s own label for the allegations, which is not repeated on this site. Nothing else in the article is used.',
     checked: '2026-12-28',
   },
   'crimson-2022-02-04-comaroff-lawyers': {

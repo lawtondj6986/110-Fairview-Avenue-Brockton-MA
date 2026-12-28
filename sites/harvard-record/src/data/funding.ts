@@ -22,7 +22,7 @@ export const funding: FundingRow[] = [
   {
     institution: 'Harvard', route: 'Direct gifts from Epstein', period: '1998 to 2007', after: false,
     amount: 9_179_000, display: '$9.18M',
-    note: 'The report counted $9,179,000 (pp. 3 and 10): 22 gifts totalling $8,443,000 between 1998 and 2006, and four totalling $736,000 between July 2006 and 1 July 2007. The President’s letter gives the total as $9.1 million between 1998 and 2008. Of this, $6.5 million in 2003 helped create the Program for Evolutionary Dynamics.',
+    note: 'The report counted $9,179,000 (pp. 3, 5 and 10): 22 gifts totalling $8,443,000 between 1998 and 2006, and four totalling $736,000 between July 2006 and 1 July 2007. The President’s letter gives the total as $9.1 million between 1998 and 2008. Of this, $6.5 million in 2003 helped create the Program for Evolutionary Dynamics.',
     claim: 'F-01', cites: ['harvard-2020-report', 'bacow-2020'],
   },
   {

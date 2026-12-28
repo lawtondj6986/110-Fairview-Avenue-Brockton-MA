@@ -10,7 +10,7 @@
 **Original:** https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Used on /before-2008/ only for its two quotations from the 2020 report. Contains an internal error on the date of the first leave; not used for that.
+**Note on this source:** Cited on /program-for-evolutionary-dynamics/ and /harvard-reviews/ for its count of how often Professor Nowak’s name appears in the released files, its account of the 2013 request to the Dean, its statement that the sanctions were lifted in 2023, and its statements that the reasons for the second leave were not disclosed and that he is not accused of committing any crimes. Also cited in the ledger, including beside the 2020 report, from which it quotes. Contains an internal error on the date of the first leave; not used for that.
 
 ## Before you start
 
@@ -63,7 +63,7 @@ Also rests on: ihe-2026-names
 
 > Harvard’s 2020 report says: “No formal record was made of President Faust’s decision”, and “we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It says that afterwards “the development office sent mixed signals on the subject.”
 
-Caveat that must travel with it: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money. Report, pp. 10 and 13.
+Caveat that must travel with it: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money. Report, pp. 10 to 11 and 13.
 
 Also rests on: harvard-2020-report
 

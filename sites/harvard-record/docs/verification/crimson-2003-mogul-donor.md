@@ -48,11 +48,9 @@ Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-magnate-30m, cri
 
 ### B-29 · Documented activity · graded A2
 
-> The Crimson reported in February 2003 that Martin Nowak “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” Separately, Henry Rosovsky told the Crimson in May 2003 that discussions about the 2003 gift began the previous spring, “with a final decision coming in late January.”
+> Henry Rosovsky told the Crimson in May 2003 that discussions about the 2003 gift began the previous spring, “with a final decision coming in late January.”
 
-Caveat that must travel with it: Dates of the 2003 articles are taken from their web addresses.
-
-Also rests on: crimson-2003-magnate-30m
+Caveat that must travel with it: His account, as the Crimson reported it. The date of the article is taken from its web address.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

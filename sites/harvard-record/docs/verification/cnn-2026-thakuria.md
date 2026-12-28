@@ -46,7 +46,7 @@ Caveat that must travel with it: CNN’s statement is about payment, not perform
 
 > CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
 
-Caveat that must travel with it: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”. CNN states that he “is not accused of any wrongdoing”.
+Caveat that must travel with it: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”, and: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes”. He also told CNN that early discussions about Epstein potentially funding research “never materialized” (G-13). CNN states that he “is not accused of any wrongdoing”.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -94,7 +94,7 @@ Caveat that must travel with it: The physician said early discussions about fund
 
 > CNN reported that emails between the physician (named at G-05), Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.
 
-Caveat that must travel with it: CNN does not say whether results were delivered.
+Caveat that must travel with it: CNN does not say whether results were delivered. It reported that Epstein at one point became annoyed at delays and threatened to report the physician to his superiors if results did not come quickly. CNN states that the physician “is not accused of any wrongdoing”; his statement is at G-05.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

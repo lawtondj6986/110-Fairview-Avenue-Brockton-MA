@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2019/4/19/epstein-donation-hasty-pudding/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Cited on /before-2008/ only for the phrase “pledged donations of up to $30 million”, which describes a pledge, not a gift.  Also cited, from 28 December 2026, for the sentence that the Hasty Pudding Institute’s chair and other representatives did not respond to multiple requests for comment; that use had its second, separate read on 28 December 2026.
+**Note on this source:** Cited on /before-2008/ only for the phrase “pledged donations of up to $30 million”, which describes a pledge, not a gift. Cited on /donors-and-community/ for the gifts from Gratitude America of $50,000 to the Hasty Pudding and $110,000 to Verse Video Education, and for the statement that Professor New declined to comment on the second. Also cited, from 28 December 2026, for the sentence that the Hasty Pudding Institute’s chair and other representatives did not respond to multiple requests for comment; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 

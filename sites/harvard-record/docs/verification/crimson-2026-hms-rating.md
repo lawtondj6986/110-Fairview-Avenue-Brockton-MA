@@ -382,7 +382,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **33. /before-2008/ (Timeline: September 2003 to November 2005)**
 
-> Contacts logged during Lawrence Summers’s presidency. The Crimson reported, from the contact reports, a lunch on 17 September 2003, dinners at the president’s residence in December 2003 and November 2004, a flight on Epstein’s jet on 15 April 2004 and further contacts in 2005. A spokesperson for Mr Summers said all his fundraising involving Epstein “took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.”
+> Contacts logged during Lawrence Summers’s presidency. The Crimson reported, from the contact reports, a lunch on 17 September 2003, dinners at the president’s residence in December 2003 and November 2004, a flight on Epstein’s jet on 15 April 2004, and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled for November 2005. A spokesperson for Mr Summers said all his fundraising involving Epstein “took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.”
 
 - [ ] Supported by the document as written.
 

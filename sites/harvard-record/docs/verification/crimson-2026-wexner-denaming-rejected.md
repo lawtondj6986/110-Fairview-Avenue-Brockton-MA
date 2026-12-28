@@ -22,7 +22,7 @@
 
 > Wexner has said he ended his relationship with Epstein in 2007, that Epstein misappropriated funds from him, that he knew nothing of Epstein’s criminal activity and that he was a “victim” of Epstein’s deception.
 
-Caveat that must travel with it: His own statements. The Crimson reports that lawmakers said after his February 2026 deposition that they remained sceptical.
+Caveat that must travel with it: His own statements. The Crimson reports that lawmakers said after his February 2026 deposition that they remained sceptical. It also reported that his lawyers told prosecutors in July 2019 that Epstein paid him $100 million in 2008; its article of June 2026 gives their account as being that the payment was made “to even the till.” The Crimson wrote in the same article that he has long denied wrongdoing and that no charges have been filed against him.
 
 Also rests on: crimson-2026-wexner-reacts
 

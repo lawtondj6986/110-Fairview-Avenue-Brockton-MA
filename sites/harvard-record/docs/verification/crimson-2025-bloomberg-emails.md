@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2025/9/30/epstein-harvard-emails-bloomberg/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Second-hand: the Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox. The Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. Used only for a budget line described alongside a 2006 email, as stated intent. The source does not date the budget.
+**Note on this source:** Second-hand: the Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox. The Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. Used only for a budget line described alongside a 2006 email, as stated intent, and for the Crimson’s statements that Professor Church and a University spokesperson did not respond to requests for comment. The source does not date the budget.
 
 ## Before you start
 

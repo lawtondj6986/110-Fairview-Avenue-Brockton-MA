@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (7)
+## Ledger claims resting on this source (6)
 
 ### B-04 · Documented activity · graded A2
 
@@ -51,19 +51,6 @@ Caveat that must travel with it: A pledge is not a gift (see B-26 for what was p
 Caveat that must travel with it: The Crimson’s own articles of February, May and June 2003 and of July and August 2006 described $30 million as donated or given. Harvard’s 2020 report records a $6.5 million gift made in 2003 and says of the reported $30 million pledge: “We found no Harvard record of such a pledge” (p. 5). No source read says the review of the Program took place or that more than $6.5 million of the $30 million was paid.
 
 Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, harvard-2020-report
-
-- [ ] Found in the document. Page or section: ______
-- [ ] The document says no less and no more than the claim.
-- [ ] Figures, dates and names match exactly.
-- [ ] The evidence state is right, and not stronger than the document supports.
-
-### B-29 · Documented activity · graded A2
-
-> The Crimson reported in February 2003 that Martin Nowak “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” Separately, Henry Rosovsky told the Crimson in May 2003 that discussions about the 2003 gift began the previous spring, “with a final decision coming in late January.”
-
-Caveat that must travel with it: Dates of the 2003 articles are taken from their web addresses.
-
-Also rests on: crimson-2003-mogul-donor
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

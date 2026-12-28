@@ -61,14 +61,14 @@ export const before2008: TimelineEvent[] = [
   {
     date: 'September 2003 to November 2005', iso: '2003-09-17',
     title: 'Contacts logged during Lawrence Summers’s presidency',
-    body: 'The Crimson reported, from the contact reports, a lunch on 17 September 2003, dinners at the president’s residence in December 2003 and November 2004, a flight on Epstein’s jet on 15 April 2004 and further contacts in 2005. A spokesperson for Mr Summers said all his fundraising involving Epstein “took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.”',
+    body: 'The Crimson reported, from the contact reports, a lunch on 17 September 2003, dinners at the president’s residence in December 2003 and November 2004, a flight on Epstein’s jet on 15 April 2004, and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled for November 2005. A spokesperson for Mr Summers said all his fundraising involving Epstein “took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.”',
     kind: 'access',
     cites: [{ id: 'crimson-2026-hms-rating' }],
   },
   {
     date: 'About 2004 to 2005', iso: '2004',
     title: 'An approach to the Kennedy School, by a professor’s later account',
-    body: 'David Gergen, a Kennedy School professor, told the Crimson in 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was later dropped. We have not seen the report. A University spokesperson declined to comment for that article.',
+    body: 'David Gergen, a Kennedy School professor, told the Crimson in 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was later dropped: “serious questions began to arise about his past and at that point, we slowed the conversations way down”, he said. We have not seen the report. A University spokesperson declined to comment for that article.',
     kind: 'access',
     cites: [{ id: 'crimson-2018-epstein-ties' }],
   },
@@ -103,7 +103,7 @@ export const before2008: TimelineEvent[] = [
   {
     date: '12 September 2006', iso: '2006-09-12',
     title: 'The Gift Policy Committee discusses Epstein',
-    body: 'Harvard’s 2020 report says Epstein was discussed at a regular meeting of the Gift Policy Committee on this date. The minutes do not describe the discussion or mention his name. None of the members the review spoke to recalled a discussion of a possible gift; several recalled a discussion of his access to an office and a telephone at Harvard and his status as a Visiting Fellow.',
+    body: 'Harvard’s 2020 report says Epstein was discussed at a regular meeting of the Gift Policy Committee on this date. The minutes do not describe the discussion or mention his name. A copy of the agenda kept by the Vice President for Alumni Affairs and Development contains a prompt for her to discuss a possible gift from him, and some members’ notes indicate that the Committee discussed the pending charges. None of the members the review spoke to recalled a discussion of a possible gift; several recalled a discussion of his access to an office and a telephone at Harvard and his status as a Visiting Fellow.',
     kind: 'response', state: 'verified',
     cites: [{ id: 'harvard-2020-report', loc: 'p. 9' }],
   },
@@ -117,8 +117,8 @@ export const before2008: TimelineEvent[] = [
   {
     date: '2007 to 2008', iso: '2008',
     title: 'Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts',
-    body: 'The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.',
+    body: 'The report says Epstein “pleaded guilty to charges involving solicitation of minors for prostitution”, and dates the plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. President Lawrence Bacow wrote in September 2019 that Harvard “specifically rejected a gift from Epstein following his conviction in 2008.” The report found that no gifts were accepted after the conviction.',
     kind: 'response', state: 'verified',
-    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 10' }, { id: 'bacow-2020' }, { id: 'harvard-2019-bacow' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 4, 10' }, { id: 'bacow-2020' }, { id: 'harvard-2019-bacow' }],
   },
 ];
