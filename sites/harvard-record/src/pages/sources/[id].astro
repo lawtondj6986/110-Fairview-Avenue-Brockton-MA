@@ -7,6 +7,7 @@ import '../../styles/index-pages.css';
 import { sources } from '../../data/sources';
 import { grades } from '../../data/grades';
 import { claims } from '../../data/claims';
+import { isUnread, secondHandLabel } from '../../lib/rows';
 import { buildUsage } from '../../lib/usage';
 import { formatDate } from '../../lib/citations';
 import { referenceText } from '../../lib/tools/citation';
@@ -77,7 +78,9 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
     <ul>{usage.map((u) => <li><a href={u.path}>{u.title}</a> <span class="muted sans small">({u.count} {u.count === 1 ? 'citation' : 'citations'})</span></li>)}</ul>
   ) : <p>This source is in the register but is not currently cited on a page.</p>}
 
-  <h2 id="claims">Claims that rest on it</h2>
+  {/* A source with no check date was not read: a row that lists it does not rest on it, and the page says so. */}
+  <h2 id="claims">{isUnread(s) ? 'Claims that list it' : 'Claims that rest on it'}</h2>
+  {isUnread(s) && supported.length > 0 && <p>This source was not read for this site. {supported.length === 1 ? 'The row below lists' : 'The rows below list'} it so that a reader can find it; nothing in {supported.length === 1 ? 'the row' : 'them'} is taken from it.</p>}
   {supported.length ? (
     <div class="table-wrap full">
       <table class="stack sx-claims">
@@ -87,7 +90,7 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
             <tr>
               <th><a href={`/ledger/#${c.id}`}>{c.id}</a></th>
               <td data-label="Claim">{c.claim}{c.caveat && <span class="sx-caveat">{c.caveat}</span>}</td>
-              <td data-label="Evidence state"><State s={c.state} pending={!c.checked} />{c.gradeNote && <span class="gnote"> {c.gradeNote}</span>}</td>
+              <td data-label="Evidence state"><State s={c.state} pending={!c.checked} tag={secondHandLabel(c)} />{c.gradeNote && <span class="gnote"> {c.gradeNote}</span>}</td>
             </tr>
           ))}
         </tbody>

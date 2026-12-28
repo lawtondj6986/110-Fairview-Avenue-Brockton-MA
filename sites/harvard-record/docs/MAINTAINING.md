@@ -95,10 +95,41 @@ This is the most important job before launch and after any new document appears.
    - `verified` (label “Official finding”): an official finding, read for this site, confirms the activity. Where the
      finding is an institution’s about itself, it is that institution’s own account.
    - `none`: a statement that no record was found. Always give a caveat.
-4. If the claim names a person not already in `src/data/named.ts`, add an entry there.
+4. If the claim names a person not already in `src/data/named.ts`, add an entry there. Give it a `response`, or
+   `responseSearched` or `noResponseLine` (see “Lines the templates make from the data”).
 
 The tests enforce: unique ids, known sources, a grade no higher than the best source, a caveat on every
 absence and every B2 claim, and no `verified` state on a claim that rests only on allegations.
+
+## Lines the templates make from the data
+
+Four things a reader sees are worked out when the site is built. None is typed on a row or an entry
+(`tests/rows.test.ts` holds each).
+
+- **No response found.** Every entry in `src/data/named.ts` carries exactly one of `response`,
+  `responseSearched` or `noResponseLine`. `responseSearched: 'YYYY-MM-DD'` is for an entry that states something
+  the person or body might answer (conduct, a decision, a finding, an allegation) and for whom the pages read
+  were searched for a published response on that date without result; `/named/` then prints the standard line
+  from `src/lib/named-response.ts`. `noResponseLine` gives the reason an entry prints nothing: a name that
+  appears only as a source or for an official role, a body whose own statement is what the entry records, or an
+  entry that already prints a statement or says none was found. When a response is found, add `response` and
+  delete the other field. After a new search, change the date only if the search covered that person. There is
+  no line about a death: add one only for an entry that states the death and after a search for the person's own
+  statements has been made.
+- **Second-hand.** A row graded B2 prints “Second-hand” beside its grade on the ledger, and beside any badge
+  that restates it (`<State row="…" />`, `<Grade g="B2" row />`). A row with a higher grade whose claim or caveat
+  opens with “Second-hand” prints “Second-hand in part”. The rule is `secondHandLabel()` in `src/lib/rows.ts`.
+  A B2 claim must open with “Second-hand”.
+- **Listed, not read.** A source with no `checked` date that a ledger row lists is labelled “listed, not read”
+  beside the citation, and its own page heads the rows “Claims that list it”. A row may list such a source only
+  after at least one source that was read, and its caveat must say the document was not read.
+- **Row order.** The ledger references in an entry's “Where” list are sorted by series letter and number in the
+  template (`sortRowIds`); the order in `claims: [...]` does not matter.
+
+The overview page passes its lede in two parts, `lede` (the first sentence) and `ledeRest`; the layout prints the
+“Where to start” panel between them so that it is on a phone's first screen. A table of counts uses
+`<table class="num">`, with `figure.num-fig` around several under one caption; it is not stacked into cards on a
+phone, so keep it to short numeric cells.
 
 ## Handling a correction request
 

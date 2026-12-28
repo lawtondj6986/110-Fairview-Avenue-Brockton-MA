@@ -205,8 +205,19 @@ small, .small { font-size: 0.875rem; }
 .page-head.has-aside { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-top: clamp(1.5rem, 4vw, 2.75rem); }
 .page-head.has-aside h1 { font-size: clamp(1.9rem, 4.2vw, 2.6rem); }
 .page-head.has-aside .lede { font-size: 1.06em; line-height: 1.55; margin-bottom: 0; }
+/* In the source the panel follows the first sentence of the lede, and the rest of the lede follows the panel: on a
+   phone that is the order shown, so the panel is on the first screen. On a wide screen the two parts of the lede
+   sit one under the other in the first column and the panel takes the second. */
+.page-head.has-aside .head-rest > :first-child { margin-top: 0; }
+@media (max-width: 39.99rem) {
+  .page-head.has-aside { gap: 1.1rem; padding-top: 1.25rem; }
+  .page-head.has-aside .eyebrow { margin-bottom: 0.5rem; }
+  .page-head.has-aside h1 { margin-bottom: 0.6rem; }
+}
 @media (min-width: 62rem) {
-  .page-head.has-aside { grid-template-columns: minmax(0, 1fr) minmax(22rem, 27rem); gap: 3rem; align-items: start; }
+  .page-head.has-aside { grid-template-columns: minmax(0, 1fr) minmax(22rem, 27rem); gap: 0 3rem; align-items: start; grid-template-rows: auto 1fr; }
+  .page-head.has-aside .head-aside { grid-area: 1 / 2 / 3 / 3; }
+  .page-head.has-aside .head-rest { grid-area: 2 / 1; margin-top: 0.6rem; }
 }
 
 /* ---------- Article layout with on-page contents ---------- */
@@ -287,6 +298,9 @@ td > a.small.sans { padding-block: 0.16rem; }
 .grade-A2 { background: transparent; color: var(--ink); border-color: var(--ink); }
 .grade-B1 { background: var(--tint); color: var(--ink); border-color: var(--rule); }
 .grade-B2 { background: transparent; color: var(--muted); border: 1px dashed var(--muted); }
+/* Printed after the grade or the state of a ledger row graded B2: the statement reached the site through another
+   outlet. The broken rule is the B2 badge's own; the words carry the meaning, so nothing depends on the colour. */
+.grade-tag { display: inline-block; font-family: var(--sans); font-size: 0.7rem; font-weight: 600; line-height: 1; padding: 0.3rem 0.35rem; border: 1px dashed var(--muted); border-radius: 3px; color: var(--muted); white-space: nowrap; vertical-align: 0.05em; }
 
 /* The label sits on the baseline of the sentence it is set in; the mark is centred on the label. */
 .state { display: inline-flex; align-items: baseline; gap: 0.4rem; font-family: var(--sans); font-size: 0.78rem; font-weight: 600; white-space: nowrap; }
@@ -326,6 +340,34 @@ tbody tr:last-child > * { border-bottom: 0; }
 /* A table whose long column headings may wrap, so that it fits the page instead of scrolling. */
 table.fit thead th { white-space: normal; }
 @media (min-width: 48rem) { table.fit { table-layout: fixed; } table.fit thead th:first-child { width: 13%; } }
+
+/* A table of counts (class "num"): figures in columns of equal width, set to the right in tabular figures, with
+   headings that may wrap. A set of such tables under one caption sits in figure.num-fig. Where a heading spans two
+   columns (class "g" marks the first of each pair), a rule separates the pairs. On a phone the cells are tighter;
+   a table too wide for the screen scrolls sideways inside its frame, and its year column stays in view. */
+.num-fig { margin: 1.75rem 0; }
+.num-fig > figcaption { font-family: var(--sans); font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin: 0 0 0.6rem; max-width: var(--measure); }
+.num-fig > .table-wrap { margin: 0 0 1rem; }
+.num-fig > .table-wrap:last-child { margin-bottom: 0; }
+table.num { font-family: var(--sans); font-size: 0.875rem; font-variant-numeric: lining-nums tabular-nums; table-layout: fixed; }
+table.num caption { color: var(--ink); font-weight: 600; }
+table.num thead th { white-space: normal; letter-spacing: 0.04em; vertical-align: bottom; text-align: right; }
+table.num thead th[colspan] { text-align: center; border-bottom: 0; padding-bottom: 0.2rem; }
+table.num thead tr + tr th { padding-top: 0.2rem; text-transform: none; letter-spacing: 0; font-size: 0.78rem; }
+table.num :is(th, td) { padding: 0.45rem 0.7rem; }
+table.num td { text-align: right; }
+table.num :is(thead, tbody) th:first-child { text-align: left; width: 4.5rem; }
+table.num .g { border-left: 1px solid var(--rule); }
+table.num tbody th { position: sticky; left: 0; background: var(--surface); }
+table.num thead th[rowspan] { position: sticky; left: 0; }
+@media (max-width: 47.99rem) {
+  table.num { font-size: 0.82rem; }
+  table.num :is(th, td) { padding: 0.4rem 0.45rem; }
+  table.num thead th { font-size: 0.68rem; letter-spacing: 0.02em; }
+  table.num thead tr + tr th { font-size: 0.72rem; }
+  table.num :is(thead, tbody) th:first-child { width: 3.2rem; }
+  table.num-2 { min-width: 31rem; }
+}
 
 /* Stack rows into cards on small screens. Cells carry data-label. */
 @media (max-width: 47.99rem) {

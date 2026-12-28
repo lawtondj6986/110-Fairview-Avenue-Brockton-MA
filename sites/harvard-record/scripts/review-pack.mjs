@@ -49,7 +49,8 @@ export const PAGES = [
 /** Pulls the title, the article body and the reference list out of a built page. */
 export function extract(html) {
   const title = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1].replace(/<[^>]+>/g, '').trim() ?? '';
-  const lede = html.match(/<p class="lede"[^>]*>([\s\S]*?)<\/p>/)?.[1] ?? '';
+  // The overview prints its lede in two paragraphs, either side of the "Where to start" panel: both are taken.
+  const lede = [...html.matchAll(/<p class="lede"[^>]*>([\s\S]*?)<\/p>/g)].map((m) => m[1]).join(' ');
   const article = html.match(/<article class="prose"[^>]*>([\s\S]*?)<\/article>/)?.[1] ?? '';
   const refs = html.match(/<section class="refs[^"]*"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '';
   return { title, lede, article, refs };

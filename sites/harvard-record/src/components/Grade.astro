@@ -1,9 +1,20 @@
 ---
 import { grades, type Grade } from '../data/grades';
-interface Props { g: Grade; link?: boolean }
-const { g, link = true } = Astro.props;
+import { isSecondHand, SECOND_HAND } from '../lib/rows';
+/**
+ * A reliability-grade badge.
+ * `row` says that the badge grades a ledger row, or a statement on a record page that restates one, and not a
+ * source. A row graded B2 reached the site through another outlet, and the badge is then followed by the words
+ * “Second-hand”: the marker is worked out from the grade, never typed. tests/rows.test.ts fails if a record page
+ * types a B2 badge without `row`.
+ * `tag` is for a caller that holds the row itself (the ledger): it passes the marker worked out by
+ * secondHandLabel() in src/lib/rows.ts, which also marks a row that is second-hand in part.
+ */
+interface Props { g: Grade; link?: boolean; row?: boolean; tag?: string | null }
+const { g, link = true, row = false, tag } = Astro.props;
+const marker = tag ?? (row && isSecondHand(g) ? SECOND_HAND : null);
 const title = `${g}: ${grades[g].label}`;
 ---
 {link
   ? <a class={`grade grade-${g}`} href={`/methodology/#grade-${g.toLowerCase()}`} title={title}><span class="visually-hidden">Reliability grade </span>{g}</a>
-  : <span class={`grade grade-${g}`} title={title}><span class="visually-hidden">Reliability grade </span>{g}</span>}
+  : <span class={`grade grade-${g}`} title={title}><span class="visually-hidden">Reliability grade </span>{g}</span>}{marker && <>{' '}<span class="grade-tag">{marker}</span></>}

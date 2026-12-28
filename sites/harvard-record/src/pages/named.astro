@@ -5,6 +5,8 @@ import '../styles/index-pages.css';
 import { named, roleLabels, type Named } from '../data/named';
 import { pageTitles } from '../lib/usage';
 import { anchor } from '../lib/text';
+import { responseSearchedLine } from '../lib/named-response';
+import { sortRowIds } from '../lib/rows';
 const roles = Object.keys(roleLabels) as Named['role'][];
 const sorted = [...named].sort((a, b) => a.sort.localeCompare(b.sort));
 const slug = anchor;
@@ -26,6 +28,9 @@ const shown = roles.filter((r) => sorted.some((n) => n.role === r));
       relation to Harvard or to the record, and say nothing else about the people under them. Each person’s
       response, where one is on record, is printed directly under what the record says. Entries add nothing beyond the
       <a href="/ledger/">claim ledger</a>; the <a href="/status/">status page</a> lists the statements not yet compared with their source.
+      Where an entry states something a person or body might answer and no response was found, the entry says so and
+      gives the date on which the pages read for this site were searched for one. An entry for someone named only as a
+      source or for an official role carries no such line.
       To request a correction or add a response, see the <a href="/about/#corrections">corrections policy</a>. Requests are read by the publisher.
     </p>
     <p>
@@ -68,13 +73,15 @@ const shown = roles.filter((r) => sorted.some((n) => n.role === r));
             <div class="nx-why"><dt>Why the name appears</dt><dd>{n.why}</dd></div>
             <div class="nx-says"><dt>What the cited record says</dt><dd>{n.recordSays}{n.recordMore && <details class="nx-more"><summary>Show the full entry</summary><p>{n.recordMore}</p></details>}</dd></div>
             {n.response && <div class="nx-resp"><dt>Response</dt><dd>{n.response}</dd></div>}
+            {/* No response of the entry's own: the standard line, made from the date in the data, where one applies. */}
+            {responseSearchedLine(n) && <div class="nx-resp nx-resp-none"><dt>Response</dt><dd>{responseSearchedLine(n)}</dd></div>}
             {n.account && <div class="nx-acct"><dt>An untested account (Maxwell interview, 2025)</dt><dd><span class="nx-acct-note">Her account in a proffer interview; untested; not a finding of this site.</span> {n.account}</dd></div>}
             <div class="nx-not"><dt>What the record does not say</dt><dd>{n.recordDoesNotSay}</dd></div>
             <div class="nx-where">
               <dt>Where</dt>
               <dd class="sans small">
                 {n.pages.map((p, i) => <>{i > 0 && ' · '}<a href={p}>{pageTitles[p] ?? p}</a></>)}
-                {' · Ledger: '}{n.claims.map((c, i) => <>{i > 0 && ', '}<a href={`/ledger/#${c}`}>{c}</a></>)}
+                {' · Ledger: '}{sortRowIds(n.claims).map((c, i) => <>{i > 0 && ', '}<a href={`/ledger/#${c}`}>{c}</a></>)}
               </dd>
             </div>
           </dl>

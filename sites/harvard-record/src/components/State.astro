@@ -1,22 +1,29 @@
 ---
 import { states, type EvidenceState } from '../data/grades';
 import { claims } from '../data/claims';
+import { secondHandLabel, SECOND_HAND } from '../lib/rows';
 /**
  * An evidence-state badge.
  * `pending` prints “Not yet checked” in place of the state: a ledger row that has not been compared with
  * every source it cites shows no evidence state until it has.
  * `row` names the ledger row (or rows) a hand-typed badge restates; the badge is then pending for as long
  * as any of those rows carries no check date, and shows the state again once they all do.
+ * Where `row` names a row graded B2, the badge is followed by the words “Second-hand”, as beside the grade on the
+ * ledger: such a row reached the site through another outlet. A row that is second-hand in part is marked so.
+ * `tag` does the same for a caller that holds the row itself and passes no `row`: it gives the marker worked out
+ * by secondHandLabel() in src/lib/rows.ts.
  * `tip={false}` leaves out the tooltip that repeats the definition. The claim ledger uses it: it prints every
  * definition once, in the key above the table, and would otherwise carry the same sentences on each of its rows.
  */
-interface Props { s: EvidenceState; pending?: boolean; row?: string | string[]; tip?: boolean }
-const { s, pending = false, row, tip = true } = Astro.props;
+interface Props { s: EvidenceState; pending?: boolean; row?: string | string[]; tip?: boolean; tag?: string | null }
+const { s, pending = false, row, tip = true, tag } = Astro.props;
 const rows = row ? [row].flat() : [];
 for (const id of rows) if (!claims.some((c) => c.id === id)) throw new Error(`State: no ledger row ${id}`);
 const isPending = pending || rows.some((id) => !claims.find((c) => c.id === id)!.checked);
+const labels = rows.map((id) => secondHandLabel(claims.find((c) => c.id === id)!)).filter(Boolean);
+const marker = tag ?? (labels.includes(SECOND_HAND) ? SECOND_HAND : labels[0] ?? null);
 const pendingTitle = 'This row has not yet been compared with every source it cites; no evidence state is shown until it has.';
 ---
 {isPending
   ? <span class="state state-pending" title={tip ? pendingTitle : undefined}><i aria-hidden="true"></i>Not yet checked</span>
-  : <span class={`state state-${s}`} title={tip ? states[s].definition : undefined}><i aria-hidden="true"></i>{states[s].label}</span>}
+  : <span class={`state state-${s}`} title={tip ? states[s].definition : undefined}><i aria-hidden="true"></i>{states[s].label}</span>}{marker && <>{' '}<span class="grade-tag">{marker}</span></>}

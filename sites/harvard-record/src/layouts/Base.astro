@@ -22,6 +22,8 @@ interface Props {
   description: string;
   eyebrow?: string;
   lede?: string;
+  /** The sentences of the lede after the first. On a page with a head-aside panel they are printed after the panel. */
+  ledeRest?: string;
   reviewed?: string;      // ISO date this page was last reviewed against its sources
   modified?: string;      // ISO date for the structured data only, where the page prints its own check date (reference content)
   basis?: string;         // one line: what the page mainly rests on
@@ -32,7 +34,7 @@ interface Props {
   noindex?: boolean;      // ask search engines not to index the page (source record pages)
   tocColumns?: boolean;   // set the on-page contents in columns: for a long list of short entries, such as years
 }
-const { title, metaTitle, heading, crumb, published, description: rawDescription, eyebrow, lede, reviewed, modified, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
+const { title, metaTitle, heading, crumb, published, description: rawDescription, eyebrow, lede, ledeRest, reviewed, modified, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
 
 // Every description opens with the non-affiliation sentence, so that it travels with search results and link previews
 // and is still there when a preview is cut short.
@@ -287,17 +289,36 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
           {eyebrow && <p class="eyebrow">{eyebrow}</p>}
           <h1>{heading ?? title}</h1>
           {lede && <p class="lede">{lede}</p>}
-          <slot name="head-actions" />
-          {(reviewed || basis) && (
+          {!hasAside && ledeRest && <p class="lede">{ledeRest}</p>}
+          {!hasAside && <slot name="head-actions" />}
+          {!hasAside && (reviewed || basis) && (
             <ul class="meta">
               {reviewed && <li><b>Last reviewed</b> <time datetime={reviewed}>{fmt(reviewed)}</time></li>}
               {basis && <li><b>Rests mainly on</b> {basis}</li>}
               <li><a href="/about/#corrections">Report an error</a></li>
             </ul>
           )}
-          <p class="print-only print-url">Printed from {canonical}</p>
+          {!hasAside && <p class="print-only print-url">Printed from {canonical}</p>}
           </div>
+          {/* A page with a panel beside its heading (the overview): the panel comes straight after the first sentence
+              of the lede in the source, so that on a phone it is on the first screen and the reading and tab order
+              match what is seen. The rest of the lede and the review line follow it; on a wide screen they sit
+              under the heading, with the panel in the second column. */}
           {hasAside && <div class="head-aside"><slot name="head-aside" /></div>}
+          {hasAside && (
+            <div class="head-rest">
+              {ledeRest && <p class="lede">{ledeRest}</p>}
+              <slot name="head-actions" />
+              {(reviewed || basis) && (
+                <ul class="meta">
+                  {reviewed && <li><b>Last reviewed</b> <time datetime={reviewed}>{fmt(reviewed)}</time></li>}
+                  {basis && <li><b>Rests mainly on</b> {basis}</li>}
+                  <li><a href="/about/#corrections">Report an error</a></li>
+                </ul>
+              )}
+              <p class="print-only print-url">Printed from {canonical}</p>
+            </div>
+          )}
         </header>
 
         <div class:list={['layout', { 'has-toc': showToc }]}>

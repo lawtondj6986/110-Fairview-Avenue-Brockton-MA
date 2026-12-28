@@ -33,6 +33,25 @@ export interface Named {
   recordDoesNotSay: string;
   response?: string;
   /**
+   * For an entry with no `response`: the ISO date on which the pages read for this site were searched for a published
+   * response by this person or body and none was found. Set it only where the entry states something the person or
+   * body might answer: conduct, a decision, a finding or an allegation. /named/ then prints the standard line made in
+   * src/lib/named-response.ts. Remove it when a `response` is added. Never write the line by hand.
+   */
+  responseSearched?: string;
+  /**
+   * For an entry with neither `response` nor `responseSearched`: why /named/ prints no line under “Response”. Not
+   * printed. Every entry carries exactly one of the three (tests/data.test.ts).
+   *   official-role    the entry says the name appears for an official role only and that no finding or allegation
+   *                    on the site concerns the person
+   *   source           a commentator, legislator, programme or firm cited only as a source or author
+   *   own-statement    what the entry records is the body’s own statement or decision
+   *   stated-in-entry  the entry already prints a statement made for the body, or already says that none was found
+   *   not-searched     no search for a statement by this person was made (Jeffrey Epstein: the entry states his
+   *                    death; a line saying that no statement of his own was found would claim a search not made)
+   */
+  noResponseLine?: 'official-role' | 'source' | 'own-statement' | 'stated-in-entry' | 'not-searched';
+  /**
    * What Ghislaine Maxwell said about the person in the 2025 interview. Printed after the response, in its own
    * labelled block, and never under "What the cited record says": it is an untested account, not the record.
    */
@@ -67,6 +86,7 @@ export const named: Named[] = [
     why: 'The donor whose gifts, introductions and campus access are the subject of the institutional reviews summarised here.',
     recordSays: 'Convicted in Florida in 2008. Harvard’s 2020 report counted $9,179,000 in gifts from him, made between 1998 and 2007 (pp. 3 and 10), and says that he “regularly visited, had card key access to, and was provided a designated office space within PED until 2018” (p. 26). Died in August 2019.',
     recordDoesNotSay: 'The site makes no claim about his conduct beyond what the cited institutional reports, filings and reporting state.',
+    noResponseLine: 'not-searched',
     claims: ['F-01', 'F-02', 'F-03', 'A-01', 'A-02'], pages: ['/program-for-evolutionary-dynamics/', '/donor-pathways/', '/dna-genetics/', '/before-2008/', '/harvard-reviews/'],
   },
   {
@@ -83,7 +103,7 @@ export const named: Named[] = [
     name: 'Martin A. Nowak', sort: 'Nowak', role: 'faculty',
     why: 'Director of the Program for Evolutionary Dynamics; the 2020 review referred matters concerning him to the Faculty, which found policy violations in 2021, and a 2026 investigation is open; an investigation is not a finding.',
     recordSays: 'Harvard’s 2020 report, read in full, says that before 2017 he had authorised the Program to give Epstein and his assistants proximity cards (p. 19); that he approved the requests of Epstein’s publicist to post links and a page about Epstein on the Program’s website (pp. 4 and 21 to 23); that he “was aware of Epstein’s status as a registered sex offender” (p. 26); and that he and the Program’s Chief Administrative Officer “provided false information to the Templeton Foundation about the actual source of the ‘additional funding’ the foundation required” (p. 17). The report referred these matters to the Faculty of Arts and Sciences to decide whether further action should be taken (pp. 26 to 27).',
-    recordMore: 'In March 2021 the Faculty of Arts and Sciences found that his actions violated several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements, and imposed two-year restrictions. The Crimson reported that these were lifted in March 2023 and that the findings were not overturned. He was placed on paid leave again on 25 February 2026 pending a formal investigation. The Boston Globe reported the same day, in its own words, that a Harvard spokesperson said the investigation “would follow established procedures for misconduct investigations, which allow professors to make a formal response to allegations.” Inside Higher Ed reported on 10 March 2026 that the University would arrange for another professor to teach his one spring-term class. A Crimson article of 9 October 2026 described the leave as “pending an investigation into his Epstein ties”. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding. The Crimson reported on 25 February 2026, from the released records, that he “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties; he did not immediately respond to its request for comment. CNN reported that a will dated 8 August 2019 left him $5 million; his statement on the bequest is under his response. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by the House Oversight Committee. The Crimson reported in February 2003 that he “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” In 2003 he told the Crimson there were “not any disadvantages to associating with him”. The Crimson reported in 2003 a figure of $500,000 in earlier funding from Epstein, attributed in February to New York Magazine and in May to him. The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met him and other academics in March 2015; the Journal’s report was not read, and the Crimson wrote that a participant confirmed to it that the meeting took place at his Harvard office (row A-20). The Crimson wrote on 7 February 2003, in an article about Epstein’s gift, that Epstein “introduced Nowak to President Bill Clinton” (row C-10). The Boston Globe reported on 12 September 2019 that “a number of scholarly papers published between 2006 and 2008” carry an acknowledgment that the Program “is sponsored by Jeffrey Epstein”; it does not list them or say how many (row F-14). It reported in the same article that a Harvard website giving the schedule of Professor George Church’s laboratory “lists a meeting with Epstein in Nowak’s office”, in a sentence that begins “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who was to attend it or on what date (row G-27).',
+    recordMore: 'In March 2021 the Faculty of Arts and Sciences found that his actions violated several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements, and imposed two-year restrictions. The Crimson reported that these were lifted in March 2023 and that the findings were not overturned. He was placed on paid leave again on 25 February 2026 pending a formal investigation. The Boston Globe reported the same day, in its own words, that a Harvard spokesperson said the investigation “would follow established procedures for misconduct investigations, which allow professors to make a formal response to allegations.” Inside Higher Ed reported on 10 March 2026 that the University would arrange for another professor to teach his one spring-term class. A Crimson article of 9 October 2026 described the leave as “pending an investigation into his Epstein ties”. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding. The Crimson reported on 25 February 2026, from the released records, that he “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties; he did not immediately respond to its request for comment. CNN reported that a will dated 8 August 2019 left him $5 million; his statement on the bequest is under his response. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by the House Oversight Committee.  In 2003 he told the Crimson there were “not any disadvantages to associating with him”. The Crimson reported in 2003 a figure of $500,000 in earlier funding from Epstein, attributed in February to New York Magazine and in May to him. The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met him and other academics in March 2015; the Journal’s report was not read, and the Crimson wrote that a participant confirmed to it that the meeting took place at his Harvard office (row A-20). The Crimson wrote on 7 February 2003, in an article about Epstein’s gift, that Epstein “introduced Nowak to President Bill Clinton” (row C-10). The Boston Globe reported on 12 September 2019 that “a number of scholarly papers published between 2006 and 2008” carry an acknowledgment that the Program “is sponsored by Jeffrey Epstein”; it does not list them or say how many (row F-14). It reported in the same article that a Harvard website giving the schedule of Professor George Church’s laboratory “lists a meeting with Epstein in Nowak’s office”, in a sentence that begins “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who was to attend it or on what date (row G-27).',
     recordDoesNotSay: 'The 2020 report says that “Professor Nowak took no steps to conceal Epstein’s visits to PED” (p. 19), that “no Harvard rule would have forbidden Professor Nowak from inviting Epstein to visit PED as Nowak’s guest” (p. 20), and that he and Professor Church “did nothing to hide Epstein’s facilitation role in the Blacks’ gifts” (p. 15). On the grant, it says it is not clear whether the precise source of the funds was of significance to the foundation (p. 17). It records his view that Office 610 was only nominally Epstein’s (p. 20). The report’s recommendations ask the Faculty to assess his conduct; they are not themselves a finding that he violated a policy. His 2003 remarks were made three years before the 2006 charges; the $500,000 figure is not described as a gift to Harvard. Harvard Magazine states that he is not accused of committing any crimes; CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes. The 2026 investigation is into whether policies were violated; no outcome is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). The Crimson reported on 2 April 2026 that he had resigned from the Austrian Academy of Sciences before its ethics committee made any recommendation; it reports no finding by the Academy. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry. Maxwell’s statement is her account in a proffer interview, untested, by a person convicted of sex trafficking; she was not asked about him and said nothing else about him. It is not a finding of this site. No response from him to the interview is recorded in the sources read; the Crimson’s article records none and does not say whether he was asked. The Crimson’s 2003 sentence about an introduction to President Bill Clinton gives no date, place or purpose and does not say how the Crimson knew of it; it was written three years before the 2006 charges, no other source read repeats it, and the sources read record no response from him or from Mr Clinton on the point.',
     response: 'In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” The Globe reported that he said a $5 million bequest came as a surprise and that he has received no payment. CNN reported that he expressed regret for helping develop the relationship between Harvard and Epstein. On 26 March 2021, the day after the sanctions were announced, he made a statement which the Globe and Inside Higher Ed carried: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe reported that he said the events of the past year had “caused great and productive reflection on my part,”. The Globe reported that his lawyer “suggested Harvard unfairly blamed Nowak for the university’s ties to Epstein” and said: “It is a tired truth of organizational dynamics that individuals, and not institutions, are too often left alone to take responsibility when things go wrong,”. On other occasions he did not respond or declined. The Crimson reported that he could not be reached for comment on 31 July 2006 and did not respond in December 2018. He did not respond to the Crimson’s requests for comment in May 2020, March 2021, September 2025 and April 2026, or for its article of 3 May 2023; did not immediately respond to it in February 2026; and did not respond to the Boston Globe’s requests in July 2019, for its article of 12 September 2019 and on 1 May 2020. STAT wrote on 5 August 2019 that he “could not be reached for comment over the weekend.” He declined to comment in May 2023, and did not reply to Inside Higher Ed’s request for comment for its article of 5 February 2026 or to CNN’s for its article of 19 February 2026.',
     brief: { status: 'In March 2021 the Faculty of Arts and Sciences found that his actions violated several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements, and imposed two-year restrictions. He was placed on paid leave again on 25 February 2026 pending a formal investigation. An investigation is not a finding. Harvard Magazine states that he is not accused of committing any crimes; CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes.', response: 'In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.”' },
@@ -191,6 +211,7 @@ export const named: Named[] = [
     why: 'President of MIT in 2026, quoted on the comparison page on whether MIT had opened a new review.',
     recordSays: 'The Tech reported that she said on 11 February 2026 that the administration was not then running an internal investigation into the newly released files and that it was “premature to say how we’re going to proceed”.',
     recordDoesNotSay: 'Named for an official role only. No finding or allegation on this site concerns this person. Her statement describes one date; no later decision is reported in the sources read.',
+    noResponseLine: 'official-role',
     claims: ['M-11'], pages: ['/comparison/'],
   },
   {
@@ -198,6 +219,7 @@ export const named: Named[] = [
     why: 'The employer in 2014 of the physician who sent the June 2014 invoice.',
     recordSays: 'CNN reports that the hospital “has no record of approving” him for studies described in the emails.',
     recordDoesNotSay: 'CNN does not say that approval was required. No finding by the hospital is reported. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”, and CNN states that he “is not accused of any wrongdoing”.',
+    noResponseLine: 'own-statement',
     claims: ['G-05'], pages: ['/harvard-medical-school/'],
   },
   {
@@ -205,6 +227,7 @@ export const named: Named[] = [
     why: 'Epstein’s U.S. Virgin Islands company, described to a tax-incentive commission as an informatics consultancy.',
     recordSays: 'The territory’s Attorney General alleged that it made fraudulent misrepresentations to obtain tax benefits. The case settled in 2022.',
     recordDoesNotSay: 'No court ruled on the allegations. No public output shows that the company did genetic work.',
+    responseSearched: '2026-12-28',
     claims: ['V-03', 'V-04'], pages: ['/dna-genetics/'],
   },
   {
@@ -245,6 +268,7 @@ export const named: Named[] = [
     why: 'Vice President and General Counsel; led the 2020 review with outside counsel.',
     recordSays: 'She conducted the review with one attorney from her office and outside counsel, wrote the cover letter, and is the first of the three authors named on the report’s title page. The Crimson and Harvard Magazine report that she e-mailed Harvard affiliates on 20 September 2019 to say her office would conduct the review, and that information could be given through the University’s anonymous reporting hotline.',
     recordDoesNotSay: 'Her letter says she was a line attorney from 1994 to 2011 with no particular responsibility for advising on gift acceptance.',
+    responseSearched: '2026-12-28',
     claims: ['F-01', 'A-01', 'A-10', 'H-03', 'H-04', 'H-30', 'H-34'], pages: ['/program-for-evolutionary-dynamics/', '/harvard-reviews/'],
   },
   {
@@ -252,6 +276,7 @@ export const named: Named[] = [
     why: 'Dean of the Faculty of Arts and Sciences in 2020 and 2021 (referred to on the page by office).',
     recordSays: 'She placed Professor Nowak on paid leave on 1 May 2020 and announced the findings and sanctions on 25 March 2021.',
     recordDoesNotSay: 'The sources read do not say who decided to lift the restrictions in 2023.',
+    responseSearched: '2026-12-28',
     claims: ['R-02', 'R-03'], pages: ['/program-for-evolutionary-dynamics/', '/harvard-reviews/'],
   },
   {
@@ -259,6 +284,7 @@ export const named: Named[] = [
     why: 'Dean of the Faculty of Arts and Sciences in 2026.',
     recordSays: 'She wrote in February 2026 that the Faculty would conduct a formal investigation and placed Professor Nowak on paid leave.',
     recordDoesNotSay: 'No outcome had been reported in the sources read as of 9 October 2026. An investigation is not a finding.',
+    responseSearched: '2026-12-28',
     claims: ['R-06'], pages: ['/program-for-evolutionary-dynamics/'],
   },
   {
@@ -266,6 +292,7 @@ export const named: Named[] = [
     why: 'Harvard Law School professor quoted by the Crimson in May 2023, and the author of an opinion article in the Crimson in April 2021 about the findings on Professor Nowak.',
     recordSays: 'He told the Crimson he felt Professor Nowak had been “scapegoated” by the 2020 report. In an opinion article in the Crimson in April 2021 he wrote that Professor Nowak “is being disciplined because of offenses that are plainly not offenses at all, or that when committed, were not viewed as anything more than simple mistakes.” (row R-17).',
     recordDoesNotSay: 'He appears only as a source of comment. An opinion article is its author’s argument, not a finding, and not this site’s view. The remainder of his remarks, about another person, is not carried on this site, and what his article says about other people is not used.',
+    noResponseLine: 'source',
     claims: ['R-04', 'R-17'], pages: ['/program-for-evolutionary-dynamics/'],
   },
   {
@@ -281,6 +308,7 @@ export const named: Named[] = [
     why: 'Donor of a 2018 gift announced by Harvard Kennedy School.',
     recordSays: 'On 18 October 2018 Harvard Kennedy School announced a $7.5 million gift from the foundation for fellowships for U.S. veterans and active duty military members.',
     recordDoesNotSay: 'The announcement does not mention Epstein, and this site found no source connecting the gift to him. Harvard’s 2020 report lists the foundation as the donor of $1 million in October 2015 to support Professor Nowak’s work, and prints a representative’s statement that none of the funds were provided by Epstein (pp. 13 to 14); the trusteeship footnote and the reply to it are at D-16.',
+    noResponseLine: 'stated-in-entry',
     claims: ['D-06', 'D-01', 'D-16', 'D-04', 'D-07', 'D-10'], pages: ['/donor-pathways/'],
   },
   {
@@ -304,6 +332,7 @@ export const named: Named[] = [
     why: 'Outside law firm that worked on the 2020 review.',
     recordSays: 'The report’s title page lists a lawyer of the firm as one of its three authors, and the Crimson and the FAS Dean’s letter identify it as the outside counsel. The Crimson reported after its interview with President Bacow on 7 October 2019 that the University had hired the firm to help with the review, and quoted him as calling it “one of the more prominent firms in Boston”.',
     recordDoesNotSay: 'Nothing about its individual lawyers is stated on this page.',
+    noResponseLine: 'source',
     claims: ['H-03', 'H-31', 'H-34'], pages: ['/harvard-reviews/'],
   },
   {
@@ -311,6 +340,7 @@ export const named: Named[] = [
     why: 'Provost in 2020 and chair of the Gift Policy Committee; president in 2026 and addressee of the congressional letter.',
     recordSays: 'He led the gift policy work after the 2020 report and described the guide as a living document. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide. Harvard Magazine wrote in December 2019 that he had declined to make public the committee’s membership or the University’s policies, which it described as “under review”; he and a Vice President wrote in August 2020 that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,”.',
     recordDoesNotSay: 'The congressional letter is addressed to him as president; it makes no assertion about his conduct.',
+    responseSearched: '2026-12-28',
     claims: ['H-11', 'H-20', 'H-32', 'H-28', 'H-52'], pages: ['/harvard-reviews/'],
   },
   {
@@ -318,6 +348,7 @@ export const named: Named[] = [
     why: 'Vice President for Alumni Affairs and Development in 2020.',
     recordSays: 'He was asked to carry the new gift procedures into development practice and co-signed the reply to student groups. Harvard Magazine quoted him in 2020 on the new gift policy’s rule about donors with a family member applying for admission. President Bacow said in May 2021 that fundraising deans across the schools now report to the holder of his office. Harvard’s 2020 report says President Bacow had already directed the leaders of the development staff of most Harvard schools to have a reporting relationship to him (p. 24).',
     recordDoesNotSay: 'Named for an official role only. No finding or allegation on this site concerns this person.',
+    noResponseLine: 'official-role',
     claims: ['H-11', 'H-36', 'H-38', 'H-40'], pages: ['/harvard-reviews/'],
   },
   {
@@ -357,6 +388,7 @@ export const named: Named[] = [
     why: 'Ranking Democrat on the House Judiciary Committee; author of the 17 June 2026 letter.',
     recordSays: 'He asserted that Harvard’s earlier reviews were incomplete and requested records by 1 July 2026.',
     recordDoesNotSay: 'He appears only as a source: the author of a congressional letter. The letter’s assertions are his and are not findings; the site records what the letter says and asks for, and Harvard’s response.',
+    noResponseLine: 'source',
     claims: ['H-20'], pages: ['/harvard-reviews/'],
   },
   {
@@ -364,6 +396,7 @@ export const named: Named[] = [
     why: 'Ranking Democrat on the House Oversight Committee; CNN described him in December 2026 as its incoming chair.',
     recordSays: 'He said he wanted Lawrence Summers to testify. CNN reported in November 2026 that, reacting to the committee chair’s report, he criticised the Republicans’ work as “incomplete”, and that he will soon lead the committee. CNN reported on 25 December 2026 that the Justice Department declined to deliver, by 24 December, records about Epstein that he had requested, and that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them.',
     recordDoesNotSay: 'Named for an official role only. No finding or allegation on this site concerns this person. The letters exchanged in December 2026 were not read; CNN’s article about them does not mention Harvard.',
+    noResponseLine: 'official-role',
     claims: ['H-22', 'N-26', 'N-35'], pages: ['/harvard-reviews/', '/document-releases/'],
   },
   {
@@ -371,6 +404,7 @@ export const named: Named[] = [
     why: 'Chair of the House Oversight Committee.',
     recordSays: 'He said he planned to interview Alan Dershowitz. CNN reported that he issued a 137-page report on the committee’s investigation in November 2026, and that he criticised Leon Black’s lawsuit against the committee. CNN quoted him on 25 February 2026, before the committee’s depositions of Bill and Hillary Clinton: “No one is accusing the Clintons of any wrongdoing,” and “We just have a lot of questions.”',
     recordDoesNotSay: 'Named for an official role only. No finding or allegation on this site concerns this person.',
+    noResponseLine: 'official-role',
     claims: ['H-22', 'H-25', 'N-26', 'N-27'], pages: ['/harvard-reviews/', '/document-releases/', '/clintons-and-harvard/'],
   },
   {
@@ -378,6 +412,7 @@ export const named: Named[] = [
     why: 'Podcast that carried out the May 2026 database review with the Crimson.',
     recordSays: 'Co-reported the records not discussed in the 2020 report.',
     recordDoesNotSay: 'Named for an official role only. No finding or allegation on this site concerns this programme.',
+    noResponseLine: 'source',
     claims: ['H-12', 'D-08'], pages: ['/harvard-reviews/'],
   },
   {
@@ -452,16 +487,16 @@ export const named: Named[] = [
     why: 'Chair of the Hasty Pudding Institute and the donor for whom Farkas Hall is named, named by the Crimson and Harvard Magazine among donors appearing in the 2026 release.',
     recordSays: 'The Crimson reports a business partnership with Epstein in a Virgin Islands marina, nearly 2,000 emails (ledger row P-09), and that they visited each other’s properties and had meetings scheduled as late as April 2019. Petitions in February 2026 asked him to resign as chair and asked Harvard to rename the hall; the New York Times reported in July 2026 that at least 175 people had signed them.',
     recordMore: 'The Boston Globe reported that Epstein named him as an alternate executor of a will two years before 2014.',
-    recordDoesNotSay: 'He is not accused of a crime. No formal denaming request, decision on the hall or change of chair is recorded; Harvard said in July 2026 that it had received no official request. Harvard has not said he is within its review. The New York Times and the Crimson have also reported on investments he oversees for Harvard, which petitions cited; neither outlet reports that Epstein had any part in those investments, and they are not set out in this entry. The Crimson wrote in September 2026 that he “has not been accused of participating in Epstein’s crimes.” The Globe does not say that he knew he had been named in the will or ever acted as executor.',
+    recordDoesNotSay: 'The New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime”. No formal denaming request, decision on the hall or change of chair is recorded; Harvard said in July 2026 that it had received no official request. Harvard has not said he is within its review. The New York Times and the Crimson have also reported on investments he oversees for Harvard, which petitions cited; neither outlet reports that Epstein had any part in those investments, and they are not set out in this entry. The Crimson wrote in September 2026 that he “has not been accused of participating in Epstein’s crimes.” The Globe does not say that he knew he had been named in the will or ever acted as executor.',
     response: 'He wrote that his connections to Epstein were “professional, not personal”, wrote of Epstein “He has zero ties to The Pudding other than as a contributor.”, that “there has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere”, and: “I regret my association with Mr. Epstein and condemn his crimes.” He told the New York Times in July 2026: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” On the investments, he said through a representative that his company fully complied with all disclosure requirements and does not discuss client investments. The Globe’s article about the will records no comment from him, and the Crimson’s article about the endowment filings records none. The Crimson reported that he did not respond to its later requests for comment on the petitions and on a board member’s resignation. The Crimson reported on 19 April 2019 that he and other representatives of the Pudding “did not respond to multiple requests for comment.”',
-    brief: { status: 'He is not accused of a crime.', response: 'He wrote that his connections to Epstein were “professional, not personal”, wrote of Epstein “He has zero ties to The Pudding other than as a contributor.”, that “there has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere”, and: “I regret my association with Mr. Epstein and condemn his crimes.”' },
+    brief: { status: 'The New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime”.', response: 'He wrote that his connections to Epstein were “professional, not personal”, wrote of Epstein “He has zero ties to The Pudding other than as a contributor.”, that “there has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere”, and: “I regret my association with Mr. Epstein and condemn his crimes.”' },
     claims: ['P-01', 'P-08', 'P-09', 'P-10', 'P-11', 'P-23', 'P-24', 'P-25', 'P-29', 'P-37'], pages: ['/donors-and-community/'],
   },
   {
     name: 'Gerald Chan', sort: 'Chan', role: 'donor',
     why: 'A donor to Harvard’s school of public health, named by the Crimson and Harvard Magazine among donors appearing in the 2026 release.',
     recordSays: 'The Crimson reports that a Harvard professor introduced him to Epstein in November 2016 about a proposed Tsinghua University branch in Boston and that a lunch was arranged for December 2016. The plans never materialised.',
-    recordDoesNotSay: 'One outlet. The record does not show that the lunch took place, or any gift, payment or business between him and Epstein. He is not accused of wrongdoing. Harvard has not said he is within its review.',
+    recordDoesNotSay: 'One outlet. The record does not show that the lunch took place, or any gift, payment or business between him and Epstein. The Crimson does not report any wrongdoing by him. Harvard has not said he is within its review.',
     response: 'He did not immediately respond to the Crimson’s request for comment on 30 January 2026. The sources checked record no later statement.',
     claims: ['P-01', 'P-12'], pages: ['/donors-and-community/'],
   },
@@ -486,6 +521,7 @@ export const named: Named[] = [
     why: 'The University-wide graduate student body that passed a resolution on the Wexner Building in March 2026.',
     recordSays: 'It called for a transparent, time-bound review under Harvard’s denaming policy.',
     recordDoesNotSay: 'The resolution did not call directly for the name to be removed.',
+    noResponseLine: 'own-statement',
     claims: ['P-05'], pages: ['/donors-and-community/'],
   },
   {
@@ -493,6 +529,7 @@ export const named: Named[] = [
     why: 'Five of its co-presidents replied to the July 2026 open letter. A working group within it was reported in April 2026 to be pressing for changes to how Harvard investigates professors.',
     recordSays: 'They argued that sanctioning people for “legitimizing” Epstein would threaten freedom of speech and association. The Crimson reported on 17 April 2026 that the working group was gathering information, and a co-president said: “It is not a formal Harvard process.”',
     recordDoesNotSay: 'The letter says it represents the writers’ own views and not necessarily the Council’s. The statements the Crimson quoted in April 2026 name no particular investigation.',
+    noResponseLine: 'own-statement',
     claims: ['P-16', 'H-29'], pages: ['/donors-and-community/', '/harvard-reviews/'],
   },
   {
@@ -500,6 +537,7 @@ export const named: Named[] = [
     why: 'Leslie Wexner’s foundation, which funded fellowships at Harvard Kennedy School.',
     recordSays: 'It announced in October 2023 that it was ending its 34-year relationship with Harvard over the University’s response to the 7 October 2023 attack on Israel.',
     recordDoesNotSay: 'That decision is not reported as related to Epstein.',
+    noResponseLine: 'own-statement',
     claims: ['P-02'], pages: ['/donors-and-community/'],
   },
   {
@@ -507,6 +545,7 @@ export const named: Named[] = [
     why: 'United States senator from Massachusetts and a former Harvard Law School professor, whose public statement about Lawrence Summers is reported on the document releases page.',
     recordSays: 'CNN and the Crimson reported that on 17 November 2025 she urged Harvard to cut ties with Lawrence Summers.',
     recordDoesNotSay: 'She appears only as a source: the author of a public statement made in her official role. The statement is her opinion and is not a finding.',
+    noResponseLine: 'source',
     claims: ['N-31'], pages: ['/document-releases/'],
   },
   {
@@ -514,6 +553,7 @@ export const named: Named[] = [
     why: 'Deputy Attorney General of the United States in July 2025, when he conducted the interview of Ghislaine Maxwell whose published transcript is quoted on this site. CNN described him in December 2026 as Attorney General.',
     recordSays: 'The transcripts record that he interviewed her on 24 and 25 July 2025, told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted.',
     recordDoesNotSay: 'Named for an official role only. No finding or allegation on this site concerns this person. The written proffer agreement was not seen.',
+    noResponseLine: 'official-role',
     claims: ['X-04', 'N-29', 'X-05', 'X-06'], pages: ['/ghislaine-maxwell/'],
   },
   {
@@ -521,6 +561,7 @@ export const named: Named[] = [
     why: 'Dean of the Graduate School of Arts and Sciences in 2021, quoted on the reviews page on the revised procedure for Visiting Fellow appointments.',
     recordSays: 'The Crimson reported that she told a faculty meeting on 4 May 2021: “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean”.',
     recordDoesNotSay: 'Named for an official role only. No finding or allegation on this site concerns this person. The written policy was not read.',
+    noResponseLine: 'official-role',
     claims: ['H-37'], pages: ['/harvard-reviews/'],
   },
   {
@@ -552,6 +593,7 @@ export const named: Named[] = [
     why: 'The foundation that made a $1.5 million grant to the Program for Evolutionary Dynamics in 2015, named in Harvard’s 2020 report.',
     recordSays: 'Harvard’s 2020 report says the foundation required a letter attesting that matching funds had been secured, and concluded that Professor Nowak and the Program’s Chief Administrative Officer “provided false information to the Templeton Foundation about the actual source of the ‘additional funding’ the foundation required” (p. 17).',
     recordDoesNotSay: 'The foundation is not accused of anything: the report’s finding is about information given to it. The report says it is not clear whether the precise source of the funds was of significance to the foundation (p. 17), and says of a statement made to it in 2018: “We understand that the Templeton Foundation has no record of this statement in its files.” The sources read record no statement by the foundation.',
+    noResponseLine: 'stated-in-entry',
     claims: ['F-09', 'F-10', 'F-13'], pages: ['/program-for-evolutionary-dynamics/'],
   },
   {

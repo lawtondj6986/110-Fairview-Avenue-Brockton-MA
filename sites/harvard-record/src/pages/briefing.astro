@@ -9,6 +9,7 @@ import Cite from '../components/Cite.astro';
 import State from '../components/State.astro';
 import Callout from '../components/Callout.astro';
 import { claims } from '../data/claims';
+import { secondHandLabel } from '../lib/rows';
 
 const sections: { id: string; title: string; ids: string[] }[] = [
   { id: 'money', title: 'Money', ids: ['F-01', 'F-02', 'F-03', 'D-01', 'D-02', 'D-03', 'D-10', 'M-02'] },
@@ -58,7 +59,7 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
             <li>
               <p class="b-claim">{c.claim}{c.sources.map((sid) => <Cite id={sid} />)}</p>
               <p class="b-meta">
-                <State s={c.state} pending={!c.checked} />
+                <State s={c.state} pending={!c.checked} tag={secondHandLabel(c)} />
                 <a href={`/ledger/#${c.id}`}>Ledger {c.id}</a>
               </p>
               {c.caveat && <p class="b-caveat">{c.caveat}</p>}
