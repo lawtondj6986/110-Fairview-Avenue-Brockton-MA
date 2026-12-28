@@ -100,6 +100,8 @@ table.lx tr:target > th { box-shadow: inset 3px 0 0 var(--accent); }
   table.lx .lg-tools a { display: inline; padding: 0; }
   table.lx .lg-claim { break-after: avoid; }
   table.lx tr > :is(th, td):not(.lg-main) { break-after: avoid; }
+  /* The first row of a topic is not split, so the topic's heading is not left alone at the foot of a sheet. */
+  .lx-topic tbody tr:first-child { break-inside: avoid; }
   table.lx tr:target { box-shadow: none; }
   table.lx tr:target > * { background: none; }
 }
