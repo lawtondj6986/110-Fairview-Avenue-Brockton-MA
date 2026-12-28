@@ -733,7 +733,7 @@ export const claims: Claim[] = [
     id: 'R-04', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'The Crimson reported in May 2023 that a department chair had confirmed that Professor Nowak’s advising and research privileges were restored in March 2023; the Crimson later reported that the underlying findings were not overturned.',
     state: 'activity', grade: 'A2', sources: ['crimson-2023-nowak', 'crimson-2026-nowak-academy', 'hm-2026-nowak'],
-    caveat: 'Rests on a department chair’s recollection; no University announcement was found. Harvard Magazine says the sanctions “were lifted by the FAS in 2023”. Harvard and Professor Nowak declined to comment.',
+    caveat: 'Rests mainly on a department chair’s recollection (“I don’t remember the details, but essentially all sanctions have been lifted”); the Crimson wrote that two other faculty members said they believed the sanctions were lifted that semester. No University announcement was found. Harvard Magazine says the sanctions “were lifted by the FAS in 2023”. Harvard and Professor Nowak declined to comment.',
     checked: '2026-12-18',
   },
   {
@@ -747,7 +747,7 @@ export const claims: Claim[] = [
     id: 'R-06', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-nowak-leave', 'hm-2026-nowak', 'globe-2026-spotlight', 'raskin-2026'],
-    caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) dates the leave one day later. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes”. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).',
+    caveat: 'An investigation, not a finding. Harvard Magazine reported that he “is not accused of committing any crimes” and that the Faculty “has not disclosed the reasons” for the leave; it also quoted the Dean’s letter as saying that the investigation is based on “new information that has come to light as part of the review of documents released by the U.S. Department of Justice regarding Jeffrey Epstein.” The congressional letter of 17 June 2026 (row H-20) dates the leave one day later. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes”. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).',
     checked: '2026-12-28',
   },
   {
@@ -851,7 +851,7 @@ export const claims: Claim[] = [
     id: 'N-09', page: '/document-releases/', topic: 'Document releases',
     claim: 'On 25 February 2026 Harvard announced that Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year, remaining on leave until then; Harvard and Harvard Magazine say “retire”, the Crimson says “resign”.',
     state: 'activity', grade: 'A2', sources: ['hm-2026-summers', 'crimson-2026-summers-resigns'],
-    caveat: 'Harvard described its acceptance of his resignation as co-director as made in connection with its ongoing review; in its statement as Harvard Magazine quotes it, those words are not used of the retirement. Neither is a finding. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).',
+    caveat: 'Harvard described its acceptance of his resignation as co-director as made in connection with its ongoing review; in its statement as Harvard Magazine quotes it, those words are not used of the retirement. Neither is a finding. He said in a statement: “I have made the difficult decision to retire from my Harvard professorship at the end of this academic year.” No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).',
     checked: '2026-12-28',
   },
   {
@@ -1152,7 +1152,7 @@ export const claims: Claim[] = [
   },
   {
     id: 'G-24', page: '/harvard-medical-school/', topic: 'Genetics',
-    claim: 'STAT wrote, in the excerpt published by the Globe, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”; it reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity.',
+    claim: 'STAT wrote, of the 2013 dispute, in the excerpt published by the Globe, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”; it reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity.',
     state: 'activity', grade: 'A2', sources: ['globe-2026-church-tissue', 'stat-2019-church'],
     caveat: 'He told STAT: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”. The hedge “suggest” is STAT’s. The excerpt does not set out what the details were. On whether the 2008 conviction had given him pause, he had told STAT for its article of 5 August 2019 that he read “a couple of news articles” but that “they weren’t clear enough for me to know there was a serious problem.”',
     checked: '2026-12-28',
@@ -1492,7 +1492,7 @@ export const claims: Claim[] = [
     id: 'L-03', page: '/dna-genetics/', topic: 'Law',
     claim: 'None of the sources read for the DNA and genetics page alleges a violation of the Genetic Information Nondiscrimination Act (GINA) in connection with the material described there.',
     state: 'none', grade: 'A2', sources: ['cnn-2026-thakuria', 'sfgate-2026-kits'],
-    caveat: 'A statement of absence across the sources read; no source addresses GINA.',
+    caveat: 'A statement of absence across the sources read. Apart from the text of the Act itself, which that page cites, none of them mentions GINA.',
     checked: '2026-12-28',
   },
   {
@@ -2518,8 +2518,8 @@ export const claims: Claim[] = [
   {
     id: 'M-30', page: '/donor-pathways/', topic: 'MIT',
     claim: 'The Tech reported, of MIT’s faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.”',
-    state: 'activity', grade: 'A2', sources: ['tech-2019-faculty-meeting', 'mit-2019-reif-letter-0909', 'mit-2020-faq', 'tech-2020-goodwin-procter'],
-    caveat: 'A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The same answer says that soon afterwards the Executive Committee of the MIT Corporation engaged a second law firm, Paul Weiss, which had “no prior relationship with MIT”, and that the Committee felt that firm’s “independence from the Institute was valuable.” The FAQ also says that MIT’s president and the Executive Vice President “recused themselves from the Executive Committee’s oversight of the fact-finding”, and that in October 2019 the chair of the Corporation, who had spoken with Joi Ito about Epstein, “recused himself as well”. The Tech reported on 10 January 2020 that a member of the Executive Committee said Paul Weiss assisted Goodwin Procter by “providing counsel and insight in the investigation and interpretation of the findings.” The FAQ does not mention the faculty meeting. Nothing else in the article on the faculty meeting is used. The date is the one printed under the byline.',
+    state: 'activity', grade: 'A2', sources: ['tech-2019-faculty-meeting', 'mit-2019-reif-letter-0909', 'mit-2020-faq', 'tech-2020-goodwin-procter', 'mit-2020-report'],
+    caveat: 'A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The same answer says that soon afterwards the Executive Committee of the MIT Corporation engaged a second law firm, Paul Weiss, which had “no prior relationship with MIT”, and that the Committee felt that firm’s “independence from the Institute was valuable.” The FAQ also says that MIT’s president and the Executive Vice President “recused themselves from the Executive Committee’s oversight of the fact-finding”, and that in October 2019 the chair of the Corporation, who had spoken with Joi Ito about Epstein, “recused himself as well”. The Tech reported on 10 January 2020 that a member of the Executive Committee said Paul Weiss assisted Goodwin Procter by “providing counsel and insight in the investigation and interpretation of the findings.” The FAQ does not mention the faculty meeting. MIT’s news release of 10 January 2020 quotes the firm’s report: “We investigated all matters relevant to the scope of our engagement,” and “MIT did not impose any constraints on the investigation and cooperated fully with it, including by providing documents and other information and facilitating access to current and former MIT faculty and administrators.” The release does not present this as an answer to the concern raised at the faculty meeting. Nothing else in the article on the faculty meeting is used. The date is the one printed under the byline.',
     checked: '2026-12-28',
   },
   {
@@ -3027,6 +3027,20 @@ export const claims: Claim[] = [
     claim: 'ABC News, in an article carried by AOL on 23 June 2026, reported from a transcript released that day that Bill Gates told the House Oversight Committee on 10 June 2026: “I was so focused on the possibility of raising funds for global health that I allowed that goal to override my better judgment,” and: “If the time I spent with Epstein lent him credibility, I am deeply sorry.” The Associated Press, in an article carried by AOL on 26 June 2026, reported that he said he had made a “grave error in judgment” by meeting with Epstein. The Tampa Free Press, in an article carried by AOL on 24 June 2026 about the same transcript, wrote of a $2 million donation to MIT that he “explained that he had long supported the university’s medical research, but explicitly informed Epstein of this specific donation to stop the financier from repeatedly badgering him to make charitable contributions in Epstein’s own name.”',
     state: 'activity', grade: 'A2', sources: ['abc-2026-06-23-gates-transcript', 'ap-2026-06-26-black-interview', 'tampafp-2026-06-24-gates-transcript'],
     caveat: 'The statements quoted by ABC News and the Associated Press are general ones about his meetings with Epstein; neither article mentions MIT, Harvard or the gift to the Media Lab. The sentence about a donation to MIT is the Tampa Free Press’s paraphrase, and it does not mention the Media Lab. None of the three presents his words as a reply to The Tech’s report (M-06). ABC News also reported that he said his interactions with Epstein were limited to business and that he never witnessed Epstein commit a crime. The transcript was not read. His spokesperson’s denial that Epstein directed his giving is at M-35.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'P-42', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Boston Globe reported on 4 December 2025 that a spokesperson for Andrew Farkas said: “While Mr. Farkas’ dealings with Mr. Epstein were entirely related to their business relationship, he regrets their association and condemns Epstein’s crimes”, and that a statement on behalf of the Hasty Pudding’s alumni board said that it is “perpetually focused on doing right, and philanthropy is at the core of our mission”, and: “The Pudding has contributed far more than the donations in question to community and cultural organizations, including the Girls Educational and Mentoring Services (GEMS), the nation’s leading organization for empowering exploited and trafficked girls and young women”.',
+    state: 'activity', grade: 'A2', sources: ['globe-2025-hasty-pudding'],
+    caveat: 'Their own statements, as the Globe reported them. What the Institute’s chair wrote about the later gifts and about the money given away is at P-11 and P-37.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'B-51', page: '/before-2008/', topic: 'Access',
+    claim: 'The Crimson wrote on 18 July 2025, of Lawrence Summers, Stephen Kosslyn and Henry Rosovsky: “All of them have since renounced their relationships with Epstein.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-birthday-letters-wsj'],
+    caveat: 'The Crimson’s own sentence; it does not quote any of them or say when or where they did so. Mr Rosovsky died in 2022.',
     checked: '2026-12-28',
   },
 ];

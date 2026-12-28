@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2025/7/19/harvard-affiliates-epstein-album/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Published 18 July 2025 according to the page’s metadata; the web address is dated 19 July 2025. The article relays a Wall Street Journal report of 17 July 2025, which was not read, and says: “The Crimson has not reviewed any of its contents.” This site therefore uses it only for what people told the Crimson, for one earlier statement it repeats, and for that sentence about its own basis. What it relays from the Journal about the contents of any letter is not used. A photo caption dates the album to 2023; the article’s text says 2003. The article says Professor Dershowitz represented Epstein “during his trial”; there was a plea agreement and no trial, and the phrase is not repeated.
+**Note on this source:** Published 18 July 2025 according to the page’s metadata; the web address is dated 19 July 2025. The article relays a Wall Street Journal report of 17 July 2025, which was not read, and says: “The Crimson has not reviewed any of its contents.” This site therefore uses it only for what people told the Crimson, for one earlier statement it repeats, for that sentence about its own basis, and for one sentence of its own about Lawrence Summers, Stephen Kosslyn and Henry Rosovsky (ledger row B-51). What it relays from the Journal about the contents of any letter is not used. A photo caption dates the album to 2023; the article’s text says 2003. The article says Professor Dershowitz represented Epstein “during his trial”; there was a plea agreement and no trial, and the phrase is not repeated.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### X-21 · Documented activity · graded A2
 
@@ -31,9 +31,26 @@ Caveat that must travel with it: The Journal’s article was not read, and nothi
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### B-51 · Documented activity · graded A2
 
-**1. /ghislaine-maxwell/**
+> The Crimson wrote on 18 July 2025, of Lawrence Summers, Stephen Kosslyn and Henry Rosovsky: “All of them have since renounced their relationships with Epstein.”
+
+Caveat that must travel with it: The Crimson’s own sentence; it does not quote any of them or say when or where they did so. Mr Rosovsky died in 2022.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
+
+**1. /before-2008/**
+
+> Dr Kosslyn did not respond to the Crimson’s request for comment when the report was published. The Boston Globe wrote the same day that he “did not respond to a request for comment Friday”. Harvard Magazine wrote in 2020 that he “left Harvard’s faculty in 2011”. The Crimson reported in 2026 that he “has previously said that he was unaware of Epstein’s sex trafficking and ‘would have had nothing to do with him’ if he had known.” The Crimson wrote on 18 July 2025, of him, Lawrence Summers and Henry Rosovsky: “All of them have since renounced their relationships with Epstein.” That is the Crimson’s own sentence; it does not quote any of them or say when or where they did so.
+
+- [ ] Supported by the document as written.
+
+**2. /ghislaine-maxwell/**
 
 > The Crimson’s July 2025 article. On 18 July 2025, six days before the interview, the Crimson reported that the Wall Street Journal had named Harvard affiliates among those who sent letters for the album. The Crimson stated the limits of its own knowledge: “Reporters from the Journal reviewed the album containing Epstein’s birthday letters but did not publish images. The Crimson has not reviewed any of its contents.” This site has not read the Journal’s article and repeats nothing from either newspaper about what any letter said. The Crimson reported that Professor Dershowitz told it he “very possibly” sent Epstein a birthday card but had “no recollection of it.” It reported that he added that he did not know Epstein had committed any crimes at the time and that he “never renewed a personal relationship” with Epstein after serving as his lawyer. Of Mr Wexner it wrote, in its article of 18 July 2025, that he “could not be reached for comment”, and that he had previously said he “severed all ties with Epstein in 2007 and never spoke with him again.”
 

@@ -84,21 +84,21 @@ a statement from his lawyer (Ledger R-14).
 
 Ledger R-04 shows why the distinction matters. The Crimson reported in May 2023 that a department
 chair had confirmed that his advising and research privileges were restored in March 2023
-[@crimson-2023-nowak]. The caveat says this rests on a department chair's recollection, that no
-University announcement was found, and that Harvard and Professor Nowak declined to comment. The
-state is documented activity too.
+[@crimson-2023-nowak]. The caveat says this rests mainly on a department chair's recollection, that
+two other faculty members said they believed the same, that no
+University announcement was found, and that Harvard and Professor Nowak declined to comment.
 
 Ledger R-06 records that on 25 February 2026 he was placed on paid administrative leave a second
 time and that Dean Hopi Hoekstra wrote that the Faculty would conduct a formal investigation
-[@crimson-2026-nowak-leave]. The caveat carries the limits: this is an investigation, not a finding,
-he is not accused of a crime, the reasons are undisclosed, and no outcome appears in the sources
-read. Ledger R-10 records his statement to the Boston Globe that he had no knowledge of Epstein's
-crimes.
+[@crimson-2026-nowak-leave]. The caveat carries the limits: an investigation is not a finding;
+Harvard Magazine reported that he is not accused of any crime and that the Faculty had not disclosed
+its reasons, and quoted the Dean's letter on the new information behind the investigation
+[@hm-2026-nowak]; and no outcome appears in the sources searched. Ledger R-10 records his statement
+to the Boston Globe that he had no knowledge of Epstein's crimes.
 
 ## Step 5: keep grade and state apart
 
-A grade describes the source. An evidence state describes the claim. The timeline has rows where the
-two point in different directions.
+A grade describes the source. An evidence state describes the claim. The two can differ.
 
 [Ledger R-08](/ledger/#R-08) records that on 17 June 2026 the ranking member of the House Judiciary
 Committee wrote to Harvard's President requesting records, and that Harvard confirmed receipt and
@@ -108,18 +108,18 @@ states that the letter's characterizations are assertions by its author, not fin
 carries no response from anyone it names. A high grade for the letter is not a high grade for what
 it asserts.
 
-Ledger A-07 runs the other way in scale. Inside Higher Ed reported that a search for Professor Nowak
+In Ledger A-07, Inside Higher Ed reported that a search for Professor Nowak
 returns more than 4,000 documents in the Justice Department database, and Harvard Magazine reported
 that his name appears more than 8,000 times in the released files [@ihe-2026-names]. Both sources
-are A2, but the caveat limits the claim sharply: two outlets, two units, and neither gives a number
+are A2, but the caveat limits the claim: two outlets, two units, and neither gives a number
 of distinct messages or describes content.
 
 ## Step 6: grade around an error in a source
 
 A source can be reliable in general and wrong on one point. The register notes that one 2026 Harvard
 Magazine article misdates the first leave, and that a Crimson photo caption misstates the visit
-count. The site does not downgrade the articles. It declines to use them for those points and says
-so in the register.
+count. The site does not downgrade the articles; it does not use them for those points, and the register
+says so.
 
 ## What the grades do not say
 

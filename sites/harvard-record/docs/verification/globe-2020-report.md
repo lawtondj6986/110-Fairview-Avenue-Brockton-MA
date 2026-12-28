@@ -102,7 +102,7 @@ Also rests on: harvard-2020-report, globe-2025-report-omitted-gift
 
 **1. /before-2008/**
 
-> Dr Kosslyn did not respond to the Crimson’s request for comment when the report was published. The Boston Globe wrote the same day that he “did not respond to a request for comment Friday”. Harvard Magazine wrote in 2020 that he “left Harvard’s faculty in 2011”. The Crimson reported in 2026 that he “has previously said that he was unaware of Epstein’s sex trafficking and ‘would have had nothing to do with him’ if he had known.”
+> Dr Kosslyn did not respond to the Crimson’s request for comment when the report was published. The Boston Globe wrote the same day that he “did not respond to a request for comment Friday”. Harvard Magazine wrote in 2020 that he “left Harvard’s faculty in 2011”. The Crimson reported in 2026 that he “has previously said that he was unaware of Epstein’s sex trafficking and ‘would have had nothing to do with him’ if he had known.” The Crimson wrote on 18 July 2025, of him, Lawrence Summers and Henry Rosovsky: “All of them have since renounced their relationships with Epstein.” That is the Crimson’s own sentence; it does not quote any of them or say when or where they did so.
 
 - [ ] Supported by the document as written.
 

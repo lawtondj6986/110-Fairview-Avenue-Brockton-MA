@@ -46,7 +46,7 @@ Also rests on: crimson-2025-summers-emails, cnn-2025-11-17-summers-ashamed, hm-2
 
 > On 25 February 2026 Harvard announced that Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year, remaining on leave until then; Harvard and Harvard Magazine say “retire”, the Crimson says “resign”.
 
-Caveat that must travel with it: Harvard described its acceptance of his resignation as co-director as made in connection with its ongoing review; in its statement as Harvard Magazine quotes it, those words are not used of the retirement. Neither is a finding. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).
+Caveat that must travel with it: Harvard described its acceptance of his resignation as co-director as made in connection with its ongoing review; in its statement as Harvard Magazine quotes it, those words are not used of the retirement. Neither is a finding. He said in a statement: “I have made the difficult decision to retire from my Harvard professorship at the end of this academic year.” No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).
 
 Also rests on: crimson-2026-summers-resigns
 
@@ -83,7 +83,7 @@ Also rests on: crimson-2026-summers-resigns
 
 **5. /document-releases/**
 
-> Martin Nowak, professor of mathematics and biology, was placed on paid administrative leave on 25 February 2026 pending further investigation by the Faculty of Arts and Sciences; no outcome had been reported in the sources read as of 9 October 2026, and an investigation is not a finding; his case and his statements are set out at Program for Evolutionary Dynamics . George Church, professor of genetics, is among the faculty members Harvard Magazine named as mentioned in the January 2026 files; the reporting about him and his statements are set out at Harvard Medical School . One report that followed the January 2026 release concerns MIT and not Harvard: The Tech, MIT’s student newspaper, wrote on 2 February 2026 that a trust of 2014 named MIT as a contingent beneficiary. That is The Tech’s reading of a document not read for this site, and being named as a contingent beneficiary is not a gift; the report is set out at Donor pathways .
+> Martin Nowak, professor of mathematics and biology, was placed on paid administrative leave on 25 February 2026 pending further investigation by the Faculty of Arts and Sciences; no outcome is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026), and an investigation is not a finding; his case and his statements are set out at Program for Evolutionary Dynamics . George Church, professor of genetics, is among the faculty members Harvard Magazine named as mentioned in the January 2026 files; the reporting about him and his statements are set out at Harvard Medical School . One report that followed the January 2026 release concerns MIT and not Harvard: The Tech, MIT’s student newspaper, wrote on 2 February 2026 that a trust of 2014 named MIT as a contingent beneficiary. That is The Tech’s reading of a document not read for this site, and being named as a contingent beneficiary is not a gift; the report is set out at Donor pathways .
 
 - [ ] Supported by the document as written.
 

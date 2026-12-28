@@ -37,7 +37,7 @@ Also rests on: harvard-2020-report, crimson-2020-report
 
 > The Crimson reported in May 2023 that a department chair had confirmed that Professor Nowak’s advising and research privileges were restored in March 2023; the Crimson later reported that the underlying findings were not overturned.
 
-Caveat that must travel with it: Rests on a department chair’s recollection; no University announcement was found. Harvard Magazine says the sanctions “were lifted by the FAS in 2023”. Harvard and Professor Nowak declined to comment.
+Caveat that must travel with it: Rests mainly on a department chair’s recollection (“I don’t remember the details, but essentially all sanctions have been lifted”); the Crimson wrote that two other faculty members said they believed the sanctions were lifted that semester. No University announcement was found. Harvard Magazine says the sanctions “were lifted by the FAS in 2023”. Harvard and Professor Nowak declined to comment.
 
 Also rests on: crimson-2026-nowak-academy, hm-2026-nowak
 

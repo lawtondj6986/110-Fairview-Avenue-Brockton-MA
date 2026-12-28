@@ -38,7 +38,7 @@ Your entry in the site’s index of people and bodies, https://harvard-public-re
 
 It also states what the record does not say:
 
-> No outcome had been reported in the sources read as of 9 October 2026. An investigation is not a finding.
+> No outcome is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
 
 Under the heading “Response” it prints this:
 
@@ -50,7 +50,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 1. (Row R-06) On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) dates the leave one day later. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes”. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).
+   - It adds this caveat: An investigation, not a finding. Harvard Magazine reported that he “is not accused of committing any crimes” and that the Faculty “has not disclosed the reasons” for the leave; it also quoted the Dean’s letter as saying that the investigation is based on “new information that has come to light as part of the review of documents released by the U.S. Department of Justice regarding Jeffrey Epstein.” The congressional letter of 17 June 2026 (row H-20) dates the leave one day later. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes”. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).
    - Sources: Harvard Places Math Professor Martin Nowak on Paid Administrative Leave Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/25/nowak-leave-epstein/; Martin Nowak Placed on Leave a Second Time (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein; Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/; Letter to Dr. Alan M. Garber, President, Harvard University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf
 
 2. (Row R-12) The Crimson’s report of 25 February 2026 says that “Harvard placed” Professor Nowak on leave and that a panel of the Faculty Conduct Committee reviewed the new material and recommended a formal inquiry; a Crimson article of 17 April 2026 says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”.

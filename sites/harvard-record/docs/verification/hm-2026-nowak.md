@@ -76,7 +76,7 @@ Also rests on: harvard-2020-report
 
 > The Crimson reported in May 2023 that a department chair had confirmed that Professor Nowak’s advising and research privileges were restored in March 2023; the Crimson later reported that the underlying findings were not overturned.
 
-Caveat that must travel with it: Rests on a department chair’s recollection; no University announcement was found. Harvard Magazine says the sanctions “were lifted by the FAS in 2023”. Harvard and Professor Nowak declined to comment.
+Caveat that must travel with it: Rests mainly on a department chair’s recollection (“I don’t remember the details, but essentially all sanctions have been lifted”); the Crimson wrote that two other faculty members said they believed the sanctions were lifted that semester. No University announcement was found. Harvard Magazine says the sanctions “were lifted by the FAS in 2023”. Harvard and Professor Nowak declined to comment.
 
 Also rests on: crimson-2023-nowak, crimson-2026-nowak-academy
 
@@ -89,7 +89,7 @@ Also rests on: crimson-2023-nowak, crimson-2026-nowak-academy
 
 > On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.
 
-Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) dates the leave one day later. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes”. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).
+Caveat that must travel with it: An investigation, not a finding. Harvard Magazine reported that he “is not accused of committing any crimes” and that the Faculty “has not disclosed the reasons” for the leave; it also quoted the Dean’s letter as saying that the investigation is based on “new information that has come to light as part of the review of documents released by the U.S. Department of Justice regarding Jeffrey Epstein.” The congressional letter of 17 June 2026 (row H-20) dates the leave one day later. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes”. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).
 
 Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight, raskin-2026
 

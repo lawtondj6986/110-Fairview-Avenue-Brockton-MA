@@ -42,7 +42,7 @@ It also states what the record does not say:
 
 Under the heading “Response” it prints this:
 
-> The sources read record no comment from him beyond what he told the review; the General Counsel’s cover letter refers to his interview. The report says that the development office wrote that he “suggested that the issue be revisited in a year”, and that he “does not recall suggesting that he would be open to revisiting his views on the matter” (p. 12).
+> The sources read record no comment from him beyond what he told the review. The General Counsel’s cover letter says that in his interview he “explained that he concluded at the time that it would be inconsistent with Harvard’s commitment to address sexual assault and harassment at our institution to accept gifts from Epstein.” The report says that the development office wrote that he “suggested that the issue be revisited in a year”, and that he “does not recall suggesting that he would be open to revisiting his views on the matter” (p. 12).
 
 ## The individual statements and their sources
 

@@ -66,7 +66,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Why do some figures differ from what I have read elsewhere?',
-        a: '<p>Outlets round differently, count different periods, or count different things. Where the site found a discrepancy, the page says so and explains which figure it uses. One example: Harvard’s President wrote that Epstein gave $9.1 million between 1998 and 2008, while the General Counsel’s letter in the same message counts $9,179,000 in gifts made between 1998 and 2007. Another is a university-wide gift total being quoted as if it were the amount given to one program.</p>',
+        a: '<p>Outlets round differently, count different periods, or count different things. Where the site found a discrepancy, the page says so and explains which figure it uses. One example: Harvard’s President wrote that Epstein gave $9.1 million between 1998 and 2008, while the General Counsel’s letter in the same message counts $9,179,000 in gifts made between 1998 and 2007. Another is the 2003 gift to the Program for Evolutionary Dynamics: Crimson articles of 2003 and of July and August 2006 described $30 million as given or donated, while Harvard’s 2020 report records $6.5 million and says it found no Harvard record of a $30 million pledge (p. 5). The page on the period <a href="/before-2008/#gift-2003">before 2008</a> sets out both.</p>',
       },
       {
         q: 'Why are unofficial document archives and wikis not cited?',
@@ -103,7 +103,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Does the record show a genetics program?',
-        a: '<p>No source read for this site shows one. CNN reported a $2,000 cheque in June 2014 for sequencing part of Epstein’s genome, and an invoice listing further proposals for which it found no record of payment. Epstein was also enrolled in the Personal Genome Project, which CNN describes as a “public global database of genetic information from volunteers”. None of the sources read reports a separate database, a research output or an operating program that joins the genetics-related items. Each item is set out separately, with its source, on the <a href="/dna-genetics/">DNA and genetics record</a>.</p>',
+        a: '<p>No source read for this site shows one. CNN reported a $2,000 cheque in June 2014 for sequencing part of Epstein’s genome, and an invoice listing further proposals for which it found no record of payment. The physician who sent that invoice said in a statement to CNN that Epstein was also enrolled in the Personal Genome Project, which CNN describes as a “public global database of genetic information from volunteers”. None of the sources read reports a separate database, a research output or an operating program that joins the genetics-related items. Each item is set out separately, with its source, on the <a href="/dna-genetics/">DNA and genetics record</a>.</p>',
       },
       {
         q: 'Were people who received a DNA test kit involved in anything?',
@@ -127,7 +127,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'What is still unknown, as far as this site could find?',
-        a: '<p>An unanswered question is not a finding about anyone. The sources searched to 27 December 2026 do not say who is conducting the review Harvard opened in November 2025, what its terms are, when it will end, or whether a report will be published (<a href="/harvard-reviews/#limits">Harvard’s reviews</a>). They report no outcome of the Faculty investigation opened in February 2026, and Harvard’s 2020 report gives likely, not exact, numbers of visits (<a href="/program-for-evolutionary-dynamics/#limits">Program for Evolutionary Dynamics</a>). They do not give a full list of the gifts made between 1998 and 2007, and the 2020 report does not say who approved the last four (<a href="/before-2008/#limits">before 2008</a>). Each record page has a section of this kind, setting out what its sources do not show. The page <a href="/open-questions/">What is still not known</a> sets out more of these questions, with what the sources do say about each.</p>',
+        a: '<p>An unanswered question is not a finding about anyone. The sources searched to 27 December 2026 do not say who is conducting the review Harvard opened in November 2025, what its terms are, when it will end, or whether a report will be published (<a href="/harvard-reviews/#limits">Harvard’s reviews</a>). They report no outcome of the Faculty investigation opened in February 2026, and Harvard’s 2020 report gives likely, not exact, numbers of visits (<a href="/program-for-evolutionary-dynamics/#limits">Program for Evolutionary Dynamics</a>). They do not give a full list of the gifts made between 1998 and 2007, and the 2020 report does not say who approved the last four (<a href="/before-2008/#limits">before 2008</a>). Most record pages have a section of this kind, setting out what their sources do not show. The page <a href="/open-questions/">What is still not known</a> sets out more of these questions, with what the sources do say about each.</p>',
       },
 
     ],
@@ -149,7 +149,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Is there a documented link between the donor material and campus safety complaints?',
-        a: '<p>We found none. Harvard’s 2020 report says it found no evidence that Epstein engaged with Harvard students as a Visiting Fellow, and no evidence that he engaged with undergraduates or graduate students when he visited the program’s offices (pp. 3 and 18). It records that he attended part of one undergraduate mathematics class, and that Dr Kosslyn recalled him sitting in the back of one session of another class at which undergraduates were present. No source read for this site documents a complaint of assault or harassment arising from his visits. The two subjects are presented separately for that reason.</p>',
+        a: '<p>We found none. Harvard’s 2020 report says it found no evidence that Epstein engaged with Harvard students as a Visiting Fellow, and no evidence that he engaged with undergraduates or graduate students when he visited the program’s offices (pp. 3 and 18). It records that he attended part of one undergraduate mathematics class (p. 18), and that Professor Stephen Kosslyn, then chair of the Psychology Department, recalled him sitting in the back of one session of another class at which undergraduates were present (p. 8). No source read for this site documents a complaint of assault or harassment arising from his visits. The two subjects are presented separately for that reason.</p>',
       },
       {
         q: 'I need help now. Can this site advise me?',

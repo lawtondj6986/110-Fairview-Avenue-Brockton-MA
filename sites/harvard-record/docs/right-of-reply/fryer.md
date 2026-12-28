@@ -34,7 +34,7 @@ The site gives this reason:
 
 Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#fryer, summarizes the record as follows:
 
-> In July 2019 the Dean wrote that Harvard’s Office for Dispute Resolution had concluded that he engaged in unwelcome sexual conduct toward several individuals, creating a hostile work environment. He was placed on administrative leave for two years and his lab was closed. The Crimson reported that he returned to teaching and research in July 2021, barred from advisory or supervisory roles for two further years; that is his status as of the latest source read, of 2021.
+> In July 2019 the Dean wrote that Harvard’s Office for Dispute Resolution had concluded that he engaged in unwelcome sexual conduct toward several individuals, creating a hostile work environment. He was placed on administrative leave for two years and his lab was closed. The Crimson reported that he returned to teaching and research in July 2021, barred from advisory or supervisory roles for two further years. No source read says whether that bar ended after the two years.
 
 It also states what the record does not say:
 
@@ -42,7 +42,7 @@ It also states what the record does not say:
 
 Under the heading “Response” it prints this:
 
-> In 2021 he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply”. The Crimson reported that he wrote that he had “proposed a plan to both make amends and ensure this never happens again” and that he had also apologised to the complainants separately. The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”, and: “He did not respond to a request for comment on EdLabs’s closure or his current employment.”
+> In 2021 he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply”. The Crimson reported that he wrote that he had “proposed a plan to both make amends and ensure this never happens again” and that he had also apologised to the complainants separately. The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 4 October 2019 it wrote again that he “has repeatedly denied the allegations”, and: “He did not respond to a request for comment on EdLabs’s closure or his current employment.”
 
 ## The individual statements and their sources
 

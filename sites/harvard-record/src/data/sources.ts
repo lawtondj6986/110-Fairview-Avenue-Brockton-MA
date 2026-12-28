@@ -1634,6 +1634,17 @@ export const sources: Record<string, Source> = {
     checked: '2026-12-22',
     copyOn: 'The Boston Globe',
   },
+  'globe-2025-hasty-pudding': {
+    title: 'Epstein donated at least $150,000 to theatrical group at Harvard in years before his death, tax filings show',
+    publisher: 'The Boston Globe',
+    author: 'Nick Stoico',
+    date: '2025-12-04',
+    url: 'https://www.bostonglobe.com/2025/12/04/metro/jeffrey-epstein-hasty-pudding-harvard/',
+    grade: 'A2',
+    topic: 'Donors',
+    note: 'Date taken from the page’s metadata. Cited only for two statements it carries: one by a spokesperson for Andrew Farkas and one on behalf of the Hasty Pudding’s alumni board. The gifts it reports are given on this site from other sources.',
+    checked: '2026-12-28',
+  },
   'globe-2025-doj-files-harvard-summers': {
     title: 'DOJ files further tie Jeffrey Epstein to Harvard University, former president Larry Summers',
     publisher: 'The Boston Globe',
@@ -2400,7 +2411,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/7/19/harvard-affiliates-epstein-album/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 18 July 2025 according to the page’s metadata; the web address is dated 19 July 2025. The article relays a Wall Street Journal report of 17 July 2025, which was not read, and says: “The Crimson has not reviewed any of its contents.” This site therefore uses it only for what people told the Crimson, for one earlier statement it repeats, and for that sentence about its own basis. What it relays from the Journal about the contents of any letter is not used. A photo caption dates the album to 2023; the article’s text says 2003. The article says Professor Dershowitz represented Epstein “during his trial”; there was a plea agreement and no trial, and the phrase is not repeated.',
+    note: 'Published 18 July 2025 according to the page’s metadata; the web address is dated 19 July 2025. The article relays a Wall Street Journal report of 17 July 2025, which was not read, and says: “The Crimson has not reviewed any of its contents.” This site therefore uses it only for what people told the Crimson, for one earlier statement it repeats, for that sentence about its own basis, and for one sentence of its own about Lawrence Summers, Stephen Kosslyn and Henry Rosovsky (ledger row B-51). What it relays from the Journal about the contents of any letter is not used. A photo caption dates the album to 2023; the article’s text says 2003. The article says Professor Dershowitz represented Epstein “during his trial”; there was a plea agreement and no trial, and the phrase is not repeated.',
     checked: '2026-12-22',
   },
   // ------------------------------------------------------------------ Gift policy before the review (added 22 December 2026)

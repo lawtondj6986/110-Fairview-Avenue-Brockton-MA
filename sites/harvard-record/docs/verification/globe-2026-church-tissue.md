@@ -59,7 +59,7 @@ Caveat that must travel with it: His own account, read in the Globe’s excerpt 
 
 ### G-24 · Documented activity · graded A2
 
-> STAT wrote, in the excerpt published by the Globe, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”; it reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity.
+> STAT wrote, of the 2013 dispute, in the excerpt published by the Globe, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”; it reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity.
 
 Caveat that must travel with it: He told STAT: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”. The hedge “suggest” is STAT’s. The excerpt does not set out what the details were. On whether the 2008 conviction had given him pause, he had told STAT for its article of 5 August 2019 that he read “a couple of news articles” but that “they weren’t clear enough for me to know there was a serious problem.”
 
@@ -98,7 +98,7 @@ Also rests on: stat-2019-church
 
 **5. /harvard-medical-school/**
 
-> In the same excerpt STAT wrote, as far as the part of the article that could be read shows, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”. The wording and the hedge are STAT’s. The excerpt does not set out what those details were. Professor Church’s statement about what he knew in 2008 is given above. On whether the 2008 conviction had given him pause, he had told STAT in August 2019: “I did read a couple of news articles”, “but they weren’t clear enough for me to know there was a serious problem.” He added: “But that is still no excuse for me not being abreast of the news.” Only the opening of the STAT article and the Globe’s excerpt could be read; any further response from him in that article is not recorded here.
+> In the same excerpt STAT wrote, of the 2013 dispute, as far as the part of the article that could be read shows, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”. The wording and the hedge are STAT’s. The excerpt does not set out what those details were. Professor Church’s statement about what he knew in 2008 is given above. On whether the 2008 conviction had given him pause, he had told STAT in August 2019: “I did read a couple of news articles”, “but they weren’t clear enough for me to know there was a serious problem.” He added: “But that is still no excuse for me not being abreast of the news.” Only the opening of the STAT article and the Globe’s excerpt could be read; any further response from him in that article is not recorded here.
 
 - [ ] Supported by the document as written.
 

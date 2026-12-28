@@ -59,7 +59,7 @@ Caveat that must travel with it: No recipient is named in any source read.
 
 > None of the sources read for the DNA and genetics page alleges a violation of the Genetic Information Nondiscrimination Act (GINA) in connection with the material described there.
 
-Caveat that must travel with it: A statement of absence across the sources read; no source addresses GINA.
+Caveat that must travel with it: A statement of absence across the sources read. Apart from the text of the Act itself, which that page cites, none of them mentions GINA.
 
 Also rests on: cnn-2026-thakuria
 
