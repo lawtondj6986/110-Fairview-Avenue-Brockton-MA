@@ -194,9 +194,9 @@ it and how.
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 
-### Awaiting the publisher's decision: the statement on AI tools
+### Decided by the publisher: the statement on AI tools
 
-- [ ] **Approve, change or decline the statement on how AI tools were used.** Who: the publisher. The text is
+- [x] **Declined on 28 December 2026; the site keeps the words it had before.** Who: the publisher. The text is
       `aiDisclosure` in `src/config.ts`. It is not printed: `aiDisclosureApproved`, in the same file, is `false`, and the
       site shows the words it had before. Setting it to `true` prints the statement on `/transparency/`, `/about/` and
       `/methodology/` and changes the shorter mentions elsewhere. `docs/MAINTAINING.md` says what else to do that day.
