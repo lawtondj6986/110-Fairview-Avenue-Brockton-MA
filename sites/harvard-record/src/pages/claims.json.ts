@@ -1,6 +1,9 @@
 import type { APIRoute } from 'astro';
 import { claims } from '../data/claims';
+import { named } from '../data/named';
 import { states } from '../data/grades';
-import { exportNotice, PENDING_LABEL } from '../lib/export';
+import { site } from '../config';
+import { claimsJson, buildDate, responsesByClaim } from '../lib/export';
+const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
 export const GET: APIRoute = () =>
-  new Response(JSON.stringify({ notice: exportNotice, claims: claims.map((c) => ({ ...c, checked: c.checked ?? null, pending: !c.checked, stateShown: c.checked ? states[c.state].label : PENDING_LABEL })) }, null, 2), { headers: { 'Content-Type': 'application/json' } });
+  new Response(JSON.stringify(claimsJson(claims, labels, buildDate(), responsesByClaim(named, site.url)), null, 2), { headers: { 'Content-Type': 'application/json' } });

@@ -2,8 +2,9 @@
 import '../styles/fonts.css';
 import '../styles/global.css';
 import '../styles/print.css';
-import serifLatin from '@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2?url';
-import sansLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+// The two cut-down font files that nearly every page is drawn with (see src/styles/fonts.css). Only these are preloaded.
+import serifLatin from '../assets/fonts/source-serif-4-first-screen.woff2?url';
+import sansLatin from '../assets/fonts/inter-first-screen.woff2?url';
 import { site, nav, recordOrder } from '../config';
 import { sources } from '../data/sources';
 import { grades } from '../data/grades';
@@ -21,6 +22,7 @@ interface Props {
   eyebrow?: string;
   lede?: string;
   reviewed?: string;      // ISO date this page was last reviewed against its sources
+  modified?: string;      // ISO date for the structured data only, where the page prints its own check date (reference content)
   basis?: string;         // one line: what the page mainly rests on
   toc?: boolean;
   article?: boolean;
@@ -29,7 +31,7 @@ interface Props {
   noindex?: boolean;      // ask search engines not to index the page (source record pages)
   tocColumns?: boolean;   // set the on-page contents in columns: for a long list of short entries, such as years
 }
-const { title, heading, crumb, published, description: rawDescription, eyebrow, lede, reviewed, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
+const { title, heading, crumb, published, description: rawDescription, eyebrow, lede, reviewed, modified, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
 
 // Every description opens with the non-affiliation sentence, so that it travels with search results and link previews
 // and is still there when a preview is cut short.
@@ -114,6 +116,9 @@ const siteId = `${site.url}/#website`;
 const publisherId = `${site.url}/#publisher`;
 const pageId = isNotFound ? `${site.url}/#not-found` : `${canonical}#page`;
 const isArticle = article && !isHome;
+const firstPublished = published ?? site.firstPublished;
+const changed = reviewed ?? modified;
+const lastModified = changed && isArticle && changed < firstPublished ? firstPublished : changed;
 // A record page with a long title takes its short name from recordOrder as its last breadcrumb, so the trail
 // fits one line on a phone. The h1 below it still carries the full title.
 const shortCrumb = title.length > 60 ? recordOrder.find((n) => n.href === path)?.label : undefined;
@@ -149,8 +154,10 @@ const graph: Record<string, unknown>[] = [
     isPartOf: { '@id': siteId },
     publisher: { '@id': publisherId },
     isAccessibleForFree: true,
-    ...(isArticle ? { datePublished: published ?? site.firstPublished } : {}),
-    ...(reviewed ? { dateModified: reviewed } : {}),
+    ...(isArticle ? { datePublished: firstPublished } : {}),
+    // dateModified is the date a person last read the page against its sources: the "Last reviewed" date a record
+    // page prints, or the check date a reference page prints. Never a build date, and never before publication.
+    ...(lastModified ? { dateModified: lastModified } : {}),
     ...(trail.length ? { breadcrumb: { '@id': `${canonical}#breadcrumb` } } : {}),
   },
   ...(trail.length
@@ -212,7 +219,8 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
     <meta property="og:image:height" content="630" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:alt" content={ogAlt} />
-    {isArticle && reviewed && <meta property="article:modified_time" content={reviewed} />}
+    {isArticle && <meta property="article:published_time" content={firstPublished} />}
+    {isArticle && lastModified && <meta property="article:modified_time" content={lastModified} />}
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />

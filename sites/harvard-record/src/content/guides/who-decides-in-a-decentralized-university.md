@@ -4,6 +4,7 @@ description: "A map of how authority is usually divided among the governing boar
 audience: "Everyone"
 series: "Evaluating an institution"
 order: 100
+checked: "2026-12-28"
 ---
 
 A large research university is less a single organization than a federation. Schools control their

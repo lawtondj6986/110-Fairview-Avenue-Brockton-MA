@@ -4,6 +4,7 @@ short: "The letter in which the Internal Revenue Service recognizes that an orga
 category: "Law and compliance"
 aliases: ["Determination letter", "Exemption letter", "501(c)(3) letter", "Letter of determination"]
 related: ["tax-exempt-status", "private-foundation", "form-990", "employer-identification-number", "schedule-a"]
+checked: "2026-12-28"
 ---
 
 A determination letter is the IRS's written recognition that an organization is exempt from federal

@@ -4,6 +4,7 @@ description: "How to keep three evidence states apart: a record that something w
 audience: "Everyone"
 series: "Course"
 order: 20
+checked: "2026-12-28"
 ---
 
 Lesson 1 sorted sources by kind. This lesson sorts claims by how far the evidence reaches. Most

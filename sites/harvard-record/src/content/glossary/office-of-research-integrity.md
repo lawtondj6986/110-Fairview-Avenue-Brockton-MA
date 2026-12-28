@@ -9,6 +9,7 @@ links:
     url: "https://ori.hhs.gov"
   - label: "42 CFR Part 93"
     url: "https://www.law.cornell.edu/cfr/text/42/part-93"
+checked: "2026-12-28"
 ---
 
 The Office of Research Integrity, or ORI, oversees research misconduct proceedings involving funding

@@ -4,6 +4,7 @@ description: "A fill-in letter asking a news outlet, website or other publisher 
 audience: "Everyone"
 series: "Templates"
 order: 10
+checked: "2026-12-28"
 ---
 
 Use this letter when a publisher has stated something that a document shows to be wrong, such as a

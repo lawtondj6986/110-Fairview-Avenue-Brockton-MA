@@ -4,6 +4,7 @@ description: "A general orientation to locating federal and state court records 
 audience: "Researchers"
 series: "Research methods"
 order: 130
+checked: "2026-12-28"
 ---
 
 Court records are among the strongest public sources, because filings are made under rules, dated by

@@ -131,8 +131,10 @@ tr[data-source]:target > th { box-shadow: inset 3px 0 0 var(--accent); }
   table.sx td.sx-pub { grid-column: 1 / -1; }
   table.sx td.sx-chk { grid-column: 1 / -1; }
   table.sx td.sx-grade { justify-self: end; }
-  table.sx td[data-label]::before { content: attr(data-label) ' '; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-right: 0.35rem; }
-  table.sx td.sx-grade::before { content: none; }
+  table.sx td::before { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-right: 0.35rem; }
+  table.sx td.sx-pub::before { content: 'Publisher '; }
+  table.sx td.sx-date::before { content: 'Date '; }
+  table.sx td.sx-chk::before { content: 'Checked '; }
 }
 
 /* ---------- Source record page ---------- */
@@ -286,7 +288,7 @@ dl.terms.gx dd { margin-top: 0.3rem; font-size: 0.9rem; line-height: 1.5; color:
   table.sx .c-grade { width: 11mm; }
   table.sx .c-chk { width: 21mm; }
   table.sx td.sx-grade { justify-self: auto; }
-  table.sx td[data-label]::before { content: none; }
+  table.sx td[class]::before { content: none; }
   table.sx .sx-note { font-size: 7.5pt; line-height: 1.3; margin-top: 1pt; max-width: none; color: #333; }
   table.sx .grade { font-size: 7pt; }
   .named.nx .nx-says, .named.nx .nx-resp, .named.nx .nx-brief { background: none; }
@@ -319,3 +321,26 @@ html:root { scroll-behavior: auto; }
 /* Source record page: the outlet's headline is quoted in body type under the site's own heading. */
 .sx-headline { font-size: 1.05rem; line-height: 1.5; margin: 0 0 1rem; }
 .sx-headline .sx-hl-label { font-family: var(--sans); font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-right: 0.35rem; }
+
+/* ---------- The ledger: lay out a topic only when it comes near the window ----------
+   The ledger prints every row in the page. A topic that is off screen is not laid out or painted until the
+   reader scrolls near it; it stays in the page for find-in-page, for links to a row, for a screen reader and
+   for printing. Each topic carries --n, the number of rows in it, from which the stylesheet estimates its
+   height until the real height is known; once a topic has been laid out the browser remembers its real
+   height. Without this the ledger held a phone's processor for over a second. The register and the named
+   index are a third of the size and gained little, so they are laid out in full.
+   An automated accessibility check that measures colours must first make the rows visible, or it skips them. */
+.lx-topic { content-visibility: auto; contain-intrinsic-size: auto calc(var(--n, 10) * 8.5rem + 6rem); }
+@media (max-width: 63.99rem) { .lx-topic { contain-intrinsic-size: auto calc(var(--n, 10) * 27rem + 6rem); } }
+@media print { .lx-topic { content-visibility: visible; contain-intrinsic-size: none; } }
+
+/* ---------- Downloads: the notice and the list of columns, on the ledger and the register ---------- */
+.dl-note { margin: 0 0 1.25rem; max-width: 75ch; }
+.dl-note > p { margin: 0 0 0.4rem; }
+.dl-note summary { cursor: pointer; font-weight: 600; padding-block: 0.25rem; width: fit-content; }
+.dl-cols { margin: 0.5rem 0 0.75rem; }
+.dl-cols > div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.1rem 1rem; padding: 0.35rem 0; border-top: 1px solid var(--rule); }
+.dl-cols dt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.8rem; overflow-wrap: anywhere; }
+.dl-cols dd { margin: 0; }
+@media (max-width: 40rem) { .dl-cols > div { grid-template-columns: 1fr; } }
+@media print { .dl-note details > summary { display: none; } }

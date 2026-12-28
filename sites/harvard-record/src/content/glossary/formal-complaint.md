@@ -3,6 +3,7 @@ term: "Formal complaint (Title IX)"
 short: "Under the Title IX regulations (34 C.F.R. § 106.30), a document filed by a complainant or signed by the Title IX coordinator that alleges sexual harassment against a respondent and asks the school to investigate."
 category: "Law and compliance"
 related: ["disclosure-vs-formal-complaint", "supportive-measures", "informal-resolution", "title-ix-coordinator", "complaint-civil"]
+checked: "2026-12-28"
 ---
 
 In the Title IX regulation at 34 C.F.R. § 106.30, as it read in December 2026, a formal complaint is
@@ -21,7 +22,7 @@ policy.
 
 A formal complaint is different from a report or disclosure. A person can tell the school what
 happened and receive supportive measures without filing one. This is why the number of formal
-complaints at an institution is always lower than the number of reports, often by a wide margin.
+complaints at an institution is usually lower than the number of reports, often by a wide margin.
 
 It is also different from a complaint that opens a civil lawsuit, and from a complaint filed with a
 federal agency about the school itself.

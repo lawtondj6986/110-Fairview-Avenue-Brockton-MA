@@ -4,6 +4,7 @@ description: "How to tell what a reporter saw, what a document says and what the
 audience: "Everyone"
 series: "Reading documents"
 order: 130
+checked: "2026-12-28"
 ---
 
 Many news reports rest on documents: court filings, released emails, financial records, internal

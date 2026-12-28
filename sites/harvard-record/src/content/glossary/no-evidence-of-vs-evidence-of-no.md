@@ -4,6 +4,7 @@ short: "Saying no evidence was found for something is different from saying ther
 category: "Records and sourcing"
 aliases: ["no evidence of", "evidence of absence", "found no evidence"]
 related: ["absence-of-evidence", "denial", "inference", "stated-intent-vs-documented-activity", "official-record"]
+checked: "2026-12-28"
 ---
 
 The two phrases sound alike and mean different things. "No evidence of X" reports the result of

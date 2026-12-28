@@ -3,6 +3,7 @@ term: "Safe harbor"
 short: "A provision stating that a person who follows specified steps will be treated as complying with a law, or will be protected from liability under it."
 category: "Law and compliance"
 related: ["preemption", "hipaa", "compliance-review", "de-identification"]
+checked: "2026-12-28"
 ---
 
 A safe harbor is a clearly marked zone of compliance inside a rule that is otherwise general or

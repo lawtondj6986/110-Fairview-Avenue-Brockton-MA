@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
+import { site } from '../../config';
+import { pagesUsing } from '../../lib/reference';
 export async function getStaticPaths() {
   const all = await getCollection('glossary');
   return all.map((entry) => ({ params: { slug: entry.id }, props: { entry, all } }));
@@ -10,13 +12,16 @@ const { Content } = await render(entry);
 const byId = new Map(all.map((e) => [e.id, e]));
 const related = entry.data.related.map((r: string) => byId.get(r)).filter(Boolean);
 // Terms that point here but are not already listed.
-const term = { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: entry.data.term, description: entry.data.short, ...(entry.data.aliases.length ? { alternateName: entry.data.aliases } : {}), inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Harvard Public Record Project glossary', url: 'https://www.harvarduniversityalumni.com/glossary/' } };
+const here = new URL(Astro.url.pathname, site.url).href;
+const term = { '@context': 'https://schema.org', '@type': 'DefinedTerm', '@id': `${here}#term`, url: here, name: entry.data.term, description: entry.data.short, ...(entry.data.aliases.length ? { alternateName: entry.data.aliases } : {}), inDefinedTermSet: { '@type': 'DefinedTermSet', '@id': `${site.url}/glossary/#terms`, name: `${site.name} glossary`, url: `${site.url}/glossary/` } };
 const inbound = all.filter((e) => e.data.related.includes(entry.id) && !entry.data.related.includes(e.id));
+// The law explainers and guides whose text uses this term (src/lib/related.ts).
+const usedIn = await pagesUsing(entry.id);
 ---
-<Base title={`${entry.data.term}: definition`} heading={entry.data.term} crumb={entry.data.term} article={false} description={entry.data.short} eyebrow={`Glossary · ${entry.data.category}`} lede={entry.data.short} toc={false}>
+<Base title={`${entry.data.term}: definition`} heading={entry.data.term} crumb={entry.data.term} article={false} modified={entry.data.checked} description={entry.data.short} eyebrow={`Glossary · ${entry.data.category}`} lede={entry.data.short} toc={false}>
   {entry.data.aliases.length > 0 && <p class="small sans muted">Also called: {entry.data.aliases.join(', ')}</p>}
   <Content />
-  <script type="application/ld+json" set:html={JSON.stringify(term)} />
+  <script type="application/ld+json" set:html={JSON.stringify(term).replace(/</g, '\\u003c')} />
   {entry.data.links.length > 0 && (
     <>
       <h2 id="official-text">Official text</h2>
@@ -27,6 +32,12 @@ const inbound = all.filter((e) => e.data.related.includes(entry.id) && !entry.da
     <>
       <h2 id="related">Related terms</h2>
       <ul>{[...related, ...inbound].map((r: any) => <li><a href={`/glossary/${r.id}/`}>{r.data.term}</a>: {r.data.short}</li>)}</ul>
+    </>
+  )}
+  {usedIn.length > 0 && (
+    <>
+      <h2 id="used-in">Explainers and guides that use this term</h2>
+      <ul class="related">{usedIn.map((r) => <li><a href={r.href}>{r.title}</a> <span class="small sans muted">{r.kind}</span></li>)}</ul>
     </>
   )}
   <p class="small sans muted">General reference, not legal or medical advice. <a href="/glossary/">All terms</a></p>

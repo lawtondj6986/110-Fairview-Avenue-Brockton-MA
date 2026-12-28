@@ -4,6 +4,7 @@ short: "An image capture of what a screen displayed, often used to preserve web 
 category: "Records and sourcing"
 aliases: ["Screen capture", "Screengrab", "Screenshot evidence"]
 related: ["archive-snapshot", "document-forensics", "provenance", "metadata", "authenticity-vs-accuracy", "link-rot"]
+checked: "2026-12-28"
 ---
 
 A screenshot records what a screen looked like at a moment. Researchers use screenshots to preserve

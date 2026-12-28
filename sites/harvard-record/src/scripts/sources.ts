@@ -8,6 +8,21 @@ if (form) {
   const home = new Map<HTMLElement, HTMLElement>(); // each row's own table body, so the grouping can be put back
   const all = [...document.querySelectorAll<HTMLElement>('[data-source]')]; // in register order
   for (const r of all) home.set(r, r.parentElement as HTMLElement);
+  // What the filters match is read from each row's own cells, so the page prints every fact once.
+  // A1 is the grade for a primary official record; the other three grades are reporting and analysis.
+  for (const r of all) {
+    const cell = (c: string) => (r.querySelector(`.${c}`)?.textContent ?? '').trim();
+    const date = cell('sx-date');
+    const dated = /^\d{4}/.test(date);
+    const checked = cell('sx-chk');
+    const grade = r.querySelector('.grade')?.className.match(/grade-(\w+)/)?.[1] ?? '';
+    r.dataset.publisher = cell('sx-pub');
+    r.dataset.date = dated ? date : '';
+    r.dataset.year = dated ? date.slice(0, 4) : 'undated';
+    r.dataset.grade = grade;
+    r.dataset.kind = grade === 'A1' ? 'primary' : 'reporting';
+    r.dataset.status = /^\d{4}/.test(checked) ? 'checked' : /opened/.test(checked) ? 'unreadable' : 'pending';
+  }
   let flat: HTMLElement | null = null;
   let mode = '';
 

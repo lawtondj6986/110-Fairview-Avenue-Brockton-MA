@@ -16,7 +16,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### N-05 · Documented activity · graded A2
 
@@ -36,6 +36,19 @@ Also rests on: crimson-2025-summers-emails, cnn-2025-11-17-summers-ashamed
 Caveat that must travel with it: Harvard Magazine’s list is second-hand from the New York Times. The Crimson says he “stepped down” from the Yale Budget Lab and resigned from the Center for American Progress; the sources do not say for every role whether he resigned or was removed.
 
 Also rests on: crimson-2025-summers-steps-back, cnn-2025-11-19-harvard-review-summers
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### N-40 · Documented activity · graded A1
+
+> A two-page memorandum on the letterhead of the Justice Department and the FBI, carried on the Department’s site, states that the Department’s and the FBI’s review of investigative holdings relating to Epstein “revealed no incriminating ‘client list’”, that “We did not uncover evidence that could predicate an investigation against uncharged third parties”, and that “no further disclosure would be appropriate or warranted.”
+
+Caveat that must travel with it: The two agencies’ statement of their own conclusion and position at that time, not a finding of a court. The memorandum is unsigned and undated; July 2025 is approximate and is taken from the creation date recorded in the file, 5 July 2025, which is not a statement by the Department. It came before the legislation signed on 19 November 2025, as Harvard Magazine reported it, and before the releases of December 2025 and January 2026; no source read says that one led to the other. What the memorandum says about victims and about Epstein’s death is not used. It does not mention Harvard.
+
+Also rests on: doj-fbi-2025-07-memorandum
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

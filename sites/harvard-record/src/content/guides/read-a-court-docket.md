@@ -4,6 +4,7 @@ description: "How to find a case's docket, read its header and numbered entries,
 audience: "Researchers"
 series: "Reading documents"
 order: 70
+checked: "2026-12-28"
 ---
 
 A docket is a court's running index of a case. It lists, in date order, every document filed and

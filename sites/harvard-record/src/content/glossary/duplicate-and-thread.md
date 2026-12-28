@@ -4,6 +4,7 @@ short: "A duplicate is the same record appearing more than once in a collection;
 category: "Records and sourcing"
 aliases: ["duplicate", "near-duplicate", "email thread", "email chain", "deduplication"]
 related: ["search-hit-vs-document", "document-release", "bates-number", "metadata"]
+checked: "2026-12-28"
 ---
 
 Collections of released records contain much repetition. A duplicate is an identical copy of a

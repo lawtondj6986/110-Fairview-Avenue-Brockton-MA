@@ -4,6 +4,7 @@ short: "The requirement that a person bringing a lawsuit have a real, personal s
 category: "Legal procedure"
 aliases: ["Article III standing", "legal standing", "injury in fact"]
 related: ["motion-to-dismiss", "plaintiff-and-defendant", "dismissal-with-prejudice", "class-action"]
+checked: "2026-12-28"
 ---
 
 Standing is a threshold question about who may sue. Federal courts can decide only actual cases or

@@ -4,6 +4,7 @@ description: "Where a university's public record actually lives: annual security
 audience: "Everyone"
 series: "Course"
 order: 30
+checked: "2026-12-28"
 ---
 
 A university's public record is not kept in one place. It is spread across the institution's own

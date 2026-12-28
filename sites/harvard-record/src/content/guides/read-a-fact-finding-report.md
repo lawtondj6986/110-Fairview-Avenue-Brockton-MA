@@ -4,6 +4,7 @@ description: "A method for reading a report an institution commissions about its
 audience: "Researchers"
 series: "Reading documents"
 order: 40
+checked: "2026-12-28"
 ---
 
 A fact-finding report is the written result of a review an institution commissions into its own

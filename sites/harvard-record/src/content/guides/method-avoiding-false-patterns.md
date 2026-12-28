@@ -4,6 +4,7 @@ description: "Why facts that sit near each other in time, place or documents are
 audience: "Researchers"
 series: "Research methods"
 order: 100
+checked: "2026-12-28"
 ---
 
 People are very good at seeing patterns, including patterns that are not there. In document research

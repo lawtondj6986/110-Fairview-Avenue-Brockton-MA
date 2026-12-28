@@ -42,7 +42,9 @@ export function processCitations(
     uses[id] = (uses[id] ?? 0) + 1;
     const label = escapeHtml(`Source ${n}: ${src.title}${loc ? ', ' + loc : ''}. Grade ${src.grade}.`);
     const hidden = loc ? `<span class="visually-hidden">, ${escapeHtml(loc)}</span>` : '';
-    return `<sup class="cite"><a href="#ref-${n}" id="cite-${n}-${uses[id]}" title="${label}" aria-label="${label}">${n}${hidden}</a></sup>`;
+    // The label is printed once, as the link's accessible name. The layout's script copies it to `title` in the
+    // browser, for the tooltip a mouse shows; printing both here doubled the weight of every marker.
+    return `<sup class="cite"><a href="#ref-${n}" id="cite-${n}-${uses[id]}" aria-label="${label}">${n}${hidden}</a></sup>`;
   };
 
   // One pass over both syntaxes so numbering follows reading order.

@@ -4,6 +4,7 @@ short: "A published notice that fixes an error in earlier published material whi
 category: "Records and sourcing"
 aliases: ["erratum", "corrigendum", "clarification", "editor's note"]
 related: ["retraction", "update-log", "verification-date", "right-of-reply", "publication-ethics"]
+checked: "2026-12-28"
 ---
 
 A correction is a formal acknowledgment that something published was wrong, together with the right

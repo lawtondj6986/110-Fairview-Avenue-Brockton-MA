@@ -4,6 +4,7 @@ description: "How to read the documents a federal civil-rights office issues whe
 audience: "Researchers"
 series: "Reading documents"
 order: 30
+checked: "2026-12-28"
 ---
 
 Federal agencies enforce civil-rights laws that apply to schools receiving federal funds. In

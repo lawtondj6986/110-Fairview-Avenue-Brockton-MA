@@ -4,6 +4,7 @@ description: "How a civil complaint is organized, what its formal language means
 audience: "Everyone"
 series: "Reading documents"
 order: 50
+checked: "2026-12-28"
 ---
 
 A civil complaint is the document that starts a lawsuit. In it, the plaintiff (the party suing) sets

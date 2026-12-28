@@ -199,7 +199,7 @@ small, .small { font-size: 0.875rem; }
 .eyebrow { font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.75rem; font-weight: 600; }
 .lede { font-size: 1.2em; line-height: 1.5; color: var(--ink); max-width: 62ch; }
 .meta { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
-.meta li { margin: 0; }
+.meta li { margin: 0; min-width: 0; } /* min-width so a long unbroken word wraps inside the item instead of widening the page */
 .meta b { color: var(--ink); font-weight: 600; }
 /* Overview: the heading on the left, the site's own register counts on the right. */
 .page-head.has-aside { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-top: clamp(1.5rem, 4vw, 2.75rem); }
@@ -441,6 +441,10 @@ dl.terms { margin: 1rem 0 2rem; display: grid; grid-template-columns: repeat(aut
 dl.terms > div { padding: 0.7rem 0; border-bottom: 1px solid var(--rule); }
 dl.terms dt { font-weight: 600; }
 dl.terms dd { margin: 0.15rem 0 0; font-size: 0.93rem; color: var(--muted); }
+/* Related pages at the foot of a reference page: a plain list, each title followed by what kind of page it is. */
+ul.related { padding-left: 1.1rem; }
+ul.related li { margin: 0.3rem 0; }
+ul.related .small { margin-left: 0.35rem; white-space: nowrap; }
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 1rem; font-family: var(--sans); font-size: 0.95rem; }
 .pager a { border: 1px solid var(--rule); border-radius: 4px; padding: 0.8rem 1rem; background: var(--surface); text-decoration: none; color: var(--link); font-weight: 600; }
 .pager a:hover { border-color: var(--link); }
@@ -573,3 +577,15 @@ ol.briefing p { margin: 0; }
 .lg-id { white-space: nowrap; }
 .lg-sub { display: block; margin-top: .3rem; }
 .lg-src a { display: block; font-family: var(--sans); font-size: 0.875rem; padding-block: 0.16rem; }
+
+/* ---------- Forced colours (Windows High Contrast and similar) ----------
+   In this mode the browser discards background colours, so anything drawn with a background alone disappears.
+   The bars, and the pressed state of a filter button, are redrawn with system colours and borders. */
+@media (forced-colors: active) {
+  .meter, .fc-track { border: 1px solid CanvasText; }
+  .meter > span, .fc-bar { forced-color-adjust: none; background: CanvasText; border-radius: 0; }
+  .tl-filter button[aria-pressed='true'], .chip[aria-pressed='true'] { forced-color-adjust: none; background: Highlight; border-color: Highlight; color: HighlightText; }
+  .chip[aria-pressed='true'] .chip-n { color: HighlightText; }
+  .toc ol a[aria-current] { border-left-color: Highlight; }
+  .sr-results mark { forced-color-adjust: none; background: Mark; color: MarkText; }
+}

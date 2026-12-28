@@ -4,6 +4,7 @@ short: "A label assigned to a source to show what kind of source it is and how m
 category: "Records and sourcing"
 aliases: ["source grade", "source rating"]
 related: ["primary-source", "secondary-source", "corroboration", "stated-intent-vs-documented-activity", "verification-date"]
+checked: "2026-12-28"
 ---
 
 A reliability grade is a short label attached to a source that tells the reader how strong that kind
@@ -14,8 +15,8 @@ This site uses four grades, set out in full at `/methodology/`. In summary, A1 i
 record speaking for itself. A2 is reporting by an established outlet that closely follows primary
 documents or records an on-the-record statement. B1 is secondary analysis with clear sourcing, used
 for background. B2 is thin or unverified material, such as a single uncorroborated account, which is
-always flagged in the text. The site requires an A1 or A2 source for a factual claim about a named
-living person.
+always flagged in the text. A factual claim about a named living person rests on an A1 or A2
+source wherever one was found.
 
 A grade describes the type of source. It is not a judgment of the people the source discusses, and
 it does not certify that every statement in the source is true. A complaint filed in court is graded

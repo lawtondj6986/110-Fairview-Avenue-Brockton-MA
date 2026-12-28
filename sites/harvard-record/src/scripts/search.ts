@@ -4,15 +4,13 @@
  * address after "#", which browsers do not send to a server, so a search can be bookmarked or shared by the
  * reader without it reaching the site's logs.
  */
-import { fold, queryTerms, unpackGaps } from './search-words';
+import { searchFold } from './search-words';
+import { markSpans, prepare, search, type Doc, type Index, type Kind, type RawIndex, type Result } from './search-core';
 import { sentences } from '../lib/text';
 
-type Kind = 'n' | 'p' | 'c' | 's' | 'g' | 'l' | 'h' | 'q';
-interface Doc { t: string; u: string; k: Kind; d: string; ft: string; fd: string }
-interface Index { docs: Doc[]; vocab: string[]; post: string[] }
-
 const KINDS: { k: Kind; label: string; one: string; many: string }[] = [
-  // First, so that a search for a name opens on the entry that carries the person's response.
+  // The groups are shown in the order search-core.ts decides: when a name is typed, the named index is first,
+  // so that the search opens on the entry that carries the person's response.
   { k: 'n', label: 'People and bodies named', one: 'entry in the named index', many: 'entries in the named index' },
   { k: 'p', label: 'Pages', one: 'page', many: 'pages' },
   { k: 'c', label: 'Ledger rows', one: 'ledger row', many: 'ledger rows' },
@@ -40,56 +38,19 @@ const expanded = new Set<Kind>();
 function load(): Promise<Index> {
   index ??= fetch(form.dataset.index!, { credentials: 'omit', referrerPolicy: 'no-referrer' })
     .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-    .then((raw: { docs: [string, string, Kind, string][]; words: string; post: string }) => ({
-      docs: raw.docs.map(([t, u, k, d]) => ({ t, u, k, d, ft: fold(t), fd: fold(d) })),
-      vocab: raw.words.split(' '),
-      post: raw.post.split('.'),
-    }));
+    .then((raw: RawIndex) => prepare(raw));
   index.catch(() => { index = null; });
   return index;
 }
 
-/** Score every entry for the typed words. Every word must appear in the title, the summary or the full text. */
-function search(ix: Index, terms: string[]): { d: Doc; s: number }[] {
-  const score = new Float32Array(ix.docs.length);
-  const alive = new Uint8Array(ix.docs.length).fill(1);
-  for (const term of terms) {
-    const inText = new Uint8Array(ix.docs.length);
-    for (let w = 0; w < ix.vocab.length; w++) if (ix.vocab[w].includes(term)) for (const n of unpackGaps(ix.post[w])) inText[n] = 1;
-    for (let i = 0; i < ix.docs.length; i++) {
-      if (!alive[i]) continue;
-      const { ft, fd } = ix.docs[i];
-      let s = 0;
-      if (ft === term) s += 12; else if (ft.startsWith(term)) s += 8; else if (ft.includes(term)) s += 5;
-      if (fd.includes(term)) s += 2;
-      if (inText[i]) s += 1;
-      if (s === 0) alive[i] = 0; else score[i] += s;
-    }
-  }
-  const hits: { d: Doc; s: number }[] = [];
-  for (let i = 0; i < ix.docs.length; i++) if (alive[i]) hits.push({ d: ix.docs[i], s: score[i] });
-  return hits.sort((a, b) => b.s - a.s);
-}
-
-/** The text as nodes, with each typed word marked where it occurs. Matching ignores case, accents and quote style. */
+/** The text as nodes, with each typed word marked where it occurs. Matching ignores case, accents, quote style and thousands separators. */
 function marked(text: string, terms: string[]): DocumentFragment {
   const frag = document.createDocumentFragment();
-  // Fold one character at a time, remembering where each folded character came from.
-  let folded = '';
-  const from: number[] = [];
-  for (let i = 0; i < text.length; i++) { const f = fold(text[i]); for (let j = 0; j < f.length; j++) { folded += f[j]; from.push(i); } }
-  const spans: [number, number][] = [];
-  for (const t of terms) {
-    for (let at = folded.indexOf(t); at !== -1; at = folded.indexOf(t, at + t.length)) spans.push([from[at], from[at + t.length - 1] + 1]);
-  }
-  spans.sort((a, b) => a[0] - b[0]);
   let pos = 0;
-  for (const [a, b] of spans) {
-    if (b <= pos) continue;
-    const start = Math.max(a, pos);
-    if (start > pos) frag.append(text.slice(pos, start));
+  for (const [a, b] of markSpans(text, terms)) {
+    if (a > pos) frag.append(text.slice(pos, a));
     const m = document.createElement('mark');
-    m.textContent = text.slice(start, b);
+    m.textContent = text.slice(a, b);
     frag.append(m);
     pos = b;
   }
@@ -108,8 +69,8 @@ function snippet(d: Doc, terms: string[]): string {
   if (d.k === 'n') return d.d;
   const all = sentences(d.d);
   if (all.length <= 1) return d.d;
-  const hit = all.findIndex((s, i) => i > 0 && terms.some((t) => fold(s).includes(t)));
-  if (hit === -1 || terms.some((t) => fold(all[0]).includes(t))) return all[0];
+  const hit = all.findIndex((s, i) => i > 0 && terms.some((t) => searchFold(s).includes(t)));
+  if (hit === -1 || terms.some((t) => searchFold(all[0]).includes(t))) return all[0];
   return `${all[0]}${hit > 1 ? ' …' : ''} ${all[hit]}`;
 }
 
@@ -149,11 +110,11 @@ function chip(label: string, n: number, k: Kind | ''): HTMLButtonElement {
   return b;
 }
 
-let last: { q: string; hits: { d: Doc; s: number }[]; terms: string[] } | null = null;
+let last: ({ q: string } & Result) | null = null;
 
 async function run() {
   const raw = input.value.trim();
-  const q = fold(raw);
+  const q = searchFold(raw);
   history.replaceState(history.state, '', raw ? `${location.pathname}#q=${encodeURIComponent(raw)}` : location.pathname);
   if (q.length < 2) {
     last = null;
@@ -181,15 +142,14 @@ async function run() {
     clearTimeout(slow);
   }
   if (input.value.trim() !== raw) return; // the reader has typed more since
-  const terms = queryTerms(q);
   if (last?.q !== q) { only = ''; expanded.clear(); }
-  last = { q, hits: search(ix, terms), terms };
+  last = { q, ...search(ix, raw) };
   render(false);
 }
 
 function render(keepFocus: boolean) {
   if (!last) return;
-  const { hits, terms } = last;
+  const { hits, marks: terms } = last;
   const by = new Map<Kind, Doc[]>();
   for (const h of hits) { const l = by.get(h.d.k); if (l) l.push(h.d); else by.set(h.d.k, [h.d]); }
   if (only && !by.has(only)) only = '';
@@ -200,10 +160,16 @@ function render(keepFocus: boolean) {
     status.textContent = `No results for “${input.value.trim()}”.`;
     return;
   }
-  const present = KINDS.filter((k) => by.has(k.k));
-  status.textContent = `${plural(hits.length, 'result', 'results')}: ${present.map((k) => plural(by.get(k.k)!.length, k.one, k.many)).join(', ')}.`;
+  const present = last.order.map((k) => KINDS.find((x) => x.k === k)!);
+  // What the search did with the words, said before the count: a reference it recognised, a spelling it
+  // changed, or words it could not find together.
+  const notes: string[] = [];
+  if (last.row) notes.push(`Ledger row ${last.row} is listed first. Press Enter to open it in the ledger.`);
+  for (const c of last.corrected) notes.push(`Nothing on the site has “${c.from}”. Showing results for “${c.to}”.`);
+  if (last.relaxed) notes.push('No entry has every word you typed. These have most of them.');
+  status.textContent = `${notes.length ? notes.join(' ') + ' ' : ''}${plural(hits.length, 'result', 'results')}: ${present.map((k) => plural(by.get(k.k)!.length, k.one, k.many)).join(', ')}.`;
 
-  const pressed = keepFocus ? KINDS.findIndex((k) => k.k === only) + 1 : -1;
+  const pressed = keepFocus ? 0 : -1;
   kinds.replaceChildren(chip('All', hits.length, ''), ...present.map((k) => chip(k.label, by.get(k.k)!.length, k.k)));
   kinds.hidden = present.length < 2;
   if (pressed >= 0) (kinds.querySelector<HTMLButtonElement>('[aria-pressed="true"]'))?.focus();
@@ -262,7 +228,13 @@ document.addEventListener('keydown', (e) => {
 });
 
 let timer = 0;
-form.addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(timer); run(); });
+// Enter runs the search at once. Where what was typed is a ledger reference and nothing else, Enter opens that row.
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  clearTimeout(timer);
+  await run();
+  if (last?.row && last.q === searchFold(input.value.trim())) location.assign(`/ledger/#${last.row}`);
+});
 input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(run, 80); });
 input.addEventListener('focus', () => { load().catch(() => {}); }, { once: true });
 document.querySelectorAll<HTMLButtonElement>('[data-try]').forEach((b) => b.addEventListener('click', () => { input.value = b.dataset.try ?? ''; input.focus(); run(); }));

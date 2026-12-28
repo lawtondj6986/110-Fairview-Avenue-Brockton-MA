@@ -4,6 +4,7 @@ description: "How to write citations that let any reader find the exact passage 
 audience: "Researchers"
 series: "Research methods"
 order: 180
+checked: "2026-12-28"
 ---
 
 A citation has one job. It should let a reader who has never met you, and has no reason to trust

@@ -1,0 +1,220 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { buildIndex, prepare, search, shown, editDistance, tolerance, nearest, rowReference, markSpans, HONORIFICS, type Entry } from '../src/scripts/search-core.ts';
+import { words, amounts, queryTerms, searchFold, packGaps, unpackGaps } from '../src/scripts/search-words.ts';
+import { headlineOf, firstSentence, anchor } from '../src/lib/text.ts';
+import { named } from '../src/data/named.ts';
+import { claims } from '../src/data/claims.ts';
+import { sources } from '../src/data/sources.ts';
+
+// A small index with the shapes the real one has: named entries, pages, ledger rows, sources, glossary, law.
+const E = (t: string, u: string, k: string, d = '', x = ''): Entry => ({ t, u, k, d, x });
+const small: Entry[] = [
+  E('Jeffrey Epstein', '/named/#epstein', 'n', 'The subject of the site.', 'gifts visits office'),
+  E('Martin A. Nowak', '/named/#nowak', 'n', 'Director of the Program. Response: He said he regretted it.', 'professor program evolutionary dynamics epstein'),
+  E('Lawrence H. Summers', '/named/#summers', 'n', 'President of Harvard from 2001 to 2006.', 'epstein flights'),
+  E('Leslie H. Wexner', '/named/#wexner', 'n', 'A donor named in reporting.', 'wexner foundation gift'),
+  E('Wexner Foundation', '/named/#wexner-foundation', 'n', 'A foundation.', 'kennedy school'),
+  E('Harvard Kennedy School', '/named/#kennedy-school', 'n', 'A school of the University.', 'wexner crimson reported'),
+  E('George M. Church', '/named/#church', 'n', 'A professor of genetics.', 'epstein'),
+  E('Program for Evolutionary Dynamics', '/program-for-evolutionary-dynamics/', 'p', 'The Program, its funding and its office.', 'nowak epstein $6.5 million gift 2003 office 610 visiting'),
+  E('Harvard’s reviews of its Epstein connections', '/harvard-reviews/', 'p', 'What the 2020 review found.', 'second review 2025 nowak summers $9.1 million'),
+  E('B-03: The largest gift, $6.5 million in 2003, established the Program for Evolutionary Dynamics.', '/ledger/#B-03', 'c', 'Report, pp. 3 and 5.', 'Before 2008 Harvard University'),
+  E('B-30: The Crimson reported in May 2003 that Epstein wanted the gift kept quiet.', '/ledger/#B-30', 'c', '', 'Before 2008 The Harvard Crimson'),
+  E('H-19: No source searched reports a published report of the second review.', '/ledger/#H-19', 'c', 'An absence, not a finding.', 'Reviews'),
+  E('F-05: The President’s letter said $200,937 was unspent.', '/ledger/#F-05', 'c', '', 'Funding'),
+  E('Source: The Harvard Crimson, 7 February 2003', '/sources/crimson-2003-magnate-30m/', 's', 'Headline, in the outlet’s words: “People in the News”.', 'crimson-2003-magnate-30m pledged $30 million'),
+  E('Source: The Boston Globe, 1 May 2020', '/sources/globe-2020-report/', 's', 'Description: a news report on the review.', 'globe-2020-report'),
+  E('Clery Act', '/glossary/clery-act/', 'g', 'A federal law on campus crime statistics.', 'annual security report'),
+  E('Clery geography', '/glossary/clery-geography/', 'g', 'The places a campus must count.', 'clery act'),
+  E('Capacity rating', '/glossary/capacity-rating/', 'g', 'An estimate of what a donor could give.', 'prospect research'),
+  E('Reading a capacity rating: the 2012 donor rating', '/guides/capacity/', 'h', 'A worked example.', 'capacity rating'),
+  E('Section 117 of the Higher Education Act (foreign gifts and contracts)', '/law/section-117/', 'l', 'Disclosure of foreign gifts.', '20 U.S.C. 1011f'),
+];
+const ix = prepare(buildIndex(small));
+const top = (q: string, n = 5) => shown(search(ix, q)).slice(0, n).map((h) => h.d.u);
+
+test('search words: numbers keep their decimals and lose their thousands separators', () => {
+  assert.deepEqual(words('A gift of $6.5 million, then $200,937 and 2.4 per cent.'), ['gift', '$6.5', 'million', '$200937', '2.4', 'per', 'cent']);
+  assert.equal(searchFold('“Épstein’s” $1,234,567'), '"epstein\'s" $1234567');
+  assert.deepEqual(queryTerms('Dr. Church'), ['dr', 'church']);
+  assert.deepEqual(queryTerms('"second review"'), ['second', 'review']);
+  assert.deepEqual(unpackGaps(packGaps([0, 3, 40, 2000])), [0, 3, 40, 2000]);
+});
+
+test('search words: a sum of money is read as the same amount however it is written', () => {
+  for (const q of ['$6.5 million', '6.5 million', '$6.5m', '6.5m', '$6.5-million', '6.5 mil', '6.5mn']) {
+    assert.deepEqual(amounts(q).map((a) => a.digits), ['6500000'], q);
+    assert.equal(amounts(q)[0].plain, '6.5 million');
+  }
+  assert.deepEqual(amounts('$110k and $2.4 billion').map((a) => a.digits), ['110000', '2400000000']);
+  assert.deepEqual(amounts('in 2008 a member of staff'), []);
+  assert.deepEqual(amounts('section 117'), []);
+});
+
+test('search: a mistyped name within one or two letters finds the name, and the result says what was changed', () => {
+  assert.equal(editDistance('epstien', 'epstein'), 1, 'two neighbours swapped is one change');
+  assert.equal(editDistance('nowack', 'nowak'), 1);
+  assert.equal(editDistance('dershowits', 'dershowitz'), 1);
+  assert.equal(editDistance('sumers', 'summers'), 1);
+  assert.equal(editDistance('abc', 'xyz', 2), 3);
+  assert.equal(tolerance('nowk'), 1);
+  assert.equal(tolerance('bok'), 0, 'a three-letter word is not guessed');
+  assert.equal(tolerance('2008'), 0, 'a number is never guessed');
+  assert.equal(tolerance('evolutionery'), 2);
+  for (const [typed, want, url] of [['Epstien', 'epstein', '/named/#epstein'], ['Nowack', 'nowak', '/named/#nowak'], ['Sumers', 'summers', '/named/#summers'], ['Wexnar', 'wexner', '/named/#wexner']]) {
+    const r = search(ix, typed);
+    assert.deepEqual(r.corrected, [{ from: typed.toLowerCase(), to: want }], typed);
+    assert.equal(shown(r)[0].d.u, url, typed);
+  }
+  assert.deepEqual(nearest(ix, 'evolutionery'), ['evolutionary']);
+  // A word the site has is never "corrected", and a correction is never applied to part of a correct search.
+  assert.deepEqual(search(ix, 'Nowak').corrected, []);
+  assert.deepEqual(search(ix, 'church').corrected, []);
+  assert.equal(search(ix, 'zzzqqq').hits.length, 0);
+  assert.deepEqual(search(ix, 'zzzqqq').corrected, []);
+});
+
+test('search: a name opens on the named index, a person before a body with the same name, with or without a title', () => {
+  assert.equal(top('Wexner')[0], '/named/#wexner');
+  assert.equal(top('Wexner')[1], '/named/#wexner-foundation');
+  assert.equal(top('Martin Nowak')[0], '/named/#nowak');
+  assert.equal(top('Nowak')[0], '/named/#nowak');
+  for (const q of ['Professor Nowak', 'Prof. Nowak', 'Dr. Church', 'President Summers', 'Larry Summers', 'Mr Epstein']) {
+    const r = search(ix, q);
+    assert.equal(r.order[0], 'n', `${q}: the named index is the first group`);
+    assert.ok(shown(r)[0].name, q);
+  }
+  assert.equal(top('Dr. Church')[0], '/named/#church');
+  assert.equal(top('Larry Summers')[0], '/named/#summers');
+  assert.ok(HONORIFICS.has('professor'));
+  // A title typed alone is an ordinary word.
+  assert.ok(search(ix, 'professor').hits.length > 0);
+  // A word most of the site carries does not make a search a search for a name.
+  const r = search(ix, 'Harvard Crimson');
+  assert.equal(r.order[0], 's', 'a publisher opens on its sources, not on a body whose name shares a word');
+  assert.equal(shown(r)[0].d.u, '/sources/crimson-2003-magnate-30m/');
+});
+
+test('search: a ledger reference goes straight to its row', () => {
+  assert.equal(rowReference(ix, 'H-19'), 'H-19');
+  assert.equal(rowReference(ix, 'h19'), 'H-19');
+  assert.equal(rowReference(ix, 'row h 19'), 'H-19');
+  assert.equal(rowReference(ix, 'B-3'), 'B-03');
+  assert.equal(rowReference(ix, 'b3'), 'B-03');
+  assert.equal(rowReference(ix, 'Z-99'), null);
+  assert.equal(rowReference(ix, 'H-19 report'), null);
+  for (const q of ['H-19', 'h19', 'h-19']) {
+    const r = search(ix, q);
+    assert.equal(r.row, 'H-19');
+    assert.equal(shown(r)[0].d.u, '/ledger/#H-19');
+    assert.equal(r.order[0], 'c');
+    assert.deepEqual(r.corrected, [], 'a reference is not treated as a mistyped word');
+  }
+  // "B-3" is row B-03, listed before B-30.
+  assert.deepEqual(top('B-3', 2), ['/ledger/#B-03', '/ledger/#B-30']);
+});
+
+test('search: sums of money and numbers match however they are typed', () => {
+  const want = top('$6.5 million');
+  assert.ok(want.includes('/ledger/#B-03') && want.includes('/program-for-evolutionary-dynamics/'));
+  for (const q of ['6.5m', '$6.5m', '6.5 million', '6,500,000', '6500000']) assert.deepEqual(top(q).sort(), [...want].sort(), q);
+  assert.equal(top('200,937')[0], '/ledger/#F-05');
+  assert.equal(top('200937')[0], '/ledger/#F-05');
+  assert.equal(top('$200,937')[0], '/ledger/#F-05');
+  assert.ok(top('$30 million').includes('/sources/crimson-2003-magnate-30m/'));
+  assert.ok(top('9.1 million').includes('/harvard-reviews/'));
+  assert.equal(top('2003')[0].startsWith('/'), true);
+  assert.ok(top('section 117').includes('/law/section-117/'));
+});
+
+test('search: the typed words as a title come first, then as a phrase', () => {
+  assert.equal(top('clery act')[0], '/glossary/clery-act/');
+  assert.equal(top('clery')[0], '/glossary/clery-act/', 'of two equal entries, the shorter title');
+  assert.equal(top('capacity rating')[0], '/glossary/capacity-rating/');
+  assert.equal(top('capacity rating')[1], '/guides/capacity/');
+  assert.equal(top('second review')[0], '/ledger/#H-19', 'the phrase in a title outranks the two words apart');
+  assert.equal(top('Program for Evolutionary Dynamics')[0], '/program-for-evolutionary-dynamics/');
+  assert.equal(top('Boston Globe')[0], '/sources/globe-2020-report/');
+});
+
+test('search: every word must match; where none has them all, the entries with most are listed and the result says so', () => {
+  const all = search(ix, 'clery geography');
+  assert.equal(all.relaxed, false);
+  assert.deepEqual(all.hits.map((h) => h.d.u), ['/glossary/clery-geography/']);
+  const most = search(ix, 'clery geography wexner pudding');
+  assert.equal(most.relaxed, true);
+  assert.equal(most.hits[0].d.u, '/glossary/clery-geography/');
+  assert.equal(search(ix, 'clery zzzqqq xxyyzz').hits.length, 0, 'one word in three is not most of them');
+  assert.equal(search(ix, '').hits.length, 0);
+  assert.equal(search(ix, '   ').hits.length, 0);
+});
+
+test('search: marks follow the text as printed, through accents, curly quotes and thousands separators', () => {
+  const text = 'The letter said $200,937 was unspent; Domínguez’s reply';
+  const cut = (marks: string[]) => markSpans(text, marks).map(([a, b]) => text.slice(a, b));
+  assert.deepEqual(cut(['200937']), ['200,937']);
+  assert.deepEqual(cut(['dominguez']), ['Domínguez']);
+  assert.deepEqual(cut(["dominguez's", 'letter']), ['letter', 'Domínguez’s']);
+  assert.deepEqual(cut(['unspent', 'spent']), ['unspent'], 'overlapping marks are merged');
+  assert.deepEqual(cut(['']), []);
+});
+
+// ---- The site's own data, built the way src/pages/search-index.json.ts builds it (pages and Markdown left out).
+const real: Entry[] = [
+  ...named.map((n) => ({ t: n.name, u: `/named/#${anchor(n.sort)}`, k: 'n', d: firstSentence(n.why), x: `${n.why} ${n.recordSays} ${n.recordMore ?? ''} ${n.response ?? ''} ${n.recordDoesNotSay} ${n.claims.join(' ')}` })),
+  ...claims.map((c) => ({ t: `${c.id}: ${c.claim}`, u: `/ledger/#${c.id}`, k: 'c', d: c.caveat ?? '', x: `${c.topic} ${c.sources.map((id) => sources[id]?.publisher ?? '').join(' ')}` })),
+  ...Object.entries(sources).map(([id, s]) => {
+    const h = headlineOf(s.title);
+    return { t: `Source: ${s.publisher}, ${s.date ?? 'undated'}`, u: `/sources/${id}/`, k: 's', d: h.kind === 'headline' ? `Headline, in the outlet’s words: “${h.text}”` : `Description: ${h.text}.`, x: `${s.author ?? ''} ${s.note ?? ''} ${id}` };
+  }),
+];
+const site = prepare(buildIndex(real));
+
+test('search, on the site’s data: every person in the named index is the first result for their surname, misspelt by one letter', () => {
+  const people = named.filter((n) => /^[A-Z][a-zí]+$/.test(n.sort) && n.sort.length >= 5 && n.name.endsWith(n.sort));
+  assert.ok(people.length >= 25, 'the index names people by surname');
+  for (const n of people) {
+    const exact = shown(search(site, n.sort))[0];
+    assert.equal(exact.d.u, `/named/#${anchor(n.sort)}`, `${n.sort}: the entry is first`);
+    // Swap two letters in the middle of the name, as a hurried typist does.
+    const s = n.sort.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
+    const typo = s.slice(0, 2) + s[3] + s[2] + s.slice(4);
+    if (typo === s) continue;
+    const r = search(site, typo);
+    if (!r.corrected.length) continue; // the misspelling happens to be part of another word the site prints
+    assert.equal(shown(r)[0].d.u, `/named/#${anchor(n.sort)}`, `${typo} for ${n.sort}`);
+  }
+});
+
+test('search, on the site’s data: every ledger reference finds its row first, typed as printed or without the hyphen', () => {
+  for (const c of claims) {
+    for (const q of [c.id, c.id.toLowerCase().replace('-', '')]) {
+      const r = search(site, q);
+      assert.equal(r.row, c.id, q);
+      assert.equal(shown(r)[0].d.u, `/ledger/#${c.id}`, q);
+    }
+  }
+});
+
+test('search, on the site’s data: a result never shows a withheld headline', () => {
+  const terms = readFileSync(new URL('../scripts/withheld-terms.txt', import.meta.url), 'utf8').split('\n')
+    .map((l) => l.replace(/#.*$/, '').trim().toLowerCase()).filter((l) => l && !l.startsWith('id:'));
+  assert.ok(terms.length > 4);
+  const withheld = Object.entries(sources).filter(([, s]) => s.title.startsWith('['));
+  assert.ok(withheld.length > 0, 'the register has sources whose headline is withheld');
+  // What a result prints is its title and its summary. Neither may carry a withheld word, for any entry.
+  for (const d of site.docs) for (const t of terms) assert.ok(!`${d.t} ${d.d} ${d.u}`.toLowerCase().includes(t), `${d.u} shows withheld term “${t}”`);
+  for (const [id] of withheld) {
+    const d = site.docs.find((x) => x.u === `/sources/${id}/`)!;
+    assert.match(d.d, /^Description: /, `${id}: a withheld headline is shown as this site’s description`);
+    assert.doesNotMatch(d.d, /Headline, in the outlet/);
+    assert.match(d.t, /^Source: /, `${id}: titled by publisher and date`);
+  }
+  // And a search for a withheld word finds nothing to show it in.
+  for (const t of terms) for (const h of search(site, t).hits) assert.ok(!`${h.d.t} ${h.d.d}`.toLowerCase().includes(t), `“${t}” in ${h.d.u}`);
+  // No vocabulary word carries one either: the index is a public file.
+  const raw = buildIndex(real);
+  for (const t of terms) assert.ok(!raw.words.includes(t), `withheld term “${t}” in the index’s word list`);
+});

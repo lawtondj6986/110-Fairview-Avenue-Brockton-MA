@@ -23,4 +23,4 @@ Boards govern and do not manage. They meet a few times a year, rely on informati
 administration provides, and by custom leave academic matters to the faculty. A board is therefore
 unlikely to know of events inside a department unless management reports them. Boards do have the
 power to order an independent investigation, and when the conduct of senior leadership is in
-question, the board is the only body with authority over it.
+question, the board is the body within the institution with authority over it.

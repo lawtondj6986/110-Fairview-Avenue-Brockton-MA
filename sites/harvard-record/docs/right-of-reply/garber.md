@@ -32,7 +32,7 @@ Provost in 2020 and chair of the Gift Policy Committee; president in 2026 and ad
 
 The site summarizes the record as follows:
 
-> He led the gift policy work after the 2020 report and described the guide as a living document. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide.
+> He led the gift policy work after the 2020 report and described the guide as a living document. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide. Harvard Magazine wrote in December 2019 that he had declined to make public the committee’s membership or the University’s policies, which it described as “under review”; he and a Vice President wrote in August 2020 that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,”.
 
 It also states what the record does not say:
 
@@ -59,6 +59,11 @@ It also states what the record does not say:
    - The site classes this as: stated intent or allegation.
    - It adds this caveat: Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).
    - Source: Garber Tells Faculty DOJ Antisemitism Suit Has ‘Meritless’ Claims, Overlooks Harvard’s Efforts (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/9/garber-doj-lawsuit/
+
+5. Harvard Magazine wrote, in a news brief dated 6 December 2019, that Provost Alan Garber, who chairs Harvard’s gift-policy committee, had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.
+   - The site classes this as: documented activity.
+   - It adds this caveat: One sentence in an unsigned brief about other universities. It does not say who asked him or when, and records no explanation from him. The Crimson reported that a University spokesperson declined in May 2019 and again in October 2019 to name the committee’s members (H-41 and H-32). In August 2020 he and a Vice President wrote, in reply to student groups, that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,” (H-11).
+   - Source: Nobel laureates, HBS dean stepping down, Allston options, and more (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/12/brevia
 
 These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/
 

@@ -4,6 +4,7 @@ description: "A fill-in message and question list for asking a college how it ha
 audience: "Everyone"
 series: "Templates"
 order: 70
+checked: "2026-12-28"
 ---
 
 Prospective students, current students and families are entitled to ask a college how it handles

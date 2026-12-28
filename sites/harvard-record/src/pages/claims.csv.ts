@@ -1,7 +1,9 @@
 import type { APIRoute } from 'astro';
 import { claims } from '../data/claims';
+import { named } from '../data/named';
 import { states } from '../data/grades';
-import { claimsCsv } from '../lib/export';
+import { site } from '../config';
+import { claimsCsv, downloadNotice, buildDate, responsesByClaim, CLAIM_ROWS_ARE } from '../lib/export';
 const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
 export const GET: APIRoute = () =>
-  new Response('\uFEFF' + claimsCsv(claims, labels), { headers: { 'Content-Type': 'text/csv; charset=utf-8' } });
+  new Response('\uFEFF' + claimsCsv(claims, labels, { notice: downloadNotice(CLAIM_ROWS_ARE, buildDate()), responses: responsesByClaim(named, site.url) }), { headers: { 'Content-Type': 'text/csv; charset=utf-8' } });

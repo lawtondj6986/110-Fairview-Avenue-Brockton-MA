@@ -12,13 +12,42 @@ export const STOP = new Set(('a an and are as at be been but by can could did do
   'may more most no nor not of on one or our out she so some such than that the their them then there these they this those to under up was we ' +
   'were what when where which who whom will with would you your').split(' '));
 
-/** The words of a text, as they are indexed: folded, split on anything that is not a letter, digit, $ or %, small words dropped. */
+/** A number written with thousands separators, without them: "200,937" becomes "200937". */
+export const plainNumbers = (s: string): string => s.replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
+
+/** Text as the search compares it: folded, and with thousands separators removed. Used for entries and for what is typed. */
+export const searchFold = (s: string): string => plainNumbers(fold(s));
+
+/**
+ * The words of a text, as they are indexed: folded, small words dropped. A word is a run of letters, digits,
+ * $, % and apostrophes; a decimal number stays whole ("$6.5", "2.4"), and so does a number written with
+ * thousands separators ("$200,937" is indexed as "$200937").
+ */
 export const words = (s: string): string[] =>
-  fold(s).split(/[^a-z0-9$%']+/).map((w) => w.replace(/^'+|'+$/g, '').replace(/'s$/, '')).filter((w) => w.length > 1 && !STOP.has(w));
+  (searchFold(s).match(/\$?\d+(?:\.\d+)+%?|[a-z0-9$%']+/g) ?? []).map((w) => w.replace(/^'+|'+$/g, '').replace(/'s$/, '')).filter((w) => w.length > 1 && !STOP.has(w));
+
+const UNITS: Record<string, number> = { thousand: 1e3, k: 1e3, million: 1e6, mil: 1e6, mn: 1e6, m: 1e6, billion: 1e9, bn: 1e9, b: 1e9 };
+const AMOUNT = /\$?(\d+(?:\.\d+)?)(?:[ -]?(thousand|million|billion|mil)|(mn|bn|[kmb]))(?![a-z0-9])/g;
+
+/**
+ * Sums of money written with a unit, each as { at, text, digits, plain }: where it was found, the words found,
+ * the amount in plain digits and in the site's usual wording. "$6.5 million", "6.5m" and "$6.5-million" all
+ * give digits "6500000" and plain "6.5 million". The index adds the digits to every entry that prints such a
+ * sum, and the search page turns a typed sum into the same digits, so that the two meet however each is written.
+ */
+export function amounts(s: string): { at: number; text: string; digits: string; plain: string }[] {
+  const out: { at: number; text: string; digits: string; plain: string }[] = [];
+  for (const m of searchFold(s).matchAll(AMOUNT)) {
+    const unit = m[2] ?? m[3];
+    const word = UNITS[unit] === 1e3 ? 'thousand' : UNITS[unit] === 1e6 ? 'million' : 'billion';
+    out.push({ at: m.index!, text: m[0], digits: String(Math.round(parseFloat(m[1]) * UNITS[unit])), plain: `${m[1]} ${word}` });
+  }
+  return out;
+}
 
 /** The words of a query. Small words are dropped unless nothing else was typed. */
 export const queryTerms = (q: string): string[] => {
-  const all = fold(q).trim().split(/\s+/).filter(Boolean);
+  const all = searchFold(q).replace(/"/g, ' ').trim().split(/\s+/).map((w) => w.replace(/^[.,;:!?()]+|[.,;:!?()]+$/g, '')).filter(Boolean);
   const kept = all.filter((w) => w.length > 1 && !STOP.has(w));
   return kept.length ? kept : all;
 };

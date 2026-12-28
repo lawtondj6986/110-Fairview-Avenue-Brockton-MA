@@ -4,6 +4,7 @@ description: "A fill-in FOIA request to a federal civil-rights office for compla
 audience: "Researchers"
 series: "Templates"
 order: 40
+checked: "2026-12-28"
 ---
 
 Federal agencies that fund educational institutions have civil-rights offices that receive

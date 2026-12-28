@@ -4,6 +4,7 @@ short: "A law that sets the maximum time after an event within which a lawsuit o
 category: "Law and compliance"
 aliases: ["limitations period", "tolling", "lookback window"]
 related: ["civil-vs-criminal", "motion-to-dismiss", "complaint-civil"]
+checked: "2026-12-28"
 ---
 
 A statute of limitations is a deadline for starting legal proceedings. Once the period has run, a

@@ -4,6 +4,7 @@ short: "A saved copy of a web page as it appeared at a particular date and time,
 category: "Records and sourcing"
 aliases: ["web archive", "archived page", "web capture", "cached copy"]
 related: ["link-rot", "mirror-site", "provenance", "verification-date", "citation"]
+checked: "2026-12-28"
 ---
 
 An archive snapshot is a capture of a web page at a specific moment, stored by a web archive.

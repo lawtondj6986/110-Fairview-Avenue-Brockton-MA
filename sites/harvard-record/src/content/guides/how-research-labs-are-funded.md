@@ -4,6 +4,7 @@ description: "The main sources of money behind a university research lab, how ea
 audience: "Students"
 series: "Evaluating an institution"
 order: 110
+checked: "2026-12-28"
 ---
 
 A research lab is a small enterprise inside a university. Its leader, the principal investigator, is

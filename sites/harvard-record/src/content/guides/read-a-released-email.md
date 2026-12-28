@@ -4,6 +4,7 @@ description: "How to read an email that became public through litigation, a reco
 audience: "Researchers"
 series: "Reading documents"
 order: 110
+checked: "2026-12-28"
 ---
 
 Emails become public through court cases, public records requests, congressional releases and

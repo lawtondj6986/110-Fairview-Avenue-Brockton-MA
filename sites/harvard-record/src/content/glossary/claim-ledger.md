@@ -4,6 +4,7 @@ short: "A table that records each factual claim a researcher publishes, one per 
 category: "Records and sourcing"
 aliases: ["Claims ledger", "Claim log", "Fact-check table"]
 related: ["stated-intent-vs-documented-activity", "reliability-grade", "verification-date", "citation", "correction", "chronology"]
+checked: "2026-12-28"
 ---
 
 A claim ledger is a working tool for keeping published statements tied to their evidence. Each row

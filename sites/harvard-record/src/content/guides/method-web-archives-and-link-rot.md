@@ -4,6 +4,7 @@ description: "How to use web archives to preserve and check online sources, what
 audience: "Researchers"
 series: "Research methods"
 order: 120
+checked: "2026-12-28"
 ---
 
 Link rot is the gradual failure of web links as pages are moved, rewritten or deleted. A related

@@ -4,6 +4,7 @@ short: "Adverse action taken against a person because they reported discriminati
 category: "Law and compliance"
 aliases: ["reprisal"]
 related: ["title-ix", "title-vii", "title-vi", "supportive-measures"]
+checked: "2026-12-28"
 ---
 
 Retaliation is punishment for using or supporting a civil rights process. Title VI, Title VII, Title

@@ -1,17 +1,23 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { csvCell, toCsv, xmlEscape, bibEscape, toBibtex, rssDate, updateId, updateTitle, claimsCsv, claimCsvCells, CLAIMS_CSV_HEADER, PENDING_LABEL } from '../src/lib/export.ts';
+import { csvCell, toCsv, xmlEscape, bibEscape, toBibtex, rssDate, updateId, updateTitle, claimsCsv, claimCsvCells, CLAIMS_CSV_HEADER, CLAIMS_DATA_COLUMNS, SOURCES_CSV_HEADER, PENDING_LABEL, NOT_CHECKED, CLAIM_ROWS_ARE, SOURCE_ROWS_ARE, downloadNotice, buildDate, responsesByClaim, responsesBySource, sourcesCsv, sourceCsvCells, sourcesJson, claimsJson, sourcesBib } from '../src/lib/export.ts';
+import { named } from '../src/data/named.ts';
+import { sources } from '../src/data/sources.ts';
+import { anchor } from '../src/lib/text.ts';
 import { claims } from '../src/data/claims.ts';
 import { states } from '../src/data/grades.ts';
 
-test('claims.csv: the first nine columns are unchanged, and a pending row is exported as the site shows it', () => {
-  assert.deepEqual(CLAIMS_CSV_HEADER.slice(0, 9), ['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked']);
-  assert.deepEqual(CLAIMS_CSV_HEADER.slice(9), ['gradeNote', 'pending', 'stateShown']);
+test('claims.csv: notice and response first, then the twelve data columns in their old order; a pending row is exported as the site shows it', () => {
+  assert.deepEqual(CLAIMS_CSV_HEADER.slice(0, 2), ['notice', 'response']);
+  assert.deepEqual(CLAIMS_DATA_COLUMNS, ['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked', 'gradeNote', 'pending', 'stateShown']);
+  assert.deepEqual(CLAIMS_CSV_HEADER.slice(2), CLAIMS_DATA_COLUMNS, 'the data columns keep their order after the new ones');
   const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
   const col = (name: string) => CLAIMS_CSV_HEADER.indexOf(name);
+  const ctx = { notice: downloadNotice(CLAIM_ROWS_ARE, '2026-12-28'), responses: responsesByClaim(named, 'https://example.org') };
   for (const c of claims) {
-    const cells = claimCsvCells(c, labels);
+    const cells = claimCsvCells(c, labels, ctx);
     assert.equal(cells.length, CLAIMS_CSV_HEADER.length);
+    assert.equal(cells[col('notice')], ctx.notice);
     assert.equal(cells[col('gradeNote')], c.gradeNote ?? '');
     if (c.checked) {
       assert.equal(cells[col('pending')], 'false');
@@ -20,13 +26,104 @@ test('claims.csv: the first nine columns are unchanged, and a pending row is exp
     } else {
       assert.equal(cells[col('pending')], 'true');
       assert.equal(cells[col('stateShown')], PENDING_LABEL, `${c.id}: a pending row is shown as “Not yet checked”`);
-      assert.equal(cells[col('checked')], 'pending');
+      assert.equal(cells[col('checked')], 'not yet checked');
     }
   }
   assert.ok(claims.some((c) => !c.checked) && claims.some((c) => c.gradeNote), 'the ledger has pending rows and rows with a grade note to export');
-  const out = claimsCsv(claims.slice(0, 3), labels);
+  const out = claimsCsv(claims.slice(0, 3), labels, ctx);
   assert.equal(out.split('\r\n')[0], CLAIMS_CSV_HEADER.join(','));
   assert.equal(PENDING_LABEL, 'Not yet checked');
+  assert.equal(NOT_CHECKED, 'not yet checked');
+  // A row drafted with the claim-row tool has no notice and no response: it is not a download.
+  assert.deepEqual(claimCsvCells(claims[0], labels).slice(0, 2), ['', '']);
+});
+
+test('downloads: the notice states non-affiliation, what a row is, and the date built', () => {
+  for (const rowsAre of [CLAIM_ROWS_ARE, SOURCE_ROWS_ARE]) {
+    const n = downloadNotice(rowsAre, '2026-12-28');
+    assert.match(n, /^Independent project; not affiliated with Harvard University\./);
+    assert.match(n, /a statement attributed to (the|that) source/);
+    assert.match(n, /not a finding by this site\./);
+    assert.match(n, /File built 2026-12-28\.$/);
+    assert.doesNotMatch(n, /[\r\n]/, 'one line, so that it sits in one CSV cell without quoting surprises');
+  }
+  assert.equal(buildDate(new Date('2026-12-28T23:59:59Z')), '2026-12-28');
+  assert.match(buildDate(), /^\d{4}-\d{2}-\d{2}$/);
+});
+
+test('downloads: a row about a person or body in the named index points to that entry, where the response is printed', () => {
+  const base = 'https://www.harvarduniversityalumni.com';
+  const byClaim = responsesByClaim(named, base);
+  const ids = new Set(claims.map((c) => c.id));
+  // Every row an entry rests on points back to that entry, and to nothing that is not an entry.
+  const anchors = new Set(named.map((n) => `${base}/named/#${anchor(n.sort)}`));
+  assert.equal(anchors.size, named.length, 'every entry has its own address');
+  for (const n of named) for (const id of n.claims) {
+    assert.ok(ids.has(id), `${n.name} cites ledger row ${id}`);
+    assert.ok(byClaim.get(id)!.includes(`${base}/named/#${anchor(n.sort)}`), `${id} points to ${n.name}`);
+  }
+  for (const [id, urls] of byClaim) {
+    assert.ok(ids.has(id));
+    assert.equal(new Set(urls).size, urls.length, `${id}: no address twice`);
+    for (const u of urls) assert.ok(anchors.has(u), u);
+  }
+  const nowak = named.find((n) => n.sort === 'Nowak')!;
+  assert.ok(byClaim.get(nowak.claims[0])!.includes(`${base}/named/#nowak`));
+  // A row no entry rests on has an empty response column, not a guess.
+  const free = claims.find((c) => !byClaim.has(c.id))!;
+  assert.ok(free, 'some rows name no one in the index');
+  const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
+  assert.equal(claimCsvCells(free, labels, { notice: 'n', responses: byClaim })[1], '');
+  // Sources: a source points to the entries that rest on a row citing it.
+  const bySource = responsesBySource(named, claims, base);
+  for (const [id, urls] of bySource) {
+    assert.ok(sources[id], id);
+    for (const u of urls) {
+      assert.ok(claims.some((c) => c.sources.includes(id) && (byClaim.get(c.id) ?? []).includes(u)), `${id} -> ${u}`);
+    }
+  }
+  assert.ok(bySource.size > 20);
+});
+
+test('sources.csv and the JSON files: the same lead, the old columns in the old order, and “not yet checked” for no date', () => {
+  assert.deepEqual(SOURCES_CSV_HEADER, ['notice', 'response', 'id', 'title', 'publisher', 'author', 'date', 'grade', 'topic', 'url', 'checked', 'note']);
+  const base = 'https://www.harvarduniversityalumni.com';
+  const responses = responsesBySource(named, claims, base);
+  const entries = Object.entries(sources);
+  const csv = sourcesCsv(entries, { notice: downloadNotice(SOURCE_ROWS_ARE, '2026-12-28'), responses });
+  const lines = csv.split('\r\n');
+  assert.equal(lines[0], SOURCES_CSV_HEADER.join(','));
+  assert.ok(lines[1].startsWith('"Independent project; not affiliated with Harvard University.') || lines[1].startsWith('Independent project; not affiliated with Harvard University.'));
+  for (const [id, s] of entries) {
+    const cells = sourceCsvCells(id, s, { notice: 'n', responses });
+    assert.equal(cells.length, SOURCES_CSV_HEADER.length);
+    assert.equal(cells[SOURCES_CSV_HEADER.indexOf('checked')], s.checked ?? 'not yet checked');
+    assert.equal(cells[SOURCES_CSV_HEADER.indexOf('id')], id);
+  }
+  const sj = sourcesJson(entries, '2026-12-28', responses);
+  assert.deepEqual(Object.keys(sj), ['notice', 'rows', 'built', 'sources'], 'the notice fields come before the data');
+  assert.equal(sj.built, '2026-12-28');
+  assert.equal(sj.rows, SOURCE_ROWS_ARE);
+  assert.equal(sj.sources.length, entries.length);
+  for (const s of sj.sources) { assert.ok(typeof s.checked === 'string' && (s.checked === 'not yet checked' || /^\d{4}-\d{2}-\d{2}$/.test(s.checked))); assert.ok(Array.isArray(s.response)); }
+  const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
+  const cj = claimsJson(claims, labels, '2026-12-28', responsesByClaim(named, base));
+  assert.deepEqual(Object.keys(cj), ['notice', 'rows', 'built', 'claims']);
+  assert.equal(cj.rows, CLAIM_ROWS_ARE);
+  for (const c of cj.claims) {
+    assert.equal(c.pending, c.checked === 'not yet checked');
+    assert.ok(Array.isArray(c.response));
+    assert.equal(c.stateShown, c.pending ? PENDING_LABEL : states[c.state].label);
+  }
+  assert.ok(cj.claims.some((c) => c.response.length > 0) && cj.claims.some((c) => c.response.length === 0));
+  // BibTeX: the notice as comment lines, and each entry says when it was checked.
+  const bib = sourcesBib(entries, '2026-12-28');
+  assert.match(bib, /^% Independent project; not affiliated with Harvard University\./);
+  assert.match(bib, /\n% File built 2026-12-28\.\n/);
+  assert.match(bib, /not a finding by this site/);
+  assert.equal((bib.match(/^@misc\{/gm) ?? []).length, entries.length);
+  assert.match(bib, /note = \{Reliability grade A[12]; checked \d{4}-\d{2}-\d{2}\}/);
+  if (entries.some(([, s]) => !s.checked)) assert.match(bib, /note = \{Reliability grade [AB][12]; not yet checked\}/);
 });
 
 test('csvCell quotes only when needed and doubles embedded quotes', () => {

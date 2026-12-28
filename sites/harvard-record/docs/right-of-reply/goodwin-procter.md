@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> Of Professor Lloyd’s dispute of its finding, the firm said in a statement MIT released that while he “disagrees with the report, we are fully confident the findings in the report are consistent with the evidence and information that we collected, including from Professor Lloyd.”
+> Of Professor Lloyd’s dispute of its finding, the firm said in a statement MIT released that while he “disagrees with the report, we are fully confident the findings in the report are consistent with the evidence and information that we collected, including from Professor Lloyd.” The Tech reported on 26 September 2019, in an article on the investigation, that the firm declined its request for comment.
 
 ## The individual statements and their sources
 
@@ -63,6 +63,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: MIT’s own statements about how its review was set up and how it stood on two dates. “Last Saturday” was 7 September 2019. The letter says the firm “will report back to me and to the Executive Committee of the MIT Corporation, MIT’s governing board.” It calls the work “this independent investigation”. The letter is dated by its page’s metadata and printed date; its web address ends in 0910. This row gives the dates and draws nothing from the interval between them.
    - Sources: Letter regarding updates on the Media Lab (MIT News, 2019) https://news.mit.edu/2019/letter-regarding-updates-media-lab-0910; MIT announces updates on fact-finding and reviews of external engagements (MIT News, 2019) https://news.mit.edu/2019/mit-announces-updates-fact-finding-reviews-external-engagements-1031; MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
+
+5. The Tech reported on 26 September 2019 that MIT’s president, L. Rafael Reif, said in an interview that the Goodwin Procter investigation was expected to take about six weeks, and that he said: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: His words as The Tech reports them from its own interview; no recording or transcript was read. The expected length is what he said on that date, not a record of how long the investigation took. His next sentence was: “I also feel responsible for the culture of MIT, in that I believe that the culture of MIT to some extent played a role in decision-making,”. The Tech wrote: “Goodwin Procter declined The Tech’s request for comment.”
+   - Source: Goodwin Procter investigation discovers letter signed by President Reif (The Tech (MIT), 2019) https://thetech.com/2019/09/26/goodwin-procter-reif-signed-letter
 
 These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
 

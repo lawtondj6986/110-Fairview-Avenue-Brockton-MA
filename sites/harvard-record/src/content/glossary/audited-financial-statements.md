@@ -4,6 +4,7 @@ short: "An organization's annual financial report, checked by an independent acc
 category: "Records and sourcing"
 aliases: ["Audited financials", "Annual financial report", "Auditor's opinion", "Single Audit"]
 related: ["net-assets-with-donor-restrictions", "net-assets-without-donor-restrictions", "form-990", "fiscal-year", "audit-committee"]
+checked: "2026-12-28"
 ---
 
 Audited financial statements usually include a statement of financial position, a statement of

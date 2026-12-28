@@ -4,6 +4,7 @@ short: "The principle that valid federal law overrides conflicting state or loca
 category: "Law and compliance"
 aliases: ["federal preemption", "pre-emption"]
 related: ["safe-harbor", "hipaa", "ferpa", "notice-and-comment-rulemaking"]
+checked: "2026-12-28"
 ---
 
 Preemption comes from the Supremacy Clause of the U.S. Constitution, which makes federal law the

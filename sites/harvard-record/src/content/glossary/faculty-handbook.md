@@ -4,6 +4,7 @@ short: "The collected policies that govern faculty appointments, promotion, duti
 category: "University governance"
 aliases: ["Faculty policies", "Faculty manual", "Statutes and regulations (faculty)", "Faculty code"]
 related: ["academic-appointment", "tenure", "professional-conduct-policy", "faculty-sanctions", "grievance", "termination-for-cause"]
+checked: "2026-12-28"
 ---
 
 A faculty handbook is the main written statement of the rules that apply to faculty. It typically

@@ -20,7 +20,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-3. B2 material is always flagged in the text and never carries a claim about a named person by itself.
+3. B2 material is always flagged in the text.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

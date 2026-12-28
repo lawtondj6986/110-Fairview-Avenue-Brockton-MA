@@ -4,6 +4,7 @@ short: "A gift the institution may spend on any of its purposes, because the don
 category: "Fundraising and development"
 aliases: ["Unrestricted funds", "Flexible gift", "Discretionary gift"]
 related: ["restricted-gift", "current-use-gift", "donor-intent", "decentralized-budgeting"]
+checked: "2026-12-28"
 ---
 
 An unrestricted gift carries no donor-imposed limit on use. The institution, through its normal
@@ -21,4 +22,4 @@ mean the money is unassigned in practice. A gift may be unrestricted in law but 
 or one dean's discretionary fund, so only that unit decides its use. Some gifts are also described
 loosely as unrestricted support "for the work of" a named researcher. In that case the gift is
 restricted to that person's program, even though spending within the program is flexible. Reading
-the gift agreement or fund terms is the only reliable way to know which meaning applies.
+the gift agreement or fund terms is the surest way to know which meaning applies.

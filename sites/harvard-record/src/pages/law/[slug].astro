@@ -1,13 +1,16 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
+import { relatedPages } from '../../lib/reference';
 export async function getStaticPaths() {
   return (await getCollection('law')).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+// Other explainers and guides that use the same glossary terms (src/lib/related.ts).
+const related = await relatedPages(`law/${entry.id}`);
 ---
-<Base title={entry.data.title} published="2026-11-21" description={entry.data.short} eyebrow={`Law explainer · ${entry.data.jurisdiction}`} lede={entry.data.short}>
+<Base title={entry.data.title} published={entry.data.published ?? '2026-11-21'} modified={entry.data.checked} description={entry.data.short} eyebrow={`Law explainer · ${entry.data.jurisdiction}`} lede={entry.data.short}>
   <div class="table-wrap full">
     <table class="stack"><tbody>
       <tr><th>Citation</th><td>{entry.data.citation}</td></tr>
@@ -17,5 +20,11 @@ const { Content } = await render(entry);
     </tbody></table>
   </div>
   <Content />
+  {related.length > 0 && (
+    <>
+      <h2 id="see-also-pages">See also</h2>
+      <ul class="related">{related.map((r) => <li><a href={r.href}>{r.title}</a> <span class="small sans muted">{r.kind}</span></li>)}</ul>
+    </>
+  )}
   <p class="small sans muted">A general explanation, not legal advice. Laws and regulations change; rely on the official text. <a href="/law/">All explainers</a></p>
 </Base>

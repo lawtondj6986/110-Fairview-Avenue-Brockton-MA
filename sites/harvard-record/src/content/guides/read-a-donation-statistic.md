@@ -4,6 +4,7 @@ description: "How to check what a donation figure counts, over what period, from
 audience: "Researchers"
 series: "Reading documents"
 order: 170
+checked: "2026-12-28"
 ---
 
 Figures about donations appear in announcements, reports, news articles and tax filings. Two figures

@@ -4,6 +4,7 @@ description: "A fill-in letter inviting a person or institution named in researc
 audience: "Researchers"
 series: "Templates"
 order: 20
+checked: "2026-12-28"
 ---
 
 Right of reply means giving a person or institution a fair opportunity to respond to what you intend

@@ -4,6 +4,7 @@ description: "How to read gifts, pledges, grants, sponsored research and donor r
 audience: "Everyone"
 series: "Course"
 order: 50
+checked: "2026-12-28"
 ---
 
 Money leaves more paper than almost anything else a university does, and the paper uses a precise

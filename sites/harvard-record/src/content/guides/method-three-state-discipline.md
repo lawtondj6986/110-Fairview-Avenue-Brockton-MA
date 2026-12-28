@@ -4,6 +4,7 @@ description: "A method for sorting every claim by what the record actually shows
 audience: "Researchers"
 series: "Research methods"
 order: 10
+checked: "2026-12-28"
 ---
 
 Most errors in public-record research are not invented facts. They are true facts reported one step

@@ -4,6 +4,7 @@ short: "A separate charitable foundation created and funded by a company to make
 category: "Fundraising and development"
 aliases: ["Company foundation", "Company-sponsored foundation", "Corporate giving"]
 related: ["family-foundation", "matching-gift", "gift-grant-sponsored-research", "intermediary", "quid-pro-quo-fundraising"]
+checked: "2026-12-28"
 ---
 
 A corporate foundation is a private foundation established by a business. It is legally separate

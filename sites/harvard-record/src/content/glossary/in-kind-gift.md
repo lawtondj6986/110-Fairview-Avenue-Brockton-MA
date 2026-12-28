@@ -4,6 +4,7 @@ short: "A gift of property, goods or services instead of money, such as equipmen
 category: "Fundraising and development"
 aliases: ["Gift in kind", "Non-cash gift", "Gift of property"]
 related: ["gift", "gift-acceptance-policy", "gift-counting-standards", "quid-pro-quo-fundraising"]
+checked: "2026-12-28"
 ---
 
 An in-kind gift is a contribution of something other than cash or publicly traded securities.

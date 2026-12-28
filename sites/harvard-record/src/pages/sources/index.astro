@@ -14,8 +14,9 @@ const years = tally(entries.filter(([, s]) => s.date).map(([, s]) => s.date!.sli
 const undated = entries.filter(([, s]) => !s.date).length;
 const gradeOrder = Object.keys(grades) as G[];
 // A1 is the grade for a primary official record; the other three grades are reporting and analysis.
-const kind = (s: Source) => (s.grade === 'A1' ? 'primary' : 'reporting');
-const status = (s: Source) => (s.checked ? 'checked' : s.unreadable ? 'unreadable' : 'pending');
+// Markup weight: a row prints each fact once, in its cells. The filters need the publisher, year, date, grade,
+// kind and check status as data on the row; src/scripts/sources.ts reads them from the cells when the page opens,
+// and the labels a narrow screen prints before each cell are in index-pages.css.
 ---
 <Base
   article={false}
@@ -26,7 +27,25 @@ const status = (s: Source) => (s.checked ? 'checked' : s.unreadable ? 'unreadabl
   reviewed="2026-12-23"
   toc={false}
 >
-  <p class="small sans">Download the register: <a href="/sources.json">JSON</a> · <a href="/sources.bib">BibTeX</a> · <a href="/sources.csv">CSV</a>. The JSON and BibTeX files open with a notice; the CSV file is data only, and the same notice applies to it: this site is independent and not affiliated with Harvard University, and each claim should be read with the response printed beside it on the site.</p>
+  <div class="dl-note small sans" id="download">
+    <p>Download the register: <a href="/sources.json">JSON</a> · <a href="/sources.bib">BibTeX</a> · <a href="/sources.csv">CSV</a>. Each file carries a notice: this site is independent and not affiliated with Harvard University; each row describes a source this site cites, and what a source says is a statement attributed to that source, not a finding by this site. The notice ends with the date the file was built.</p>
+    <details>
+      <summary>What the columns are</summary>
+      <dl class="dl-cols">
+        <div><dt>notice</dt><dd>The notice above, the same on every row of the CSV file. In the JSON file it is the fields “notice”, “rows” and “built” at the top; in the BibTeX file, the comment lines at the top.</dd></div>
+        <div><dt>response</dt><dd>The addresses of the entries in the <a href="/named/">named index</a> that rest on a ledger row citing this source, where each response is printed. Separated by a space (a list, in the JSON file). Empty where there is none. The BibTeX file has no such field.</dd></div>
+        <div><dt>id</dt><dd>The source’s id: the last part of its address under /sources/.</dd></div>
+        <div><dt>title</dt><dd>The publisher’s own headline or, in square brackets, this site’s description of the item where the headline is withheld.</dd></div>
+        <div><dt>publisher, author, date</dt><dd>As the source gives them. A date may be a year, a year and month, or a full date.</dd></div>
+        <div><dt>grade</dt><dd>The reliability grade: A1, A2, B1 or B2. See the key below.</dd></div>
+        <div><dt>topic</dt><dd>The subject heading the source sits under on this page.</dd></div>
+        <div><dt>url</dt><dd>The address of the original, where there is one.</dd></div>
+        <div><dt>checked</dt><dd>The date the source was last opened and read for this site, or “not yet checked”. Before 28 December 2026 an unchecked source read “pending” here. In the BibTeX file the date is in each entry’s note, after the grade.</dd></div>
+        <div><dt>note</dt><dd>What the source is cited for, and any limit on how it was read.</dd></div>
+      </dl>
+      <p>The two columns “notice” and “response” were added in front on 28 December 2026; the other columns keep the order they had.</p>
+    </details>
+  </div>
 
   <details class="legend full" data-legend>
     <summary>Key to the grades</summary>
@@ -110,12 +129,12 @@ const status = (s: Source) => (s.checked ? 'checked' : s.unreadable ? 'unreadabl
           <thead><tr><th>Source</th><th class="c-pub">Publisher</th><th class="c-date">Date</th><th class="c-grade">Grade</th><th class="c-chk">Checked</th></tr></thead>
           <tbody>
             {entries.filter(([, s]) => s.topic === t).map(([id, s]) => (
-              <tr id={id} data-source data-publisher={s.publisher} data-year={s.date ? s.date.slice(0, 4) : 'undated'} data-date={s.date} data-grade={s.grade} data-kind={kind(s)} data-status={status(s)}>
+              <tr id={id} data-source>
                 <th><a href={`/sources/${id}/`}>{s.title}</a>{s.note && <span class="sx-note">{s.note}</span>}</th>
-                <td data-label="Publisher" class="sx-pub">{s.publisher}</td>
-                <td data-label="Date" class="sx-date">{fmt(s.date)}</td>
-                <td data-label="Grade" class="sx-grade"><Grade g={s.grade} /></td>
-                <td data-label="Checked" class="sx-chk">{s.checked ?? (s.unreadable ? 'Could not be opened' : 'Pending check')}</td>
+                <td class="sx-pub">{s.publisher}</td>
+                <td class="sx-date">{fmt(s.date)}</td>
+                <td class="sx-grade"><Grade g={s.grade} /></td>
+                <td class="sx-chk">{s.checked ?? (s.unreadable ? 'Could not be opened' : 'Pending check')}</td>
               </tr>
             ))}
           </tbody>

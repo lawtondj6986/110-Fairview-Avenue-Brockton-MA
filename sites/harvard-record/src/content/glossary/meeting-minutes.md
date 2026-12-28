@@ -4,6 +4,7 @@ short: "The official written summary of a meeting of a board, committee or facul
 category: "Records and sourcing"
 aliases: ["Minutes", "Board minutes", "Committee minutes", "Executive session"]
 related: ["governing-board", "faculty-senate", "contemporaneous-record", "official-record", "university-archives", "fiduciary-duty"]
+checked: "2026-12-28"
 ---
 
 Minutes are the formal record of a meeting. They usually list members present and absent, guests,

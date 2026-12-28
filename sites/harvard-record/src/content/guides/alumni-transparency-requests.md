@@ -4,6 +4,7 @@ description: "Which documents and facts a university is likely to release on req
 audience: "Alumni"
 series: "Evaluating an institution"
 order: 80
+checked: "2026-12-28"
 ---
 
 Alumni have standing that the general public lacks. Institutions want their goodwill, their gifts

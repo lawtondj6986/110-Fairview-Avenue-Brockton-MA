@@ -4,6 +4,7 @@ description: "A fill-in record for one source, capturing what it is, where it ca
 audience: "Researchers"
 series: "Templates"
 order: 80
+checked: "2026-12-28"
 ---
 
 A source log is a register with one entry for every source you rely on. Each entry records what the

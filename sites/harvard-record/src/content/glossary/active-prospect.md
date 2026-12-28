@@ -4,6 +4,7 @@ short: "A prospect who has been assigned to a specific fundraiser and is being d
 category: "Fundraising and development"
 aliases: ["Managed prospect", "Assigned prospect", "Prospect in portfolio"]
 related: ["prospect", "prospect-management", "cultivation", "solicitation", "donor-database"]
+checked: "2026-12-28"
 ---
 
 An active prospect is one the institution is currently pursuing. The prospect has been assigned to a

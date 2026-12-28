@@ -4,6 +4,7 @@ short: "A reference that identifies the source of a statement precisely enough f
 category: "Records and sourcing"
 aliases: ["reference", "source citation", "pin cite"]
 related: ["footnote", "attribution", "link-rot", "archive-snapshot", "bates-number"]
+checked: "2026-12-28"
 ---
 
 A citation is a pointer from a statement to its source. Its job is practical: a reader should be

@@ -4,6 +4,7 @@ description: "How a study involving people gets permission to begin, what an ins
 audience: "Researchers"
 series: "Primers"
 order: 120
+checked: "2026-12-28"
 ---
 
 Research that involves people, or information and samples that can be linked to them, is subject to

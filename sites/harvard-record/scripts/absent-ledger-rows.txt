@@ -8,3 +8,9 @@ M-27
 X-13
 X-18
 G-09
+
+# Assigned on 28 December 2026 and withdrawn the same day, before anything was published, after a second read:
+# the two rows were cut with the sentences they recorded. No page names them; they are listed so that the
+# numbers are not used again.
+N-38
+M-34

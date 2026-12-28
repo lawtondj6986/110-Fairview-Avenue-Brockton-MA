@@ -4,6 +4,7 @@ description: "A fill-in record for one dated event in a document-based timeline,
 audience: "Researchers"
 series: "Templates"
 order: 100
+checked: "2026-12-28"
 ---
 
 A chronology is a list of dated events, each tied to a document. This template is the record for one

@@ -4,6 +4,7 @@ description: "Why a higher number of reported incidents is not simply worse, whi
 audience: "Prospective students"
 series: "Evaluating an institution"
 order: 30
+checked: "2026-12-28"
 ---
 
 Comparing two institutions by their sexual misconduct numbers is harder than it looks. The figures

@@ -49,7 +49,7 @@ Also rests on: crimson-2026-hupd-report
 
 **3. /campus-safety/**
 
-> These are counts of reports in the categories the Clery Act requires a university to disclose. The Crimson wrote in 2025 that the figures “only cover crimes the University is required to disclose under the Clery Act”. A count of reports is not a measure of how often an offence occurs. The 2026 article also says that total reported crime fell by 18 percent from 2024 to 2025.
+> These are counts of reports in the categories the Clery Act requires a university to disclose. The Crimson wrote in 2025 that the figures “only cover crimes the University is required to disclose under the Clery Act”. A count of reports is not a measure of how often an offence occurs. The Department of Education’s regulation under the Act lists four sex offences among the crimes to be counted: rape, fondling, incest and statutory rape; it is general text and gives no figure for Harvard. The 2026 article also says that total reported crime fell by 18 percent from 2024 to 2025.
 
 - [ ] Supported by the document as written.
 

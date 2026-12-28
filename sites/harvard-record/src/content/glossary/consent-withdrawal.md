@@ -4,6 +4,7 @@ short: "A research participant's decision to stop taking part in a study, or to 
 category: "Research ethics"
 aliases: ["Withdrawal of consent", "Right to withdraw", "Participant withdrawal", "Revocation of consent"]
 related: ["informed-consent", "consent-form", "biospecimen", "biobank", "research-participant", "open-consent"]
+checked: "2026-12-28"
 ---
 
 Under the Common Rule, a consent form must tell participants that taking part is voluntary and that

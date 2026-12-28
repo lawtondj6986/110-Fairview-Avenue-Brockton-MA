@@ -4,6 +4,7 @@ short: "A document created at or very near the time of the events it describes, 
 category: "Records and sourcing"
 aliases: ["Contemporaneous document", "Contemporaneous note", "Business record", "Record made at the time"]
 related: ["primary-source", "second-hand-account", "chronology", "meeting-minutes", "metadata", "authenticity-vs-accuracy"]
+checked: "2026-12-28"
 ---
 
 A contemporaneous record is made while events are happening or shortly afterward, before memories

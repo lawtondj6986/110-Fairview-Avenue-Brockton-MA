@@ -4,6 +4,7 @@ description: "Specific questions about reporting options, confidential help and 
 audience: "Prospective students"
 series: "Evaluating an institution"
 order: 20
+checked: "2026-12-28"
 ---
 
 A campus visit is a chance to test whether an institution can explain its own systems in plain
@@ -102,7 +103,7 @@ weight.
 
 ## Common mistakes
 
-- Asking only "Is this campus safe?" The answer is always yes.
+- Asking only "Is this campus safe?" The answer will almost certainly be yes.
 - Asking questions that staff cannot lawfully answer, such as details of a named case, and reading
   the refusal as evasion.
 - Skipping the questions because they feel awkward. Admissions staff hear them regularly.

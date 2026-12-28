@@ -84,7 +84,7 @@ Also rests on: crimson-2006-keep-gift
 
 **3. /harvard-reviews/**
 
-> 24 October: the Provost on returning gifts. In an interview on Thursday 24 October 2019, Provost Alan Garber, who chairs the Gift Policy Committee, told the Crimson there “may well” be occasions when a gift should be returned, and that Harvard must take a “principled approach” to such decisions. The Crimson reported that a University spokesperson had declined in May 2019 to give it a copy of the gift policy or to name the committee’s members, and “again declined to provide information about the committee for this story.” The May 2019 refusal is recorded at first hand in the Crimson’s article of that month, described above .
+> 24 October: the Provost on returning gifts. In an interview on Thursday 24 October 2019, Provost Alan Garber, who chairs the Gift Policy Committee, told the Crimson there “may well” be occasions when a gift should be returned, and that Harvard must take a “principled approach” to such decisions. The Crimson reported that a University spokesperson had declined in May 2019 to give it a copy of the gift policy or to name the committee’s members, and “again declined to provide information about the committee for this story.” The May 2019 refusal is recorded at first hand in the Crimson’s article of that month, described above . Harvard Magazine wrote, in a news brief dated 6 December 2019, that Provost Garber had declined to make public the committee’s membership or the University’s policies, which it described as “under review”; his reply of August 2020 on the committee’s confidentiality is set out below .
 
 - [ ] Supported by the document as written.
 

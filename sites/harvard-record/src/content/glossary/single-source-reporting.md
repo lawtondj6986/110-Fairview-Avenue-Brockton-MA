@@ -4,6 +4,7 @@ short: "A report whose key claim rests on one source alone, without independent 
 category: "Records and sourcing"
 aliases: ["single-sourced claim", "uncorroborated report"]
 related: ["corroboration", "second-hand-account", "reliability-grade", "on-the-record", "attribution"]
+checked: "2026-12-28"
 ---
 
 Single-source reporting is reporting in which a central claim depends on one person or one document.

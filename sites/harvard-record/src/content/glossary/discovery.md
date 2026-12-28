@@ -7,6 +7,7 @@ related: ["deposition", "subpoena", "document-production", "protective-order", "
 links:
   - label: "Fed. R. Civ. P. 26"
     url: "https://www.law.cornell.edu/rules/frcp/rule_26"
+checked: "2026-12-28"
 ---
 
 Discovery is the compulsory exchange of information between parties to a lawsuit. Its purpose is to

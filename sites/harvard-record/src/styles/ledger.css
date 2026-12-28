@@ -17,14 +17,14 @@ table.lx .lg-claim { display: block; font-size: 0.97rem; line-height: 1.5; max-w
    the typography does not rank the claim above what limits it. */
 table.lx .lg-caveat { display: block; margin-top: 0.5rem; font-size: 0.97rem; line-height: 1.5; color: var(--ink); max-width: 70ch; overflow-wrap: anywhere; }
 table.lx .lg-label { font-family: var(--sans); font-size: 0.78rem; font-weight: 600; }
-table.lx .lg-history { display: block; margin-top: 0.5rem; line-height: 1.45; max-width: 76ch; overflow-wrap: anywhere; }
+table.lx .lg-history { font-size: 0.875rem; color: var(--muted); display: block; margin-top: 0.5rem; line-height: 1.45; max-width: 76ch; overflow-wrap: anywhere; }
 table.lx .lg-gnote { display: block; font-family: var(--sans); font-size: 0.72rem; color: var(--muted); line-height: 1.2; margin-top: 0.15rem; }
-table.lx .lg-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1rem; margin-top: 0.55rem; }
+table.lx .lg-tools { font-family: var(--sans); font-size: 0.875rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1rem; margin-top: 0.55rem; }
 table.lx .lg-tools a { display: inline-block; padding-block: 0.15rem; }
 table.lx .lg-copy { font-size: 0.78rem; min-height: 1.5rem; padding: 0.1rem 0.55rem; }
 table.lx .lg-src a { line-height: 1.35; padding-block: 0.2rem; }
-table.lx .lg-chk { font-variant-numeric: tabular-nums; white-space: nowrap; }
-table.lx tr[data-check='pending'] .lg-chk { color: var(--accent); font-weight: 600; }
+table.lx .lg-chk { font-family: var(--sans); font-size: 0.875rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.lx .lg-chk.is-pending { color: var(--accent); font-weight: 600; }
 /* The row named in the address. */
 table.lx tr:target > * { background: var(--tint); }
 table.lx tr:target > th { box-shadow: inset 3px 0 0 var(--accent); }
@@ -47,8 +47,9 @@ table.lx tr:target > th { box-shadow: inset 3px 0 0 var(--accent); }
   table.lx td.lg-src { grid-area: src; border-top: 1px solid var(--rule); padding-top: 0.55rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.9rem; }
   table.lx td.lg-chk { grid-area: chk; }
   table.lx td.lg-src::before, table.lx td.lg-chk::before {
-    content: attr(data-label); font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-right: 0.5rem;
+    content: 'Sources'; font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-right: 0.5rem;
   }
+  table.lx td.lg-chk::before { content: 'Checked'; }
   table.lx td.lg-src::before { flex-basis: 100%; }
   table.lx .lg-src a { display: inline-block; }
   table.lx tr:target { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
@@ -82,7 +83,7 @@ table.lx tr:target > th { box-shadow: inset 3px 0 0 var(--accent); }
   table.lx .lg-src a + a::before { content: '; '; }
   table.lx td.lg-chk { grid-area: chk; font-size: 7.5pt; text-align: right; }
   table.lx td.lg-chk::before { content: 'Checked '; font: inherit; letter-spacing: 0; text-transform: none; color: inherit; margin: 0; }
-  table.lx tr[data-check='pending'] td.lg-chk::before { content: 'Check: '; }
+  table.lx td.lg-chk.is-pending::before { content: 'Check: '; }
   table.lx td.lg-main { grid-area: main; }
   table.lx .lg-claim, table.lx .lg-caveat { font-size: 8.5pt; line-height: 1.32; max-width: none; }
   table.lx .lg-caveat { margin-top: 1.5pt; }

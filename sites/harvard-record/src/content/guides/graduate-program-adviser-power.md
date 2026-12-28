@@ -4,6 +4,7 @@ description: "Why a doctoral adviser holds unusual power over a student, the pro
 audience: "Prospective students"
 series: "Evaluating an institution"
 order: 120
+checked: "2026-12-28"
 ---
 
 In most doctoral programs, one faculty member shapes a student's research, funding, degree progress

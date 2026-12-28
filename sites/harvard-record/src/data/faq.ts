@@ -107,7 +107,7 @@ export const faq: { section: string; items: Faq[] }[] = [
     items: [
       {
         q: 'Where can I find current campus crime numbers?',
-        a: '<p>In the Annual Security Report that every U.S. college participating in federal student aid must publish each October. The <a href="/campus-safety/#where">campus safety page</a> links to Harvard’s, and the guide to <a href="/guides/">reading a campus security report</a> explains what the tables do and do not count.</p>',
+        a: '<p>In the Annual Security Report that every U.S. college or university taking part in federal student aid programs must prepare, publish and distribute every year; the Department of Education’s regulations require it to be distributed to enrolled students and current employees by October 1 of each year. The <a href="/campus-safety/#where">campus safety page</a> links to Harvard’s, and the guide to <a href="/guides/">reading a campus security report</a> explains what the tables do and do not count.</p>',
       },
       {
         q: 'Do higher reported numbers mean a campus is less safe?',

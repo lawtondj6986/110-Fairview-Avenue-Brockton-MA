@@ -4,6 +4,7 @@ description: "What corrections, clarifications, updates, editor's notes and retr
 audience: "Everyone"
 series: "Reading documents"
 order: 140
+checked: "2026-12-28"
 ---
 
 Published work changes after publication. Newspapers correct errors, websites revise pages,

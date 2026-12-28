@@ -4,6 +4,7 @@ short: "The tendency to look for, notice, interpret and remember information in 
 category: "Records and sourcing"
 aliases: ["motivated reasoning", "cherry-picking"]
 related: ["inference", "base-rate", "correlation-vs-coordination", "questionable-research-practices", "absence-of-evidence"]
+checked: "2026-12-28"
 ---
 
 Confirmation bias is a well-documented pattern in human reasoning. People tend to seek evidence that

@@ -4,6 +4,7 @@ short: "The stage of fundraising in which an institution builds a prospect's int
 category: "Fundraising and development"
 aliases: ["Donor cultivation", "Engagement", "Relationship building"]
 related: ["solicitation", "stewardship", "prospect-management", "affinity-rating", "influence-versus-access"]
+checked: "2026-12-28"
 ---
 
 Cultivation is the period of relationship building between identifying a prospect and asking for

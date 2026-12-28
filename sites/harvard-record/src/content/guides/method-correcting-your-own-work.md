@@ -4,6 +4,7 @@ description: "How to fix errors in published research openly: deciding what coun
 audience: "Researchers"
 series: "Research methods"
 order: 170
+checked: "2026-12-28"
 ---
 
 Anyone who publishes research will publish errors. What separates trustworthy work from the rest is

@@ -4,6 +4,7 @@ description: "What careful newsrooms do before publishing a story based on a doc
 audience: "Everyone"
 series: "Primers"
 order: 160
+checked: "2026-12-28"
 ---
 
 When a news organization publishes a story built on a document, it has made two separate judgments.

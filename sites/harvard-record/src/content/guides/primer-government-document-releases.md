@@ -4,6 +4,7 @@ description: "How courts, agencies and legislative committees assemble, redact a
 audience: "Researchers"
 series: "Primers"
 order: 150
+checked: "2026-12-28"
 ---
 
 Large sets of government-held records reach the public in a handful of ways. A court orders filings

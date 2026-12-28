@@ -4,6 +4,7 @@ description: "How to report that you found no record of something without implyi
 audience: "Researchers"
 series: "Research methods"
 order: 90
+checked: "2026-12-28"
 ---
 
 Research often ends in a negative result. You looked for a record and did not find one. That result

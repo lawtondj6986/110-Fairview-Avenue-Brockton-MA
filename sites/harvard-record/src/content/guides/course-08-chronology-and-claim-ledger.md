@@ -4,6 +4,7 @@ description: "Two working tools that turn a pile of documents into checkable sta
 audience: "Everyone"
 series: "Course"
 order: 80
+checked: "2026-12-28"
 ---
 
 By now you have sources, grades, evidence states, figures and a way of describing people. This

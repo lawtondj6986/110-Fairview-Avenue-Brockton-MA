@@ -4,6 +4,7 @@ description: "Fill-in wording for public correction notices, clarifications, upd
 audience: "Researchers"
 series: "Templates"
 order: 120
+checked: "2026-12-28"
 ---
 
 Published research needs two things for handling change: a notice on the affected page, and an entry

@@ -74,7 +74,9 @@ test('hashed assets and fonts are cached for a year; pages and data are revalida
   // Every font the stylesheet names is under /_astro/, with a content hash in its name.
   const fonts = readFileSync(root + 'src/styles/fonts.css', 'utf8').match(/url\('[^']+'\)/g) ?? [];
   assert.ok(fonts.length > 0);
-  for (const f of fonts) assert.match(f, /^url\('@fontsource-variable\//, `${f} is not bundled into /_astro/`);
+  // A font comes from the font package or from src/assets/fonts/ (the first-screen subsets); the bundler copies both
+  // to /_astro/ under a hashed name. An address that starts with "/" or "http" would not be.
+  for (const f of fonts) assert.match(f, /^url\('(@fontsource-variable\/|\.\.\/assets\/fonts\/[a-z0-9-]+\.woff2'\))/, `${f} is not bundled into /_astro/`);
   // Pages are left to the host's default for static files, which is to revalidate on every request.
   for (const path of ['/', '/ledger/', '/sources/harvard-2020-report/']) assert.equal(one(path, 'Cache-Control'), undefined);
   for (const path of ['/claims.csv', '/claims.json', '/sources.csv', '/sources.json', '/sources.bib', '/search-index.json', '/updates.xml'])

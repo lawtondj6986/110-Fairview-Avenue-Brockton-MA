@@ -35,7 +35,26 @@ const gradeOrder = Object.keys(grades) as G[];
   <Callout title="Verification status">
     <p>{pending} of {claims.length} claims are pending a check against the original documents. A claim is marked checked only when it has been compared with every source listed for it, in the copy or excerpt the row describes. A pending row is labelled “Not yet checked” in place of an evidence state. Where a grade is followed by the word “transcript”, the grade describes the document, a published transcript, and not the truth of the account given in it.</p>
   </Callout>
-  <p class="small sans">Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. The JSON file opens with a notice; the CSV file is data only, and the same notice applies to it: this site is independent and not affiliated with Harvard University, and each claim should be read with the response printed beside it on the site. The CSV columns are id, topic, claim, state, grade, sources, caveat, page, checked, gradeNote, pending and stateShown. “gradeNote” is the word printed after a grade, such as “transcript”. “pending” is true for a row with no check date; for such a row “stateShown” reads “Not yet checked”, as the row does on this page, and the “state” column holds a working label that the site does not print. The JSON file carries the same fields, with the history line of each row. How to read the grades and states: <a href="/methodology/">methodology</a>.</p>
+  <div class="dl-note small sans" id="download">
+    <p>Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. Both files carry a notice: this site is independent and not affiliated with Harvard University; each row is a statement attributed to the source or sources it cites, not a finding by this site; and each claim should be read with the response printed beside it on the site. The notice ends with the date the file was built.</p>
+    <details>
+      <summary>What the columns are</summary>
+      <dl class="dl-cols">
+        <div><dt>notice</dt><dd>The notice above, the same on every row of the CSV file, so that a row copied out of the file takes it along. In the JSON file it is the fields “notice”, “rows” and “built” at the top.</dd></div>
+        <div><dt>response</dt><dd>For a row about a person or body in the <a href="/named/">named index</a>, the address of that entry, where the response is printed. Several addresses are separated by a space (a list, in the JSON file). Empty for a row that no entry rests on.</dd></div>
+        <div><dt>id, topic, claim</dt><dd>The reference, the heading the row sits under, and the claim as one sentence.</dd></div>
+        <div><dt>state</dt><dd>The evidence state recorded for the row: intent, activity, verified or none. For a row not yet checked this is a working label that the site does not print; see “stateShown”.</dd></div>
+        <div><dt>grade, gradeNote</dt><dd>The reliability grade, and the word printed after it on some rows, such as “transcript”.</dd></div>
+        <div><dt>sources</dt><dd>The ids of the sources the row cites, separated by a space. Each is the last part of an address under /sources/.</dd></div>
+        <div><dt>caveat</dt><dd>The limits and the response printed under the claim.</dd></div>
+        <div><dt>page</dt><dd>The page of the site on which the claim appears.</dd></div>
+        <div><dt>checked</dt><dd>The date the row was last compared with every source it cites, or “not yet checked”. Before 28 December 2026 an unchecked row read “pending” here.</dd></div>
+        <div><dt>pending</dt><dd>“true” for a row with no check date, otherwise “false”.</dd></div>
+        <div><dt>stateShown</dt><dd>What the site prints for the row: the label of its state or, for a row not yet checked, “Not yet checked”, as on this page.</dd></div>
+      </dl>
+      <p>The two columns “notice” and “response” were added in front on 28 December 2026; the other columns keep the order they had. The JSON file carries the same fields, with the history line of each row. How to read the grades and states: <a href="/methodology/">methodology</a>.</p>
+    </details>
+  </div>
 
   <details class="legend full" open data-legend>
     <summary>Key to the evidence states and grades</summary>
@@ -106,30 +125,32 @@ const gradeOrder = Object.keys(grades) as G[];
   </form>
   <p class="visually-hidden" data-copy-status role="status" aria-live="polite"></p>
 
-  {/* A row's own edit history is printed last, as a small "History" line; it is kept out of the limits. Markup weight: a row does not repeat its topic (ledger.ts reads it from the section's data-topic-section), and only
-      the Sources and Checked cells carry data-label, the two the stylesheet prints as a label on a narrow screen. */}
+  {/* A row's own edit history is printed last, as a small "History" line; it is kept out of the limits. Markup weight: a row carries only what it alone knows. Its topic is its section's, and its grade and
+      check status are read from its own cells (ledger.ts copies all three on to the row for the filters). The labels
+      a narrow screen prints before the sources and the check date are in ledger.css, and the definition of each
+      evidence state is printed once, in the key above, not as a tooltip on every row. */}
   {topics.map((t) => (
-    <section class="full lx-topic" data-topic-section={slug(t)}>
+    <section class="full lx-topic" data-topic-section={slug(t)} style={`--n:${claims.filter((c) => c.topic === t).length}`}>
       <h2 id={slug(t)}>{t}</h2>
       <div class="table-wrap">
         <table class="lx">
           <thead><tr><th class="c-id">Ref.</th><th>Claim</th><th class="c-state">State</th><th class="c-grade">Grade</th><th class="c-src">Sources</th><th class="c-chk">Checked</th></tr></thead>
           <tbody>
             {claims.filter((c) => c.topic === t).map((c) => (
-              <tr id={c.id} data-claim data-state={c.state} data-grade={c.grade} data-check={c.checked ? 'checked' : 'pending'}>
-                <th class="lg-id"><a href={`#${c.id}`} title={`Link to row ${c.id}`}>{c.id}</a></th>
+              <tr id={c.id} data-claim data-state={c.state}>
+                <th class="lg-id"><a href={`#${c.id}`}>{c.id}</a></th>
                 <td class="lg-main">
                   <span class="lg-claim">{c.claim}</span>
                   {c.caveat && <span class="lg-sub lg-caveat"><span class="lg-label">Limits and response: </span>{c.caveat}</span>}
-                  <span class="small sans lg-sub lg-tools"><span>Where it appears: <a href={c.page}>{pageTitles[c.page] ?? c.page}</a></span></span>
-                  {c.history && <span class="small muted lg-sub lg-history"><span class="lg-label">History: </span>{c.history}</span>}
+                  <span class="lg-sub lg-tools"><span>Where it appears: <a href={c.page}>{pageTitles[c.page] ?? c.page}</a></span></span>
+                  {c.history && <span class="lg-sub lg-history"><span class="lg-label">History: </span>{c.history}</span>}
                 </td>
-                <td class="lg-state"><State s={c.state} pending={!c.checked} /></td>
+                <td class="lg-state"><State s={c.state} pending={!c.checked} tip={false} /></td>
                 <td class="lg-grade"><Grade g={c.grade} />{c.gradeNote && <span class="lg-gnote"> {c.gradeNote}</span>}</td>
-                <td data-label="Sources" class="lg-src">
+                <td class="lg-src">
                   {c.sources.map((id) => <a href={`/sources/${id}/`} data-pub={sources[id].publisher.includes(',') ? sources[id].publisher : undefined}>{sources[id].publisher.split(',')[0]}{sources[id].date ? `, ${sources[id].date!.slice(0, 4)}` : ''}</a>)}
                 </td>
-                <td data-label="Checked" class="small sans lg-chk">{c.checked ?? 'Pending'}</td>
+                <td class:list={['lg-chk', { 'is-pending': !c.checked }]}>{c.checked ?? 'Pending'}</td>
               </tr>
             ))}
           </tbody>

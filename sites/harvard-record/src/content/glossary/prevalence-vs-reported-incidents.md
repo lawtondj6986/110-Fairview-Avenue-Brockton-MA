@@ -4,6 +4,7 @@ short: "Prevalence is the share of a population that experienced something in a 
 category: "Campus safety"
 aliases: ["prevalence", "incidence", "underreporting"]
 related: ["campus-climate-survey", "annual-security-report", "response-rate", "disclosure-vs-formal-complaint", "nonconsensual-sexual-contact"]
+checked: "2026-12-28"
 ---
 
 Prevalence is the proportion of people in a defined group who experienced a particular thing during

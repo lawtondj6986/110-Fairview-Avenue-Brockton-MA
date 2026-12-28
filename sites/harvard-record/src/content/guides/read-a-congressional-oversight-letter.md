@@ -4,6 +4,7 @@ description: "How to tell who is really asking, what authority stands behind the
 audience: "Researchers"
 series: "Reading documents"
 order: 80
+checked: "2026-12-28"
 ---
 
 Members and committees of the U.S. Congress send letters to universities, agencies and companies

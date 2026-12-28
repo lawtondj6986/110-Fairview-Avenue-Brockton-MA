@@ -4,6 +4,7 @@ description: "Four questions to ask of any figure in a university's record: what
 audience: "Everyone"
 series: "Course"
 order: 40
+checked: "2026-12-28"
 ---
 
 A number in an official document looks more certain than a sentence. It is not. Every figure is the

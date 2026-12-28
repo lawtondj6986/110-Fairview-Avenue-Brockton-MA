@@ -7,7 +7,7 @@ import { named } from '../data/named';
 import { formatDate } from '../lib/citations';
 import { anchor, firstSentence, headlineOf, sentences } from '../lib/text';
 import { nav } from '../config';
-import { words, packGaps } from '../scripts/search-words';
+import { buildIndex } from '../scripts/search-core';
 
 /**
  * Compact search index, read only by /search/ in the reader's own browser.
@@ -20,7 +20,9 @@ import { words, packGaps } from '../scripts/search-words';
  * titled by its publisher and date, never by the outlet's headline standing alone as a link; the headline is
  * given in the summary, in quotation marks and attributed. A ledger row's summary is its whole caveat, and
  * the search page shows whole sentences of it. The edit history of a row is not indexed.
- *   words  every other word found in the full text of those entries, once each, space-separated.
+ *   words  every other word found in the full text of those entries, once each, space-separated. An entry that
+ *          prints a sum of money with a unit ("$6.5 million") also carries the sum in plain digits ("6500000"),
+ *          so that a search finds it however the sum is typed.
  *   post   for each word, in the same order and separated by full stops, the entries it occurs in: the gaps
  *          between ascending entry numbers, each written in base 32 with the digits of src/scripts/search-words.ts.
  *
@@ -77,20 +79,6 @@ export const GET: APIRoute = async () => {
     ...faq.flatMap((s) => s.items).map((i) => { const a = i.a.replace(/<[^>]+>/g, ''); const [first, ...rest] = sentences(a); return { t: i.q, u: '/faq/', k: 'q', d: first ?? '', x: rest.join(' ') }; }),
   ];
 
-  const postings = new Map<string, number[]>();
-  entries.forEach((e, i) => {
-    const own = new Set(words(`${e.t} ${e.d}`));
-    for (const w of new Set(words(e.x))) {
-      if (own.has(w)) continue;
-      const list = postings.get(w);
-      if (list) list.push(i); else postings.set(w, [i]);
-    }
-  });
-  const vocab = [...postings.keys()].sort();
-  const index = {
-    docs: entries.map((e) => [e.t, e.u, e.k, e.d]),
-    words: vocab.join(' '),
-    post: vocab.map((w) => packGaps(postings.get(w)!)).join('.'),
-  };
+  const index = buildIndex(entries);
   return new Response(JSON.stringify(index), { headers: { 'Content-Type': 'application/json' } });
 };

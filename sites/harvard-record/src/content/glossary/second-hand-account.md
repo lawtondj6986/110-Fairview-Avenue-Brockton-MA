@@ -4,6 +4,7 @@ short: "A report from someone who did not witness an event directly but is relay
 category: "Records and sourcing"
 aliases: ["hearsay (in sourcing)", "secondhand account", "indirect account"]
 related: ["corroboration", "single-source-reporting", "primary-source", "attribution", "reliability-grade"]
+checked: "2026-12-28"
 ---
 
 A second-hand account comes from a person who learned of something from someone else instead of

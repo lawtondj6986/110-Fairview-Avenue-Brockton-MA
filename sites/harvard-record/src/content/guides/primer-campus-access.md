@@ -4,6 +4,7 @@ description: "How people who are not students or regular employees gain standing
 audience: "Everyone"
 series: "Primers"
 order: 80
+checked: "2026-12-28"
 ---
 
 A research university is full of people who are neither students nor regular employees. Visiting

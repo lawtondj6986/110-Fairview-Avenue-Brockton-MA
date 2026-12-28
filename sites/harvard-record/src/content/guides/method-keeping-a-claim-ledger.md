@@ -4,6 +4,7 @@ description: "A claim ledger holds one row per claim: its exact wording, evidenc
 audience: "Researchers"
 series: "Research methods"
 order: 40
+checked: "2026-12-28"
 ---
 
 A claim ledger is a table with one row for every factual claim you publish or intend to publish.

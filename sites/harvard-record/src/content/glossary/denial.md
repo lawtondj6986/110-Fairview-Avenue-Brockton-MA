@@ -4,6 +4,7 @@ short: "A statement by a person or organization that an allegation or reported c
 category: "Records and sourcing"
 aliases: ["rebuttal", "non-denial denial", "declined to comment"]
 related: ["right-of-reply", "attribution", "no-evidence-of-vs-evidence-of-no", "corroboration", "on-the-record"]
+checked: "2026-12-28"
 ---
 
 A denial is a statement rejecting a claim. Denials come in several forms and should be read closely.

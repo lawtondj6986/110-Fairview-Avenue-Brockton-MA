@@ -4,6 +4,7 @@ description: "A generic fill-in public records request for a state or local gove
 audience: "Everyone"
 series: "Templates"
 order: 50
+checked: "2026-12-28"
 ---
 
 Every U.S. state has a law giving the public a right to request records from state and local

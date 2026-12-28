@@ -4,6 +4,7 @@ description: "The stages of a civil lawsuit in a U.S. court, from complaint to j
 audience: "Everyone"
 series: "Primers"
 order: 140
+checked: "2026-12-28"
 ---
 
 A civil lawsuit is a dispute between private parties, or between a party and a government, decided

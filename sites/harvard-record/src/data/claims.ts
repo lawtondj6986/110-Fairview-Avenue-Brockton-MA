@@ -1415,6 +1415,13 @@ export const claims: Claim[] = [
     checked: '2026-12-27',
   },
   {
+    id: 'S-23', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'The Department of Education’s regulation under the Clery Act, 34 CFR § 668.46(c)(1), lists four sex offences among the crimes an institution must count: rape, fondling, incest and statutory rape.',
+    state: 'activity', grade: 'A1', sources: ['lii-34-cfr-668-46'],
+    caveat: 'The text of the regulation, read in the Legal Information Institute’s copy, which is not the official edition. It is general text: no figure for Harvard comes from it. The statistics it requires are counts of crimes reported to local police or to a campus security authority, not a measure of how often an offence occurs.',
+    checked: '2026-12-28',
+  },
+  {
     id: 'S-14', page: '/campus-safety/', topic: 'Campus safety',
     claim: 'No source reviewed, Harvard’s 2020 report included, documents an assault or harassment complaint at Harvard arising from Epstein’s campus visits.',
     state: 'none', grade: 'A1', sources: ['harvard-2020-report'],
@@ -1819,6 +1826,20 @@ export const claims: Claim[] = [
     checked: '2026-12-22',
   },
   {
+    id: 'R-15', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
+    claim: 'The Boston Globe reported on 25 February 2026 that a Harvard spokesperson said the investigation of Professor Martin Nowak “would follow established procedures for misconduct investigations, which allow professors to make a formal response to allegations.”',
+    state: 'activity', grade: 'A2', sources: ['globe-2026-nowak-leave'],
+    caveat: 'The quoted words are the Globe’s report of what the spokesperson said, not a quotation of the spokesperson, who is not named on this site. An investigation is not a finding; no outcome appears in the sources searched to 27 December 2026 (R-06). The article says he “did not immediately return a request for comment on Wednesday”; the statement he gave the Globe that day, printed in another Globe article, is at R-10.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'R-16', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
+    claim: 'Inside Higher Ed reported on 10 March 2026, in its account of Professor Martin Nowak’s leave: “The university will arrange for another professor to teach his one spring-term class on evolutionary dynamics.”',
+    state: 'intent', grade: 'A2', sources: ['ihe-2026-03-10-academic-departures'],
+    caveat: 'A statement of what was to be arranged, as of 10 March 2026; the sources read do not say who taught the class. The article attributes its account of the leave to the Crimson, records no comment from him and does not say whether he was asked. The leave is pending an investigation, and an investigation is not a finding (R-06). His statement to the Boston Globe of 25 February 2026 is at R-10.',
+    checked: '2026-12-28',
+  },
+  {
     id: 'H-30', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'On Friday 20 September 2019 Harvard’s General Counsel, Diane Lopez, e-mailed Harvard affiliates that her office would conduct the review of Epstein’s donations, and said that people with information could e-mail the office or use the Harvard University Anonymous Reporting Hotline.',
     state: 'activity', grade: 'A2', sources: ['crimson-2019-ogc-review', 'hm-2019-news-briefs-nd19', 'crimson-2019-gift-review'],
@@ -1969,6 +1990,34 @@ export const claims: Claim[] = [
     checked: '2026-12-27',
   },
   {
+    id: 'N-36', page: '/document-releases/', topic: 'Document releases',
+    claim: 'Second-hand, as relayed by CNN on 9 September 2025 in an article it labels analysis: Alan Dershowitz told the Wall Street Journal, of a letter bearing his name in the birthday album released that week: “It’s been a long time and I don’t recall the content of what I may have written.”',
+    state: 'activity', grade: 'B2', sources: ['cnn-2025-birthday-album-takeaways'],
+    caveat: 'Second-hand: CNN relays the Journal, whose article was not read. Contributing to a birthday album in 2003 is not evidence of wrongdoing, and the site does not describe any entry. What he told the Crimson earlier, that he “very possibly” sent a card but had “no recollection of it”, is at N-23.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'N-37', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Justice Department sent the Senate and House Judiciary Committees a report dated 14 February 2026 under Section 3 of the Epstein Files Transparency Act. It includes a list of government officials and “politically exposed persons” whose names appear in the released files “at least once”, and says: “Names appear in the files released under the Act in a wide variety of contexts.”',
+    state: 'activity', grade: 'A1', sources: ['doj-2026-section-3-report', 'cnn-2026-doj-list-to-congress'],
+    caveat: 'Appearing on the list shows only that a name occurs in the released files; it is not a finding about anyone, and this site takes no name from the list and does not say who is on it. The report continues: “For example, some individuals had extensive direct email contact with Epstein or Maxwell while other individuals are mentioned only in a portion of a document (including press reporting) that on its face is unrelated to the Epstein and Maxwell matters.” CNN reported that the letter “does not specify the degree to which the people were linked to or in contact with Epstein”, and that no one on the list other than Epstein and Maxwell has been charged in connection with Epstein’s crimes. The report was read in a text extraction of the Department’s PDF, and it does not mention Harvard.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'N-39', page: '/document-releases/', topic: 'Document releases',
+    claim: 'In a six-page letter dated 30 January 2026, signed by the Attorney General and the Deputy Attorney General, the Justice Department said that its collection “resulted in more than 6 million pages being identified as potentially responsive”, that it was releasing “over 3 million responsive pages” that day, and that this made the total “nearly 3.5 million pages”. It said that “approximately 200,000 pages have been redacted or withheld based on various privileges”, that “inconsistencies will likely exist in how reviewers applied redactions”, and that pages in foreign languages and files with technical issues “have not been produced”.',
+    state: 'activity', grade: 'A1', sources: ['doj-2026-01-30-efta-production-letter', 'doj-2026-3-5-million-pages-release'],
+    caveat: 'The Department’s account of its own process, not a finding by anyone else. The letter explains the difference between the two figures itself: over-collecting, with the duplication of files across offices, “necessarily means that the number of non-duplicative, responsive pages is significantly smaller than the total number of pages initially collected.” Its figures for the day’s release and for the total agree with the Department’s press release of the same date (N-24). The letter counts pages, not documents. It was read as text made by machine from a scanned copy, which carries reading errors elsewhere in the letter. What other outlets report about the redactions is a separate matter and is attributed to them. The letter does not mention Harvard.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'N-40', page: '/document-releases/', topic: 'Document releases',
+    claim: 'A two-page memorandum on the letterhead of the Justice Department and the FBI, carried on the Department’s site, states that the Department’s and the FBI’s review of investigative holdings relating to Epstein “revealed no incriminating ‘client list’”, that “We did not uncover evidence that could predicate an investigation against uncharged third parties”, and that “no further disclosure would be appropriate or warranted.”',
+    state: 'activity', grade: 'A1', sources: ['doj-fbi-2025-07-memorandum', 'hm-2025-summers'],
+    caveat: 'The two agencies’ statement of their own conclusion and position at that time, not a finding of a court. The memorandum is unsigned and undated; July 2025 is approximate and is taken from the creation date recorded in the file, 5 July 2025, which is not a statement by the Department. It came before the legislation signed on 19 November 2025, as Harvard Magazine reported it, and before the releases of December 2025 and January 2026; no source read says that one led to the other. What the memorandum says about victims and about Epstein’s death is not used. It does not mention Harvard.',
+    checked: '2026-12-28',
+  },
+  {
     id: 'P-34', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'In an interview with the Crimson on 17 June 2026, published on 19 June, Leslie Wexner said of his February 2026 deposition to the House Oversight Committee: “I didn’t know anything, I wasn’t guilty,” and called it “silly” and “a nothing burger”; he also said: “There was no question that I was afraid they were going to ask, because there was no question that I could be afraid of, because I didn’t do anything wrong,”.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-deposition-interview'],
@@ -2016,6 +2065,13 @@ export const claims: Claim[] = [
     state: 'verified', grade: 'A1', sources: ['harvard-2020-report'],
     caveat: 'Enhanced Education is the Epstein foundation that signed the letter. The report says the Program then had money on hand from another donor’s gifts of 2014 and 2015, and that at least one employee of the foundation knew that. It says some foundation staff knew of the connection between Enhanced Education and Epstein. It says that in 2018 the Program’s Chief Administrative Officer told a researcher to state in the final report to the foundation that a gift from Enhanced Education had been used, and that “This statement was also false”; a footnote says the reviewers “understand that the Templeton Foundation has no record of this statement in its files.” The report’s conclusion and its limits are at F-09. Report, pp. 16 to 17.',
     checked: '2026-12-22',
+  },
+  {
+    id: 'F-14', page: '/program-for-evolutionary-dynamics/', topic: 'Funding',
+    claim: 'The Boston Globe reported on 12 September 2019 that “a number of scholarly papers published between 2006 and 2008” contain, in their acknowledgments, the sentence: “The Program for Evolutionary Dynamics (PED) at Harvard University is sponsored by Jeffrey Epstein.”',
+    state: 'activity', grade: 'A2', sources: ['globe-2019-harvard-epstein-gifts'],
+    caveat: 'The Globe’s report. It does not list the papers or say how many there were, and they were not read for this site. The Globe wrote that Professor Martin Nowak, the Program’s director, did not respond to requests for comment for the article.',
+    checked: '2026-12-28',
   },
   {
     id: 'B-42', page: '/before-2008/', topic: 'Institutional response',
@@ -2072,6 +2128,13 @@ export const claims: Claim[] = [
     state: 'verified', grade: 'A1', sources: ['harvard-2020-report'],
     caveat: 'The report does not say whose work at the Medical School the two gifts supported. A separate footnote says Epstein’s gifts in support of Professor Church’s work totalled $686,000 (p. 13, footnote 8); the report does not say how the two figures relate, and this site does not infer it. Report, p. 10.',
     checked: '2026-12-22',
+  },
+  {
+    id: 'G-27', page: '/harvard-medical-school/', topic: 'Access',
+    claim: 'The Boston Globe wrote on 12 September 2019: “as late as 2012, a Harvard website detailing the schedule for professor George Church’s lab lists a meeting with Epstein in Nowak’s office”.',
+    state: 'intent', grade: 'A2', sources: ['globe-2019-harvard-epstein-gifts'],
+    caveat: 'An entry on a schedule, as the Globe described it, and not a record that a meeting was held: the Globe does not say that the meeting took place, who was to attend it or on what date, and the words “as late as 2012” are all it gives about when; the website was not seen for this site. The Globe wrote in the same article: “Church has apologized for his ties to Epstein.” It does not say whether it asked him about the schedule. His apology to STAT in 2019 is at R-09. The Globe wrote that Professor Nowak did not respond to requests for comment for the article.',
+    checked: '2026-12-28',
   },
   // ------------------------------------------------------------ Ghislaine Maxwell (added 22 December 2026)
   {
@@ -2335,6 +2398,13 @@ export const claims: Claim[] = [
     caveat: 'Second-hand as to the Wall Street Journal, whose report on Epstein’s schedules was not read; the Crimson wrote: “The Journal could not verify whether all scheduled meetings actually occurred.” That this meeting took place, and where, rests on what Professor Chomsky told the Crimson; Tuesday was 2 May 2023. The Crimson described him as a professor at the University of Arizona and an emeritus professor at MIT. He is named only because the Crimson names him as the participant who confirmed the meeting. He wrote that the group discussed neuroscience and computer science, and that he and his wife “knew him and met with him a number of times.” He wrote: “Like all of those in Cambridge who met and knew him, we knew that he had been convicted and served his time, which means that he re-enters society under prevailing norms”; his sentence continues, and he added: “I’ve had no pause about close friends who spent many years in prison, and were released. That\'s quite normal in free societies.” Asked whether he regretted the association, he wrote: “I’ve met [all] sorts of people, including major war criminals. I don’t regret having met any of them.” (the square brackets are the Crimson’s). He declined to name the other Harvard faculty present, writing that “it would be improper to subject others to slanderous attacks.” The article reports no gift, payment or wrongdoing by him, and this site draws none. Professor Nowak “did not respond to a request for comment for this article.” A University spokesperson declined to comment and referred the Crimson to the 2020 report. Another Harvard spokesperson “declined to comment on Nowak’s current status or whether Gay had made a decision on restoring his privileges.” The article’s descriptions of Epstein and of his arrest of 2006 are not adopted.',
     checked: '2026-12-23',
   },
+  {
+    id: 'A-21', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
+    claim: 'Second-hand, as relayed by Inside Higher Ed on 19 November 2025: when the Wall Street Journal asked Noam Chomsky about his relationship with Epstein for an article of 2023, he said: “First response is that it is none of your business. Or anyone’s. Second is that I knew him and we met occasionally.”',
+    state: 'activity', grade: 'B2', sources: ['ihe-2025-five-names'],
+    caveat: 'Second-hand: Inside Higher Ed relays the Journal, whose article was not read, and gives no date for the reply beyond the year. Recorded as his own published reply; it is not a finding about him. He is named on this site only as the participant who confirmed one meeting, and what he told the Crimson in May 2023 is at A-20. Nothing else that Inside Higher Ed reports about him is used.',
+    checked: '2026-12-28',
+  },
   // ------------------------------------------------------------ Sweep of The Tech, Harvard Magazine and MIT News (added 23 December 2026; not yet checked)
   {
     id: 'M-24', page: '/donor-pathways/', topic: 'MIT',
@@ -2379,6 +2449,27 @@ export const claims: Claim[] = [
     checked: '2026-12-23',
   },
   {
+    id: 'M-31', page: '/comparison/', topic: 'MIT',
+    claim: 'The Tech reported on 26 September 2019 that MIT’s president, L. Rafael Reif, said in an interview that the Goodwin Procter investigation was expected to take about six weeks, and that he said: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.”',
+    state: 'activity', grade: 'A2', sources: ['tech-2019-reif-interview'],
+    caveat: 'His words as The Tech reports them from its own interview; no recording or transcript was read. The expected length is what he said on that date, not a record of how long the investigation took. His next sentence was: “I also feel responsible for the culture of MIT, in that I believe that the culture of MIT to some extent played a role in decision-making,”. The Tech wrote: “Goodwin Procter declined The Tech’s request for comment.”',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'M-32', page: '/donor-pathways/', topic: 'MIT',
+    claim: 'MIT Technology Review reported that at a meeting at the Media Lab on 4 September 2019 Joi Ito “said he did not make the decision to accept Epstein’s funding on his own, but had asked many advisors to weigh in and had received a full due-diligence review from the university.”',
+    state: 'activity', grade: 'A2', sources: ['techreview-2019-09-05-media-lab-meeting'],
+    caveat: 'His own account, in the magazine’s paraphrase, from a journalist who attended the meeting; it is not a finding that a review took place, and the article does not say what the review consisted of or who the advisors were. The article adds: “Many more of his advisors, he said, encouraged him to proceed than cautioned against it.” The magazine is published by MIT, and the article says he was then on its board. The article’s main subject is a person this site does not name; nothing it says about him is used.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'M-33', page: '/comparison/', topic: 'MIT',
+    claim: 'MIT Technology Review printed on 12 September 2019 an interview with a former Media Lab fundraiser, who said of the “disqualified” status in MIT’s donor database: “Usually, it just indicates it would be a waste of time for a development officer to pursue this relationship”, and: “From my experience, there wasn’t a ‘banned’ list.” A note in the magazine’s report of 7 September 2019 says that, following publication, it obtained a letter by a former MIT Provost “that confirmed Epstein was not listed as a ‘disqualified’ donor.”',
+    state: 'activity', grade: 'A2', sources: ['techreview-2019-09-12-disqualified-interview', 'techreview-2019-09-07-ito-resigns', 'mit-2020-faq'],
+    caveat: 'One former employee’s account in an interview that the magazine says was “lightly edited for clarity”, not a finding; this site does not name her. She also said she believed that Epstein had been given the status, and believed that she was the one who moved him out of it; that differs from the FAQ’s statement that the review found he was never so coded. On what the status meant, her account and the FAQ agree that it was not a ban on giving. MIT’s FAQ of January 2020 says the Goodwin Procter review found that neither Epstein nor his foundations were ever so coded (M-19). An editor’s note in the interview says that a former development officer at MIT told the magazine that “any funds from this individual presented to the development program for gift processing would have been rejected”, and adds: “MIT has not returned requests for comment.” The note about the letter bears no date; the page carries an update line dated 24 February 2026 which says the story was updated “to include information about Jeffrey Epstein’s MIT donor status”. The letter itself was not read; it is the magazine’s description. What the interview says about other donors and other people is not used. The magazine is published by MIT.',
+    checked: '2026-12-28',
+  },
+  {
     id: 'H-50', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'Harvard Magazine wrote of Harvard’s 2020 report, in an unsigned brief posted on 10 December 2025: “Not mentioned was the donation Epstein apparently helped secure for” Professor Elisa New, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”.',
     state: 'activity', grade: 'A2', sources: ['hm-2025-in-the-news', 'harvard-2020-report', 'crimson-2025-review'],
@@ -2391,6 +2482,28 @@ export const claims: Claim[] = [
     state: 'intent', grade: 'A2', sources: ['hm-2020-giving-guidelines'],
     caveat: 'The magazine’s account of what he said, not direct quotation of him, and a statement of what a review was intended to produce. For the gift policy guide that the Crimson reported Harvard released in 2020, and for Harvard Magazine’s description of it, see H-11 and H-38. This site has not compared that guide with what the President described, and this row does not say that the two are the same.',
     checked: '2026-12-23',
+  },
+  {
+    id: 'H-52', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'Harvard Magazine wrote, in a news brief dated 6 December 2019, that Provost Alan Garber, who chairs Harvard’s gift-policy committee, had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.',
+    state: 'activity', grade: 'A2', sources: ['hm-2019-brevia-jf20'],
+    caveat: 'One sentence in an unsigned brief about other universities. It does not say who asked him or when, and records no explanation from him. The Crimson reported that a University spokesperson declined in May 2019 and again in October 2019 to name the committee’s members (H-41 and H-32). In August 2020 he and a Vice President wrote, in reply to student groups, that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,” (H-11).',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'H-53', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'Letters of 14 January 2026 from Representative Jamie Raskin, the ranking Democrat on the House Judiciary Committee, to the heads of New York University and Columbia University each say that Epstein “donated millions of dollars to dozens of colleges such as Harvard University” and others.',
+    state: 'intent', grade: 'A1', sources: ['raskin-2026-01-14-nyu', 'raskin-2026-01-14-columbia'],
+    caveat: 'An assertion in a minority member’s letters to other universities, not a finding of the committee. Harvard is named once in each letter, in that list, and neither letter makes a specific allegation about it. The letters give no figure and no dates for Harvard. Harvard’s 2020 report found that Epstein gave Harvard $9,179,000 between 1998 and 2007 (B-01) and that the University accepted no gift from him after his conviction in 2008. For his letter of 17 June 2026 to Harvard, and Harvard’s response to it, see H-20. The letters’ accounts of what survivors told the minority staff are not used.',
+    gradeNote: 'letter',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'H-54', page: '/harvard-reviews/', topic: 'Harvard reviews',
+    claim: 'Section 117 of the Higher Education Act, 20 U.S.C. § 1011f(a), requires an institution to file a disclosure report when it receives a gift from or enters into a contract with a foreign source “the value of which is $250,000 or more, considered alone or in combination with all other gifts from or contracts with that foreign source within a calendar year”.',
+    state: 'activity', grade: 'A1', sources: ['lii-20-usc-1011f'],
+    caveat: 'The text of the statute, read in the Legal Information Institute’s copy, which is not the official edition. The statute is general and says nothing about Harvard or about Epstein. Nothing is taken from it about whether any gift described on this site was reportable; for what the Crimson reported of the Department of Education’s inquiry, see H-44 to H-48.',
+    checked: '2026-12-28',
   },
   // ------------------------------------------------------------ The Clintons and Harvard (added 23 December 2026 and compared with their sources in a second, separate read that day)
   {

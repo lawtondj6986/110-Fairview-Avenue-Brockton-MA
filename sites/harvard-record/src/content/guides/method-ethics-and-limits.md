@@ -4,6 +4,7 @@ description: "The boundaries that keep public-source research lawful and decent:
 audience: "Researchers"
 series: "Research methods"
 order: 160
+checked: "2026-12-28"
 ---
 
 Open-source research means research built on material that is publicly and lawfully available:

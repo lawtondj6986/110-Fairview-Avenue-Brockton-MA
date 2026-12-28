@@ -4,6 +4,7 @@ short: "A unique sequential identifier stamped on each page of documents produce
 category: "Records and sourcing"
 aliases: ["Bates stamp", "Bates label", "Bates range", "control number"]
 related: ["document-release", "court-record", "citation", "duplicate-and-thread", "provenance"]
+checked: "2026-12-28"
 ---
 
 A Bates number is an identifying number placed on every page of a set of documents so that each page

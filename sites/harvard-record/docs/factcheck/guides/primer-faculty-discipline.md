@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-2. Part 106, which holds those regulations, was amended in 2020, in 2024 and on 29 September 2026, so check the current text.
+2. Part 106, which holds those regulations, was amended in 2020, in 2024 and in 2026, most recently on 29 September 2026, so check the current text.
    - Flags: Date or year, Recent change (may be out of date), Other number
    - [ ] Confirmed. Source: ______
 

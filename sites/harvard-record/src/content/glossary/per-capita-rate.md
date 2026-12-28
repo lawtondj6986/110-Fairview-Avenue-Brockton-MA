@@ -4,6 +4,7 @@ short: "A count divided by the size of the population it comes from, often expre
 category: "Records and sourcing"
 aliases: ["Rate per 1,000", "Rate per 100,000", "Normalized rate", "Denominator"]
 related: ["base-rate", "prevalence-vs-reported-incidents", "annual-security-report", "margin-of-error", "campus-climate-survey"]
+checked: "2026-12-28"
 ---
 
 A raw count, such as the number of reported burglaries on a campus, is hard to compare across

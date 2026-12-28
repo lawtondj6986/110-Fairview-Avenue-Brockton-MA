@@ -4,6 +4,7 @@ description: "The last lesson of the course: how to cite so a stranger can check
 audience: "Everyone"
 series: "Course"
 order: 100
+checked: "2026-12-28"
 ---
 
 Publishing can mean an article, a post, a letter to an alumni magazine, a comment at a public

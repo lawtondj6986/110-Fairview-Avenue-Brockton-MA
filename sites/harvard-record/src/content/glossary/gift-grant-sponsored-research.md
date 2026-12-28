@@ -4,6 +4,7 @@ short: "Three ways outside money reaches a university: a gift has no deliverable
 category: "Fundraising and development"
 aliases: ["Gift versus grant", "Gift vs. sponsored research", "Sponsored award", "Research gift"]
 related: ["gift", "indirect-costs", "sponsored-programs-office", "principal-investigator", "restricted-gift", "development-office"]
+checked: "2026-12-28"
 ---
 
 Universities classify outside funding as either a gift or a sponsored award, and the classification

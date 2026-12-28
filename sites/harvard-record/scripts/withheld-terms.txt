@@ -64,3 +64,26 @@ present a moral dilemma
 ‘wing man’
 “wing man”
 called a mentee
+
+# Added 28 December 2026, from the second read of that day's additions. None of the terms below occurred
+# anywhere in the build of that day or in src/.
+
+# MIT Technology Review, 5 September 2019 (techreview-2019-09-05-media-lab-meeting): the surname of the main
+# subject of the article, which is also in its address; this site does not name him.
+negroponte
+# The two forms of that article's headline, which carry no surname.
+money was justified
+would still take
+
+# MIT Technology Review, 12 September 2019 (techreview-2019-09-12-disqualified-interview): the surname of the
+# former fundraiser interviewed, which is in the address; this site does not name her.
+swenson
+
+# Inside Higher Ed, 10 March 2026 (ihe-2026-03-10-academic-departures): the surnames of the two academics in
+# the headline and the address, whom this site does not name. "tramo" is a substring of rare English words such
+# as "ultramodern"; if it ever collides, narrow it to "uclas-tramo" and "ucla’s tramo", do not drop it.
+tramo
+horner
+# The words of that headline and address.
+epstein-exits
+latest epstein exits

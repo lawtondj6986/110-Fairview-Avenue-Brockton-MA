@@ -4,6 +4,7 @@ description: "How to handle releases of thousands of pages: why search hits, dup
 audience: "Researchers"
 series: "Research methods"
 order: 60
+checked: "2026-12-28"
 ---
 
 Courts, agencies and legislative bodies sometimes release documents by the thousand. Such releases

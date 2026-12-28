@@ -4,6 +4,7 @@ description: "How to assign a reliability grade to a source, from primary offici
 audience: "Researchers"
 series: "Research methods"
 order: 20
+checked: "2026-12-28"
 ---
 
 A grade describes the kind of source you are holding. It is not a verdict on the people the source
@@ -91,9 +92,10 @@ intent, not activity.
 
 ## What follows from a grade
 
-On this site, a factual claim about a named living person needs an A1 or A2 source. B1 sources
-supply background. B2 material is always flagged in the text and never carries a claim about a named
-person by itself. You may set your own thresholds, but set them before you start and apply them to
+On this site, a factual claim about a named living person rests on an A1 or A2 source wherever one
+was found. B1 sources supply background. B2 material is always flagged in the text. Where a ledger
+row about a named person rests only on a second-hand account, the ledger grades it B2 and the
+sentence on the page says it is second-hand. You may set your own thresholds, but set them before you start and apply them to
 every claim, including the ones you would like to be true.
 
 ## Record the reasoning

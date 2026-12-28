@@ -4,6 +4,7 @@ description: "What to do when sources give different numbers for the same thing:
 audience: "Researchers"
 series: "Research methods"
 order: 110
+checked: "2026-12-28"
 ---
 
 Sources often disagree about numbers. One report gives a total of gifts, an article gives a larger

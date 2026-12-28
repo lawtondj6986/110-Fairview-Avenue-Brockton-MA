@@ -4,6 +4,7 @@ short: "The university department that raises private gifts, manages relationshi
 category: "Fundraising and development"
 aliases: ["Advancement", "Institutional advancement", "Office of development", "Alumni affairs and development"]
 related: ["gift", "prospect-management", "gift-acceptance-policy", "donor-database", "stewardship"]
+checked: "2026-12-28"
 ---
 
 A development office is the part of a university responsible for raising money from private sources:

@@ -4,6 +4,7 @@ description: "How to tell a priced item from a billed item, a paid item and perf
 audience: "Researchers"
 series: "Reading documents"
 order: 100
+checked: "2026-12-28"
 ---
 
 Commercial paperwork such as quotes, proposals, purchase orders and invoices often surfaces in

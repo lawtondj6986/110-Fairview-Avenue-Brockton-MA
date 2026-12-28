@@ -4,6 +4,7 @@ description: "How to separate facts, commitments and framing in an institution's
 audience: "Everyone"
 series: "Evaluating an institution"
 order: 90
+checked: "2026-12-28"
 ---
 
 A statement issued during a crisis is a drafted document. It is usually written by communications

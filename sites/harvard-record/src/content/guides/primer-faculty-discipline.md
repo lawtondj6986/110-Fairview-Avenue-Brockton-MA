@@ -4,6 +4,7 @@ description: "How a complaint about a professor is handled at a typical U.S. res
 audience: "Students"
 series: "Primers"
 order: 70
+checked: "2026-12-28"
 ---
 
 Disciplining a professor is slower and more procedural than disciplining most employees. Tenure,
@@ -24,7 +25,8 @@ complaints to separate tracks.
   the institution's policies, administered by the [Title IX
   coordinator](/glossary/title-ix-coordinator/). Federal regulations set procedural requirements for
   certain cases; see [Title IX regulations](/law/title-ix-regulations/). Part 106, which holds those
-  regulations, was amended in 2020, in 2024 and on 29 September 2026, so check the current text.
+  regulations, was amended in 2020, in 2024 and in 2026, most recently on 29 September 2026, so check the
+  current text.
 - Other discrimination and harassment. Complaints based on race, national origin and other protected
   characteristics are handled under civil rights and employment laws such as [Title
   VI](/law/title-vi/) and [Title VII](/law/title-vii/), usually by an equal opportunity or civil

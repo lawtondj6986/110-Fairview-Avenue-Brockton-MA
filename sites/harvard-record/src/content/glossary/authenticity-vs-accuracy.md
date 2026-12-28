@@ -4,6 +4,7 @@ short: "Authenticity asks whether a document is genuinely what it purports to be
 category: "Records and sourcing"
 aliases: ["genuine versus true"]
 related: ["provenance", "primary-source", "metadata", "official-record", "corroboration"]
+checked: "2026-12-28"
 ---
 
 Authenticity and accuracy are separate questions about a document. A document is authentic if it is

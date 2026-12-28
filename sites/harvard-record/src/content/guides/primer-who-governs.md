@@ -4,6 +4,7 @@ description: "How authority is divided in a typical U.S. research university amo
 audience: "Everyone"
 series: "Primers"
 order: 50
+checked: "2026-12-28"
 ---
 
 Universities are governed in a way that surprises people used to companies or government agencies.

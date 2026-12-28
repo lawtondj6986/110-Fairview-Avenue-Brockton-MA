@@ -4,6 +4,7 @@ short: "A document or object attached to a court filing or introduced at a heari
 category: "Legal procedure"
 aliases: ["exhibits", "attachment", "Exhibit A"]
 related: ["affidavit", "deposition", "docket", "sealed-record", "document-production"]
+checked: "2026-12-28"
 ---
 
 An exhibit is an item of evidence presented to a court. In written filings, exhibits are the

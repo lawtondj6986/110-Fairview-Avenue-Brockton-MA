@@ -4,6 +4,7 @@ short: "The preliminary stage of a research misconduct proceeding, in which an i
 category: "Research ethics"
 aliases: ["Misconduct inquiry", "Preliminary inquiry", "Inquiry versus investigation", "Assessment (research misconduct)"]
 related: ["research-misconduct", "office-of-research-integrity", "research-integrity-officer", "retraction", "finding-vs-allegation"]
+checked: "2026-12-28"
 ---
 
 Federal rules for research funded by the Public Health Service divide misconduct proceedings into

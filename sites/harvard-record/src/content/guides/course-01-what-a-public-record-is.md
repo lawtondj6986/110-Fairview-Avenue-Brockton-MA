@@ -4,6 +4,7 @@ description: "The first lesson of a ten-part self-study course. It defines a pub
 audience: "Everyone"
 series: "Course"
 order: 10
+checked: "2026-12-28"
 ---
 
 This course teaches one skill: reading what a university has put on the public record, and saying no

@@ -7,6 +7,7 @@ related: ["freedom-of-information-request", "foia-exemption", "public-record", "
 links:
   - label: "FOIA.gov"
     url: "https://www.foia.gov"
+checked: "2026-12-28"
 ---
 
 The Freedom of Information Act requires agencies not only to answer requests but also to publish

@@ -4,6 +4,7 @@ short: "A record held by a government body that the public has a legal right to 
 category: "Records and sourcing"
 aliases: ["public records", "open records"]
 related: ["official-record", "court-record", "freedom-of-information-request", "redaction", "absence-of-evidence"]
+checked: "2026-12-28"
 ---
 
 Public record has a legal meaning and a looser everyday meaning. In law, a public record is a

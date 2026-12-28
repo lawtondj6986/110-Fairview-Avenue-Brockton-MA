@@ -4,6 +4,7 @@ description: "How to read and write about people who appear in a university's re
 audience: "Everyone"
 series: "Course"
 order: 70
+checked: "2026-12-28"
 ---
 
 Documents about institutions are full of names. Some belong to people an official body has made a

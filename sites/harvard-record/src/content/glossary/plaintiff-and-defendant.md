@@ -4,6 +4,7 @@ short: "The plaintiff is the party who brings a civil lawsuit. The defendant is 
 category: "Legal procedure"
 aliases: ["plaintiff", "defendant", "petitioner", "respondent", "complainant", "party"]
 related: ["complaint-civil", "answer", "civil-vs-criminal", "estate", "class-action"]
+checked: "2026-12-28"
 ---
 
 Every lawsuit has parties. In a civil case the plaintiff starts the action by filing a complaint and

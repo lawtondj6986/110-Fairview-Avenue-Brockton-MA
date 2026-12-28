@@ -4,6 +4,7 @@ short: "The delivery of documents and electronic records in response to a discov
 category: "Legal procedure"
 aliases: ["production", "Bates number", "Bates stamp", "rolling production"]
 related: ["discovery", "subpoena", "privilege-log", "exhibit", "redaction", "congressional-oversight-letter", "bates-number"]
+checked: "2026-12-28"
 ---
 
 A document production is the set of records one party hands over to another under a legal demand or

@@ -12,11 +12,11 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (2)
 
-1. Emails propose projects that are never funded.
+1. Some emails propose projects that are never funded.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-2. Funded projects are never carried out, and completed projects do not produce what was claimed.
+2. Some funded projects are never carried out, and some completed projects do not produce what was claimed.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

@@ -119,10 +119,45 @@ body from the site's subject matter, names a specific university, uses an em das
 length range. Reference content is general by design: it explains how things usually work so that the record
 pages do not have to.
 
+The "See also" list at the foot of each law explainer and guide, and the "Explainers and guides that use
+this term" list on a glossary entry, are worked out at build time from the glossary terms the pages use
+(`src/lib/related.ts`). The mechanism is conservative. One page lists another only if the two share at least
+two glossary terms that are not among the most widely used, or if the pair is given by hand in
+`src/data/related-pairs.ts` (`relatedAllow`). A pair in that file's deny list (`relatedDeny`) is never shown, in
+either direction. A page with no good neighbour shows no list. After adding or changing a file, read the lists
+of the pages it touches; if a pairing is wrong or could mislead, add it to the deny list with the reason.
+`tests/related.test.ts` fails if a denied pair is listed or if a listed pair lacks the shared terms.
+
+A law explainer or guide may carry `published: "YYYY-MM-DD"` in its frontmatter when it went up after
+21 November 2026; the date is used in the page's structured data only. Its `checked` date is used there as the
+date last modified.
+
 ## Updating a page's review date
 
 Each page passes `reviewed="YYYY-MM-DD"` to the layout. Change it only when someone has actually re-read the
 page against its sources. It is a statement to the reader, not a build timestamp.
+
+## Fonts
+
+The pages load two small font files first (`src/assets/fonts/*-first-screen.woff2`), which hold the letters,
+figures and punctuation of ordinary English text in weights 400 to 700. The full Latin files from the
+`@fontsource-variable` packages remain as the fallback and are fetched only by a page that uses a character
+outside that set. After upgrading either font package, or to add a character to the first set, run
+`python3 scripts/subset-fonts.py` (it needs `fonttools` and `brotli`) and copy the `unicode-range` it prints
+into both "first-screen" rules in `src/styles/fonts.css`. `tests/fonts.test.mjs` checks the two agree.
+
+## Downloads and search
+
+- The CSV and JSON downloads are built in `src/lib/export.ts`. Every file opens with a `notice` (the
+  non-affiliation line, the build date, and that each row is a statement attributed to its source and not a
+  finding by this site) and a `response` pointer to the person's or body's entry in `/named/`. New columns go
+  after the existing ones, and `tests/export.test.ts` holds the order. The column lists printed under
+  "What the columns are" on the ledger and the register are written by hand in `src/pages/ledger.astro` and
+  `src/pages/sources/index.astro`: change them when a column changes.
+- Search ranking lives in `src/scripts/search-core.ts` and has no browser code in it, so it can be tested:
+  `tests/search.test.ts` holds the cases (misspelt names, sums written several ways, row references, people
+  first for a name). Add a case there before changing a weight. A headline listed in
+  `scripts/withheld-terms.txt` must never reach the index; a test checks this against the site's data.
 
 ## What not to do
 

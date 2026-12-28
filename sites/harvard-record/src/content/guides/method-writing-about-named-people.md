@@ -4,6 +4,7 @@ description: "How to write accurately about real people in public-record researc
 audience: "Researchers"
 series: "Research methods"
 order: 80
+checked: "2026-12-28"
 ---
 
 Naming a person in published research has consequences for that person that last far longer than the

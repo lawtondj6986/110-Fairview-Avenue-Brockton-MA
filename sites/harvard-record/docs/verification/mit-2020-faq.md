@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### M-15 · Documented activity · graded A1
 
@@ -46,6 +46,19 @@ Also rests on: tech-2019-ito-resigns
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### M-33 · Documented activity · graded A2
+
+> MIT Technology Review printed on 12 September 2019 an interview with a former Media Lab fundraiser, who said of the “disqualified” status in MIT’s donor database: “Usually, it just indicates it would be a waste of time for a development officer to pursue this relationship”, and: “From my experience, there wasn’t a ‘banned’ list.” A note in the magazine’s report of 7 September 2019 says that, following publication, it obtained a letter by a former MIT Provost “that confirmed Epstein was not listed as a ‘disqualified’ donor.”
+
+Caveat that must travel with it: One former employee’s account in an interview that the magazine says was “lightly edited for clarity”, not a finding; this site does not name her. She also said she believed that Epstein had been given the status, and believed that she was the one who moved him out of it; that differs from the FAQ’s statement that the review found he was never so coded. On what the status meant, her account and the FAQ agree that it was not a ban on giving. MIT’s FAQ of January 2020 says the Goodwin Procter review found that neither Epstein nor his foundations were ever so coded (M-19). An editor’s note in the interview says that a former development officer at MIT told the magazine that “any funds from this individual presented to the development program for gift processing would have been rejected”, and adds: “MIT has not returned requests for comment.” The note about the letter bears no date; the page carries an update line dated 24 February 2026 which says the story was updated “to include information about Jeffrey Epstein’s MIT donor status”. The letter itself was not read; it is the magazine’s description. What the interview says about other donors and other people is not used. The magazine is published by MIT.
+
+Also rests on: techreview-2019-09-12-disqualified-interview, techreview-2019-09-07-ito-resigns
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (4)
 
 **1. /comparison/**
@@ -56,7 +69,7 @@ Also rests on: tech-2019-ito-resigns
 
 **2. /comparison/**
 
-> The Tech reported on 7 September 2019, quoting an article in The New Yorker, that “Epstein was listed as ‘disqualified’ in M.I.T.’s official donor database”. MIT’s FAQ of 10 January 2020 says that, “Contrary to media reports,” the Goodwin Procter review found that neither Epstein nor his foundations were ever given that coding in MIT’s donor database. It adds that the designation “does not mean that a person or entity is prohibited from donating to the Institute; rather, the term refers to any donor who is inactive or no longer interested in giving to MIT.” The two accounts conflict. We have read neither The New Yorker’s article nor the report, and we attribute each account without choosing between them. The Tech also reported that, according to The New York Times, Mr Ito said the New Yorker article was “full of factual errors.” That statement reaches this page at third hand.
+> The Tech reported on 7 September 2019, quoting an article in The New Yorker, that “Epstein was listed as ‘disqualified’ in M.I.T.’s official donor database”. MIT’s FAQ of 10 January 2020 says that, “Contrary to media reports,” the Goodwin Procter review found that neither Epstein nor his foundations were ever given that coding in MIT’s donor database. It adds that the designation “does not mean that a person or entity is prohibited from donating to the Institute; rather, the term refers to any donor who is inactive or no longer interested in giving to MIT.” The two accounts conflict. We have read neither The New Yorker’s article nor the report, and we attribute each account without choosing between them. The Tech also reported that, according to The New York Times, Mr Ito said the New Yorker article was “full of factual errors.” That statement reaches this page at third hand. MIT Technology Review, a magazine published by MIT, printed on 12 September 2019 an interview, which it says was “lightly edited for clarity”, with a former Media Lab fundraiser. She said of the “disqualified” status: “Usually, it just indicates it would be a waste of time for a development officer to pursue this relationship”, and: “From my experience, there wasn’t a ‘banned’ list.” That is one former employee’s account in an interview, not a finding. She also said she believed that Epstein had been given the status, and believed that she was the one who moved him out of it; that differs from the FAQ’s statement that the review found he was never so coded. On what the status meant, her account and the FAQ agree that it was not a ban on giving. An editor’s note in the interview says that a former development officer at MIT told the magazine that “any funds from this individual presented to the development program for gift processing would have been rejected”, and adds: “MIT has not returned requests for comment.” A note in parentheses in the magazine’s report of 7 September 2019 says that, following publication, it obtained a letter by a former MIT Provost “that confirmed Epstein was not listed as a ‘disqualified’ donor.” The note itself bears no date; the page carries an update line dated 24 February 2026 which says the story was updated “to include information about Jeffrey Epstein’s MIT donor status”. That is the magazine’s description of the letter, which was not read for this site.
 
 - [ ] Supported by the document as written.
 

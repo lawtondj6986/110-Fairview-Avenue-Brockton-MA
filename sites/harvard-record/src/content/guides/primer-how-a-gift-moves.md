@@ -4,6 +4,7 @@ description: "A plain-language walk through the life of a major gift at a typica
 audience: "Everyone"
 series: "Primers"
 order: 10
+checked: "2026-12-28"
 ---
 
 A large gift to a university is rarely a single event. It is a process that can run for months or

@@ -7,7 +7,7 @@ related: ["higher-education-act", "form-990", "compliance-review"]
 links:
   - label: "20 U.S.C. § 1011f"
     url: "https://www.law.cornell.edu/uscode/text/20/1011f"
-checked: "2026-12-27"
+checked: "2026-12-28"
 ---
 
 Section 117 is a disclosure rule. It requires an institution of higher education that receives
@@ -17,7 +17,7 @@ calendar year. The threshold in the statute is $250,000, counted alone or in com
 Institutions owned or controlled by a foreign source must also report. The statute sets two filing
 dates a year, January 31 and July 31.
 
-A foreign source includes a foreign government, a legal entity created under foreign law, a person
+A foreign source includes a foreign government, a legal entity created solely under foreign law, a person
 who is not a U.S. citizen or national, and an agent acting for any of these. For sources other than
 governments, a report gives the total amount attributable to each country. For foreign governments,
 it gives the total received from each government. Restricted or conditional gifts need more detail,

@@ -4,6 +4,7 @@ description: "A fill-in letter for alumni asking a university how it decides whi
 audience: "Everyone"
 series: "Templates"
 order: 60
+checked: "2026-12-28"
 ---
 
 A gift acceptance policy is a written set of rules an institution uses to decide which donations it

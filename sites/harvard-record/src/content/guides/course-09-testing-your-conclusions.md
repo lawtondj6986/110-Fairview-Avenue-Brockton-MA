@@ -4,6 +4,7 @@ description: "Four tests to run on your own conclusions before anyone else sees 
 audience: "Everyone"
 series: "Course"
 order: 90
+checked: "2026-12-28"
 ---
 
 A ledger full of accurate rows can still add up to a false picture. The error enters when the rows

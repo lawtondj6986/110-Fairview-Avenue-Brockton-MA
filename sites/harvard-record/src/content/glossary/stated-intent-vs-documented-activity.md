@@ -4,6 +4,7 @@ short: "Three levels of evidence about a plan: that it was proposed or discussed
 category: "Records and sourcing"
 aliases: ["evidence state", "stated intent", "documented activity", "official finding", "proposal versus action"]
 related: ["reliability-grade", "inference", "authenticity-vs-accuracy", "no-evidence-of-vs-evidence-of-no", "corroboration"]
+checked: "2026-12-28"
 ---
 
 These three terms mark how far the evidence for something extends. Stated intent means that
@@ -13,9 +14,9 @@ payment made, a visit logged, a sample shipped, an order placed. The third state
 an official finding, read for this site, confirms the activity. Where the finding is an institution's
 about itself, it is that institution's own account.
 
-The distinction matters because the levels are easy to blur. Emails propose projects that are never
-funded. Funded projects are never carried out, and completed projects do not produce what was
-claimed. A statement such as "they planned to sequence his genome" (intent) differs from "an invoice
+The distinction matters because the levels are easy to blur. Some emails propose projects that are
+never funded. Some funded projects are never carried out, and some completed projects do not produce
+what was claimed. A statement such as "they planned to sequence his genome" (intent) differs from "an invoice
 shows sequencing was ordered" (activity), and both differ from "an official review found that the
 sequencing was done" (official finding).
 

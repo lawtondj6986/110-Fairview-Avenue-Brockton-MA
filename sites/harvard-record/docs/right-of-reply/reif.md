@@ -32,7 +32,7 @@ President of MIT in 2019 and 2020, whose letters to the MIT community are quoted
 
 The site summarizes the record as follows:
 
-> He wrote on 12 September 2019 that he “apparently signed” a 2012 letter thanking Epstein for a gift, which he did not recall, that Epstein gifts were discussed at a senior team meeting at which he was present, and: “I take responsibility for those errors.” In remarks prepared for the faculty meeting of 18 September 2019 he said of the 2012 letter: “I did not recognize the name, and I sign many standard thank-you letters every week.” He said that readers of the last of his letters had understood him “to be trying to distance myself from responsibility for the events and decisions involved”, and: “I especially regret that, since it is the opposite of what I intended.”
+> He wrote on 12 September 2019 that he “apparently signed” a 2012 letter thanking Epstein for a gift, which he did not recall, that Epstein gifts were discussed at a senior team meeting at which he was present, and: “I take responsibility for those errors.” In remarks prepared for the faculty meeting of 18 September 2019 he said of the 2012 letter: “I did not recognize the name, and I sign many standard thank-you letters every week.” He said that readers of the last of his letters had understood him “to be trying to distance myself from responsibility for the events and decisions involved”, and: “I especially regret that, since it is the opposite of what I intended.” The Tech reported on 26 September 2019 that he said in an interview: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.”
 
 It also states what the record does not say:
 
@@ -74,6 +74,11 @@ It also states what the record does not say:
    - The site classes this as: documented activity.
    - It adds this caveat: MIT’s own statement that an interim process was in place. The sources read do not describe how it worked or how long it lasted.
    - Source: Letter from President Reif: Learning from the facts and taking action (MIT News, 2020) https://news.mit.edu/2020/letter-president-reif-fact-finding-report-0110
+
+8. The Tech reported on 26 September 2019 that MIT’s president, L. Rafael Reif, said in an interview that the Goodwin Procter investigation was expected to take about six weeks, and that he said: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: His words as The Tech reports them from its own interview; no recording or transcript was read. The expected length is what he said on that date, not a record of how long the investigation took. His next sentence was: “I also feel responsible for the culture of MIT, in that I believe that the culture of MIT to some extent played a role in decision-making,”. The Tech wrote: “Goodwin Procter declined The Tech’s request for comment.”
+   - Source: Goodwin Procter investigation discovers letter signed by President Reif (The Tech (MIT), 2019) https://thetech.com/2019/09/26/goodwin-procter-reif-signed-letter
 
 These statements appear on: https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/donor-pathways/
 

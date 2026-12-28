@@ -17,13 +17,26 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### N-24 · Documented activity · graded A1
 
 > The Justice Department’s press release of 30 January 2026 says it published over 3 million additional pages that day and that, with earlier releases, the total production was nearly 3.5 million pages.
 
 Caveat that must travel with it: The Department counts pages; the Boston Globe wrote of 3.5 million documents. The release itself says the production may include fake or falsely submitted material, because everything sent to the FBI by the public was included.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### N-39 · Documented activity · graded A1
+
+> In a six-page letter dated 30 January 2026, signed by the Attorney General and the Deputy Attorney General, the Justice Department said that its collection “resulted in more than 6 million pages being identified as potentially responsive”, that it was releasing “over 3 million responsive pages” that day, and that this made the total “nearly 3.5 million pages”. It said that “approximately 200,000 pages have been redacted or withheld based on various privileges”, that “inconsistencies will likely exist in how reviewers applied redactions”, and that pages in foreign languages and files with technical issues “have not been produced”.
+
+Caveat that must travel with it: The Department’s account of its own process, not a finding by anyone else. The letter explains the difference between the two figures itself: over-collecting, with the duplication of files across offices, “necessarily means that the number of non-duplicative, responsive pages is significantly smaller than the total number of pages initially collected.” Its figures for the day’s release and for the total agree with the Department’s press release of the same date (N-24). The letter counts pages, not documents. It was read as text made by machine from a scanned copy, which carries reading errors elsewhere in the letter. What other outlets report about the redactions is a separate matter and is attributed to them. The letter does not mention Harvard.
+
+Also rests on: doj-2026-01-30-efta-production-letter
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -40,7 +53,7 @@ Caveat that must travel with it: The Department counts pages; the Boston Globe w
 
 **2. /document-releases/**
 
-> 30 January 2026 Department of Justice Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed.
+> 30 January 2026 Department of Justice Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed. A six-page letter of the same date, signed by the Attorney General and the Deputy Attorney General, gives the Department’s account of its own process, and its figures for that day’s release (“over 3 million responsive pages”) and for the total (“nearly 3.5 million pages”) agree with the press release. The letter says the collection “resulted in more than 6 million pages being identified as potentially responsive”, and explains the difference itself: over-collecting, with the duplication of files across offices, “necessarily means that the number of non-duplicative, responsive pages is significantly smaller than the total number of pages initially collected.” It says that “approximately 200,000 pages have been redacted or withheld based on various privileges”, that “inconsistencies will likely exist in how reviewers applied redactions”, and that pages in foreign languages, and files that could not be loaded for review because of technical issues, “have not been produced”. These are the Department’s statements about its own work, not findings by anyone else. The letter was read as text made by machine from a scanned copy, and it does not mention Harvard. On 14 February 2026 the Department sent the Senate and House Judiciary Committees the report that Section 3 of the Act requires. It includes a list of government officials and “politically exposed persons” whose names appear in the released files “at least once”, and says: “Names appear in the files released under the Act in a wide variety of contexts.” CNN reported that the letter “does not specify the degree to which the people were linked to or in contact with Epstein”, and that no one on the list other than Epstein and Maxwell has been charged in connection with Epstein’s crimes. Appearing on the list shows only that a name occurs in the files. This site takes no name from the list and does not say who is on it.
 
 - [ ] Supported by the document as written.
 

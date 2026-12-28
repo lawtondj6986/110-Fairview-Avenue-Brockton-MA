@@ -5,18 +5,14 @@
 **File:** `src/content/glossary/unrestricted-gift.md`  
 **Page:** `/glossary/unrestricted-gift/`  
 **Group:** Fundraising and development  
-**Risk score:** 4
+**Risk score:** 2
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (1)
 
 1. It does not always mean the money is unassigned in practice.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-2. Reading the gift agreement or fund terms is the only reliable way to know which meaning applies.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (1)
 
-1. Form 990 and 990-PF filings, grant lists and IRS exemption records can all be searched by EIN, which makes it possible to confirm that two documents refer to the same body.
+1. Form 990 and 990-PF filings and IRS exemption records can all be searched by EIN, which makes it possible to confirm that two documents refer to the same body.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

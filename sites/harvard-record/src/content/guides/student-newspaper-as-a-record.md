@@ -4,6 +4,7 @@ description: "What a student newspaper's archive is good for, how to search it, 
 audience: "Researchers"
 series: "Evaluating an institution"
 order: 130
+checked: "2026-12-28"
 ---
 
 A student newspaper is often the most continuous written account of a university's daily life. It

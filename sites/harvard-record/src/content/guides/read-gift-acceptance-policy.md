@@ -4,6 +4,7 @@ description: "What a gift acceptance policy usually covers, the clauses that mat
 audience: "Alumni"
 series: "Evaluating an institution"
 order: 40
+checked: "2026-12-28"
 ---
 
 A gift acceptance policy sets out which donations a university will take, on what terms, and who

@@ -70,7 +70,10 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-timeline]')) {
   });
 }
 
-// 4. Print buttons are shown only when JavaScript can act on them.
+// 4. Citation markers: the tooltip a mouse shows is the marker's accessible name (source, locator, grade).
+for (const a of document.querySelectorAll<HTMLAnchorElement>('sup.cite a[aria-label]')) a.title = a.getAttribute('aria-label') ?? '';
+
+// 5. Print buttons are shown only when JavaScript can act on them.
 for (const b of document.querySelectorAll<HTMLButtonElement>('.print-btn[data-print]')) {
   b.hidden = false;
   b.addEventListener('click', () => window.print());
