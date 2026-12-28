@@ -1,0 +1,54 @@
+/* /transparency/, /responses/ and /open-questions/. */
+
+/* A folded list: opened for printing without a script. */
+.fold { margin: 0.75rem 0 1.25rem; }
+.fold > summary { cursor: pointer; width: fit-content; font-family: var(--sans); font-size: 0.875rem; font-weight: 600; color: var(--accent); padding: 0.35rem 0; min-height: 1.5rem; }
+.row-refs { font-family: var(--sans); font-size: 0.875rem; line-height: 1.7; }
+.row-refs a, .rb-links a { padding-block: 0.1rem; }
+/* A row reference such as A-01 never breaks at its hyphen. */
+.row-id { white-space: nowrap; }
+.rb-list { margin: 0.25rem 0 0; }
+.rb-list > div { padding: 0.55rem 0; border-top: 1px solid var(--rule); }
+.rb-list dt { font-family: var(--sans); font-size: 0.875rem; font-weight: 600; }
+.rb-list dd { margin: 0.1rem 0 0; }
+td.n, th.n { font-variant-numeric: tabular-nums; }
+
+/* ---------- Who has responded ---------- */
+table.rs { table-layout: fixed; }
+table.rs .c-name { width: 15rem; }
+table.rs tbody th, table.rs td { vertical-align: top; }
+table.rs ul { list-style: none; margin: 0; padding: 0; }
+table.rs li { margin: 0 0 0.6rem; }
+table.rs li:last-child { margin-bottom: 0; }
+.rs-kind { font-weight: 600; }
+.rs-meta { font-family: var(--sans); font-size: 0.875rem; line-height: 1.45; }
+.rs-quote { display: block; margin-top: 0.15rem; font-size: 0.97rem; line-height: 1.5; }
+.rs-none { font-family: var(--sans); font-size: 0.875rem; line-height: 1.45; color: var(--muted); }
+
+/* ---------- What is still not known ---------- */
+.oq { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.1rem 1.25rem 0.9rem; margin: 1rem 0; scroll-margin-top: 1rem; }
+.oq h3 { margin: 0 0 0.75rem; font-size: 1.2rem; line-height: 1.35; }
+.oq dl { margin: 0; }
+.oq dl > div { padding: 0.55rem 0; border-top: 1px solid var(--rule); }
+.oq dt { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; color: var(--muted); }
+.oq dd { margin: 0.15rem 0 0; }
+.oq dd p { margin: 0 0 0.5rem; }
+.oq dd p:last-child { margin-bottom: 0; }
+
+@media (max-width: 47.99rem) {
+  /* Tables of counts: the label and the number share a line, so that a long table stays short on a phone. */
+  table.tally tbody th { padding-bottom: 0.1rem; }
+  table.tally td[data-label] { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; padding-block: 0.1rem; }
+  table.tally td[data-label]::before { margin: 0; letter-spacing: 0.02em; text-transform: none; font-size: 0.8125rem; font-weight: 400; }
+  table.rs { table-layout: auto; }
+  table.rs .c-name { width: auto; }
+}
+@media (max-width: 40rem) { .oq { padding: 0.9rem 0.85rem 0.7rem; } }
+@media print {
+  .fold > summary { list-style: none; color: #000; }
+  .fold::details-content { content-visibility: visible; display: block; }
+  .oq { border-color: #999; background: none; }
+  .oq h3, .rb-list dt { break-after: avoid; }
+  .rb-list .rb-rows { break-inside: avoid; }
+  .oq dl > div, table.rs li { break-inside: avoid; }
+}

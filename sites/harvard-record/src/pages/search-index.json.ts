@@ -4,6 +4,7 @@ import { sources } from '../data/sources';
 import { claims } from '../data/claims';
 import { faq } from '../data/faq';
 import { named } from '../data/named';
+import { openQuestions } from '../data/open-questions';
 import { formatDate } from '../lib/citations';
 import { anchor, firstSentence, headlineOf, sentences } from '../lib/text';
 import { nav } from '../config';
@@ -13,7 +14,7 @@ import { buildIndex } from '../scripts/search-core';
  * Compact search index, read only by /search/ in the reader's own browser.
  *
  *   docs   one entry per result: [title, url, kind, summary]. Kinds: n entry in the named index, p page,
- *          c ledger row, s source, g glossary term, l law explainer, h guide, q question.
+ *          c ledger row, s source, g glossary term, l law explainer, h guide, q question (of /faq/, or one of /open-questions/).
  *
  * Three rules for what a result may show about a person. An entry in the named index is listed first and
  * its summary is whole: why the name appears, the response, and what the record does not say. A source is
@@ -77,6 +78,8 @@ export const GET: APIRoute = async () => {
     ...law.map((e) => ({ t: e.data.title, u: `/law/${e.id}/`, k: 'l', d: e.data.short, x: `${e.data.citation} ${e.data.jurisdiction} ${md(e.body)}` })),
     ...guides.map((e) => ({ t: e.data.title, u: `/guides/${e.id}/`, k: 'h', d: e.data.description, x: md(e.body) })),
     ...faq.flatMap((s) => s.items).map((i) => { const a = i.a.replace(/<[^>]+>/g, ''); const [first, ...rest] = sentences(a); return { t: i.q, u: '/faq/', k: 'q', d: first ?? '', x: rest.join(' ') }; }),
+    // The reply stands in the summary, so that a result about a person shows it beside what the sources say.
+    ...openQuestions.map((q) => ({ t: q.question, u: `/open-questions/#${q.id}`, k: 'q', d: `Open question. ${q.say}${q.reply ? ` What those concerned have said: ${q.reply}` : ''}`, x: `unanswered ${q.why} ${q.settle} ${q.rows.join(' ')}` })),
   ];
 
   const index = buildIndex(entries);

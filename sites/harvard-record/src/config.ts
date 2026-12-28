@@ -20,6 +20,22 @@ export const site = {
     'This site is an independent research project. It is not affiliated with, endorsed by, or sponsored by Harvard University, the Harvard Alumni Association, or any Harvard school or office. “Harvard” is used only to identify the institution being discussed. All material is drawn from public records and published reporting, each cited and graded. Inclusion of a person’s name does not imply wrongdoing unless a cited record says so.',
 };
 
+/**
+ * How AI tools were used. Printed word for word on /transparency/, /about/ and /methodology/, so that the three pages
+ * cannot come to say different things (tests/transparency.test.ts). No page says that a person has compared a
+ * statement with its source, because none is known to have done so. Change it here if that changes.
+ */
+export const aiDisclosure =
+  'The text of this site was drafted, the research was done and the comparisons with sources were made with AI tools, at the direction of the publisher, who is responsible for it. The pass that checks a statement is not the pass that wrote it, but both are made with AI tools and can miss the same thing. No person is known to have compared any statement on this site with its source.';
+
+/**
+ * Whether this site has written to anyone it names. True as long as no letter from docs/right-of-reply/ has been sent.
+ * THE OWNER OR MAINTAINER MUST CHANGE THIS SENTENCE WHEN THE FIRST LETTER GOES OUT (docs/LAUNCH-CHECKLIST.md).
+ * Printed on /responses/ and /transparency/.
+ */
+export const askedForResponse =
+  'As far as this site’s records show, no person or body named here has been asked by this site for a response. The replies listed are those that other publishers printed.';
+
 export const nav = [
   { href: '/', label: 'Overview' },
   { href: '/program-for-evolutionary-dynamics/', label: 'PED', long: 'Program for Evolutionary Dynamics' },

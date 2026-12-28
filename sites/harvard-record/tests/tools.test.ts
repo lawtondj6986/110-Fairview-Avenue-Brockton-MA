@@ -443,7 +443,8 @@ test('claim: TypeScript object and CSV row', () => {
   ].join('\n'));
   assert.doesNotMatch(claimObject(draft, refs), /caveat/);
   const row = claimCsvRow({ ...draft, claim: 'A, "quoted" claim.' }, refs);
-  // The two leading columns of the download (its notice and the address of a response) are empty in a draft.
-  assert.equal(row, ',,F-07,Funding,"A, ""quoted"" claim.",activity,A2,hm-2020-report harvard-2020-report,,/program-for-evolutionary-dynamics/,not yet checked,,true,Not yet checked');
+  // The two leading columns of the download (its notice and the address of a response) and the last (whether the
+  // row rests on one publisher) are empty in a draft.
+  assert.equal(row, ',,F-07,Funding,"A, ""quoted"" claim.",activity,A2,hm-2020-report harvard-2020-report,,/program-for-evolutionary-dynamics/,not yet checked,,true,Not yet checked,');
   assert.equal(CSV_HEADER.length, row.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).length);
 });

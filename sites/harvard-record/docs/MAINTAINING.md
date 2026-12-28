@@ -131,6 +131,49 @@ The overview page passes its lede in two parts, `lede` (the first sentence) and 
 `<table class="num">`, with `figure.num-fig` around several under one caption; it is not stacked into cards on a
 phone, so keep it to short numeric cells.
 
+## How solid, who has responded, what is not known
+
+Three pages are made from the data. No figure is typed on them. Two counts rest on a judgement recorded in the data (a
+publisher's group, and what a correction corrected), and the figures for pairs compared are kept by hand in
+`src/data/research.ts`: when you add a pass to them, move `countedTo` as well.
+
+- **`/transparency/`** is counted by `src/lib/basis.ts` from the ledger, the register and the update log. It gives no
+  overall score, and no figure on it may be read as one.
+  - *One publisher.* `src/data/publishers.ts` puts every publisher name in the register into a group, by hand. When
+    a source brings a new name, add it there: the tests fail until you do. All offices and schools of Harvard are one
+    group (Harvard's own account), and so are MIT's and each government department's. A joint byline belongs to the
+    outlet that published it. A report carried by another outlet belongs to the outlet that reported it. A legal text
+    belongs to the body that made it. Student newspapers, Harvard Magazine and MIT Technology Review are groups of
+    their own. A source with no check date is not counted. The ledger prints "One publisher" under the sources of
+    each such row and filters on it, and both downloads carry it as `onePublisher`. Never call the other rows
+    confirmed or independent: several outlets may repeat one report.
+  - *Copies.* Set `copyOn` on a source whose text was read on another publisher's site (AOL carrying Reuters, a law
+    school carrying a statute), and say so in its note. A saved copy of the publisher's own page is not a copy in
+    this sense. Where the copy is known not to be the whole text, set `copyIncomplete` to the words that say what it is.
+  - *The report and its account.* `restsOnReportAndItsAccount` lists the rows that cite two publishers and rest, for
+    what Harvard did, on the 2020 report alone. Its test names the rows: when a row joins or leaves the list, read it
+    and change the test.
+  - *No link.* A source without `url` must say in its note why no link is given.
+  - *Corrections.* A `Correction` in `src/data/updates.ts` carries `about`: what it corrects, from the list in that
+    file. Set it by reading the entry. Several are allowed.
+- **How AI tools were used** is one text, `aiDisclosure` in `src/config.ts`, printed on `/transparency/`, `/about/` and
+  `/methodology/`. Do not write a second version on a page. Do not say that a person has checked a statement unless
+  one has and the record of it is kept. In the update log a "reader", a "review" or an "audit" means a pass made with
+  AI tools, and `/updates/` says so. A check date means compared with the text that was read, not with "the original".
+- **Whether anyone was asked.** `askedForResponse` in `src/config.ts` is printed on `/responses/` and `/transparency/`. It
+  says that this site has asked nobody. Change it on the day the first right-of-reply letter is sent.
+- **`/responses/`** prints the `replies` of each entry in `src/data/named.ts`: `statement` (the person's or body's own),
+  `for` (a spokesperson or lawyer) or `declined` (the source says that they declined). Set it by reading the entry,
+  oldest first; a quotation must stand word for word in the entry. "Did not respond", "did not immediately respond"
+  and "could not be reached" are not refusals and are not listed. An empty list prints the line made in
+  `src/lib/replies.ts`. The page gives a selection and says so; the entry
+  carries all that was found. Put a denial and the person's own account before other remarks, do not list refusals more
+  fully than answers, and say in `about` what was asked. Print no count of replies or refusals: it would rank people. `died` moves an entry to the end.
+- **`/open-questions/`** prints `src/data/open-questions.ts`. The rules are at the top of that file. A question must
+  come from a gap that a source states or from a process still open, and restates checked rows only. `sources`, `replySources` and `whySources` stand behind
+  `say`, `reply` and `why`. A statement about one matter is not a reply about another. When a source
+  answers one, remove it and say so in the update log. Keep between 12 and 20.
+
 ## Handling a correction request
 
 1. Acknowledge it. Requests from people named on the site come first.
@@ -193,7 +236,7 @@ into both "first-screen" rules in `src/styles/fonts.css`. `tests/fonts.test.mjs`
 - The CSV and JSON downloads are built in `src/lib/export.ts`. Every file opens with a `notice` (the
   non-affiliation line, the build date, and that each row is a statement attributed to its source and not a
   finding by this site) and a `response` pointer to the person's or body's entry in `/named/`. New columns go
-  after the existing ones, and `tests/export.test.ts` holds the order. The column lists printed under
+  after the existing ones (`onePublisher` is the last), and `tests/export.test.ts` holds the order. The column lists printed under
   "What the columns are" on the ledger and the register are written by hand in `src/pages/ledger.astro` and
   `src/pages/sources/index.astro`: change them when a column changes.
 - Search ranking lives in `src/scripts/search-core.ts` and has no browser code in it, so it can be tested:

@@ -10,8 +10,8 @@ import Grade from '../components/Grade.astro';
 import { sources } from '../data/sources';
 import { claims } from '../data/claims';
 import { pageTitles } from '../lib/usage';
-import { getCollection } from 'astro:content';
-import { sentences, flags } from '../../scripts/lib/factcheck-rules.mjs';
+import { readingOf } from '../lib/basis';
+import { referenceStatus } from '../lib/reference-status';
 
 const srcList = Object.entries(sources);
 const srcChecked = srcList.filter(([, s]) => s.checked).length;
@@ -33,40 +33,38 @@ const pages = [...new Set(claims.map((c) => c.page))].map((p) => {
 });
 const claimsDone = claims.filter((c) => c.checked).length;
 
-const [glossary, law, guides] = await Promise.all([getCollection('glossary'), getCollection('law'), getCollection('guides')]);
-// A law explainer that carries a check date has been compared with the legal text, so its statements are no
-// longer queued. The worked examples among the guides restate ledger rows and are checked with the ledger.
-const lawChecked = law.filter((e) => e.data.checked).length;
-const worked = guides.filter((g) => g.data.series === 'Worked examples').length;
-const reference = [
-  { name: 'Law explainers', href: '/law/', all: law.length, entries: law.filter((e) => !e.data.checked), note: `${lawChecked} of ${law.length} carry a check date; the statements counted are in the other ${law.length - lawChecked}` },
-  { name: 'Glossary', href: '/glossary/', all: glossary.length, entries: glossary.filter((e) => !e.data.checked), note: `${glossary.filter((e) => e.data.checked).length} of ${glossary.length} carry a check date; the statements counted are in the others` },
-  { name: 'Guides', href: '/guides/', all: guides.length, entries: guides.filter((g) => g.data.series !== 'Worked examples' && !g.data.checked), note: `${guides.filter((g) => g.data.checked).length} carry a check date; the ${worked} worked examples restate ledger rows and are checked with the ledger; the statements counted are in the others` },
-].map((c) => {
-  const statements = c.entries.reduce((n, e) => n + sentences(e.body ?? '').filter((s: string) => flags(s).length).length, 0);
-  return { ...c, count: c.all, statements };
-});
+const { sections: reference, law, lawChecked } = await referenceStatus();
+const read = { copy: srcList.filter(([, s]) => readingOf(s) === 'copy').length, part: srcList.filter(([, s]) => readingOf(s) === 'part' && s.checked).length };
 
 const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
 ---
 <Base
   article={false}
   title="Verification status"
-  description="How much of this site has been checked against original documents: sources, claims by page, and the reference content's factual statements."
+  description="How much of this site has been compared with the text of its sources: sources, claims by page, and the reference content's factual statements."
   eyebrow="Standards"
-  lede="This page is computed from the site’s own records every time it is built. It shows how much has been checked against the original documents, and how much has not."
-  reviewed="2026-12-23"
+  lede="This page is computed from the site’s own records every time it is built. It shows how much has been compared with the text of its source, and how much has not. The comparisons were made with AI tools."
+  reviewed="2026-12-28"
 >
   <ul class="figures full">
-    <li><span class="num">{srcChecked} of {srcList.length}</span><span class="lbl">Sources checked against the original</span></li>
+    <li><span class="num">{srcChecked} of {srcList.length}</span><span class="lbl">Sources compared with the text that was read</span></li>
     <li><span class="num">{claimsDone} of {claims.length}</span><span class="lbl">Ledger claims checked</span></li>
     <li><span class="num">{reference.reduce((n, r) => n + r.statements, 0)}</span><span class="lbl">Factual statements in the reference content awaiting a check</span></li>
   </ul>
 
+  <p>
+    The text that was read is not always the publisher’s own page. Of the sources compared, {read.copy} were read in a copy
+    on another site{read.part > 0 && ` and ${read.part} only in part`}: see <a href="/transparency/#read">how the sources were read</a>.
+  </p>
+  <p>
+    This page shows what has been compared with its source. What the record rests on, such as how many rows have one
+    publisher, is counted under <a href="/transparency/">How solid is this record?</a>
+  </p>
+
   {srcChecked === 0 && (
     <Callout title="Current state">
       <p>
-        No source has yet been re-read against its original document. Every page is a first edition
+        No source has yet been compared with its text. Every page is a first edition
         compiled from published summaries. Treat specific figures and wording as provisional until this page
         shows them checked.
       </p>
@@ -140,7 +138,7 @@ const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
   <p>
     The glossary, law explainers and guides explain how things generally work. They were first written without
     access to the statutes. On 23 December 2026 the law explainers were compared with the statute and regulation
-    text that could be opened: {lawChecked} of {law.length} carry a check date and {law.length - lawChecked} are
+    text that could be opened: {lawChecked} of {law} carry a check date and {law - lawChecked} are
     checked in part. Some of the check dates are 27 or 28 December 2026, from later comparisons. Glossary entries and
     guides have since been checked too, and those that were carry a check date. In an entry of any of the three kinds
     without a check date, every sentence that states a number, date, threshold, deadline, citation or absolute rule is
@@ -160,7 +158,7 @@ const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
   <h2 id="how">How checking works</h2>
   <p>
     Each sentence is compared with the saved text of the source it relies on, anything that does not match is
-    corrected, and the date is recorded. The comparisons were made with the help of AI research tools, in separate passes, so that the pass that checks a statement is not the pass that wrote it. The publisher is responsible for the result and for every correction. The method is on the
+    corrected, and the date is recorded. The comparisons were made with AI tools, in separate passes, so that the pass that checks a statement is not the pass that wrote it. The publisher is responsible for the result and for every correction; <a href="/transparency/#ai">what that does and does not mean</a> is set out apart. The method is on the
     <a href="/methodology/#checks">methodology page</a>, and every change is listed in the
     <a href="/updates/">update log</a>.
   </p>

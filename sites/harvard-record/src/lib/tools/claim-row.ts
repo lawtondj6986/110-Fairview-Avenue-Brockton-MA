@@ -107,10 +107,11 @@ export function claimObject(d: ClaimDraft, refs: SourceRef[]): string {
 /**
  * One CSV row in the /claims.csv column order. A draft has no check date, so it is written as a pending row.
  * The file's two leading columns (its notice, and the address of a response in the named index) are left empty:
- * a draft is not a download from the site and is in no index yet.
+ * a draft is not a download from the site and is in no index yet. The last column, “onePublisher”, is empty too: it
+ * is worked out from the source register.
  */
 export function claimCsvRow(d: ClaimDraft, refs: SourceRef[]): string {
-  return ['', '', d.id.trim(), d.topic, d.claim.trim(), d.state, d.grade, refs.map((r) => r.id).join(' '), (d.caveat ?? '').trim(), d.page.trim(), NOT_CHECKED, '', 'true', PENDING_LABEL]
+  return ['', '', d.id.trim(), d.topic, d.claim.trim(), d.state, d.grade, refs.map((r) => r.id).join(' '), (d.caveat ?? '').trim(), d.page.trim(), NOT_CHECKED, '', 'true', PENDING_LABEL, '']
     .map(csvCell).join(',');
 }
 

@@ -49,7 +49,9 @@
 @media (min-width: 64rem) {
   .lbar:not(.lbar-one) { grid-template-columns: minmax(11rem, 1.3fr) minmax(0, 4fr) 10.5rem; }
   .lbar:not(.lbar-one) .lbar-count { grid-column: auto; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 0.2rem; min-height: 2.6rem; line-height: 1.25; }
-  .lbar-panel { grid-template-columns: repeat(auto-fit, minmax(6.25rem, 1fr)); }
+  /* The ledger's five selects stay on one row beside the search box; the wide bar below sets its own columns. */
+  .lbar-panel { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; }
+  .lbar:not(.lbar-wide) .lbar-panel select { padding-inline: 0.3rem 0; }
   /* A bar with many selects: the search box and the count on one row, the selects in a row beneath. */
   .lbar.lbar-wide { grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); row-gap: 0.55rem; }
   .lbar.lbar-wide .lbar-q { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0 0.75rem; }

@@ -466,7 +466,8 @@ export const claims: Claim[] = [
     id: 'H-13', page: '/harvard-reviews/', topic: 'Institutional response',
     claim: 'A Harvard spokesperson declined to comment on those records or to explain why the 2020 report did not discuss them, pointed to the report’s stated scope, and said the current review would include more than 3 million Department of Justice documents.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-hms-rating'],
-    checked: '2026-12-18',
+    caveat: 'On the scope of the current review, the same article of 1 May 2026 says, in the Crimson’s words: “Harvard has said its new probe will account for all affiliates whose names appear in the Justice Department’s latest publicly released Epstein records.” It does not say when or in what statement Harvard said so.',
+    checked: '2026-12-28',
   },
   {
     id: 'H-14', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -517,9 +518,11 @@ export const claims: Claim[] = [
   },
   {
     id: 'H-21', page: '/harvard-reviews/', topic: 'Institutional response',
-    claim: 'Harvard confirmed receipt of the letter and said it “is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-raskin'],
-    checked: '2026-12-18',
+    claim: 'The Crimson reported that a Harvard spokesperson confirmed that the University had received the letter and “referred back to previous statements about its ongoing review”. The statement it then quotes says that the University “is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-raskin', 'crimson-2026-hms-rating'],
+    caveat: 'The Crimson had printed the same statement on 1 May 2026, before the letter was written. It is about the ongoing review and is not an answer about the records the letter asks for.',
+    history: 'Corrected on 28 December 2026: this row gave a statement that Harvard had made before the letter as if it had been written in answer to it.',
+    checked: '2026-12-28',
   },
   {
     id: 'H-22', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -588,9 +591,9 @@ export const claims: Claim[] = [
   {
     id: 'P-06', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'On 17 June 2026 the Kennedy School’s dean announced that Harvard’s Office of the President had determined that “the University’s legal obligations prohibit such a denaming”; the proposal was turned down at the first stage and was not examined by a school committee.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-denaming-rejected', 'crimson-2026-wexner-100m'],
-    caveat: 'Harvard has not identified the legal obligations. Wexner said Harvard did not contact him and that he had “no idea” what they were.',
-    checked: '2026-12-18',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-denaming-rejected', 'crimson-2026-wexner-100m', 'crimson-2026-wexner-reacts'],
+    caveat: 'Harvard has not identified the legal obligations. The Crimson reported that those who asked for the change said they were given no further information on them: one, a professor, said that the contact from the President’s office “didn’t explain the reasoning, it just said that it had been determined that they can’t legally dename the building”, and a student said that the decision came in a four-sentence e-mail. Wexner said Harvard did not contact him and that he had “no idea” what they were.',
+    checked: '2026-12-28',
   },
   {
     id: 'P-07', page: '/donors-and-community/', topic: 'Institutional response',
@@ -638,7 +641,7 @@ export const claims: Claim[] = [
     id: 'P-11', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged. In November 2025 it described the gifts of 2018 and 2019 as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” Its reporting of September 2019 says of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.”',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-pudding', 'crimson-2025-pudding-gratitude', 'crimson-2019-pudding-petition', 'crimson-2019-year-in-review-epstein'],
-    caveat: 'The Crimson’s review of the year, of 29 December 2019, says the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A listing among donors who gave more than $50,000 does not state the exact amount given or the charity through which a gift came, and the sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. The president of the Theatricals did not respond to the Crimson’s requests for comment in September 2019. The Crimson reported in November 2025 that the Institute’s chair, Andrew Farkas, wrote that the 2018 and 2019 donations had also been redirected; that he declined to provide documentation or to identify the charities that received the funds; and that he supplied an undated list of the Institute’s charitable donations, which he wrote was not exhaustive but included “the redirection of contributions received” from Epstein. His statement on behalf of the graduate board is at P-37. In February 2026 the graduate board said that the Pudding “has donated well over the amount of the donations in question to worthy organizations”; the Crimson reported that the board did not identify specific nonprofits, amounts or dates for any donation beyond the $50,000 already made public.',
+    caveat: 'The Crimson’s review of the year, of 29 December 2019, says the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A listing among donors who gave more than $50,000 does not state the exact amount given or the charity through which a gift came, and the sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. The president of the Theatricals did not respond to the Crimson’s requests for comment in September 2019. The Crimson reported in November 2025 that the Institute’s chair, Andrew Farkas, wrote that the 2018 and 2019 donations had also been redirected; that he declined to provide documentation or to identify the charities that received the funds; and that he supplied an undated list of the Institute’s charitable donations, worth more than $919,000 and mostly to arts and music organizations, which he wrote was not exhaustive but included “the redirection of contributions received” from Epstein. The Crimson wrote that it was not clear whether any contribution on the list corresponded to the later gifts. His statement on behalf of the graduate board is at P-37. In February 2026 the graduate board said that the Pudding “has donated well over the amount of the donations in question to worthy organizations”, and wrote: “Donations to the Pudding are fungible and are not tied to specific programming or activity, and so it is difficult if not impossible to specifically track where funds went from an individual donor”; the Crimson reported that the board did not identify specific nonprofits, amounts or dates for any donation beyond the $50,000 already made public.',
     history: 'Corrected on 22 December 2026: the page said, without qualification, that the Institute had not disclosed the gifts of 2018 and 2019.',
     checked: '2026-12-28',
   },
@@ -1022,8 +1025,8 @@ export const claims: Claim[] = [
   {
     id: 'D-13', page: '/donor-pathways/', topic: 'Introduced donors',
     claim: 'The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2025-review', 'crimson-2025-poetry'],
-    caveat: 'The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16. The two Crimson articles record no response from Mr Black on this gift and do not say whether he was asked; the Boston Globe’s article of 18 November 2025 about the gift (cited at N-16) says that a spokesperson for him declined to comment.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-review', 'crimson-2025-poetry', 'globe-2025-report-omitted-gift'],
+    caveat: 'The articles do not give the amount, or say whether the gift went to Harvard or to the nonprofit that produces her series. Two passages bear on the second point and do not settle it. The Crimson quoted her e-mail of 2015 as saying that the gift enabled her “to set down a solid Harvard base for my activities by giving the school something to point to.” The Boston Globe reported that in 2014, after a gift of $500,000 had been suggested, she wrote to Epstein that “your friend would like this to be a Harvard gift.” Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16. The two Crimson articles record no response from Mr Black on this gift and do not say whether he was asked; the Globe’s article, of 18 November 2025, says that a spokesperson for him declined to comment, and that she did not respond to its detailed questions, among them how much money Epstein had arranged for her to receive from Mr Black.',
     checked: '2026-12-28',
   },
   {
@@ -1566,8 +1569,9 @@ export const claims: Claim[] = [
     id: 'P-28', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'Harvard’s web page on denaming proposals says the initial review considers whether a gift or other legal agreement bears on the ability to dename, that a submission “contrary to legal obligations” does not go to full review, and that in such cases the Office of the President and Provost “will provide an explanation to the party or parties making the request.”',
     state: 'activity', grade: 'A1', sources: ['harvard-2025-denaming-proposals-page'],
-    caveat: 'A description of the process in general, last updated on 27 August 2025, before the Wexner proposal was filed. It is not an account of that request, and the sources checked do not show what the submitters were told.',
-    checked: '2026-12-22',
+    caveat: 'A description of the process in general, last updated on 27 August 2025, before the Wexner proposal was filed. It is not an account of that request. What the submitters said they were told is at P-06.',
+    history: 'Corrected on 28 December 2026: this row said that the sources checked do not show what the submitters were told.',
+    checked: '2026-12-28',
   },
   {
     id: 'P-38', page: '/donors-and-community/', topic: 'Institutional response',
@@ -2353,10 +2357,11 @@ export const claims: Claim[] = [
   },
   {
     id: 'X-25', page: '/ghislaine-maxwell/', topic: 'Document releases',
-    claim: 'The Boston Globe reported that on Monday 9 February 2026 lawmakers tried to interview Ghislaine Maxwell and that she “invoked her Fifth Amendment rights to avoid answering questions that would be incriminating.”',
+    claim: 'The Associated Press, in an item carried by the Boston Globe, reported that on Monday 9 February 2026 lawmakers tried to interview Ghislaine Maxwell and that she “invoked her 5th Amendment rights to avoid answering questions that would be incriminating.”',
     state: 'activity', grade: 'A2', sources: ['globe-2026-maxwell-house-deposition'],
-    caveat: 'From a page of live updates. What the page reports her lawyer as offering about other people is not used.',
-    checked: '2026-12-22',
+    caveat: 'From a page of live updates on the Globe’s site, on which this item is signed “By the Associated Press”. What the page reports her lawyer as offering about other people is not used.',
+    history: 'Corrected on 28 December 2026: this row credited the report to the Boston Globe and quoted an unsigned summary; the item itself is signed by the Associated Press.',
+    checked: '2026-12-28',
   },
   // ------------------------------------------------------------ Gift policy before the review (added 22 December 2026)
   {

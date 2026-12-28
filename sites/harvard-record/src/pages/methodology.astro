@@ -6,6 +6,7 @@ import Callout from '../components/Callout.astro';
 import { grades, states, type Grade as G, type EvidenceState } from '../data/grades';
 import { sources } from '../data/sources';
 import { claims } from '../data/claims';
+import { aiDisclosure } from '../config';
 // Counted from the ledger, so that the sentence cannot fall out of step with it.
 const b2 = claims.filter((c) => c.grade === 'B2').map((c) => c.id);
 const numberWords = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
@@ -22,7 +23,7 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
   description="How this site grades its sources from A1 to B2, how it separates stated intent from documented activity and official finding, and the primary sources it relies on."
   eyebrow="Standards"
   lede="Every claim on the record pages carries a source, and every source carries a grade. The glossary, law explainers and guides are general explanations; the status page counts the statements in them that still await a check against an official text. This page explains the grades, the rules for writing about people, and what the site will not do."
-  reviewed="2026-12-23"
+  reviewed="2026-12-28"
 >
   <h2 id="grades">Reliability grades</h2>
   <p>A grade describes the kind of source. It is not a judgement of the people a source discusses.</p>
@@ -72,9 +73,14 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
     <li><strong>The comparison is repeated in a separate pass.</strong> A source is recorded as checked only when every statement resting on it has passed both passes. A claim is recorded as checked only when every source behind it has been.</li>
   </ol>
   <p>
-    The comparisons were made with the help of AI research tools, in separate passes, so that the pass that checks a statement is not the pass that wrote it. The publisher is responsible for the result and for every correction. Quotations were compared with the saved text of the source by a program, and again in a separate pass made with the help of AI research tools. This is careful
-    work, but it is not a substitute for a person opening the documents. Current progress, including the sources that
-    could not be opened, is on the <a href="/status/">verification status</a> page.
+    {aiDisclosure}
+  </p>
+  <p>
+    Quotations were compared with the saved text of the source by a program, and again in one of those passes. None of
+    this is a substitute for a person opening the documents. How AI tools were used, and
+    <a href="/transparency/#check">how to check a statement yourself</a>, are set out under
+    <a href="/transparency/">How solid is this record?</a>, with counts of what the record rests on. Current progress,
+    including the sources that could not be opened, is on the <a href="/status/">verification status</a> page.
   </p>
   <Callout title="What “checked” does and does not mean">
     <p>
@@ -87,7 +93,7 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
   <ul>
     <li><strong>Public sources only.</strong> No leaked or private material. Two articles behind a paywall could be read only in part; the pages that use them say so in the sentence, and the status page lists them.</li>
     <li><strong>No inference of coordination.</strong> Two facts side by side are not presented as connected unless a source connects them.</li>
-    <li><strong>Denials and responses are included</strong> where a person or institution has made one.</li>
+    <li><strong>Denials and responses are included</strong> where one was found in the sources read. Some were missed and added later; the <a href="/updates/">update log</a> lists them.</li>
     <li><strong>Absence is stated as absence.</strong> “No record found” means we did not find one.</li>
     <li><strong>Unofficial document mirrors and wikis are not cited.</strong> Where a document from the Justice Department release is discussed, it is cited through established reporting until the original can be linked.</li>
     <li><strong>People named only as recipients or bystanders</strong> are named when the cited reporting names them, and the text says plainly that no wrongdoing is implied.</li>

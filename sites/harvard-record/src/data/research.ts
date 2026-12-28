@@ -7,6 +7,11 @@ export const research = {
   pairsChecked: 2443,
   /** Of those, the number that needed a change of wording or citation (all were changed). 118 before; 31 from the report; 22 from the Maxwell page (a 23rd item was marked but needed no edit); 5 more found on re-reading that page; 12 from the federal-inquiry section; 16 from the second read of the fairness pass; 5 from the second read of the third Crimson sweep; 12 from the second read of the sweep of the three other outlets, three of them the removal of one item; 56 from the second read of the page about the Clintons and Harvard, seven of them removals (three ledger rows and four register entries); 15 from the independent read of that page on 27 December, counted one for each finding that compared a statement with a source, although the first five concern one count repeated in eight places, and none of the 181 quotations was found to differ from its source (one was given the citation of the article it comes from, and is among the 15); 16 from the second read of the additions of 28 December, counted one for each finding acted on, two of them removals (each of one sentence, one ledger row and one register entry) and one a change of grade to two rows; none of the 135 quotations was found to differ from its source, and the findings concerned what stood around them: placement, attribution, a missing response, a date, a grade, and one sentence about a statute that had been cited to a report not read. */
   pairsChanged: 308,
-  /** Date the last full check finished. */
-  lastFullCheck: '2026-12-23',
+  /**
+   * The first and last day of the comparisons that the two figures count. Move `countedTo` whenever a pass is added
+   * to the figures. Rereads that were not counted (the 344 ledger rows, the record pages and the reference entries of
+   * 28 December 2026) are named in words on /transparency/#corrections.
+   */
+  countedFrom: '2026-12-18',
+  countedTo: '2026-12-28',
 };

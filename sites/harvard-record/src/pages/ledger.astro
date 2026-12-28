@@ -10,6 +10,7 @@ import { sources } from '../data/sources';
 import { grades, states, type Grade as G, type EvidenceState } from '../data/grades';
 import { pageTitles } from '../lib/usage';
 import { isUnread, NOT_READ, secondHandLabel } from '../lib/rows';
+import { onePublisher, ONE_PUBLISHER } from '../lib/basis';
 const topics = [...new Set(claims.map((c) => c.topic))];
 const slug = (t: string) => t.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 const count = (s: string) => claims.filter((c) => c.state === s).length;
@@ -23,7 +24,7 @@ const gradeOrder = Object.keys(grades) as G[];
   description="The factual claims behind the site’s record pages, one row each, with its evidence state, reliability grade, sources, limits and response, and verification status."
   eyebrow="Reference"
   lede={`The ${claims.length} factual claims behind the site’s pages, one row each. Each row shows how strong the evidence is, what it rests on, and the limits that should travel with it.`}
-  reviewed="2026-12-23"
+  reviewed="2026-12-28"
   toc={false}
 >
   <ul class="figures full">
@@ -34,7 +35,7 @@ const gradeOrder = Object.keys(grades) as G[];
     <li><span class="num">{count('none')}</span><span class="lbl">Statements of absence</span></li>
   </ul>
   <Callout title="Verification status">
-    <p>{pending} of {claims.length} claims are pending a check against the original documents. A claim is marked checked only when it has been compared with every source listed for it, in the copy or excerpt the row describes. A pending row is labelled “Not yet checked” in place of an evidence state. Where a grade is followed by the word “transcript”, the grade describes the document, a published transcript, and not the truth of the account given in it. A row graded B2 carries the words “Second-hand” beside its grade: the statement reached this site through another outlet, and the row says which. A row with a higher grade that says, at the opening of its claim or of its limits, that it is second-hand as to one statement in it carries “Second-hand in part”. A source marked “listed, not read” was not read for this site: the row lists it so that a reader can find it, and nothing in the row is taken from it.</p>
+    <p>{pending} of {claims.length} claims are pending a comparison with the text of their sources. The comparisons were made with <a href="/transparency/#ai">AI tools</a>. A claim is marked checked only when it has been compared with every source listed for it, in the copy or excerpt the row describes. A pending row is labelled “Not yet checked” in place of an evidence state. Where a grade is followed by the word “transcript”, the grade describes the document, a published transcript, and not the truth of the account given in it. A row graded B2 carries the words “Second-hand” beside its grade: the statement reached this site through another outlet, and the row says which. A row with a higher grade that says, at the opening of its claim or of its limits, that it is second-hand as to one statement in it carries “Second-hand in part”. A source marked “listed, not read” was not read for this site: the row lists it so that a reader can find it, and nothing in the row is taken from it. A row marked “One publisher” rests only on sources from one publisher: one newspaper, say, or offices of one university. The mark is not a doubt about the row. A row without it cites more than one publisher, which does not mean that each found the matter out for itself: several outlets may repeat one original report. How publishers are grouped, and how many rows carry the mark: <a href="/transparency/#publishers">How solid is this record?</a></p>
   </Callout>
   <div class="dl-note small sans" id="download">
     <p>Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. Both files carry a notice: this site is independent and not affiliated with Harvard University; each row is a statement attributed to the source or sources it cites, not a finding by this site; and each claim should be read with the response printed beside it on the site. The notice ends with the date the file was built.</p>
@@ -52,8 +53,9 @@ const gradeOrder = Object.keys(grades) as G[];
         <div><dt>checked</dt><dd>The date the row was last compared with every source it cites, or “not yet checked”. Before 28 December 2026 an unchecked row read “pending” here.</dd></div>
         <div><dt>pending</dt><dd>“true” for a row with no check date, otherwise “false”.</dd></div>
         <div><dt>stateShown</dt><dd>What the site prints for the row: the label of its state or, for a row not yet checked, “Not yet checked”, as on this page.</dd></div>
+        <div><dt>onePublisher</dt><dd>“true” for a row whose sources all come from one publisher, as this page marks it, otherwise “false”. <a href="/transparency/#publishers">How publishers are grouped</a>.</dd></div>
       </dl>
-      <p>The two columns “notice” and “response” were added in front on 28 December 2026; the other columns keep the order they had. The JSON file carries the same fields, with the history line of each row. How to read the grades and states: <a href="/methodology/">methodology</a>.</p>
+      <p>The two columns “notice” and “response” were added in front on 28 December 2026, and “onePublisher” at the end; the other columns keep the order they had. The JSON file carries the same fields, with the history line of each row. How to read the grades and states: <a href="/methodology/">methodology</a>.</p>
     </details>
   </div>
 
@@ -97,7 +99,7 @@ const gradeOrder = Object.keys(grades) as G[];
         </select>
       </div>
       <div>
-        <label for="lf-state">Evidence state</label>
+        <label for="lf-state">State</label>
         <select id="lf-state" name="state">
           <option value="">All states</option>
           <option value="verified">{states.verified.label}</option>
@@ -119,6 +121,14 @@ const gradeOrder = Object.keys(grades) as G[];
           <option value="">Any</option>
           <option value="checked">Checked</option>
           <option value="pending">Pending</option>
+        </select>
+      </div>
+      <div>
+        <label for="lf-pubs">Publishers</label>
+        <select id="lf-pubs" name="pubs">
+          <option value="">Any</option>
+          <option value="one">One</option>
+          <option value="several">Several</option>
         </select>
       </div>
     </div>
@@ -155,6 +165,7 @@ const gradeOrder = Object.keys(grades) as G[];
                     {/* A source with no check date was not read: the label keeps to its link, so the row is not read as resting on it. */}
                     return isUnread(src) ? <span class="lg-s">{link} <span class="lg-unread">{NOT_READ}</span></span> : link;
                   })}
+                  {onePublisher(c) && <span class="lg-one">{ONE_PUBLISHER}</span>}
                 </td>
                 <td class:list={['lg-chk', { 'is-pending': !c.checked }]}>{c.checked ?? 'Pending'}</td>
               </tr>

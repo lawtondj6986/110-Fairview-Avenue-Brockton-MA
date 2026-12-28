@@ -119,6 +119,8 @@ Seven, in the order they should be done. Each says who does it and how.
       The folder `docs/right-of-reply/` is cleared and rewritten each time, so keep notes about what was
       sent somewhere else (`docs/progress/`).
 - [ ] **Send the letters, or record a decision not to.** Who: the owner. No letter is recorded as sent.
+      On the day the first one goes out, change `askedForResponse` in `src/config.ts`: `/responses/` and
+      `/transparency/` say until then that this site has asked nobody for a response.
       Read each draft against the page it describes, fill in the date and a reply-by date at least ten
       working days later, and send it to a press office, a published professional
       address or a representative on record, not a home address. While no contact address is set

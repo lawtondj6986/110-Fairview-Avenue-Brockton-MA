@@ -1,0 +1,313 @@
+---
+/**
+ * What the record rests on. The counts are made from the data files when the site is built (src/lib/basis.ts,
+ * src/lib/rows.ts, src/lib/reference-status.ts). Two rest on a judgement recorded in the data (publisher groups, and what a
+ * correction corrected), and the figures for pairs compared are kept by hand in src/data/research.ts. No figure is typed
+ * on this page. The rules are in docs/MAINTAINING.md, and tests/transparency.test.ts checks the counts.
+ */
+import Base from '../layouts/Base.astro';
+import Callout from '../components/Callout.astro';
+import Cite from '../components/Cite.astro';
+import Grade from '../components/Grade.astro';
+import State from '../components/State.astro';
+import '../styles/record-basis.css';
+import { claims } from '../data/claims';
+import { sources } from '../data/sources';
+import { states, type EvidenceState, type Grade as G } from '../data/grades';
+import { updates, correctionKinds, type CorrectionKind } from '../data/updates';
+import { research } from '../data/research';
+import { site, aiDisclosure, askedForResponse } from '../config';
+import { formatDate } from '../lib/citations';
+import { secondHandLabel, SECOND_HAND, SECOND_HAND_IN_PART, sortRowIds } from '../lib/rows';
+import { onePublisher, onePublisherRows, readingOf, citesHarvardReview, restsOnHarvardAlone, restsOnReportAndItsAccount, correctionsByKind } from '../lib/basis';
+import { referenceStatus } from '../lib/reference-status';
+
+const pubs = onePublisherRows(claims);
+const single = claims.filter((c) => onePublisher(c));
+const several = claims.filter((c) => !onePublisher(c));
+const severalWithReview = several.filter(citesHarvardReview).length;
+const kindName: Record<string, string> = { news: 'News outlet', institution: 'Institution', government: 'Government body or statute' };
+const byKind = (k: string) => pubs.filter((p) => p.kind === k).reduce((n, p) => n + p.rows.length, 0);
+const reportOnly = several.filter((c) => restsOnReportAndItsAccount(c));
+const absent = single.filter((c) => c.state === 'none').length;
+
+const stateOrder: EvidenceState[] = ['verified', 'activity', 'intent', 'none'];
+const gradeOrder = (['A1', 'A2', 'B1', 'B2'] as G[]).filter((g) => claims.some((c) => c.grade === g));
+const cell = (s: EvidenceState, g: G) => claims.filter((c) => c.state === s && c.grade === g).length;
+const second = claims.filter((c) => secondHandLabel(c) === SECOND_HAND);
+const secondPart = claims.filter((c) => secondHandLabel(c) === SECOND_HAND_IN_PART);
+
+const src = Object.entries(sources);
+const read = { own: src.filter(([, s]) => readingOf(s) === 'own'), copy: src.filter(([, s]) => readingOf(s) === 'copy'), part: src.filter(([, s]) => readingOf(s) === 'part'), not: src.filter(([, s]) => readingOf(s) === 'not') };
+const carriers = [...new Set(read.copy.map(([, s]) => s.copyOn!))].map((name) => ({ name, list: read.copy.filter(([, s]) => s.copyOn === name) })).sort((a, b) => b.list.length - a.list.length || a.name.localeCompare(b.name));
+
+const review = claims.filter(citesHarvardReview);
+const alone = claims.filter((c) => restsOnHarvardAlone(c));
+const aloneAbsent = alone.filter((c) => c.state === 'none').length;
+const allTopics = [...new Set(claims.map((c) => c.topic))].map((t) => ({ t, all: claims.filter((c) => c.topic === t).length, review: review.filter((c) => c.topic === t).length, alone: alone.filter((c) => c.topic === t).length }));
+const topics = allTopics.filter((r) => r.review || r.alone);
+const otherTopics = allTopics.filter((r) => !(r.review || r.alone));
+const incomplete = read.copy.map(([, s]) => s.copyIncomplete).filter(Boolean);
+const noLink = src.filter(([, s]) => !s.url);
+const noLinkRows = claims.filter((c) => c.sources.every((id) => !sources[id].url));
+const reference = (await referenceStatus()).sections;
+const sum = (k: 'count' | 'checked' | 'worked' | 'statements') => reference.reduce((n, r) => n + r[k], 0);
+
+const corrections = updates.filter((u) => u.kind === 'Correction').length;
+const byCorrection = correctionsByKind(updates);
+const kinds = (Object.keys(correctionKinds) as CorrectionKind[]).filter((k) => byCorrection[k]?.length);
+const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
+---
+<Base
+  article={false}
+  title="How solid is this record?"
+  description="Transparency: what the statements on this site rest on, with rows with one publisher, grades, second-hand accounts, sources read in a copy or not at all, corrections, the AI disclosure, and what the counts do not show."
+  eyebrow="Standards"
+  lede="What this site rests on, and where it is thin. The counts are made from the site’s own data every time the site is built. Which publisher group a source belongs to, and what a correction corrected, were decided by reading each entry. The figures for pairs compared are kept by hand."
+  published="2026-12-28"
+  reviewed="2026-12-28"
+>
+  <ul class="figures full">
+    <li><span class="num">{claims.length}</span><span class="lbl">Rows in the claim ledger</span></li>
+    <li><span class="num">{single.length}</span><span class="lbl">Rows that rest on one publisher: a news outlet, an institution or a government body</span></li>
+    <li><span class="num">{alone.length}</span><span class="lbl">Of those, rows that rest on Harvard’s own account alone</span></li>
+    <li><span class="num">{read.copy.length + read.part.length + read.not.length} of {src.length}</span><span class="lbl">Sources read in a copy elsewhere, in part or not at all</span></li>
+  </ul>
+
+  <h2 id="limits">What these numbers do not show</h2>
+  <ul>
+    <li>They do not show whether a statement is true. A row that rests on one publisher is not wrong for that reason, and a row that cites several is not right for that reason.</li>
+    <li>A grade describes the kind of source. A check date says that a statement matches its source. Neither says that the source is right.</li>
+    <li>The rows are not equal in weight or in kind. A row on one e-mail and a row on the whole of a review each count once, so a share of rows is not a share of the subject.</li>
+    <li>They say nothing about any person or body named on this site.</li>
+    <li>They count what was found. They cannot count a source that was never found, or an error that nobody has noticed.</li>
+  </ul>
+  <p>For these reasons the page gives no overall score.</p>
+  <p>{askedForResponse}</p>
+
+  <h2 id="publishers">Rows that rest on one publisher</h2>
+  <p>
+    Of the {claims.length} rows, {single.length} cite sources from one publisher only: {byKind('news')} from one news outlet, {byKind('institution')} from
+    one institution and {byKind('government')} from one government body or one statute. The <a href="/ledger/?pubs=one">claim ledger</a> marks each
+    of them “One publisher” and can be filtered to show them, and the ledger’s downloads carry the same mark.
+  </p>
+  <div class="table-wrap full">
+    <table class="stack tally">
+      <thead><tr><th>Publisher</th><th>What it is</th><th>Rows that rest on it alone</th></tr></thead>
+      <tbody>
+        {pubs.map((p) => (<tr><th>{p.name}</th><td data-label="What it is">{kindName[p.kind]}</td><td class="n" data-label="Rows that rest on it alone">{p.rows.length}</td></tr>))}
+      </tbody>
+    </table>
+  </div>
+  <details class="fold full">
+    <summary>The {single.length} rows, by publisher</summary>
+    <dl class="rb-list">
+      {pubs.map((p) => (<div><dt>{p.name}</dt><dd class="row-refs rb-rows">{refs(p.rows).map((id, i) => <>{i > 0 && ', '}<a class="row-id" href={`/ledger/#${id}`}>{id}</a></>)}</dd></div>))}
+    </dl>
+  </details>
+
+  <h3 id="grouping">How publishers are grouped</h3>
+  <ul>
+    <li><strong>Harvard is one publisher.</strong> The President’s office, the General Counsel, the Kennedy School, the Faculty of Arts and Sciences and the University police speak for one institution, so two of them are not two sources. This differs from resting on one news outlet. Most rows that rest on Harvard alone give Harvard’s account of itself, which no outside source on that row reports. A row that rests on one news outlet gives what that outlet reported, which may itself be a statement by Harvard or by another person named in the row. Of the {alone.length} rows that rest on Harvard alone, {aloneAbsent} are statements of absence, made by this site from the sources read. MIT and each government department are grouped in the same way.</li>
+    <li><strong>The Harvard Crimson, Harvard Magazine and The Tech are counted on their own.</strong> The Crimson and The Tech are student newspapers, at Harvard and at MIT. Harvard Magazine prints on its pages the words “Your independent source for Harvard news since 1898”.<Cite id="hm-2020-report" /> MIT Technology Review is also counted on its own, although MIT publishes it. A reader who counts any of them with its university would reach higher numbers for the university.</li>
+    <li><strong>A joint byline is one publisher.</strong> Articles that the Crimson published with Pablo Torre Finds Out are one investigation, and count as the Crimson’s.</li>
+    <li><strong>A carried report belongs to whoever reported it.</strong> An Associated Press report read on the Boston Globe’s site is the Associated Press’s. A statute read on a law school’s site is the legislature’s.</li>
+    <li><strong>A source that was listed and not read is not counted.</strong> Nothing in a row is taken from it.</li>
+  </ul>
+
+  <h3 id="several">What more than one publisher means</h3>
+  <p>
+    The other {several.length} rows cite more than one publisher. That does not mean that each found the matter out for itself.
+    Several outlets may repeat one original report, one statement or one document. Of these rows, {severalWithReview} also cite
+    Harvard’s 2020 report or the President’s letter that published it, and a news article cited beside the report is
+    often an account of the report. {reportOnly.length} of them cite only that report or letter and Harvard Magazine’s account of it
+    ({refs(reportOnly).map((id, i) => <>{i > 0 && ', '}<a class="row-id" href={`/ledger/#${id}`}>{id}</a></>)}); for what Harvard did, those rest on one document. Nor does it mean that each source supports every part of the row. This site has not
+    counted how many rows two outlets reported each from its own work.
+  </p>
+  <p>
+    Of the {single.length} rows with one publisher, {absent} are statements of absence, marked “{states.none.label}”. For those the number of
+    publishers means little: what matters is what was searched, which the row or the <a href="/methodology/#searched">methodology page</a> says.
+  </p>
+
+  <h2 id="grades">Rows by evidence state and grade</h2>
+  <p>
+    The two scales are set out in the <a href="/methodology/#grades">methodology</a>. The label “{states.verified.label}” includes findings an
+    institution made about itself.
+  </p>
+  <div class="table-wrap full">
+    <table class="stack tally">
+      <thead><tr><th>Evidence state</th>{gradeOrder.map((g) => <th>{g}</th>)}<th>All</th></tr></thead>
+      <tbody>
+        {stateOrder.map((s) => (
+          <tr><th><State s={s} /></th>{gradeOrder.map((g) => <td class="n" data-label={`Grade ${g}`}>{cell(s, g)}</td>)}<td class="n" data-label="All">{claims.filter((c) => c.state === s).length}</td></tr>
+        ))}
+        <tr><th>All rows</th>{gradeOrder.map((g) => <td class="n" data-label={`Grade ${g}`}>{claims.filter((c) => c.grade === g).length}</td>)}<td class="n" data-label="All">{claims.length}</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="second-hand">Second-hand accounts</h3>
+  <p>
+    Rows that rest only on a second-hand account: {second.length}. Each is graded <Grade g="B2" row /> and says so in its sentence:{' '}
+    <span class="rb-links">{refs(second).map((id, i) => <>{i > 0 && ', '}<a class="row-id" href={`/ledger/#${id}`}>{id}</a></>)}</span>. Rows marked second-hand as to one statement in them: {secondPart.length}{secondPart.length > 0 && <>{' ('}<span class="rb-links">{refs(secondPart).map((id, i) => <>{i > 0 && ', '}<a class="row-id" href={`/ledger/#${id}`}>{id}</a></>)}</span>)</>}.
+    Other rows include a sentence in which one outlet relays another. The sentence names both, and those rows are not counted here.
+  </p>
+
+  <h2 id="reference">The glossary, law explainers and guides</h2>
+  <p>
+    These entries explain how things generally work. They are not rows of the ledger, and no count above covers them. Of {sum('count').toLocaleString('en-US')} entries,
+    {' '}{sum('checked').toLocaleString('en-US')} carry a check date, and {sum('worked')} are worked examples checked with the ledger. The others hold {sum('statements').toLocaleString('en-US')} statements of a number, a date or a
+    rule that have not been compared with an official text. The <a href="/status/#reference">status page</a> gives the figures for each kind.
+  </p>
+
+  <h2 id="read">How the sources were read</h2>
+  <div class="table-wrap full">
+    <table class="stack tally">
+      <thead><tr><th>How it was read</th><th>Sources</th></tr></thead>
+      <tbody>
+        <tr><th>On the publisher’s own site, or as text saved from it</th><td class="n" data-label="Sources">{read.own.length}</td></tr>
+        <tr><th>In a copy on another site</th><td class="n" data-label="Sources">{read.copy.length}</td></tr>
+        <tr><th>Only in part</th><td class="n" data-label="Sources">{read.part.length}</td></tr>
+        <tr><th>Listed and not read</th><td class="n" data-label="Sources">{read.not.length}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    A copy on another site may differ from the original, and in nearly every case this site could not compare the two. {incomplete.length > 0 && `Of the copies, ${incomplete.length} are known not to be the whole text: ${incomplete.join('; and ')}. `}
+    {sources['harvard-2020-report'].copyOn && <>The one most relied on is <a href="/sources/harvard-2020-report/">Harvard’s 2020 report</a>, which was read in a copy posted by the Boston Globe because Harvard’s own address for it refuses automated readers.</>}
+  </p>
+  <details class="fold full">
+    <summary>The sources read in a copy, in part or not at all</summary>
+    <dl class="rb-list">
+      {carriers.map((c) => (<div><dt>Read on: {c.name} ({c.list.length})</dt><dd class="small"><ul>{c.list.map(([id, s]) => <li><a href={`/sources/${id}/`}>{s.title}</a>, {s.publisher}</li>)}</ul></dd></div>))}
+      {read.part.length > 0 && <div><dt>Read only in part ({read.part.length})</dt><dd class="small"><ul>{read.part.map(([id, s]) => <li><a href={`/sources/${id}/`}>{s.title}</a>, {s.publisher}</li>)}</ul></dd></div>}
+      {read.not.length > 0 && <div><dt>Listed and not read ({read.not.length})</dt><dd class="small"><ul>{read.not.map(([id, s]) => <li><a href={`/sources/${id}/`}>{s.title}</a>, {s.publisher}</li>)}</ul></dd></div>}
+    </dl>
+  </details>
+  <p>The <a href="/status/">status page</a> gives the reason for each source read in part or not at all.</p>
+
+  <h2 id="harvard-review">What rests on Harvard’s own review</h2>
+  <p>
+    Of the {claims.length} rows, {review.length} cite Harvard’s 2020 report or the letter that published it. For much of what happened inside Harvard
+    before 2019 it is the official account that this site relies on. The review was led by the University’s General
+    Counsel with outside counsel (<a class="row-id" href="/ledger/#H-03">H-03</a>), and her letter explains why no independent counsel was engaged
+    (<a class="row-id" href="/ledger/#H-04">H-04</a>). The report does not list the people interviewed, and it says that its findings are limited by the
+    documents reviewed and by what those people said (<a class="row-id" href="/ledger/#H-05">H-05</a>). The records behind it have not been read for
+    this site.
+  </p>
+  <p>These matters rest on it chiefly:</p>
+  <ul>
+    <li>how many gifts Epstein made and what they came to (<a href="/before-2008/#gifts">before 2008</a>);</li>
+    <li>how he came to be admitted as a Visiting Fellow, and the withdrawal from a second year (<a class="row-id" href="/ledger/#B-11">B-11</a>, <a class="row-id" href="/ledger/#B-13">B-13</a>);</li>
+    <li>when it was decided to accept no more gifts from him, and who was told (<a class="row-id" href="/ledger/#B-20">B-20</a>, <a class="row-id" href="/ledger/#B-21">B-21</a>);</li>
+    <li>his visits, the office, the key and the access cards (<a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a>);</li>
+    <li>the gifts from donors he introduced, and what those donors told the review (<a href="/donor-pathways/">donor pathways</a>).</li>
+  </ul>
+  <div class="table-wrap full">
+    <table class="stack tally">
+      <thead><tr><th>Topic in the ledger</th><th>All rows</th><th>Cite the review</th><th>Rest on Harvard alone</th></tr></thead>
+      <tbody>
+        {topics.map((r) => (<tr><th>{r.t}</th><td class="n" data-label="All rows">{r.all}</td><td class="n" data-label="Rows that cite the review">{r.review}</td><td class="n" data-label="Rows that rest on Harvard alone">{r.alone}</td></tr>))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    The last column counts rows that rest on any page or letter of Harvard’s, not only on the review. The ledger’s other
+    topics hold {otherTopics.reduce((n, r) => n + r.all, 0)} rows, none of which cites the review or rests on Harvard alone: {otherTopics.map((r) => r.t).join('; ')}.
+  </p>
+
+  <h2 id="corrections">Corrections since launch</h2>
+  <p>
+    The site was first published on {formatDate(site.firstPublished)}. The <a href="/updates/">update log</a> holds {corrections} correction entries since then. An
+    entry can correct many statements, so this is not a count of errors; and an entry can stand under several headings
+    below. Some entries marked “Update” also record a smaller correction. The number after a date is the entry’s
+    number in the log.
+  </p>
+  <div class="table-wrap full">
+    <table class="stack">
+      <thead><tr><th>What was corrected</th><th>Entries</th><th>Which</th></tr></thead>
+      <tbody>
+        {kinds.map((k) => (
+          <tr><th>{correctionKinds[k]}</th><td class="n" data-label="Entries">{byCorrection[k].length}</td><td class="row-refs" data-label="Which">{byCorrection[k].map((r, i) => <>{i > 0 && ', '}<a href={`/updates/#${r.id}`}>{formatDate(r.date)}, no.&nbsp;{r.n}</a></>)}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    A long list does not say whether a site makes many errors or looks for them. In the second
+    comparisons that were counted, made from {formatDate(research.countedFrom)} to {formatDate(research.countedTo)}, {research.pairsChecked.toLocaleString('en-US')} pairs of a statement and a source were compared
+    and {research.pairsChanged} changes were made. Some of the pairs were quotations matched by a program, and some of the changes concerned what
+    stood beside a quotation, so the second figure is not a share of the first. Later rereads, on {formatDate(research.countedTo)}, of
+    ledger rows, record pages and reference entries are not in these figures. They count the differences that were
+    noticed. They do not say how many were missed.
+  </p>
+
+  <h2 id="not-searched">What could not be searched</h2>
+  <p>These kinds of place could not be read, or not in full, from where the research was done:</p>
+  <ul>
+    <li>court records, and the files of lawsuits named on this site;</li>
+    <li>the House Oversight Committee’s own site, with its transcripts;</li>
+    <li>the Justice Department’s site search and its page of Epstein records;</li>
+    <li>the site of Harvard’s General Counsel, the Harvard Gazette, and some sites of Harvard’s schools;</li>
+    <li>the Education Department’s data on foreign gifts;</li>
+    <li>tax filings of foundations and nonprofits;</li>
+    <li>the Massachusetts statutes, in an official or a republished text;</li>
+    <li>articles behind a paywall, and the rest of articles shown only in part;</li>
+    <li>PDF and print editions with no web page, and text that a page loads by script;</li>
+    <li>any article that uses none of the words searched for.</li>
+  </ul>
+  <p>
+    The <a href="/methodology/#searched">methodology page</a> sets out each search, with its dates and gaps. When this site says that the sources read do not
+    report something, that is the reach of the statement.
+  </p>
+
+  <h2 id="more-solid">What would make the record more solid</h2>
+  <p>None of these is a promise. Each would change what a count on this page means.</p>
+  <ul>
+    <li>A person opening the cited documents and comparing the statements with them.</li>
+    <li>Someone outside this project repeating a sample of the checks and publishing the result.</li>
+    <li>For the rows with one publisher, a second publisher’s own reporting, or the document behind the first report.</li>
+    <li>The records behind Harvard’s 2020 report: gift agreements, card and visitor logs, committee minutes, and a list of those interviewed.</li>
+    <li>The originals of the sources read in a copy, and the texts of those read in part or not at all.</li>
+    <li>The places listed above that could not be searched.</li>
+    <li>Replies from the people and bodies named. <a href="/responses/">Who has responded</a> lists what has been found.</li>
+    {!site.correctionsEmail && <li>An address to which corrections and replies can be sent. There is none yet.</li>}
+  </ul>
+  <p>The matters that the sources themselves leave open are under <a href="/open-questions/">What is still not known</a>.</p>
+
+  <h2 id="ai">How AI tools were used</h2>
+  <p><strong>{aiDisclosure}</strong></p>
+  <p>
+    A quotation is also compared with the saved text of its source by a program, which finds a word that differs and
+    cannot tell whether the quotation is used fairly. Where a page says “we”, “read” or “checked”, it describes this work.
+    Where the update log speaks of “a reader”, “a second read”, “an independent read”, “a review” or “an audit” of this
+    site, it means a separate pass made with AI tools. It does not mean a journalist, a lawyer or any other person.
+  </p>
+  <p>Mistakes of three kinds have been found in this work and corrected, and more of each may remain:</p>
+  <ul>
+    <li>a statement that its source does not contain;</li>
+    <li>a correct statement credited to the wrong source or the wrong speaker;</li>
+    <li>a paraphrase that is firmer than the source, or leaves out a condition. A comparison of quoted words does not find this kind.</li>
+  </ul>
+
+  <h2 id="check">How to check a statement yourself</h2>
+  <ol>
+    <li>Follow the number after the statement to the reference list, and from there to the source’s entry in the <a href="/sources/">register</a>. In the <a href="/ledger/">ledger</a>, the sources stand beside the row.</li>
+    <li>Read the note on that entry. It says whether the source was read in a copy, in part or not at all.</li>
+    <li>Open the publisher’s own page or document. For Harvard’s 2020 report the statement gives the page.</li>
+    <li>Find the sentence, and compare the figure, the date, the name and how firmly it is put.</li>
+    <li>See whether the source reports the matter itself or relays another outlet, and whether it prints a reply.</li>
+  </ol>
+  <p>
+    {noLink.length} sources in the register have no link, and {noLinkRows.length} rows cite only such sources{noLinkRows.length > 0 && <>{' ('}<span class="rb-links">{refs(noLinkRows).map((id, i) => <>{i > 0 && ', '}<a class="row-id" href={`/ledger/#${id}`}>{id}</a></>)}</span>)</>}.
+    The note on each of those sources says why. For them the third step means a search for the article by its publisher and date.
+  </p>
+  <Callout title="If you find an error">
+    <p>
+      Where the source and this site differ, trust the source.{' '}
+      {site.correctionsEmail
+        ? <Fragment>Write to <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a> with the page, the sentence and a public source. The <a href="/about/#corrections">corrections policy</a> says what happens next.</Fragment>
+        : <Fragment>This site has no contact address yet. One will be published on the <a href="/about/#corrections">About page</a>. Until then an error cannot be reported here; a note of the page, the sentence and a public source is what a request will need.</Fragment>}
+    </p>
+  </Callout>
+</Base>

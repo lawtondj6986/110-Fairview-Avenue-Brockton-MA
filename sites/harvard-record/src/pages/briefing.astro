@@ -43,6 +43,7 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
       {pendingHere === 0
         ? 'Every point here has been compared with every source it cites.'
         : `${pendingHere} of the ${total} points here ${pendingHere === 1 ? 'is' : 'are'} still pending a check against every source cited; the ledger shows which.`}
+      {' '}The comparisons were made with <a href="/transparency/#ai">AI tools</a>.
       {' '}Points about Harvard’s 2020 report cite the report itself, which was read in full on 22 December 2026. The 2008 conviction mentioned below is Epstein’s conviction in Florida; the report says he “pleaded guilty to charges involving solicitation of minors for prostitution.”<Cite id="harvard-2020-report" loc="p. 4" /> In quotations, PED is the Program for Evolutionary Dynamics, HMS is Harvard Medical School and FAS is the Faculty of Arts and Sciences; development staff are fundraising staff. Being named in the record is not
       evidence of wrongdoing; see <a href="/named/">people and bodies named</a> for what the record does and
       does not say about each person.

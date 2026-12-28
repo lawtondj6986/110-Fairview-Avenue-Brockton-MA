@@ -1,0 +1,85 @@
+---
+/**
+ * Who has responded: one row for each person and body in the index of names, made from the `replies` field of each
+ * entry in src/data/named.ts. No row is written here, and no count of replies or refusals is printed: a count would
+ * rank the people listed.
+ */
+import Base from '../layouts/Base.astro';
+import Callout from '../components/Callout.astro';
+import '../styles/index-pages.css';
+import '../styles/record-basis.css';
+import { named, roleLabels, type Named, type Reply } from '../data/named';
+import { site, askedForResponse } from '../config';
+import { formatDate } from '../lib/citations';
+import { anchor } from '../lib/text';
+import { noReplyLine, replyKindLabels } from '../lib/replies';
+const sorted = [...named].sort((a, b) => a.sort.localeCompare(b.sort));
+const past = sorted.filter((n) => n.died || n.role === 'subject');
+const current = sorted.filter((n) => !past.includes(n));
+const roles = (Object.keys(roleLabels) as Named['role'][]).filter((r) => current.some((n) => n.role === r));
+const groups = [...roles.map((r) => ({ id: anchor(roleLabels[r]), label: roleLabels[r], campus: r === 'campus', list: current.filter((n) => n.role === r) })), { id: 'died', label: 'Those who have died', campus: false, list: past }];
+const where = (r: Reply) => [r.in, r.on && formatDate(r.on)].filter(Boolean).join(', ');
+---
+<Base
+  article={false}
+  title="Who has responded"
+  description="Responses and replies: for each person and body in the index of names, a selection of the statements, denials and refusals of comment that the sources read record, with the outlet and date, and where none was found."
+  eyebrow="Reference"
+  lede="For each person and body in the index of names, this page gives a selection of the replies and statements that the sources read record, and says where none was found. The entry in the index gives all that this site has found."
+  published="2026-12-28"
+  reviewed="2026-12-28"
+>
+  <p class="nx-first full"><strong>Silence is not evidence of anything, and neither is a refusal to comment.</strong></p>
+  <Callout title="Read this first">
+    <p>
+      People do not answer reporters for many ordinary reasons: advice from a lawyer, an open proceeding, a message
+      that never arrived, or a wish for privacy. “None found” describes the sources read for this site. It does not
+      say that the person was asked, or that no reply exists. Being listed here is not a finding about anyone.
+    </p>
+  </Callout>
+
+  <h2 id="how">How to read this page</h2>
+  <ul>
+    <li>Each row is made from the person’s or body’s entry in the <a href="/named/">index of names</a>, in the same groups and in alphabetical order. The name links to the entry, which says why the name appears, what the record says and does not say, and gives the replies at greater length.</li>
+    <li>The list for each name is a selection, made for this page. A reply that is missing here may be in the entry, and one that is missing from both may still have been made.</li>
+    <li>“Statement” is the person’s or body’s own words or testimony. “Statement by a representative” was made by a spokesperson, a lawyer or another person for them. “Declined to comment” is used only where the source says that they declined, or would not answer.</li>
+    <li>Quotations here are short. A quotation can lose its sense when it is cut, so read the entry before relying on one.</li>
+    <li>The date is that of the statement or, where the entry does not give it, of the report.</li>
+    <li>Many entries also record occasions on which someone did not reply in time or could not be reached. Those are not refusals and are not listed here.</li>
+    <li>“Not looked for” means that the name appears only as a source, for an official role, or for the body’s own statement or decision, so there was nothing on this site for the person or body to answer.</li>
+  </ul>
+  <p>{askedForResponse}</p>
+  <p>
+    {site.correctionsEmail
+      ? <Fragment>A person or body named here can send a response to <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a>.</Fragment>
+      : <Fragment>This site has no contact address yet, so it has not been able to receive a response directly. One will be published on the <a href="/about/#corrections">About page</a>.</Fragment>}
+  </p>
+
+  {groups.map((g) => (
+    <section class="full">
+      <h2 id={g.id}>{g.label}</h2>
+      {g.campus && <p>These people are named only on the page about <a href="/campus-safety/">campus safety</a>. No source read connects any of them with Jeffrey Epstein, and their replies are about other matters.</p>}
+      {g.id === 'died' && <p>They are listed apart because they can no longer answer. No search was made for statements by Jeffrey Epstein.</p>}
+      <div class="table-wrap">
+        <table class="stack rs">
+          <thead><tr><th class="c-name">Name</th><th>What the sources read record</th></tr></thead>
+          <tbody>
+            {g.list.map((n) => (
+              <tr>
+                <th><a href={`/named/#${anchor(n.sort)}`}>{n.name}</a></th>
+                <td>
+                  {n.replies.length > 0
+                    ? <ul>{n.replies.map((r) => (
+                        <li><span class="rs-meta"><span class="rs-kind">{replyKindLabels[r.kind]}</span>, {where(r)}{r.about && `: ${r.about}`}</span>{r.quote && <span class="rs-quote">“{r.quote.replace(/,$/, '')}”</span>}</li>
+                      ))}</ul>
+                    : <span class="rs-none">{noReplyLine(n)}</span>}
+                  {n.replyNote && <span class="rs-none">{' '}{n.replyNote}</span>}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  ))}
+</Base>

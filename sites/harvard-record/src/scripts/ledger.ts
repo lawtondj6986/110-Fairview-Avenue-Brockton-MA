@@ -4,14 +4,15 @@ import { initFilter, revealTarget, trackBarHeight, initFold, initCopy } from './
 const form = document.querySelector<HTMLFormElement>('[data-lf]');
 if (form) {
   // A row's topic is its section's: the page prints it once, on the section, and it is copied to the rows here
-  // so that the Topic filter can match it like the other filters. The grade and the check status are read
-  // from the row's own cells in the same way, so the page does not print each of them twice.
+  // so that the Topic filter can match it like the other filters. The grade, the check status and the
+  // “One publisher” mark are read from the row's own cells in the same way, so the page does not print them twice.
   for (const section of document.querySelectorAll<HTMLElement>('[data-topic-section]')) {
     const topic = section.dataset.topicSection ?? '';
     for (const row of section.querySelectorAll<HTMLElement>('[data-claim]')) {
       row.dataset.topic = topic;
       row.dataset.grade = row.querySelector('.grade')?.className.match(/grade-(\w+)/)?.[1] ?? '';
       row.dataset.check = row.querySelector('.lg-chk.is-pending') ? 'pending' : 'checked';
+      row.dataset.pubs = row.querySelector('.lg-one') ? 'one' : 'several';
     }
   }
   const handle = initFilter(form, {

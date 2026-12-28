@@ -20,6 +20,14 @@ export interface Source {
   checked?: string;
   /** Why the original could not be opened when checking was attempted (paywall, refused automated access, dead link). */
   unreadable?: string;
+  /**
+   * The other site on which the text was read, where the publisher's own page or document was not: a news agency's
+   * report carried by AOL, a statute on a law school's site. Set only where the text read was on another
+   * publisher's site; a saved copy of the publisher's own page is not a copy in this sense.
+   */
+  copyOn?: string;
+  /** Only with copyOn: what the copy is, where it is known not to be the whole text. Printed on /transparency/#read. */
+  copyIncomplete?: string;
 }
 
 export const sources: Record<string, Source> = {
@@ -34,6 +42,7 @@ export const sources: Record<string, Source> = {
     topic: 'Harvard',
     note: '27 pages. The title page is dated May 2020 and names three authors; Harvard released the report on 1 May 2020. Read in full on 22 December 2026, footnotes included, in the copy posted by the Boston Globe on DocumentCloud (https://s3.amazonaws.com/s3.documentcloud.org/documents/6880926/HarvardEpsteinReport.pdf). Harvard’s own address for the report, given above, could not be opened: it refuses automated readers. Page references on this site are to the report’s own page numbers, which run from the title page as page 1.',
     checked: '2026-12-22',
+    copyOn: 'DocumentCloud, posted by The Boston Globe',
   },
   'bacow-2020': {
     title: 'Report Regarding Jeffrey Epstein’s Connections to Harvard',
@@ -988,6 +997,8 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'The EEOC page omits Title I (health insurance). It does not state a fifteen-employee threshold and does not mention life, disability or long-term-care insurance.',
     checked: '2026-12-18',
+    copyOn: 'U.S. Equal Employment Opportunity Commission',
+    copyIncomplete: 'a federal agency’s copy of a statute, which leaves out one title',
   },
   'hjd-2026-universities': {
     title: 'Judiciary Democrats Expand Investigation Into How Epstein Leveraged Ties to Universities to Further His Crimes and Lure Victims',
@@ -1169,6 +1180,7 @@ export const sources: Record<string, Source> = {
     grade: 'A1',
     topic: 'Campus safety',
     checked: '2026-12-18',
+    copyOn: 'WBUR',
   },
   'hm-2019-fryer': {
     title: 'Harvard Sanctions Economist Roland Fryer',
@@ -1211,6 +1223,8 @@ export const sources: Record<string, Source> = {
     topic: 'HMS and genetics',
     note: 'The Globe states: “This is an excerpt of an article from STAT”. It is longer than the part of stat-2026-tissue that could be read and carries George Church’s response. It ends with “The story continues on statnews.com”, so the rest of the article is still unread. The text read shows no byline or date; the reporter’s name is from the page’s metadata and the date is taken from the web address.',
     checked: '2026-12-22',
+    copyOn: 'The Boston Globe',
+    copyIncomplete: 'the Boston Globe’s excerpt of a STAT article',
   },
   'crimson-2025-bloomberg-emails': {
     title: 'Jeffrey Epstein’s Emails Reveal Close Correspondence With Harvard Professors, Bloomberg Reports',
@@ -1430,6 +1444,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'An Associated Press report carried by the Globe. Date taken from the web address. The saved text shows no byline; the reporter’s name is from the page’s metadata. The article does not name the bill or give its deadlines, and does not mention Harvard.',
     checked: '2026-12-22',
+    copyOn: 'The Boston Globe',
   },
   // Added 27 December 2026 from the search of that day; not yet checked.
   'cnn-2026-epstein-files-bill-veto': {
@@ -1475,6 +1490,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'An NBC News report, as carried by AOL. AOL labels the provider “NBC Universal” and its page gives an nbcnews.com address as the original; the address cited here is AOL’s. The date is the date AOL posted it; NBC News’s own page was not read. Cited for two quotations only: the words of the Associate Attorney General’s letter that it quotes, and a statement by the incoming chair of the House Oversight Committee. The letters were not read. The article does not mention Harvard.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'ap-2026-12-18-epstein-law-court': {
     title: 'Trump administration gears up for a legal fight over new Epstein files law',
@@ -1485,6 +1501,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'An Associated Press report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it; the Associated Press’s own page was not read, and the saved text shows no byline. Cited only for who may sue under the law of December 2026 and for the administration’s statement that it will fight the law in court. The law was not read. The article does not mention Harvard.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'reuters-2026-12-17-doj-challenge': {
     title: 'DOJ threatens to challenge Epstein files law, backing Trump',
@@ -1496,6 +1513,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'A Reuters report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it, and the page shows an update the same day; Reuters’s own page was not read. Cited only for the Attorney General’s words about the law and for the two lawsuits it reports. The lawsuits were not read. The article does not mention Harvard.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'reuters-2026-12-18-oklahoma-lawsuit': {
     title: 'Republican-led state becomes first to sue DOJ over Epstein after Trump veto override',
@@ -1507,6 +1525,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'A Reuters report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it, and the page shows an update on 19 December 2026; Reuters’s own page was not read. Cited only for the fact of the lawsuit, the order it asks for and the Justice Department’s not having responded. Nothing it says about the content of any record is used. The lawsuit was not read. The article does not mention Harvard.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'newsweek-2026-12-15-oversight-plan': {
     title: 'Trump faces Epstein bill signature deadline as Democrats share inquiry plan',
@@ -1517,6 +1536,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'A Newsweek report, as carried by AOL, whose page gives a newsweek.com address as the original; the address cited here is AOL’s. The date is the date AOL posted it; Newsweek’s own page was not read, and the saved text shows no byline. Cited only for the release of a report by the ranking Democrat on the House Oversight Committee and three words it quotes from that report, which was not read. Nothing it says the report plans to examine about any person is used. The article does not mention Harvard.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'guardian-2026-doj-no-new-files': {
     title: 'Democrats ramp up pressure on DoJ to release additional Epstein documents',
@@ -1528,6 +1548,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'A Guardian report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it; the Guardian’s own page was not read. The article ends “Additional reporting by Reuters”. Cited for one sentence only: that no new files had been uploaded to the Justice Department’s Epstein library since the law was passed. The article does not mention Harvard.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'cnn-2026-leon-black-lawsuit': {
     title: 'Billionaire investor Leon Black sues and declines to testify in House committee’s Epstein investigation',
@@ -1561,6 +1582,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'An Associated Press report carried by the Globe. Does not mention Harvard. It describes the House’s action as taken without a formal vote, where CNN describes a vote by the full House.',
     checked: '2026-12-22',
+    copyOn: 'The Boston Globe',
   },
   'globe-2026-hasty-pudding-farkas-nyt': {
     title: 'Should Epstein’s friends be punished? An elite Harvard club is torn.',
@@ -1572,6 +1594,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'The page states: “This article originally appeared in The New York Times.” Date taken from the web address. The saved text shows no byline; the reporter’s name is from the page’s metadata. Statements from it are attributed on this site to the Times.',
     checked: '2026-12-22',
+    copyOn: 'The Boston Globe',
   },
   'globe-2025-doj-files-harvard-summers': {
     title: 'DOJ files further tie Jeffrey Epstein to Harvard University, former president Larry Summers',
@@ -1636,6 +1659,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'An Associated Press report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it; the Associated Press’s own page was not read. Cited for two sentences only: that Ohio State and Harvard “have said they could revisit the naming issue if additional information arises about Wexner”, for which it gives no source or date as to Harvard, and that a spokesperson for him declined comment.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'hks-2026-furman-announcement': {
     title: 'HKS announces Jason Furman as Director of the Mossavar-Rahmani Center for Business and Government',
@@ -1802,6 +1826,17 @@ export const sources: Record<string, Source> = {
     topic: 'Harvard',
     note: 'Date taken from the web address; the page as read carries no date. The article says the University spoke “yesterday”, which is 12 September 2006. It quotes an unnamed Harvard spokesman and an e-mail from the interim president. It is the source for the $6.5 million cheque and the possible total of $30 million.',
     checked: '2026-12-22',
+  },
+  'crimson-2025-gergen-obituary': {
+    title: 'HKS Professor David Gergen Remembered as Adept Washington Insider, Dedicated Public Servant',
+    publisher: 'The Harvard Crimson',
+    author: 'Elise A. Spenner',
+    date: '2025-07-14',
+    url: 'https://www.thecrimson.com/article/2025/7/14/david-gergen-obituary/',
+    grade: 'A2',
+    topic: 'Harvard',
+    note: 'Cited only for the month and year of David Gergen’s death. The article says that he “died on Saturday”; it is dated Monday 14 July 2025.',
+    checked: '2026-12-28',
   },
   'crimson-2018-epstein-ties': {
     title: 'Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard',
@@ -2225,6 +2260,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'An Associated Press report carried by the Globe. Date taken from the web address; the reporters’ names are from the page’s metadata. Cited only for its statement that she denies abusing anyone and, in ledger row X-02, for her words about meeting Epstein when she spoke at her sentencing.',
     checked: '2026-12-22',
+    copyOn: 'The Boston Globe',
   },
   'globe-2025-maxwell-transfer-ap': {
     title: 'Jeffrey Epstein’s former girlfriend, Ghislaine Maxwell, is transferred to a prison camp in Texas',
@@ -2236,6 +2272,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'An Associated Press report carried by the Globe. Date taken from the web address. Cited for where the July 2025 interview took place and for her transfer.',
     checked: '2026-12-22',
+    copyOn: 'The Boston Globe',
   },
   'cnn-2025-maxwell-transcript-live': {
     title: 'August 22, 2025 – Justice Department releases transcripts from Ghislaine Maxwell’s interview',
@@ -2280,6 +2317,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'An Associated Press report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it; the Associated Press’s own page was not read. Cited for the rejection of her habeas petition, the words of the judge’s ruling that it quotes, her petition’s claim as it describes it, and its sentence about a request for comment. The ruling itself was not read.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'reuters-2026-maxwell-habeas-rejected': {
     title: 'Ghislaine Maxwell loses bid to throw out conviction for aiding Jeffrey Epstein',
@@ -2291,17 +2329,19 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'A Reuters report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it; the report’s dateline is “NEW YORK, Aug 25 (Reuters)”, and Reuters’s own page was not read. Cited only for two statements: that she represented herself, and that a spokesman for the U.S. Attorney’s office in Manhattan declined to comment. Nothing else in the report is used.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'globe-2026-maxwell-house-deposition': {
     title: 'Ghislaine Maxwell avoids answering questions in House deposition. See how Monday unfolded.',
-    publisher: 'The Boston Globe',
-    author: 'Globe staff (live updates, including wire reports)',
+    publisher: 'The Boston Globe (Associated Press)',
+    author: 'Associated Press (items in a page of live updates on the Boston Globe’s site)',
     date: '2026-02-09',
     url: 'https://www.bostonglobe.com/2026/02/09/nation/trump-presidency-live-updates/',
     grade: 'A2',
     topic: 'Law and background',
-    note: 'A page of live updates for Monday 9 February 2026. Date taken from the web address. Cited only for her deposition to House lawmakers that day. What the page reports her lawyer as offering about other people is not used.',
-    checked: '2026-12-22',
+    note: 'A page of live updates for Monday 9 February 2026. Date taken from the web address. Cited only for her deposition to House lawmakers that day. The items on the deposition are signed “By the Associated Press”; the summary at the head of the page is unsigned and is not quoted. What the page reports her lawyer as offering about other people is not used.',
+    checked: '2026-12-28',
+    copyOn: 'The Boston Globe',
   },
   'crimson-2025-birthday-letters-wsj': {
     title: 'Prominent Harvard Affiliates Sent Birthday Letters to Jeffrey Epstein, WSJ Reports',
@@ -3020,6 +3060,7 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'Section 117 of the Higher Education Act. The grade describes the statute. The copy read is the Legal Information Institute’s, which republishes the United States Code and is not the official edition; the official text could not be reached. The date is the date of enactment given in the source credit on the page (Public Law 105-244); the text is the version served on 28 December 2026, and the page shows no later amendment in its source credit. Cited only for the threshold in subsection (a). The statute is general: it says nothing about Harvard or about Epstein, and nothing is taken from it about whether any gift described on this site was reportable.',
     checked: '2026-12-28',
+    copyOn: 'Legal Information Institute, Cornell Law School',
   },
   'lii-34-cfr-668-46': {
     title: '34 CFR § 668.46 - Institutional security policies and crime statistics',
@@ -3029,6 +3070,7 @@ export const sources: Record<string, Source> = {
     topic: 'Campus safety',
     note: 'The Department of Education’s regulation under the Clery Act. The grade describes the regulation. The copy read is the Legal Information Institute’s, which republishes the Code of Federal Regulations and is not the official edition; the official text could not be reached. No date is given because the text is the version served on 28 December 2026 and no effective date was read. Cited only for the list of sex offences in paragraph (c)(1)(i)(B). It is general regulatory text: no figure for Harvard comes from it, and it does not mention Harvard or Epstein.',
     checked: '2026-12-28',
+    copyOn: 'Legal Information Institute, Cornell Law School',
   },
   'lii-20-usc-1092': {
     title: '20 U.S. Code § 1092 - Institutional and financial assistance information for students',
@@ -3038,6 +3080,7 @@ export const sources: Record<string, Source> = {
     topic: 'Campus safety',
     note: 'Section 485 of the Higher Education Act; subsection (f) is the provision known as the Clery Act. The grade describes the statute. The copy read is the Legal Information Institute’s, which republishes the United States Code and is not the official edition; the official text could not be reached. No date is given: the source credit on the page shows that the section was added in 1986 and has been amended many times, and the text is the version served on 28 December 2026. Cited only for the duty in subsection (f)(1): that each eligible institution participating in a program under the subchapter on student assistance, other than a foreign institution, shall each year “prepare, publish, and distribute” an annual security report. The duty is the institution’s, and the statute names no month. It is general text: no figure for Harvard comes from it, and it does not mention Harvard or Epstein.',
     checked: '2026-12-28',
+    copyOn: 'Legal Information Institute, Cornell Law School',
   },
   'lii-34-cfr-668-41': {
     title: '34 CFR § 668.41 - Reporting and disclosure of information',
@@ -3047,6 +3090,7 @@ export const sources: Record<string, Source> = {
     topic: 'Campus safety',
     note: 'The Department of Education’s regulation on how the reports required of institutions are distributed. The grade describes the regulation. The copy read is the Legal Information Institute’s, which republishes the Code of Federal Regulations and is not the official edition; the same sentence was also read in the text served by the government’s eCFR site on 23 December 2026. No date is given because the text is the version served on 28 December 2026 and no effective date was read. Cited only for the first sentence of paragraph (e)(1), which begins “By October 1 of each year” and requires an institution to distribute its annual security report to all enrolled students and current employees. That is a deadline for distribution, not a month of publication. It is general regulatory text: no figure for Harvard comes from it, and it does not mention Harvard or Epstein.',
     checked: '2026-12-28',
+    copyOn: 'Legal Information Institute, Cornell Law School',
   },
   'techreview-2019-09-12-disqualified-interview': {
     title: 'MIT’s “disqualified” donors aren’t necessarily banned from donating, says Media Lab whistleblower',
@@ -3252,6 +3296,7 @@ export const sources: Record<string, Source> = {
     topic: 'Harvard',
     note: 'A Reuters factbox, as carried by AOL; the address is AOL’s. The date is the date AOL posted it; the dateline is “WASHINGTON, Dec 17 (Reuters)”, and Reuters’s own page was not read. Cited only for the sentence: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.” That is the outlet’s statement as of that date, not a finding by any authority. Nothing the factbox says about any other person is used.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'cnn-2026-02-25-clinton-depositions': {
     title: '[Article of 25 February 2026 about the House Oversight Committee’s depositions of Bill and Hillary Clinton, cited only for one sentence about Hillary Clinton and for a statement by the committee’s chair]',
@@ -3291,6 +3336,7 @@ export const sources: Record<string, Source> = {
     topic: 'Harvard',
     note: 'Read in a saved copy on 28 December 2026. Date taken from the web address; the text is marked as an Associated Press report from Washington and shows no byline. The headline and the web address are not given because the report concerns matters outside this site’s subject; it can be found by its publisher and date. Cited only for the report that she told members of Congress she had no knowledge of Jeffrey Epstein’s or Ghislaine Maxwell’s crimes, and for her words from an opening statement she shared on social media: “I had no idea about their criminal activities. I do not recall ever encountering Mr. Epstein,”. The statement itself was not read. The report does not mention Harvard, and nothing else in it is used.',
     checked: '2026-12-28',
+    copyOn: 'The Boston Globe',
   },
   'tech-2019-10-23-two-committees': {
     title: 'Two committees formed to examine MIT’s outside engagements',
@@ -3324,6 +3370,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'An Associated Press report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it, and the page shows an update the same day; the Associated Press’s own page was not read. Cited for the interview of 26 June 2026, two statements it attributes to Mr Black there, the two subpoenas, the words of the committee’s chair and of Mr Black’s lawyer about them, and a few words of what it reports Bill Gates said to the committee that month. Nothing else in it is used. The article does not mention Harvard or MIT.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'cbs-2026-06-26-black-opening-statement': {
     title: 'Billionaire Leon Black subpoenaed to return to House Epstein panel in 3 weeks',
@@ -3335,6 +3382,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'A CBS News report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it, and the page shows an update the same day; CBS News’s own page was not read. Cited only for Mr Black’s words in his opening statement to the committee, as it quotes them, and for what it says he said about when and why he began paying Epstein. The statement itself was not read. The article does not mention his gifts to Harvard or MIT; its one mention of Harvard is in another person’s title. Nothing else in it is used.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'abc-2026-06-23-gates-transcript': {
     title: '[Article of 23 June 2026 on the transcript of Bill Gates’s interview with the House Oversight Committee, cited only for his general statement about his meetings with Epstein]',
@@ -3344,6 +3392,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'An ABC News report, as carried by AOL. The date is the date AOL posted it; ABC News’s own page was not read, and the AOL page gives no lead byline. The headline and the web address are not given because they concern matters outside this site’s subject; the article can be found by its publisher and date. Cited only for two sentences of his that it quotes from the transcript, and for its report that he said his interactions with Epstein were limited to business and that he never witnessed Epstein commit a crime. The transcript was not read. The article does not mention MIT or Harvard, and nothing else in it is used.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'tampafp-2026-06-24-gates-transcript': {
     title: '[Article of 24 June 2026 on the transcript of Bill Gates’s interview with the House Oversight Committee, cited only for what it says he explained about a donation to MIT]',
@@ -3354,6 +3403,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'A Tampa Free Press report, as carried by AOL. The date is the date AOL posted it, and the page shows an update the same day; the newspaper’s own page was not read. The headline and the web address are not given because they concern matters outside this site’s subject; the article can be found by its publisher, author and date. Cited only for one sentence, which is the newspaper’s paraphrase of the transcript. The transcript was not read. The article does not mention Harvard or the Media Lab, and nothing else in it is used.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'abc-2026-09-16-black-contempt': {
     title: 'House votes to hold Leon Black in contempt of Congress in Epstein probe',
@@ -3364,6 +3414,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'An ABC News report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it, and the page shows an update the same day; ABC News’s own page was not read, and the AOL page gives no byline. Cited only for the step that it says remained before the resolution was sent on, and for a Justice Department spokesperson’s statement. The article does not mention Harvard or MIT.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'nbc-2026-09-16-black-contempt': {
     title: 'House votes to hold Epstein associate Leon Black in contempt of Congress',
@@ -3375,6 +3426,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'An NBC News report, as carried by AOL, which labels the provider “NBC Universal”; the address is AOL’s. The date is the date AOL posted it; NBC News’s own page was not read. The wording of the headline is NBC News’s. Cited only for how it describes the action of the House and the committee’s vote. The article does not mention Harvard or MIT.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'nbc-2026-11-05-black-lawsuit-status': {
     title: '[Article of 5 November 2026 about another lawsuit filed by Leon Black, cited only for the state of his lawsuit against the House Oversight Committee and for its sentences on charges and on a review by Apollo]',
@@ -3386,6 +3438,7 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'An NBC News report, as carried by AOL, which labels the provider “NBC Universal”; the address is AOL’s. The date is the date AOL posted it; NBC News’s own page was not read. The headline is not reproduced here because it concerns the article’s main subject, a lawsuit that this site does not cover. Its sentences describe the position on that date. The article does not mention Harvard or MIT.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'guardian-2026-09-01-dershowitz-committee': {
     title: '[Article of 1 September 2026, cited only for two sentences about the date of Alan Dershowitz’s appearance before the House Oversight Committee]',
@@ -3396,6 +3449,7 @@ export const sources: Record<string, Source> = {
     topic: 'Harvard',
     note: 'A Guardian report, as carried by AOL. The date is the date AOL posted it; the page shows an update on 2 September 2026, and the Guardian’s own page was not read. The headline and the web address are not given because they concern matters outside this site’s subject; the article can be found by its publisher, author and date. Cited only for what it says about the scheduling of the appearance and for Mr Dershowitz’s reply to the newspaper. The article does not mention Harvard.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'nypost-2026-05-06-dershowitz-podcast': {
     title: '[Article of 6 May 2026 about the newspaper’s podcast interview with Alan Dershowitz, cited only for his answer about having represented Epstein]',
@@ -3406,5 +3460,6 @@ export const sources: Record<string, Source> = {
     topic: 'Harvard',
     note: 'A New York Post report of an interview on its own podcast, “Pod Force One”, as carried by AOL. The date is the date AOL posted it; the Post’s own page was not read and the recording was not checked. The headline and the web address are not given because they concern parts of the interview that this site does not use; the article can be found by its publisher, author and date. Cited only for one answer, as it quotes it. Its one mention of Harvard is in describing him as a former professor.',
     checked: '2026-12-28',
+    copyOn: 'AOL',
   },
 };

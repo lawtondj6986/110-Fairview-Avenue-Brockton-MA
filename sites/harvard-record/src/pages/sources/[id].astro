@@ -8,6 +8,7 @@ import { sources } from '../../data/sources';
 import { grades } from '../../data/grades';
 import { claims } from '../../data/claims';
 import { isUnread, secondHandLabel } from '../../lib/rows';
+import { readingOf } from '../../lib/basis';
 import { buildUsage } from '../../lib/usage';
 import { formatDate } from '../../lib/citations';
 import { referenceText } from '../../lib/tools/citation';
@@ -21,6 +22,8 @@ const { id } = Astro.params as { id: string };
 const s = sources[id];
 const usage = buildUsage()[id] ?? [];
 const supported = claims.filter((c) => c.sources.includes(id));
+// What a check date means depends on what was read: the publisher's own text, a copy elsewhere, or a part.
+const comparedWith = { own: 'the text of the source', copy: `a copy of the text, read on: ${s.copyOn}${s.copyIncomplete ? ' (not the whole text)' : ''}`, part: 'the part of the text that could be read', not: '' }[readingOf(s)];
 const host = s.url ? new URL(s.url).hostname.replace(/^www\./, '') : undefined;
 const status = s.checked ? 'checked' : s.unreadable ? 'unreadable' : 'pending';
 const statusLabel = { checked: 'Checked', unreadable: 'Could not be opened', pending: 'Pending check' }[status];
@@ -48,7 +51,7 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
   <p class="small muted">{head.kind === 'headline' ? 'The headline is the publisher’s wording. It is given so that the item can be found, and is not a statement by this site.' : 'The publisher’s headline is not reproduced; the description is this site’s.'}</p>
   <p class="sx-bib">
     {s.author && <>{s.author}. </>}<cite>{s.title}</cite>. {s.publisher}{s.date && <>, {formatDate(s.date)}</>}.
-    <span class="sx-open">{s.url ? <a href={s.url} rel="noopener external">Open the original at {host}</a> : 'No link recorded'}</span>
+    <span class="sx-open">{s.url ? <a href={s.url} rel="noopener external">Open the original at {host}</a> : 'No link is given; see the note on this source'}</span>
   </p>
 
   <dl class="sx-facts full">
@@ -58,7 +61,7 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
     </div>
     <div>
       <dt>Verification</dt>
-      <dd><span class="sx-strong"><span class={`sx-status is-${status}`}>{statusLabel}</span></span><span class="sx-meaning">{s.checked ? `Checked against the original on ${formatDate(s.checked)}` : s.unreadable ? `Not yet checked. ${s.unreadable}` : 'Pending check: not yet re-read against the original.'}</span></dd>
+      <dd><span class="sx-strong"><span class={`sx-status is-${status}`}>{statusLabel}</span></span><span class="sx-meaning">{s.checked ? `Statements citing it were compared, on or before ${formatDate(s.checked)}, with ${comparedWith}` : s.unreadable ? `Not yet checked. ${s.unreadable}` : 'Pending check: not yet compared with the text of the source.'}</span></dd>
     </div>
     <div>
       <dt>Used on this site</dt>

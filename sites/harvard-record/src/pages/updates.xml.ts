@@ -20,7 +20,7 @@ export const GET: APIRoute = () => {
     <title>${xmlEscape(site.name)}: update log</title>
     <link>${site.url}/updates/</link>
     <atom:link href="${site.url}/updates.xml" rel="self" type="application/rss+xml" />
-    <description>Editions, updates and corrections. ${xmlEscape(exportNotice)}</description>
+    <description>Editions, updates and corrections. A “reader”, a “second read”, a “review” or an “audit” of this site means a separate pass made with AI tools, not a person. ${xmlEscape(exportNotice)}</description>
     <language>en</language>
     <lastBuildDate>${rssDate(updates[0].date)}</lastBuildDate>
 ${items}

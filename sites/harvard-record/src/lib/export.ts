@@ -58,8 +58,8 @@ export const toCsv = (header: string[], rows: unknown[][]): string =>
   [header, ...rows].map((r) => r.map(csvCell).join(',')).join('\r\n') + '\r\n';
 
 /**
- * Columns of /claims.csv. Two columns come first, added on 28 December 2026; the twelve data columns follow in
- * the order they have always had, so an import that reads columns by name keeps working.
+ * Columns of /claims.csv. Two columns come first, added on 28 December 2026; the data columns follow in the order
+ * they have always had, with any new one at the end, so an import that reads columns by name keeps working.
  *   notice      the non-affiliation line, what a row is, and the date the file was built; the same on every row
  *   response    for a row about a person or body in the named index, the address of that entry on /named/,
  *               where the response is printed; several addresses are separated by a space; empty otherwise
@@ -70,15 +70,18 @@ export const toCsv = (header: string[], rows: unknown[][]): string =>
  *   pending     "true" where the row has no check date, otherwise "false"
  *   stateShown  the label the site prints for the row: the label of its state, or "Not yet checked" where
  *               pending is true. For a pending row the `state` column is the working label and is not shown.
+ *   onePublisher  "true" where every source the row cites, and that was read, comes from one publisher as
+ *               src/data/publishers.ts groups them, otherwise "false"; empty for a drafted row. Added at the end
+ *               on 28 December 2026. It says nothing about whether the statement is right.
  */
 export const DOWNLOAD_LEAD_COLUMNS = ['notice', 'response'];
-export const CLAIMS_DATA_COLUMNS = ['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked', 'gradeNote', 'pending', 'stateShown'];
+export const CLAIMS_DATA_COLUMNS = ['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked', 'gradeNote', 'pending', 'stateShown', 'onePublisher'];
 export const CLAIMS_CSV_HEADER = [...DOWNLOAD_LEAD_COLUMNS, ...CLAIMS_DATA_COLUMNS];
 
 /** The words the site prints in place of an evidence state on a row that has no check date. */
 export const PENDING_LABEL = 'Not yet checked';
 
-export interface CsvClaim { id: string; topic: string; claim: string; state: string; grade: string; sources: string[]; caveat?: string; page: string; checked?: string; gradeNote?: string }
+export interface CsvClaim { id: string; topic: string; claim: string; state: string; grade: string; sources: string[]; caveat?: string; page: string; checked?: string; gradeNote?: string; onePublisher?: boolean }
 
 export interface DownloadContext { notice: string; responses: Map<string, string[]> }
 
@@ -90,6 +93,7 @@ export const claimCsvCells = (c: CsvClaim, labels: Record<string, string>, ctx?:
   ctx?.notice ?? '', (ctx?.responses.get(c.id) ?? []).join(' '),
   c.id, c.topic, c.claim, c.state, c.grade, c.sources.join(' '), c.caveat, c.page, c.checked ?? NOT_CHECKED,
   c.gradeNote ?? '', c.checked ? 'false' : 'true', c.checked ? (labels[c.state] ?? c.state) : PENDING_LABEL,
+  c.onePublisher ?? '',
 ];
 
 export const claimsCsv = (rows: CsvClaim[], labels: Record<string, string>, ctx?: DownloadContext): string =>

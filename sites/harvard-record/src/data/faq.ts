@@ -20,7 +20,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'What is the site’s position on the people it names?',
-        a: '<p>It does not have one. The site reports what cited records say and marks how strong each record is. Appearing in a document, or on this site, is not evidence of wrongdoing. Where an institution has made a finding about a person, the finding is attributed to that institution. Where a person has denied a claim, the denial is included.</p>',
+        a: '<p>It does not have one. The site reports what cited records say and marks how strong each record is. Appearing in a document, or on this site, is not evidence of wrongdoing. Where an institution has made a finding about a person, the finding is attributed to that institution. Where a denial was found in the sources read, it is included.</p>',
       },
       {
         q: 'Why does the site use Harvard’s name?',
@@ -57,7 +57,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'What does “pending check” mean?',
-        a: '<p>It means the entry carries no check date: either the statements that cite it have not yet been compared with the text of the source in a separate pass, or the source could not be opened or could be read only in part. The <a href="/status/">status page</a> lists which. Entries lose the label when a check date is recorded. Until then, treat the detail as provisional.</p>',
+        a: '<p>It means the entry carries no check date: either the statements that cite it have not yet been compared with the text of the source in a separate pass, made with <a href="/transparency/#ai">AI tools</a>, or the source could not be opened or could be read only in part. The <a href="/status/">status page</a> lists which. Entries lose the label when a check date is recorded. Until then, treat the detail as provisional.</p>',
       },
       {
         q: 'What does “no record found” mean?',
@@ -144,7 +144,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Can I cite or reuse this material?',
-        a: '<p>You may link to and quote from the site with attribution. For anything you intend to publish, cite the original source rather than this site: each <a href="/sources/">source record</a> links to it. The register can be downloaded in several formats.</p>',
+        a: '<p>You may link to and quote from the site with attribution. For anything you intend to publish, cite the original source rather than this site: each <a href="/sources/">source record</a> links to it, or says why no link is given. The register can be downloaded in several formats.</p>',
       },
       {
         q: 'Can I get the data?',

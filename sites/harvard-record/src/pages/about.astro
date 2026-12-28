@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site } from '../config';
+import { site, aiDisclosure } from '../config';
 import { claims as ledgerRows } from '../data/claims';
 // Counted from the ledger.
 const b2 = ledgerRows.filter((c) => c.grade === 'B2').length;
@@ -12,7 +12,7 @@ const b2Words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
   description="Who publishes this site, its independence from Harvard University, and how to request a correction."
   eyebrow="About"
   lede="An independent reference on what public records show about gifts, introduced donors and institutional access at Harvard University."
-  reviewed="2026-12-23"
+  reviewed="2026-12-28"
 >
   <h2 id="disclaimer">Non-affiliation disclaimer</h2>
   <p><strong>{site.disclaimerLong}</strong></p>
@@ -37,6 +37,9 @@ const b2Words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
     from Harvard University or from any person or organisation discussed on it.
   </p>
   <p>
+    {aiDisclosure} <a href="/transparency/#ai">How AI tools were used</a>, and how to check a statement yourself.
+  </p>
+  <p>
     {site.correctionsEmail
       ? <Fragment>Corrections, responses for publication and legal notices can be sent to <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a>. They are read by the publisher.</Fragment>
       : <Fragment>An address for corrections, responses for publication and legal notices is being set up and will be published here. Until then this site has no contact address.</Fragment>}
@@ -51,7 +54,7 @@ const b2Words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
   <ul>
     <li>Requests are read by the publisher. Requests from people named on the site are handled first.</li>
     <li>Confirmed errors are corrected on the page and recorded in the <a href="/updates/">update log</a> with a description of what changed.</li>
-    <li>A person or institution discussed here may send a response for inclusion. Responses are added alongside the relevant passage.</li>
+    <li>A person or institution discussed here may send a response for inclusion. Responses are added alongside the relevant passage. The replies found so far are listed under <a href="/responses/">Who has responded</a>.</li>
     <li>The {b2Words[b2] ?? b2} ledger rows that rest only on a second-hand account are graded B2 and labelled second-hand in the sentence, and a row found to rest only on such an account is treated the same way. Material that cannot be supported by any public source is removed.</li>
   </ul>
 

@@ -8,9 +8,9 @@ import { anchor, letters } from '../src/lib/text.ts';
 import { claims } from '../src/data/claims.ts';
 import { states } from '../src/data/grades.ts';
 
-test('claims.csv: notice and response first, then the twelve data columns in their old order; a pending row is exported as the site shows it', () => {
+test('claims.csv: notice and response first, then the twelve data columns in their old order and the one-publisher column after them; a pending row is exported as the site shows it', () => {
   assert.deepEqual(CLAIMS_CSV_HEADER.slice(0, 2), ['notice', 'response']);
-  assert.deepEqual(CLAIMS_DATA_COLUMNS, ['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked', 'gradeNote', 'pending', 'stateShown']);
+  assert.deepEqual(CLAIMS_DATA_COLUMNS, ['id', 'topic', 'claim', 'state', 'grade', 'sources', 'caveat', 'page', 'checked', 'gradeNote', 'pending', 'stateShown', 'onePublisher']);
   assert.deepEqual(CLAIMS_CSV_HEADER.slice(2), CLAIMS_DATA_COLUMNS, 'the data columns keep their order after the new ones');
   const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
   const col = (name: string) => CLAIMS_CSV_HEADER.indexOf(name);

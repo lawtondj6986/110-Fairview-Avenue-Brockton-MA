@@ -197,7 +197,7 @@ const utilNav = [
 ];
 const current = (href: string) =>
   path === href ? 'page'
-  : href === '/reference/' && /^\/(glossary|law|guides|ledger|faq|sources|updates|named|briefing|tools)\//.test(path) ? 'true'
+  : href === '/reference/' && /^\/(glossary|law|guides|ledger|faq|sources|updates|named|responses|open-questions|briefing|tools)\//.test(path) ? 'true'
   : undefined;
 // Previous and next, for the record pages only, in reading order (recordOrder in src/config.ts).
 const seq = recordOrder;
@@ -341,7 +341,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
                 <h2 id="references">References<a class="anchor" href="#references" aria-hidden="true" tabindex="-1"></a></h2>
                 <p class="small muted sans">
                   Each source carries a reliability grade. See <a href="/methodology/">how sources are graded</a>.
-                  Entries marked “pending check” or “not yet checked” have not been re-read against the original; the rest were checked on the date shown in the source register.
+                  Entries marked “pending check” or “not yet checked” have not been compared with the text of the source; the rest were, with <a href="/transparency/#ai">AI tools</a>, on the date shown in the source register.
                 </p>
                 <ol class="full">
                   {order.map((id, i) => {
@@ -400,6 +400,8 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
               <li><a href="/ledger/">Claim ledger</a></li>
               <li><a href="/sources/">Full source register</a></li>
               <li><a href="/named/">People and bodies named</a></li>
+              <li><a href="/responses/">Who has responded</a></li>
+              <li><a href="/open-questions/">What is still not known</a></li>
               <li><a href="/reference/">Glossary, law explainers, guides and claim ledger</a></li>
               <li><a href="/tools/">Tools</a></li>
               <li><a href="/faq/">Questions and answers</a></li>
@@ -410,6 +412,8 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
             <h2 id="footer-standards">Standards</h2>
             <ul>
               <li><a href="/methodology/">How sources are graded</a></li>
+              <li><a href="/transparency/">How solid is this record?</a></li>
+              <li><a href="/transparency/#ai">How AI tools were used</a></li>
               <li><a href="/status/">Verification status</a></li>
               <li><a href="/updates/">Update log</a></li>
               <li><a href="/about/#corrections">Corrections policy</a></li>

@@ -1,0 +1,51 @@
+---
+/** What is still not known. Every question is an entry of src/data/open-questions.ts; the rules are at the top of that file. */
+import Base from '../layouts/Base.astro';
+import Callout from '../components/Callout.astro';
+import Cite from '../components/Cite.astro';
+import '../styles/record-basis.css';
+import { openQuestions } from '../data/open-questions';
+import { sortRowIds } from '../lib/rows';
+import { anchor } from '../lib/text';
+const topics = [...new Set(openQuestions.map((q) => q.topic))];
+---
+<Base
+  article={false}
+  title="What is still not known"
+  description="Open and unanswered questions about Harvard and Jeffrey Epstein that the sources read leave open: what the sources do say, why each question is open, and what kind of record would settle it."
+  eyebrow="Reference"
+  lede={`${openQuestions.length} questions about Harvard and Jeffrey Epstein that the sources read for this site leave open, with what those sources do say about each.`}
+  published="2026-12-28"
+  reviewed="2026-12-28"
+>
+  <Callout title="How a question comes to be here">
+    <p>
+      Each question arises from a gap that a source states, such as a report that says it could not fix a date, or
+      from a process that is still open. None is a suggestion about its answer, and an open question is not evidence
+      against anyone. Something not known to this site may be known to others.
+    </p>
+  </Callout>
+  <p>
+    Every statement here restates a row of the <a href="/ledger/">claim ledger</a>, where its limits are given. The record named under “What would
+    settle it” is a kind of document; this site does not say that it exists or that anyone is withholding it. The
+    places that could not be searched are listed under <a href="/transparency/#not-searched">How solid is this record?</a>
+  </p>
+
+  {topics.map((t) => (
+    <>
+      <h2 id={anchor(t)}>{t}</h2>
+      {openQuestions.filter((q) => q.topic === t).map((q) => (
+        <section class="oq full" id={q.id} aria-labelledby={`${q.id}-h`}>
+          <h3 id={`${q.id}-h`}>{q.question}</h3>
+          <dl>
+            <div><dt>What the sources say</dt><dd>{q.say}{q.sources.map((id) => <Cite id={id} />)}</dd></div>
+            {q.reply && <div><dt>What those concerned have said</dt><dd>{q.reply}{q.replySources?.map((id) => <Cite id={id} />)}</dd></div>}
+            <div><dt>Why it is open</dt><dd>{q.why}{q.whySources.map((id) => <Cite id={id} />)}</dd></div>
+            <div><dt>What would settle it</dt><dd>{q.settle}</dd></div>
+            <div><dt>Ledger rows</dt><dd class="row-refs">{sortRowIds(q.rows).map((id, i) => <>{i > 0 && ', '}<a class="row-id" href={`/ledger/#${id}`}>{id}</a></>)}</dd></div>
+          </dl>
+        </section>
+      ))}
+    </>
+  ))}
+</Base>
