@@ -134,5 +134,5 @@ Further messages risk becoming pressure.
 ## Keep a record
 
 File the invitation, the date sent, the channel used and any reply with the relevant rows of your
-claim ledger. If a response arrives after publication, add it promptly, note the addition in your
-update log, and change the page's review date.
+claim ledger. If a response arrives after publication, add it promptly and note the addition in your
+update log. Change the page's review date only if the whole page was read again against its sources.

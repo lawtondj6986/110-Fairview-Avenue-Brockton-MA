@@ -111,7 +111,7 @@ The statute is 5 U.S.C. § 552. Each agency has its own FOIA regulations and an 
 of released records, which is worth searching before filing. The Department of Justice issues
 government-wide guidance on the Act, and the government's central site, FOIA.gov, has a request
 portal. See the guides for a [request template](/guides/template-federal-foia-request/) and the
-[sources page](/sources/) for how this site uses released records.
+[methodology page](/methodology/#rules) for how this site uses released records.
 
 This page was compared with 5 U.S.C. §§ 551 and 552, 2 C.F.R. § 200.315(e) and the FOIA.gov
 questions page, as the text read on 23 December 2026 stands. Statements about practice, such as

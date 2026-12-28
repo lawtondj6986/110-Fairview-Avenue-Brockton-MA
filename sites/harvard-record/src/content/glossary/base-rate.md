@@ -20,6 +20,7 @@ a meeting request is routine in university life, and its presence in a file is w
 anything unusual.
 
 Base rates are often unknown, and a reference work should not invent them. The useful habit is to
-ask the question: compared with what? See `/comparison/` for context of that kind. A base rate does
-not explain away a specific documented fact. It calibrates how much weight an ambiguous one can
+ask the question: compared with what? This site gives no base rates. Its
+[comparison page](/comparison/) sets the records of three programs and institutions side by side, which
+is too few to show how common anything is. A base rate does not explain away a specific documented fact. It calibrates how much weight an ambiguous one can
 bear.

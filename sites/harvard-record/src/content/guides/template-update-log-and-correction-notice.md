@@ -91,7 +91,7 @@ Source:          [Source ID and pinpoint supporting the current text]
 Claims affected: [Claim IDs from the claim ledger]
 Also changed:    [tables, charts, summaries, downloads, other pages]
 Page review date
-changed to:      [YYYY-MM-DD]
+changed to:      [YYYY-MM-DD, or "not changed"]
 Entered by:      [initials]
 ```
 
@@ -131,7 +131,8 @@ source is the honest form. Do not quietly rewrite the page as though it had alwa
 
 - Put the notice on the affected page, either beside the corrected passage or in a clearly labeled
   section at the foot of the page.
-- Change the page's "last reviewed" or "last updated" date.
+- Change the page's "last updated" date. Change a "last reviewed" date only if the whole page was
+  read again against its sources.
 - Add the log entry on the same day. Link the log entry to the page and, if practical, the notice to
   the log.
 - If the same claim appeared on several pages, place a notice on each one and list all of them in a

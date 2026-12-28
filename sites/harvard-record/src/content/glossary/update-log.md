@@ -17,8 +17,9 @@ can see whether the site changed a statement and why. And it helps people who ci
 version understand what they were relying on.
 
 On this site, when a new public document appears it is added to the source register with a grade,
-the affected pages are revised, each page's "last reviewed" date is changed, and the change is
-recorded in the update log. Corrections follow the same path.
+the affected pages are revised, and the change is recorded in the [update log](/updates/). A page's
+"last reviewed" date is changed only when the page has been read again against its sources, so a page
+can carry a change later than that date. Corrections follow the same path.
 
 An update log has limits. It depends on the diligence of whoever maintains it and usually omits
 trivial edits such as typographical fixes. It complements, and does not replace, independent records

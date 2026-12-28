@@ -106,8 +106,8 @@ incomplete. A total "identified" in a review is the total found.
 
 ## What it cannot tell you
 
-- What the donor received in return, such as access, titles or recognition. See the [donor pathways
-  page](/donor-pathways/).
+- What the donor received in return, such as access, titles or recognition. See [the guide on what a
+  donor can and cannot buy](/guides/what-a-donor-can-and-cannot-buy/).
 - Why the gift was made or accepted.
 - Who knew about it.
 - Gifts that left no record, or records that were not searched.

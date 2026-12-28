@@ -24,4 +24,4 @@ personnel.
 Silence therefore has no evidentiary weight in either direction. It does not confirm a claim, and it
 does not rebut one. What it does establish is that the subject had an opportunity to respond. A
 careful account reports the non-response in neutral terms and draws no inference from it. See
-`/methodology/` for this site's practice.
+[Who has responded](/responses/) for this site's practice.

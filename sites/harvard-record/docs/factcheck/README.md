@@ -7,7 +7,7 @@ statutes or agency pages. This register lists every sentence that makes a checka
 (a number, date, dollar threshold, deadline, legal citation, recent change or absolute claim) and every
 external link. Work from the top: the list is ordered by risk, and law explainers weigh most.
 
-**Scope:** 518 files; 261 have something to check; 822 flagged statements; 132 links.
+**Scope:** 518 files; 261 have something to check; 823 flagged statements; 132 links.
 
 | Flag | Statements |
 |---|---|
@@ -16,10 +16,10 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | Percentage or rate | 15 |
 | Deadline or period | 20 |
 | Threshold or count | 16 |
-| Date or year | 243 |
+| Date or year | 244 |
 | Recent change (may be out of date) | 28 |
 | Absolute statement | 131 |
-| Other number | 659 |
+| Other number | 660 |
 
 | # | File | Group | Statements | Links | Risk |
 |---|---|---|---|---|---|
@@ -36,12 +36,12 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | 11 | [law/territorial-tax-incentive-programs](law/territorial-tax-incentive-programs.md) | Other | 11 | 2 | 253 |
 | 12 | [law/massachusetts-chapter-151b](law/massachusetts-chapter-151b.md) | Massachusetts | 25 | 2 | 229 |
 | 13 | [law/title-vi](law/title-vi.md) | Federal | 14 | 1 | 227 |
-| 14 | [law/title-ix-regulations](law/title-ix-regulations.md) | Federal | 14 | 1 | 224 |
-| 15 | [law/vawa-2013-clery-amendments](law/vawa-2013-clery-amendments.md) | Federal | 9 | 2 | 220 |
-| 16 | [law/state-attorney-general-oversight-of-charities](law/state-attorney-general-oversight-of-charities.md) | Other | 16 | 3 | 219 |
-| 17 | [law/phs-financial-conflict-of-interest-rules](law/phs-financial-conflict-of-interest-rules.md) | Federal | 13 | 1 | 218 |
-| 18 | [law/clery-act](law/clery-act.md) | Federal | 11 | 2 | 217 |
-| 19 | [law/sorna-sex-offender-registration](law/sorna-sex-offender-registration.md) | Federal | 11 | 2 | 214 |
+| 14 | [law/sorna-sex-offender-registration](law/sorna-sex-offender-registration.md) | Federal | 12 | 2 | 226 |
+| 15 | [law/title-ix-regulations](law/title-ix-regulations.md) | Federal | 14 | 1 | 224 |
+| 16 | [law/vawa-2013-clery-amendments](law/vawa-2013-clery-amendments.md) | Federal | 9 | 2 | 220 |
+| 17 | [law/state-attorney-general-oversight-of-charities](law/state-attorney-general-oversight-of-charities.md) | Other | 16 | 3 | 219 |
+| 18 | [law/phs-financial-conflict-of-interest-rules](law/phs-financial-conflict-of-interest-rules.md) | Federal | 13 | 1 | 218 |
+| 19 | [law/clery-act](law/clery-act.md) | Federal | 11 | 2 | 217 |
 | 20 | [law/higher-education-act-section-117](law/higher-education-act-section-117.md) | Federal | 11 | 1 | 206 |
 | 21 | [law/irc-501c3-tax-exemption](law/irc-501c3-tax-exemption.md) | Federal | 13 | 2 | 199 |
 | 22 | [law/massachusetts-public-records-law](law/massachusetts-public-records-law.md) | Massachusetts | 27 | 3 | 198 |

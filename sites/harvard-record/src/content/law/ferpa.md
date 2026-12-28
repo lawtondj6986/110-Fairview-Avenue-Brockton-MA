@@ -106,7 +106,7 @@ hidden.
 
 The statute is 20 U.S.C. § 1232g. The regulations are at 34 C.F.R. Part 99, with the definitions in
 § 99.3 and the exceptions in § 99.31. See the [glossary](/glossary/) for related terms and the
-[sources page](/sources/) for how this site treats records.
+[methodology page](/methodology/) for how this site treats records.
 
 This page was compared with 20 U.S.C. § 1232g and 34 C.F.R. Part 99, and with 34 C.F.R. § 668.46(l)
 for the Clery point, as the text read on 23 December 2026 stands. The statement about the 2002

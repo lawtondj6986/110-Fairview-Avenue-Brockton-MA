@@ -20,6 +20,8 @@ publication, such as letters, corrections or an added statement.
 
 For a reference work that draws on published sources, the equivalent duty is to include responses
 and denials that are on the record, and to update entries when a new response appears. This site's
-editorial rules require that. Reporting a reply does not mean endorsing it, and it does not require
+editorial rules require that for the responses found in the sources read. The page
+[Who has responded](/responses/) gives a selection, and says whether this site has itself asked
+anyone for a response. Reporting a reply does not mean endorsing it, and it does not require
 giving every statement equal weight regardless of evidence. "Did not respond" and "declined to
 comment" also carry no implication of admission.

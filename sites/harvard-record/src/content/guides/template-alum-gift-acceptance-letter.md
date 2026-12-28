@@ -15,8 +15,8 @@ people they hope will give.
 
 This template is a courteous request for information about policy. It does not allege anything. A
 private university has no general legal duty to answer, so the letter relies on clarity and
-goodwill. For background on how gifts reach a university, see the [donor pathways
-page](/donor-pathways/), and for terms used here, see the [glossary](/glossary/).
+goodwill. For background on how gifts reach a university, see [the guide on how a gift
+moves](/guides/primer-how-a-gift-moves/), and for terms used here, see the [glossary](/glossary/).
 
 ## Before you write
 

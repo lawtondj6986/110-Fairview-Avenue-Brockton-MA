@@ -9,9 +9,9 @@ checked: "2026-12-28"
 
 Use this letter when a publisher has stated something that a document shows to be wrong, such as a
 date, a figure, a name, a title or an attribution. It works for news outlets, institutional
-websites, reference sites and independent researchers, including this site. It is designed for
-factual errors. It is not suited to disagreements about emphasis or opinion, and it is not a legal
-demand.
+websites, reference sites and independent researchers. How to reach this site is set out on its
+[about page](/about/#corrections). The letter is designed for factual errors. It is not suited to
+disagreements about emphasis or opinion, and it is not a legal demand.
 
 ## Before you write
 

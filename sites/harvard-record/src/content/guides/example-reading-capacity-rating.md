@@ -59,11 +59,12 @@ The same investigation reported other entries. Ledger G-19 records that, accordi
 Harvard mailed Epstein annual endowment updates from December 2009 to November 2018, sent him
 campaign invitations in early 2013 and a campaign document in September 2014, and that the records
 do not show that Harvard accepted any new gift from him after President Faust, in 2008, barred
-officials from soliciting money from him [@crimson-2026-hms-rating]. Its caveat: one joint investigation.
+officials from soliciting money from him [@crimson-2026-hms-rating]. Its caveat begins: one joint investigation.
 
 These are mailings and invitations. They are not gifts, and the row ends, like D-08, with a
-limit on gifts. The first edition of this example said the rating was "not a solicitation." The current caveat
-does not use that word, and this example no longer does. What the row supports is narrower and more
+limit on gifts. The caveat adds that a Harvard spokesperson declined to
+comment on the records, and that the database entry described the 2014 mailing as "part of an ongoing
+stewardship and cultivation strategy". What the row supports is narrower and more
 exact: specific items were sent on specific dates, and no new gift is shown.
 
 ## Step 5: set the rating beside the gift record, carefully
@@ -89,8 +90,8 @@ like.
 Ledger F-06 records that STAT reported that Epstein made a donation of unrestricted funding to
 George Church's laboratory from 2005 to 2007 [@stat-2019-church], and that a footnote of Harvard's
 2020 report gives $686,000 as the total of Epstein's earlier gifts in support of Professor Church's
-work [@harvard-2020-report]. Its caveat records that an earlier edition withdrew that figure because
-no source then read stated it, and restored it when the report was read. A withdrawn figure is not
+work [@harvard-2020-report]. Its caveat says the report does not date those gifts or say how
+many there were. Its history line records that the figure, once withdrawn, was restored when the report was read. A withdrawn figure is not
 used again until a source that can be read states it.
 
 [Ledger D-02](/ledger/#D-02) records that Harvard's 2020 report found that between 2010 and 2015

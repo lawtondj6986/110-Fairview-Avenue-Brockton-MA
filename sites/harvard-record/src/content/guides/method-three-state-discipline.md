@@ -47,8 +47,8 @@ Work one claim at a time. For each, ask three questions in order.
 
 Then split compound claims. "A donor funded a research program that produced three papers" contains
 at least three claims: that money was offered, that money arrived, and that the papers resulted from
-it. Each part gets its own state. It is common for the first to reach official finding, the second to be
-documented activity, and the third to be stated intent or nothing on record.
+it. Each part gets its own state. The first may be no more than stated intent, the second may be
+documented activity or an official finding, and the third is often nothing on record.
 
 ## Words that match each state
 

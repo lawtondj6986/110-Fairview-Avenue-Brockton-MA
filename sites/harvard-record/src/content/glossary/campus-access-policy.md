@@ -23,4 +23,6 @@ In practice, access decisions are local. A department or a principal investigato
 a card or admit a guest without review by any central office. No single list may exist of who could
 enter a given building. A policy also describes what should happen, not what did. Establishing a
 person's actual presence requires other evidence, such as card records, visitor logs, correspondence
-or witness accounts. See `/campus-safety/` for related material on this site.
+or witness accounts. See the page on the
+[Program for Evolutionary Dynamics](/program-for-evolutionary-dynamics/#access) for related material on
+this site.

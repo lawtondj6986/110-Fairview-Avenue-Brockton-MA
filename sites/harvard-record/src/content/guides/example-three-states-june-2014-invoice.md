@@ -35,8 +35,8 @@ state. The ledger does this in two rows.
 
 [Ledger G-03](/ledger/#G-03) records that the invoice included an initial $2,000, made up of $1,000
 to sequence the exome and $1,000 to sequence fibroblasts, and that Epstein's staff sent a $2,000
-check the same day [@cnn-2026-thakuria]. [Ledger G-04](/ledger/#G-04) records that the same invoice
-priced further projects to a total of $193,400, including a $160,000 item called "The Venus
+check the same day [@cnn-2026-thakuria]. [Ledger G-04](/ledger/#G-04) records that the
+projects on the invoice would have cost $193,400 in all, including a $160,000 item called "The Venus
 Project," and that CNN did not find a record of Epstein paying for them [@cnn-2026-thakuria].
 
 The ledger does not say whether the $193,400 total includes the initial $2,000. This example
@@ -93,8 +93,8 @@ The state should be visible in the verb, not only in a label beside the sentence
 
 - For the sequencing: "CNN reported that Epstein's staff sent a $2,000 check the same day, and the
   physician confirmed a check for that amount. CNN does not say whether results were delivered."
-- For the proposals: "The same invoice priced further projects to a total of $193,400. CNN did not
-  find a record of Epstein paying for them." The verb "priced" describes what the document does.
+- For the proposals: "CNN reported that the projects on the invoice would have cost $193,400 in all. It
+  did not find a record of Epstein paying for them." The words "would have cost" describe a price.
 - Avoid any sentence that describes the priced items as a project that took place, or that gives
   $193,400 as an amount spent. Both would move a proposal up a state with no source for the move.
 - Avoid the opposite error as well. "The further work was never done" turns CNN's statement about

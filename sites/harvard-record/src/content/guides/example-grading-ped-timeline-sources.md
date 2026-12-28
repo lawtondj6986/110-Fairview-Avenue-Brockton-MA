@@ -56,9 +56,9 @@ Some details of the report are not in the cover letter. While the site had them 
 reporting, those rows were A2 even though the underlying document is official.
 
 Ledger A-02 records that, before 2017, Martin Nowak, the Program's director, had authorized the
-Program to give Epstein and his assistants proximity cards, and that the Program also gave them the
-keypad code and a key to an individual office [@harvard-2020-report]. The row was A2 when it rested
-on Harvard Magazine's quotation. It is now A1. The caveat still says that the report framed this as
+Program to give Epstein and his assistants proximity cards, and that it also gave them the keypad
+code; they also had a key to an individual office [@harvard-2020-report]. The row was A2 when it rested
+on Harvard Magazine's quotation. It is now A1. The caveat says the report framed this as
 an apparent circumvention of access rules for the Faculty to assess.
 
 Ledger A-03 records that the Program informally described one office as "Jeffrey's Office"
@@ -111,15 +111,14 @@ it asserts.
 In Ledger A-07, Inside Higher Ed reported that a search for Professor Nowak
 returns more than 4,000 documents in the Justice Department database, and Harvard Magazine reported
 that his name appears more than 8,000 times in the released files [@ihe-2026-names]. Both sources
-are A2, but the caveat limits the claim: two outlets, two units, and neither gives a number
-of distinct messages or describes content.
+are A2, but the caveat limits the claim: two units, no number of distinct messages, and counts that
+say nothing about content. He did not respond to Inside Higher Ed's request for comment.
 
 ## Step 6: grade around an error in a source
 
 A source can be reliable in general and wrong on one point. The register notes that one 2026 Harvard
 Magazine article misdates the first leave, and that a Crimson photo caption misstates the visit
-count. The site does not downgrade the articles; it does not use them for those points, and the register
-says so.
+count. The site does not use the articles for those points.
 
 ## What the grades do not say
 

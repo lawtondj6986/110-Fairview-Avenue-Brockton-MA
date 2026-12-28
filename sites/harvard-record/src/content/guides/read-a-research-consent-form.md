@@ -111,5 +111,6 @@ rules require statements on several of them.
   that waives a participant's legal rights.
 
 This guide explains a type of document and is not advice about any particular study. See the [Common
-Rule explainer](/law/common-rule/), and this site's [DNA and genetics page](/dna-genetics/) covers
-related background.
+Rule explainer](/law/common-rule/), the [explainer on genetic information and health
+insurance](/law/gina-title-i/), and [the guide on how a genetic sample becomes
+data](/guides/primer-genetic-sample-to-data/).

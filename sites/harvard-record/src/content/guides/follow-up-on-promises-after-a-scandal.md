@@ -120,4 +120,5 @@ deadline, evidence found, evidence source and date, status, date last checked. U
 twice a year.
 
 This site's [sources page](/sources/) follows the same discipline of dated entries tied to
-documents, and the [methodology page](/methodology/) explains the labels used.
+documents, its [open questions page](/open-questions/) lists what the sources leave unanswered, and
+the [methodology page](/methodology/) explains the labels used.

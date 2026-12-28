@@ -24,19 +24,19 @@ Laid out by date, the items in the current ledger are these.
   the budget. The Crimson wrote that he did not respond to its requests for comment.
 - By summer 2013. A physician, whom the Medical School page names once, told CNN that Epstein was enrolled in the Personal Genome Project
   as a research subject, and STAT reported that released documents showed he had been a participant
-  (Ledger G-12) [@cnn-2026-thakuria]. Documented activity.
-- Summer 2013. STAT reported that a push to prioritize his sample led to what it called "a crisis
-  in Church's lab", and that internal pushback stopped any special treatment (Ledger G-01)
-  [@stat-2026-tissue]. Documented activity. The article was read only in part, and that part does
-  not say who asked for priority. In an excerpt published by the Boston Globe, Professor Church
+  (Ledger G-12) [@cnn-2026-thakuria] [@stat-2026-mystery]. Documented activity.
+- Summer 2013. STAT reported that the project's director of research headed for the exit on learning
+  that a sample being pushed for priority was his, "setting off a crisis in Church's lab", and that
+  internal pushback stopped any special treatment (Ledger G-01) [@stat-2026-tissue]. Documented
+  activity. The article was read only in part, and that part does not name who asked for priority. In an excerpt published by the Boston Globe, Professor Church
   verified the details of the incident and clarified that he had not personally pushed for special
   treatment (Ledger G-23) [@globe-2026-church-tissue].
 - 2013. STAT reported that cell lines containing his DNA were created as part of the same study
   (Ledger G-02) [@stat-2026-mystery]. Documented activity, from one outlet, read only in part.
 - June 2014. An invoice from the physician included an initial $2,000 for exome and fibroblast
   sequencing, and Epstein's staff sent a $2,000 check the same day ([Ledger G-03](/ledger/#G-03))
-  [@cnn-2026-thakuria]. Documented activity. CNN does not say whether results were delivered. The
-  same invoice priced further projects to a total of $193,400, and CNN did not find a record of
+  [@cnn-2026-thakuria]. Documented activity. CNN does not say whether results were delivered. CNN
+  said the projects on the invoice would have cost $193,400 in all, and did not find a record of
   Epstein paying for them (Ledger G-04). Stated intent.
 - March 2017. SFGate reported that Epstein's former executive assistant ordered several 23andMe kits
   from Amazon as gifts, and that it is unclear who received them (Ledger G-15) [@sfgate-2026-kits].

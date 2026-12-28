@@ -112,5 +112,5 @@ problem came to light describes the intended future, not the past.
 - Treating the absence of a public policy as proof that none exists. Many are internal. Asking for
   it is reasonable.
 
-This site's [donor pathways page](/donor-pathways/) describes the routes by which money and access
-can move, and the [glossary](/glossary/) defines fundraising terms.
+The [guide on how a gift moves](/guides/primer-how-a-gift-moves/) describes the usual steps from first
+conversation to use of the money, and the [glossary](/glossary/) defines fundraising terms.

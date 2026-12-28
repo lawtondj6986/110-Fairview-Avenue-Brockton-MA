@@ -23,5 +23,5 @@ scholars and being able to cite a university connection can confer credibility, 
 whether any decision was affected. Access also creates the conditions for informal influence,
 because people tend to accommodate those they know and depend on. A careful account therefore states
 what the record shows at each level: that contact occurred, that a privilege was granted, or that a
-specific decision was changed. See `/donor-pathways/` and `/methodology/` for how this site applies
-the distinction.
+specific decision was changed. See `/donor-pathways/` and
+`/program-for-evolutionary-dynamics/` for how this site applies the distinction.

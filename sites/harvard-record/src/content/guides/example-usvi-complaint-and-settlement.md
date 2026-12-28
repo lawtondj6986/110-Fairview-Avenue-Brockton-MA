@@ -105,9 +105,9 @@ operating program that joins the DNA-related items, a statement of absence acros
 
 The style guide asks for a denial or response in the same paragraph as the allegation it answers.
 The release carries no statement from the defendants, and the caveat on V-04 says so. The site's
-[index of names](/named/) lists no response for the company. This example therefore cannot quote
-one. It says that none is recorded in the document read, which is different from saying that none
-was made. If a response is found, it belongs beside the allegation.
+[index of names](/named/) says that no published response from the company was found in the pages
+read, which were searched for one on 28 December 2026. This example therefore cannot quote one. It
+says that none was found, which is different from saying that none was made. If a response is found, it belongs beside the allegation.
 
 ## What the page can say
 

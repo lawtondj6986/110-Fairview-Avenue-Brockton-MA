@@ -143,5 +143,5 @@ notes on provenance make the gap easy to show.
 For working techniques, see [working with large document
 releases](/guides/method-large-document-releases/), [how to read a redacted
 document](/guides/read-a-redacted-document/) and [how to read a released
-email](/guides/read-a-released-email/). The site's [methodology](/methodology/) and
-[sources](/sources/) pages describe how this site handles releases.
+email](/guides/read-a-released-email/). The site's [methodology](/methodology/) says how
+it cites released documents, and its page on [document releases](/document-releases/) shows this in use.

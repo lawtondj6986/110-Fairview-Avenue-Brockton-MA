@@ -104,8 +104,7 @@ The statute is at 42 U.S.C. §§ 2000d to 2000d-7. The Department of Education's
 C.F.R. Part 100. Other agencies have their own. Under Executive Order 12250 the Attorney General
 coordinates enforcement across agencies, and the Department of Justice publishes Title VI guidance
 on its website. See the [Title IX](/law/title-ix/) and
-[Title VII](/law/title-vii/) explainers, and the [comparison page](/comparison/) for how this site
-sets different frameworks side by side.
+[Title VII](/law/title-vii/) explainers.
 
 This page was compared with 42 U.S.C. §§ 2000d to 2000d-7, 34 C.F.R. Part 100 and 28 C.F.R. §
 42.104, as the text read on 23 December 2026 stands. The statements about Supreme Court decisions

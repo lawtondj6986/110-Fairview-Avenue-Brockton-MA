@@ -147,9 +147,10 @@ gift.
 - Portfolio and pipeline reports: summaries prepared for managers and leadership.
 
 All of these are internal. They become visible mainly through litigation, investigations, document
-releases or leaks. The site's [methodology](/methodology/) says that the site uses public sources
-only, and the guide on [reading a released email](/guides/read-a-released-email/) covers the
-related problem of correspondence.
+releases or leaks. The site's [methodology](/methodology/) says that the site holds no leaked
+documents, and that where published reporting describes internal records an outlet obtained, the
+sentence names the outlet. The guide on [reading a released email](/guides/read-a-released-email/)
+covers the related problem of correspondence.
 
 ## Questions worth asking
 

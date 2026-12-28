@@ -24,7 +24,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Recent change (may be out of date)
    - [ ] Confirmed. Source: ______
 
-4. "No response is on the public record as of [date]" in place of "They never responded".
+4. "We found no public record of a response as of [date]" in place of "They never responded".
    - Flags: Recent change (may be out of date), Absolute statement
    - [ ] Confirmed. Source: ______
 

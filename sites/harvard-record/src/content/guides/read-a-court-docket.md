@@ -118,4 +118,4 @@ and is not in itself a sign of anything improper.
 - Reading a terminated party as having won. Parties are terminated for many reasons, including
   settlement and voluntary dismissal.
 
-Terms such as motion, order and stipulation are defined in the [glossary](/glossary/).
+Terms such as docket, motion to dismiss and sealed record are defined in the [glossary](/glossary/).

@@ -70,7 +70,7 @@ Prefer the first-person, limited form.
 - "We found no record of..." in place of "There is no record of...".
 - "The report does not address..." in place of "The report found no evidence of...", unless the
   report itself says it looked and found none.
-- "No response is on the public record as of [date]" in place of "They never responded".
+- "We found no public record of a response as of [date]" in place of "They never responded".
 - "The filing does not name..." in place of "They were not involved".
 
 Distinguish between a source that is silent and a source that reports a negative. "The review does

@@ -85,7 +85,8 @@ Template wording for notices and log entries is in the
 ## Where the notice goes
 
 Place the notice on the page where the error appeared, close to the corrected passage or at the foot
-of the page, and change the page's "last reviewed" or "last updated" date. Also record it in a
+of the page, and change the page's "last updated" date. Change a "last reviewed" date only if the
+whole page was read again against its sources. Also record the correction in a
 central update log, so that a reader can see every change in one place. This site records each
 change in its update log and describes the process on the [methodology page](/methodology/).
 

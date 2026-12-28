@@ -48,8 +48,8 @@ between 1998 and 2006 and four further gifts totalling $736,000 [@harvard-2020-r
 ### Step 3: choose a figure and give the reason
 
 The site uses $9,179,000 and 1998 to 2007, because that is the statement of the people who counted
-the gifts. It does not hide the other wording. The caveat carries "$9.1 million" between 1998 and
-2008 wherever the total appears, attributed to the President's letter.
+the gifts. It does not hide the other wording. The row gives "$9.1 million" between 1998 and
+2008 beside it, attributed to the President's letter.
 
 The site does not claim to know why the two wordings differ. No source read explains it, so the page
 states both and stops.

@@ -103,8 +103,9 @@ conduct for which there was no conviction.
 ## Where to read it
 
 The Act is at 34 U.S.C. § 20901 and the sections that follow. The Attorney General issues guidelines
-and regulations under § 20912(b). See the [campus safety page](/campus-safety/) and the
-[glossary](/glossary/) on this site.
+and regulations under § 20912(b). For a conviction and
+registration described on this site, see the [page on the years before 2008](/before-2008/#arrest). For
+terms, see the [glossary](/glossary/).
 
 This page was compared with 34 U.S.C. §§ 20901 to 20927, 20941 and 20945, 18 U.S.C. § 2250 and 20
 U.S.C. § 1092(f)(1)(I), as the text read on 23 December 2026 stands. The statements about state and

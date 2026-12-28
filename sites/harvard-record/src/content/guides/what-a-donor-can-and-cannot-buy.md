@@ -105,4 +105,5 @@ limited, and presence of contact does not by itself show that anything improper 
 - Treating a meeting or a photograph as proof of a transaction.
 - Overlooking gifts made to individual faculty or labs because the central office reported nothing.
 
-This site's [donor pathways page](/donor-pathways/) maps these routes in more detail.
+The [guide to how campus access works](/guides/primer-campus-access/) covers affiliations, visiting
+titles and building access in more detail.

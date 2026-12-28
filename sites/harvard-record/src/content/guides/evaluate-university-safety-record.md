@@ -110,5 +110,5 @@ None of these proves a problem. Each is a reason to ask the institution directly
   institution has committed to do.
 - Relying on a single year.
 
-This site's [campus safety](/campus-safety/) and [comparison](/comparison/) pages show how these
-kinds of documents are used in practice, and the [glossary](/glossary/) defines the terms.
+This site's [campus safety](/campus-safety/) page shows how these kinds of documents are used in
+practice, and the [glossary](/glossary/) defines the terms.

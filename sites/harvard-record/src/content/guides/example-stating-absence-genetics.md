@@ -32,14 +32,14 @@ site's reading, not the world and not the articles.
 
 [Ledger L-03](/ledger/#L-03) has the same form. None of the sources read for the page alleges a
 violation of the Genetic Information Nondiscrimination Act in connection with this material, and the
-caveat adds that no source addresses the Act at all.
+caveat adds that, of those sources, only the Act's own text mentions it.
 
 ## Step 3: an absence the source itself states
 
 Some absences are not the site's. A source reports them, and the site attributes them.
 
-[Ledger G-04](/ledger/#G-04) records that the June 2014 invoice priced further projects to a total
-of $193,400, including a $160,000 item called "The Venus Project," and that CNN did not find a
+[Ledger G-04](/ledger/#G-04) records that the projects on the June 2014 invoice would have cost
+$193,400 in all, including a $160,000 item called "The Venus Project," and that CNN did not find a
 record of Epstein paying for them [@cnn-2026-thakuria]. The row is stated intent. Its caveat fixes
 the scope of CNN's statement: it is about payment, not performance. The same caveat adds the account
 of the physician who sent the invoice: he said the Venus project had no funding and no research.
@@ -57,9 +57,9 @@ did not find a record" is for CNN's.
 Two STAT articles in this material are for subscribers, and the site read only their opening
 paragraphs. That produces a third kind of absence, which is really a limit on the reader.
 
-Ledger G-01 records that STAT reported that in summer 2013 a push to prioritize Epstein's Personal
-Genome Project sample led to what it called "a crisis in Church's lab", and that internal pushback stopped
-any special treatment [@stat-2026-tissue]. The caveat says the article was read only in part, and
+Ledger G-01 records that STAT reported that in summer 2013 the Personal Genome Project's director of
+research headed for the exit on learning that a sample being pushed for priority was Epstein's, "setting
+off a crisis in Church's lab", and that internal pushback stopped any special treatment [@stat-2026-tissue]. The caveat says the article was read only in part, and
 that the visible text and an excerpt published by the Boston Globe say only that another member of
 the team was pushing to prioritize the sample, without naming that person.
 
@@ -72,9 +72,8 @@ Epstein to receive any special treatment within his study [@globe-2026-church-ti
 
 [Ledger G-02](/ledger/#G-02) is similar. STAT reported that cell lines containing Epstein's DNA were
 created in 2013 as part of the Personal Genome Project [@stat-2026-mystery], and the subheading of
-another STAT article says the whereabouts of the cells are a mystery [@stat-2026-tissue]. That is STAT's description of the state of
-knowledge. It does not mean the cells were destroyed, kept or used, and a sentence that implied any
-of those would add a fact.
+another STAT article calls the whereabouts of his "skin cells" a mystery [@stat-2026-tissue]. It does not
+say "cell lines", and it does not mean the cells were destroyed, kept or used.
 
 ## Step 5: an absence in the copy that was read
 
@@ -107,7 +106,7 @@ Forms that work:
 - "None of the sources read for this page reports a separate database, a research output or an
   operating program that joins the items."
 - "The invoice priced further projects. CNN did not find a record of Epstein paying for them."
-- "The visible text does not say who asked for the sample to be prioritized."
+- "The visible text does not name the person who asked for the sample to be prioritized."
 
 Forms to avoid: "There is no database" overstates the search. "Notably, no output has surfaced"
 hints that the absence is meaningful without saying why. "The further work was never done" turns a

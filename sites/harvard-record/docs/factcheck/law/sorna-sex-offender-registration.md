@@ -5,12 +5,12 @@
 **File:** `src/content/law/sorna-sex-offender-registration.md`  
 **Page:** `/law/sorna-sex-offender-registration/`  
 **Group:** Federal  
-**Risk score:** 214
+**Risk score:** 226
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (11)
+## Statements to check (12)
 
 1. The Sex Offender Registration and Notification Act (SORNA) is Title I of the Adam Walsh Child Protection and Safety Act of 2006.
    - Flags: Date or year, Other number
@@ -52,7 +52,11 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-11. This page was compared with 34 U.S.C. §§ 20901 to 20927, 20941 and 20945, 18 U.S.C. § 2250 and 20 U.S.C. § 1092(f)(1)(I), as the text read on 23 December 2026 stands.
+11. For a conviction and registration described on this site, see the page on the years before 2008.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+12. This page was compared with 34 U.S.C. §§ 20901 to 20927, 20941 and 20945, 18 U.S.C. § 2250 and 20 U.S.C. § 1092(f)(1)(I), as the text read on 23 December 2026 stands.
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 

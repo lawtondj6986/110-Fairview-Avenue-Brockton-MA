@@ -50,8 +50,8 @@ The strongest checks come from outside the document.
   exists or that its contents are accurate. Two sources who both saw the same leaked copy are not
   independent of each other.
 - The purported author or recipient. Reporters often ask the person or office that supposedly
-  created the document whether it is genuine. A refusal to deny can be informative; a denial must be
-  weighed.
+  created the document whether it is genuine. A refusal to answer does not confirm
+  the document; a denial must be weighed and reported.
 - Related records. A document referring to a meeting can be checked against calendars, travel
   records or other documents.
 

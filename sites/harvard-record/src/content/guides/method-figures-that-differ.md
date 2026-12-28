@@ -96,8 +96,8 @@ Keep qualifiers. If the source says "approximately", so do you. Do not convert "
 "9,000,000".
 
 Remember the evidence state as well. A pledged amount is stated intent. A received amount is
-documented activity. A total confirmed by an official review is closer to official finding.
-Different figures for "the gift" sometimes differ exactly along this line.
+documented activity. A total found by an official review, which you have read, is an official
+finding. Different figures for "the gift" sometimes differ exactly along this line.
 
 ## Record the discrepancy
 

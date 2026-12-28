@@ -52,7 +52,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-11. See the guide to reading a Form 990 for a walk through a return and the sources page for how this site cites filings.
+11. See the guide to reading a Form 990 for a walk through a return.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

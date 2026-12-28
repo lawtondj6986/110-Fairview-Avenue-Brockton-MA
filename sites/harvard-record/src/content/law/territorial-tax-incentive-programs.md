@@ -91,8 +91,10 @@ to qualifying income from sources within the territory, earned by a genuine resi
 The federal provisions are 26 U.S.C. § 932 (Virgin Islands coordination), § 933 (Puerto Rico source
 income), § 934 (limits on reduction of Virgin Islands tax) and § 937 (residence and source rules),
 with regulations under each, including 26 C.F.R. §§ 1.937-1 to 1.937-3. The incentive programs
-themselves are in territorial statutes and agency rules. See the [donor pathways
-page](/donor-pathways/) and the [glossary](/glossary/) on this site.
+themselves are in territorial statutes and agency rules. For a settled case in which a
+territory's government alleged misrepresentations about qualifying for such benefits, see the
+[DNA and genetics page](/dna-genetics/#southern-trust). The government's release reports no court
+ruling on the allegation. See also the [glossary](/glossary/).
 
 This page was compared with 26 U.S.C. §§ 932, 933, 934, 937, 6688 and 861(a)(3), as the text read on
 23 December 2026 stands. No territorial statute was read. The statements about territorial programs,

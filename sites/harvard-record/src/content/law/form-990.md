@@ -106,7 +106,9 @@ The filing requirement is in 26 U.S.C. § 6033 and the public inspection rule is
 its schedules and their instructions are on the Internal Revenue Service website, and the
 instructions are the best guide to what each line means. Returns can be found through the Service's
 Tax Exempt Organization Search. See [the guide to reading a Form 990](/guides/read-a-form-990/) for
-a walk through a return and the [sources page](/sources/) for how this site cites filings.
+a walk through a return. This site has not itself read a tax filing for its record pages. Where it
+reports what one says, it relies on a news report. See
+[what could not be searched](/transparency/#not-searched).
 
 This page was compared with 26 U.S.C. §§ 6033, 6104, 6065, 6652(c) and 6685 and with the Internal
 Revenue Service instructions for Form 990 and for Schedules D, J, L and R, as the text read on 23
