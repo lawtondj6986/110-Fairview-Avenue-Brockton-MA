@@ -11,16 +11,17 @@ parts. Its best-known statement is a 1966 document on the government of colleges
 formulated jointly by the American Association of University Professors and two national
 associations representing institutions and governing boards.
 
-Under the usual division, the governing board holds final legal authority and oversees finances and
-the presidency. The president and administration manage operations. The faculty has primary
-responsibility for curriculum, methods of instruction, research, standards for degrees, and the
-appointment, promotion and tenure of faculty. On those academic matters, the board and president are
-expected to defer to faculty judgment except in rare cases and for stated reasons. Faculty take part
-through senates, councils and committees.
+The Supreme Court described the arrangement in NLRB v. Yeshiva University (1980). It said that
+authority in a typical mature private university is divided between a central administration and one
+or more collegial bodies. In that case the faculty of each school in effect set the curriculum,
+grading and admission standards, and also made recommendations on hiring, promotion and tenure. The
+central administration made the final decision and followed most of those recommendations. Faculty
+take part through meetings, committees and senates.
 
-Shared governance is a custom and a set of institutional rules, not generally a legal requirement,
-and legal authority remains with the board. Its scope is also narrower than the name suggests.
-Fundraising, gift acceptance, investment, legal affairs and campus security have traditionally been
-administrative functions with little or no faculty role. Faculty may therefore have no say in which
-donors an institution courts, even when a gift affects an academic program. Some institutions have
-added faculty members to gift review committees in response to that gap.
+Shared governance rests on tradition and on each institution's rules. The Supreme Court said in 1984
+that it had never recognized a constitutional right of faculty to take part in academic
+policymaking. At a public university, state rules may assign the faculty a role. Under the rules of
+one public university in Ohio, for example, the university senate sets educational and academic
+policies by delegation from the faculty, subject to the authority of the board of trustees (Ohio
+Admin. Code 3335-5-41). Whether faculty have a say in fundraising or gift acceptance depends on the
+institution, so check its own policy.

@@ -1,25 +1,31 @@
 ---
 term: "General counsel"
-short: "The university's chief lawyer, whose office advises its officers and board, manages litigation and oversees or conducts internal legal reviews."
+short: "A university's chief legal advisor, who advises its president, governing board and officers. The reporting line and the duties of the office can differ between universities."
 category: "University governance"
 aliases: ["Office of the general counsel", "OGC", "University counsel", "Chief legal officer"]
 related: ["general-counsel-report", "independent-investigation", "internal-and-external-review", "governing-board", "gift-agreement", "records-retention-policy"]
+checked: "2026-12-28"
 ---
 
-The general counsel is the senior lawyer employed by a university. The office of the general counsel
-(often abbreviated OGC) is the in-house legal department, staffed by attorneys who specialize in
-areas such as employment, research, real estate, tax and student affairs.
+The general counsel is the senior lawyer for a business or other organization. In a university, that
+means advising the president, the governing board and the officers on legal matters. This entry
+draws on the published rules of two public universities in Ohio, where the general counsel is the
+chief legal advisor to the president and the board of trustees.
 
-The general counsel usually reports to the president and has a direct line to the governing board.
-The office advises on policy, reviews contracts and unusual gift agreements, responds to subpoenas
-and government inquiries, supervises outside law firms, and guides the handling of complaints and
-investigations. When a serious matter arises, the office commonly directs the preservation of
-records and decides, with leadership, whether a review will be done internally or by an outside
-firm.
+Reporting lines differ. At one of the two, the general counsel reports to both the board and the
+president (Ohio Admin. Code 3335-1-03). At the other, the general counsel reports directly to the
+president and, as legal counsel to the board, to its chairman (Ohio Admin. Code 3359-7-01). The
+second rule also describes the work of the office. It represents the university in litigation or
+oversees those who do. It reviews contracts and policies, and advises on employment, student,
+property and patent matters. It assists with compliance reviews by government agencies, and conducts
+inquiries as the board directs. At these public universities the state attorney general also has a
+role. Arrangements elsewhere can differ.
 
-The general counsel's client is the institution, not any individual employee, student or official.
-That shapes everything the office does. Its advice is typically covered by attorney-client
-privilege, which belongs to the institution and allows it to keep legal communications confidential.
-As a result, much of what the office knows and writes is never made public unless the institution
-chooses to waive privilege. The office is also not neutral in a dispute. Its duty is to protect the
-institution's legal interests, which usually but not always align with full public disclosure.
+A lawyer employed by an organization represents the organization, acting through its authorized
+officers and others. Those individuals are not, by that fact, the lawyer's clients. This is the rule
+on organizational clients in the lawyers' conduct rules (Pennsylvania's Rule 1.13 is one version),
+which also allows the lawyer to represent an individual, subject to the conflict-of-interest rules.
+The Supreme Court has said that the attorney-client privilege attaches to corporations as well as to
+individuals. In a 1985 case it recorded, as a point the parties agreed on, that the power to waive a
+solvent corporation's privilege rests with its management. The privilege protects communications
+with the lawyer. It does not protect the underlying facts.

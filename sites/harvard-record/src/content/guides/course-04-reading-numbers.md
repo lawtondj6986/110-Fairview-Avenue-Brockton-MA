@@ -22,8 +22,9 @@ different figures for what seems to be the same thing.
 ## Four questions for any figure
 
 What is being counted? Find the unit. A fundraising total may count cash received, new pledges, or
-both. A crime table counts reports that met a legal definition, not people, not convictions and not
-complaints of every kind. A survey figure counts responses. If you cannot state the unit in a few
+both. A campus crime table mostly counts reports that met a legal definition, not people, not
+convictions and not complaints of every kind. Its liquor, drug and weapons figures count arrests and
+disciplinary referrals. A survey figure counts responses. If you cannot state the unit in a few
 words, you do not yet understand the number.
 
 Over what period? Universities use at least three years. Crime statistics under campus safety law
@@ -48,10 +49,10 @@ own policy. The same underlying facts can properly yield different numbers under
 Safety figures cause the most confusion, because three different things are measured and all are
 called "the numbers".
 
-A reported-crime statistic counts reports made to certain officials, in certain places, that fit
-certain definitions. A case count from a conduct or civil-rights office counts matters that the
-office opened or resolved under its own procedures. A survey estimate of prevalence measures how
-many respondents say they experienced something, whether or not they told anyone.
+A reported-crime statistic counts reports made to certain officials or local police, in certain
+places, that fit certain definitions. A case count from a conduct or civil-rights office counts
+matters that the office opened or resolved under its own procedures. A survey estimate of prevalence
+measures how many respondents say they experienced something, whether or not they told anyone.
 
 These do not converge, and they are not supposed to. The glossary entry on [prevalence versus
 reported incidents](/glossary/prevalence-vs-reported-incidents/) and the primer on [campus crime

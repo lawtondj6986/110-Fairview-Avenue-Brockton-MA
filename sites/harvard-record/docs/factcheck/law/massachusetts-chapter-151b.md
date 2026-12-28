@@ -5,12 +5,12 @@
 **File:** `src/content/law/massachusetts-chapter-151b.md`  
 **Page:** `/law/massachusetts-chapter-151b/`  
 **Group:** Massachusetts  
-**Risk score:** 187
+**Risk score:** 229
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (15)
+## Statements to check (25)
 
 1. The Commission's regulations say that protected class status "shall include race, color, religious creed, national origin, sex, sexual orientation, age and ancestry", and that "Qualified handicapped persons shall be deemed as members of a protected class" (804 CMR 3.01).
    - Flags: Other number
@@ -20,56 +20,96 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-3. Chapter 151B reaches smaller employers than the federal Title VII, which applies to employers with 15 or more employees (42 U.S.C. § 2000e(b)).
-   - Flags: Legal citation, Threshold or count, Other number
-   - [ ] Confirmed. Source: ______
-
-4. The state threshold is in the chapter's definition of employer; the Commission's regulations give it as "having six or more employees" (804 CMR 3.01).
-   - Flags: Threshold or count, Other number
-   - [ ] Confirmed. Source: ______
-
-5. The regulation's definition of employer lists "governments" and "corporations" among others and says that nonprofit corporations "which are not exclusively social are not excluded" (804 CMR 3.01).
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-6. Three questions are often discussed: whether an employer has the affirmative defense that federal law allows for harassment by a supervisor, whether individuals as well as employers can be liable under the provisions on aiding, abetting and interference, and whether damages are capped as they are under federal law (42 U.S.C. § 1981a(b)(3)).
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-7. The regulations read describe the court action under section 9 as following a complaint filed with the Commission (804 CMR 1.04(12)).
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-8. The Commission's regulations say: "A complaint shall be filed within 300 days after the alleged unlawful conduct" (804 CMR 1.04(3)).
-   - Flags: Deadline or period, Other number
-   - [ ] Confirmed. Source: ______
-
-9. For a continuing pattern of conduct, the Commission and the courts have developed rules on when a complaint is timely (804 CMR 1.04(4)(b)).
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-10. If it finds probable cause, it attempts conciliation (804 CMR 1.09(1)).
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-11. If that fails, the issues may be certified to a public hearing when the Investigating Commissioner determines that the public interest requires it (804 CMR 1.11(1)), after which remedies may be ordered.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-12. The Commission's regulations say: "After 90 days of filing the complaint, the complainant may withdraw the complaint as of right for any reason, including removal to court pursuant to M.G.L. c. 151B, § 9 upon written notice to the Commission" (804 CMR 1.04(12)(c)).
-   - Flags: Legal citation, Deadline or period, Recent change (may be out of date), Other number
-   - [ ] Confirmed. Source: ______
-
-13. The statements on the definition of sexual harassment, the employer threshold, the filing period, continuing conduct, probable cause, conciliation, the public hearing and withdrawal to court were compared on 28 December 2026 with the Commission's regulations, 804 CMR 1.02, 1.04, 1.09, 1.11 and 3.01, as carried by the Legal Information Institute.
+3. The federal Equal Employment Opportunity Commission, citing the 2017 text, describes it as requiring employers with at least six employees to develop a written policy and to provide it to new employees when they are hired and to all employees every year.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-14. The prohibitions on retaliation, interference and aiding and abetting are stated in 804 CMR 3.01.
+4. Chapter 151B reaches smaller employers than the federal Title VII, which applies to employers with 15 or more employees (42 U.S.C. § 2000e(b)).
+   - Flags: Legal citation, Threshold or count, Other number
+   - [ ] Confirmed. Source: ______
+
+5. The Commission's regulations define an employer as one "having six or more employees" (804 CMR 3.01).
+   - Flags: Threshold or count, Other number
+   - [ ] Confirmed. Source: ______
+
+6. Nonprofit corporations "which are not exclusively social are not excluded" (804 CMR 3.01).
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-15. The federal cross-references, 42 U.S.C. §§ 2000e(b) and 1981a(b)(3), were compared with the federal text, as the text read on 23 December 2026 stands.
-   - Flags: Legal citation, Date or year, Other number
+7. The definition does not name universities, but the rules on age mention employees with unlimited tenure "at an independent institution of higher education" (804 CMR 3.01(6)(c)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+8. Employees may be full or part time (804 CMR 3.01).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+9. The Commission also takes complaints under a separate statute, Chapter 151C, which has its own time limits for filing (804 CMR 1.04(3)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+10. Federal law allows an employer an affirmative defense in some cases of harassment by a supervisor, and it caps compensatory and punitive damages (42 U.S.C. § 1981a(b)(3)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. The state rule on aiding and abetting applies to "anyone, whether an employer, employee, or other person" (804 CMR 3.01(4)(d)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+12. The regulations describe the court action under section 9 as following a complaint filed with the Commission (804 CMR 1.04(12)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+13. The Commission's regulations say: "A complaint shall be filed within 300 days after the alleged unlawful conduct" (804 CMR 1.04(3)).
+   - Flags: Deadline or period, Other number
+   - [ ] Confirmed. Source: ______
+
+14. For an ongoing pattern of discrimination, a complaint may include earlier acts if the last act in the pattern fell within the filing period (804 CMR 1.04(4)(b)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+15. If it finds probable cause, it attempts conciliation (804 CMR 1.09(1)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+16. If that fails, the issues may be certified to a public hearing (804 CMR 1.11(1)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+17. A party may appeal to the Full Commission and then seek review in court (804 CMR 1.23 and 1.24).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+18. Once 90 days have passed since filing, the complainant may withdraw the complaint as of right, on written notice to the Commission, to go to court under section 9 (804 CMR 1.04(12)(c)).
+   - Flags: Deadline or period, Recent change (may be out of date), Other number
+   - [ ] Confirmed. Source: ______
+
+19. The civil action has its own time limit (804 CMR 1.09(11)(g)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+20. Read Chapter 151B on the Legislature's website: section 1(18) for the definition of sexual harassment, section 3A for the policy requirement, section 4 for the main prohibitions, section 5 for the Commission's procedure and section 9 for the court action.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+21. This page was compared on 28 December 2026 with the Commission's regulations, 804 CMR 1.02, 1.04, 1.08, 1.09, 1.11, 1.12, 1.23 to 1.25, 2.01, 2.04, 2.05 and 3.01, as carried by the Legal Information Institute.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+22. Parts of 804 CMR 3.01 are marked as effective in 1995, so the statute may have changed since.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+23. (1993), and, for section 3A, on the Equal Employment Opportunity Commission's "Promising Practices for Preventing Harassment".
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+24. The federal statements were compared with 42 U.S.C. §§ 2000e(b) and 1981a(b)(3), the opinions in Oncale v.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+25. City of Boca Raton (both 1998), and the same agency's pages on state agencies.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (2)

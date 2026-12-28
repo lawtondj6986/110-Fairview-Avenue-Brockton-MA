@@ -4,12 +4,14 @@ description: "How to check a climate survey's response rate, definitions and tim
 audience: "Everyone"
 series: "Reading documents"
 order: 20
+checked: "2026-12-28"
 ---
 
-A campus climate survey asks students, anonymously, about their experiences and perceptions: sexual
-harassment and assault, knowledge of resources, and trust in how the institution responds. Because
-it does not depend on anyone having made a report, it is the best available source on how common
-these experiences are. Its figures are estimates, and they need to be read with the method in hand.
+A campus climate survey asks students, anonymously or in confidence, about their experiences and
+perceptions: sexual harassment and assault, knowledge of resources, and trust in how the institution
+responds. It does not depend on anyone having made a report, so it can show experiences that
+official statistics miss. Its figures are estimates, and they need to be read with the method in
+hand.
 
 ## Read the method section first
 
@@ -17,8 +19,9 @@ Before looking at any result, find these five things.
 
 1. Who was surveyed. All students, or a sample? Undergraduates only, or graduate and professional
    students as well?
-2. Response rate. The share of invited students who completed the survey. Rates for these surveys
-   are often modest.
+2. Response rate. The share of invited students who completed the survey. A 2014 guide
+   from a White House task force said research studies typically report that 25 to 50 percent of
+   students complete surveys.
 3. When it was fielded. The date matters for everything that follows.
 4. Who designed and ran it. An institution's own office, an outside research firm, or a multi-campus
    consortium using a shared questionnaire.
@@ -31,25 +34,28 @@ more caution.
 ## Understand nonresponse
 
 When only some students respond, the question is whether those who responded differ from those who
-did not. Students who have experienced harm may be more likely to respond because the topic matters
-to them, or less likely because it is painful. Weighting corrects for known demographic differences.
-It cannot correct for differences in experience.
+did not. Students who have experienced harm may be more likely to respond than others, or less
+likely. Weighting adjusts for known differences such as gender and year. It does not account for
+other differences between those who answered and those who did not.
 
-A low response rate does not make a survey worthless. It widens the uncertainty, and it means small
+A low response rate does not make a survey worthless. In general, the higher the rate, the more
+trustworthy the data. When the rate is low, the results may describe only some students, and small
 differences should not be over-read.
 
 ## Check the definitions
 
 Survey terms are not legal terms.
 
-- Good surveys ask about specific behaviors, described plainly, instead of asking whether the
-  respondent was "assaulted" or "harassed." Behaviorally specific questions capture experiences that
-  people do not always label.
-- "Nonconsensual sexual contact" in a survey usually covers a range from unwanted touching to
-  penetration, and a range of tactics, such as physical force, incapacitation or coercion. Reports
-  often give figures for several combinations. Know which one you are reading.
-- Survey categories do not match criminal offenses, the institution's policy definitions or Clery
-  Act categories.
+- Look for questions about specific behaviors, described plainly. The 2014 guide explains that
+  asking people whether they had been "raped" led to undercounts, because few people used that
+  label. Questions that describe the behavior give more accurate results.
+- "Nonconsensual sexual contact" in a survey may cover a range from unwanted touching to
+  penetration, and a range of tactics, such as physical force, inability to consent or coercion.
+  Reports may give figures for several combinations. Know which one you are reading.
+- Do not assume that survey categories match criminal offenses, the institution's policy definitions
+  or Clery Act categories. The 2019 Association of American Universities (AAU) survey, for example,
+  counted contact by coercion or without ongoing voluntary agreement. The sex offenses counted under
+  the Clery Act rules are rape, fondling, incest and statutory rape.
 
 When quoting a figure, quote the definition with it.
 
@@ -58,9 +64,9 @@ When quoting a figure, quote the definition with it.
 The same survey may ask about experiences since enrolling, during the current academic year, or in
 the past twelve months.
 
-- "Since enrolling" figures accumulate. Seniors have had more years of exposure than first-year
-  students, so the figure rises with class year by construction.
-- Annual figures are better for tracking change.
+- "Since enrolling" figures accumulate. Seniors have had a longer period in which an incident could
+  occur than first-year students, so the figure tends to rise with class year.
+- Figures for a limited period, such as the current academic year, are better for tracking change.
 
 Do not compare a since-enrollment figure with an annual one.
 
@@ -73,32 +79,34 @@ A percentage is a share of some group. Find out which.
 - All students, or only those who reported an incident. Questions such as "did you tell anyone" are
   asked only of the latter group.
 
-Results nearly always differ by gender, by undergraduate or graduate status, and for students who
-identify as transgender, nonbinary, or lesbian, gay or bisexual, and for students with disabilities.
-An overall average conceals these differences.
+Results can differ widely between groups. In one research university's report on the 2019 AAU
+survey, rates of nonconsensual sexual contact differed by gender. They were higher for students who
+were not heterosexual and for students with a disability. An overall average conceals such
+differences.
 
 ## Small groups
 
-Estimates for small subgroups rest on few respondents and are imprecise. Reports often suppress
-cells below a minimum size to protect anonymity. Look for confidence intervals or margins of error,
-and where none are given, be wary of fine distinctions.
+Estimates for small subgroups rest on few respondents and are imprecise. Reports may suppress table
+cells below a minimum size to protect confidentiality. Look for confidence intervals or margins of
+error, and where none are given, be wary of fine distinctions.
 
 ## The sections beyond prevalence
 
-The most actionable results are often not the headline figures.
+Look past the headline figures for these results.
 
 - Whether students who experienced harm told anyone, whom they told, and why some did not.
 - Whether students know where to get help and how to report.
 - Whether students believe the institution would take a report seriously and handle it fairly.
 - Who was responsible: another student, a faculty or staff member, someone outside the institution.
 - Where incidents occurred.
-- Harassment by faculty or advisers, which matters especially for graduate students.
+- Harassment by faculty or advisers. Look for separate figures for undergraduates and for graduate
+  and professional students, because the two can differ widely.
 
 ## Comparing surveys
 
 - Across years at one institution: valid if the questions, population and method were the same.
-  Check whether the report says so. A change in response rate between rounds also affects
-  comparison.
+  Check whether the report says so. A change in response rate between rounds may also
+  affect comparison.
 - Across institutions: valid mainly where both used the same instrument in the same period.
   Different question wording alone can produce large differences.
 - Against official statistics: a survey estimate and a count of reported crimes measure different
@@ -114,7 +122,8 @@ The most actionable results are often not the headline figures.
 
 ## What it cannot tell you
 
-- The facts of any individual incident. Responses are anonymous and unverified, which is by design.
+- The facts of any individual incident. Responses are anonymous or confidential, and the survey does
+  not test whether a reported experience was founded.
 - A precise prevalence for the whole student body, particularly at low response rates.
 - Whether a change between years reflects a change in behavior, in willingness to disclose on a
   survey, or in who responded.

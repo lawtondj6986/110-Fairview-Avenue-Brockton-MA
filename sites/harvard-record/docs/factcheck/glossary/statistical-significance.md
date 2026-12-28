@@ -5,15 +5,19 @@
 **File:** `src/content/glossary/statistical-significance.md`  
 **Page:** `/glossary/statistical-significance/`  
 **Group:** Records and sourcing  
-**Risk score:** 1
+**Risk score:** 5
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
-1. When it falls below a chosen threshold, most often 0.05, the result is called statistically significant.
+1. When it falls below a threshold chosen in advance, most often 0.05, the result is called statistically significant.
    - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+2. The Supreme Court noted in 2011 that a lack of enough good data may prevent a finding of statistical significance.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

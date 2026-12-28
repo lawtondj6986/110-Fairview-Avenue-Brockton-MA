@@ -5,26 +5,18 @@
 **File:** `src/content/guides/evaluate-university-safety-record.md`  
 **Page:** `/guides/evaluate-university-safety-record/`  
 **Group:** Evaluating an institution  
-**Risk score:** 10
+**Risk score:** 6
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (2)
 
-1. Check each office's website for what is currently posted.
-   - Flags: Recent change (may be out of date)
+1. A 2014 White House task force guide says that victims rarely report sexual assault to law enforcement, so official statistics underrepresent the problem.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. A large gap is normal everywhere, because most incidents are never reported to any official.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-3. A climate survey that was conducted but never published, or published only as a summary.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-4. Many complaints are never filed with an outside agency.
+2. A climate survey that was conducted but never published, or published only as a summary.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

@@ -5,7 +5,7 @@
 **File:** `src/content/glossary/absence-of-evidence.md`  
 **Page:** `/glossary/absence-of-evidence/`  
 **Group:** Records and sourcing  
-**Risk score:** 4
+**Risk score:** 3
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
@@ -16,8 +16,8 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-2. Most private activity never enters the public record.
-   - Flags: Absolute statement
+2. The federal rules of evidence reflect this: a missing entry can be offered as evidence that something did not happen if a record was regularly kept for matters of that kind (Rule 803(7)).
+   - Flags: Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

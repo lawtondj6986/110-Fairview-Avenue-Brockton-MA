@@ -9,8 +9,9 @@ checked: "2026-12-28"
 
 A fact-finding report is the written result of a review an institution commissions into its own
 conduct, usually prepared by its lawyers, an outside law firm or a committee. It is often the most
-detailed public account of a matter, drawn from records no outsider can see. It is also a document
-produced for a client. Both things are true, and a careful reading keeps both in view.
+detailed public account of a matter, and it may draw on records the institution has not released. It
+is also a document produced for a client. Both things are true, and a careful reading keeps both in
+view.
 
 ## Before the findings: four things to locate
 

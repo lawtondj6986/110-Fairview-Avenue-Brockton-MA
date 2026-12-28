@@ -5,19 +5,23 @@
 **File:** `src/content/glossary/hash-value.md`  
 **Page:** `/glossary/hash-value/`  
 **Group:** Records and sourcing  
-**Risk score:** 3
+**Risk score:** 7
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (3)
 
 1. The same file always produces the same hash.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-2. Common functions include SHA-256 and the older MD5 and SHA-1, which are still used to detect duplicates but are no longer considered secure against deliberate tampering.
+2. Common functions include SHA-256 and the older MD5 and SHA-1, which are still used to detect duplicates.
    - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+3. A 2006 paper from the National Institute of Standards and Technology said that researchers had successfully attacked MD5 and SHA-1, and that using them for purposes such as digital signatures was no longer advisable.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

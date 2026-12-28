@@ -12,12 +12,12 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (2)
 
-1. Since it was shown to work as a programmable editing tool in 2012, CRISPR has become a standard laboratory method because it is cheaper and easier to design than earlier techniques.
+1. Food and Drug Administration in 2023, for sickle cell disease.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The first CRISPR-based medicine was approved by regulators in 2023, for certain inherited blood disorders, and other treatments are in clinical trials.
-   - Flags: Date or year, Other number
+2. Prime editing has since been used to treat a patient.
+   - Flags: Recent change (may be out of date)
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

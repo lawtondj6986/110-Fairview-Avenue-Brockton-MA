@@ -5,73 +5,94 @@
 **File:** `src/content/law/trademark-nominative-fair-use.md`  
 **Page:** `/law/trademark-nominative-fair-use/`  
 **Group:** Federal  
-**Risk score:** 259
+**Risk score:** 315
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (14)
+## Statements to check (19)
 
 1. A trademark is a word, name, symbol or device used to identify a person's goods and distinguish them from those of others, and to indicate their source (15 U.S.C. § 1127).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-2. The confusion may be about the source of the goods or services, or about whether the owner sponsors, approves or is affiliated with the defendant (15 U.S.C. §§ 1114 and 1125(a)).
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-3. The Lanham Act names the doctrine only once: its dilution provision excludes any fair use, including a nominative or descriptive fair use, of a famous mark other than as a designation of source for the user's own goods or services (15 U.S.C. § 1125(c)(3)(A)).
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-4. A federal statute on cybersquatting provides a claim against a person who registers, traffics in or uses a domain name that is identical or confusingly similar to a distinctive mark with a bad faith intent to profit from the mark (15 U.S.C. § 1125(d)).
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-5. The statute bars the import of goods that copy or simulate a registered mark or the name of a domestic manufacturer or trader (15 U.S.C. § 1124), and its other remedies are civil actions.
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-6. Remedies include injunctions (15 U.S.C. § 1116) and, under § 1117, the defendant's profits, damages and, in exceptional cases, attorney's fees.
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-7. It is the owner's notice that the mark is registered (15 U.S.C. § 1111).
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-8. The Lanham Act is at 15 U.S.C. § 1051 and following.
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-9. Infringement of registered marks is in § 1114.
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-10. Unregistered marks and cybersquatting are addressed in § 1125, which also covers dilution of famous marks.
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-11. Statutory defenses are in § 1115.
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-12. The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117, 1125 and 1127, as the text read on 23 December 2026 stands, and with § 1124 on 27 December 2026.
-   - Flags: Legal citation, Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-13. The same sections were read again on 28 December 2026.
+2. Coty (1924) that a trademark "does not confer a right to prohibit the use of the word or words." The central claim is infringement.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-14. Section 1124 also bars imports that "copy or simulate the name of any domestic manufacture, or manufacturer, or trader", which is wider than registered marks.
+3. The confusion may be about the source of the goods or services, or about whether the owner sponsors, approves or is affiliated with the defendant (15 U.S.C. §§ 1114 and 1125(a)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-## Links to open (2)
+4. The Lanham Act names the doctrine in its dilution provision, which excludes any fair use, including a nominative or descriptive fair use, of a famous mark other than as a designation of source for the user's own goods or services (15 U.S.C. § 1125(c)(3)(A)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+5. False statements that harm a reputation are the subject of defamation law, but the Lanham Act does reach misrepresentation of another person's goods, services or commercial activities in commercial advertising or promotion (15 U.S.C. § 1125(a)(1)(B)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+6. A federal statute on cybersquatting provides a claim against a person who registers, traffics in or uses a domain name that is identical or confusingly similar to a distinctive mark with a bad faith intent to profit from the mark (15 U.S.C. § 1125(d)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The Act also recognizes that domain name registrars may have their own policies against names that are identical or confusingly similar to another's mark (15 U.S.C. § 1114(2)(D)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+8. The statute bars the import of goods that copy or simulate a registered mark or the name of a domestic manufacturer or trader (15 U.S.C. § 1124).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. Remedies in a civil suit include injunctions (15 U.S.C. § 1116) and, under § 1117, the defendant's profits, damages and, in exceptional cases, attorney's fees.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. It gives notice that the mark is registered (15 U.S.C. § 1111).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. The Lanham Act is at 15 U.S.C. § 1051 and following.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. Infringement of registered marks is in § 1114.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+13. Unregistered marks, dilution and cybersquatting are addressed in § 1125.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+14. Statutory defenses are in § Nominative fair use is found mainly in court decisions.
+   - Flags: Legal citation
+   - [ ] Confirmed. Source: ______
+
+15. The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117, 1125 and 1127, and with § 1124.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+16. The other statements, apart from two, were compared on 28 December 2026 with the Supreme Court's opinions in Prestonettes, Inc. v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+17. Coty (1924), KP Permanent Make-Up v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+18. Lasting Impression (2004) and B&B Hardware v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+19. Hargis Industries (2015), and with overviews published by Cornell Law School's Legal Information Institute.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+## Links to open (3)
 
 - [ ] https://www.law.cornell.edu/uscode/text/15/1114
 - [ ] https://www.law.cornell.edu/uscode/text/15/1125
+- [ ] https://www.law.cornell.edu/supremecourt/text/264/359
 
 ## Sign-off
 

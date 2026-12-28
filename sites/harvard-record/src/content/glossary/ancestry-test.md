@@ -10,12 +10,12 @@ An ancestry test compares a person's DNA with DNA from reference groups in order
 their ancestors may have lived. Most such tests also compare the customer with other customers and
 report likely relatives, based on how much DNA two people share.
 
-The two functions rest on different footing. Relative matching is a direct measurement. Close
-relationships, such as parent and child or full siblings, are identified with very high reliability,
-and confidence falls as relationships become more distant. Ancestry percentages are statistical
-estimates. They depend on which reference populations a company has, how it defines regions, and its
-algorithm. The same person can receive different percentages from different companies, and a company
-may revise them as its reference data change.
+The two functions rest on different footing. Relative matching measures how much DNA two people
+share. In general, the more they share, the closer the relationship. The service reports an
+estimated relationship, and other information may be needed to settle how two people are in fact
+related. Ancestry percentages are statistical estimates. They depend on the reference data a company
+has, how it defines regions, and its algorithm. A company may revise them as its data change, so one
+person's percentages can shift over time.
 
 An ancestry estimate does not establish nationality, ethnicity, culture or legal membership in any
 group. It also does not describe the whole family tree, because a person inherits only part of each

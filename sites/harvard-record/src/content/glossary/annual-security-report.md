@@ -8,9 +8,9 @@ checked: "2026-12-27"
 ---
 
 The annual security report, or ASR, is the main public document the Clery Act produces. Each covered
-institution must publish one every year, distribute it to current students and employees by October 1, and tell
-prospective students and employees that it is available. Institutions with on-campus student housing
-also publish a fire safety report, often in the same document.
+institution must publish one every year, distribute it to current students and employees by October
+1, and tell prospective students and employees that it is available. Institutions with on-campus
+student housing also publish a fire safety report, often in the same document.
 
 The report has two parts. The statistical part gives counts for the three most recent calendar years
 of listed offenses: criminal homicide, sex offenses, robbery, aggravated assault, burglary, motor
@@ -20,7 +20,8 @@ violations. Counts are broken out by location category. The policy part describe
 crimes, how the campus is policed, how warnings are issued, what prevention programs exist, and what
 procedures apply in cases of sexual assault and related offenses.
 
-The figures are counts of reports, sorted by the year in which the report was made, which may not be
-the year the incident occurred. Low numbers do not establish that a campus is safe, and a rise can
-reflect greater willingness to report. The policy statements are often more informative than the
-tables, because they show what the institution has committed to do.
+Except for arrests and disciplinary referrals, the figures are counts of reports, sorted by the year
+in which the report was made, which may not be the year the incident occurred. Low numbers do not
+establish that a campus is safe, and a rise can reflect greater willingness to report. The policy
+statements are often more informative than the tables, because they show what the institution has
+committed to do.

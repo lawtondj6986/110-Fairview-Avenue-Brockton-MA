@@ -5,19 +5,27 @@
 **File:** `src/content/guides/read-a-campus-climate-survey.md`  
 **Page:** `/guides/read-a-campus-climate-survey/`  
 **Group:** Reading documents  
-**Risk score:** 4
+**Risk score:** 20
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (4)
 
-1. Good surveys ask about specific behaviors, described plainly, instead of asking whether the respondent was "assaulted" or "harassed." Behaviorally specific questions capture experiences that people do not always label.
-   - Flags: Absolute statement
+1. A 2014 guide from a White House task force said research studies typically report that 25 to 50 percent of students complete surveys.
+   - Flags: Percentage or rate, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. Results nearly always differ by gender, by undergraduate or graduate status, and for students who identify as transgender, nonbinary, or lesbian, gay or bisexual, and for students with disabilities.
-   - Flags: Absolute statement
+2. The 2014 guide explains that asking people whether they had been "raped" led to undercounts, because few people used that label.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. The 2019 Association of American Universities (AAU) survey, for example, counted contact by coercion or without ongoing voluntary agreement.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+4. In one research university's report on the 2019 AAU survey, rates of nonconsensual sexual contact differed by gender.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

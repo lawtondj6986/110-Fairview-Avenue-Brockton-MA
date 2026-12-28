@@ -5,12 +5,12 @@
 **File:** `src/content/law/state-genetic-privacy-laws.md`  
 **Page:** `/law/state-genetic-privacy-laws/`  
 **Group:** Other  
-**Risk score:** 162
+**Risk score:** 260
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (15)
 
 1. The Genetic Information Nondiscrimination Act covers health insurance (for example 42 U.S.C. § 300gg-53) and employment (42 U.S.C. § 2000ff-1).
    - Flags: Legal citation, Other number
@@ -24,37 +24,60 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-4. A state law may reach employers too small for the federal law, which borrows Title VII's definition of an employer: 15 or more employees (42 U.S.C. §§ 2000ff and 2000e(b)).
-   - Flags: Legal citation, Threshold or count, Other number
+4. STAT, a health news service, reported on 28 December 2026 that Florida bars life and long-term care insurers from using it to price policies.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-5. No state statute could be read from here, so the statements about state laws remain unconfirmed.
-   - Flags: Absolute statement
+5. It reported that a California law taking effect on 1 January 2027 bars its use in underwriting life, long-term care and non-health disability insurance.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-6. The federal cross-references (42 U.S.C. §§ 300gg-53, 2000ff, 2000ff-1 and 2000e(b), 45 C.F.R. § 160.103 and 45 C.F.R.
+6. Code tit. 37, § XIII-4507).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. Part 46) were compared with the federal text, as the text read on 23 December 2026 stands.
+7. A state law may reach employers too small for the federal law, which borrows Title VII's definition of an employer: 15 or more employees (42 U.S.C. §§ 2000ff and 2000e(b)).
+   - Flags: Legal citation, Threshold or count, Other number
+   - [ ] Confirmed. Source: ______
+
+8. Code §§ 629.100 and 629.110; Or.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. Code §§ 333-025-0140 and 333-025-0160).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+10. Code tit. 37, § XIII-4515).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+11. On 28 December 2026 the regulations of Louisiana, Nevada and Oregon cited above were read, as carried by the Legal Information Institute.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-8. Two points were compared on 28 December 2026.
+12. The federal cross-references (42 U.S.C. §§ 300gg-53, 2000ff, 2000ff-1 and 2000e(b), 45 C.F.R. § 160.103 and 45 C.F.R.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+13. Part 46) were compared with the federal text, as the text read on 23 December 2026 stands.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-9. The Equal Employment Opportunity Commission's page on genetic information discrimination gives the federal employer coverage as "15 or more employees".
-   - Flags: Threshold or count, Other number
+14. On 28 December 2026 the statement on other lines of insurance was compared with two texts.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-10. For one state, the Massachusetts Commission Against Discrimination's regulations define an employer as one "having six or more employees" (804 CMR 3.01, as carried by the Legal Information Institute); whether that state's statute covers genetic information was not read.
-   - Flags: Threshold or count, Other number
+15. The Legal Information Institute's summary of the federal statute says it does not apply to life or long-term care insurance, and 42 U.S.C. §§ 300gg-63 and 300gg-91(c) place disability income insurance outside the individual health insurance provisions.
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-## Links to open (0)
+## Links to open (4)
 
-_None._
+- [ ] https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/
+- [ ] https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-37-SS-XIII-4507
+- [ ] https://www.law.cornell.edu/regulations/nevada/NAC-629-100
+- [ ] https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-333-025-0140
 
 ## Sign-off
 

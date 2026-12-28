@@ -5,24 +5,25 @@
 **File:** `src/content/glossary/re-identification-risk.md`  
 **Page:** `/glossary/re-identification-risk/`  
 **Group:** Genetics and biomedical research  
-**Risk score:** 4
+**Risk score:** 12
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (2)
 
-1. The usual route is linkage: combining the dataset with other information, such as public records, social media or another database, until only one person fits.
+1. Consumer genealogy databases allow a person to be found through relatives who have tested, even if that person never did.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-2. Consumer genealogy databases allow a person to be found through relatives who have tested, even if that person never did.
-   - Flags: Absolute statement
+2. The agreement must bar the recipient from identifying the information or contacting the people in it (45 C.F.R. § 164.514).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-## Links to open (0)
+## Links to open (2)
 
-_None._
+- [ ] https://www.law.cornell.edu/cfr/text/45/164.514
+- [ ] https://news.mit.edu/2018/protecting-confidentiality-genomic-studies-0507
 
 ## Sign-off
 

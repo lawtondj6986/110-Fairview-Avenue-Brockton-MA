@@ -5,27 +5,39 @@
 **File:** `src/content/guides/primer-campus-crime-statistics.md`  
 **Page:** `/guides/primer-campus-crime-statistics/`  
 **Group:** Primers  
-**Risk score:** 8
+**Risk score:** 27
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (7)
 
-1. Crucially, it captures incidents that were never reported to anyone.
+1. A 2014 White House task force guide recommends questions that describe behaviors rather than using legal labels, because researchers found that few people used the word rape for what happened to them.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+2. It can also capture incidents that were never reported to anyone.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-2. Many incidents, especially sexual assault, are never reported to police or campus officials.
+3. A 2014 White House task force report, citing one study, said that 13 percent of forcible rape survivors reported the crime to campus or local police.
+   - Flags: Percentage or rate, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+4. An unreported assault can appear in a survey and never in Clery statistics.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-3. They can appear in a survey and never in Clery statistics.
+5. Many were never reported.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-4. Many were never reported.
-   - Flags: Absolute statement
+6. The most recent 60 days must be open to inspection during business hours, and older parts within two business days of a request.
+   - Flags: Deadline or period, Other number
+   - [ ] Confirmed. Source: ______
+
+7. The 2014 task force guide recommends sharing the results with students and the wider community.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

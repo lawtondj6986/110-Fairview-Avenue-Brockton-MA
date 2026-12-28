@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (1)
 
-1. Surveys reach experiences that were never disclosed to anyone in authority.
+1. (The Clery Act figures for liquor, drug and weapons violations are different again: they count arrests and disciplinary referrals.) Surveys reach experiences that were never disclosed to anyone in authority.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

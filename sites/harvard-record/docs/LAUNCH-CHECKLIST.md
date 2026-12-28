@@ -139,10 +139,10 @@ Seven, in the order they should be done. Each says who does it and how.
 ### (f) Reference statements still unchecked
 
 - [ ] **Work through the queue, or leave it counted.** Who: the owner, or a person with access to the
-      statutes and regulations. The status page counts 150 sentences in the reference content that state a
+      statutes and regulations. The status page counts 107 sentences in the reference content that state a
       number, date, threshold, deadline, citation or absolute rule and have not been compared with an
-      official text: 50 in the glossary (101 of the 398 entries carry a check date), 31 in the guides (64
-      of the 94 carry a check date) and 69 in the 7 law explainers that are marked “checked in part” (27
+      official text: 32 in the glossary (113 of the 398 entries carry a check date), 12 in the guides (68
+      of the 94 carry a check date) and 63 in the 4 law explainers that are marked “checked in part” (30
       of the 34 carry a check date). The figure was 375 on 27 December. How: `docs/factcheck/README.md`
       lists them file by file, law explainers first. For each, read the official text, correct the
       sentence, and add `checked: "YYYY-MM-DD"` to the file in `src/content/` when every statement in it
@@ -216,7 +216,7 @@ confirmed.
 
 - [ ] `npm run audit -- --strict` exits cleanly: no source or claim is pending, none is unused. (On 28
       December 2026: 3 of 314 sources pending, no claim pending; row S-01 lists two of the three. Item (e).)
-- [ ] `docs/factcheck/README.md` worked through for the reference content. (150 statements queued; 27 of
+- [ ] `docs/factcheck/README.md` worked through for the reference content. (107 statements queued; 30 of
       34 law explainers carry a check date. Item (f).)
 - [ ] Every figure on the home page and in the “figures” strips has been read from the primary document
       by a person. (Harvard's 2020 report was read in full on 22 December 2026 in the copy the Boston

@@ -7,12 +7,12 @@ series: "Primers"
 order: 30
 ---
 
-Every university accepts most gifts without anyone looking closely at the donor. That is by design:
-the great majority of gifts are small, routine and unremarkable. A smaller set of gifts is meant to
-receive individual review, and a still smaller set is meant to reach senior leaders or the governing
-board. Whether a problematic gift is caught depends on whether it falls into the right set, and
-whether the people reviewing it have the information they need. This primer explains how the system
-is usually built and where it tends to fail. Structures vary considerably between institutions.
+A university may accept small, routine gifts without anyone looking closely at the donor. Some gifts
+are meant to receive individual review, and a smaller set is meant to reach senior leaders or the
+governing board. Whether a problematic gift is caught depends on whether it falls into the right
+set, and whether the people reviewing it have the information they need. This primer explains how
+the system is usually built and where it tends to fail. Structures vary considerably between
+institutions.
 
 ## The policy framework
 
@@ -64,15 +64,15 @@ the institution's reputation or its relationship with students, faculty and the 
 
 Possible outcomes include acceptance, acceptance with conditions (such as no public recognition, a
 changed purpose, or anonymity), deferral pending more information, and refusal. Anonymity is itself
-a contested condition. An [anonymous gift](/glossary/anonymous-gift/) is anonymous to the public but
-almost never to the institution, and anonymity can be offered as a way to accept money from a donor
-the institution does not want to be seen with. Professional [fundraising ethics
+a contested condition. An [anonymous gift](/glossary/anonymous-gift/) is anonymous to the public,
+but the institution may know who gave it, and anonymity can be offered as a way to accept money from
+a donor the institution does not want to be seen with. Professional [fundraising ethics
 codes](/glossary/fundraising-ethics-codes/) address honesty and donor rights, but they leave
 acceptance decisions to each institution.
 
 ## Where it breaks down
 
-Failures tend to cluster at a few recurring points.
+Review can fail at several points.
 
 Threshold gaps. Review is often triggered by the size of a single gift. A series of smaller gifts,
 gifts split across schools, or gifts routed to a faculty member's discretionary account may never
@@ -89,7 +89,7 @@ Vetting the named donor does not vet the money behind it. See
 [intermediary](/glossary/intermediary/) and [introduced donor](/glossary/introduced-donor/).
 
 Who raises the flag. Escalation often depends on the fundraiser or faculty member closest to the
-donor deciding that a concern exists. Those people also have the strongest incentive to see the gift
+donor deciding that a concern exists. Those people may also have an incentive to see the gift
 succeed.
 
 Timing. Review may happen after cultivation is advanced, a pledge is agreed, or the donor has
@@ -100,8 +100,8 @@ Non-gift relationships. Gift review covers gifts. It may not cover a donor who s
 board, visits a lab, or is given an affiliation or campus access without giving at that time. The
 [primer on campus access](/guides/primer-campus-access/) covers that machinery.
 
-No look-back. Once a donor is cleared, later information may never prompt a fresh review. Some
-institutions require periodic re-review of repeat donors. Many do not.
+No look-back. Once a donor is cleared, later information may never prompt a fresh review. An
+institution's policy may or may not require periodic re-review of repeat donors.
 
 Thin records. When a decision is made by a small group or by one senior officer, the reasons may be
 recorded briefly or not at all. Later, no one can reconstruct who knew what.
@@ -137,8 +137,9 @@ would most want answered: who knew, when, and why acceptance was judged acceptab
 - Later reviews: if a gift is questioned, an internal or external review report, sometimes public.
   See the [primer on internal investigations](/guides/primer-internal-investigations/).
 
-Federal reporting of certain foreign gifts and contracts, and an institution's Form 990, are among
-the few public traces. Most vetting records are internal.
+Two kinds of federal record are open to the public. Reports of certain foreign gifts and contracts
+are open to inspection. So is the Form 990, where the institution files one, though a university
+need not disclose its contributors' names. Vetting records are usually internal.
 
 ## Questions worth asking
 

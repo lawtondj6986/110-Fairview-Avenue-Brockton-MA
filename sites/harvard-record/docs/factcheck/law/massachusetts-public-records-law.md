@@ -5,12 +5,12 @@
 **File:** `src/content/law/massachusetts-public-records-law.md`  
 **Page:** `/law/massachusetts-public-records-law/`  
 **Group:** Massachusetts  
-**Risk score:** 76
+**Risk score:** 198
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (12)
+## Statements to check (27)
 
 1. The right of access is in Chapter 66 of the General Laws.
    - Flags: Other number
@@ -24,46 +24,107 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-4. The Supervisor of Records' regulations say that "a records access officer may not require the requester to specify the purpose for a request except: 1. to determine whether the records are requested for a commercial purpose; or 2. to determine whether to grant a request for a fee waiver" (950 CMR 32.06(2)(h)).
+4. The officer may ask the purpose of a request only to determine whether the records are wanted for a commercial purpose or whether to grant a fee waiver (950 CMR 32.06(2)(h)).
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-5. The Supervisor of Records' regulations apply to a governmental entity, which they define as: "Any agency or municipality as defined in 950 CMR 32.02.
+5. The records access officer must respond in writing within ten business days of receiving the request (950 CMR 32.06(2)(b)).
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-6. It does not include the legislature and the judiciary." A municipality is "Cities and towns, local housing, redevelopment or similar authorities" (950 CMR 32.02).
+6. Records are due within the same ten business days unless more time is permitted, and the officer may ask the Supervisor of Records for an extension (950 CMR 32.06(4)).
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-7. They name one private category: an agency "includes any person, corporation, association, partnership or other legal entity which receives or expends public funds for the payment or administration of pensions" of public employees (950 CMR 32.02).
+7. The regulations also limit fees (950 CMR 32.07).
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-8. The regulations read do not name such institutions (950 CMR 32.02).
+8. The exemptions are listed in clause 26.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-9. Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the Legislature's website.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-10. The statements on the presumption of access, records access officers, how a request is made, the response time, written denials, extensions, fees, petitions to the Supervisor, notice to the Attorney General and the civil action were compared on 28 December 2026 with the Supervisor of Records' regulations, 950 CMR 32.02 to 32.04 and 32.06 to 32.09, as carried by the Legal Information Institute.
-   - Flags: Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-11. The regulations require a written response "no later than the tenth business day following the receipt of a request" (32.06(2)(b)) and a petition to the Supervisor within 90 calendar days (32.08(1)).
-   - Flags: Deadline or period, Other number
-   - [ ] Confirmed. Source: ______
-
-12. The governing statutes, M.G.L. c. 66, c. 4, § 7, cl. 26 and c. 41, § 98F, could not be read from here.
+9. For example, information in police and court records that identifies alleged victims of sex offenses must be withheld under M.G.L. c. 265, § 24C (555 CMR 8.06).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-## Links to open (2)
+10. The Supervisor of Records' regulations apply to a governmental entity, which they define as: "Any agency or municipality as defined in 950 CMR 32.02.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+11. It does not include the legislature and the judiciary." A municipality is "Cities and towns, local housing, redevelopment or similar authorities" (950 CMR 32.02).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+12. The statute, as the Supreme Judicial Court quoted it in 2006, defines public records as those made or received by an officer or employee of an agency or other body of the Commonwealth, of a political subdivision, or of an authority established by the legislature "to serve a public purpose".
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+13. They name one private category: an agency "includes any person, corporation, association, partnership or other legal entity which receives or expends public funds for the payment or administration of pensions" of public employees (950 CMR 32.02).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+14. In a 2006 case brought by a university's student newspaper, the Supreme Judicial Court said that the law and its regulations "are applicable to documents held by public entities, not private ones".
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+15. There is a narrow exception created by a different statute, M.G.L. c. 41, § 98F.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+16. Since 1991 it has extended to colleges and universities whose officers are appointed as special state police officers.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+17. Some entries are not public, including those on arrests of juveniles and on alleged domestic violence or sex offenses (555 CMR 8.06).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+18. A requester who is denied, or who receives no timely response, may petition the Supervisor of Records in the office of the Secretary of the Commonwealth within 90 calendar days (950 CMR 32.08(1)).
+   - Flags: Deadline or period, Other number
+   - [ ] Confirmed. Source: ______
+
+19. The Supervisor issues a written determination and, on finding a violation, orders relief (950 CMR 32.08(2)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+20. If the records access officer does not comply with an order, the Supervisor may notify the Attorney General "to ensure compliance" (950 CMR 32.09).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+21. A requester may also seek judicial review of an unfavorable decision by a civil action in the Superior Court (950 CMR 32.06(3)(c)).
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+22. As the Supreme Judicial Court read it in 2006, the law does not require a private university in Massachusetts to release its own records on request.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+23. Read Chapter 66, section 10 and the sections around it, and Chapter 4, section 7, clause 26, on the Legislature's website.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+24. The daily log requirement is in Chapter 41, section 98F, not in the Public Records Law.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+25. This page was compared on 28 December 2026 with the Supervisor of Records' regulations, 950 CMR 32.02 to 32.04 and 32.06 to 32.09, and with 555 CMR 8.06, as carried by the Legal Information Institute, and with the Supreme Judicial Court's opinion of 13 January 2006, linked on this page, as published by the newspaper that brought the case.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+26. The governing statutes, M.G.L. c. 66, c. 4, § 7, cl. 26 and c. 41, § 98F, could not be read from here.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+27. What this page says of their wording comes from the 2006 opinion and the regulations, so later amendments may not be reflected.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+## Links to open (3)
 
 - [ ] https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10
 - [ ] https://www.law.cornell.edu/regulations/massachusetts/950-CMR-32-06
+- [ ] https://www.thecrimson.com/article/2006/1/13/text-of-supreme-judicial-court-opinion/
 
 ## Sign-off
 

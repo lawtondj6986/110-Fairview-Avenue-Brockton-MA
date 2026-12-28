@@ -5,27 +5,31 @@
 **File:** `src/content/guides/read-a-campus-security-report.md`  
 **Page:** `/guides/read-a-campus-security-report/`  
 **Group:** Reading documents  
-**Risk score:** 11
+**Risk score:** 17
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (5)
 
 1. Federal regulations require it to be distributed to students and employees by October 1 each year.
    - Flags: Date or year
    - [ ] Confirmed. Source: ______
 
-2. Hazing incidents, which an amendment of 2024 added to the statute.
+2. Offenses added to the statute by an amendment of 2013: domestic violence, dating violence and stalking.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-3. Read the footnotes and any caveats about data from local police, which institutions must request but cannot always obtain.
+3. Hazing incidents, which an amendment of 2024 added to the statute.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+4. Read the footnotes and any caveats about data from local police, which institutions must request but cannot always obtain.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-4. Many incidents, particularly sexual offenses, are never reported.
-   - Flags: Absolute statement
+5. A 2014 White House task force guide says that victims rarely report sexual assault to law enforcement.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

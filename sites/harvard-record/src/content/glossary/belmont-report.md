@@ -9,8 +9,8 @@ links:
 ---
 
 The Belmont Report is a short statement of ethical principles for research involving people. It was
-issued in 1979 by a national commission set up after public disclosure of serious abuses in
-research, including studies in which participants were deceived or denied available treatment.
+written by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral
+Research, and the federal research rules cite it as a 1979 publication.
 
 The report identifies three principles and links each to a practical requirement. Respect for
 persons means treating individuals as autonomous and protecting those with diminished autonomy. It
@@ -20,7 +20,8 @@ Justice concerns who bears the burdens of research and who receives its benefits
 procedures for selecting participants. The report also discusses the boundary between research and
 ordinary medical practice.
 
-The Belmont Report is not a law or a regulation and contains no enforceable rules. It is the ethical
-framework on which the U.S. human subjects regulations draw, and institutions commonly pledge to be
-guided by it. Its principles are deliberately general and can pull in different directions in a
-given case. Applying them is the task of ethics boards and investigators.
+The Belmont Report is not a law or a regulation and contains no enforceable rules. The U.S. human
+subjects regulations refer to it: agency heads must judge which activities are covered consistently
+with its ethical principles (45 C.F.R. § 46.101(c)). Institutions can also adopt its principles in
+their own research policies. Its principles are deliberately general and can pull in different
+directions in a given case. Applying them is the task of ethics boards and investigators.

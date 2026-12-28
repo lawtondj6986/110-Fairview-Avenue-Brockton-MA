@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (1)
 
-1. A complete telomere-to-telomere human sequence, filling gaps left in earlier builds, was published in 2022 and is increasingly used in research.
+1. A complete human sequence, filling gaps left in earlier builds, was released by the Telomere-to-Telomere consortium in 2021.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

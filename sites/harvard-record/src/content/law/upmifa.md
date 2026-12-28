@@ -12,10 +12,10 @@ links:
 ## What it does
 
 The Uniform Prudent Management of Institutional Funds Act (UPMIFA) is a model statute prepared by
-the Uniform Law Commission. A uniform act has no force until a state legislature enacts it. Many
-states have done so, some with changes. The law that applies to a given institution is its own
-state's version, so check whether and in what form that state has adopted the Act. This page
-describes the uniform text in general terms. The wording in the state's code controls.
+the Uniform Law Commission. A uniform act has no force until a state legislature enacts it. Most
+states have done so. The law that applies to a given institution is its own state's version, so
+check whether and in what form that state has adopted the Act. This page describes the uniform text
+in general terms. The wording in the state's code controls.
 
 UPMIFA does three things.
 
@@ -101,8 +101,9 @@ endowment and spending policy in the notes. See the [donor pathways page](/donor
 
 This page has not been checked against the Act. Neither the uniform act nor any state enactment of
 it, such as M.G.L. c. 180A, could be read from here, so the statements about the Act's text remain
-unconfirmed. One statement, on board-designated funds, was compared on 28 December 2026 with a
-federal reporting instruction and not with the Act. The Internal Revenue Service's instructions for
-Schedule D (Form 990), Part V, say that board-designated endowments "result from an internal
-designation and are generally not donor-restricted", and that "The governing board has the right to
-decide at any time to expend such funds."
+unconfirmed. Two statements were compared on 28 December 2026 with federal reporting instructions
+and not with the Act. On adoption, the Internal Revenue Service's instructions for the 2025 Form 990
+say that "most states have enacted" it. On board-designated funds, its instructions for Schedule D
+(Form 990), Part V, say that board-designated endowments "result from an internal designation and
+are generally not donor-restricted", and that "The governing board has the right to decide at any
+time to expend such funds."

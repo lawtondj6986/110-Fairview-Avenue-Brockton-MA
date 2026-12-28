@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (1)
 
-1. Genetic data are unusual among personal data because they reveal information about relatives who never agreed to take part.
+1. Genetic data can also reveal information about relatives who never agreed to take part.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

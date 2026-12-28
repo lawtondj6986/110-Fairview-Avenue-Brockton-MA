@@ -5,15 +5,19 @@
 **File:** `src/content/glossary/belmont-report.md`  
 **Page:** `/glossary/belmont-report/`  
 **Group:** Research ethics  
-**Risk score:** 6
+**Risk score:** 12
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
-1. It was issued in 1979 by a national commission set up after public disclosure of serious abuses in research, including studies in which participants were deceived or denied available treatment.
+1. It was written by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, and the federal research rules cite it as a 1979 publication.
    - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+2. The U.S. human subjects regulations refer to it: agency heads must judge which activities are covered consistently with its ethical principles (45 C.F.R. § 46.101(c)).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

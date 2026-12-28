@@ -5,15 +5,23 @@
 **File:** `src/content/glossary/shared-governance.md`  
 **Page:** `/glossary/shared-governance/`  
 **Group:** University governance  
-**Risk score:** 4
+**Risk score:** 14
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (3)
 
 1. Its best-known statement is a 1966 document on the government of colleges and universities, formulated jointly by the American Association of University Professors and two national associations representing institutions and governing boards.
    - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+2. Yeshiva University (1980).
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. The Supreme Court said in 1984 that it had never recognized a constitutional right of faculty to take part in academic policymaking.
+   - Flags: Date or year, Absolute statement, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

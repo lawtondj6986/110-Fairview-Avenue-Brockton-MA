@@ -21,13 +21,14 @@ section.
 
 ## Documents the university must publish or file
 
-Annual security reports. A college or university that takes part in federal student aid programs
-must publish an [annual security report](/glossary/annual-security-report/) each year under the
-[Clery Act](/law/clery-act/). It contains campus crime statistics for the three most recent calendar
-years and a set of required policy statements. The university posts it, usually on a campus police
-or public safety page, and the U.S. Department of Education must make the reported statistics
-available to the public. The report counts crimes reported to certain officials within defined
-geographic areas. It is not a count of everything that happened to students. The [reading
+Annual security reports. A college or university in the United States that takes part in federal
+student aid programs must publish an [annual security report](/glossary/annual-security-report/)
+each year under the [Clery Act](/law/clery-act/). It contains campus crime statistics for the three
+most recent calendar years and a set of required policy statements. The university posts it, usually
+on a campus police or public safety page, and the U.S. Department of Education must make the
+reported statistics available to the public. The report counts crimes reported to certain officials
+or local police within defined geographic areas, and arrests and disciplinary referrals for liquor,
+drug and weapons violations. It is not a count of everything that happened to students. The [reading
 guide](/guides/read-a-campus-security-report/) explains the categories.
 
 Tax filings. Most private nonprofit universities file a [Form 990](/law/form-990/) with the Internal

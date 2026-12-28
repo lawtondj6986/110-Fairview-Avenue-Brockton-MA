@@ -5,22 +5,26 @@
 **File:** `src/content/glossary/confidence-interval.md`  
 **Page:** `/glossary/confidence-interval/`  
 **Group:** Records and sourcing  
-**Risk score:** 15
+**Risk score:** 20
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (3)
+## Statements to check (4)
 
 1. A study might report that a rate is 12 percent with a 95 percent confidence interval of 9 to 15 percent.
    - Flags: Percentage or rate, Other number
    - [ ] Confirmed. Source: ______
 
-2. A 95 percent interval does not mean there is a 95 percent probability that the true value lies in this particular range, though it is often described that way.
+2. The 95 percent refers to the method.
    - Flags: Percentage or rate, Other number
    - [ ] Confirmed. Source: ______
 
-3. Strictly, the 95 percent refers to the method.
+3. If the same sampling were repeated many times and an interval calculated each time, about 95 percent of those intervals would be expected to contain the true value.
+   - Flags: Percentage or rate, Other number
+   - [ ] Confirmed. Source: ______
+
+4. A looser description is also used: that there is a 95 percent chance the true value lies in one particular range.
    - Flags: Percentage or rate, Other number
    - [ ] Confirmed. Source: ______
 

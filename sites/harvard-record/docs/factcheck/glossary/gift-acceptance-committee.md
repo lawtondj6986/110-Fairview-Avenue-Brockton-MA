@@ -5,18 +5,14 @@
 **File:** `src/content/glossary/gift-acceptance-committee.md`  
 **Page:** `/glossary/gift-acceptance-committee/`  
 **Group:** Fundraising and development  
-**Risk score:** 6
+**Risk score:** 2
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (1)
 
-1. Not every institution has one, and some created theirs only recently.
-   - Flags: Recent change (may be out of date)
-   - [ ] Confirmed. Source: ______
-
-2. A gift that is small, split into parts, routed through a foundation or other third party, or handled directly by a faculty member may never be referred.
+1. A gift that is small, split into parts, routed through a foundation or other third party, or handled directly by a faculty member may never be referred.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

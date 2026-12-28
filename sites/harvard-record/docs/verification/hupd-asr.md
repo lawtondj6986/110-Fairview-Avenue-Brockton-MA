@@ -24,7 +24,7 @@ _None. This source is used for context or corroboration only._
 
 **1. /campus-safety/**
 
-> Annual Security Report. Federal law (the Clery Act) requires each college or university that takes part in federal student aid programs to prepare, publish and distribute an annual security report every year. The Department of Education’s regulations require the report to be distributed to enrolled students and current employees by October 1 of each year, and list rape and fondling among the crimes to be counted. The duty is the institution’s. Harvard’s report is issued by its police department; the Crimson reported that the report covering 2025 was released on 1 October 2026. Counts depend on which locations are included, so read the tables and their notes together.
+> Annual Security Report. Federal law (the Clery Act) requires each college or university in the United States that takes part in federal student aid programs to prepare, publish and distribute an annual security report every year. The Department of Education’s regulations require the report to be distributed to enrolled students and current employees by October 1 of each year, and list rape and fondling among the crimes to be counted. The duty is the institution’s. Harvard’s report is issued by its police department; the Crimson reported that the report covering 2025 was released on 1 October 2026. Counts depend on which locations are included, so read the tables and their notes together.
 
 - [ ] Supported by the document as written.
 

@@ -15,9 +15,10 @@ students are to come forward. A fair comparison is possible, but only between li
 ## Three kinds of numbers
 
 1. Reported crime statistics. These appear in the annual security report required by the Clery Act.
-   They count incidents reported to campus authorities that fall within federal crime definitions
-   and within defined locations (roughly, campus property, certain nearby public property, and
-   certain other property the institution controls).
+   For sexual offenses, they count crimes reported to campus authorities or local police that fall
+   within federal crime definitions and within defined locations (roughly, campus property, public
+   property within or next to the campus and accessible from it, and certain other property the
+   institution or a recognized student organization controls).
 2. Complaint and case data. Some institutions publish annual figures from the office that handles
    misconduct complaints. These count disclosures, formal complaints and outcomes under the
    institution's own policy, which usually covers more conduct and more places than the crime

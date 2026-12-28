@@ -5,14 +5,22 @@
 **File:** `src/content/glossary/tenure.md`  
 **Page:** `/glossary/tenure/`  
 **Group:** University governance  
-**Risk score:** 4
+**Risk score:** 12
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (3)
 
-1. The standard account of the principle is the 1940 Statement of Principles on Academic Freedom and Tenure, issued by the American Association of University Professors together with an association of colleges and endorsed by many scholarly bodies.
+1. A widely adopted account of the principle is the 1940 Statement of Principles on Academic Freedom and Tenure, developed jointly by the Association of American Colleges and the American Association of University Professors.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+2. The 1940 Statement says that period should not exceed seven years.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. Where the facts are in dispute, the 1940 Statement calls for written charges and an opportunity to be heard.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

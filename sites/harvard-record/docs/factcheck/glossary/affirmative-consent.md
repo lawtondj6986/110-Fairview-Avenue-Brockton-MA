@@ -5,14 +5,18 @@
 **File:** `src/content/glossary/affirmative-consent.md`  
 **Page:** `/glossary/affirmative-consent/`  
 **Group:** Campus safety  
-**Risk score:** 9
+**Risk score:** 15
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
-1. In a Title IX grievance process for sexual harassment, the federal regulation (34 C.F.R. § 106.45, as it read in December 2026) places the burden of proof on the institution and not on the parties.
+1. Federal law, for example, defines aggravated sexual abuse and sexual abuse through force, threats, incapacity, coercion or lack of consent (18 U.S.C. §§ 2241 and 2242).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+2. In a Title IX grievance process for sexual harassment, the federal regulation (34 C.F.R. § 106.45, as it read in December 2026) places the burden of proof on the institution and not on the parties.
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 

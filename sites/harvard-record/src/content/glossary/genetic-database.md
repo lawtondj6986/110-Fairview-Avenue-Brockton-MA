@@ -16,10 +16,9 @@ Access rules differ by type. Some databases publish only summary statistics and 
 everyone. Many research databases use controlled access: individual-level data are released only to
 approved researchers who agree to conditions, such as not attempting to identify participants. A few
 projects publish individual genomes openly with the participants' explicit agreement. Consumer
-databases are governed mainly by company policy and contract.
+databases operate under each company's own terms, which the company may change.
 
 A database of data is different from a biobank of physical samples, although one organization may
 keep both. It is also worth separating genotype data from the linked phenotype data, since the
-combination is what gives a database research value and what makes it sensitive. Genetic data are
-unusual among personal data because they reveal information about relatives who never agreed to take
-part.
+combination is what gives a database research value and what makes it sensitive. Genetic data
+can also reveal information about relatives who never agreed to take part.

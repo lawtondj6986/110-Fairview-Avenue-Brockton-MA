@@ -14,10 +14,12 @@ incidents are counts taken from administrative records: Clery Act statistics, po
 number of reports received by a Title IX office.
 
 The two differ in unit, source and scope. Prevalence counts people, while incident data count events
-or reports. Surveys reach experiences that were never disclosed to anyone in authority. Official
-counts include only what was reported, and each source adds its own filters, such as the Clery Act's
-geographic limits and offense definitions. Research has consistently found that most sexual assaults
-are not reported to police or campus officials, so reported counts are far below what surveys imply.
+or reports. (The Clery Act figures for liquor, drug and weapons violations are different again: they
+count arrests and disciplinary referrals.) Surveys reach experiences that were never disclosed to
+anyone in authority. Official counts include only what was reported, and each source adds its own
+filters, such as the Clery Act's geographic limits and offense definitions. Research has
+consistently found that most sexual assaults are not reported to police or campus officials, so
+reported counts are far below what surveys imply.
 
 For this reason the two figures cannot be used to check each other, and neither is wrong because it
 differs from the other. A low reported count alongside a high survey estimate may indicate barriers

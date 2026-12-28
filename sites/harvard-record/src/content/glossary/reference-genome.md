@@ -9,8 +9,8 @@ related: ["variant-calling", "sequence-data-files", "genome", "whole-genome-sequ
 A reference genome is a representative sequence, not the genome of any one typical person. For
 humans, the widely used references are maintained by an international consortium and released as
 numbered builds. GRCh37, also called hg19, and GRCh38, also called hg38, are the two most common in
-current use. A complete telomere-to-telomere human sequence, filling gaps left in earlier builds,
-was published in 2022 and is increasingly used in research.
+current use. A complete human sequence, filling gaps left in earlier builds, was released by
+the Telomere-to-Telomere consortium in 2021.
 
 Positions in the genome are given relative to a build, so the same variant has different
 coordinates in GRCh37 and GRCh38. Reports, VCF files and database entries should state which build

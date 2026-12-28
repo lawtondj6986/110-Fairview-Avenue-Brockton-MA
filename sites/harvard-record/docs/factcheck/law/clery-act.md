@@ -5,12 +5,12 @@
 **File:** `src/content/law/clery-act.md`  
 **Page:** `/law/clery-act/`  
 **Group:** Federal  
-**Risk score:** 190
+**Risk score:** 217
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (11)
 
 1. A 2024 amendment gave it the short title Jeanne Clery Campus Safety Act.
    - Flags: Date or year, Other number
@@ -49,6 +49,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - [ ] Confirmed. Source: ______
 
 10. This page was compared with 20 U.S.C. § 1092(f), (i) and (j) and 34 C.F.R. §§ 668.41, 668.46 and 668.84, as the text read on 23 December 2026 stands.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+11. The descriptions of public property, campus security authorities and the arrest and referral figures were corrected on 28 December 2026 to follow 34 C.F.R. § 668.46.
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 

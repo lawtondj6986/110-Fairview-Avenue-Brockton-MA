@@ -6,17 +6,18 @@ series: "Reading documents"
 order: 160
 ---
 
-When a university disciplines a faculty member, any public announcement is usually short. It may be
-a message from a dean, a statement to a newspaper, or a line in a report. Personnel matters are
-confidential by default, so the text reflects a negotiation between disclosure and privacy. The
-words chosen are precise, and the terms have specific meanings.
+When a university disciplines a faculty member, any public announcement may be short. It may be a
+message from a dean, a statement to a newspaper, or a line in a report. Discipline records may be
+treated as confidential, within the limits of public records law, so the text may leave things out.
+This guide explains the terms such announcements use and what they do not say.
 
 ## Identify the stage
 
 The first task is to work out whether a process has ended.
 
-- Administrative leave. Often a neutral measure while a matter is examined. Institutions commonly
-  state that it is not disciplinary and implies no conclusion. It may be paid.
+- Administrative leave. It can be used while a matter is still being examined. The federal Title IX
+  rules, for example, allow a university to place an employee on leave while a grievance process is
+  pending. Leave at that stage is not a finding. It may be paid.
 - Under review or investigation. No conclusion has been reached.
 - Finding. A decision-maker has concluded that a policy was or was not violated.
 - Sanction. A consequence imposed after a finding.
@@ -37,9 +38,10 @@ Look for three things.
    reverse.
 2. The finding. Whether the announcement says a violation was found, and of what. Some announcements
    describe sanctions without stating the finding.
-3. The standard. Institutional processes typically decide on a preponderance of the evidence (more
-   likely than not) or, at some institutions and for some matters, a higher standard. Neither is the
-   criminal standard. An institutional finding is not a court judgment.
+3. The standard. Institutional processes may decide on a preponderance of the evidence (more likely
+   than not) or on a higher standard, clear and convincing evidence. For formal complaints of sexual
+   harassment, the federal Title IX rules require an institution to state which of the two it uses.
+   Neither is the criminal standard. An institutional finding is not a court judgment.
 
 ## Who decided
 
@@ -53,7 +55,7 @@ what](/guides/who-decides-in-a-decentralized-university/).
 
 Sanctions range widely. Common terms, in rough order of severity:
 
-- Reprimand or letter of censure. A formal written rebuke placed in the file.
+- Reprimand or letter of censure. A formal rebuke. A reprimand may be verbal or written.
 - Restrictions on duties: no teaching, no undergraduate teaching, no advising of new students, no
   supervisory role, removal from committees.
 - Restrictions on contact or access: limits on meeting students alone, on presence in particular
@@ -61,10 +63,11 @@ Sanctions range widely. Common terms, in rough order of severity:
 - Loss of title or position: removal as chair or center director, or loss of a named professorship.
   A person can lose an administrative post or an endowed chair and remain a tenured professor.
 - Suspension, with or without pay, for a stated period.
-- Loss of emeritus status. Emeritus is an honorary title for retired faculty. It can be revoked,
-  usually along with associated privileges.
-- Dismissal or revocation of tenure. The most serious sanction, usually requiring a lengthy formal
-  process with faculty participation and board approval, and for that reason rare.
+- Loss of emeritus status. Emeritus is an honorary title for retired faculty. Some institutions'
+  rules allow it to be revoked.
+- Dismissal or revocation of tenure. The most serious sanction. It may require a formal hearing
+  before a faculty committee and a decision by the governing board, as in Wisconsin's public
+  university system (Wis. Admin. Code ch. UWS 4).
 
 For each sanction, look for its duration (a term, "indefinitely," or until a condition is met) and
 for who will review it. "Indefinitely" means no end date has been set, which is different from
@@ -84,8 +87,10 @@ The last question is often unanswered, and it matters a great deal to the people
 ## What is usually left out
 
 - The underlying facts. Announcements rarely describe the conduct in any detail.
-- The identities and number of complainants, which are protected.
-- The investigation report. It is almost never published.
+- The identities and number of complainants. The federal Title IX rules require a university to keep
+  the identity of complainants confidential, with limited exceptions.
+- The investigation report. For formal complaints of sexual harassment, the federal Title IX rules
+  require that it be sent to the parties. They do not require that it be published.
 - Related matters elsewhere: other institutions, funders, journals, professional societies or
   licensing bodies may conduct their own processes and reach their own conclusions.
 
@@ -116,7 +121,7 @@ leave open questions, and it is reasonable to ask the process questions that can
 
 - Reading administrative leave as a finding.
 - Reading a resignation as an admission, or as an exoneration.
-- Assuming a sanctioned professor has been dismissed. Most sanctions fall short of that.
+- Assuming a sanctioned professor has been dismissed. Many sanctions fall short of that.
 - Describing an institutional finding as a legal verdict.
 - Not checking back. Sanctions are appealed, modified, lifted and sometimes extended. See [the guide
   on following up on promises](/guides/follow-up-on-promises-after-a-scandal/).

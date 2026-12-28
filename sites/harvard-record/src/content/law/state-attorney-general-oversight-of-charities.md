@@ -1,113 +1,120 @@
 ---
 title: "State attorney general oversight of charities"
 citation: "State common law and statutes; varies by state"
-short: "In nearly every state the attorney general, or a similar official, has authority to protect charitable assets and to see that charities, including private universities, honor their purposes and gift restrictions."
+short: "State attorneys general have historically been responsible for overseeing charities, including by acting against fraud, self-dealing and the misuse of charitable funds. The rules, and the officials who apply them, vary by state."
 jurisdiction: "Other"
 enforcedBy: "State attorneys general; in some states, a secretary of state or other charity regulator; state courts"
-links: []
+links:
+  - label: "IRS: state requirements for charitable solicitation"
+    url: "https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-solicitation-state-requirements"
+  - label: "26 U.S.C. § 6104"
+    url: "https://www.law.cornell.edu/uscode/text/26/6104"
+  - label: "Massachusetts regulation on charities' reports (940 CMR 2.02)"
+    url: "https://www.law.cornell.edu/regulations/massachusetts/940-CMR-2-02"
+checked: "2026-12-28"
 ---
 
 ## What it does
 
-A charity has no owners. Its assets are held for public purposes and for the benefit of an
-indefinite class of people, none of whom is in a position to hold its managers to account. To fill
-that gap, the law of nearly every state gives a public official the power to represent the public's
-interest in charitable assets. In most states that official is the attorney general. The power comes
-from long-standing common law, and most states have added statutes.
+Charitable assets are held for public purposes and for the benefit of a large or indefinite class of
+people. The state may act to enforce those purposes, usually through its attorney general. An
+Internal Revenue Service training text says so of charitable trusts, and adds that the same
+principles ordinarily apply to charitable corporations. The role is an old one. In Russell v. Allen
+(1883) the Supreme Court described an earlier case about a churchyard in Maryland. It said that the
+charitable use there might have been enforced by the government "by its attorney general or other
+law officer." States have also passed statutes on the subject.
 
 The oversight has several parts.
 
-Registration and reporting. Many states require charities that hold assets in the state or solicit
-donations from its residents to register and to file annual reports. The report commonly includes a
-copy of the federal Form 990 and, above a revenue threshold, audited or reviewed financial
-statements. These filings are generally open to the public. Requirements differ by state, so read
-the state's own rules.
+Registration and reporting. State laws generally require charities to register with a state agency
+before soliciting the state's residents, and some states also require registration by organizations
+that hold assets subject to a charitable trust. Periodic financial reports may be required.
+California requires a copy of the federal Form 990 on renewal. New Jersey requires audited financial
+statements above $500,000 in gross revenue. California keeps registration and reporting forms in a
+public file, without donor information that is exempt from inspection. Requirements differ by state,
+so read the state's own rules.
 
-Solicitation regulation. State laws govern fundraising appeals. They prohibit deceptive solicitation
-and often require professional fundraisers and fundraising counsel to register, to file their
-contracts and to report the results of their campaigns.
+Solicitation regulation. Many states regulate fundraising appeals, and state laws may place added
+requirements on paid solicitors and fundraising counsel. An Internal Revenue Service training text
+of 2001 describes Pennsylvania's law as it then stood: solicitors and fundraising counsel had to
+register and file their contracts, and solicitors had to report the results of their campaigns.
 
-Fiduciary oversight. The attorney general may investigate whether directors and officers have
-breached their duties of care and loyalty, for example through self-dealing, waste or excessive
-compensation. The attorney general may sue to recover assets, remove fiduciaries or obtain other
-relief.
+Fiduciary oversight. An attorney general may have a part in cases about the conduct of a charity's
+directors. California's regulations list proceedings that provide for the attorney general's
+involvement. They include actions for breach of trust, removal of a director for fraud, and
+self-dealing transactions. The same regulations let a charity ask the attorney general to approve a
+self-dealing transaction or a loan to a director.
 
-Restricted gifts and changes of purpose. The attorney general is the traditional enforcer of the
-terms of charitable gifts. When a charity asks a court to modify a restriction, under the doctrines
-of cy pres or deviation or under the state's version of the Uniform Prudent Management of
-Institutional Funds Act, the attorney general is a necessary party or must be notified.
+Changes of purpose. A charitable purpose stated in a trust may become impossible, impracticable or
+illegal. If the court finds that the donor had a more general charitable purpose, it may direct the
+property to another purpose within that intention. This is the doctrine of cy pres. The states do
+not apply it uniformly. For restrictions on endowment gifts, see the page on the [Uniform Prudent
+Management of Institutional Funds Act](/law/upmifa/).
 
-Fundamental transactions. Many states require notice to, or approval by, the attorney general or a
-court before a charity sells substantially all its assets, merges, converts to a for-profit entity
-or dissolves. Some states have specific rules for particular kinds of charity, such as hospitals.
+Fundamental transactions. A state may require a charity to notify the attorney general of a major
+change. California's regulations cover notice of transactions involving all or substantially all of
+a charity's assets, and list merger, conversion and dissolution among the matters that involve the
+attorney general. California has a separate rule for nonprofit health facilities, which generally
+requires the attorney general's written consent before a transfer.
 
 ## Who it covers
 
-The authority extends to charitable corporations, charitable trusts and unincorporated charitable
-associations that are organized in the state, hold assets there or solicit there. Private nonprofit
-colleges and universities are within it. So are private foundations.
+Each state defines this for itself. In Massachusetts a public charity is any organization that is
+charitable under Massachusetts law, whatever its category under federal definitions. In California
+charities generally must register with the attorney general in order to operate and raise funds
+there.
 
-Many states exempt some classes of organization from registration and reporting, such as religious
-organizations, educational institutions or very small charities. An exemption from filing does not
-remove the attorney general's underlying authority over charitable assets.
+State statutes commonly exempt some classes of organization from registration and annual filing,
+such as small organizations, educational institutions, hospitals and churches. The exemptions vary,
+so an institution's absence from a state's register may mean only that it is exempt.
 
 ## What it does not do
 
-The attorney general does not run charities and does not review their ordinary decisions. A board's
-good faith, informed decision is generally not second-guessed merely because it turned out badly.
+The California regulations described above do not cover everything a charity does. They call for
+notice or approval in listed matters, such as a sale of substantially all assets or a loan to a
+director. The acceptance of a gift is not on that list.
 
-The attorney general does not approve or screen gifts. Whether to accept a donation, from whom, and
-what recognition to give, are board and management decisions. Oversight comes into play if a
-decision involves a breach of fiduciary duty, a misuse of restricted funds or deception of donors.
-
-Its authority does not create standing for the public. In most states members of the public, and
-often donors themselves, cannot sue to enforce a charity's obligations. Courts recognize exceptions,
-for instance for persons with a special interest, and some states have expanded donor standing. This
-varies considerably.
+This page does not say who else may sue. Whether a donor or a member of the public can go to court
+to enforce a charity's obligations is a question of each state's law.
 
 ## How it is enforced
 
-The tools are civil. Depending on the state, an attorney general may issue investigative demands,
-negotiate a settlement or assurance of compliance, or sue in state court. Remedies a court may order
-include restitution, removal of directors and officers, appointment of a receiver, an injunction
-against deceptive solicitation and, in extreme cases, dissolution. Failure to register or file can
-lead to penalties. Conduct such as embezzlement may be prosecuted under criminal law.
+The tools depend on the state. California's attorney general may refuse to renew the registration of
+a charity that has not filed required reports or paid fees, or that has been the subject of certain
+adverse government actions. The regulation gives examples of those actions: suspension, revocation
+or denial of registration, a civil or criminal judgment, a fine or civil penalty, an assurance of
+voluntary compliance or a settlement. A paper published by the Internal Revenue Service in
+connection with its 2011 research conference says that few cases about nonprofit fiduciaries have
+reached the courts and that most settlements are kept confidential.
 
-State oversight runs alongside federal tax oversight by the Internal Revenue Service. The two are
-independent. The tax authority asks whether the organization meets the conditions for exemption. The
-state asks whether charitable assets are being used for their purposes and whether fiduciaries are
-doing their duty. Federal law requires the tax authority to notify the appropriate state officer of
-certain actions, such as a refusal to recognize an organization as exempt, and permits it to share
-certain other information (26 U.S.C. § 6104(c)).
+State oversight runs alongside federal tax oversight by the Internal Revenue Service. The tax
+authority asks whether the organization meets the conditions for exemption. Federal law requires the
+tax authority to notify the appropriate state officer when it refuses to recognize an organization
+as a charity or finds that one no longer meets the requirements of its exemption. It also permits
+the tax authority to share certain other information (26 U.S.C. § 6104(c)).
 
 ## Common misreadings
 
-It is often assumed that the Internal Revenue Service is the only regulator of charities. For
-questions about gift restrictions, fiduciary duty and fundraising practices, the state attorney
-general is usually the more relevant authority.
+The Internal Revenue Service is not the only regulator of charities. States have their own rules on
+registration, fundraising and charitable assets.
 
-It is often assumed that a donor who is unhappy with how a gift was used can simply sue. Whether a
-donor can sue depends on state law and on the gift agreement.
+The rules of one state are not the rules of another. The state rules described on this page are
+examples only.
 
 ## Where to read it
 
-Each state attorney general's website has a charities section with the registration rules, forms and
-usually a searchable database of filings. The state's nonprofit corporation act, charitable trust
-statutes and solicitation act contain the governing text. For Massachusetts, see the General Laws
-provisions on public charities and on charitable solicitation, and confirm the current chapter
-numbers and text on the legislature's website. See also the [UPMIFA](/law/upmifa/) and [Form
-990](/law/form-990/) explainers.
+The Internal Revenue Service suggests that charities contact the appropriate state agency to learn
+its requirements before soliciting. For Massachusetts, the attorney general's regulations at 940 CMR
+2.01 and 2.02 refer to M.G.L. c. 12, §§ 8C, 8E and 8F. Confirm the current text on the legislature's
+website. See also the [Form 990 explainer](/law/form-990/).
 
-The federal cross-reference, 26 U.S.C. § 6104(c), was compared with the federal text, as the text
-read on 23 December 2026 stands. For one state, two statements were compared on 28 December 2026
-with the Massachusetts Attorney General's regulations, 940 CMR 2.01 and 2.02, as carried by the
-Legal Information Institute: that audited financial statements are required above a revenue
-threshold, and that some classes of charity need not report. As carried there, 940 CMR 2.02(2)
-applies to public charities "which received more than $100,000 in gross support and revenue during
-the fiscal year", with exceptions; the figure was not compared with the current statute. The
-exceptions to reporting in 940 CMR 2.02(1) do not name educational institutions; the first refers
-to a Treasury regulation that was not read. The governing
-statutes of any state, including M.G.L. c. 12, §§ 8 to 8M and c. 68, §§ 18 to 35, and court
-decisions could not be read from here. The statements on common-law authority, who is covered,
-public access to filings, solicitation, fiduciary oversight, the acceptance of gifts, cy pres,
-fundamental transactions, standing and remedies remain unconfirmed.
+This page was compared on 28 December 2026 with 26 U.S.C. § 6104(c); with state regulations as
+carried by the Legal Information Institute (940 CMR 2.01 and 2.02; Cal. Code Regs. tit. 11, §§ 328,
+328.1, 329, 340 and 999.5; N.J. Admin. Code § 13:48-5.3); with the opinions in Russell v. Allen
+(1883) and Americans for Prosperity Foundation v. Bonta (2021), where the description of the
+attorneys general's historical role comes from the dissent; and with the Internal Revenue Service's
+page on state solicitation requirements, two of its training texts (for 2001 and 2003) and the paper
+mentioned above. In Massachusetts, 940 CMR 2.02(2) requires audited financial statements from public
+charities "which received more than $100,000 in gross support and revenue during the fiscal year",
+with exceptions; the figure was not compared with the current statute. No state's statutes were
+read.

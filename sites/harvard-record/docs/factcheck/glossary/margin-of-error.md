@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Percentage or rate, Other number
    - [ ] Confirmed. Source: ______
 
-2. "Likely" usually means at a 95 percent confidence level.
+2. "Likely" commonly means at a 95 percent confidence level, but check which level the report used.
    - Flags: Percentage or rate, Other number
    - [ ] Confirmed. Source: ______
 

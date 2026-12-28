@@ -13,17 +13,18 @@ links:
 
 ## What it does
 
-Chapter 151B of the Massachusetts General Laws is the state's main anti-discrimination statute. It
-prohibits discrimination in employment, and also in housing, credit and some other areas. This
-explainer deals with employment. It describes the chapter in general terms. Read the current text
-for exact wording, thresholds and deadlines.
+Chapter 151B of the Massachusetts General Laws is a state anti-discrimination statute. It prohibits
+discrimination in employment, and also in housing, mortgage lending and credit. This explainer deals
+with employment. The note at the end says which texts it rests on. Read the current statute for
+exact wording, thresholds and deadlines.
 
 In employment, the statute makes it unlawful to refuse to hire, to discharge, or to discriminate in
 pay or in the terms, conditions or privileges of employment because of a protected characteristic.
 The Commission's regulations say that protected class status "shall include race, color, religious
 creed, national origin, sex, sexual orientation, age and ancestry", and that "Qualified handicapped
-persons shall be deemed as members of a protected class" (804 CMR 3.01). The statute's own list, in
-section 4 of the chapter, may be longer. It was not read, so read the current text.
+persons shall be deemed as members of a protected class" (804 CMR 3.01). A summary by the Legal
+Information Institute says that section 4 of the statute also covers gender identity, pregnancy and
+related conditions.
 
 The Commission's regulations define sexual harassment (804 CMR 3.01) as sexual advances,
 requests for sexual favors, and other verbal or physical conduct of a sexual nature in two
@@ -33,11 +34,10 @@ when the conduct has the purpose or effect of unreasonably interfering with a pe
 performance by creating an intimidating, hostile, humiliating or sexually offensive work
 environment.
 
-A separate section requires employers to adopt a written policy against sexual harassment. The
-policy must include a statement that sexual harassment is unlawful, a description and examples, the
-consequences for harassers, how to file an internal complaint, and how to contact the state and
-federal agencies. Employers must distribute the policy to employees. Read the section for how often,
-and for what it says about training.
+A separate section, 3A, deals with written policies against sexual harassment. The federal Equal
+Employment Opportunity Commission, citing the 2017 text, describes it as requiring employers with at
+least six employees to develop a written policy and to provide it to new employees when they are
+hired and to all employees every year.
 
 The statute also prohibits retaliation against a person who opposes a forbidden practice or takes
 part in a proceeding, and it prohibits coercion, intimidation, threats or interference with rights
@@ -46,72 +46,69 @@ the chapter protects. It reaches any person who aids or abets a forbidden act.
 ## Who it covers
 
 Chapter 151B reaches smaller employers than the federal Title VII, which applies to employers with
-15 or more employees (42 U.S.C. § 2000e(b)). The state threshold is in the chapter's definition of
-employer; the Commission's regulations give it as "having six or more employees" (804 CMR 3.01). The
-chapter also covers the Commonwealth and its subdivisions, employment agencies and
-labor organizations. The definition has exclusions, and there are limited provisions for religious
-organizations.
+15 or more employees (42 U.S.C. § 2000e(b)). The Commission's regulations define an employer as one
+"having six or more employees" (804 CMR 3.01). They also cover government agencies,
+political subdivisions, employment agencies and labor organizations. The definition has exclusions,
+such as certain social clubs, and there are limited provisions for religious organizations.
+Nonprofit corporations "which are not exclusively social are not excluded" (804 CMR 3.01). The
+definition does not name universities, but the rules on age mention employees with unlimited tenure
+"at an independent institution of higher education" (804 CMR 3.01(6)(c)).
 
-The regulation's definition of employer lists "governments" and "corporations" among others and says
-that nonprofit corporations "which are not exclusively social are not excluded" (804 CMR 3.01). It
-does not name universities; that they are covered as employers is the usual description.
-
-Students as students are not covered by the employment provisions. Massachusetts has a separate
-statute on fair educational practices.
+Employees may be full or part time (804 CMR 3.01). The Commission also takes complaints under a
+separate statute, Chapter 151C, which has its own time limits for filing (804 CMR 1.04(3)).
 
 ## What it does not do
 
-Like federal law, Chapter 151B is not a general code of workplace civility. Conduct must meet the
-statutory definition and be connected to a protected characteristic.
+The Supreme Court has said that the federal law, Title VII, is not a general civility code. Under
+Chapter 151B, conduct is sexual harassment when it meets the definition above.
 
-It does not displace federal law. A person may have claims under both, and the two are often filed
-together. But the laws are not identical. Three questions are often discussed: whether an employer
-has the affirmative defense that federal law allows for harassment by a supervisor, whether
-individuals as well as employers can be liable under the provisions on aiding, abetting and
-interference, and whether damages are capped as they are under federal law (42 U.S.C. §
-1981a(b)(3)). The answers under Chapter 151B come from its text and from Massachusetts decisions.
+Federal law also applies. The Equal Employment Opportunity Commission lists the Massachusetts
+Commission as a state fair employment practices agency. It says that a charge filed with such an
+agency under a worksharing agreement is also filed with the federal agency if federal law covers it.
+Federal law allows an employer an affirmative defense in some cases of harassment by a supervisor,
+and it caps compensatory and punitive damages (42 U.S.C. § 1981a(b)(3)). Whether Chapter 151B does
+either is not covered here. The state rule on aiding and abetting applies to "anyone, whether an
+employer, employee, or other person" (804 CMR 3.01(4)(d)).
 
-The regulations read describe the court action under section 9 as following a complaint filed with
-the Commission (804 CMR 1.04(12)). Whether a person may go to court without one is in section 9,
-which was not read.
+The regulations describe the court action under section 9 as following a complaint filed with the
+Commission (804 CMR 1.04(12)). Whether a person may go to court without one is a question for
+section 9 itself.
 
 ## How it is enforced
 
 The Massachusetts Commission Against Discrimination enforces the chapter. The Commission's
 regulations say: "A complaint shall be filed within 300 days after the alleged unlawful conduct"
-(804 CMR 1.04(3)). For a continuing pattern of conduct, the Commission and the courts have developed
-rules on when a complaint is timely (804 CMR 1.04(4)(b)).
+(804 CMR 1.04(3)). For an ongoing pattern of discrimination, a complaint may include
+earlier acts if the last act in the pattern fell within the filing period (804 CMR 1.04(4)(b)).
 
 The Commission investigates and decides whether there is probable cause. If it finds probable cause,
 it attempts conciliation (804 CMR 1.09(1)). If that fails, the issues may be certified to a public
-hearing when the Investigating Commissioner determines that the public interest requires it (804 CMR
-1.11(1)), after which remedies may be ordered.
-The chapter and the Commission's regulations set out the remedies and the routes of appeal.
+hearing (804 CMR 1.11(1)). The Hearing Commissioner then dismisses the complaint or grants relief. A
+party may appeal to the Full Commission and then seek review in court (804 CMR 1.23 and 1.24).
 
-A complainant may instead take the case to court. The Commission's regulations say: "After 90 days
-of filing the complaint, the complainant may withdraw the complaint as of right for any reason,
-including removal to court pursuant to M.G.L. c. 151B, § 9 upon written notice to the Commission"
-(804 CMR 1.04(12)(c)). The civil action is subject to a further time limit. That limit and the
-relief a court may award are in section 9 of the chapter, which was not read.
+A complainant may instead take the case to court. Once 90 days have passed since filing, the
+complainant may withdraw the complaint as of right, on written notice to the Commission, to go to
+court under section 9 (804 CMR 1.04(12)(c)). The civil action has its own time limit (804 CMR
+1.09(11)(g)). Read section 9 for that limit and for what a court may award.
 
 ## Common misreadings
 
-It is often assumed that the federal and state standards are the same. The differences on supervisor
-liability, individual liability and damages can change the outcome.
+The federal and state laws differ in the size of employer they cover, and they may differ in filing
+deadlines, standards and types of relief.
 
 ## Where to read it
 
-Read Chapter 151B on the Legislature's website. Its section headings identify the definitions
-(including that of sexual harassment), the main prohibitions, the policy requirement, the
-Commission's procedure and the court action. The Commission's regulations are in the Code of
-Massachusetts Regulations. See the [Title VII explainer](/law/title-vii/).
+Read Chapter 151B on the Legislature's website: section 1(18) for the definition of sexual
+harassment, section 3A for the policy requirement, section 4 for the main prohibitions, section 5
+for the Commission's procedure and section 9 for the court action. See also the [Title VII
+explainer](/law/title-vii/).
 
-The statements on the definition of sexual harassment, the employer threshold, the filing period,
-continuing conduct, probable cause, conciliation, the public hearing and withdrawal to court were
-compared on 28 December 2026 with the Commission's regulations, 804 CMR 1.02, 1.04, 1.09, 1.11 and
-3.01, as carried by the Legal Information Institute. The governing statute, Chapter 151B of the
-Massachusetts General Laws, could not be read from here. The statements on the written policy,
-coverage of the Commonwealth, housing and credit, the fair educational practices statute, the
-comparison with federal law and remedies remain unconfirmed. The prohibitions on retaliation,
-interference and aiding and abetting are stated in 804 CMR 3.01. The federal cross-references, 42 U.S.C. §§ 2000e(b) and 1981a(b)(3), were compared with
-the federal text, as the text read on 23 December 2026 stands.
+This page was compared on 28 December 2026 with the Commission's regulations, 804 CMR 1.02, 1.04,
+1.08, 1.09, 1.11, 1.12, 1.23 to 1.25, 2.01, 2.04, 2.05 and 3.01, as carried by the Legal Information
+Institute. Parts of 804 CMR 3.01 are marked as effective in 1995, so the statute may have changed
+since. The statute itself could not be read from here. Statements about its sections rest on the
+regulations, on the Legal Information Institute's summaries of the chapter and of Ramsdell v.
+Western Mass. Bus Lines, Inc. (1993), and, for section 3A, on the Equal Employment Opportunity
+Commission's "Promising Practices for Preventing Harassment". The federal statements were compared
+with 42 U.S.C. §§ 2000e(b) and 1981a(b)(3), the opinions in Oncale v. Sundowner Offshore Services
+and Faragher v. City of Boca Raton (both 1998), and the same agency's pages on state agencies.

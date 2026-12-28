@@ -5,36 +5,62 @@
 **File:** `src/content/law/defamation-and-fair-report-privilege.md`  
 **Page:** `/law/defamation-and-fair-report-privilege/`  
 **Group:** Other  
-**Risk score:** 63
+**Risk score:** 126
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (11)
 
 1. The First Amendment to the Constitution sets limits that apply in every state.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-2. The statements about the First Amendment were compared on 27 December 2026 with the Supreme Court's opinions in New York Times Co. v.
+2. United States (1904) the Supreme Court said that it "extends to a full and correct report of judicial proceedings without prejudicial comment." Accuracy matters.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-3. The statement that orders restraining publication in advance are disfavored was compared on 28 December 2026 with Nebraska Press Assn. v.
+3. Firestone (1976) a magazine could not rely on Florida's privilege, because the jury had found that its report of a divorce judgment was not accurate.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-4. Stuart, 427 U.S. 539 (1976), which says that "prior restraints on speech and publication are the most serious and the least tolerable infringement on First Amendment rights." A federal statute on foreign judgments, 28 U.S.C. § 4101(1), defines defamation for its own chapter only, as a proceeding for "defamation, libel, slander, or similar claim alleging that forms of speech are false, have caused damage to reputation or emotional distress", among other things; that is broader than the description on this page.
-   - Flags: Legal citation, Date or year, Other number
+4. Pape (1971) a magazine quoted allegations from a complaint without indicating that they were not a federal commission's own findings.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-5. No state's law could be read from here, so it remains unconfirmed.
+5. Proxmire (1979) that a member of Congress may be held liable for republishing defamatory statements originally made in either House.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+6. Hustler Magazine (1984) that the great majority of the states then followed a single publication rule.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+7. State of New York (2002).
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+8. The statements about the First Amendment were compared on 27 December 2026 with the Supreme Court's opinions in New York Times Co. v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+9. On 28 December 2026 the statement on advance restraints was compared with Nebraska Press Assn. v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+10. Stuart (1976), the elements of a claim with the overview of defamation published by Cornell Law School's Legal Information Institute, and the remaining statements with the opinions named in the text above.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+11. Apart from Firth, no state court opinion or state statute was read, so the page does not describe the present law of any other state.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-## Links to open (0)
+## Links to open (3)
 
-_None._
+- [ ] https://www.law.cornell.edu/wex/defamation
+- [ ] https://www.law.cornell.edu/supremecourt/text/195/138
+- [ ] https://www.law.cornell.edu/nyctap/I02_0088.htm
 
 ## Sign-off
 

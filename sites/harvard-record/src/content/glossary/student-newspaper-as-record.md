@@ -6,21 +6,20 @@ aliases: ["Campus newspaper", "Student press", "Student journalism as a source",
 related: ["institutional-memory", "university-archives", "press-office-statement", "declined-to-comment", "faculty-senate"]
 ---
 
-Student newspapers report on their own institutions week by week, often over many decades. Their
-archives are a standing chronicle of campus events and frequently the only public account of
-meetings, appointments, visits, controversies and official statements at the time they occurred.
+A student newspaper reports on its own institution as events happen. Where a paper has run for a
+long time and its back issues survive, the archive is a dated account of campus events, which can
+include meetings, appointments, visits, controversies and official statements. For a researcher, the
+value lies in contemporaneity. An article dated in a given year shows what the paper reported then,
+before later events shaped recollection.
 
-Most student papers at U.S. universities are produced by students with little or no control by the
-administration. Some are legally independent corporations with their own finances. Others are funded
-or housed by the institution. Reporters attend faculty meetings, interview administrators and
-receive documents from sources inside the community. Many papers have digitized their back issues,
-and university archives and libraries usually hold complete runs in print or microfilm. For a
-researcher, the value lies in contemporaneity. An article dated in a given year shows what was
-publicly known and said then, before later events shaped recollection.
+Two things should be checked for each paper. The first is its relation to its university, because
+that may affect how the paper covers the institution. A paper may be separately incorporated, or it
+may not. The second is access to back issues. A paper may offer a searchable online archive, so
+check which years it covers.
 
-The usual cautions about journalism apply with some force. Student reporters are trainees working
-under deadline, staff turn over every year, and errors may not have been corrected in the archived
-version. Coverage is uneven, since a topic no one pitched went unreported. A newspaper report
-establishes that something was reported, and by whom it was said. Wherever possible it should be
-checked against primary documents. See `/sources/` and `/methodology/` for how this site weighs such
-material.
+The usual cautions about journalism apply. A reader should look for a correction as well as the
+article. It may have been printed in a later issue or added to the story online. The absence of an
+article does not show that nothing happened. A newspaper report establishes that something was
+reported, and to whom the paper attributed it. Wherever possible it should be checked against
+primary documents. The [sources page](/sources/) and the [methodology page](/methodology/) show how
+this site weighs such material.

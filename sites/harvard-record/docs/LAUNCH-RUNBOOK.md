@@ -123,8 +123,8 @@ date in `src/data/sources.ts` (and in `src/data/claims.ts` for a row whose sourc
 ### 6. Reference statements still unchecked
 
 Who: the owner, or a person with access to the statutes and regulations. On 28 December 2026
-the status page counts 150 statements in the reference content that have not been compared with an
-official text: 50 in the glossary, 31 in the guides and 69 in the 7 law explainers marked “checked in part”.
+the status page counts 107 statements in the reference content that have not been compared with an
+official text: 32 in the glossary, 12 in the guides and 63 in the 4 law explainers marked “checked in part”.
 `docs/factcheck/README.md` lists them file by file. The pages say what they are until this is done.
 
 ## Every push is a release

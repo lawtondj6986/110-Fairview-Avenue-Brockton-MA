@@ -15,16 +15,15 @@ checked: "2026-12-23"
 ## What it does
 
 The Clery Act is a disclosure law. A 2024 amendment gave it the short title Jeanne Clery Campus
-Safety Act. It does not tell a college how safe it must be. It tells a
-college what it must count, publish and announce, so that students, employees and applicants can
-judge for themselves.
+Safety Act. It does not tell a college how safe it must be. It tells a college what it must count,
+publish and announce, so that students, employees and applicants can judge for themselves.
 
 Its main requirements are these.
 
-- An annual security report, published every year and distributed by October 1. The report gives crime statistics for
-  the three most recent calendar years and a set of policy statements, for example on how to report
-  crimes, how the campus is secured, and how the institution handles reports of sexual assault,
-  dating violence, domestic violence and stalking.
+- An annual security report, published every year and distributed by October 1. The report gives
+  crime statistics for the three most recent calendar years and a set of policy statements, for
+  example on how to report crimes, how the campus is secured, and how the institution handles
+  reports of sexual assault, dating violence, domestic violence and stalking.
 - Crime statistics for a defined list of offenses. The list includes criminal homicide, sex
   offenses, robbery, aggravated assault, burglary, motor vehicle theft and arson, plus hate crimes,
   plus arrests and disciplinary referrals for liquor, drug and weapons violations. Amendments in
@@ -49,33 +48,38 @@ The Act covers every postsecondary institution, public or private, that takes pa
 student aid programs under Title IV of the Higher Education Act. Foreign institutions are excepted.
 
 Within an institution, the duty to pass along crime reports falls on campus security authorities.
-This term is broader than police. It includes campus security staff and officials with significant
-responsibility for student and campus activities, such as student housing and student discipline.
-Pastoral and professional counselors acting in those roles are not included.
+This term is broader than police. It includes campus security staff, people or offices the
+institution names to receive crime reports, and officials with significant responsibility for
+student and campus activities, such as student housing and student discipline. Pastoral and
+professional counselors acting in those roles are not included.
 
 ## What it does not do
 
-The Act counts only crimes reported to campus security authorities or local police, and only those
-that occurred within Clery geography. That means on campus, in on-campus student housing (a subset
-of on campus), on public property within or immediately next to campus, and in certain noncampus
-buildings or property that the institution or a recognized student organization owns or controls. A
-crime against a student in a private off-campus apartment is generally not counted.
+Apart from arrests and disciplinary referrals for liquor, drug and weapons violations, the Act
+counts only crimes reported to campus security authorities or local police. All the figures are
+limited to Clery geography. That means on campus, in on-campus student housing (a subset of on
+campus), on public property within the campus or immediately next to it and accessible from it, and
+in certain noncampus buildings or property that the institution or a recognized student organization
+owns or controls. A crime against a student in a private off-campus apartment is generally not
+counted.
 
-The statistics do not measure how much crime occurred. They measure reports. A low number can
-reflect little crime or little reporting. A rising number can reflect better reporting.
+The statistics do not measure how much crime occurred. Apart from the arrest and referral figures,
+they measure reports. A low number can reflect little crime or little reporting. A rising number can
+reflect better reporting.
 
-The Act does not require a conviction or even an arrest before an incident is counted. It also does
-not identify victims or accused people. The annual report gives totals.
+The Act does not require a conviction or even an arrest before a reported crime is counted. It also
+does not identify victims or accused people. The annual report gives totals.
 
 The Act does not create a right for an individual to sue. The statute says so directly.
 
 ## How it is enforced
 
 The Department of Education enforces the Act. It conducts program reviews of institutions that take
-part in federal student aid programs. A review can end in a final report that lists findings. The Department
-may then impose a civil fine for each violation. As 34 C.F.R. § 668.84 read in December 2026, the
-maximum was $71,545 per violation, a figure adjusted for inflation, so check the current text. The Department may also limit, suspend or end
-an institution's participation in federal student aid programs.
+part in federal student aid programs. A review can end in a final report that lists findings. The
+Department may then impose a civil fine for each violation. As 34 C.F.R. § 668.84 read in December
+2026, the maximum was $71,545 per violation, a figure adjusted for inflation, so check the current
+text. The Department may also limit, suspend or end an institution's participation in federal
+student aid programs.
 
 Where the Department publishes them, program review reports and fine letters are often the most
 detailed outside account of how an institution handled its obligations.
@@ -109,5 +113,7 @@ the [campus safety page](/campus-safety/) for how this site uses these records, 
 reading a campus security report](/guides/read-a-campus-security-report/) for help.
 
 This page was compared with 20 U.S.C. § 1092(f), (i) and (j) and 34 C.F.R. §§ 668.41, 668.46 and
-668.84, as the text read on 23 December 2026 stands. The remarks on how to interpret the statistics
-and on program review practice are not from the text read.
+668.84, as the text read on 23 December 2026 stands. The descriptions of public property, campus
+security authorities and the arrest and referral figures were corrected on 28 December 2026 to
+follow 34 C.F.R. § 668.46. The remarks on how to interpret the statistics and on program review
+practice are not from the text read.

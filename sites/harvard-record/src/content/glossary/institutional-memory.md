@@ -10,12 +10,12 @@ Institutional memory is what an organization knows about its own history. It exi
 One is documentary: files, databases, minutes, email and archives. The other is personal: what
 experienced employees remember about why something was done and who was involved.
 
-Universities are prone to losing both. Presidents, deans and development officers change every few
-years, and each transition can break the chain of knowledge about a donor or an arrangement. Records
-are scattered among schools, departments and individual offices. Email is deleted under retention
-schedules, databases are replaced, and websites are overwritten without archiving. Much important
-business, especially at senior levels and in fundraising, is conducted in conversation and never
-written down.
+Universities can lose both. When a president, dean or development officer leaves, knowledge about a
+donor or an arrangement may leave too. Records may be scattered among schools, departments and
+individual offices. Email may be deleted under retention schedules, databases replaced, and websites
+overwritten without archiving. Decisions made in conversation may leave no record at all. Federal
+agencies, for example, are told to document decisions and commitments reached orally (36 C.F.R. §
+1222.22).
 
 The concept matters in two ways when reading the record. First, a gap in what an institution knows
 today is not proof that no one knew at the time. Knowledge may have left with the people who held

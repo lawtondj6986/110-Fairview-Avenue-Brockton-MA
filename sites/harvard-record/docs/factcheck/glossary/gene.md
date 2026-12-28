@@ -5,15 +5,23 @@
 **File:** `src/content/glossary/gene.md`  
 **Page:** `/glossary/gene/`  
 **Group:** Genetics and biomedical research  
-**Risk score:** 1
+**Risk score:** 10
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (3)
 
 1. Humans have about 20,000 protein-coding genes.
    - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+2. Any two human genomes are about 99.9 percent identical.
+   - Flags: Percentage or rate, Other number
+   - [ ] Confirmed. Source: ______
+
+3. Variants in the remaining 0.1 percent help shape the differences between people.
+   - Flags: Percentage or rate
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

@@ -5,12 +5,12 @@
 **File:** `src/content/guides/primer-prospect-research-and-ratings.md`  
 **Page:** `/guides/primer-prospect-research-and-ratings/`  
 **Group:** Primers  
-**Risk score:** 13
+**Risk score:** 11
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (5)
 
 1. Philanthropic records: foundation tax returns (see the Form 990 page), donor lists published by other charities, and news of gifts elsewhere.
    - Flags: Other number
@@ -20,19 +20,15 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Recent change (may be out of date)
    - [ ] Confirmed. Source: ______
 
-3. Most prospects never see their own records.
+3. A highly rated prospect may never give.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-4. Many highly rated prospects never give.
+4. Affinity is low: the person has no degree from the institution and has never given.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-5. Affinity is low: the person has no degree from the institution and has never given.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-6. The capacity band is never updated.
+5. The capacity band is never updated.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

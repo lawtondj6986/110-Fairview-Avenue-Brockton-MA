@@ -56,7 +56,7 @@ institution sets its own bands and its own formulas.
 Researchers derive capacity from visible assets and income markers, such as real estate value,
 disclosed stock holdings, known business sales, compensation disclosed in public filings, and past
 gifts to other organizations. Some offices apply rules of thumb that convert visible assets into an
-estimated giving capacity. These methods are crude by design. They miss assets that do not appear in
+estimated giving capacity. These methods are approximate. They miss assets that do not appear in
 public records, they cannot see debts, and they cannot account for family obligations or other
 commitments. A capacity rating is a planning estimate, not a measure of net worth.
 
@@ -97,17 +97,17 @@ school "owns" a prospect, because several schools may want the same donor.
 
 A rating records what an institution believed, at a given time, about a person's potential as a
 donor. It does not establish what the person owns, what they intended, or what they knew about how
-they were being classified. Most prospects never see their own records.
+they were being classified. A prospect may not know that a record exists.
 
 Several common misreadings are worth avoiding.
 
-- A high capacity rating is not evidence of a gift. Many highly rated prospects never give.
-- A rating is often stale. Records are updated irregularly, and a figure entered years earlier may
-  remain in the database long after circumstances changed.
+- A high capacity rating is not evidence of a gift. A highly rated prospect may never give.
+- A rating may be out of date. A figure entered years earlier may remain in the database long after
+  circumstances changed.
 - A rating reflects the researcher's sources and method. Two institutions can rate the same person
   very differently.
-- Being a prospect is not a relationship. Most prospects have no ongoing contact with the
-  institution.
+- Being a prospect is not a relationship. A person can be listed as a prospect without any contact
+  with the institution.
 - Planned moves are plans. A contact report saying a meeting was proposed does not show that it
   happened.
 

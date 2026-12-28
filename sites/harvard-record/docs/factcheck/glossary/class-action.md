@@ -5,15 +5,15 @@
 **File:** `src/content/glossary/class-action.md`  
 **Page:** `/glossary/class-action/`  
 **Group:** Legal procedure  
-**Risk score:** 4
+**Risk score:** 3
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (1)
 
-1. Many proposed classes are never certified.
-   - Flags: Absolute statement
+1. In a class certified under Rule 23(b)(3), where common questions predominate over individual ones, members receive notice and may opt out to pursue their own claims.
+   - Flags: Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (1)

@@ -5,19 +5,23 @@
 **File:** `src/content/glossary/sex-offender-registration.md`  
 **Page:** `/glossary/sex-offender-registration/`  
 **Group:** Law and compliance  
-**Risk score:** 6
+**Risk score:** 16
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (3)
 
 1. A federal law passed in 2006, the Sex Offender Registration and Notification Act, requires each jurisdiction it covers to keep a registry.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The same conduct can lead to different tiers, durations and public visibility in different places, and a duty to register in one jurisdiction does not always carry over unchanged to another.
-   - Flags: Absolute statement
+2. It can also happen that a state will not register a person for an offense that the federal act covers (28 C.F.R. § 72.8).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+3. The federal act's list of what a registry must hold includes the text of the law defining the offense and the person's criminal history (34 U.S.C. § 20914).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

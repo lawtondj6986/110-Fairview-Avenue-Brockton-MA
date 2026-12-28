@@ -5,18 +5,22 @@
 **File:** `src/content/glossary/preponderance-of-the-evidence.md`  
 **Page:** `/glossary/preponderance-of-the-evidence/`  
 **Group:** Law and compliance  
-**Risk score:** 14
+**Risk score:** 18
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (2)
+## Statements to check (3)
 
-1. It is often described as anything more than a 50 percent likelihood, though no actual calculation is made.
+1. It is often described as a greater than 50 percent chance that the claim is true.
    - Flags: Percentage or rate, Other number
    - [ ] Confirmed. Source: ______
 
-2. The Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, lets each school choose between this standard and the higher clear and convincing standard, provided the school applies the same one to complaints against students and against employees.
+2. Federal guidance issued in 2011 told schools to use it for sexual violence complaints.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. The Title IX regulation at 34 C.F.R. § 106.45, as it read in December 2026, lets each school choose between this standard and the higher clear and convincing standard, provided the school applies the same one to complaints against students and against employees.
    - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 

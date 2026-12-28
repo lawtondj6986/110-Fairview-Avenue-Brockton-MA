@@ -21,8 +21,8 @@ Reviews fall roughly into four types.
 4. An external body the institution does not control, such as a regulator, a court-appointed monitor
    or a legislative committee.
 
-Only the fourth is independent in the full sense. The third is the most common type to be labeled
-independent, and it deserves the closest reading.
+Only the fourth is outside the institution's control. When a review of the third type is described
+as independent, read it closely.
 
 ## Questions to ask about an outside reviewer
 
@@ -32,11 +32,12 @@ independent, and it deserves the closest reading.
 - Has the reviewer done other work for the institution, before or since? A firm that regularly
   defends the institution has an ongoing commercial relationship with it.
 - Was the reviewer retained as legal counsel? If so, the institution is the client. The work may be
-  covered by attorney-client privilege, which lets the institution decide what to release, and
-  counsel owes duties to the client. A fact-finder engaged on non-privileged terms is in a different
+  covered by attorney-client privilege. The institution's management then normally decides whether
+  to waive it. The privilege covers communications with counsel, not the underlying facts. Counsel
+  also owes duties to the client. A fact-finder engaged on non-privileged terms is in a different
   position.
-- Who paid? The institution nearly always pays. That alone does not defeat independence, but it is
-  why the other safeguards matter.
+- Who paid? If the institution hired the reviewer, assume it paid unless the report says otherwise.
+  That alone does not defeat independence, but it is why the other safeguards matter.
 
 ## Scope
 
@@ -58,8 +59,8 @@ lay outside it.
 - Who searched for the documents: the reviewer, or staff of the institution?
 - How many people were interviewed? Were former employees and people outside the institution
   included?
-- Could anyone decline to cooperate? Unlike a court or a regulator, a private reviewer cannot compel
-  testimony. A good report says who declined.
+- Could anyone decline to cooperate? A court can command testimony by subpoena, but a reviewer hired
+  by the institution has no subpoena power of its own. A good report says who declined.
 - Could people speak in confidence, and was there a way for people to come forward on their own
   initiative?
 
@@ -82,8 +83,8 @@ account, not the reviewer's.
 
 - Did the report make recommendations, and did the institution accept them publicly?
 - Was someone assigned to carry them out, with a timeline?
-- Was there any later public accounting? See [the guide on following
-  up on promises](/guides/follow-up-on-promises-after-a-scandal/).
+- Was there any later public accounting? See [the guide on following up on
+  promises](/guides/follow-up-on-promises-after-a-scandal/).
 
 ## A short scoring list
 
@@ -98,14 +99,14 @@ Count how many of these are true.
 7. The institution could not alter findings.
 8. Recommendations were tracked publicly afterward.
 
-Few reviews meet all eight. A review that meets two or three is best read as the institution's
-considered statement about itself.
+A review that meets only two or three is best read as the institution's considered statement about
+itself.
 
 ## What an internal review can and cannot tell you
 
-A well-run review can establish a detailed factual record that would otherwise never be public:
-dates, amounts, who knew what, and which rules applied. Institutions hold records no outsider can
-obtain, and a review is often the only route by which those records reach the public.
+A well-run review that is published can put a detailed factual record before the public: dates,
+amounts, who knew what, and which rules applied. It may draw on records the institution has not
+released.
 
 A review cannot establish what its scope excluded, what its sources did not disclose, or what
 documents no longer exist. Its conclusions are judgments by the reviewer, not legal findings.

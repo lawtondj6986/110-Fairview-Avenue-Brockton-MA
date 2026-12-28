@@ -5,15 +5,23 @@
 **File:** `src/content/glossary/academic-freedom.md`  
 **Page:** `/glossary/academic-freedom/`  
 **Group:** University governance  
-**Risk score:** 4
+**Risk score:** 9
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (3)
 
-1. In the United States its classic formulation is the 1940 Statement of Principles on Academic Freedom and Tenure.
+1. In the United States a widely endorsed formulation is the 1940 Statement of Principles on Academic Freedom and Tenure, developed jointly by the Association of American Colleges and the American Association of University Professors.
    - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+2. Its exact legal scope is unsettled: in 2006 the Court left open whether its usual rule on public employees' speech applies to scholarship or teaching.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. Code 3335-5-01) and the procedures for complaints of research misconduct, harassment, workplace violence and financial fraud.
+   - Flags: Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

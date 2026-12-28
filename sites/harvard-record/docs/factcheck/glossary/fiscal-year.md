@@ -5,30 +5,38 @@
 **File:** `src/content/glossary/fiscal-year.md`  
 **Page:** `/glossary/fiscal-year/`  
 **Group:** Fundraising and development  
-**Risk score:** 13
+**Risk score:** 32
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (5)
+## Statements to check (7)
 
-1. Many American universities use a fiscal year that begins on July 1 and ends on June 30, which fits the academic calendar.
+1. In federal tax law it is generally a period of twelve months ending on the last day of any month other than December (26 U.S.C. § 441(e)).
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+2. Some American universities use a fiscal year that begins on July 1 and ends on June 30, as one public university's rule shows (Ohio Admin.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The federal government's fiscal year begins on October 1.
-   - Flags: Date or year
+3. The federal government's fiscal year begins on October 1 (31 U.S.C. § 1102).
+   - Flags: Legal citation, Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-3. Annual fundraising totals, endowment returns, budgets and Form 990 filings all follow the fiscal year.
+4. A Washington state regulation, for example, says that fiscal year 2018 runs from July 1, 2017, through June 30, 2018 (WAC 504-49-140).
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+5. A Form 990 covers the organization's fiscal year if it has one, so read the beginning and ending dates stated on the return and do not rely on the year in its label alone.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-4. A Form 990 covers the organization's fiscal year, so read the beginning and ending dates stated on the return and do not rely on the year in its label alone.
-   - Flags: Other number
+6. The 2025 form, for example, reports a fiscal year that began in 2025 and ended in 2026.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-5. The Internal Revenue Service's instructions for the 2025 Form 990, as they read in December 2026, state some exceptions.
+7. The Internal Revenue Service's instructions for the 2025 Form 990, as they read in December 2026, say that compensation in Part VII "must be reported for the calendar year ending with or within the organization's tax year." Check the current text.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

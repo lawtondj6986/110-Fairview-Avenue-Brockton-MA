@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (1)
 
-1. It includes about 20,000 genes that code for proteins, which together take up only a small fraction of the total.
+1. The genome includes about 20,000 genes that code for proteins, which together take up only a small fraction of the total.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

@@ -5,19 +5,19 @@
 **File:** `src/content/glossary/general-counsel.md`  
 **Page:** `/glossary/general-counsel/`  
 **Group:** University governance  
-**Risk score:** 4
+**Risk score:** 5
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (2)
 
-1. As a result, much of what the office knows and writes is never made public unless the institution chooses to waive privilege.
-   - Flags: Absolute statement
+1. This is the rule on organizational clients in the lawyers' conduct rules (Pennsylvania's Rule 1.13 is one version), which also allows the lawyer to represent an individual, subject to the conflict-of-interest rules.
+   - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-2. Its duty is to protect the institution's legal interests, which usually but not always align with full public disclosure.
-   - Flags: Absolute statement
+2. In a 1985 case it recorded, as a point the parties agreed on, that the power to waive a solvent corporation's privilege rests with its management.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

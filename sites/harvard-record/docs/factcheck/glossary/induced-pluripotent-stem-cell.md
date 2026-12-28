@@ -5,14 +5,18 @@
 **File:** `src/content/glossary/induced-pluripotent-stem-cell.md`  
 **Page:** `/glossary/induced-pluripotent-stem-cell/`  
 **Group:** Genetics and biomedical research  
-**Risk score:** 4
+**Risk score:** 8
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
-1. The method, first reported in mice in 2006 and in human cells in 2007, works by temporarily activating a small set of genes that are normally active in early embryos.
+1. The method, first reported in mice in 2006 and in human cells in 2007, works by activating a small set of genes, usually four.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+2. Clinical trials of nerve cells derived from iPS cells to treat amyotrophic lateral sclerosis were under way in 2025.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

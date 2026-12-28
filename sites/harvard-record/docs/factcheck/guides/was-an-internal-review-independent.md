@@ -5,26 +5,18 @@
 **File:** `src/content/guides/was-an-internal-review-independent.md`  
 **Page:** `/guides/was-an-internal-review-independent/`  
 **Group:** Evaluating an institution  
-**Risk score:** 8
+**Risk score:** 4
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (2)
 
-1. The institution nearly always pays.
+1. A review that meets only two or three is best read as the institution's considered statement about itself.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-2. A well-run review can establish a detailed factual record that would otherwise never be public: dates, amounts, who knew what, and which rules applied.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-3. Institutions hold records no outsider can obtain, and a review is often the only route by which those records reach the public.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-4. Overlooking the scope and then faulting, or crediting, the report for matters it never examined.
+2. Overlooking the scope and then faulting, or crediting, the report for matters it never examined.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

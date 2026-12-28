@@ -5,15 +5,15 @@
 **File:** `src/content/glossary/institutional-memory.md`  
 **Page:** `/glossary/institutional-memory/`  
 **Group:** University governance  
-**Risk score:** 2
+**Risk score:** 6
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
 ## Statements to check (1)
 
-1. Much important business, especially at senior levels and in fundraising, is conducted in conversation and never written down.
-   - Flags: Absolute statement
+1. Federal agencies, for example, are told to document decisions and commitments reached orally (36 C.F.R. § 1222.22).
+   - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

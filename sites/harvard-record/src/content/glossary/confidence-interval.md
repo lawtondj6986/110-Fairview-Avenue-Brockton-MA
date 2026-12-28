@@ -4,6 +4,7 @@ short: "A range of values, calculated from sample data, that is constructed so t
 category: "Records and sourcing"
 aliases: ["95 percent confidence interval", "CI", "Interval estimate", "Error bars"]
 related: ["margin-of-error", "statistical-significance", "base-rate", "campus-climate-survey", "genome-wide-association-study"]
+checked: "2026-12-28"
 ---
 
 A confidence interval gives a range around an estimate rather than a single number. A study might
@@ -12,13 +13,14 @@ interval expresses how precise the estimate is: a narrow interval means the data
 closely; a wide one means they do not. The margin of error in a poll is half the width of a
 confidence interval.
 
-Intervals appear in surveys, medical studies and many other kinds of research. When two groups'
-intervals do not overlap, the difference between them is usually statistically significant. When
-they overlap a little, the difference may or may not be, and a formal test is needed. Graphs often
-show intervals as error bars, which should be labeled because error bars sometimes show other
-measures.
+Intervals are given for survey estimates and for test scores, among other things. They call for care
+when two groups are compared. One estimate may be larger than another, but once sampling error is
+taken into account the difference may not be statistically significant, so look for a formal test.
+Graphs may show an interval around each estimate. Check the note under the graph for what the bars
+represent.
 
-A 95 percent interval does not mean there is a 95 percent probability that the true value lies in
-this particular range, though it is often described that way. Strictly, the 95 percent refers to the
-method. More important for most readers, the interval reflects only random sampling error and assumes
-the study was designed and carried out without bias.
+The 95 percent refers to the method. If the same sampling were repeated many times and an interval
+calculated each time, about 95 percent of those intervals would be expected to contain the true
+value. A looser description is also used: that there is a 95 percent chance the true value lies in
+one particular range. More important for most readers, the interval measures sampling error. It does
+not show bias, such as a difference between the people who answered a survey and those who did not.

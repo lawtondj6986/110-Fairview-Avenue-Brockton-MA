@@ -5,34 +5,30 @@
 **File:** `src/content/guides/primer-gift-acceptance-and-vetting.md`  
 **Page:** `/guides/primer-gift-acceptance-and-vetting/`  
 **Group:** Primers  
-**Risk score:** 15
+**Risk score:** 13
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (6)
+## Statements to check (5)
 
 1. Common triggers for review include: gifts above a size threshold set by the institution; non-cash gifts such as real estate, private company stock, art or other in-kind gifts; gifts with unusual restrictions, obligations or naming rights; gifts that would create a new program, center or position; gifts from foreign sources, which may carry federal reporting obligations (see Section 117); gifts from donors or sources flagged for possible reputational, legal or ethical concern; gifts where the donor stands to benefit, such as a company funding work in which it has a commercial interest (see donor conflict of interest).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-2. An anonymous gift is anonymous to the public but almost never to the institution, and anonymity can be offered as a way to accept money from a donor the institution does not want to be seen with.
+2. A series of smaller gifts, gifts split across schools, or gifts routed to a faculty member's discretionary account may never reach the threshold.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-3. A series of smaller gifts, gifts split across schools, or gifts routed to a faculty member's discretionary account may never reach the threshold.
+3. Refusing at that stage is harder, and the institution may already have conferred access the gift review never considered.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-4. Refusing at that stage is harder, and the institution may already have conferred access the gift review never considered.
+4. Once a donor is cleared, later information may never prompt a fresh review.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-5. Once a donor is cleared, later information may never prompt a fresh review.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-6. Federal reporting of certain foreign gifts and contracts, and an institution's Form 990, are among the few public traces.
+5. So is the Form 990, where the institution files one, though a university need not disclose its contributors' names.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

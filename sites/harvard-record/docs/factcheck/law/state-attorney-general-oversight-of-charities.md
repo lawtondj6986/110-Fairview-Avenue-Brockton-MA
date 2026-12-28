@@ -5,56 +5,82 @@
 **File:** `src/content/law/state-attorney-general-oversight-of-charities.md`  
 **Page:** `/law/state-attorney-general-oversight-of-charities/`  
 **Group:** Other  
-**Risk score:** 114
+**Risk score:** 219
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (10)
+## Statements to check (16)
 
-1. To fill that gap, the law of nearly every state gives a public official the power to represent the public's interest in charitable assets.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-2. The report commonly includes a copy of the federal Form 990 and, above a revenue threshold, audited or reviewed financial statements.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-3. Federal law requires the tax authority to notify the appropriate state officer of certain actions, such as a refusal to recognize an organization as exempt, and permits it to share certain other information (26 U.S.C. § 6104(c)).
-   - Flags: Legal citation, Other number
-   - [ ] Confirmed. Source: ______
-
-4. It is often assumed that the Internal Revenue Service is the only regulator of charities.
-   - Flags: Absolute statement
-   - [ ] Confirmed. Source: ______
-
-5. See also the UPMIFA and Form 990 explainers.
-   - Flags: Other number
-   - [ ] Confirmed. Source: ______
-
-6. The federal cross-reference, 26 U.S.C. § 6104(c), was compared with the federal text, as the text read on 23 December 2026 stands.
-   - Flags: Legal citation, Date or year, Other number
-   - [ ] Confirmed. Source: ______
-
-7. For one state, two statements were compared on 28 December 2026 with the Massachusetts Attorney General's regulations, 940 CMR 2.01 and 2.02, as carried by the Legal Information Institute: that audited financial statements are required above a revenue threshold, and that some classes of charity need not report.
+1. Allen (1883) the Supreme Court described an earlier case about a churchyard in Maryland.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-8. As carried there, 940 CMR 2.02(2) applies to public charities "which received more than $100,000 in gross support and revenue during the fiscal year", with exceptions; the figure was not compared with the current statute.
-   - Flags: Dollar amount, Other number
-   - [ ] Confirmed. Source: ______
-
-9. The exceptions to reporting in 940 CMR 2.02(1) do not name educational institutions; the first refers to a Treasury regulation that was not read.
+2. California requires a copy of the federal Form 990 on renewal.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-10. The governing statutes of any state, including M.G.L. c. 12, §§ 8 to 8M and c. 68, §§ 18 to 35, and court decisions could not be read from here.
+3. New Jersey requires audited financial statements above $500,000 in gross revenue.
+   - Flags: Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+4. An Internal Revenue Service training text of 2001 describes Pennsylvania's law as it then stood: solicitors and fundraising counsel had to register and file their contracts, and solicitors had to report the results of their campaigns.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+5. A paper published by the Internal Revenue Service in connection with its 2011 research conference says that few cases about nonprofit fiduciaries have reached the courts and that most settlements are kept confidential.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+6. It also permits the tax authority to share certain other information (26 U.S.C. § 6104(c)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-## Links to open (0)
+7. The Internal Revenue Service is not the only regulator of charities.
+   - Flags: Absolute statement
+   - [ ] Confirmed. Source: ______
 
-_None._
+8. For Massachusetts, the attorney general's regulations at 940 CMR 2.01 and 2.02 refer to M.G.L. c. 12, §§ 8C, 8E and 8F.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+9. See also the Form 990 explainer.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+10. This page was compared on 28 December 2026 with 26 U.S.C. § 6104(c); with state regulations as carried by the Legal Information Institute (940 CMR 2.01 and 2.02; Cal.
+   - Flags: Legal citation, Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+11. Code Regs. tit. 11, §§ 328, 328.1, 329, 340 and 999.5; N.J.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+12. Code § 13:48-5.3); with the opinions in Russell v.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+13. Allen (1883) and Americans for Prosperity Foundation v.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+14. Bonta (2021), where the description of the attorneys general's historical role comes from the dissent; and with the Internal Revenue Service's page on state solicitation requirements, two of its training texts (for 2001 and 2003) and the paper mentioned above.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+15. In Massachusetts, 940 CMR 2.02(2) requires audited financial statements from public charities "which received more than $100,000 in gross support and revenue during the fiscal year", with exceptions; the figure was not compared with the current statute.
+   - Flags: Dollar amount, Other number
+   - [ ] Confirmed. Source: ______
+
+16. No state's statutes were read.
+   - Flags: Absolute statement
+   - [ ] Confirmed. Source: ______
+
+## Links to open (3)
+
+- [ ] https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-solicitation-state-requirements
+- [ ] https://www.law.cornell.edu/uscode/text/26/6104
+- [ ] https://www.law.cornell.edu/regulations/massachusetts/940-CMR-2-02
 
 ## Sign-off
 

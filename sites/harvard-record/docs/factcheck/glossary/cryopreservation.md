@@ -5,14 +5,18 @@
 **File:** `src/content/glossary/cryopreservation.md`  
 **Page:** `/glossary/cryopreservation/`  
 **Group:** Genetics and biomedical research  
-**Risk score:** 1
+**Risk score:** 2
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
-1. Cryopreservation is the preservation of living cells or tissue by cooling them to very low temperatures, typically in or above liquid nitrogen at around minus 196 degrees Celsius.
+1. Cryopreservation is the preservation of living cells or tissue by cooling them to very low temperatures, typically below about minus 120 degrees Celsius.
+   - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+2. Liquid nitrogen, at about minus 196 degrees, is often used.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

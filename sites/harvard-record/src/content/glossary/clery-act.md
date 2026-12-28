@@ -18,15 +18,16 @@ federal student aid programs. Foreign institutions are excepted. Its premise is 
 employees and families are entitled to know about crime on and near campus.
 
 The act requires an institution to publish an annual security report every year, which federal
-regulations require it to distribute by October 1, with three years
-of crime statistics and a set of policy statements, to keep a public daily crime log if it has a
-police or security department, to issue timely warnings and emergency notifications, and to submit
-its statistics to the U.S. Department of Education, which must make them available to the public.
-Amendments in 2013 added dating violence, domestic violence and stalking, along with procedural and
-prevention requirements. The Department can fine institutions for violations.
+regulations require it to distribute by October 1, with three years of crime statistics and a set of
+policy statements, to keep a public daily crime log if it has a police or security department, to
+issue timely warnings and emergency notifications, and to submit its statistics to the U.S.
+Department of Education, which must make them available to the public. Amendments in 2013 added
+dating violence, domestic violence and stalking, along with procedural and prevention requirements.
+The Department can fine institutions for violations.
 
 Clery statistics have a narrow design. They count reports of listed crimes, in defined locations,
-that reached designated campus officials or local police. They do not measure how much crime
-occurred, and they exclude incidents at private off-campus addresses. A report is counted whether or
-not anyone was charged or found responsible. The act is about disclosure. It does not itself decide
-how an individual case should be resolved.
+that reached designated campus officials or local police. For liquor, drug and weapons violations
+they count arrests and disciplinary referrals instead. They do not measure how much crime occurred,
+and they exclude incidents at private off-campus addresses. A report is counted whether or not
+anyone was charged or found responsible. The act is about disclosure. It does not itself decide how
+an individual case should be resolved.
