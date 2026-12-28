@@ -98,7 +98,7 @@ until the original can be read.
 One consequence matters for the genetics material. The release does not describe Southern Trust's
 business. The row that remains is about tax benefits. [Ledger G-10](/ledger/#G-10) records that none
 of the sources read for the page reports a shared genetic database, a research output or an
-operating program relating the DNA-related items, a statement of absence across the sources read
+operating program that joins the DNA-related items, a statement of absence across the sources read
 [@cnn-2026-thakuria]. Nothing in V-03 or V-04 changes that.
 
 ## Step 8: look for a response

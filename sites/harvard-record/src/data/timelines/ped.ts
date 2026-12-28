@@ -54,7 +54,7 @@ export const ped: TimelineEvent[] = [
   {
     date: '2013', iso: '2013',
     title: 'Dean declines a faculty request to reconsider',
-    body: 'The report says “a few faculty members” asked Harvard to reconsider the decision not to accept contributions from Epstein. In its detailed account, the chair of the Mathematics Department approached the development office about soliciting Epstein for further support for Professor Nowak’s work. Michael D. Smith, then Dean of the Faculty of Arts and Sciences, independently concluded that the Faculty should not seek or accept gifts from him, and declined to bring the request to the Gift Policy Committee.',
+    body: 'The report says “a few faculty members” asked Harvard to reconsider the decision not to accept contributions from Epstein. In its detailed account, the chair of the Mathematics Department approached the development office about soliciting Epstein for further support for Professor Nowak’s work. Michael D. Smith, then Dean of the Faculty of Arts and Sciences, independently concluded that, “given the nature of Epstein’s conviction and Harvard’s commitment to victims of sexual assault”, the Faculty should not seek or accept gifts from him, and declined to bring the request to the Gift Policy Committee.',
     kind: 'response', state: 'verified',
     cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 11–12' }, { id: 'bacow-2020' }],
   },
@@ -124,7 +124,7 @@ export const ped: TimelineEvent[] = [
   {
     date: 'Late March 2026', iso: '2026-03-26',
     title: 'Resignation from the Austrian Academy of Sciences',
-    body: 'The Crimson reported on 2 April that Professor Nowak had resigned from the Academy the previous week, ending a 25-year affiliation, and that the Academy had said its ethics committee was nearing the end of an investigation into his membership. The Crimson wrote that by resigning he avoided “a formal recommendation on his status”; it reports no finding by the Academy. He did not respond to the Crimson’s request for comment for that article. This is the position as of 2 April 2026, the date of the article.',
+    body: 'The Crimson reported on 2 April that Professor Nowak had resigned from the Academy the previous week, ending a 25-year affiliation, and that the Academy had said its ethics committee was nearing the end of an investigation into his membership. The Crimson wrote that by resigning he avoided “a formal recommendation on his status”; it reports no finding by the Academy. He did not respond to the Crimson’s request for comment for that article. The same article reported that Alexandru Ioan Cuza University in Iași, Romania, said it was reviewing its 2010 decision to award him an honorary doctorate; a review is not a finding. This is the position as of 2 April 2026, the date of the article.',
     kind: 'response', state: 'activity',
     cites: [{ id: 'crimson-2026-nowak-academy' }],
   },

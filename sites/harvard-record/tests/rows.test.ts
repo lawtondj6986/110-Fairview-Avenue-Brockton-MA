@@ -141,6 +141,9 @@ test('a source with no check date is labelled “listed, not read” where the l
   assert.equal(NOT_READ, 'listed, not read');
   assert.equal(isUnread({}), true);
   assert.equal(isUnread({ checked: '2026-12-28' }), false);
+  // A source that was read, but not yet checked in a separate pass, is not called unread. No source carries both dates.
+  assert.equal(isUnread({ opened: '2026-12-28' }), false);
+  for (const [id, s] of Object.entries(sources)) assert.ok(!(s.checked && s.opened), `${id}: carries both an opened and a checked date`);
   const ledger = read('src/pages/ledger.astro');
   assert.match(ledger, /isUnread\(src\) \? <span class="lg-s">\{link\} <span class="lg-unread">\{NOT_READ\}<\/span><\/span> : link/);
   const page = read('src/pages/sources/[id].astro');

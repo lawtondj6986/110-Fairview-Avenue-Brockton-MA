@@ -16,7 +16,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### H-18 · Documented activity · graded A2
 
@@ -25,6 +25,17 @@
 Caveat that must travel with it: Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. In a statement to the Boston Globe, in its article of 25 February 2026, he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”
 
 Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### N-05 · Documented activity · graded A2
+
+> Lawrence Summers, Harvard’s president from 2001 to 2006 and, in November 2025, a Harvard professor, said on 12 November 2025 that his association with Epstein was “a major error of judgement” and on 17 November 2025 that he was “deeply ashamed” and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
+
+Also rests on: crimson-2025-summers-emails, cnn-2025-11-17-summers-ashamed, hm-2025-summers
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

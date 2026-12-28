@@ -28,7 +28,8 @@ const nGlossary = (await getCollection('glossary')).length;
 const nLaw = (await getCollection('law')).length;
 const nGuides = (await getCollection('guides')).length;
 const fmt = (n: number) => n.toLocaleString('en-US');
-// The three newest entries in the update log, each shown by its own opening sentence. Nothing is reworded.
+// The three newest entries in the update log, each shown by its own one-line summary where it has one, as on the
+// update log itself, otherwise by its opening sentence. Nothing is reworded.
 // The newest correction is always among them: if the three newest are all updates, it takes the third place.
 const firstSentence = (t: string) => t.match(/^.*?[a-z0-9”)]\.(?=\s+[A-Z“])/)?.[0] ?? t;
 const logEntries = updates.map((u, i) => ({ ...u, id: updateId(u, i, updates.length) }));
@@ -51,7 +52,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
   <nav slot="head-aside" class="start" aria-labelledby="start-h">
     <h2 id="start-h">Where to start</h2>
     <ul>
-      <li><a href="/briefing/"><b>The record on one page</b><span>A printable briefing from the claim ledger</span></a></li>
+      <li><a href="/briefing/"><b>The record in brief</b><span>A printable briefing from the claim ledger</span></a></li>
       <li><a href="/chronology/"><b>Chronology</b><span>The dated events in one sequence</span></a></li>
       <li><a href="/start/"><b>Start here</b><span>Reading paths through the site</span></a></li>
       <li><a href="/methodology/#checks"><b>How it was checked</b><span>The method and its checks</span></a></li>
@@ -105,7 +106,10 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     <h2 id="not-shown">What the record does not show</h2>
     <p>
       The Boston Globe reported in February 2026 that authorities have not accused any Harvard employee of wrongdoing
-      in relation to Epstein’s crimes.<Cite id="globe-2026-spotlight" /> None of the sources read for the <a href="/dna-genetics/">DNA record</a> reports a shared genetic database, a research output or an operating program relating the DNA-related items; those sources do not themselves address the question. Appearing in a
+      in relation to Epstein’s crimes.<Cite id="globe-2026-spotlight" /> The <a href="/dna-genetics/">DNA record</a>
+      covers several items, among them a payment for sequencing, a study enrolment and orders of test kits. None of the
+      sources read for it reports a shared genetic database, a research output or an operating program that joins them;
+      those sources do not themselves address the question. Appearing in a
       released document, or on this site, is not evidence of wrongdoing.
     </p>
   </section>
@@ -145,7 +149,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     <li><a class="card" href="/dna-genetics/"><h3>DNA and genetics record</h3><p>Each genetics-related item taken separately, with its source and its evidence state.</p><span class="more">Claim-by-claim ledger</span></a></li>
     <li><a class="card" href="/campus-safety/"><h3>Campus safety and sexual misconduct</h3><p>Federal findings, climate surveys, crime statistics and the documented outcomes of faculty cases, with where to find the current numbers.</p><span class="more">Public-record summary</span></a></li>
     <li><a class="card" href="/comparison/"><h3>Cross-institutional comparison</h3><p>Harvard’s program, MIT and Harvard Medical School side by side on gifts, access, DNA activity, who knew and institutional response.</p><span class="more">Comparison table</span></a></li>
-    <li><a class="card" href="/clintons-and-harvard/"><h3>The Clintons, the Clinton Foundation and Harvard</h3><p>What the sources read show and do not show: the absences first, then four statements about Bill Clinton and a person or matter at Harvard, each with its limits, then events at Harvard and appointments. No source read connects those events with Epstein.</p><span class="more">Mostly absences, each with its limits</span></a></li>
+    <li><a class="card" href="/clintons-and-harvard/"><h3>The Clintons, the Clinton Foundation and Harvard</h3><p>What the sources we read show and do not show. The page starts with what was not found. It then gives four statements about Bill Clinton and a person or matter at Harvard, each with its limits, and lists events at Harvard and appointments. No source read connects those events with Epstein.</p><span class="more">Mostly absences, each with its limits</span></a></li>
     <li><a class="card" href="/chronology/"><h3>Chronology</h3><p>The dated events from four pages’ timelines in one sequence.</p><span class="more">Dates and sources</span></a></li>
   </ul>
 
@@ -204,7 +208,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     {latest.map((u) => (
       <li>
         <p class="log-head"><time datetime={u.date}>{formatDate(u.date)}</time><span class={`kind kind-${u.kind.toLowerCase()}`}>{u.kind}</span></p>
-        <p class="latest-text">{firstSentence(u.text)}</p>
+        <p class="latest-text">{u.summary ?? firstSentence(u.text)}</p>
         <a class="latest-more" href={`/updates/#${u.id}`}>Read the entry<span class="visually-hidden"> of {formatDate(u.date)} in the update log</span></a>
       </li>
     ))}
@@ -216,8 +220,8 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     The record pages were rewritten in December 2026 from the texts of the sources themselves and then checked twice.
     Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and statements
     about it now cite it by page; what changed is listed in the update log.
-    Of the {nSources} sources, {nPartRead} could be read only in part and {nNotOpened} could not be opened, and {nClaimsPending} of the {nClaims} ledger
-    claims carry no check date. All are listed on the <a href="/status/">status page</a>. If you find an error, <a href="/about/#corrections">tell us</a>;
+    Of the {nSources} sources, {nPartRead} could be read only in part and {nNotOpened} could not be opened; the <a href="/status/">status page</a> lists them.
+    {nClaimsPending === 0 ? `All ${nClaims} ledger claims carry a check date.` : `${nClaimsChecked} of the ${nClaims} ledger claims carry a check date; the status page lists the rest.`} If you find an error, <a href="/about/#corrections">tell us</a>;
     corrections are logged publicly on the <a href="/updates/">update log</a>.
   </p>
   <p class="small muted sans">{site.disclaimerShort}</p>

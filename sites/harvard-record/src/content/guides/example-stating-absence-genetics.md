@@ -22,7 +22,7 @@ the same kind of absence, and the differences decide the wording.
 
 [Ledger G-10](/ledger/#G-10) records that none of the sources read for the [DNA and genetics
 record](/dna-genetics/) reports a shared genetic database, a research output or an operating program
-relating the DNA-related items. The row lists two sources, CNN's reporting on the June 2014 invoice
+that joins the DNA-related items. The row lists two sources, CNN's reporting on the June 2014 invoice
 and SFGate's reporting on test-kit orders [@cnn-2026-thakuria] [@sfgate-2026-kits].
 
 Its caveat has two parts. The first is the scope: a statement of absence across the sources read.

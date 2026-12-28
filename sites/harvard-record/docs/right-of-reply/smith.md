@@ -34,7 +34,7 @@ The site gives this reason:
 
 Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#smith, summarizes the record as follows:
 
-> Harvard’s 2020 report says he rejected a 2013 request to reconsider the decision not to accept contributions from Epstein (p. 3). Its detailed account says that he had not heard of Epstein and did not know of President Faust’s earlier decision, and that on the material provided he independently concluded that the Faculty “should not seek or accept gifts from him”, and declined to bring the request before the Gift Policy Committee (p. 12).
+> Harvard’s 2020 report says he rejected a 2013 request to reconsider the decision not to accept contributions from Epstein (p. 3). Its detailed account says that he had not heard of Epstein and did not know of President Faust’s earlier decision, and that on the material provided he independently concluded that, “given the nature of Epstein’s conviction and Harvard’s commitment to victims of sexual assault”, the Faculty “should not seek or accept gifts from him”, and declined to bring the request before the Gift Policy Committee (p. 12).
 
 It also states what the record does not say:
 
@@ -42,7 +42,7 @@ It also states what the record does not say:
 
 Under the heading “Response” it prints this:
 
-> The sources read record no comment from him beyond what he told the review.
+> The sources read record no comment from him beyond what he told the review. The report says that the development office wrote that he “suggested that the issue be revisited in a year”, and that he “does not recall suggesting that he would be open to revisiting his views on the matter” (p. 12).
 
 ## The individual statements and their sources
 
@@ -53,7 +53,12 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The cover letter says “several faculty members”. The report’s detailed account says that the chair of the Mathematics Department approached the development office about soliciting Epstein for additional support for Professor Nowak’s work, that he and the Divisional Dean of the Sciences felt the department should be permitted to do so, and that the Dean declined to bring the request before the Gift Policy Committee. It does not say that Professor Nowak made the request to the Dean; it says that between 2010 and 2014 “Professor Nowak and others sought clarification or reconsideration about whether PED could accept funds from Epstein” (F-12). Harvard Magazine’s 2026 account says he “and other mathematics department professors pressured” the Dean; that wording is the magazine’s. Report, pp. 3 and 11 to 12.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Martin Nowak Placed on Leave a Second Time (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein
 
-2. (Row H-06) The 2020 review found that Epstein gave $9,179,000 to Harvard between 1998 and 2007 and that Harvard accepted no gifts from him after his 2008 conviction; the General Counsel’s letter says this was based on deliberate decisions by senior officials.
+2. (Row F-15) Harvard’s 2020 report says Michael D. Smith, then Dean of the Faculty of Arts and Sciences, concluded in 2013 that, “given the nature of Epstein’s conviction and Harvard’s commitment to victims of sexual assault”, the Faculty “should not seek or accept gifts from him”; that the development office, passing on his decision, wrote that he “suggested that the issue be revisited in a year”; and that “Some faculty, including Professor Nowak, stated credibly that they believed that the decision not to accept funds from Epstein might be temporary; others lobbied for its reversal.”
+   - The site classes this as: “Documented activity”.
+   - It adds this caveat: The report adds: “Dean Smith does not recall suggesting that he would be open to revisiting his views on the matter.” It says that he had not heard of Epstein and did not know of President Faust’s earlier decision, and that it found no evidence that Harvard did consider lifting its ban. The request itself is at F-04, and what Professor Nowak was told in March 2014 is at F-12. Report, pp. 11 to 12 and 25.
+   - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
+
+3. (Row H-06) The 2020 review found that Epstein gave $9,179,000 to Harvard between 1998 and 2007 and that Harvard accepted no gifts from him after his 2008 conviction; the General Counsel’s letter says this was based on deliberate decisions by senior officials.
    - The site classes this as: “Official finding”.
    - It adds this caveat: Report, pp. 2 to 3 and 10.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/

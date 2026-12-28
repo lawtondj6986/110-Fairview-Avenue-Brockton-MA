@@ -17,6 +17,14 @@
  *   <p data-lf-empty hidden>
  */
 
+import { otherForm, searchFold } from './search-words.ts';
+
+/** Does a folded text contain the typed word? One of three letters or fewer counts only at the start of a word: “MIT”, not “committee”. */
+export const holds = (text: string, term: string): boolean => {
+  for (let at = text.indexOf(term); at !== -1; at = text.indexOf(term, at + 1)) if (term.length > 3 || !/[a-z0-9]/.test(text[at - 1] ?? '')) return true;
+  return false;
+};
+
 /** Lowercase, without accents, with typographic quotes and dashes made plain, so that typed text matches printed text. */
 export const fold = (s: string): string =>
   s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[‘’ʼ]/g, "'").replace(/[“”]/g, '"').replace(/[‐-―]/g, '-').replace(/\s+/g, ' ');
@@ -48,12 +56,14 @@ export function initFilter(form: HTMLFormElement, opts: FilterOptions = {}): Fil
   const selects = [...form.querySelectorAll<HTMLSelectElement>('select[name]')].filter((s) => s.dataset.lfIgnore === undefined);
   const letters = [...form.querySelectorAll<HTMLButtonElement>('[data-lf-letter]')];
   let letter = '';
+  const note = document.createElement('p');
+  note.className = 'print-only lf-print';
 
   // Search text is read from the page once, on the first search, not on load.
   const cache = new Map<HTMLElement, string>();
   const textOf = (el: HTMLElement) => {
     let t = cache.get(el);
-    if (t === undefined) { t = fold(opts.text ? opts.text(el) : el.dataset.text ?? el.textContent ?? ''); cache.set(el, t); }
+    if (t === undefined) { t = searchFold(fold(opts.text ? opts.text(el) : el.dataset.text ?? el.textContent ?? '')); cache.set(el, t); }
     return t;
   };
 
@@ -77,13 +87,14 @@ export function initFilter(form: HTMLFormElement, opts: FilterOptions = {}): Fil
   const active = () => Boolean(q?.value.trim() || letter || selects.some((s) => s.value));
 
   const apply = () => {
-    const terms = q ? fold(q.value).trim().split(' ').filter(Boolean) : [];
+    // Quotation marks are left out, and a name is also found by the other form the search page knows ("Larry", "Lawrence").
+    const terms = (q ? searchFold(fold(q.value)).replace(/"/g, ' ').split(' ').map((t) => t.replace(/[.,;]+$/, '')).filter(Boolean) : []).map((t) => [t, otherForm(t) ?? t]);
     const set = selects.filter((s) => s.value).map((s) => [s.name, s.value] as const);
     const shown: HTMLElement[] = [];
     for (const el of items) {
       const hit = set.every(([k, v]) => el.dataset[k] === v)
         && (!letter || el.dataset.letter === letter)
-        && (!terms.length || terms.every((t) => textOf(el).includes(t)));
+        && (!terms.length || terms.every((forms) => forms.some((t) => holds(textOf(el), t))));
       if (el.hidden === hit) el.hidden = !hit;
       if (hit) shown.push(el);
     }
@@ -92,6 +103,16 @@ export function initFilter(form: HTMLFormElement, opts: FilterOptions = {}): Fil
     for (const b of letters) b.setAttribute('aria-pressed', String(b.dataset.lfLetter === letter));
     const on = active();
     if (count) count.textContent = on ? `Showing ${shown.length} of ${items.length} ${many}` : `${items.length} ${items.length === 1 ? one : many}`;
+    // The bar does not print, so a filtered list says on paper that it is part of a list, and what was chosen.
+    if (on) {
+      const chosen = [
+        ...(q?.value.trim() ? [`search: ${q.value.trim()}`] : []),
+        ...selects.filter((s) => s.value).map((s) => `${(s.labels?.[0]?.textContent ?? s.name).trim().toLowerCase()}: ${s.selectedOptions[0].text}`),
+        ...(letter ? [`letter: ${letter.toUpperCase()}`] : []),
+      ];
+      note.textContent = `Filtered list: ${shown.length} of ${items.length} ${many} printed (${chosen.join('; ')}). The full list is at ${location.origin}${location.pathname}`;
+      form.after(note);
+    } else note.remove();
     if (empty) empty.hidden = shown.length > 0;
     if (clearBtn) clearBtn.hidden = !on;
     form.classList.toggle('is-filtered', on);

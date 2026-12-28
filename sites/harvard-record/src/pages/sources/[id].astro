@@ -106,7 +106,7 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
   </div>
   <div class="cite-box">
     <div class="cite-head"><span id="cite-bib-h">BibTeX</span> <button type="button" class="copy-btn" data-copy-from="#cite-bib" data-copied="BibTeX entry" data-js-only hidden>Copy</button></div>
-    <pre id="cite-bib" tabindex="0" role="region" aria-labelledby="cite-bib-h">{toBibtex(id, s)}</pre>
+    <pre id="cite-bib" tabindex="0" role="region" aria-labelledby="cite-bib-h">{toBibtex(id, s, { checked: s.checked ?? null })}</pre>
   </div>
   <p class="visually-hidden" data-copy-status role="status" aria-live="polite"></p>
 

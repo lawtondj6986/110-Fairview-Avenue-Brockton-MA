@@ -49,6 +49,11 @@ export function sentences(text: string): string[] {
 /** The first whole sentence of a passage. */
 export const firstSentence = (text: string): string => sentences(text)[0] ?? '';
 
+/** Straight quotation marks and apostrophes to curly ones, for frontmatter, which the Markdown step does not touch. */
+export const curly = (s: string): string => s
+  .replace(/(^|[\s(\[“‘])"/g, '$1“').replace(/"/g, '”')
+  .replace(/(^|[\s(\[“])'/g, '$1‘').replace(/'/g, '’');
+
 /** Anchor for a name or a heading: lower case, accents removed, hyphens between words. */
 export const anchor = (s: string): string =>
   s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

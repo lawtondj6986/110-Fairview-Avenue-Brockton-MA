@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2019/4/19/epstein-donation-hasty-pudding/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Cited on /before-2008/ only for the phrase “pledged donations of up to $30 million”, which describes a pledge, not a gift. Cited on /donors-and-community/ for the gifts from Gratitude America of $50,000 to the Hasty Pudding and $110,000 to Verse Video Education, and for the statement that Professor New declined to comment on the second. Also cited, from 28 December 2026, for the sentence that the Hasty Pudding Institute’s chair and other representatives did not respond to multiple requests for comment; that use had its second, separate read on 28 December 2026.
+**Note on this source:** Cited on /before-2008/ only for the phrase “pledged donations of up to $30 million”, which describes a pledge, not a gift. Cited on /donors-and-community/ for the gifts from Gratitude America of $50,000 to the Hasty Pudding and $110,000 to Verse Video Education, and for the statement that Professor New declined to comment on the second. Also cited, from 28 December 2026, for the sentence that the Hasty Pudding Institute’s chair and other representatives did not respond to multiple requests for comment; that use had its second, separate read on 28 December 2026. Also cited for its account of changes to the Institute’s 2018 donors page in April 2019.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### B-04 · Documented activity · graded A2
 
@@ -27,6 +27,19 @@
 Caveat that must travel with it: A pledge is not a gift. The report’s sentence is at p. 5. The Crimson’s article of 13 September 2006 and Harvard’s report both give $6.5 million as the sum paid, and no source read says more was paid (B-26).
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2006-donor-arrested, crimson-2006-donor-charged, crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2025-faculty-reax, bacow-2020, harvard-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### P-11 · Documented activity · graded A2
+
+> The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged. In November 2025 it described the gifts of 2018 and 2019 as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” Its reporting of September 2019 says of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.”
+
+Caveat that must travel with it: The Crimson’s review of the year, of 29 December 2019, says the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A listing among donors who gave more than $50,000 does not state the exact amount given or the charity through which a gift came, and the sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. The Crimson reported on 19 April 2019 that shortly after it contacted the Institute, Epstein’s name “disappeared from, and an anonymous donor was added to, the 2018 donors page”, and that hours later the page was replaced with a list of 2019 donors; the article does not say who made the changes or why, and says that the Institute’s chair and other representatives “did not respond to multiple requests for comment.” The president of the Theatricals did not respond to the Crimson’s requests for comment in September 2019. The Crimson reported in November 2025 that the Institute’s chair, Andrew Farkas, wrote that the 2018 and 2019 donations had also been redirected; that he declined to provide documentation or to identify the charities that received the funds; and that he supplied an undated list of the Institute’s charitable donations, which he wrote was not exhaustive but included “the redirection of contributions received” from Epstein. In a statement for the graduate board in the same article, which concerns the later gifts and not the change to the web page, he wrote: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” (P-37). In February 2026 the graduate board said that the Pudding “has donated well over the amount of the donations in question to worthy organizations”; the Crimson reported that the board did not identify specific nonprofits, amounts or dates for any donation beyond the $50,000 already made public.
+
+Also rests on: crimson-2026-pudding, crimson-2025-pudding-gratitude, crimson-2019-pudding-petition, crimson-2019-year-in-review-epstein
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -59,7 +72,7 @@ Also rests on: crimson-2025-pudding-gratitude
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (4)
+## Sentences on the site that cite this source (5)
 
 **1. /before-2008/**
 
@@ -80,6 +93,12 @@ Also rests on: crimson-2025-pudding-gratitude
 - [ ] Supported by the document as written.
 
 **4. /donors-and-community/**
+
+> The Crimson’s own reporting of 2019 is set beside its November 2025 description of the gifts here. On 26 September 2019 it wrote of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.” The same article records that the president of the Theatricals “did not respond to multiple requests for comment on the petition and the organization’s stance on the Epstein-linked donations.” The Crimson’s article of 19 April 2019 had reported a change to that page: “Shortly after The Crimson reached out to the Pudding on Wednesday, Epstein’s name disappeared from, and an anonymous donor was added to, the 2018 donors page. Hours later, the 2018 page was replaced with a new list of 2019 donors, which does not include Epstein.” The article does not say who made the changes or why. It says that the Institute’s chair and other representatives “did not respond to multiple requests for comment.” The chair’s statement of November 2025, made when the Crimson asked about the later gifts, is given above. The Crimson’s review of the year, published on 29 December 2019, says that until it reported the 2016 gift in April 2019 the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A listing among donors who gave more than $50,000 does not state the exact amount given or the charity through which a gift came. The sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift.
+
+- [ ] Supported by the document as written.
+
+**5. /donors-and-community/**
 
 > The Crimson’s article of April 2019 also reported that Gratitude America gave $110,000 in 2016 to Verse Video Education, the nonprofit that funds “Poetry in America”, a television and digital project led by Elisa New, a Harvard professor of English. It wrote that she “declined to comment on the donation.” Second-hand, as relayed by the Boston Globe in July 2019: she told the radio station WBUR that she was “profoundly troubled” by the latest allegations against Epstein, and that the funds had already been spent. The Globe added that the Hasty Pudding Institute did not respond to its requests for comment. In the same article the Globe wrote: “Hillel did not respond to repeated requests for comment.” We have not read WBUR’s report. Her later statements, and what the 2025 release showed, are on the document releases page.
 

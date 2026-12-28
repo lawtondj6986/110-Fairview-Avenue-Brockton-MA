@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Used for David Gergen’s account of an approach to the Kennedy School, the University spokesperson’s statement, the description of the 2003 commitment as a pledge, the dating of the Hillel gift and the 2006 charge, and one statement by Professor Dershowitz about the years before 2006. Other parts of the article are not carried on this site.  Also cited, from 28 December 2026, for the sentence reporting what Henry Rosovsky wrote in an e-mail about seminars, and for the sentence that an assistant for Lawrence Summers declined to comment; that use had its second, separate read on 28 December 2026.
+**Note on this source:** Used for David Gergen’s account of an approach to the Kennedy School, the University spokesperson’s statement, the description of the 2003 commitment as a pledge, the dating of the Hillel gift and the 2006 charge, and one statement by Professor Dershowitz about the years before 2006. Other parts of the article are not carried on this site.  Also cited, from 28 December 2026, for the sentence reporting what Henry Rosovsky wrote in an e-mail about seminars, and for the sentence that an assistant for Lawrence Summers declined to comment; that use had its second, separate read on 28 December 2026. Also cited for what a professor, not named on this site, wrote about Epstein’s place on an advisory board around 1998 and his funding of her research.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (8)
+## Ledger claims resting on this source (9)
 
 ### B-04 · Documented activity · graded A2
 
@@ -120,7 +120,20 @@ Caveat that must travel with it: His own account, as the Crimson reported it; th
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (13)
+### B-48 · Documented activity · graded A2
+
+> The Crimson reported in May 2003 that Epstein advised Harvard’s Mind/Brain/Behavior program “in his capacity as a member of the committee on MBB”, and in December 2018 that a professor wrote in an e-mail that he served on the advisory board of the “Harvard Society of Mind, Brain, and Behavior” around 1998, when he helped fund her research.
+
+Caveat that must travel with it: The two articles name the body differently. Neither says who appointed him or how much he gave for her research, which she called “modest funding”, and no record of the committee or the board was seen. The 2003 article also calls him “an individual with no formal connection to the University, save for his donations”, and says the professor said he was “not as active on the committee as he once was”. She wrote in 2018, of the funding: “Had I known then even a hint of what we all have subsequently learned about him, I never would have accepted it.” A University spokesperson declined to comment in 2018 on any questions related to Epstein.
+
+Also rests on: crimson-2003-mogul-donor
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (14)
 
 **1. /before-2008/**
 
@@ -160,41 +173,47 @@ Caveat that must travel with it: His own account, as the Crimson reported it; th
 
 **7. /before-2008/**
 
-> The Crimson reported on 3 December 2018 that David Gergen, a professor at Harvard Kennedy School, said Epstein approached him about making a donation to the School, in an encounter that he “said took place around 2004 or 2005”. “It turned out he was serious and we, of course, had to do due diligence on him as we do on every donor, and the due diligence report that came back said that there were some questions about his past but that the University saw no reason not to receive the potential gift,” Mr Gergen said. The Crimson wrote: “Gergen said the idea for the donation was eventually scrapped.” In his words, “serious questions began to arise about his past and at that point, we slowed the conversations way down”, and “the conversation waned and eventually ended several years ago,” he said.
+> A committee role, as reported in 2003 and 2018. The May 2003 article says that Epstein advised Harvard’s Mind/Brain/Behavior program “in his capacity as a member of the committee on MBB”, and that a professor who co-directed the program, whom this page does not name, said he was “not as active on the committee as he once was”. The same article describes him as “an individual with no formal connection to the University, save for his donations”. In December 2018 the Crimson reported that Epstein helped fund the same professor’s research around 1998, and that she wrote in an e-mail that he then served on the advisory board of the “Harvard Society of Mind, Brain, and Behavior”. She wrote, of the funding: “Had I known then even a hint of what we all have subsequently learned about him, I never would have accepted it.” A University spokesperson declined to comment on any questions related to Epstein. Neither article says how much he gave for her research, which she called “modest funding”, or who appointed him, and we have seen no record of the committee or the board. The sources read do not say whether this funding is counted in the total in Harvard’s 2020 report.
 
 - [ ] Supported by the document as written.
 
 **8. /before-2008/**
 
-> This is Mr Gergen’s recollection, given in 2018, of events he placed in 2004 or 2005. He appears here only as the source of that account, speaking about his own part in a fundraising conversation. We have not seen the due-diligence report he describes, and the sources read do not date it or say who wrote it. No gift to the Kennedy School appears among the gifts the sources itemise. For the same article a University spokesperson declined to comment on any questions about Epstein: “We decline to comment,” the spokesperson wrote.
+> The Crimson reported on 3 December 2018 that David Gergen, a professor at Harvard Kennedy School, said Epstein approached him about making a donation to the School, in an encounter that he “said took place around 2004 or 2005”. “It turned out he was serious and we, of course, had to do due diligence on him as we do on every donor, and the due diligence report that came back said that there were some questions about his past but that the University saw no reason not to receive the potential gift,” Mr Gergen said. The Crimson wrote: “Gergen said the idea for the donation was eventually scrapped.” In his words, “serious questions began to arise about his past and at that point, we slowed the conversations way down”, and “the conversation waned and eventually ended several years ago,” he said.
 
 - [ ] Supported by the document as written.
 
 **9. /before-2008/**
 
-> A Crimson article of December 2018 refers to the time “When Epstein was first charged in July 2006”.
+> This is Mr Gergen’s recollection, given in 2018, of events he placed in 2004 or 2005. He appears here only as the source of that account, speaking about his own part in a fundraising conversation. We have not seen the due-diligence report he describes, and the sources read do not date it or say who wrote it. No gift to the Kennedy School appears among the gifts the sources itemise. For the same article a University spokesperson declined to comment on any questions about Epstein: “We decline to comment,” the spokesperson wrote.
 
 - [ ] Supported by the document as written.
 
 **10. /before-2008/**
 
-> An approach to the Kennedy School about 2004 to 2005, by one professor’s later account
+> A Crimson article of December 2018 refers to the time “When Epstein was first charged in July 2006”.
 
 - [ ] Supported by the document as written.
 
 **11. /before-2008/**
 
+> An approach to the Kennedy School about 2004 to 2005, by one professor’s later account
+
+- [ ] Supported by the document as written.
+
+**12. /before-2008/**
+
 > The year of the Hillel building gift, and how articles before 2019 described Epstein’s part in it Sources differ
 
 - [ ] Supported by the document as written.
 
-**12. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
+**13. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
-> A donation for Harvard Hillel’s building. The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year. Mr Wexner did not respond to the Crimson’s request for comment in September 2019.
+> A donation for Harvard Hillel’s building. The Crimson’s accounts of this gift differ. In 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction”, and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift. In 2018 it gave the year as 1990. On 12 September 2019 it reported a statement by Harvard Hillel’s executive director: Epstein “facilitated” the gift, which “was donated by the Wexners”; the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991; and Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment for that article. The Crimson wrote in 2019 that Epstein was Mr Wexner’s financial adviser at the time of the gift. In 2026 it reported that Epstein arranged a $2 million donation from Mr Wexner for the building in 1991. The accounts still differ on the year.
 
 - [ ] Supported by the document as written.
 
-**13. /before-2008/ (Timeline: About 2004 to 2005)**
+**14. /before-2008/ (Timeline: About 2004 to 2005)**
 
 > An approach to the Kennedy School, by a professor’s later account. David Gergen, a Kennedy School professor, told the Crimson in 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was later dropped: “serious questions began to arise about his past and at that point, we slowed the conversations way down”, he said. We have not seen the report. A University spokesperson declined to comment for that article.
 

@@ -17,7 +17,7 @@
  *   8. Entries are ranked: the typed words as a phrase in a title, then whole words in a title, then the summary,
  *      then the full text. An entry in the named index whose name was typed is listed before everything else.
  */
-import { amounts, packGaps, queryTerms, searchFold, unpackGaps, words } from './search-words.ts';
+import { amounts, initialDots, otherForm, packGaps, queryTerms, searchFold, unpackGaps, words } from './search-words.ts';
 
 export type Kind = 'n' | 'p' | 'c' | 's' | 'g' | 'l' | 'h' | 'q';
 export interface Entry { t: string; u: string; k: string; d: string; x: string }
@@ -53,15 +53,13 @@ export const KIND_ORDER: Kind[] = ['n', 'p', 'c', 's', 'g', 'l', 'h', 'q'];
 /** Words that stand before a name. Typed with another word they are not required to appear in an entry. */
 export const HONORIFICS = new Set(['prof', 'professor', 'dr', 'mr', 'mrs', 'ms', 'miss', 'president', 'dean', 'provost', 'sen', 'senator', 'rep', 'representative', 'judge', 'sir', 'lord']);
 
-/** Other forms of a name, each with the form the named index prints. */
-export const NICKNAMES: Record<string, string> = { larry: 'lawrence', les: 'leslie', marty: 'martin', steve: 'stephen', steven: 'stephen', bill: 'william', hilary: 'hillary', stephen: 'steven', joichi: 'joi', william: 'bill clinton', mgh: 'massachusetts general hospital', mit: 'massachusetts institute of technology' };
-/** The other form, or undefined. The check is for the list's own words, so that "constructor" is an ordinary word. */
-const otherForm = (w: string): string | undefined => (Object.prototype.hasOwnProperty.call(NICKNAMES, w) ? NICKNAMES[w] : undefined);
+/** May a term count where it stands in a folded text? One of three letters or fewer only at the start of a word, and "us" ("U.S.") only as a whole word, not in "used". */
+const stands = (text: string, at: number, term: string): boolean =>
+  term.length > 3 || ((at === 0 || !/[a-z0-9]/.test(text[at - 1])) && (term !== 'us' || !/[a-z0-9]/.test(text[at + 2] ?? '')));
 
-/** Does a folded text contain the term? A term of three letters or fewer counts only at the start of a word. */
+/** Does a folded text contain the term? */
 export function hasTerm(text: string, term: string): boolean {
-  if (term.length > 3) return text.includes(term);
-  for (let at = text.indexOf(term); at !== -1; at = text.indexOf(term, at + 1)) if (at === 0 || !/[a-z0-9]/.test(text[at - 1])) return true;
+  for (let at = text.indexOf(term); at !== -1; at = text.indexOf(term, at + 1)) if (stands(text, at, term)) return true;
   return false;
 }
 
@@ -248,7 +246,7 @@ export function search(ix: Index, query: string): Result {
         let s = 0;
         if (d.ft === form) s += 12;
         else if (d.tw.includes(form)) { s += 9; inTitle[i] = 1; }
-        else if (d.tw.some((w) => w.startsWith(form))) s += 7;
+        else if (form !== 'us' && d.tw.some((w) => w.startsWith(form))) s += 7;
         else if (hasTerm(d.ft, form)) s += 5;
         if (d.ft === form) inTitle[i] = 1;
         // The summary and the full text count where the title does not have the word: an entry whose title is
@@ -332,7 +330,9 @@ export const shown = (r: Result): Hit[] => r.order.flatMap((k) => r.hits.filter(
 export function foldMap(text: string): { folded: string; from: number[] } {
   let folded = '';
   const from: number[] = [];
+  const dots = initialDots(text);
   for (let i = 0; i < text.length; i++) {
+    if (dots.has(i)) continue;
     if (text[i] === ',' && /\d/.test(text[i - 1] ?? '') && /^\d{3}(?!\d)/.test(text.slice(i + 1))) continue;
     const f = searchFold(text[i]);
     for (let j = 0; j < f.length; j++) { folded += f[j]; from.push(i); }
@@ -346,7 +346,7 @@ export function markSpans(text: string, marks: string[]): [number, number][] {
   const spans: [number, number][] = [];
   for (const t of marks) {
     if (!t) continue;
-    for (let at = folded.indexOf(t); at !== -1; at = folded.indexOf(t, at + t.length)) if (t.length > 3 || at === 0 || !/[a-z0-9]/.test(folded[at - 1])) spans.push([from[at], from[at + t.length - 1] + 1]);
+    for (let at = folded.indexOf(t); at !== -1; at = folded.indexOf(t, at + t.length)) if (stands(folded, at, t)) spans.push([from[at], from[at + t.length - 1] + 1]);
   }
   spans.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
   const out: [number, number][] = [];

@@ -23,7 +23,7 @@ export function findSourceBlock(text, id) {
 export function setSourceChecked(text, id, date) {
   if (!ISO_DAY.test(date)) throw new Error(`Bad date "${date}" for source "${id}".`);
   const [a, b] = findSourceBlock(text, id);
-  let block = text.slice(a, b);
+  let block = text.slice(a, b).replace(/^\s*opened: '[^']*',\n/m, ''); // "opened, not yet checked" ends here
   if (/^\s*checked: '[^']*',\n/m.test(block)) {
     block = block.replace(/^(\s*)checked: '[^']*',\n/m, `$1checked: '${date}',\n`);
   } else {
@@ -95,7 +95,8 @@ export function decide(results, { sources, claims, expected }) {
   const isChecked = (id) => sourceOk[id] === true || Boolean(sources[id]?.checked);
   const checkedClaims = claims
     .filter((c) => !c.checked && c.sources.every(isChecked))
-    .filter((c) => c.sources.every((id) => sources[id]?.checked || results.sources?.[id]?.items?.[c.id]?.status === 'ok'))
+    // A row without a date is new or has changed: a date on its source is not a check of the row, so each source needs an answer for the row itself.
+    .filter((c) => c.sources.every((id) => results.sources?.[id]?.items?.[c.id]?.status === 'ok'))
     .map((c) => c.id);
   return { checkedSources, checkedClaims, problems };
 }

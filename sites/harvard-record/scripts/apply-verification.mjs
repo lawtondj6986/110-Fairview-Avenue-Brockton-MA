@@ -62,6 +62,12 @@ if (problems.length) {
   for (const p of problems) console.log(`  ${p.source}${p.item ? ` [${p.item}]` : ''}: ${p.note}`);
 }
 
+// The place a line is added to the update log is found before anything is written, and in a dry run too.
+const upPath = join(root, 'src', 'data', 'updates.ts');
+const up = readFileSync(upPath, 'utf8');
+const logStart = up.match(/^export const updates\b[^\n]*= \[\n/m);
+if (!logStart) throw new Error('Could not find the start of the update log in src/data/updates.ts. Nothing was changed.');
+
 if (!write) {
   console.log('\nDry run. Nothing was changed. Add --write to record these results.');
   process.exit(0);
@@ -109,14 +115,10 @@ writeFileSync(join(root, 'docs', 'verification', 'CHANGES-NEEDED.md'), md);
 
 // ---- Public update log
 if (checkedSources.length) {
-  const upPath = join(root, 'src', 'data', 'updates.ts');
-  let up = readFileSync(upPath, 'utf8');
-  const marker = "text: string }[] = [\n";
   const total = Object.values(sources).filter((s) => s.checked).length + checkedSources.filter((id) => !sources[id].checked).length;
   const entry = `  {\n    date: '${date}',\n    kind: 'Update',\n    text: '${checkedSources.length} source${checkedSources.length === 1 ? '' : 's'} checked against the original document${checkedSources.length === 1 ? '' : 's'} (${total} of ${Object.keys(sources).length} now checked). ${checkedClaims.length} ledger claim${checkedClaims.length === 1 ? '' : 's'} confirmed.',\n  },\n`;
-  if (!up.includes(marker)) throw new Error('Could not find the start of the update log.');
-  up = up.replace(marker, marker + entry);
-  writeFileSync(upPath, up);
+  const at = logStart.index + logStart[0].length;
+  writeFileSync(upPath, up.slice(0, at) + entry + up.slice(at));
 }
 
 console.log(`\nRecorded. ${checkedSources.length} sources and ${checkedClaims.length} claims marked checked on ${date}.`);

@@ -22,8 +22,8 @@ export const site = {
 
 export const nav = [
   { href: '/', label: 'Overview' },
-  { href: '/program-for-evolutionary-dynamics/', label: 'PED', long: 'Program for Evolutionary Dynamics' },
-  { href: '/harvard-medical-school/', label: 'HMS', long: 'Harvard Medical School and the Personal Genome Project' },
+  { href: '/program-for-evolutionary-dynamics/', label: 'Evolutionary Dynamics', long: 'Program for Evolutionary Dynamics' },
+  { href: '/harvard-medical-school/', label: 'Medical School', long: 'Harvard Medical School and the Personal Genome Project' },
   { href: '/donor-pathways/', label: 'Donor pathways', long: 'Donors Epstein introduced: what the reviews found' },
   { href: '/harvard-reviews/', label: 'Reviews', long: 'Harvard’s reviews of its Epstein connections' },
   { href: '/document-releases/', label: '2025–26 releases', long: 'The 2025–26 document releases: affiliates named and responses' },
@@ -55,5 +55,5 @@ export const recordOrder: { href: string; label: string; long: string }[] = [
   byHref('/dna-genetics/'),
   byHref('/campus-safety/'),
   byHref('/comparison/'),
-  { href: '/clintons-and-harvard/', label: 'Clintons and Harvard', long: 'Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources read show and do not show' },
+  { href: '/clintons-and-harvard/', label: 'Clintons and Harvard', long: 'Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources we read show and do not show' },
 ] as { href: string; label: string; long: string }[];

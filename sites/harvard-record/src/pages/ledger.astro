@@ -34,7 +34,7 @@ const gradeOrder = Object.keys(grades) as G[];
     <li><span class="num">{count('none')}</span><span class="lbl">Statements of absence</span></li>
   </ul>
   <Callout title="Verification status">
-    <p>{pending} of {claims.length} claims are pending a check against the original documents. A claim is marked checked only when it has been compared with every source listed for it, in the copy or excerpt the row describes. A pending row is labelled “Not yet checked” in place of an evidence state. Where a grade is followed by the word “transcript”, the grade describes the document, a published transcript, and not the truth of the account given in it. A row graded B2 carries the words “Second-hand” beside its grade: the statement reached this site through another outlet, and the row says which. A row with a higher grade that says, at the opening of its claim or of its limits, that it is second-hand as to one statement in it carries “Second-hand in part”. A source marked “listed, not read” was not read for this site: the row lists it so that a reader can find it, and nothing in the row is taken from it.</p>
+    <p>{pending === 0 ? `All ${claims.length} claims carry a check date.` : `${pending} of ${claims.length} claims are pending a check against the original documents.`} A claim is marked checked only when it has been compared with every source listed for it, in the copy or excerpt the row describes. Where a grade is followed by the word “transcript”, the grade describes the document, a published transcript, and not the truth of the account given in it. The other labels on a row are explained in the key below.</p>
   </Callout>
   <div class="dl-note small sans" id="download">
     <p>Download: <a href="/claims.csv">CSV</a> · <a href="/claims.json">JSON</a>. Both files carry a notice: this site is independent and not affiliated with Harvard University; each row is a statement attributed to the source or sources it cites, not a finding by this site; and each claim should be read with the response printed beside it on the site. The notice ends with the date the file was built.</p>
@@ -70,6 +70,15 @@ const gradeOrder = Object.keys(grades) as G[];
         <p class="legend-h">Reliability grade</p>
         <dl>
           {gradeOrder.map((g) => <div><dt><Grade g={g} link={false} /> {grades[g].label}</dt><dd>{grades[g].definition}</dd></div>)}
+        </dl>
+      </div>
+      <div class="legend-labels">
+        <p class="legend-h">Labels on a row</p>
+        <dl>
+          <div><dt>Not yet checked</dt><dd>In place of an evidence state: the row is still waiting for a check.</dd></div>
+          <div><dt>Second-hand</dt><dd>Beside grade B2: the statement reached this site through another outlet, and the row says which.</dd></div>
+          <div><dt>Second-hand in part</dt><dd>The row has a higher grade, but one statement in it is second-hand. The row says so at the start of its claim or of its limits.</dd></div>
+          <div><dt>Listed, not read</dt><dd>After a source: it was not read for this site. The row lists it so that a reader can find it, and nothing in the row is taken from it.</dd></div>
         </dl>
       </div>
     </div>
@@ -164,7 +173,7 @@ const gradeOrder = Object.keys(grades) as G[];
       </div>
     </section>
   ))}
-  <p class="lf-empty" data-lf-empty hidden>No claims match these filters.</p>
+  <p class="lf-empty" data-lf-empty hidden>No claims match these filters. Try the surname alone, or <a href="/search/">search the whole site</a>.</p>
 
   <script src="../scripts/ledger.ts"></script>
 </Base>

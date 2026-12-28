@@ -79,7 +79,7 @@ that is not an official body's finding does not reach it. Check for each in turn
   activity, and the sources read report none. [Ledger G-10](/ledger/#G-10), labelled nothing on
   record, records that none of the sources read for the
   DNA and genetics page reports a shared genetic database, a research output or an operating program
-  relating the DNA-related items [@cnn-2026-thakuria]. Its caveat marks this as a statement of
+  that joins the DNA-related items [@cnn-2026-thakuria]. Its caveat marks this as a statement of
   absence across the sources read, and adds that the sources do not themselves address the question.
 
 No official finding confirms any line. The sequencing therefore stops at documented activity, and the

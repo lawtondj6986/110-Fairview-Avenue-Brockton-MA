@@ -103,7 +103,7 @@ plainly that he appears only as the person for whom the order was placed.
 
 A removed source can sit under more than one row. [Ledger G-10](/ledger/#G-10) records that none of
 the sources read for the page reports a shared genetic database, a research output or an operating
-program relating the DNA-related items. A statement of absence is only as wide as the sources it
+program that joins the DNA-related items. A statement of absence is only as wide as the sources it
 lists. The row now lists CNN's and SFGate's reporting [@cnn-2026-thakuria], and its caveat says the
 absence is across the sources read.
 

@@ -28,7 +28,7 @@ concerns, and every correction is recorded in the site’s public update log.
 
 The site gives this reason:
 
-> Ranking Democrat on the House Judiciary Committee; author of the 17 June 2026 letter.
+> Ranking Democrat on the House Judiciary Committee when he wrote the letter of 17 June 2026; the committee’s Democrats described him in December 2026 as its incoming chair.
 
 ## What the site says
 

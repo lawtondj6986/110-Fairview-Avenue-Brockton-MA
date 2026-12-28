@@ -70,9 +70,9 @@ test('does not treat ordinary bracketed text or email addresses as citations', (
   assert.deepEqual(r.order, []);
 });
 
-test('collects h2 headings with ids and strips markup and citations from their text', () => {
+test('collects h2 headings, each with its h3 subheadings, and strips markup and citations from their text', () => {
   const r = processCitations(`<h2 id="a">First <em>part</em>${mark('alpha')}</h2><p>x</p><h2 id="b">Second</h2><h3 id="c">Not this</h3>`, sources);
-  assert.deepEqual(r.headings, [{ id: 'a', text: 'First part' }, { id: 'b', text: 'Second' }]);
+  assert.deepEqual(r.headings, [{ id: 'a', text: 'First part', subs: [] }, { id: 'b', text: 'Second', subs: [{ id: 'c', text: 'Not this' }] }]);
 });
 
 test('a page with no citations is returned unchanged', () => {

@@ -119,12 +119,19 @@ test('a statement marked as needing a change blocks the source and is reported w
   assert.deepEqual(d.problems, [{ source: 'alpha', item: 's1', note: 'Report says 2004.' }]);
 });
 
+test('dating a source ends its "opened, not yet checked" state', () => {
+  const out = setSourceChecked(SOURCES.replace("    topic: 'Harvard',\n", "    topic: 'Harvard',\n    opened: '2026-11-20',\n"), 'alpha', '2026-11-25');
+  const [a, b] = findSourceBlock(out, 'alpha');
+  assert.match(out.slice(a, b), /checked: '2026-11-25',/);
+  assert.doesNotMatch(out, /opened:/);
+});
+
 test('a claim is checked only when all of its sources are', () => {
   const r = { sources: { alpha: { linkOk: true, items: { 'F-01': ok, 'F-02': ok, 'F-03': ok, s1: ok } } } };
   const d = decide(r, { sources, claims, expected });
-  // F-01 rests on alpha alone; F-03 on alpha plus the already-checked gamma; F-02 still waits for beta.
-  assert.deepEqual(d.checkedClaims, ['F-01', 'F-03']);
-  const both = { sources: { ...r.sources, beta: { linkOk: true, items: { 'F-02': ok } } } };
+  // F-01 rests on alpha alone; F-02 still waits for beta; F-03 has no answer under gamma, and gamma's own date does not stand in for one.
+  assert.deepEqual(d.checkedClaims, ['F-01']);
+  const both = { sources: { ...r.sources, beta: { linkOk: true, items: { 'F-02': ok } }, gamma: { linkOk: true, items: { 'F-03': ok } } } };
   assert.deepEqual(decide(both, { sources, claims, expected }).checkedClaims, ['F-01', 'F-02', 'F-03']);
 });
 
@@ -160,4 +167,13 @@ test('statementKey is stable for the same text and differs for different text', 
   assert.equal(statementKey('Same text.'), statementKey('Same text.'));
   assert.notEqual(statementKey('Same text.'), statementKey('Same text!'));
   assert.match(statementKey('x'), /^s[0-9a-z]+$/);
+});
+
+test('the update log starts where apply-verification.mjs looks for it, and the script looks before it writes', () => {
+  const up = readFileSync(new URL('../src/data/updates.ts', import.meta.url), 'utf8');
+  const script = readFileSync(new URL('../scripts/apply-verification.mjs', import.meta.url), 'utf8');
+  const pattern = script.match(/up\.match\(\/(.+)\/m\)/)?.[1];
+  assert.ok(pattern, 'the script finds the log by a pattern');
+  assert.match(up, new RegExp(pattern, 'm'));
+  assert.ok(script.indexOf('up.match(') < script.indexOf('writeFileSync('), 'nothing is written before the log is found');
 });

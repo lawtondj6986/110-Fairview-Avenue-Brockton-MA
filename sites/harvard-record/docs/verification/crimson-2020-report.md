@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (27)
+## Ledger claims resting on this source (28)
 
 ### B-02 · Official finding · graded A1
 
@@ -365,6 +365,19 @@ Also rests on: harvard-2020-report, globe-2020-seven-things, bacow-2020
 Caveat that must travel with it: The report adds that it does not think it practical for the Committee “to try to develop a complex set of rules intended to be applicable in all circumstances”. Report, pp. 24 to 25.
 
 Also rests on: harvard-2020-report, globe-2020-seven-things, crimson-2020-05-13-hks-fellows
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### A-23 · Documented activity · graded A1
+
+> Harvard’s 2020 report says that Epstein generally set the guest list for his meetings at the Program, “although on some occasions Nowak took the initiative to invite academics he believed would interest Epstein”, and that Epstein “met with faculty from other institutions at least as often as with Harvard faculty”.
+
+Caveat that must travel with it: The report also says that “Epstein, rather than Professor Nowak, was the driving force behind these meetings”, and that “no Harvard rule would have forbidden Professor Nowak from inviting Epstein to visit PED as Nowak’s guest”; its next sentence is: “But Harvard does not extend open access to its offices to individuals with no formal connection to Harvard.” (p. 20). Professor Nowak did not respond to the Crimson’s request for comment on the day of the report. Report, p. 18.
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

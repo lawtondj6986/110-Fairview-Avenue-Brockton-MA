@@ -120,9 +120,11 @@ Four things a reader sees are worked out when the site is built. None is typed o
   that restates it (`<State row="…" />`, `<Grade g="B2" row />`). A row with a higher grade whose claim or caveat
   opens with “Second-hand” prints “Second-hand in part”. The rule is `secondHandLabel()` in `src/lib/rows.ts`.
   A B2 claim must open with “Second-hand”.
-- **Listed, not read.** A source with no `checked` date that a ledger row lists is labelled “listed, not read”
+- **Listed, not read.** A source with neither a `checked` nor an `opened` date that a ledger row lists is labelled “listed, not read”
   beside the citation, and its own page heads the rows “Claims that list it”. A row may list such a source only
-  after at least one source that was read, and its caveat must say the document was not read.
+  after at least one source that was read, and its caveat must say the document was not read. `opened` is for a
+  source that was read for this site but whose statements still await a separate check: it prints “pending check”.
+  Remove it when `checked` is set (`verify:apply` does so).
 - **Row order.** The ledger references in an entry's “Where” list are sorted by series letter and number in the
   template (`sortRowIds`); the order in `claims: [...]` does not matter.
 

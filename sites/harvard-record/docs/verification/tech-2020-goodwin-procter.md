@@ -10,7 +10,7 @@
 **Original:** https://thetech.com/2020/01/10/goodwin-procter-report  
 **Status:** checked 2026-12-22
 
-**Note on this source:** MIT’s student newspaper on the Goodwin Procter report, with quotations from it. Used for the report’s wording “collective and significant errors in judgment”.
+**Note on this source:** MIT’s student newspaper on the Goodwin Procter report, with quotations from it. Used for the report’s wording “collective and significant errors in judgment”, and for what a member of the Executive Committee said about the second law firm.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### M-13 · Documented activity · graded A2
 
@@ -33,11 +33,30 @@ Also rests on: mit-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### M-30 · Documented activity · graded A2
+
+> The Tech reported, of MIT’s faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.”
+
+Caveat that must travel with it: A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The same answer says that soon afterwards the Executive Committee of the MIT Corporation engaged a second law firm, Paul Weiss, which had “no prior relationship with MIT”, and that the Committee felt that firm’s “independence from the Institute was valuable.” The FAQ also says that MIT’s president and the Executive Vice President “recused themselves from the Executive Committee’s oversight of the fact-finding”, and that in October 2019 the chair of the Corporation, who had spoken with Joi Ito about Epstein, “recused himself as well”. The Tech reported on 10 January 2020 that a member of the Executive Committee said Paul Weiss assisted Goodwin Procter by “providing counsel and insight in the investigation and interpretation of the findings.” The FAQ does not mention the faculty meeting. Nothing else in the article on the faculty meeting is used. The date is the one printed under the byline.
+
+Also rests on: tech-2019-faculty-meeting, mit-2019-reif-letter-0909, mit-2020-faq
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
 
 **1. /comparison/**
 
 > MIT is the only one of the three where an institutional review found that Epstein’s own gifts were accepted after the conviction with the knowledge of senior administrators. MIT’s news release about that review quotes the report as finding that no member of the senior team violated any law or breached any MIT policy, and that certain of them “made significant mistakes of judgment”. That phrase is quoted here from MIT’s news release, not from the report, which we have not read. The release also quotes the report as saying the decision to accept the donations “was the result of collective and significant errors in judgment”; The Tech quotes the words “collective and significant errors in judgment” from the report. The report’s finding about Professor Seth Lloyd is disputed by him. He wrote in January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that the accusation that he accepted money from Epstein “is true and I stand by my previous apology for this lapse of judgment”. The investigating lawyers told The Tech that they were “fully confident” in the report’s findings. The faculty panel that later reviewed the matter found policy violations by a majority, and did not find that he sought to conceal the donor’s name.
+
+- [ ] Supported by the document as written.
+
+**2. /donor-pathways/**
+
+> The Tech reported, of the faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.” The article gives no detail of those connections and does not say who raised the concerns. It records no response from the firm or from MIT on the point. A reported concern is not a finding. MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The same answer says that soon afterwards the Executive Committee of the MIT Corporation engaged a second law firm, Paul Weiss, which had “no prior relationship with MIT”, and that the Committee felt that firm’s “independence from the Institute was valuable.” The FAQ also says that because the fact-finding “was likely to uncover facts both about President Reif and his direct reports”, the firm reported both to him and to the Executive Committee; that he and the Executive Vice President, who sat on that committee by virtue of their offices, “recused themselves from the Executive Committee’s oversight of the fact-finding”; and that in October 2019 the chair of the Corporation, who had spoken with the Media Lab’s former director, Joi Ito, about Epstein, “recused himself as well”. The FAQ does not mention the faculty meeting. The Tech reported on 10 January 2020 that a member of the Executive Committee said Paul Weiss assisted Goodwin Procter by “providing counsel and insight in the investigation and interpretation of the findings.”
 
 - [ ] Supported by the document as written.
 

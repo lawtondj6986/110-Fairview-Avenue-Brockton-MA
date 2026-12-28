@@ -10,6 +10,8 @@ import Grade from '../components/Grade.astro';
 import { sources } from '../data/sources';
 import { claims } from '../data/claims';
 import { pageTitles } from '../lib/usage';
+import { formatDate } from '../lib/citations';
+import { sortRowIds } from '../lib/rows';
 import { getCollection } from 'astro:content';
 import { sentences, flags } from '../../scripts/lib/factcheck-rules.mjs';
 
@@ -32,6 +34,8 @@ const pages = [...new Set(claims.map((c) => c.page))].map((p) => {
   };
 });
 const claimsDone = claims.filter((c) => c.checked).length;
+const claimsPending = sortRowIds(claims.filter((c) => !c.checked).map((c) => c.id));
+const awaiting = srcList.filter(([, s]) => !s.checked && !s.unreadable);
 
 const [glossary, law, guides] = await Promise.all([getCollection('glossary'), getCollection('law'), getCollection('guides')]);
 // A law explainer that carries a check date has been compared with the legal text, so its statements are no
@@ -115,6 +119,24 @@ const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
           </tbody>
         </table>
       </div>
+    </>
+  )}
+
+  {(claimsPending.length > 0 || awaiting.length > 0) && (
+    <>
+      <h2 id="awaiting">Added or reworded, and not yet checked</h2>
+      {claimsPending.length > 0 && (
+        <p>
+          {claimsPending.length === 1 ? 'This ledger row is' : `These ${claimsPending.length} ledger rows are`} new or changed and still to be compared with every source listed, by a reader who did not write {claimsPending.length === 1 ? 'it' : 'them'}:{' '}
+          {claimsPending.map((id, i) => <>{i > 0 && ', '}<a href={`/ledger/#${id}`}>{id}</a></>)}.
+        </p>
+      )}
+      {awaiting.length > 0 && (
+        <>
+          <p>{awaiting.length === 1 ? 'This source was' : 'These sources were'} opened and read for this site, but the statements that rest on {awaiting.length === 1 ? 'it' : 'them'} still await that check:</p>
+          <ul>{awaiting.map(([id, s]) => <li><a href={`/sources/${id}/`}>{s.publisher}, {formatDate(s.date)}</a></li>)}</ul>
+        </>
+      )}
     </>
   )}
 

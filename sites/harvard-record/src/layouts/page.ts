@@ -22,6 +22,12 @@ if (toc) {
     if (a === active) return;
     active?.removeAttribute('aria-current');
     a?.setAttribute('aria-current', 'location');
+    // In a window too low for the whole list, the list scrolls to keep the section being read in view.
+    if (a && toc.scrollHeight > toc.clientHeight) {
+      const [box, link] = [toc.getBoundingClientRect(), a.getBoundingClientRect()];
+      if (link.bottom > box.bottom) toc.scrollTop += link.bottom - box.bottom + 8;
+      else if (link.top < box.top) toc.scrollTop -= box.top - link.top + 8;
+    }
     active = a;
   };
   // On a phone the list is a drop-down: choosing a section closes it.
@@ -65,7 +71,7 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-timeline]')) {
     for (const li of items) { li.hidden = f !== 'all' && li.dataset.kind !== f; if (!li.hidden) n++; }
     // A year with nothing left to show is hidden with its heading.
     for (const y of root.querySelectorAll<HTMLElement>('[data-year]')) y.hidden = !y.querySelector('.timeline > li:not([hidden])');
-    if (count) count.textContent = f === 'all' ? '' : `Showing ${n} of ${items.length} entries`;
+    if (count) count.textContent = f === 'all' ? '' : `Showing ${n} of ${items.length} entries: ${btn.textContent?.trim()}`;
     mark();
   });
   // A link to a year or an entry that the filter has hidden shows the whole timeline again and goes there.

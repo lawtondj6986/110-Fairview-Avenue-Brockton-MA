@@ -107,6 +107,8 @@
 .legend dl > div { display: grid; grid-template-columns: 13.75rem minmax(0, 1fr); gap: 0.1rem 1rem; padding: 0.4rem 0; border-top: 1px solid var(--rule); align-items: baseline; }
 .legend dt { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; }
 .legend dd { margin: 0; font-family: var(--sans); font-size: 0.82rem; line-height: 1.45; color: var(--ink); }
+/* The labels on a row run the full width under the two lists. */
+.legend-labels { grid-column: 1 / -1; }
 @media (max-width: 40rem) { .legend dl > div { grid-template-columns: 1fr; } }
 
 /* ---------- Source register ---------- */

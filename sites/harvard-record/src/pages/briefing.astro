@@ -1,6 +1,6 @@
 ---
 /**
- * A one-page briefing built from the claim ledger. It adds no new claims: each
+ * A short briefing built from the claim ledger. It adds no new claims: each
  * point is a ledger row, shown with its evidence state, caveat and sources.
  * Change the selection below, not the wording; wording lives in the ledger.
  */
@@ -12,11 +12,11 @@ import { claims } from '../data/claims';
 import { secondHandLabel } from '../lib/rows';
 
 const sections: { id: string; title: string; ids: string[] }[] = [
-  { id: 'money', title: 'Money', ids: ['F-01', 'F-02', 'F-03', 'D-01', 'D-02', 'D-03', 'D-10', 'M-02'] },
-  { id: 'access', title: 'Access', ids: ['A-01', 'A-02', 'A-04', 'A-06'] },
+  { id: 'money', title: 'Money', ids: ['F-01', 'F-02', 'B-05', 'F-03', 'F-05', 'D-01', 'D-02', 'D-10', 'M-02'] },
+  { id: 'access', title: 'Access', ids: ['A-05', 'A-01', 'A-18', 'A-02', 'A-04', 'A-06'] },
   { id: 'genetics', title: 'Genetics', ids: ['G-01', 'G-23', 'G-03', 'G-04'] },
-  { id: 'response', title: 'What the institutions did', ids: ['R-02', 'R-03', 'R-13', 'R-04', 'R-05', 'R-06', 'D-11', 'M-07', 'M-05'] },
-  { id: 'absent', title: 'What the record does not show', ids: ['G-10', 'M-08', 'S-14', 'L-03'] },
+  { id: 'response', title: 'What the institutions did', ids: ['R-02', 'R-03', 'R-13', 'R-04', 'R-05', 'N-05', 'N-09', 'R-06', 'D-11', 'M-07', 'M-05'] },
+  { id: 'absent', title: 'What the record does not show', ids: ['N-22', 'G-10', 'M-08', 'S-14', 'L-03'] },
 ];
 const byId = new Map(claims.map((c) => [c.id, c]));
 const missing = sections.flatMap((s) => s.ids).filter((id) => !byId.has(id));
@@ -25,10 +25,10 @@ const total = sections.reduce((n, s) => n + s.ids.length, 0);
 const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!.checked).length;
 ---
 <Base
-  title="The record on one page"
-  description="A printable one-page briefing: the main documented facts about gifts, introduced donors and access at Harvard, each with its evidence state, caveat and source."
+  title="The record in brief"
+  description="A printable briefing: the main documented facts about gifts, introduced donors and access at Harvard, each with its evidence state, caveat and source."
   eyebrow="Briefing"
-  lede={`${total} points from the claim ledger, chosen to give the shape of the record quickly. Each keeps its evidence state, its caveat and its sources, and is the ledger row word for word.`}
+  lede={`${total} statements chosen to give the outline of the record. Each is copied word for word from the claim ledger, this site’s list of its factual claims, with its sources and its limits.`}
   reviewed="2026-12-23"
   published="2026-11-24"
   terms
@@ -39,6 +39,9 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
   </p>
 
   <Callout title="Before you rely on this" plain>
+    <p>
+      The label under each statement says how firmly it is established. “Official finding”: an official finding, read for this site, confirms it; an institution’s finding about itself is that institution’s own account. “Documented activity”: a record shows it was done. “Stated intent”: it was proposed or said, and the record does not show that it happened. “Nothing on record”: we found no public record of it, which is not proof that it did not happen. A code such as D-04 is a row of the <a href="/ledger/">claim ledger</a>.
+    </p>
     <p>
       {pendingHere === 0
         ? 'Every point here has been compared with every source it cites.'
@@ -62,7 +65,7 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
                 <State s={c.state} pending={!c.checked} tag={secondHandLabel(c)} />
                 <a href={`/ledger/#${c.id}`}>Ledger {c.id}</a>
               </p>
-              {c.caveat && <p class="b-caveat">{c.caveat}</p>}
+              {c.caveat && <p class="b-caveat"><b>Limits and response:</b> {c.caveat}</p>}
             </li>
           );
         })}

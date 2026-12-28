@@ -22,8 +22,8 @@ same open items as steps in order.
   of that advice and says nothing about what was advised. A lawyer's read is therefore not listed as an
   open item. `npm run review-pack` still builds `docs/review-pack.html`, the record pages with numbered
   paragraphs, for whenever the owner wants to send them to a lawyer.
-- **Size on the evening of 28 December 2026:** 880 pages; 314 sources, 311 with a check date; 405 ledger
-  rows, all with a check date; 231 automated tests. `npm run audit` gives the current count.
+- **Size on the evening of 28 December 2026:** 885 pages; 319 sources, 312 with a check date; 416 ledger
+  rows, 396 with a check date; 239 automated tests. `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
 
@@ -135,6 +135,11 @@ Seven, in the order they should be done. Each says who does it and how.
       police annual security report; the publisher's site refused automated access). Row S-01 lists the
       first two and says they were not read; the audit reports it as the one known inconsistency. Two STAT
       articles were read only in the part STAT shows without a subscription, and the status page says so.
+- [ ] **Finish the check of the additions of the evening of 28 December.** Who: a reader who wrote none of them.
+      Four sources were read but await a separate check (`nbc-2026-11-10-oversight-report-doj-reply`,
+      `abc-2026-07-21-dershowitz-committee`, `hjd-2026-12-23-incoming-chair`,
+      `mit-2022-campus-visitors-report`), and 20 ledger rows are shown as not yet checked. `npm run audit`
+      gives the count; `docs/verification/` holds the worksheets.
 
 ### (f) Reference statements still unchecked
 
@@ -152,7 +157,7 @@ Seven, in the order they should be done. Each says who does it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (314 sources and 405 claims on 28 December).
+      `public/og.png` are typed into `scripts/og-card.html` (319 sources and 416 claims on 28 December).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 
@@ -215,7 +220,8 @@ confirmed.
 ### 1. Verification
 
 - [ ] `npm run audit -- --strict` exits cleanly: no source or claim is pending, none is unused. (On 28
-      December 2026: 3 of 314 sources pending, no claim pending; row S-01 lists two of the three. Item (e).)
+      December 2026: 7 of 319 sources pending, of which row S-01 lists two and four were read but await a separate
+      check; 20 of 416 claims pending. Item (e).)
 - [ ] `docs/factcheck/README.md` worked through for the reference content. (107 statements queued; 30 of
       34 law explainers carry a check date. Item (f).)
 - [ ] Every figure on the home page and in the “figures” strips has been read from the primary document

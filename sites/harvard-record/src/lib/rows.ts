@@ -28,8 +28,11 @@ export function secondHandLabel(row: { grade: Grade; claim: string; caveat?: str
 /** The words printed beside a source that a row lists but that was not read for this site. */
 export const NOT_READ = 'listed, not read';
 
-/** A source with no check date was not opened and read for this site: nothing in a row is taken from it. */
-export const isUnread = (s: { checked?: string }): boolean => !s.checked;
+/**
+ * A source with neither a check date nor an `opened` date was not read for this site: nothing in a row is taken from it.
+ * One with only an `opened` date was read when its rows were written and prints “pending check”, not “listed, not read”.
+ */
+export const isUnread = (s: { checked?: string; opened?: string }): boolean => !s.checked && !s.opened;
 
 /** Ledger references in row order: by series letter, then by number. “B-2” comes before “B-10”, and “B” before “X”. */
 export function sortRowIds(ids: readonly string[]): string[] {

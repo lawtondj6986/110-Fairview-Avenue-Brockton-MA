@@ -27,11 +27,11 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Bill Clinton | People at other institutions | [draft](clinton-bill.md) | Statements verified. Ready to review and send. |
 | Hillary Clinton | People at other institutions | [draft](clinton-hillary.md) | Statements verified. Ready to review and send. |
 | John Comaroff | Named only on the campus-safety page; no source connects them with Jeffrey Epstein | [draft](comaroff.md) | Statements verified. Ready to review and send. |
-| James Comer | Named as sources or for an official role | [draft](comer.md) | Statements verified. Ready to review and send. |
+| James Comer | Named as sources or for an official role | [draft](comer.md) | Statements not yet verified. Do not send. |
 | Council on Academic Freedom at Harvard | Institutions | [draft](council-on-academic-freedom.md) | Statements verified. Ready to review and send. |
 | Debra and Leon Black Family Foundation | Donors | [draft](debra-and-leon-black-family-foundation.md) | Statements verified. Ready to review and send. |
 | Emma Dench | Named as sources or for an official role | [draft](dench.md) | Statements verified. Ready to review and send. |
-| Alan M. Dershowitz | Current and former Harvard faculty | [draft](dershowitz.md) | Statements verified. Ready to review and send. |
+| Alan M. Dershowitz | Current and former Harvard faculty | [draft](dershowitz.md) | Statements not yet verified. Do not send. |
 | Jorge Domínguez | Named only on the campus-safety page; no source connects them with Jeffrey Epstein | [draft](dominguez.md) | Statements verified. Ready to review and send. |
 | eGenesis | Institutions | [draft](egenesis.md) | Statements verified. Ready to review and send. |
 | Jeffrey Epstein | Jeffrey Epstein | none | Deceased (2019). No letter is drafted. Consider whether the estate should be offered a reply on the U.S. Virgin Islands material. |
@@ -40,7 +40,8 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Foley Hoag | Institutions | [draft](foley-hoag.md) | Statements verified. Ready to review and send. |
 | Roland Fryer | Named only on the campus-safety page; no source connects them with Jeffrey Epstein | [draft](fryer.md) | Statements verified. Ready to review and send. |
 | Alan M. Garber | Harvard officers and staff | [draft](garber.md) | Statements verified. Ready to review and send. |
-| Robert Garcia | Named as sources or for an official role | [draft](garcia.md) | Statements verified. Ready to review and send. |
+| Robert Garcia | Named as sources or for an official role | [draft](garcia.md) | Statements not yet verified. Do not send. |
+| Howard Gardner | Current and former Harvard faculty | [draft](gardner.md) | Statements verified. Ready to review and send. |
 | Bill Gates | Donors | [draft](gates.md) | Statements verified. Ready to review and send. |
 | Claudine Gay | Harvard officers and staff | [draft](gay.md) | Statements verified. Ready to review and send. |
 | David R. Gergen | Named as sources or for an official role | none | Deceased (the Crimson, 18 June 2026: he “died last July”). No letter is drafted. |
@@ -68,7 +69,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Prajnopaya Institute | Institutions | [draft](prajnopaya-institute.md) | Statements verified. Ready to review and send. |
 | Lisa J. Randall | Current and former Harvard faculty | [draft](randall.md) | Statements verified. Ready to review and send. |
 | Jamie Raskin | Named as sources or for an official role | [draft](raskin.md) | Statements verified. Ready to review and send. |
-| L. Rafael Reif | People at other institutions | [draft](reif.md) | Statements verified. Ready to review and send. |
+| L. Rafael Reif | People at other institutions | [draft](reif.md) | Statements not yet verified. Do not send. |
 | Henry A. Rosovsky | Harvard officers and staff | none | Deceased (2022, as his entry records). No letter is drafted. |
 | Neil L. Rudenstine | Harvard officers and staff | [draft](rudenstine.md) | Statements verified. Ready to review and send. |
 | Michael D. Smith | Harvard officers and staff | [draft](smith.md) | Statements verified. Ready to review and send. |

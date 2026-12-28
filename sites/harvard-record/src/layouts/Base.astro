@@ -109,7 +109,7 @@ body = body.replace(/<\/sup>\s*<sup class="cite"/g, '</sup><wbr><sup class="cite
   });
 }
 const headings = toc ? [...found] : [];
-if (order.length && toc) headings.push({ id: 'references', text: 'References' });
+if (order.length && toc) headings.push({ id: 'references', text: 'References', subs: [] });
 const showToc = headings.length > 2;
 const fmt = formatDate;
 
@@ -327,7 +327,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
               {/* Open on a wide screen, collapsed on a phone by the same small file as the section list. */}
               <details open id="page-toc">
                 <summary>On this page</summary>
-                <ol>{headings.map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
+                <ol>{headings.map((h) => <li><a href={`#${h.id}`}>{h.text}</a>{!tocColumns && h.subs.length > 1 && <ol>{h.subs.map((s) => <li><a href={`#${s.id}`}>{s.text}</a></li>)}</ol>}</li>)}</ol>
               </details>
               <a class="toc-top" href="#top">Back to top</a>
               <script is:inline src="/nav.js"></script>
@@ -395,7 +395,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
             <h2 id="footer-find">Find and check</h2>
             <ul>
               <li><a href="/start/">Start here</a></li>
-              <li><a href="/briefing/">The record on one page</a></li>
+              <li><a href="/briefing/">The record in brief</a></li>
               <li><a href="/chronology/">Chronology</a></li>
               <li><a href="/ledger/">Claim ledger</a></li>
               <li><a href="/sources/">Full source register</a></li>
