@@ -1405,6 +1405,17 @@ export const sources: Record<string, Source> = {
     note: 'Mostly about discrimination and bullying complaints, which this site does not cover. Used only for its statement that Harvard is reviewing those policies with a view to consolidating them with its sexual misconduct procedures.',
     checked: '2026-12-22',
   },
+  'hm-2026-union-actions': {
+    title: 'Harvard Union Actions Cause Campus Disruptions',
+    publisher: 'Harvard Magazine',
+    author: 'Lydialyle Gibson',
+    date: '2026-12-10',
+    url: 'https://www.harvardmagazine.com/university-news/union-walkouts-academic-dining-workers',
+    grade: 'A2',
+    topic: 'Campus safety',
+    checked: '2026-12-28',
+    note: 'Mostly about pay, strikes and other matters that this site does not cover. Cited for what it says of the request by two unions for an independent grievance process for complaints of harassment, discrimination and bullying, for the University’s stated position on it, and for the state of the graduate student union’s strike when it went to press.',
+  },
   'crimson-2026-haw-ratified': {
     title: 'Harvard Academic Workers Ratify Contract Overwhelmingly, 98% of Votes in Favor',
     publisher: 'The Harvard Crimson',
@@ -1413,7 +1424,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/12/24/harvard-academic-workers-ratify-contract/',
     grade: 'A2',
     topic: 'Campus safety',
-    note: 'Published 23 December 2026 according to the page’s metadata; the web address is dated 24 December 2026. Reports that the union’s members voted 987 to 22 on Wednesday 23 December 2026 to ratify their first contract. Cited for the result of the vote, what the final agreement says about discrimination and harassment cases, and the University’s statement.',
+    note: 'Published 23 December 2026 according to the page’s metadata; the web address is dated 24 December 2026. Reports that the union’s members voted 987 to 22 on Wednesday 23 December 2026 to ratify their first contract. Cited for the result of the vote, what the final agreement says about discrimination and harassment cases, the University’s statement, and its sentence that teaching fellows and graduate research assistants have been on strike since late October.',
     checked: '2026-12-27',
   },
   'crimson-2026-haw-tentative': {

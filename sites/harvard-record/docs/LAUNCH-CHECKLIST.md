@@ -22,7 +22,7 @@ same open items as steps in order.
   of that advice and says nothing about what was advised. A lawyer's read is therefore not listed as an
   open item. `npm run review-pack` still builds `docs/review-pack.html`, the record pages with numbered
   paragraphs, for whenever the owner wants to send them to a lawyer.
-- **Size on the evening of 28 December 2026:** 890 pages; 321 sources, 318 with a check date; 418 ledger
+- **Size on the evening of 28 December 2026:** 891 pages; 322 sources, 319 with a check date; 419 ledger
   rows, all with a check date; 270 automated tests. `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
@@ -171,6 +171,8 @@ it and how.
       H-22 and N-20 were reworded late on 28 December and were then compared and dated the same day. The four sources and the
       other rows that were pending that evening have been compared and dated. `npm run audit` gives the count;
       `docs/verification/` holds the worksheets.
+- [x] **Check row S-31 and its source.** Who: a reader who did not write them. Both were added late on 28 December.
+      They were then compared with the saved text of the Harvard Magazine article (`hm-2026-union-actions`) and dated the same day.
 
 ### (f) Reference statements still unchecked
 
@@ -188,7 +190,7 @@ it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (321 sources and 418 claims on 28 December).
+      `public/og.png` are typed into `scripts/og-card.html` (322 sources and 419 claims on 28 December).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 
@@ -258,7 +260,7 @@ confirmed.
 ### 1. Verification
 
 - [ ] `npm run audit -- --strict` exits cleanly: no source or claim is pending, none is unused. (On 28
-      December 2026: 3 of 321 sources pending, of which row S-01 lists two; no claims pending of 418. Item (e).)
+      December 2026: 3 of 322 sources pending, of which row S-01 lists two; no claims pending of 419. Item (e).)
 - [ ] `docs/factcheck/README.md` worked through for the reference content. (107 statements queued; 30 of
       34 law explainers carry a check date. Item (f).)
 - [ ] Every figure on the home page and in the “figures” strips has been read from the primary document

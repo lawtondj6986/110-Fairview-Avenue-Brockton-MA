@@ -1424,6 +1424,13 @@ export const claims: Claim[] = [
     checked: '2026-12-27',
   },
   {
+    id: 'S-31', page: '/campus-safety/', topic: 'Campus safety',
+    claim: 'Harvard Magazine reported on 10 December 2026 that Harvard’s graduate student union, then on strike, and its union of non-tenure-track faculty and researchers both wanted “an independent grievance process”, outside Harvard’s internal procedures, “to address complaints of harassment, discrimination, and bullying.”',
+    state: 'activity', grade: 'A2', sources: ['hm-2026-union-actions'],
+    caveat: 'A request made in bargaining, not a finding about Harvard’s procedures. The magazine wrote that this was an issue “on which the University has so far been unwilling to budge.” It quoted a message of November 2026 from Harvard’s provost and executive vice president: “The University’s long-standing position is that every member of our community should be subject to and have access to the same set of non-discrimination, anti-bullying, and harassment policies and procedures”. The second union has since ratified a contract with a compromise on its request (S-22). The Crimson’s article of 23 December 2026 on that vote, cited there, says that teaching fellows and graduate research assistants had been on strike since late October; no later report on the graduate student union was found. Neither article mentions Epstein.',
+    checked: '2026-12-28',
+  },
+  {
     id: 'S-23', page: '/campus-safety/', topic: 'Campus safety',
     claim: 'The Department of Education’s regulation under the Clery Act, 34 CFR § 668.46(c)(1), lists four sex offences among the crimes an institution must count: rape, fondling, incest and statutory rape.',
     state: 'activity', grade: 'A1', sources: ['lii-34-cfr-668-46'],
