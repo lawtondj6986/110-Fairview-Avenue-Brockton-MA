@@ -18,9 +18,21 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (0)
+## Ledger claims resting on this source (1)
 
-_None. This source is used for context or corroboration only._
+### C-28 · Documented activity · graded A2
+
+> CNN reported on 27 February 2026 that Bill Clinton said in his opening statement to the House Oversight Committee: “I saw nothing, and I did nothing wrong,”. The Associated Press, as carried by the Boston Globe on 26 February 2026, quoted an opening statement that Hillary Clinton shared on social media: “I had no idea about their criminal activities. I do not recall ever encountering Mr. Epstein,”. CNN quoted the committee’s chair, James Comer, on 25 February 2026: “No one is accusing the Clintons of any wrongdoing,” and “We just have a lot of questions.”
+
+Caveat that must travel with it: Their own statements and the chair’s, recorded as what was said. By “their” Hillary Clinton’s statement refers to Jeffrey Epstein and Ghislaine Maxwell. CNN reported on 24 August 2025 that a spokesperson for Bill Clinton said: “As we have consistently said, the Clintons know nothing about Jeffrey Epstein’s terrible crimes.” The committee’s own transcripts and recordings were not read. The passages used do not concern Harvard.
+
+Also rests on: globe-2026-02-26-hillary-clinton-ap, cnn-2026-02-25-clinton-depositions, cnn-2025-08-24-clinton-spokesperson
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (1)
 
 **1. /clintons-and-harvard/**

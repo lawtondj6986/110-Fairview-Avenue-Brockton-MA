@@ -5,7 +5,7 @@ import '../styles/print.css';
 // The two cut-down font files that nearly every page is drawn with (see src/styles/fonts.css). Only these are preloaded.
 import serifLatin from '../assets/fonts/source-serif-4-first-screen.woff2?url';
 import sansLatin from '../assets/fonts/inter-first-screen.woff2?url';
-import { site, nav, recordOrder } from '../config';
+import { site, nav, recordOrder, aiDisclosureApproved } from '../config';
 import { sources } from '../data/sources';
 import { grades } from '../data/grades';
 import { processCitations, formatDate, slugify } from '../lib/citations';
@@ -24,6 +24,7 @@ interface Props {
   lede?: string;
   /** The sentences of the lede after the first. On a page with a head-aside panel they are printed after the panel. */
   ledeRest?: string;
+  partUpdated?: string;   // ISO date on which some passages changed without the whole page being read again
   reviewed?: string;      // ISO date this page was last reviewed against its sources
   modified?: string;      // ISO date for the structured data only, where the page prints its own check date (reference content)
   basis?: string;         // one line: what the page mainly rests on
@@ -34,7 +35,7 @@ interface Props {
   noindex?: boolean;      // ask search engines not to index the page (source record pages)
   tocColumns?: boolean;   // set the on-page contents in columns: for a long list of short entries, such as years
 }
-const { title, metaTitle, heading, crumb, published, description: rawDescription, eyebrow, lede, ledeRest, reviewed, modified, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
+const { title, metaTitle, heading, crumb, published, description: rawDescription, eyebrow, lede, ledeRest, reviewed, partUpdated, modified, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
 
 // Every description opens with the non-affiliation sentence, so that it travels with search results and link previews
 // and is still there when a preview is cut short.
@@ -109,7 +110,7 @@ body = body.replace(/<\/sup>\s*<sup class="cite"/g, '</sup><wbr><sup class="cite
   });
 }
 const headings = toc ? [...found] : [];
-if (order.length && toc) headings.push({ id: 'references', text: 'References' });
+if (order.length && toc) headings.push({ id: 'references', text: 'References', subs: [] });
 const showToc = headings.length > 2;
 const fmt = formatDate;
 
@@ -294,6 +295,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
           {!hasAside && (reviewed || basis) && (
             <ul class="meta">
               {reviewed && <li><b>Last reviewed</b> <time datetime={reviewed}>{fmt(reviewed)}</time></li>}
+              {partUpdated && <li>Some passages were updated on <time datetime={partUpdated}>{fmt(partUpdated)}</time></li>}
               {basis && <li><b>Rests mainly on</b> {basis}</li>}
               <li><a href="/about/#corrections">Report an error</a></li>
             </ul>
@@ -312,6 +314,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
               {(reviewed || basis) && (
                 <ul class="meta">
                   {reviewed && <li><b>Last reviewed</b> <time datetime={reviewed}>{fmt(reviewed)}</time></li>}
+                  {partUpdated && <li>Some passages were updated on <time datetime={partUpdated}>{fmt(partUpdated)}</time></li>}
                   {basis && <li><b>Rests mainly on</b> {basis}</li>}
                   <li><a href="/about/#corrections">Report an error</a></li>
                 </ul>
@@ -327,7 +330,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
               {/* Open on a wide screen, collapsed on a phone by the same small file as the section list. */}
               <details open id="page-toc">
                 <summary>On this page</summary>
-                <ol>{headings.map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
+                <ol>{headings.map((h) => <li><a href={`#${h.id}`}>{h.text}</a>{!tocColumns && h.subs.length > 1 && <ol>{h.subs.map((s) => <li><a href={`#${s.id}`}>{s.text}</a></li>)}</ol>}</li>)}</ol>
               </details>
               <a class="toc-top" href="#top">Back to top</a>
               <script is:inline src="/nav.js"></script>
@@ -341,7 +344,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
                 <h2 id="references">References<a class="anchor" href="#references" aria-hidden="true" tabindex="-1"></a></h2>
                 <p class="small muted sans">
                   Each source carries a reliability grade. See <a href="/methodology/">how sources are graded</a>.
-                  Entries marked “pending check” or “not yet checked” have not been compared with the text of the source; the rest were, with <a href="/transparency/#ai">AI tools</a>, on the date shown in the source register.
+                  Entries marked “pending check” or “not yet checked” have not been compared with the text of the source; the rest were, {aiDisclosureApproved && <>with <a href="/transparency/#ai">AI tools</a>, </>}on the date shown in the source register.
                 </p>
                 <ol class="full">
                   {order.map((id, i) => {
@@ -395,7 +398,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
             <h2 id="footer-find">Find and check</h2>
             <ul>
               <li><a href="/start/">Start here</a></li>
-              <li><a href="/briefing/">The record on one page</a></li>
+              <li><a href="/briefing/">The record in brief</a></li>
               <li><a href="/chronology/">Chronology</a></li>
               <li><a href="/ledger/">Claim ledger</a></li>
               <li><a href="/sources/">Full source register</a></li>
@@ -413,7 +416,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
             <ul>
               <li><a href="/methodology/">How sources are graded</a></li>
               <li><a href="/transparency/">How solid is this record?</a></li>
-              <li><a href="/transparency/#ai">How AI tools were used</a></li>
+              {aiDisclosureApproved && <li><a href="/transparency/#ai">How AI tools were used</a></li>}
               <li><a href="/status/">Verification status</a></li>
               <li><a href="/updates/">Update log</a></li>
               <li><a href="/about/#corrections">Corrections policy</a></li>

@@ -41,6 +41,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Roland Fryer | Named only on the campus-safety page; no source connects them with Jeffrey Epstein | [draft](fryer.md) | Statements verified. Ready to review and send. |
 | Alan M. Garber | Harvard officers and staff | [draft](garber.md) | Statements verified. Ready to review and send. |
 | Robert Garcia | Named as sources or for an official role | [draft](garcia.md) | Statements verified. Ready to review and send. |
+| Howard Gardner | Current and former Harvard faculty | [draft](gardner.md) | Statements verified. Ready to review and send. |
 | Bill Gates | Donors | [draft](gates.md) | Statements verified. Ready to review and send. |
 | Claudine Gay | Harvard officers and staff | [draft](gay.md) | Statements verified. Ready to review and send. |
 | David R. Gergen | Named as sources or for an official role | none | Deceased (the Crimson, 18 June 2026: he “died last July”). No letter is drafted. |

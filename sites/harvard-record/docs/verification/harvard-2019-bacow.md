@@ -59,7 +59,7 @@ Caveat that must travel with it: These were interim figures “based on current 
 
 > Epstein was arrested in 2006 and convicted in 2008. Harvard’s 2020 report dates his guilty plea to 30 June 2008 and says: “In August 2008, Epstein received an 18-month sentence after he pleaded guilty to charges involving solicitation of minors for prostitution. He was released in 2009, and was required to register as a Level III sex offender in Florida and New York.” The Crimson gives the charges as one count of solicitation of prostitution and one count of solicitation of prostitution with a minor under 18.
 
-Caveat that must travel with it: Report, pp. 4 and 10 (footnote 7). Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The report gives June for the plea and August for the sentence and does not explain the interval. A development office memorandum of 2013 that it quotes refers to “a 13-month prison term”. On the date of the arrest see B-28.
+Caveat that must travel with it: Report, pp. 4 and 10 (footnote 7). Taken from Harvard’s and the Crimson’s descriptions; the Florida court record was not checked. The report gives June for the plea and August for the sentence and does not explain the interval. A development office memorandum of 2013 that it quotes refers to “a 13-month prison term” (p. 11). On the date of the arrest see B-28.
 
 Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
@@ -68,7 +68,7 @@ Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (13)
+## Sentences on the site that cite this source (14)
 
 **1. /before-2008/**
 
@@ -130,19 +130,25 @@ Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
 - [ ] Supported by the document as written.
 
-**11. /harvard-reviews/ (Timeline: 12 September 2019)**
+**11. /program-for-evolutionary-dynamics/ (Timeline: 12 September 2019)**
+
+> Harvard’s President asks for a review. President Lawrence Bacow issued a message to the Harvard community about Epstein’s relationship with the University. He wrote that he had asked two weeks earlier for a review of Epstein’s donations, that it was continuing, and that Harvard was seeking to learn more about Epstein’s appointment as a Visiting Fellow. The General Counsel’s letter of May 2020 describes the message as asking for a further review of the donations and a review of the circumstances of that appointment. The President’s own letter of May 2020 says he requested the full review “in September following a partial review of his donations to Harvard”.
+
+- [ ] Supported by the document as written.
+
+**12. /harvard-reviews/ (Timeline: 12 September 2019)**
 
 > The President announces a review of Epstein’s donations. President Lawrence Bacow wrote that he had asked for the review two weeks earlier and that it was continuing. He reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after the June 2008 guilty plea, and an unspent balance of $186,000 that Harvard would redirect to organizations supporting victims.
 
 - [ ] Supported by the document as written.
 
-**12. /before-2008/ (Timeline: 2007 to 2008)**
+**13. /before-2008/ (Timeline: 2007 to 2008)**
 
-> Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts. The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.
+> Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts. The report says Epstein “pleaded guilty to charges involving solicitation of minors for prostitution”, and dates the plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. President Lawrence Bacow wrote in September 2019 that Harvard “specifically rejected a gift from Epstein following his conviction in 2008.” The report found that no gifts were accepted after the conviction.
 
 - [ ] Supported by the document as written.
 
-**13. /comparison/ (What was done with the money; Harvard)**
+**14. /comparison/ (What was done with the money; Harvard)**
 
 > In September 2006 a Harvard spokesman said: “The University is not considering returning this gift.” The President wrote in September 2019 that most of Epstein’s gifts were for current use and nearly all had been spent. A review found $200,937 unspent, and on 1 May 2020 the President wrote that it had been divided equally between two organisations that support victims of human trafficking and sexual assault. The figures are for Harvard as a whole, not for the Program alone.
 

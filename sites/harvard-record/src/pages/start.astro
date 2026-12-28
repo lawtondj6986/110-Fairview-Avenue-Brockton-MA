@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { aiDisclosureApproved } from '../config';
 const paths = [
   {
     id: 'prospective-students', who: 'Prospective students and families',
@@ -38,7 +39,7 @@ const paths = [
       ['/ledger/', 'Claim ledger', 'One row per claim with state, grade, sources and caveats. Downloadable.'],
       ['/sources/', 'Source register', 'Every source, with a record page listing where it is cited.'],
       ['/methodology/', 'Methodology', 'The grading scheme, the three evidence states and the editorial rules.'],
-      ['/transparency/', 'How solid is this record?', 'How many rows rest on one publisher, what was read only in a copy, and how AI tools were used.'],
+      ['/transparency/', 'How solid is this record?', aiDisclosureApproved ? 'How many rows rest on one publisher, what was read only in a copy, and how AI tools were used.' : 'How many rows rest on one publisher, what was read only in a copy, and what has been corrected.'],
       ['/open-questions/', 'What is still not known', 'What the sources leave open, and what record would settle each question.'],
       ['/named/', 'People and bodies named', 'Why each name appears and what the record does not say.'],
       ['/responses/', 'Who has responded', 'The replies and refusals of comment that the sources record.'],
@@ -56,8 +57,8 @@ const paths = [
     </ul>
   </nav>
   <p class="small sans muted">
-    Not sure where to begin? <a href="/briefing/">The record on one page</a> gives the shape of the record,
-    the <a href="/chronology/">chronology</a> puts every dated event in one list, and
+    Not sure where to begin? <a href="/briefing/">The record in brief</a> gives the shape of the record,
+    the <a href="/chronology/">chronology</a> puts the events from four pages’ timelines in one list, and
     the <a href="/methodology/">methodology</a> explains how sources are graded.
   </p>
   <div class="paths full">

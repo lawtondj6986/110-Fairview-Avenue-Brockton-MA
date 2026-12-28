@@ -60,7 +60,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 3. (Row G-05) CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”. CNN states that he “is not accused of any wrongdoing”.
+   - It adds this caveat: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”, and: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes”. He also told CNN that early discussions about Epstein potentially funding research “never materialized” (G-13). CNN states that he “is not accused of any wrongdoing”.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
 4. (Row G-12) The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN: “Mr. Epstein was enrolled in the Personal Genome Project”, and added: “I was a physician-researcher and he [Epstein] was a research subject”. STAT wrote on 4 March 2026 that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”.
@@ -75,7 +75,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 6. (Row G-14) CNN reported that emails between the physician (named at G-05), Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: CNN does not say whether results were delivered.
+   - It adds this caveat: CNN does not say whether results were delivered. It reported that Epstein at one point became annoyed at delays and threatened to report the physician to his superiors if results did not come quickly. CNN states that the physician “is not accused of any wrongdoing”; his statement is at G-05.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
 7. (Row G-17) The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.

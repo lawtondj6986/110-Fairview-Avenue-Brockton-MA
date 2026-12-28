@@ -47,7 +47,8 @@ function pages() {
     if (!t) continue;
     let body = base.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ');
     for (let i = 0; i < 4; i++) body = body.replace(/\{[^{}]*\}/g, ' ');
-    out.push({ t, u, d: attr('description'), x: `${longNames.get(u) ?? ''} ${body}` });
+    // The words of the page's own address are searched too: /transparency/ does not use its name in its title or text.
+    out.push({ t, u, d: attr('description'), x: `${longNames.get(u) ?? ''} ${name.replace(/[-/]/g, ' ')} ${body}` });
   }
   // The pages in the site's navigation come first, in its order.
   const order = nav.map((n) => n.href);

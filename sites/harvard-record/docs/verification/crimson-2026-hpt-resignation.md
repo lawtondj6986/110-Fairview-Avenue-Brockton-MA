@@ -16,15 +16,26 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### P-09 · Documented activity · graded A2
 
 > The Crimson reported, from Justice Department records, that Farkas and Epstein exchanged nearly 2,000 emails over more than a decade, had a business partnership in a Virgin Islands marina and visited each other’s properties; Farkas said his connections to Epstein were “professional, not personal” and that there has never been any allegation or evidence of wrongdoing by him.
 
-Caveat that must travel with it: Newspaper reporting of released records. Other Crimson articles say “thousands” of emails. He is not accused of a crime. He also wrote: “I regret my association with Mr. Epstein and condemn his crimes.”
+Caveat that must travel with it: Newspaper reporting of released records. Other Crimson articles say “thousands” of emails. The Crimson reported on 11 February 2026 that in a 2018 exchange he told Epstein he considered himself to be “amongst your best friends”; his statement quoted here was published on 1 February 2026, before that article. He is not accused of a crime. He also wrote: “I regret my association with Mr. Epstein and condemn his crimes.”
 
 Also rests on: crimson-2026-pudding
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### P-41 · Documented activity · graded A2
+
+> The Crimson reported on 21 February 2026 that a member of the Hasty Pudding Theatricals Graduate Advisory Board had resigned, writing to undergraduates that what had been explained to him as a board member about the organisation’s relationship with Epstein “does not match what is now being reported.”
+
+Caveat that must travel with it: His own statement, in a letter the Crimson obtained; it is not a finding. The Crimson reported that he did not hold organisation-wide decision-making authority on the Institute’s Graduate Board, and that neither Andrew Farkas nor members of that board responded to requests for comment on the resignation. Mr Farkas’s statements are at P-09 and P-37.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

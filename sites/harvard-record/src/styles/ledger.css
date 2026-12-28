@@ -5,10 +5,10 @@
 .lx-topic { margin: 0; }
 .lx-topic > .table-wrap { margin-top: 1rem; overflow-x: visible; }
 table.lx { table-layout: fixed; }
-table.lx .c-id { width: 5.25rem; }
-table.lx .c-state { width: 12rem; }
-table.lx .c-grade { width: 6.75rem; }
-table.lx .c-src { width: 11rem; }
+table.lx .c-id { width: 4.5rem; }
+table.lx .c-state { width: 10.5rem; }
+table.lx .c-grade { width: 5.75rem; }
+table.lx .c-src { width: 9rem; }
 table.lx .c-chk { width: 7.75rem; }
 table.lx th.lg-id a { color: var(--ink); text-decoration: none; display: inline-block; padding-block: 0.15rem; font-variant-numeric: tabular-nums; }
 table.lx th.lg-id a:hover { color: var(--link); text-decoration: underline; }

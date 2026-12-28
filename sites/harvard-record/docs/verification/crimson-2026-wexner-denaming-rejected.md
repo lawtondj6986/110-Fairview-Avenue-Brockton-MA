@@ -22,7 +22,7 @@
 
 > Wexner has said he ended his relationship with Epstein in 2007, that Epstein misappropriated funds from him, that he knew nothing of Epstein’s criminal activity and that he was a “victim” of Epstein’s deception.
 
-Caveat that must travel with it: His own statements. The Crimson reports that lawmakers said after his February 2026 deposition that they remained sceptical.
+Caveat that must travel with it: His own statements. The Crimson reports that lawmakers said after his February 2026 deposition that they remained sceptical. It also reported that his lawyers told prosecutors in July 2019 that Epstein paid him $100 million in 2008; its article of June 2026 gives their account as being that the payment was made “to even the till.” The Crimson wrote in the same article that he has long denied wrongdoing and that no charges have been filed against him.
 
 Also rests on: crimson-2026-wexner-reacts
 
@@ -35,16 +35,16 @@ Also rests on: crimson-2026-wexner-reacts
 
 > On 17 June 2026 the Kennedy School’s dean announced that Harvard’s Office of the President had determined that “the University’s legal obligations prohibit such a denaming”; the proposal was turned down at the first stage and was not examined by a school committee.
 
-Caveat that must travel with it: Harvard has not identified the legal obligations. Wexner said Harvard did not contact him and that he had “no idea” what they were.
+Caveat that must travel with it: Harvard has not identified the legal obligations. The Crimson reported that those who asked for the change said they were given no further information on them: one, a professor, said that the contact from the President’s office “didn’t explain the reasoning, it just said that it had been determined that they can’t legally dename the building”, and a student said that the decision came in a four-sentence e-mail. Wexner said Harvard did not contact him and that he had “no idea” what they were.
 
-Also rests on: crimson-2026-wexner-100m
+Also rests on: crimson-2026-wexner-100m, crimson-2026-wexner-reacts
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+## Sentences on the site that cite this source (8)
 
 **1. /donors-and-community/**
 
@@ -76,13 +76,19 @@ Also rests on: crimson-2026-wexner-100m
 
 - [ ] Supported by the document as written.
 
-**6. /ghislaine-maxwell/**
+**6. /donors-and-community/**
+
+> The process in Harvard’s own words. Harvard’s web page on denaming proposals, which says it was last updated on 27 August 2025, lists among the points the initial review considers: “Whether there is a gift or other legal agreement that bears upon the ability to dename.” It says a submission does not go forward to full review if, among other reasons, it “is contrary to legal obligations”. It also says: “In cases where requests do not move forward to full review, the Office of the President and Provost will provide an explanation to the party or parties making the request.” The page describes the process in general. It is dated before the Wexner proposal was filed and does not mention it. The submitters’ statement that they were given no explanation of the legal obligations is reported above . One of them, a professor, told the Crimson: “The contact I received from the President’s office didn’t explain the reasoning, it just said that it had been determined that they can’t legally dename the building”. A student who backed the proposal said that the message was a four-sentence e-mail. The sources read record no answer from Harvard to those statements.
+
+- [ ] Supported by the document as written.
+
+**7. /ghislaine-maxwell/**
 
 > Mr Wexner’s response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. He has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception.
 
 - [ ] Supported by the document as written.
 
-**7. /ghislaine-maxwell/**
+**8. /ghislaine-maxwell/**
 
 > His response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions are already on this site: he has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception. They are set out at Donors and community . Harvard’s 2020 report does not mention him.
 

@@ -2,8 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildIndex, prepare, search, shown, editDistance, tolerance, nearest, rowReference, markSpans, hasTerm, HONORIFICS, type Entry } from '../src/scripts/search-core.ts';
-import { words, amounts, queryTerms, searchFold, packGaps, unpackGaps } from '../src/scripts/search-words.ts';
-import { headlineOf, firstSentence, anchor } from '../src/lib/text.ts';
+import { words, amounts, queryTerms, searchFold, packGaps, unpackGaps, otherForm } from '../src/scripts/search-words.ts';
+import { headlineOf, firstSentence, anchor, curly } from '../src/lib/text.ts';
 import { named } from '../src/data/named.ts';
 import { claims } from '../src/data/claims.ts';
 import { sources } from '../src/data/sources.ts';
@@ -307,4 +307,47 @@ test('search, on the site’s data: a surname the site does not have is not chan
   for (const [typed, want] of [['reveiw', 'review'], ['offce', 'office'], ['gfit', 'gift']]) assert.ok(nearest(site, typed).includes(want), typed);
   // “roberts” inside “Robertson” is not most of “Virginia Roberts”.
   assert.equal(search(site, 'Virginia Roberts').hits.length, 0);
+});
+
+test('search: initials with full stops are the same word as initials without, and "us" counts only whole', () => {
+  const dotted = prepare(buildIndex([
+    E('The document releases', '/releases/', 'p', 'What was released.', 'a filing in the U.S. Virgin Islands and an M.I.T. letter'),
+    E('Budget', '/budget/', 'p', 'How the money was used.', 'used for the Virgin group and other islands'),
+  ]));
+  const urls = (q: string) => shown(search(dotted, q)).map((h) => h.d.u);
+  assert.equal(searchFold('U.S. and M.I.T., 20 U.S.C. 1011f; Jeffrey E. Epstein, $6.5 million'), 'us and mit, 20 usc 1011f; jeffrey e. epstein, $6.5 million');
+  for (const q of ['U.S. Virgin Islands', 'US Virgin Islands', 'u.s virgin islands']) assert.deepEqual(urls(q), ['/releases/'], q);
+  assert.deepEqual(urls('M.I.T.'), ['/releases/']);
+  assert.equal(hasTerm('money used', 'us'), false);
+  // A match is marked in the text as printed, full stops included.
+  const text = 'in the U.S. Virgin Islands';
+  assert.deepEqual(markSpans(text, ['us']).map(([a, b]) => text.slice(a, b)), ['U.S']);
+});
+
+test('search: "timeline" finds the chronology first', () => {
+  const pages = prepare(buildIndex([
+    E('Building a timeline from documents', '/guides/timeline/', 'h', 'How to make a timeline.', 'timeline of events'),
+    E('Chronology', '/chronology/', 'p', 'A timeline of the dated events on the site in one list.'),
+  ]));
+  assert.ok(shown(search(pages, 'timeline')).some((h) => h.d.u === '/chronology/'));
+  assert.ok(shown(search(ix, 'timeline')).length === 0, 'the word is not taken for anything else');
+});
+
+test('list filter: a name is also looked for in the other form the search page knows', () => {
+  assert.equal(otherForm('larry'), 'lawrence');
+  assert.equal(otherForm('marty'), 'martin');
+  assert.equal(otherForm('constructor'), undefined);
+});
+
+test('frontmatter: straight quotation marks and apostrophes become curly ones', () => {
+  assert.equal(curly("Two universities' data, the defendant's reply and a \"finding\""), 'Two universities’ data, the defendant’s reply and a “finding”');
+  assert.equal(curly("('quoted') and \"'nested' words\""), '(‘quoted’) and “‘nested’ words”');
+  assert.equal(curly('Already “curly” and ’tis left'), 'Already “curly” and ’tis left');
+});
+
+test('search: a page is found by the words of its own address, as /transparency/ is, whose title does not use the word', () => {
+  const src = readFileSync(new URL('../src/pages/search-index.json.ts', import.meta.url), 'utf8');
+  assert.match(src, /x: `[^`]*\$\{name\.replace\(\/\[-\/\]\/g, ' '\)\}/, 'the words of the address are in the text searched');
+  const own = prepare(buildIndex([E('How solid is this record?', '/transparency/', 'p', 'Counts of what the record rests on.', 'transparency'), ...small]));
+  assert.equal(shown(search(own, 'transparency'))[0].d.u, '/transparency/');
 });

@@ -32,7 +32,7 @@
 
   /* Dropped: navigation, on-page contents, filters, buttons, back-links. */
   .skip, .nav, .toc, .tl-filter, .ledger-filter, .filter-input, .no-print, .print-btn,
-  .refs .back, .footer .cols, .pager, form[role='search'], .util, .crumbs, .anchor, .to-top, .tl-count, .chooser { display: none !important; }
+  .refs .back, .footer .cols, .pager, form[role='search'], .util, .crumbs, .anchor, .to-top, .chooser { display: none !important; }
   .tl-filter + .tl-legend { display: flex !important; }
   .chron h2 { position: static; }
   /* A closed answer still prints. */
@@ -72,6 +72,8 @@
   /* A briefing point may run on to the next sheet; its statement is not split, and stays with its state and row. */
   ol.briefing .b-claim { break-inside: avoid; break-after: avoid; }
   ol.briefing .b-meta { break-after: avoid; }
+  /* The statement, and its limits and response, both at the size of the printed text. */
+  ol.briefing :is(.b-claim, .b-caveat) { font-size: 10.5pt; }
   /* An entry in the index of names may run on to the next sheet: most are longer than the space left on one.
      A label is never left at the foot of a sheet without the text it heads. */
   .named.nx { break-inside: auto; }

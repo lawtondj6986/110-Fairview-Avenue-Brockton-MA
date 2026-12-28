@@ -74,9 +74,9 @@ with it: this is the physician's account, Professor Church did not return CNN's 
 and CNN states that he has not been accused of any wrongdoing related to Epstein.
 
 That is where the joining stops. [Ledger G-10](/ledger/#G-10) records that none of the sources read
-for the page reports a shared genetic database, a research output or an operating program relating
+for the page reports a separate database, a research output or an operating program relating
 these items. Its caveat marks it as a statement of absence across the sources read, and adds that
-the sources do not themselves address the question.
+three of the items concern the Personal Genome Project itself.
 
 The [methodology](/methodology/) turns this into a rule: no inference of coordination. Two facts
 side by side are not presented as joined unless a source joins them.

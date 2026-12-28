@@ -40,13 +40,17 @@ It also states what the record does not say:
 
 > That decision is not reported as related to Epstein.
 
+Under the heading “Response” it prints this:
+
+> The Crimson reported on 10 February 2026, in an article on Leslie Wexner: “The Wexner Foundation did not respond to a request for comment.” The sources read record no other reply from the foundation about Epstein.
+
 ## The individual statements and their sources
 
 These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as P-02 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
 
 1. (Row P-02) Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. The Crimson’s article of July 2026 also says that the Wexner Foundation announced in October 2023 that it was ending its 34-year partnership with the University, and that the foundation said it was doing so over Harvard’s response to the attack on Israel of 7 October 2023 and a student group statement about the violence; the article does not report that decision as related to Epstein.
+   - It adds this caveat: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. It covers several parts of Harvard, among them the Harvard College Fund (more than $30 million), and the article does not give a full breakdown. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. The Crimson’s article of July 2026 also says that the Wexner Foundation announced in October 2023 that it was ending its 34-year partnership with the University, and that the foundation said it was doing so over Harvard’s response to the attack on Israel of 7 October 2023 and a student group statement about the violence; the article does not report that decision as related to Epstein.
    - Sources: Les Wexner Gave $100 Million More to Harvard Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/17/wexner-donor-records-uncovered/; Article of 9 February 2020 about Leslie Wexner and his company (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/2/10/wexner-l-brands/
 
 The matters above are set out on: https://harvard-public-record.vercel.app/donors-and-community/
@@ -58,7 +62,7 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
 
 If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 

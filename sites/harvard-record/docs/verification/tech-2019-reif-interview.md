@@ -24,7 +24,7 @@
 
 > The Tech reported on 26 September 2019 that MIT’s president, L. Rafael Reif, said in an interview that the Goodwin Procter investigation was expected to take about six weeks, and that he said: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.”
 
-Caveat that must travel with it: His words as The Tech reports them from its own interview; no recording or transcript was read. The expected length is what he said on that date, not a record of how long the investigation took. His next sentence was: “I also feel responsible for the culture of MIT, in that I believe that the culture of MIT to some extent played a role in decision-making,”. The Tech wrote: “Goodwin Procter declined The Tech’s request for comment.”
+Caveat that must travel with it: His words as The Tech reports them from its own interview; no recording or transcript was read. The expected length is what he said on that date, not a record of how long the investigation took (MIT’s account of that is at M-25). His next sentence was: “I also feel responsible for the culture of MIT, in that I believe that the culture of MIT to some extent played a role in decision-making,”. The Tech wrote: “Goodwin Procter declined The Tech’s request for comment.”
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

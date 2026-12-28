@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Date taken from the web address; the page as read carries no date. A profile written in 2003, before the 2006 charges, resting on friends of Epstein and on two unnamed sources; University officials did not return calls and Epstein declined to comment. One faculty member it names is not carried on this site.
+**Note on this source:** Date taken from the web address; the page as read carries no date. A profile written in 2003, before the 2006 charges, resting on friends of Epstein and on two unnamed sources; University officials did not return calls and Epstein declined to comment. One faculty member it describes is cited without her name, for Epstein’s membership of a program committee.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (9)
+## Ledger claims resting on this source (10)
 
 ### B-04 · Documented activity · graded A2
 
@@ -48,11 +48,9 @@ Also rests on: crimson-2006-keep-gift, bacow-2020, crimson-2003-magnate-30m, cri
 
 ### B-29 · Documented activity · graded A2
 
-> The Crimson reported in February 2003 that Martin Nowak “was granted tenure by Harvard in August 2002” and “takes his post at Harvard on July 1.” Separately, Henry Rosovsky told the Crimson in May 2003 that discussions about the 2003 gift began the previous spring, “with a final decision coming in late January.”
+> Henry Rosovsky told the Crimson in May 2003 that discussions about the 2003 gift began the previous spring, “with a final decision coming in late January.”
 
-Caveat that must travel with it: Dates of the 2003 articles are taken from their web addresses.
-
-Also rests on: crimson-2003-magnate-30m
+Caveat that must travel with it: His account, as the Crimson reported it. The date of the article is taken from its web address.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -135,7 +133,20 @@ Also rests on: doj-2025-maxwell-interview-day1
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (14)
+### B-48 · Documented activity · graded A2
+
+> The Crimson reported in May 2003 that Epstein advised Harvard’s Mind/Brain/Behavior program “in his capacity as a member of the committee on MBB”, and in December 2018 that a professor wrote in an e-mail that he served on the advisory board of the “Harvard Society of Mind, Brain, and Behavior” around 1998, when he helped fund her research.
+
+Caveat that must travel with it: The two articles name the body differently. Neither says who appointed him or how much he gave for her research, which she called “modest funding”, and no record of the committee or the board was seen. The 2003 article also calls him “an individual with no formal connection to the University, save for his donations”, and says the professor said he was “not as active on the committee as he once was”. She wrote in 2018, of the funding: “Had I known then even a hint of what we all have subsequently learned about him, I never would have accepted it.” A University spokesperson declined to comment in 2018 on any questions related to Epstein.
+
+Also rests on: crimson-2018-epstein-ties
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (15)
 
 **1. /before-2008/**
 
@@ -205,19 +216,25 @@ Also rests on: doj-2025-maxwell-interview-day1
 
 **12. /before-2008/**
 
+> A committee role, as reported in 2003 and 2018. The May 2003 article says that Epstein advised Harvard’s Mind/Brain/Behavior program “in his capacity as a member of the committee on MBB”, and that a professor who co-directed the program, whom this page does not name, said he was “not as active on the committee as he once was”. The same article describes him as “an individual with no formal connection to the University, save for his donations”. In December 2018 the Crimson reported that Epstein helped fund the same professor’s research around 1998, and that she wrote in an e-mail that he then served on the advisory board of the “Harvard Society of Mind, Brain, and Behavior”. She wrote, of the funding: “Had I known then even a hint of what we all have subsequently learned about him, I never would have accepted it.” A University spokesperson declined to comment on any questions related to Epstein. Neither article says how much he gave for her research, which she called “modest funding”, or who appointed him, and we have seen no record of the committee or the board. The sources read do not say whether this funding is counted in the total in Harvard’s 2020 report.
+
+- [ ] Supported by the document as written.
+
+**13. /before-2008/**
+
 > The year of the Hillel building gift, and how articles before 2019 described Epstein’s part in it Sources differ
 
 - [ ] Supported by the document as written.
 
-**13. /ghislaine-maxwell/**
+**14. /ghislaine-maxwell/**
 
 > In 2003 the Crimson reported that Professor Dershowitz said he met Epstein through “mutual friends.” His response. No response to this interview is recorded in the sources read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. His statements are at document releases .
 
 - [ ] Supported by the document as written.
 
-**14. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
+**15. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
-> A donation for Harvard Hillel’s building. The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year. Mr Wexner did not respond to the Crimson’s request for comment in September 2019.
+> A donation for Harvard Hillel’s building. The Crimson’s accounts of this gift differ. In 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction”, and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift. In 2018 it gave the year as 1990. On 12 September 2019 it reported a statement by Harvard Hillel’s executive director: Epstein “facilitated” the gift, which “was donated by the Wexners”; the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991; and Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment for that article. The Crimson wrote in 2019 that Epstein was Mr Wexner’s financial adviser at the time of the gift. In 2026 it reported that Epstein arranged a $2 million donation from Mr Wexner for the building in 1991. The accounts still differ on the year.
 
 - [ ] Supported by the document as written.
 

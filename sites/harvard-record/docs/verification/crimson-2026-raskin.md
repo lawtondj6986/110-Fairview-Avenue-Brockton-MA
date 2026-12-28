@@ -46,7 +46,11 @@ Also rests on: raskin-2026, hjd-2026-universities
 
 ### H-21 · Documented activity · graded A2
 
-> Harvard confirmed receipt of the letter and said it “is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”
+> The Crimson reported that a Harvard spokesperson confirmed that the University had received the letter and “referred back to previous statements about its ongoing review”. The statement it then quotes says that the University “is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”
+
+Caveat that must travel with it: Harvard’s own statement about its ongoing review, and not an answer about the records the letter asks for. The Crimson had printed the same statement on 1 May 2026, before the letter was written. The Boston Globe reported on 17 June 2026, the day of the letter, that the spokesperson referred it to two previous statements, and that Harvard had made this one “earlier this year”. The Globe also quoted the University as having said of the 2020 report: “That 2020 review included information available to the University at that time and offered key recommendations that were acted on, including updates to the University’s gift policy.” The Globe does not give the date of that second statement, which was not read for this site except as the Globe quotes it.
+
+Also rests on: crimson-2026-hms-rating, globe-2026-raskin
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -108,7 +112,7 @@ Also rests on: raskin-2026, harvard-2020-report
 
 **3. /donor-pathways/**
 
-> A Harvard spokesperson confirmed that the University had received the letter and referred to its continuing review, saying: “Jeffrey Epstein’s crimes were abhorrent and reprehensible, and the University is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”
+> A Harvard spokesperson confirmed that the University had received the letter and referred back to earlier statements about its continuing review. The one quoted, which the Crimson had also printed on 1 May 2026, before the letter, reads: “Jeffrey Epstein’s crimes were abhorrent and reprehensible, and the University is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”
 
 - [ ] Supported by the document as written.
 
@@ -138,7 +142,7 @@ Also rests on: raskin-2026, harvard-2020-report
 
 **8. /harvard-reviews/**
 
-> Harvard’s response. A Harvard spokesperson confirmed that the University had received the letter and referred to its earlier statements about the review. The spokesperson wrote: “Jeffrey Epstein’s crimes were abhorrent and reprehensible, and the University is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.” We found no report of whether Harvard provided records by the date requested.
+> Harvard’s response. A Harvard spokesperson confirmed that the University had received the letter and, the Crimson wrote, “referred back to previous statements about its ongoing review”. The statement it quotes is about that review: “Jeffrey Epstein’s crimes were abhorrent and reprehensible, and the University is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.” The Crimson had printed the same statement on 1 May 2026, before the letter was written, and it is not an answer about the records the letter asks for. The Boston Globe reported on the day of the letter that the spokesperson referred its reporter to two previous statements, one on the current review and one on the 2020 report. Of the 2020 report it quoted the University as having said: “That 2020 review included information available to the University at that time and offered key recommendations that were acted on, including updates to the University’s gift policy.” The Globe does not give the date of that statement. It is Harvard’s own account, not a finding. We found no report of whether Harvard provided records by the date requested.
 
 - [ ] Supported by the document as written.
 

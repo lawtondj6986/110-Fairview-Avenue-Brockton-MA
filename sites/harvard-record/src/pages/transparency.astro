@@ -16,7 +16,7 @@ import { sources } from '../data/sources';
 import { states, type EvidenceState, type Grade as G } from '../data/grades';
 import { updates, correctionKinds, type CorrectionKind } from '../data/updates';
 import { research } from '../data/research';
-import { site, aiDisclosure, askedForResponse } from '../config';
+import { site, aiDisclosure, aiDisclosureApproved, askedForResponse } from '../config';
 import { formatDate } from '../lib/citations';
 import { secondHandLabel, SECOND_HAND, SECOND_HAND_IN_PART, sortRowIds } from '../lib/rows';
 import { onePublisher, onePublisherRows, readingOf, citesHarvardReview, restsOnHarvardAlone, restsOnReportAndItsAccount, correctionsByKind } from '../lib/basis';
@@ -61,7 +61,7 @@ const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
 <Base
   article={false}
   title="How solid is this record?"
-  description="Transparency: what the statements on this site rest on, with rows with one publisher, grades, second-hand accounts, sources read in a copy or not at all, corrections, the AI disclosure, and what the counts do not show."
+  description={`Transparency: what the statements on this site rest on, with rows with one publisher, grades, second-hand accounts, sources read in a copy or not at all, corrections,${aiDisclosureApproved ? ' the AI disclosure,' : ''} and what the counts do not show.`}
   eyebrow="Standards"
   lede="What this site rests on, and where it is thin. The counts are made from the site’s own data every time the site is built. Which publisher group a source belongs to, and what a correction corrected, were decided by reading each entry. The figures for pairs compared are kept by hand."
   published="2026-12-28"
@@ -157,7 +157,7 @@ const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
   <p>
     These entries explain how things generally work. They are not rows of the ledger, and no count above covers them. Of {sum('count').toLocaleString('en-US')} entries,
     {' '}{sum('checked').toLocaleString('en-US')} carry a check date, and {sum('worked')} are worked examples checked with the ledger. The others hold {sum('statements').toLocaleString('en-US')} statements of a number, a date or a
-    rule that have not been compared with an official text. The <a href="/status/#reference">status page</a> gives the figures for each kind.
+    rule and carry no check date. Some of them, in law explainers checked in part, have been compared with an official text; the entry as a whole has not. The <a href="/status/#reference">status page</a> gives the figures for each kind.
   </p>
 
   <h2 id="read">How the sources were read</h2>
@@ -264,7 +264,7 @@ const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
   <h2 id="more-solid">What would make the record more solid</h2>
   <p>None of these is a promise. Each would change what a count on this page means.</p>
   <ul>
-    <li>A person opening the cited documents and comparing the statements with them.</li>
+    {aiDisclosureApproved && <li>A person opening the cited documents and comparing the statements with them.</li>}
     <li>Someone outside this project repeating a sample of the checks and publishing the result.</li>
     <li>For the rows with one publisher, a second publisher’s own reporting, or the document behind the first report.</li>
     <li>The records behind Harvard’s 2020 report: gift agreements, card and visitor logs, committee minutes, and a list of those interviewed.</li>
@@ -275,6 +275,7 @@ const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
   </ul>
   <p>The matters that the sources themselves leave open are under <a href="/open-questions/">What is still not known</a>.</p>
 
+  {aiDisclosureApproved && <>
   <h2 id="ai">How AI tools were used</h2>
   <p><strong>{aiDisclosure}</strong></p>
   <p>
@@ -289,11 +290,12 @@ const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
     <li>a correct statement credited to the wrong source or the wrong speaker;</li>
     <li>a paraphrase that is firmer than the source, or leaves out a condition. A comparison of quoted words does not find this kind.</li>
   </ul>
+  </>}
 
   <h2 id="check">How to check a statement yourself</h2>
   <ol>
     <li>Follow the number after the statement to the reference list, and from there to the source’s entry in the <a href="/sources/">register</a>. In the <a href="/ledger/">ledger</a>, the sources stand beside the row.</li>
-    <li>Read the note on that entry. It says whether the source was read in a copy, in part or not at all.</li>
+    <li>Open that entry’s own page and read the line headed Verification. It says whether the text compared was a copy on another site or a part, or that the source could not be opened.</li>
     <li>Open the publisher’s own page or document. For Harvard’s 2020 report the statement gives the page.</li>
     <li>Find the sentence, and compare the figure, the date, the name and how firmly it is put.</li>
     <li>See whether the source reports the matter itself or relays another outlet, and whether it prints a reply.</li>

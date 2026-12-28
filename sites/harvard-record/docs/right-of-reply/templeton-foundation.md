@@ -34,7 +34,7 @@ The site gives this reason:
 
 Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#templeton-foundation, summarizes the record as follows:
 
-> Harvard’s 2020 report says the foundation required a letter attesting that matching funds had been secured, and concluded that Professor Nowak and the Program’s Chief Administrative Officer “provided false information to the Templeton Foundation about the actual source of the ‘additional funding’ the foundation required” (p. 17).
+> Harvard’s 2020 report says the foundation required a letter attesting that matching funds had been secured (p. 16), and concluded that Professor Nowak and the Program’s Chief Administrative Officer “provided false information to the Templeton Foundation about the actual source of the ‘additional funding’ the foundation required” (p. 17).
 
 It also states what the record does not say:
 

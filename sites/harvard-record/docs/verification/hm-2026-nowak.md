@@ -10,7 +10,7 @@
 **Original:** https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Used on /before-2008/ only for its two quotations from the 2020 report. Contains an internal error on the date of the first leave; not used for that.
+**Note on this source:** Cited on /program-for-evolutionary-dynamics/ and /harvard-reviews/ for its count of how often Professor Nowak’s name appears in the released files, its account of the 2013 request to the Dean, its statement that the sanctions were lifted in 2023, and its statements that the reasons for the second leave were not disclosed and that he is not accused of committing any crimes. Also cited in the ledger, including beside the 2020 report, from which it quotes. Contains an internal error on the date of the first leave; not used for that.
 
 ## Before you start
 
@@ -63,7 +63,7 @@ Also rests on: ihe-2026-names
 
 > Harvard’s 2020 report says: “No formal record was made of President Faust’s decision”, and “we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It says that afterwards “the development office sent mixed signals on the subject.”
 
-Caveat that must travel with it: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money. Report, pp. 10 and 13.
+Caveat that must travel with it: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money. Report, pp. 10 to 11 and 13.
 
 Also rests on: harvard-2020-report
 
@@ -120,7 +120,7 @@ Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight, raskin-2026
 
 **4. /program-for-evolutionary-dynamics/**
 
-> The report’s summary says that in 2013 “a few faculty members asked Harvard to reconsider the decision not to accept contributions”, and that Michael D. Smith, then Dean of the Faculty of Arts and Sciences, rejected the request. The cover letter says “several faculty members”. In the report’s detailed account, the chair of the Mathematics Department approached the development office in 2013 about soliciting Epstein for further support for Professor Nowak’s work, and he and the Divisional Dean of the Sciences felt the department should be permitted to do so. The report says the Dean had not heard of Epstein and, on the material provided, independently concluded that the Faculty “should not seek or accept gifts from him”; he declined to bring the request to the Gift Policy Committee. Harvard Magazine’s 2026 account says Professor Nowak “and other mathematics department professors pressured” the Dean; that wording is the magazine’s.
+> The report’s summary says that in 2013 “a few faculty members asked Harvard to reconsider the decision not to accept contributions”, and that Michael D. Smith, then Dean of the Faculty of Arts and Sciences, rejected the request. The cover letter says “several faculty members”. In the report’s detailed account, the chair of the Mathematics Department approached the development office in 2013 about soliciting Epstein for further support for Professor Nowak’s work, and he and the Divisional Dean of the Sciences felt the department should be permitted to do so. The report says the Dean had not heard of Epstein and did not know that President Faust had earlier decided against accepting his gifts. On the material provided, it says, he independently concluded that, “given the nature of Epstein’s conviction and Harvard’s commitment to victims of sexual assault”, the Faculty “should not seek or accept gifts from him”; he declined to bring the request to the Gift Policy Committee. Harvard Magazine’s 2026 account says Professor Nowak “and other mathematics department professors pressured” the Dean; that wording is the magazine’s.
 
 - [ ] Supported by the document as written.
 

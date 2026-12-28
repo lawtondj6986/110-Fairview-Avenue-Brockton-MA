@@ -15,8 +15,26 @@ export const STOP = new Set(('a an and are as at be been but by can could did do
 /** A number written with thousands separators, without them: "200,937" becomes "200937". */
 export const plainNumbers = (s: string): string => s.replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
 
-/** Text as the search compares it: folded, and with thousands separators removed. Used for entries and for what is typed. */
-export const searchFold = (s: string): string => plainNumbers(fold(s));
+/** Initials written with full stops, and what stands before them: "U.S.", "M.I.T.", "20 U.S.C.". One letter and a stop ("Jeffrey E.") is not one. */
+const INITIALS = /(^|[^a-z0-9.])((?:[a-z]\.)+[a-z]\.?)(?![a-z0-9])/gi;
+
+/** Initials without their full stops: "u.s." becomes "us", so that "U.S." and "US" are one word. */
+export const plainInitials = (s: string): string => s.replace(INITIALS, (_, before: string, w: string) => before + w.replace(/\./g, ''));
+
+/** Where those full stops are in a text, for marking a match in the text as printed. */
+export function initialDots(s: string): Set<number> {
+  const out = new Set<number>();
+  for (const m of s.matchAll(INITIALS)) for (let i = m.index! + m[1].length; i < m.index! + m[0].length; i++) if (s[i] === '.') out.add(i);
+  return out;
+}
+
+/** Text as the search compares it: folded, and without thousands separators or the full stops in initials. Used for entries and for what is typed. */
+export const searchFold = (s: string): string => plainInitials(plainNumbers(fold(s)));
+
+/** Other forms of a name, each with the form the named index prints, and one other word for a page’s title. */
+export const NICKNAMES: Record<string, string> = { larry: 'lawrence', timeline: 'chronology', les: 'leslie', marty: 'martin', steve: 'stephen', steven: 'stephen', bill: 'william', hilary: 'hillary', stephen: 'steven', joichi: 'joi', william: 'bill clinton', mgh: 'massachusetts general hospital', mit: 'massachusetts institute of technology' };
+/** The other form, or undefined. The check is for the list's own words, so that "constructor" is an ordinary word. */
+export const otherForm = (w: string): string | undefined => (Object.prototype.hasOwnProperty.call(NICKNAMES, w) ? NICKNAMES[w] : undefined);
 
 /**
  * The words of a text, as they are indexed: folded, small words dropped. A word is a run of letters, digits,

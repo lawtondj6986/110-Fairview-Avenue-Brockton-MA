@@ -5,9 +5,9 @@ export const before2008: TimelineEvent[] = [
   {
     date: '1990 or 1991 (accounts differ)', iso: '1990',
     title: 'A donation for Harvard Hillel’s building',
-    body: 'The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year. Mr Wexner did not respond to the Crimson’s request for comment in September 2019.',
+    body: 'The Crimson’s accounts of this gift differ. In 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction”, and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift. In 2018 it gave the year as 1990. On 12 September 2019 it reported a statement by Harvard Hillel’s executive director: Epstein “facilitated” the gift, which “was donated by the Wexners”; the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991; and Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment for that article. The Crimson wrote in 2019 that Epstein was Mr Wexner’s financial adviser at the time of the gift. In 2026 it reported that Epstein arranged a $2 million donation from Mr Wexner for the building in 1991. The accounts still differ on the year.',
     kind: 'funding',
-    cites: [{ id: 'crimson-2026-hillel' }, { id: 'crimson-2019-bacow-announce' }, { id: 'crimson-2003-mogul-donor' }, { id: 'crimson-2018-epstein-ties' }, { id: 'crimson-2019-wexner-hillel' }],
+    cites: [{ id: 'crimson-2003-mogul-donor' }, { id: 'crimson-2018-epstein-ties' }, { id: 'crimson-2019-wexner-hillel' }, { id: 'crimson-2019-bacow-announce' }, { id: 'crimson-2026-hillel' }],
   },
   {
     date: 'October 1992', iso: '1992-10',
@@ -61,14 +61,14 @@ export const before2008: TimelineEvent[] = [
   {
     date: 'September 2003 to November 2005', iso: '2003-09-17',
     title: 'Contacts logged during Lawrence Summers’s presidency',
-    body: 'The Crimson reported, from the contact reports, a lunch on 17 September 2003, dinners at the president’s residence in December 2003 and November 2004, a flight on Epstein’s jet on 15 April 2004 and further contacts in 2005. A spokesperson for Mr Summers said all his fundraising involving Epstein “took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.”',
+    body: 'The Crimson reported, from the contact reports, a lunch on 17 September 2003, dinners at the president’s residence in December 2003 and November 2004, a flight on Epstein’s jet on 15 April 2004, and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled for November 2005. A spokesperson for Mr Summers said all his fundraising involving Epstein “took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.”',
     kind: 'access',
     cites: [{ id: 'crimson-2026-hms-rating' }],
   },
   {
     date: 'About 2004 to 2005', iso: '2004',
     title: 'An approach to the Kennedy School, by a professor’s later account',
-    body: 'David Gergen, a Kennedy School professor, told the Crimson in 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was later dropped. We have not seen the report. A University spokesperson declined to comment for that article.',
+    body: 'David Gergen, a Kennedy School professor, told the Crimson in 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was later dropped: “serious questions began to arise about his past and at that point, we slowed the conversations way down”, he said. We have not seen the report. A University spokesperson declined to comment for that article.',
     kind: 'access',
     cites: [{ id: 'crimson-2018-epstein-ties' }],
   },
@@ -103,7 +103,7 @@ export const before2008: TimelineEvent[] = [
   {
     date: '12 September 2006', iso: '2006-09-12',
     title: 'The Gift Policy Committee discusses Epstein',
-    body: 'Harvard’s 2020 report says Epstein was discussed at a regular meeting of the Gift Policy Committee on this date. The minutes do not describe the discussion or mention his name. None of the members the review spoke to recalled a discussion of a possible gift; several recalled a discussion of his access to an office and a telephone at Harvard and his status as a Visiting Fellow.',
+    body: 'Harvard’s 2020 report says Epstein was discussed at a regular meeting of the Gift Policy Committee on this date. The minutes do not describe the discussion or mention his name. A copy of the agenda kept by the Vice President for Alumni Affairs and Development contains a prompt for her to discuss a possible gift from him, and some members’ notes indicate that the Committee discussed the pending charges. None of the members the review spoke to recalled a discussion of a possible gift; several recalled a discussion of his access to an office and a telephone at Harvard and his status as a Visiting Fellow.',
     kind: 'response', state: 'verified',
     cites: [{ id: 'harvard-2020-report', loc: 'p. 9' }],
   },
@@ -117,8 +117,8 @@ export const before2008: TimelineEvent[] = [
   {
     date: '2007 to 2008', iso: '2008',
     title: 'Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts',
-    body: 'The report dates Epstein’s guilty plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. The report found that no gifts were accepted after the conviction.',
+    body: 'The report says Epstein “pleaded guilty to charges involving solicitation of minors for prostitution”, and dates the plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. President Lawrence Bacow wrote in September 2019 that Harvard “specifically rejected a gift from Epstein following his conviction in 2008.” The report found that no gifts were accepted after the conviction.',
     kind: 'response', state: 'verified',
-    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 10' }, { id: 'bacow-2020' }, { id: 'harvard-2019-bacow' }],
+    cites: [{ id: 'harvard-2020-report', loc: 'pp. 3, 4, 10' }, { id: 'bacow-2020' }, { id: 'harvard-2019-bacow' }],
   },
 ];

@@ -8,7 +8,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
   parseTerms, bannedTermProblems, withheldIdProblems, shareCardProblems, subjectCardPages, NEUTRAL_RECORD_PAGES, sourceHeadProblems, duplicateTitleProblems,
-  sitemapProblems, ledgerRefs, ledgerRefProblems, WITHHELD_ID,
+  sitemapProblems, ledgerRefs, ledgerRefProblems, WITHHELD_ID, aiWordingProblems,
 } from '../scripts/lib/dist-checks.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -180,4 +180,21 @@ test('the layout chooses the card from the reading order, and both card files ex
     assert.ok(rule('\\.f \\.n').includes(prop), `non-affiliation line ${prop}`);
   }
   assert.match(card, /<span class="n">Not affiliated with Harvard University<\/span>/);
+});
+
+test('AI wording: while the statement is not approved only the earlier words may stand, and once approved it is everywhere', () => {
+  const old = 'made with the help of AI research tools';
+  const statement = 'Drafted with AI tools. No person is known to have compared it.';
+  const off = [['index.html', `<p>${old}</p><p>${old}</p>`], ['methodology/index.html', `<p>${old} ${old}</p>`], ['status/index.html', old], ['transparency/index.html', '<h2>x</h2>'], ['about/index.html', ''], ['updates.xml', old], ['sources.json', 'Oil, Lawsuits, AI: Inside Harvard’s']];
+  const on = [['index.html', '<a href="/transparency/#ai">AI tools</a>'], ...['transparency', 'about', 'methodology'].map((p) => [`${p}/index.html`, `<h2 id="ai">x</h2><p>${statement}</p>`]), ['updates.xml', old]];
+  const run = (files, approved) => aiWordingProblems(files, approved, statement).map((p) => `${p.where} ${p.msg}`);
+  assert.deepEqual(run(off, false), []);
+  assert.deepEqual(run(on, true), []);
+  assert.ok(run(off, true).length >= 4);
+  assert.ok(run(on, false).length >= 4);
+  for (const words of ['with <a href="#">AI</a> tools', 'written by a language model', '<a href="/transparency/#ai">how</a>', 'No person is known to have compared', 'It does not mean a journalist', 'A person opening the cited documents']) {
+    assert.equal(run([...off, ['named/index.html', words]], false).length, 1, words);
+  }
+  assert.match(run([...on, ['faq/index.html', old]], true)[0], /^faq\/index\.html still says/);
+  assert.match(run(off.slice(1), false)[0], /^index\.html carries the words .* 0 time/);
 });

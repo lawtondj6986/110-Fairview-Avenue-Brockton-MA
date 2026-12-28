@@ -28,13 +28,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 The site gives this reason:
 
-> Dean of the Faculty of Arts and Sciences in 2020 and 2021.
+> Dean of the Faculty of Arts and Sciences in 2020 and 2021, and later president of Harvard.
 
 ## What the site says
 
 Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#gay, summarizes the record as follows:
 
-> She placed Professor Nowak on paid leave on 1 May 2020 and announced the findings and sanctions on 25 March 2021.
+> She placed Professor Nowak on paid leave on 1 May 2020 and announced the findings and sanctions on 25 March 2021. The Boston Globe reported on 25 February 2026 that she told it the day before: “It is past time for the university to address what we’ve all learned on these matters in the last few months”. That is her view, not a finding.
 
 It also states what the record does not say:
 
@@ -57,6 +57,11 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - The site classes this as: “Documented activity”.
    - It adds this caveat: He had the opportunity to participate in the review, kept his appointments in both departments and continued to teach. The Dean was to decide at two years whether to restore privileges. He did not respond to the Crimson’s request for comment. He did make a statement the next day, which the Boston Globe and Inside Higher Ed carried (R-13), and the Globe reported a statement from his lawyer (R-14).
    - Sources: Martin Nowak Sanctioned for Jeffrey Epstein Involvement (Harvard Magazine, 2021) https://www.harvardmagazine.com/2021/03/martin-nowak-sanctioned-for-jeffrey-epstein-involvement; Gay Levies Sanctions Against Prof. Nowak for Contacts With Jeffrey Epstein (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/3/26/gay-sanctions-nowak-epstein/
+
+3. (Row H-56) The Boston Globe reported on 25 February 2026 that Claudine Gay, a former president of Harvard, told it: “It is past time for the university to address what we’ve all learned on these matters in the last few months”.
+   - The site classes this as: “Documented activity”.
+   - It adds this caveat: Her view, not a finding. She made the remark the day before the article, and on 25 February Harvard announced the steps recorded at R-06 and N-09. The Globe reported that a Harvard spokesperson declined to answer its questions about employees’ relationships with Epstein but said officials were moving “expeditiously” to review the files to determine what actions are warranted.
+   - Source: Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/
 
 The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/
 

@@ -1,5 +1,6 @@
 /** Frequently asked questions. `a` is HTML: keep it to paragraphs and links. */
 import { claims } from './claims.ts';
+import { site, aiDisclosureApproved } from '../config.ts';
 
 export interface Faq { q: string; a: string }
 
@@ -32,7 +33,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Does the site contain private or leaked material?',
-        a: '<p>No. The site itself holds and publishes nothing private or leaked. Everything comes from public sources: institutional reports, court filings, government releases, statutes, and published reporting. Some of the published reporting it cites is based on documents the outlet obtained; where that is so, the sentence says so. The <a href="/methodology/#rules">editorial rules</a> set this out.</p>',
+        a: '<p>The site holds no private or leaked documents. It relies on public sources: institutional reports, court filings, government releases, statutes, and published reporting. Some of the published reporting it cites describes documents that the outlet obtained and that were not officially released, such as records from Harvard’s development database; where that is so, the sentence names the outlet. The <a href="/methodology/#rules">editorial rules</a> set this out.</p>',
       },
     ],
   },
@@ -57,7 +58,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'What does “pending check” mean?',
-        a: '<p>It means the entry carries no check date: either the statements that cite it have not yet been compared with the text of the source in a separate pass, made with <a href="/transparency/#ai">AI tools</a>, or the source could not be opened or could be read only in part. The <a href="/status/">status page</a> lists which. Entries lose the label when a check date is recorded. Until then, treat the detail as provisional.</p>',
+        a: `<p>It means the entry carries no check date: either the statements that cite it have not yet been compared with the text of the source in a separate pass${aiDisclosureApproved ? ', made with <a href="/transparency/#ai">AI tools</a>' : ''}, or the source could not be opened. A source that could be read only in part may carry a check date for the part that was read. The <a href="/status/">status page</a> lists each of these. Entries lose the label when a check date is recorded. Until then, treat the detail as provisional.</p>`,
       },
       {
         q: 'What does “no record found” mean?',
@@ -76,21 +77,45 @@ export const faq: { section: string; items: Faq[] }[] = [
   {
     section: 'The record itself',
     items: [
+            {
+        q: 'Where can I read Harvard’s 2020 report?',
+        a: '<p>The <a href="/sources/harvard-2020-report/">source record for the report</a> gives Harvard’s own address for it and the address of the copy read for this site, which the Boston Globe posted. The report is 27 pages long. Page numbers on this site are the report’s own.</p>',
+      },
       {
         q: 'Did Harvard take money from Jeffrey Epstein after his 2008 conviction?',
         a: '<p>Harvard’s 2020 report found that it did not (p. 3). The report counted $9,179,000 in gifts, made between 1998 and 2007; the President’s letter gives the total as $9.1 million between 1998 and 2008. Four of those gifts, totalling $736,000, were accepted after the charges against him became public in 2006 and before 1 July 2007 (p. 10). The report also found that Epstein likely visited one research program’s offices more than 40 times between 2010 and 2018, and that between 2010 and 2015 donors he introduced gave money to support two professors’ work (pp. 3 and 4). See the <a href="/program-for-evolutionary-dynamics/">Program for Evolutionary Dynamics</a> and <a href="/donor-pathways/">donor pathways</a> pages.</p>',
+      },
+            {
+        q: 'Did Harvard give Epstein’s money back?',
+        a: '<p>The sources read do not report that Harvard returned any gift to him. Harvard’s 2020 report says that Harvard refunded his tuition for 2006–07 on 15 September 2006, after he withdrew as a Visiting Fellow (p. 9). In September 2006, after his arrest, a Harvard spokesman told the Crimson that the 2003 gift was funding important research and that the University “is not considering returning this gift.” On 1 May 2020 President Bacow wrote that a separate review had found $200,937 of Epstein’s gifts unspent, and that the money had been divided equally between My Life My Choice and Girls Educational &amp; Mentoring Services, organizations that he wrote support victims of human trafficking and sexual assault. See <a href="/before-2008/#kept">what Harvard said in 2006</a> and <a href="/harvard-reviews/#2020-after">what it did after the 2020 report</a>.</p>',
+      },
+      {
+        q: 'Did Epstein study at Harvard or hold a post there?',
+        a: '<p>Harvard’s 2020 report says he was admitted as a Visiting Fellow in the Psychology Department for 2005–06 and again for 2006–07, and that he withdrew in September 2006 when asked to, after his arrest (p. 3). It says Visiting Fellows “are not degree candidates and do not take courses for academic credit” (p. 5), that he “had no undergraduate degree” (p. 6), and that he lacked the academic qualifications Visiting Fellows typically possess (p. 3). It says he had no Harvard affiliation after he withdrew, yet had a designated office space at the Program for Evolutionary Dynamics until 2018 (p. 26). The Crimson described him in May 2003 as a member of a committee of Harvard’s Mind/Brain/Behavior program, and reported in December 2018 that a professor wrote that he had served on an advisory board around 1998; we have seen no record of either body. See <a href="/before-2008/#fellow">the Visiting Fellow appointment</a> and <a href="/before-2008/#mbb-committee">the committee role</a>.</p>',
       },
       {
         q: 'What is an “introduced donor”?',
         a: '<p>A donor who was introduced to a faculty member or program by a third person. Harvard’s 2020 report found that between 2010 and 2015 donors Epstein introduced gave $7.5 million to support one professor’s work and $2 million to support another’s (p. 3). It says the donors denied that Epstein directed their donations, and that its review did not reveal anything to establish that the money came from Epstein. It also says that Epstein’s accountant and other staff played a role in facilitating one donor’s gifts, and that development staff knew of Epstein’s role and “indeed, they encouraged his doing so” (p. 15). See <a href="/donor-pathways/">donor pathways</a>.</p>',
       },
+            {
+        q: 'Who at Harvard knew about Epstein’s visits and his role with donors?',
+        a: '<p>Harvard’s 2020 report says his visits after his conviction “were known to at least a dozen Harvard faculty members” (p. 19) and that “many Harvard faculty and administrators knew of his visits” (p. 26). It does not name the faculty members it counts. It says development staff at the Medical School and the Faculty of Arts and Sciences knew that he played a role in arranging donations to two professors, and “indeed, they encouraged his doing so” (p. 15). It says the donors denied that Epstein directed their donations (p. 3). It also says Harvard had no policy on whether a faculty member may ask such a donor to bring in gifts from others (p. 15). It found no evidence that University or Faculty leadership knew about the items concerning him on the Program’s website (p. 4).</p><p>The report does not say that anyone at Harvard knew of his crimes before the allegations became public. That is an absence in the report, not a finding that no one knew. See <a href="/program-for-evolutionary-dynamics/#access">access to the Program</a> and <a href="/donor-pathways/#who-knew">who knew about the introduced donors</a>.</p>',
+      },
       {
         q: 'Does the record show a genetics program?',
-        a: '<p>No source read for this site shows one. CNN reported a $2,000 cheque in June 2014 for sequencing part of Epstein’s genome, and an invoice listing further proposals for which it found no record of payment. None of the sources read reports a shared genetic database, a research output or an operating program relating the genetics-related items; those sources do not themselves address the question. Each item is set out separately, with its source, on the <a href="/dna-genetics/">DNA and genetics record</a>.</p>',
+        a: '<p>No source read for this site shows one. CNN reported a $2,000 cheque in June 2014 for sequencing part of Epstein’s genome, and an invoice listing further proposals for which it found no record of payment. Epstein was also enrolled in the Personal Genome Project, which CNN describes as a “public global database of genetic information from volunteers”. None of the sources read reports a separate database, a research output or an operating program that joins the genetics-related items. Each item is set out separately, with its source, on the <a href="/dna-genetics/">DNA and genetics record</a>.</p>',
       },
       {
         q: 'Were people who received a DNA test kit involved in anything?',
         a: '<p>No source read for this site says so. SFGate reported, from released emails, that an assistant ordered consumer test kits with a note that they were for Epstein “to give as gifts”, and that it is unclear who received those kits and what they were used for. Receiving a kit implies nothing about the recipient.</p>',
+      },
+            {
+        q: 'Who carried out Harvard’s 2020 review, and was independent counsel engaged?',
+        a: '<p>The report names three authors: Harvard’s General Counsel, another Harvard University attorney, and a lawyer of the outside firm Foley Hoag (p. 1). The General Counsel wrote that she had engaged the outside counsel to work with her and one of her attorneys. She also wrote: “It was not necessary for the Harvard Corporation to engage independent counsel for this review because none of the officers or other relevant senior officials currently in office made any decisions regarding accepting gifts from Epstein, given the 2008 decision not to accept gifts from him.” That is her explanation; this site takes no view on it. See <a href="/harvard-reviews/#2020-who">who conducted the review</a>.</p>',
+      },
+      {
+        q: 'What has Harvard done since its 2020 report?',
+        a: '<p>The Crimson reported that Harvard released a gift policy guide in 2020. It also reported that, at a faculty meeting on 4 May 2021, the Dean of the Graduate School of Arts and Sciences said exceptions to the Visiting Fellow policy must now be decided by the Dean personally, and President Bacow said fundraising deans across the schools now all report to one vice president. This site has not seen the written Visiting Fellow policy, and found no later account of how these changes have worked. The Boston Globe on 17 June 2026 quoted the University as having said that the 2020 review “offered key recommendations that were acted on, including updates to the University’s gift policy.” That is Harvard’s own account, and the Globe does not date it.</p><p>In March 2021 the Faculty of Arts and Sciences announced that Professor Martin Nowak had been found to have violated several policies, limited his research and advising for two years, and said his program would close. He said he regretted “the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Crimson reported, from a department chair, that his privileges were restored in March 2023. In February 2026 the Faculty placed him on leave again and opened a formal investigation, which is not a finding; he wrote to the Boston Globe: “I had no knowledge of his crimes.” The sources searched to 27 December 2026 report no outcome. The second University-wide review is described in the next answer. See <a href="/harvard-reviews/#2020-after">Harvard’s reviews</a>.</p>',
       },
       {
         q: 'Is Harvard’s review finished?',
@@ -100,6 +125,11 @@ export const faq: { section: string; items: Faq[] }[] = [
         q: 'How does Harvard compare with MIT?',
         a: '<p>The records differ. MIT’s news release says its 2020 review found that MIT accepted nine gifts from Epstein after his conviction, that three vice presidents knew of his gifts and his conviction from 2013, and that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. It found that no senior team member violated any law or MIT policy, and that some made “significant mistakes of judgment”. Harvard’s report found that Harvard accepted no gifts from him after the conviction, that he continued to visit one program’s offices, and that development staff knew he played a role in arranging donations from others and encouraged it (pp. 3, 4 and 15). The <a href="/comparison/">comparison table</a> sets the records side by side.</p>',
       },
+      {
+        q: 'What is still unknown, as far as this site could find?',
+        a: '<p>An unanswered question is not a finding about anyone. The sources searched to 27 December 2026 do not say who is conducting the review Harvard opened in November 2025, what its terms are, when it will end, or whether a report will be published (<a href="/harvard-reviews/#limits">Harvard’s reviews</a>). They report no outcome of the Faculty investigation opened in February 2026, and Harvard’s 2020 report gives likely, not exact, numbers of visits (<a href="/program-for-evolutionary-dynamics/#limits">Program for Evolutionary Dynamics</a>). They do not give a full list of the gifts made between 1998 and 2007, and the 2020 report does not say who approved the last four (<a href="/before-2008/#limits">before 2008</a>). Each record page has a section of this kind, setting out what its sources do not show. The page <a href="/open-questions/">What is still not known</a> sets out more of these questions, with what the sources do say about each.</p>',
+      },
+
     ],
   },
   {
@@ -132,11 +162,11 @@ export const faq: { section: string; items: Faq[] }[] = [
     items: [
       {
         q: 'How do I report an error?',
-        a: '<p>Write to the address on the <a href="/about/#corrections">About page</a> with the page, the sentence, and a public source that can be checked. Confirmed errors are corrected on the page and recorded in the <a href="/updates/">update log</a>.</p>',
+        a: `<p>${site.correctionsEmail ? 'Write to the address on the <a href="/about/#corrections">About page</a> with the page, the sentence, and a public source that can be checked.' : 'The address to write to will be published on the <a href="/about/#corrections">About page</a>; it is not there yet. A report should give the page, the sentence, and a public source that can be checked.'} Confirmed errors are corrected on the page and recorded in the <a href="/updates/">update log</a>.</p>`,
       },
       {
         q: 'I am named on the site. Can I respond?',
-        a: `<p>Yes. Requests from people named on the site are handled first. A response can be added alongside the relevant passage, a ledger row found to rest only on a second-hand account is graded B2 and labelled second-hand in the sentence (${b2Rows} ${b2Rows === 1 ? 'row is' : 'rows are'} at present), and material that cannot be supported by any public source is removed.</p>`,
+        a: `<p>Yes. A response can be added beside the passage it answers, and requests from people named on the site are handled first. ${site.correctionsEmail ? 'The address to write to is on the <a href="/about/#corrections">About page</a>.' : 'The address to write to will be published on the <a href="/about/#corrections">About page</a>; it is not there yet.'} Material that cannot be supported by any public source is removed. A ledger row found to rest only on a second-hand account is graded B2 and labelled second-hand in the sentence (${b2Rows} ${b2Rows === 1 ? 'row is' : 'rows are'} at present).</p>`,
       },
       {
         q: 'How often is the site updated?',

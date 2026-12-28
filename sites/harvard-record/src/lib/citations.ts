@@ -16,7 +16,8 @@ export interface Processed {
   order: string[];
   /** How many times each source is cited on the page. */
   uses: Record<string, number>;
-  headings: { id: string; text: string }[];
+  /** The h2 headings, each with the h3 headings under it. */
+  headings: { id: string; text: string; subs: { id: string; text: string }[] }[];
 }
 
 export const escapeHtml = (s: string) =>
@@ -24,7 +25,7 @@ export const escapeHtml = (s: string) =>
 
 const MARKER = /<sup\b[^>]*\bdata-cite="([^"]+)"[^>]*><\/sup>/g;
 const TOKEN = /\[@([a-z0-9][a-z0-9-]*)(?:,\s*([^\]]+))?\]/g;
-const H2 = /<h2\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g;
+const HEADING = /<h([23])\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/g;
 
 export function processCitations(
   input: string,
@@ -54,10 +55,12 @@ export function processCitations(
     return render(tokenId, tokenLoc?.trim());
   });
 
-  const headings = [...html.matchAll(H2)].map((m) => ({
-    id: m[1],
-    text: m[2].replace(/<sup[\s\S]*?<\/sup>/g, '').replace(/<[^>]+>/g, '').trim(),
-  }));
+  const clean = (s: string) => s.replace(/<sup[\s\S]*?<\/sup>/g, '').replace(/<[^>]+>/g, '').trim();
+  const headings: Processed['headings'] = [];
+  for (const m of html.matchAll(HEADING)) {
+    if (m[1] === '2') headings.push({ id: m[2], text: clean(m[3]), subs: [] });
+    else headings.at(-1)?.subs.push({ id: m[2], text: clean(m[3]) });
+  }
 
   return { html, order, uses, headings };
 }

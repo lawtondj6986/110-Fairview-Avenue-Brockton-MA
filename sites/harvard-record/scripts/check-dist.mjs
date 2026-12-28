@@ -16,6 +16,7 @@
  *   - the share card that names Jeffrey Epstein is on the overview and the record pages about Epstein and Harvard
  *     only; every other page takes the neutral card, and each page's alternative text matches its card
  *   - every ledger row named in text ("row B-01", "(B-01)") exists, except those in scripts/absent-ledger-rows.txt
+ *   - the words about AI tools, in every page, feed and data file, are those that aiDisclosureApproved in src/config.ts allows
  * Run after `npm run build`. Exits 1 on any failure.
  *
  *   node scripts/check-dist.mjs [folder]     the built site to check; default dist/
@@ -24,7 +25,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems, sitemapProblems, ledgerRefProblems, shareCardProblems, subjectCardPages, TEXT_FILE } from './lib/dist-checks.mjs';
+import { parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems, sitemapProblems, ledgerRefProblems, shareCardProblems, subjectCardPages, aiWordingProblems, TEXT_FILE } from './lib/dist-checks.mjs';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const dist = process.argv[2] ? resolve(process.argv[2]) + sep : fileURLToPath(new URL('../dist/', import.meta.url));
@@ -129,8 +130,11 @@ if (existsSync(join(dist, 'sitemap-0.xml'))) add(sitemapProblems(readFileSync(jo
 else fail('/sitemap-0.xml', 'missing');
 
 // Share cards: which page takes which is decided from the reading order in src/config.ts.
-const { recordOrder } = await import('../src/config.ts');
+const { recordOrder, aiDisclosureApproved, aiDisclosure } = await import('../src/config.ts');
 add(shareCardProblems(htmlByUrl, subjectCardPages(recordOrder), built));
+
+// The words about AI tools follow the publisher's decision in src/config.ts.
+add(aiWordingProblems(files.map(rel).filter((p) => isSite(p) && /\.(html|xml|json|csv|bib|txt)$/.test(p)).map((p) => [p, readFileSync(join(dist, p), 'utf8')]), aiDisclosureApproved, aiDisclosure));
 
 const claimsJson = readJson('claims.json');
 if (claimsJson) {

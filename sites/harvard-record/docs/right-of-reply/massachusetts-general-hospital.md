@@ -46,7 +46,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 1. (Row G-05) CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”. CNN states that he “is not accused of any wrongdoing”.
+   - It adds this caveat: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”, and: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes”. He also told CNN that early discussions about Epstein potentially funding research “never materialized” (G-13). CNN states that he “is not accused of any wrongdoing”.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
 The matters above are set out on: https://harvard-public-record.vercel.app/harvard-medical-school/

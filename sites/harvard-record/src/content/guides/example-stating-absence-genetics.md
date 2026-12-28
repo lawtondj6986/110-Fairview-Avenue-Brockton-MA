@@ -20,15 +20,15 @@ the same kind of absence, and the differences decide the wording.
 
 ## Step 2: the site's own absence, across the sources it read
 
-[Ledger G-10](/ledger/#G-10) records that none of the sources read for the [DNA and genetics
-record](/dna-genetics/) reports a shared genetic database, a research output or an operating program
-relating the DNA-related items. The row lists two sources, CNN's reporting on the June 2014 invoice
-and SFGate's reporting on test-kit orders [@cnn-2026-thakuria] [@sfgate-2026-kits].
+[Ledger G-10](/ledger/#G-10) gives CNN's description of the Personal Genome Project as a "public
+global database of genetic information from volunteers". It then records that none of the sources
+read for the [DNA and genetics record](/dna-genetics/) reports a separate database, a research output
+or an operating program that joins the DNA-related items [@cnn-2026-thakuria] [@sfgate-2026-kits].
 
-Its caveat has two parts. The first is the scope: a statement of absence across the sources read.
-The second matters as much: the sources do not themselves address the question. Neither article says
-"there is no database." The site read them, looked for one, and did not find it. So the subject of
-the sentence has to be the site's reading, not the world and not the articles.
+Its caveat has two parts. The first is the scope: the sources read, some only in part. The second is
+that three of the items concern that project itself, so "no database" would be wrong. The site looked
+for a separate one in what it read and did not find it. So the subject of the sentence has to be the
+site's reading, not the world and not the articles.
 
 [Ledger L-03](/ledger/#L-03) has the same form. None of the sources read for the page alleges a
 violation of the Genetic Information Nondiscrimination Act in connection with this material, and the
@@ -104,8 +104,8 @@ Each of these limits what the activity shows. Dropping the caveat would let a re
 
 Forms that work:
 
-- "None of the sources read for this page reports a shared genetic database, a research output or an
-  operating program."
+- "None of the sources read for this page reports a separate database, a research output or an
+  operating program that joins the items."
 - "The invoice priced further projects. CNN did not find a record of Epstein paying for them."
 - "The visible text does not say who asked for the sample to be prioritized."
 

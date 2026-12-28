@@ -48,7 +48,7 @@ table.rs li:last-child { margin-bottom: 0; }
   .fold > summary { list-style: none; color: #000; }
   .fold::details-content { content-visibility: visible; display: block; }
   .oq { border-color: #999; background: none; }
-  .oq h3, .rb-list dt { break-after: avoid; }
+  .oq h3, .rb-list dt { break-inside: avoid; break-after: avoid; }
   .rb-list .rb-rows { break-inside: avoid; }
   .oq dl > div, table.rs li { break-inside: avoid; }
 }

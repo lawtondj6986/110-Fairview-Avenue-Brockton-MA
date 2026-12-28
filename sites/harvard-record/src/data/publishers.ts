@@ -61,6 +61,7 @@ export const publisherGroupOf: Record<string, PublisherGroup> = {
   'Harvard University, Office of the President': 'harvard',
   'Harvard Magazine': 'hm',
   'Inside Higher Ed': 'ihe',
+  'Massachusetts Institute of Technology': 'mit',
   'MIT News': 'mit',
   'MIT News Office': 'mit',
   'MIT, Office of the President': 'mit',

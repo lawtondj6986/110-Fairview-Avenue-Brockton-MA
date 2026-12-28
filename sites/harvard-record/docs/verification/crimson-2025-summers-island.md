@@ -18,13 +18,24 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### B-16 · Documented activity · graded A2
 
 > The Crimson reported, from flight logs, that Mr Summers took three flights on Epstein’s aircraft during his presidency and one in 1998; his spokesperson confirmed a visit of less than a day to Epstein’s island in December 2005.
 
 Caveat that must travel with it: The spokesperson said the trip “was long before Mr. Epstein was arrested for the first time.” The Crimson notes that police inquiries had begun in March 2005 and that the case first received widespread public attention in July 2006.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### X-26 · Documented activity · graded A2
+
+> The Crimson reported in November 2025 that publicly available flight logs list Lawrence Summers and Ghislaine Maxwell among the passengers on a flight on Epstein’s plane on 21 December 2005; his spokesperson told the Crimson that the trip that month included “a brief visit of less than a day to Mr. Epstein’s island” and that December 2005 “was long before Mr. Epstein was arrested for the first time”.
+
+Caveat that must travel with it: The Crimson’s reading of the logs, which were not read for this site. The spokesperson’s statement, as the Crimson quotes it, does not mention Maxwell. A listing on a flight is not evidence of wrongdoing. Mr Summers’s flights are at B-16; what Maxwell said about flights in the 2025 interview is at X-12.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

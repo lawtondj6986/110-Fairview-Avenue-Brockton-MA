@@ -95,7 +95,7 @@ Also rests on: harvard-2020-report, crimson-2026-raskin
 
 **2. /harvard-reviews/**
 
-> On 17 June 2026 Representative Jamie Raskin, the ranking Democrat on the House Judiciary Committee, wrote to Harvard’s president, Alan Garber. The letter is a request from the committee’s minority. It is not a subpoena, and what it says are assertions by its author, not findings.
+> On 17 June 2026 Representative Jamie Raskin, the ranking Democrat on the House Judiciary Committee, wrote to Harvard’s president, Alan Garber. The letter is a request from the committee’s minority. It is not a subpoena, and what it says are assertions by its author, not findings. A press release of the committee’s Democrats dated 23 December 2026, which does not mention Harvard, describes Mr. Raskin as the committee’s incoming chair.
 
 - [ ] Supported by the document as written.
 

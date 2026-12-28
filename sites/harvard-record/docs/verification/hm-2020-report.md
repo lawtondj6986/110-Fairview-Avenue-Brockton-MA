@@ -180,7 +180,7 @@ Also rests on: harvard-2020-report
 
 > Harvard’s 2020 report says that Epstein’s accountant and other staff “played a role in facilitating the Black donations”, acting as an intermediary between Professors Nowak and Church and the donor. The cover letter says that for one of the two introduced donors the review established that Epstein or his associates helped to facilitate the gift transactions.
 
-Caveat that must travel with it: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, p. 15.
+Caveat that must travel with it: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, pp. 14 to 15.
 
 Also rests on: harvard-2020-report, bacow-2020
 
@@ -189,7 +189,7 @@ Also rests on: harvard-2020-report, bacow-2020
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (9)
+## Sentences on the site that cite this source (10)
 
 **1. /before-2008/**
 
@@ -221,25 +221,31 @@ Also rests on: harvard-2020-report, bacow-2020
 
 - [ ] Supported by the document as written.
 
-**6. /program-for-evolutionary-dynamics/ (Timeline: 1 May 2020)**
+**6. /transparency/**
+
+> The Harvard Crimson, Harvard Magazine and The Tech are counted on their own. The Crimson and The Tech are student newspapers, at Harvard and at MIT. Harvard Magazine prints on its pages the words “Your independent source for Harvard news since 1898”. MIT Technology Review is also counted on its own, although MIT publishes it. A reader who counts any of them with its university would reach higher numbers for the university.
+
+- [ ] Supported by the document as written.
+
+**7. /program-for-evolutionary-dynamics/ (Timeline: 1 May 2020)**
 
 > Report released; Nowak placed on paid leave. The General Counsel’s report was released. Dean Claudine Gay placed Professor Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated, and wrote that he would be afforded appropriate participation in that process. The President’s letter said a separate review had found $200,937 of Epstein’s gifts unspent, and that the money had been divided equally between two organisations that support victims of human trafficking and sexual assault. Professor Nowak did not respond to the Crimson’s request for comment.
 
 - [ ] Supported by the document as written.
 
-**7. /harvard-reviews/ (Timeline: 1 May 2020)**
+**8. /harvard-reviews/ (Timeline: 1 May 2020)**
 
 > Harvard publishes the report. The 27-page report, by the General Counsel, an attorney from her office and a lawyer of the firm Foley Hoag, says the reviewers interviewed more than 40 individuals and searched more than 250,000 pages of documents. It found $9,179,000 in gifts between 1998 and 2007 and none after the 2008 conviction, and made four recommendations. The President wrote that unspent gifts of $200,937, found by a separate review, were divided between two organizations.
 
 - [ ] Supported by the document as written.
 
-**8. /comparison/ (Institutional response; Harvard)**
+**9. /comparison/ (Institutional response; Harvard)**
 
 > Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; no outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 
 - [ ] Supported by the document as written.
 
-**9. /comparison/ (What this column rests on; Harvard)**
+**10. /comparison/ (What this column rests on; Harvard)**
 
 > Harvard’s 2020 report, read in full on 22 December 2026, and the President’s message, which reproduces the General Counsel’s cover letter. Later events are from Harvard Magazine, the Crimson, the Boston Globe and Inside Higher Ed.
 

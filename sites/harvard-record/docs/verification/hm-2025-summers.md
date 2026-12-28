@@ -20,9 +20,9 @@
 
 ### N-05 · Documented activity · graded A2
 
-> Summers said on 12 November 2025 that his association with Epstein was “a major error of judgement” and on 17 November 2025 that he was “deeply ashamed” and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
+> Lawrence Summers, Harvard’s president from 2001 to 2006 and, in November 2025, a Harvard professor, said on 12 November 2025 that his association with Epstein was “a major error of judgement” and on 17 November 2025 that he was “deeply ashamed” and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
 
-Also rests on: crimson-2025-summers-emails, cnn-2025-11-17-summers-ashamed
+Also rests on: crimson-2025-summers-emails, cnn-2025-11-17-summers-ashamed, hm-2026-summers
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

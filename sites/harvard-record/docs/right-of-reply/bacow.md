@@ -42,13 +42,13 @@ It also states what the record does not say:
 
 Under the heading “Response” it prints this:
 
-> Of the earlier policies for reviewing gifts he told the faculty in May 2021, as the Crimson reported, that “they failed us here” because the University lacked a centralized system to “implement the policies as they were written.” “Our decentralized structure was such that it was possible for a decision to be made by the president not to accept a gift from a donor, and for various parts of the institution not to hear that,” he said.
+> In his message of 12 September 2019 he wrote: “Jeffrey Epstein’s crimes were repulsive and reprehensible. I profoundly regret Harvard’s past association with him.” Of the earlier policies for reviewing gifts he told the faculty in May 2021, as the Crimson reported, that “they failed us here” because the University lacked a centralized system to “implement the policies as they were written.” “Our decentralized structure was such that it was possible for a decision to be made by the president not to accept a gift from a donor, and for various parts of the institution not to hear that,” he said. The Crimson wrote in late May 2019, before Epstein’s arrest that July, that he had “refused to answer questions” about Epstein’s donation, and quoted him as having said earlier that month: “I’m not going to speculate.”
 
 ## The individual statements and their sources
 
 These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as R-01 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
 
-1. (Row R-01) On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.
+1. (Row R-01) On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University. The General Counsel’s letter of May 2020 says that in it he asked for a further review of Epstein’s donations and a review of the circumstances of his appointment as a Visiting Fellow. The President’s own letter of May 2020 says he requested the full review in September, following a partial review of the donations.
    - The site classes this as: “Documented activity”.
    - It adds this caveat: The report gives the same date for the message and says the General Counsel then engaged outside counsel (p. 2).
    - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf

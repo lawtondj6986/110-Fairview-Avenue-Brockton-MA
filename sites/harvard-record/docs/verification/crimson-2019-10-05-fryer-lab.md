@@ -5,12 +5,12 @@
 **Source:** Harvard Closes Fryer’s Research Lab As Sanctions Take Effect
 **Publisher:** The Harvard Crimson  
 **Author:** Shera S. Avi-Yonah
-**Date:** 2019-10-05  
+**Date:** 2019-10-04  
 **Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2019/10/5/fryer-edlabs-closes/  
 **Status:** checked 2026-12-28
 
-**Note on this source:** Read in a saved copy on 28 December 2026. Date taken from the web address. Cited only for the Crimson’s sentences that Professor Fryer “has repeatedly denied the allegations” and did not respond to a request for comment; the first sentence goes on to give the Crimson’s own label for the allegations, which is not repeated on this site. Nothing else in the article is used.
+**Note on this source:** Read in a saved copy on 28 December 2026. Published 4 October 2019 according to the page’s metadata; the web address is dated 5 October 2019. Cited only for the Crimson’s sentences that Professor Fryer “has repeatedly denied the allegations” and did not respond to a request for comment; the first sentence goes on to give the Crimson’s own label for the allegations, which is not repeated on this site. Nothing else in the article is used.
 
 ## Before you start
 
@@ -22,7 +22,7 @@
 
 ### S-28 · Documented activity · graded A2
 
-> The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”.
+> The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 4 October 2019 it wrote again that he “has repeatedly denied the allegations”.
 
 Caveat that must travel with it: The Crimson’s own sentences in two news reports; neither quotes a denial or says when or where it was made. The second sentence goes on to give the Crimson’s own label for the allegations, which is not repeated here, and is followed by: “He did not respond to a request for comment on EdLabs’s closure or his current employment.” Harvard’s finding is at S-09, with his apology of 2021 in its caveat. No source read reports any connection between him and Jeffrey Epstein.
 
@@ -37,7 +37,7 @@ Also rests on: crimson-2019-07-10-fryer-leave
 
 **1. /campus-safety/**
 
-> On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that the Office for Dispute Resolution had “concluded that he engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment over the course of several years,” and had also documented behavior that was not sexual harassment but violated the Faculty’s professional conduct policy. Professor Fryer was placed on administrative leave for two years and his research lab was closed. The Crimson wrote that day: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”.
+> On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that the Office for Dispute Resolution had “concluded that he engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment over the course of several years,” and had also documented behavior that was not sexual harassment but violated the Faculty’s professional conduct policy. Professor Fryer was placed on administrative leave for two years and his research lab was closed. The Crimson wrote that day: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 4 October 2019 it wrote again that he “has repeatedly denied the allegations”.
 
 - [ ] Supported by the document as written.
 

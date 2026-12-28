@@ -58,11 +58,11 @@ figure.
 The same investigation reported other entries. Ledger G-19 records that, according to the Crimson,
 Harvard mailed Epstein annual endowment updates from December 2009 to November 2018, sent him
 campaign invitations in early 2013 and a campaign document in September 2014, and that the records
-do not show any new gift accepted from him [@crimson-2026-hms-rating]. Its caveat: one joint
-investigation.
+do not show that Harvard accepted any new gift from him after President Faust's 2008 decision to bar
+such gifts [@crimson-2026-hms-rating]. Its caveat: one joint investigation.
 
-These are mailings and invitations. They are not gifts, and the row ends with the same limit as
-D-08. The first edition of this example said the rating was "not a solicitation." The current caveat
+These are mailings and invitations. They are not gifts, and the row ends, like D-08, with a
+limit on gifts. The first edition of this example said the rating was "not a solicitation." The current caveat
 does not use that word, and this example no longer does. What the row supports is narrower and more
 exact: specific items were sent on specific dates, and no new gift is shown.
 

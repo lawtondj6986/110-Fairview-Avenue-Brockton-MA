@@ -120,9 +120,11 @@ Four things a reader sees are worked out when the site is built. None is typed o
   that restates it (`<State row="…" />`, `<Grade g="B2" row />`). A row with a higher grade whose claim or caveat
   opens with “Second-hand” prints “Second-hand in part”. The rule is `secondHandLabel()` in `src/lib/rows.ts`.
   A B2 claim must open with “Second-hand”.
-- **Listed, not read.** A source with no `checked` date that a ledger row lists is labelled “listed, not read”
+- **Listed, not read.** A source with neither a `checked` nor an `opened` date that a ledger row lists is labelled “listed, not read”
   beside the citation, and its own page heads the rows “Claims that list it”. A row may list such a source only
-  after at least one source that was read, and its caveat must say the document was not read.
+  after at least one source that was read, and its caveat must say the document was not read. `opened` is for a
+  source that was read for this site but whose statements still await a separate check: it prints “pending check”.
+  Remove it when `checked` is set (`verify:apply` does so).
 - **Row order.** The ledger references in an entry's “Where” list are sorted by series letter and number in the
   template (`sortRowIds`); the order in `claims: [...]` does not matter.
 
@@ -144,11 +146,11 @@ publisher's group, and what a correction corrected), and the figures for pairs c
     group (Harvard's own account), and so are MIT's and each government department's. A joint byline belongs to the
     outlet that published it. A report carried by another outlet belongs to the outlet that reported it. A legal text
     belongs to the body that made it. Student newspapers, Harvard Magazine and MIT Technology Review are groups of
-    their own. A source with no check date is not counted. The ledger prints "One publisher" under the sources of
+    their own. A source that was not read (no `checked` and no `opened` date) is not counted. The ledger prints "One publisher" under the sources of
     each such row and filters on it, and both downloads carry it as `onePublisher`. Never call the other rows
     confirmed or independent: several outlets may repeat one report.
   - *Copies.* Set `copyOn` on a source whose text was read on another publisher's site (AOL carrying Reuters, a law
-    school carrying a statute), and say so in its note. A saved copy of the publisher's own page is not a copy in
+    school carrying a statute), whether it carries `checked` or only `opened`, and say so in its note. A saved copy of the publisher's own page is not a copy in
     this sense. Where the copy is known not to be the whole text, set `copyIncomplete` to the words that say what it is.
   - *The report and its account.* `restsOnReportAndItsAccount` lists the rows that cite two publishers and rest, for
     what Harvard did, on the 2020 report alone. Its test names the rows: when a row joins or leaves the list, read it
@@ -156,12 +158,19 @@ publisher's group, and what a correction corrected), and the figures for pairs c
   - *No link.* A source without `url` must say in its note why no link is given.
   - *Corrections.* A `Correction` in `src/data/updates.ts` carries `about`: what it corrects, from the list in that
     file. Set it by reading the entry. Several are allowed.
-- **How AI tools were used** is one text, `aiDisclosure` in `src/config.ts`, printed on `/transparency/`, `/about/` and
+- **The switch for the words on AI.** `aiDisclosureApproved` in `src/config.ts` is the publisher's decision, and only the
+  publisher takes it. While it is `false`, every page, feed and data file shows the words on AI that the live site showed
+  on 28 December 2026 ("with the help of AI research tools"), `/transparency/` has no section on AI, and the update log
+  does not mention one. When it is `true`, the text below is printed everywhere. `scripts/check-dist.mjs` checks a build
+  against the constant, in either state: run `npm run check` after changing it. If the site has been published with
+  `false`, also add a new entry to the update log on the day it is turned on, saying what the pages now say, and take the
+  conditional sentences out of the two entries of 28 December 2026: they would otherwise date the statement too early.
+- **How AI tools were used** (once approved) is one text, `aiDisclosure` in `src/config.ts`, printed on `/transparency/`, `/about/` and
   `/methodology/`. Do not write a second version on a page. Do not say that a person has checked a statement unless
   one has and the record of it is kept. In the update log a "reader", a "review" or an "audit" means a pass made with
-  AI tools, and `/updates/` says so. A check date means compared with the text that was read, not with "the original".
+  AI tools, and `/updates/` says so once the text is approved. A check date means compared with the text that was read, not with "the original".
 - **Whether anyone was asked.** `askedForResponse` in `src/config.ts` is printed on `/responses/` and `/transparency/`. It
-  says that this site has asked nobody. Change it on the day the first right-of-reply letter is sent.
+  is a statement about this site's records, and must stay one: as far as they show, nobody named has been asked. Change it on the day the first right-of-reply letter is sent.
 - **`/responses/`** prints the `replies` of each entry in `src/data/named.ts`: `statement` (the person's or body's own),
   `for` (a spokesperson or lawyer) or `declined` (the source says that they declined). Set it by reading the entry,
   oldest first; a quotation must stand word for word in the entry. "Did not respond", "did not immediately respond"

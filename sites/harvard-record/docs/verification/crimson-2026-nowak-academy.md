@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### R-04 · Documented activity · graded A2
 
@@ -57,7 +57,18 @@ Also rests on: crimson-2026-raskin, raskin-2026, crimson-2026-rally-against-sexu
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+### R-18 · Documented activity · graded A2
+
+> The Crimson reported on 2 April 2026 that Alexandru Ioan Cuza University in Iași, Romania, said it was reviewing its 2010 decision to award Professor Nowak an honorary doctorate, after seven civic organizations called for it to be revoked, and that it had found no record of a formal relationship with the Program for Evolutionary Dynamics.
+
+Caveat that must travel with it: A review, not a finding. Professor Nowak did not respond to the Crimson’s request for comment for the article. The sources read do not report an outcome.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (6)
 
 **1. /program-for-evolutionary-dynamics/**
 
@@ -77,15 +88,21 @@ Also rests on: crimson-2026-raskin, raskin-2026, crimson-2026-rally-against-sexu
 
 - [ ] Supported by the document as written.
 
-**4. /program-for-evolutionary-dynamics/ (Timeline: March 2023)**
+**4. /program-for-evolutionary-dynamics/**
+
+> The same article reported that seven civic organizations in Romania had called on Alexandru Ioan Cuza University in Iași to revoke an honorary doctorate it awarded Professor Nowak in 2010; the Crimson says they cited “newly surfaced records”. The university said it was reviewing the 2010 decision and had found no record of a formal relationship with the Program. Professor Nowak did not respond to the Crimson’s request for comment for the article. A review is not a finding. This is the position as of 2 April 2026; the sources read for this page do not report an outcome.
+
+- [ ] Supported by the document as written.
+
+**5. /program-for-evolutionary-dynamics/ (Timeline: March 2023)**
 
 > Restrictions lifted, according to a department chair. In May 2023 the Crimson reported that a department chair had confirmed that Professor Nowak’s advising and research privileges were restored in March. The chair said: “I don’t remember the details, but essentially all sanctions have been lifted”. Faculty and University spokespeople and Professor Nowak declined to comment. The Crimson later reported that the underlying findings were not overturned.
 
 - [ ] Supported by the document as written.
 
-**5. /program-for-evolutionary-dynamics/ (Timeline: Late March 2026)**
+**6. /program-for-evolutionary-dynamics/ (Timeline: Late March 2026)**
 
-> Resignation from the Austrian Academy of Sciences. The Crimson reported on 2 April that Professor Nowak had resigned from the Academy the previous week, ending a 25-year affiliation, and that the Academy had said its ethics committee was nearing the end of an investigation into his membership. The Crimson wrote that by resigning he avoided “a formal recommendation on his status”; it reports no finding by the Academy. He did not respond to the Crimson’s request for comment for that article. This is the position as of 2 April 2026, the date of the article.
+> Resignation from the Austrian Academy of Sciences. The Crimson reported on 2 April that Professor Nowak had resigned from the Academy the previous week, ending a 25-year affiliation, and that the Academy had said its ethics committee was nearing the end of an investigation into his membership. The Crimson wrote that by resigning he avoided “a formal recommendation on his status”; it reports no finding by the Academy. He did not respond to the Crimson’s request for comment for that article. The same article reported that Alexandru Ioan Cuza University in Iași, Romania, said it was reviewing its 2010 decision to award him an honorary doctorate; a review is not a finding. This is the position as of 2 April 2026, the date of the article.
 
 - [ ] Supported by the document as written.
 

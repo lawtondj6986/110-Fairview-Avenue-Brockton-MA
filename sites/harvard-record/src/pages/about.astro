@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, aiDisclosure } from '../config';
+import { site, aiDisclosure, aiDisclosureApproved } from '../config';
 import { claims as ledgerRows } from '../data/claims';
 // Counted from the ledger.
 const b2 = ledgerRows.filter((c) => c.grade === 'B2').length;
@@ -36,9 +36,9 @@ const b2Words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
     responsible for its content and for every correction. The site carries no advertising and receives no funding
     from Harvard University or from any person or organisation discussed on it.
   </p>
-  <p>
+  {aiDisclosureApproved && <p>
     {aiDisclosure} <a href="/transparency/#ai">How AI tools were used</a>, and how to check a statement yourself.
-  </p>
+  </p>}
   <p>
     {site.correctionsEmail
       ? <Fragment>Corrections, responses for publication and legal notices can be sent to <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a>. They are read by the publisher.</Fragment>

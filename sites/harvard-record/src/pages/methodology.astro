@@ -6,7 +6,7 @@ import Callout from '../components/Callout.astro';
 import { grades, states, type Grade as G, type EvidenceState } from '../data/grades';
 import { sources } from '../data/sources';
 import { claims } from '../data/claims';
-import { aiDisclosure } from '../config';
+import { aiDisclosure, aiDisclosureApproved } from '../config';
 // Counted from the ledger, so that the sentence cannot fall out of step with it.
 const b2 = claims.filter((c) => c.grade === 'B2').map((c) => c.id);
 const numberWords = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
@@ -70,15 +70,22 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
   <ol>
     <li><strong>The original is fetched</strong> from the publisher’s own address and kept as text; where that address could not be opened and a copy published elsewhere was read instead, the register entry says so. A source that cannot be opened (a paywall, a site that refuses automated access, a dead link) is marked as such in the <a href="/sources/">source register</a>, and nothing is confirmed from it.</li>
     <li><strong>Each statement is compared with the text.</strong> Figures, dates, names and the strength of the wording must all match. For each statement compared, the check records a supporting passage from the source, and a program confirms that the passage appears word for word in the saved text.</li>
-    <li><strong>The comparison is repeated in a separate pass.</strong> A source is recorded as checked only when every statement resting on it has passed both passes. A claim is recorded as checked only when every source behind it has been.</li>
+    <li><strong>The comparison is repeated in a separate pass.</strong> A source is recorded as checked when the statements resting on it have passed both passes. A ledger row added or reworded after that is shown as not yet checked until it has been compared too. A claim is recorded as checked only when every source behind it has been.</li>
   </ol>
+  {aiDisclosureApproved
+    ? <>
+        <p>{aiDisclosure}</p>
+        <p>
+          Quotations were compared with the saved text of the source by a program, and again in one of those passes. None of
+          this is a substitute for a person opening the documents. <a href="/transparency/#ai">How AI tools were used</a> is set out apart.
+        </p>
+      </>
+    : <p>
+        The comparisons were made with the help of AI research tools, in separate passes, so that the pass that checks a statement is not the pass that wrote it. The publisher is responsible for the result and for every correction. Quotations were compared with the saved text of the source by a program, and again in a separate pass made with the help of AI research tools. This is careful
+        work, but it is not a substitute for a person opening the documents.
+      </p>}
   <p>
-    {aiDisclosure}
-  </p>
-  <p>
-    Quotations were compared with the saved text of the source by a program, and again in one of those passes. None of
-    this is a substitute for a person opening the documents. How AI tools were used, and
-    <a href="/transparency/#check">how to check a statement yourself</a>, are set out under
+    <a href="/transparency/#check">How to check a statement yourself</a> is set out under
     <a href="/transparency/">How solid is this record?</a>, with counts of what the record rests on. Current progress,
     including the sources that could not be opened, is on the <a href="/status/">verification status</a> page.
   </p>
@@ -91,7 +98,7 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
   </Callout>
   <h2 id="rules">Editorial rules</h2>
   <ul>
-    <li><strong>Public sources only.</strong> No leaked or private material. Two articles behind a paywall could be read only in part; the pages that use them say so in the sentence, and the status page lists them.</li>
+    <li><strong>Public sources only.</strong> The site holds no leaked or private documents. Some of the published reporting it cites describes documents that the outlet obtained and that were not officially released, such as records from Harvard’s development database; where that is so, the sentence names the outlet. Two articles behind a paywall could be read only in part; the pages that use them say so in the sentence, and the status page lists them.</li>
     <li><strong>No inference of coordination.</strong> Two facts side by side are not presented as connected unless a source connects them.</li>
     <li><strong>Denials and responses are included</strong> where one was found in the sources read. Some were missed and added later; the <a href="/updates/">update log</a> lists them.</li>
     <li><strong>Absence is stated as absence.</strong> “No record found” means we did not find one.</li>
@@ -101,9 +108,11 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
 
   <h2 id="searched">What was searched, and what was not</h2>
   <p>
-    Four searches were made on 22 and 23 December 2026 for anything this site had missed. Each is set out below in
-    the same order: the outlet, the period, how many items were searched, how many mention Jeffrey Epstein, how
-    many are now cited, and what the search did not cover. Opinion pieces were listed and were not used as sources
+    Five searches were made on 22 and 23 December 2026 for anything this site had missed. The first four went through
+    the articles of the Harvard Crimson, The Tech, Harvard Magazine and MIT News. Each is set out below in the same
+    order: the outlet, the period, how many items were searched, how many mention Jeffrey Epstein, how many are now
+    cited, and what the search did not cover. The <a href="#clintons-search">fifth</a> was a search by name for the page
+    on the Clintons, the Clinton Foundation and Harvard. Opinion pieces were listed and were not used as sources
     of fact. Each absence reported here is an absence in what was searched on that day. None is a statement that
     nothing has happened. A further search was made on 27 December 2026 for anything published since; it is set
     out at <a href="#sweep-6">6</a> below.
@@ -223,8 +232,9 @@ const primary = ['harvard-2020-report', 'bacow-2020', 'hm-2020-report', 'crimson
 
   <h2 id="updating">How the site is updated</h2>
   <p>
-    When a new public document appears, it is added to the register with a grade, the affected pages are revised, each
-    page’s “last reviewed” date is changed, and the change is recorded in the <a href="/updates/">update log</a>.
+    When a new public document appears, it is added to the register with a grade, the affected pages are revised,
+    and the change is recorded in the <a href="/updates/">update log</a>. A page’s “last reviewed” date is changed only
+    when the page has been read again against its sources, so a page can carry a change later than that date.
     Corrections follow the same path and are never made silently.
   </p>
 </Base>

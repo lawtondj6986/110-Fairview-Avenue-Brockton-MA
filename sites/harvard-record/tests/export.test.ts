@@ -124,8 +124,8 @@ test('sources.csv and the JSON files: the same lead, the old columns in the old 
   assert.match(bib, /\n% File built 2026-12-28\.\n/);
   assert.match(bib, /not a finding by this site/);
   assert.equal((bib.match(/^@misc\{/gm) ?? []).length, entries.length);
-  assert.match(bib, /note = \{Reliability grade A[12]; checked \d{4}-\d{2}-\d{2}\}/);
-  if (entries.some(([, s]) => !s.checked)) assert.match(bib, /note = \{Reliability grade [AB][12]; not yet checked\}/);
+  assert.match(bib, /note = \{Harvard Public Record Project: reliability grade A[12]; checked \d{4}-\d{2}-\d{2}\}/);
+  if (entries.some(([, s]) => !s.checked)) assert.match(bib, /note = \{Harvard Public Record Project: reliability grade [AB][12]; not yet checked\}/);
 });
 
 test('csvCell quotes only when needed and doubles embedded quotes', () => {
@@ -162,7 +162,12 @@ test('toBibtex builds a well-formed entry and omits missing fields', () => {
   assert.match(out, /title = \{\{A \\& B\}\}/);
   assert.match(out, /year = \{2020\}/);
   assert.match(out, /url = \{https:\/\/example\.org\/x\}/);
-  assert.match(out, /note = \{Reliability grade A1\}/);
+  assert.match(out, /note = \{Reliability grade A1\}/, 'without a check date the grade is the reader’s own, so the project is not named');
+  // The standard styles print howpublished for @misc and not organization, so the publisher is in both.
+  assert.match(out, /howpublished = \{Pub\}/);
+  assert.match(out, /organization = \{Pub\}/);
+  assert.match(out, /\n  month = may,\n  date = \{2020-05-01\}/, 'the month is BibTeX’s own word, without braces');
+  assert.doesNotMatch(toBibtex('y', { title: 'T', publisher: 'P', date: '2020', grade: 'A1' }), /month|date =/);
   assert.doesNotMatch(out, /author/);
   assert.match(out, /\n\}$/);
 });

@@ -158,18 +158,27 @@ const bibAuthors = (a: string): string => /;|\([^)]*,/.test(a)
   ? `{${bibEscape(a)}}`
   : bibEscape(a.replace(/, (Associated Press|MIT News Office)$/, '').replace(/,? and |, /g, ' and '));
 
-/** With `opts.checked` (a date, or null for a source not yet checked) the note says when the source was checked; the citation tool leaves it out. */
+const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+
+/**
+ * With `opts.checked` (a date, or null for a source not yet checked) the note says whose grade it is and when the source was
+ * checked; the citation tool leaves it out, because there the grade is the reader's own. The publisher is given twice:
+ * the standard BibTeX styles print `howpublished` for @misc and not `organization`, which reference managers read.
+ */
 export function toBibtex(id: string, s: BibSource, opts?: { checked: string | null }): string {
-  const year = s.date?.slice(0, 4);
+  const [, year, month] = s.date?.match(/^(\d{4})(?:-(\d\d))?/) ?? [];
   const fields: [string, string | undefined][] = [
     ['title', `{${bibEscape(s.title)}}`],
     ['author', s.author ? bibAuthors(s.author) : undefined],
+    ['howpublished', bibEscape(s.publisher)],
     ['organization', bibEscape(s.publisher)],
     ['year', year],
+    ['month', month && MONTHS[Number(month) - 1]],
+    ['date', month && s.date],
     ['url', s.url],
-    ['note', `Reliability grade ${s.grade}${opts ? (opts.checked ? `; checked ${opts.checked}` : `; ${NOT_CHECKED}`) : ''}`],
+    ['note', opts ? `Harvard Public Record Project: reliability grade ${s.grade}; ${opts.checked ? `checked ${opts.checked}` : NOT_CHECKED}` : `Reliability grade ${s.grade}`],
   ];
-  const body = fields.filter(([, v]) => v).map(([k, v]) => `  ${k} = {${v}}`).join(',\n');
+  const body = fields.filter(([, v]) => v).map(([k, v]) => (k === 'month' ? `  month = ${v}` : `  ${k} = {${v}}`)).join(',\n');
   return `@misc{${id},\n${body}\n}`;
 }
 

@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (13)
+## Ledger claims resting on this source (15)
 
 ### A-11 · Documented activity · graded A2
 
@@ -57,7 +57,7 @@ Also rests on: cnn-2026-donations
 
 ### H-18 · Documented activity · graded A2
 
-> On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted, and added that he had announced that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.
+> On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted, and added that he had announced that he would retire at the end of the academic year; the same day the Crimson reported that Harvard had placed Professor Martin Nowak on paid leave and that the Faculty of Arts and Sciences would conduct a formal investigation.
 
 Caveat that must travel with it: Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. In a statement to the Boston Globe, in its article of 25 February 2026, he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”
 
@@ -124,7 +124,7 @@ Also rests on: ihe-2026-names, cnn-2026-donations
 
 > The Boston Globe reported, from the Justice Department files, that starting in 2013 Epstein arranged two international consulting projects for Summers and that one of Epstein’s foundations paid a $14,000 airfare for a 2014 trip; Summers declined to answer the Globe’s questions.
 
-Caveat that must travel with it: The Globe wrote that it is unclear how much Summers stood to make. This rests on one outlet’s reading of documents this site has not examined.
+Caveat that must travel with it: The Globe wrote that it is unclear how much Summers stood to make. The article gives figures proposed in emails; it mentions invoices, “including money that went to Summers’ firm”, and does not say how much was paid for the projects. This rests on one outlet’s reading of documents this site has not examined.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -183,7 +183,29 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (26)
+### N-47 · Documented activity · graded A2
+
+> The Boston Globe reported in February 2026, from the Justice Department files, that in a November 2014 email exchange about Elisa New’s project Epstein asked Lawrence Summers, her husband, whether Harvard would accept his donation, and that Summers suggested funding options outside Harvard, writing that even “asking will generate much discussion and people who don’t like Lisa and me will go to town.”
+
+Caveat that must travel with it: One newspaper’s reading of released emails, which were not read for this site. The Globe reported that Summers declined to answer its questions about his financial and personal relationship with Epstein. The sources checked do not say that the $500,000 contribution discussed in 2014 was made (N-15). Professor New’s statements are at N-16.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### H-56 · Documented activity · graded A2
+
+> The Boston Globe reported on 25 February 2026 that Claudine Gay, a former president of Harvard, told it: “It is past time for the university to address what we’ve all learned on these matters in the last few months”.
+
+Caveat that must travel with it: Her view, not a finding. She made the remark the day before the article, and on 25 February Harvard announced the steps recorded at R-06 and N-09. The Globe reported that a Harvard spokesperson declined to answer its questions about employees’ relationships with Epstein but said officials were moving “expeditiously” to review the files to determine what actions are warranted.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (27)
 
 **1. /document-releases/**
 
@@ -199,7 +221,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **3. /document-releases/**
 
-> The Boston Globe reported, from the Justice Department files, that starting in 2013 Epstein arranged two international consulting projects for Summers, one concerning Mongolia and one concerning Kazakhstan, and that Summers’s university staff worked with Epstein’s assistants on travel and billing. The Globe wrote that it was “unclear how much Summers stood to make” on the projects. It also reported that documents show one of Epstein’s foundations paid a $14,000 airfare for a 2014 trip by Summers to Kazakhstan. The Globe reported that Summers declined to answer its questions about his financial and personal relationship with Epstein.
+> The Boston Globe reported, from the Justice Department files, that starting in 2013 Epstein arranged two international consulting projects for Summers, one concerning Mongolia and one concerning Kazakhstan, and that Summers’s university staff worked with Epstein’s assistants on travel and billing. The Globe wrote that it was “unclear how much Summers stood to make” on the projects. It reported that, according to an email, he could have earned up to $100,000 a year on an advisory council for the Mongolian president, and that for the Kazakhstan work Epstein suggested a price of “3-5 million per year”, though it is “not clear how much would have gone to Summers.” These are figures proposed in emails; the article mentions invoices, “including money that went to Summers’ firm”, and does not say how much was paid for the projects. It reported that in one email about the Kazakhstan project Summers mentioned the involvement of a “Harvard team”; it does not say who that was, or whether any Harvard body took part. It also reported that documents show one of Epstein’s foundations paid a $14,000 airfare for a 2014 trip by Summers to Kazakhstan. The Globe reported that Summers declined to answer its questions about his financial and personal relationship with Epstein.
 
 - [ ] Supported by the document as written.
 
@@ -271,71 +293,77 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **15. /harvard-reviews/**
 
+> The Boston Globe reported on 25 February 2026 that Claudine Gay, a former president of Harvard who as Dean had announced the 2021 sanctions on Professor Nowak, told it the day before: “It is past time for the university to address what we’ve all learned on these matters in the last few months”. That is her view, not a finding. On 25 February Harvard announced the steps set out under What was announced on 25 February 2026 . The Globe reported that a Harvard spokesperson declined to answer its questions about employees’ relationships with Epstein but said officials were moving “expeditiously” to review the files to determine what actions are warranted.
+
+- [ ] Supported by the document as written.
+
+**16. /harvard-reviews/**
+
 > Who ran it Harvard’s General Counsel, one attorney from her office, and outside counsel (Foley Hoag). “The University.” Harvard has not said who is conducting it.
 
 - [ ] Supported by the document as written.
 
-**16. /**
+**17. /**
 
-> The Boston Globe reported in February 2026 that authorities have not accused any Harvard employee of wrongdoing in relation to Epstein’s crimes. None of the sources read for the DNA record reports a shared genetic database, a research output or an operating program relating the DNA-related items; those sources do not themselves address the question. Appearing in a released document, or on this site, is not evidence of wrongdoing.
-
-- [ ] Supported by the document as written.
-
-**17. /program-for-evolutionary-dynamics/**
-
-> On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct. An investigation is not a finding. Harvard Magazine reported on 27 February 2026 that he “is not accused of committing any crimes.” No outcome is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). In a statement to the Boston Globe on 25 February 2026, answering that newspaper’s questions about material in the released files, he wrote: “I had no knowledge of his crimes”.
+> The Boston Globe reported in February 2026 that authorities have not accused any Harvard employee of wrongdoing in relation to Epstein’s crimes. The DNA record covers several items, among them a payment for sequencing, an enrolment in the Personal Genome Project and orders of test kits. CNN describes that project as a “public global database of genetic information from volunteers”. None of the sources read for the DNA record reports a separate database, a research output or an operating program that joins the items. Appearing in a released document, or on this site, is not evidence of wrongdoing.
 
 - [ ] Supported by the document as written.
 
 **18. /program-for-evolutionary-dynamics/**
 
-> The Crimson reported that Professor Nowak “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties, including his private island and his ranch in Santa Fe. He did not immediately respond to the Crimson’s request for comment. CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million. The Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.
+> On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct. An investigation is not a finding. Harvard Magazine reported on 27 February 2026 that he “is not accused of committing any crimes.” No outcome is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). In a statement to the Boston Globe on 25 February 2026, answering that newspaper’s questions about material in the released files, he wrote: “I had no knowledge of his crimes”.
 
 - [ ] Supported by the document as written.
 
 **19. /program-for-evolutionary-dynamics/**
 
-> CNN wrote: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” It reported that Professor Nowak did not reply to its requests for comment, and that he had “expressed regret for helping develop the relationship between Harvard and Epstein”. In a statement to the Boston Globe on 25 February 2026, answering that newspaper’s questions about material in the released files, he wrote: “I had no knowledge of his crimes”. He added: “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” The Globe reported that, on his friendship with Epstein after the conviction, he said a spiritual adviser had told him he was morally obligated to forgive someone who has served a prison sentence.
+> The Crimson reported that Professor Nowak “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties, including his private island and his ranch in Santa Fe. He did not immediately respond to the Crimson’s request for comment. CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million. The Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.
 
 - [ ] Supported by the document as written.
 
 **20. /program-for-evolutionary-dynamics/**
 
-> On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to its request for comment for that article of 25 February 2026. The Boston Globe reported the same day, in its own words, that a Harvard spokesperson said the investigation “would follow established procedures for misconduct investigations, which allow professors to make a formal response to allegations.” Inside Higher Ed reported on 10 March 2026 that the University “will arrange for another professor to teach his one spring-term class on evolutionary dynamics.” Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above . No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
+> CNN wrote: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” It reported that Professor Nowak did not reply to its requests for comment, and that he had “expressed regret for helping develop the relationship between Harvard and Epstein”. In a statement to the Boston Globe on 25 February 2026, answering that newspaper’s questions about material in the released files, he wrote: “I had no knowledge of his crimes”. He added: “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” The Globe reported that, on his friendship with Epstein after the conviction, he said a spiritual adviser had told him he was morally obligated to forgive someone who has served a prison sentence.
 
 - [ ] Supported by the document as written.
 
 **21. /program-for-evolutionary-dynamics/**
 
+> On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to its request for comment for that article of 25 February 2026. The Boston Globe reported the same day, in its own words, that a Harvard spokesperson said the investigation “would follow established procedures for misconduct investigations, which allow professors to make a formal response to allegations.” Inside Higher Ed reported on 10 March 2026 that the University “will arrange for another professor to teach his one spring-term class on evolutionary dynamics.” Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above . No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
+
+- [ ] Supported by the document as written.
+
+**22. /program-for-evolutionary-dynamics/**
+
 > The sources read for this page do not describe any collection or testing of DNA at the Program. The Boston Globe’s article of 25 February 2026 calls the Program Professor Nowak’s “genetics lab”; it does not describe any such work there.
 
 - [ ] Supported by the document as written.
 
-**22. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
+**23. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
 
 > Nowak placed on paid leave a second time. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson’s report of that day says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. It reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
 
 - [ ] Supported by the document as written.
 
-**23. /harvard-medical-school/ (Timeline: 2010 to 2015)**
+**24. /harvard-medical-school/ (Timeline: 2010 to 2015)**
 
 > $2 million from introduced donors. Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein had introduced provided $2 million to support Professor Church’s work. It says the donors denied that Epstein directed their donations to Harvard, and that its review did not reveal anything to establish that the money came from Epstein. The report does not give the date of the gift; it quotes a Medical School development email of 17 December 2014 about “this gift”, and the Boston Globe places the gift in 2014.
 
 - [ ] Supported by the document as written.
 
-**24. /harvard-medical-school/ (Timeline: February to May 2026)**
+**25. /harvard-medical-school/ (Timeline: February to May 2026)**
 
 > Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or the physician arising from these documents.
 
 - [ ] Supported by the document as written.
 
-**25. /harvard-reviews/ (Timeline: 25 February 2026)**
+**26. /harvard-reviews/ (Timeline: 25 February 2026)**
 
-> A resignation, a planned retirement and a paid leave are announced. Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted. It said in addition that he had announced that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes.”
+> A resignation, a planned retirement and a paid leave are announced. Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted. It said in addition that he had announced that he would retire at the end of the academic year. The Crimson reported the same day that Harvard had placed Professor Nowak on paid leave and that the Faculty of Arts and Sciences would conduct a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes.”
 
 - [ ] Supported by the document as written.
 
-**26. /comparison/ (Institutional response; Harvard)**
+**27. /comparison/ (Institutional response; Harvard)**
 
 > Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; no outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 

@@ -7,6 +7,7 @@
  *   - the non-affiliation notice is visible
  *   - every citation link lands on a reference, and every reference links back
  *   - the navigation opens on a phone, the timeline filter works, glossary filter and search work
+ *   - the ledger filter knows the other form of a name, and a filtered list says on paper that it is part of a list
  *   - text and background keep readable contrast for body copy
  * Run after `npm run build`:
  *
@@ -127,6 +128,22 @@ for (const [label, viewport] of [['phone', { width: 390, height: 800 }], ['deskt
     const hits = await page.locator('[data-term]:visible').count();
     if (!(hits > 0 && hits < terms)) fail(label, `glossary filter showed ${hits} of ${terms}`);
   }
+
+  current = '/ledger/ (filter)';
+  await page.goto(base + '/ledger/');
+  const claimsShown = async (q) => {
+    await page.fill('#lf-q', q);
+    await page.waitForTimeout(400);
+    return page.locator('[data-claim]:visible').count();
+  };
+  if (await page.locator('.lf-print').count()) fail(label, 'the ledger prints a filter note with no filter set');
+  const [larry, lawrence, quoted, plain] = [await claimsShown('Larry Summers'), await claimsShown('Lawrence Summers'), await claimsShown('"capacity rating"'), await claimsShown('capacity rating')];
+  if (!(lawrence > 0 && larry >= lawrence)) fail(label, `ledger filter: ${larry} rows for "Larry Summers", ${lawrence} for "Lawrence Summers"`);
+  if (!(plain > 0 && quoted === plain)) fail(label, `ledger filter: ${quoted} rows for a quoted phrase, ${plain} without the marks`);
+  await page.emulateMedia({ media: 'print' });
+  const note = page.locator('.lf-print');
+  if (!(await note.isVisible().catch(() => false)) || !/^Filtered list: \d+ of \d+ claims printed/.test(await note.textContent())) fail(label, 'a filtered ledger prints without saying that it is filtered');
+  await page.emulateMedia({ media: null });
 
   current = '/search/';
   await page.goto(base + '/search/?q=clery');

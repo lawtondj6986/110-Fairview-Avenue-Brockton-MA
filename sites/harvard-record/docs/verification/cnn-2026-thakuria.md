@@ -46,7 +46,7 @@ Caveat that must travel with it: CNN’s statement is about payment, not perform
 
 > CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
 
-Caveat that must travel with it: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”. CNN states that he “is not accused of any wrongdoing”.
+Caveat that must travel with it: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”, and: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes”. He also told CNN that early discussions about Epstein potentially funding research “never materialized” (G-13). CNN states that he “is not accused of any wrongdoing”.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -55,9 +55,9 @@ Caveat that must travel with it: CNN reports that the hospital “has no record 
 
 ### G-10 · Nothing on record · graded A2
 
-> None of the sources read for the DNA and genetics page reports a shared genetic database, a research output or an operating programme relating the DNA-related items listed there.
+> CNN describes the Personal Genome Project as a “public global database of genetic information from volunteers”. None of the sources read for the DNA and genetics page reports a separate database, a research output or an operating programme that joins the DNA-related items listed there.
 
-Caveat that must travel with it: A statement of absence across the sources read; the sources do not themselves address the question.
+Caveat that must travel with it: A statement of absence across the sources read, some of which were read only in part. Three of the items listed concern the Personal Genome Project itself: a budget line, Epstein’s enrolment and the cell lines.
 
 Also rests on: sfgate-2026-kits
 
@@ -94,7 +94,7 @@ Caveat that must travel with it: The physician said early discussions about fund
 
 > CNN reported that emails between the physician (named at G-05), Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.
 
-Caveat that must travel with it: CNN does not say whether results were delivered.
+Caveat that must travel with it: CNN does not say whether results were delivered. It reported that Epstein at one point became annoyed at delays and threatened to report the physician to his superiors if results did not come quickly. CNN states that the physician “is not accused of any wrongdoing”; his statement is at G-05.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -125,7 +125,7 @@ Also rests on: sfgate-2026-kits
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (31)
+## Sentences on the site that cite this source (32)
 
 **1. /comparison/**
 
@@ -265,49 +265,55 @@ Also rests on: sfgate-2026-kits
 
 - [ ] Supported by the document as written.
 
-**24. /harvard-medical-school/ (Timeline: February 2014)**
+**24. /**
+
+> The Boston Globe reported in February 2026 that authorities have not accused any Harvard employee of wrongdoing in relation to Epstein’s crimes. The DNA record covers several items, among them a payment for sequencing, an enrolment in the Personal Genome Project and orders of test kits. CNN describes that project as a “public global database of genetic information from volunteers”. None of the sources read for the DNA record reports a separate database, a research output or an operating program that joins the items. Appearing in a released document, or on this site, is not evidence of wrongdoing.
+
+- [ ] Supported by the document as written.
+
+**25. /harvard-medical-school/ (Timeline: February 2014)**
 
 > A funding proposal from a physician. CNN reported that a physician who was then a senior doctor at Massachusetts General Hospital sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes. The physician told CNN that early discussions about Epstein funding research “never materialized”. CNN states that he “is not accused of any wrongdoing”.
 
 - [ ] Supported by the document as written.
 
-**25. /harvard-medical-school/ (Timeline: June 2014)**
+**26. /harvard-medical-school/ (Timeline: June 2014)**
 
 > The invoice and a $2,000 cheque. CNN reported that the physician sent an invoice with an initial $2,000: $1,000 to sequence the exome and $1,000 to sequence fibroblasts. Epstein’s staff sent a $2,000 cheque the same day, and the physician confirmed a cheque for that amount. CNN reported that the full breadth of the projects on the invoice would have cost $193,400, and did not find a record of payment beyond the $2,000. The physician told CNN he regrets not having known more about Epstein’s background and crimes.
 
 - [ ] Supported by the document as written.
 
-**26. /harvard-medical-school/ (Timeline: February to May 2026)**
+**27. /harvard-medical-school/ (Timeline: February to May 2026)**
 
 > Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or the physician arising from these documents.
 
 - [ ] Supported by the document as written.
 
-**27. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School and the Personal Genome Project)**
+**28. /comparison/ (Epstein’s own money after the conviction; Harvard Medical School and the Personal Genome Project)**
 
 > No gifts to Harvard after the conviction, by the 2020 report (p. 3). CNN reported a $2,000 cheque in June 2014 to a Massachusetts General Hospital physician for sequencing, which the physician confirmed; CNN wrote that the physician is not accused of any wrongdoing.
 
 - [ ] Supported by the document as written.
 
-**28. /comparison/ (Access; Harvard Medical School and the Personal Genome Project)**
+**29. /comparison/ (Access; Harvard Medical School and the Personal Genome Project)**
 
 > Meetings, calls and email with Professor Church; enrolment in the Personal Genome Project, by the physician’s statement to CNN. Professor Church apologised in 2019 for meetings and phone calls with Epstein, telling STAT: “I certainly apologize for my poor awareness and judgment”.
 
 - [ ] Supported by the document as written.
 
-**29. /comparison/ (DNA activity; Harvard Medical School and the Personal Genome Project)**
+**30. /comparison/ (DNA activity; Harvard Medical School and the Personal Genome Project)**
 
 > STAT wrote that some of the documents in the Justice Department release “revealed” that, as part of the Personal Genome Project, “cell lines containing Epstein’s DNA had been created in 2013”; that was read in the part of the article STAT shows without a subscription, and the rest was not read. CNN reported a June 2014 invoice that included $2,000 for exome and fibroblast sequencing, paid by cheque, and further proposals for which CNN found no record of payment.
 
 - [ ] Supported by the document as written.
 
-**30. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
+**31. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
 > Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. CNN reported that Harvard did not respond when asked whether the review includes Professor Church. No finding had been reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
-**31. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
+**32. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
 
 > Harvard’s 2020 report and the President’s message, for the gifts; STAT’s 2019 interview with Professor Church; the Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them; and the Crimson and Harvard Magazine on Harvard’s second review.
 

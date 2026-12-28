@@ -23,7 +23,7 @@
 
 > Harvard’s web page on denaming proposals says the initial review considers whether a gift or other legal agreement bears on the ability to dename, that a submission “contrary to legal obligations” does not go to full review, and that in such cases the Office of the President and Provost “will provide an explanation to the party or parties making the request.”
 
-Caveat that must travel with it: A description of the process in general, last updated on 27 August 2025, before the Wexner proposal was filed. It is not an account of that request, and the sources checked do not show what the submitters were told.
+Caveat that must travel with it: A description of the process in general, last updated on 27 August 2025, before the Wexner proposal was filed. It is not an account of that request. What the submitters said they were told is at P-06.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -34,7 +34,7 @@ Caveat that must travel with it: A description of the process in general, last u
 
 **1. /donors-and-community/**
 
-> The process in Harvard’s own words. Harvard’s web page on denaming proposals, which says it was last updated on 27 August 2025, lists among the points the initial review considers: “Whether there is a gift or other legal agreement that bears upon the ability to dename.” It says a submission does not go forward to full review if, among other reasons, it “is contrary to legal obligations”. It also says: “In cases where requests do not move forward to full review, the Office of the President and Provost will provide an explanation to the party or parties making the request.” The page describes the process in general. It is dated before the Wexner proposal was filed and does not mention it. The submitters’ statement that they were given no explanation of the legal obligations is reported above ; the two statements are set side by side here, and the sources checked do not show what the Office of the President told the submitters.
+> The process in Harvard’s own words. Harvard’s web page on denaming proposals, which says it was last updated on 27 August 2025, lists among the points the initial review considers: “Whether there is a gift or other legal agreement that bears upon the ability to dename.” It says a submission does not go forward to full review if, among other reasons, it “is contrary to legal obligations”. It also says: “In cases where requests do not move forward to full review, the Office of the President and Provost will provide an explanation to the party or parties making the request.” The page describes the process in general. It is dated before the Wexner proposal was filed and does not mention it. The submitters’ statement that they were given no explanation of the legal obligations is reported above . One of them, a professor, told the Crimson: “The contact I received from the President’s office didn’t explain the reasoning, it just said that it had been determined that they can’t legally dename the building”. A student who backed the proposal said that the message was a four-sentence e-mail. The sources read record no answer from Harvard to those statements.
 
 - [ ] Supported by the document as written.
 

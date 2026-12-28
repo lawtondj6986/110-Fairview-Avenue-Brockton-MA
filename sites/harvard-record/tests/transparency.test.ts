@@ -5,7 +5,8 @@ import { claims } from '../src/data/claims.ts';
 import { sources } from '../src/data/sources.ts';
 import { updates, correctionKinds } from '../src/data/updates.ts';
 import { publisherGroupOf, publisherGroups } from '../src/data/publishers.ts';
-import { aiDisclosure, askedForResponse, site } from '../src/config.ts';
+import { aiDisclosure, aiDisclosureApproved, askedForResponse, site } from '../src/config.ts';
+import { isUnread } from '../src/lib/rows.ts';
 import { rowPublishers, onePublisher, onePublisherRows, readingOf, citesHarvardReview, restsOnHarvardAlone, correctionsByKind, groupOf, restsOnReportAndItsAccount } from '../src/lib/basis.ts';
 import { claimsCsv, claimsJson } from '../src/lib/export.ts';
 import { research } from '../src/data/research.ts';
@@ -67,8 +68,8 @@ test('one publisher: the ledger page prints the mark from the rule, and the scri
 test('sources: a note that says the text was carried by AOL or republished sets copyOn, and copyOn is set on nothing unread', () => {
   for (const [id, s] of Object.entries(sources)) {
     const note = s.note ?? '';
-    if (s.checked && (/carried by AOL|in a copy carried by|as AOL carries/i.test(note) || /republish|excerpt of a STAT|\(Associated Press\)|published by the U\.S\. Equal/.test(s.publisher) || /aol\.com/.test(s.url ?? ''))) assert.ok(s.copyOn, `${id}: the text was read on another site, and copyOn is not set`);
-    if (s.copyOn) assert.ok(s.checked, `${id}: copyOn on a source that was not read`);
+    if (!isUnread(s) && (/carried by AOL|in a copy carried by|as AOL carries/i.test(note) || /republish|excerpt of a STAT|\(Associated Press\)|published by the U\.S\. Equal/.test(s.publisher) || /aol\.com/.test(s.url ?? ''))) assert.ok(s.copyOn, `${id}: the text was read on another site, and copyOn is not set`);
+    if (s.copyOn) assert.ok(!isUnread(s), `${id}: copyOn on a source that was not read`);
   }
   const all = Object.values(sources);
   const count = (r: string) => all.filter((s) => readingOf(s) === r).length;
@@ -144,7 +145,13 @@ test('AI disclosure: one text, printed on the three pages, that claims no person
   assert.match(aiDisclosure, /drafted.*research.*comparisons.*AI tools, at the direction of the publisher, who is responsible for it\./);
   assert.match(aiDisclosure, /No person is known to have compared any statement on this site with its source\.$/);
   for (const p of ['transparency', 'about', 'methodology', 'status', 'index', 'responses', 'open-questions']) {
-    assert.doesNotMatch(read(`src/pages/${p}.astro`), /human[- ](reviewed|checked|verified)|independently (checked|verified) by|with the help of AI/i, p);
+    assert.doesNotMatch(read(`src/pages/${p}.astro`), /human[- ](reviewed|checked|verified)|independently (checked|verified) by/i, p);
+    // The earlier words on AI may stand only as what a page prints while the statement is not approved.
+    if (/with the help of AI|the help of AI/.test(read(`src/pages/${p}.astro`))) assert.match(read(`src/pages/${p}.astro`), /aiDisclosureApproved\s*\?/, p);
   }
+  // Every mention of the statement, on any page, depends on the publisher's decision. The built site is checked by scripts/check-dist.mjs.
+  for (const p of ['pages/transparency', 'pages/about', 'pages/methodology', 'pages/status', 'pages/index', 'pages/ledger', 'pages/start', 'pages/briefing', 'pages/updates', 'layouts/Base']) assert.match(read(`src/${p}.astro`), /aiDisclosureApproved (?:&&|\?)|aiDisclosureApproved\n\s*\?/, p);
+  const log = JSON.stringify(updates);
+  for (const words of ['made with AI tools', 'how AI tools were used', 'No person is known', 'no person is known']) assert.equal(log.includes(words), aiDisclosureApproved && words !== 'No person is known', words);
   if (!site.correctionsEmail) assert.match(read('src/pages/transparency.astro'), /This site has no contact address yet/);
 });

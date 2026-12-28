@@ -13,11 +13,15 @@ export interface Source {
   publisher: string;
   author?: string;
   date?: string; // ISO: YYYY, YYYY-MM or YYYY-MM-DD
-  url?: string;
+    url?: string;
+  /** A copy of the same document, where the copy and not the original address was read. */
+  copy?: { url: string; label: string };
   grade: Grade;
   topic: 'Harvard' | 'HMS and genetics' | 'Donors' | 'MIT' | 'U.S. Virgin Islands' | 'Law and background' | 'Campus safety';
   note?: string;
   checked?: string;
+  /** The day it was opened and read for this site, where the statements resting on it have not yet been checked in a separate pass. Remove it when `checked` is set. */
+  opened?: string;
   /** Why the original could not be opened when checking was attempted (paywall, refused automated access, dead link). */
   unreadable?: string;
   /**
@@ -38,6 +42,7 @@ export const sources: Record<string, Source> = {
     author: 'Diane E. Lopez, Harvard University Vice President and General Counsel; Ara B. Gershengorn, Harvard University Attorney; Martin F. Murphy, Foley Hoag LLP',
     date: '2020-05',
     url: 'https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf',
+    copy: { url: 'https://s3.amazonaws.com/s3.documentcloud.org/documents/6880926/HarvardEpsteinReport.pdf', label: 'Open the copy read for this site (PDF, posted by the Boston Globe on DocumentCloud)' },
     grade: 'A1',
     topic: 'Harvard',
     note: '27 pages. The title page is dated May 2020 and names three authors; Harvard released the report on 1 May 2020. Read in full on 22 December 2026, footnotes included, in the copy posted by the Boston Globe on DocumentCloud (https://s3.amazonaws.com/s3.documentcloud.org/documents/6880926/HarvardEpsteinReport.pdf). Harvard’s own address for the report, given above, could not be opened: it refuses automated readers. Page references on this site are to the report’s own page numbers, which run from the title page as page 1.',
@@ -85,7 +90,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Used on /before-2008/ only for its two quotations from the 2020 report. Contains an internal error on the date of the first leave; not used for that.',
+    note: 'Cited on /program-for-evolutionary-dynamics/ and /harvard-reviews/ for its count of how often Professor Nowak’s name appears in the released files, its account of the 2013 request to the Dean, its statement that the sanctions were lifted in 2023, and its statements that the reasons for the second leave were not disclosed and that he is not accused of committing any crimes. Also cited in the ledger, including beside the 2020 report, from which it quotes. Contains an internal error on the date of the first leave; not used for that.',
     checked: '2026-12-18',
   },
   'crimson-2026-nowak-academy': {
@@ -239,6 +244,17 @@ export const sources: Record<string, Source> = {
     topic: 'Harvard',
     note: 'Page title: “Harvard’s Epstein ties run deep, lead to Summers’ resignation”. The text read is marked “This story has been updated”.',
     checked: '2026-12-18',
+  },
+  'globe-2026-raskin': {
+    title: 'Top Democrat has new questions for Harvard over school’s ties with Epstein',
+    publisher: 'The Boston Globe',
+    author: 'Travis Andersen',
+    date: '2026-06-17',
+    url: 'https://www.bostonglobe.com/2026/06/17/metro/raskin-letter-harvard-epstein-ties/',
+    grade: 'A2',
+    topic: 'Harvard',
+    note: 'Cited for what Harvard’s spokesperson told the Globe on the day of Representative Raskin’s letter, and for the statement about the 2020 report that the Globe quotes. The Globe does not date that statement.',
+    checked: '2026-12-28',
   },
   'crimson-2025-poetry': {
     title: 'PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release',
@@ -471,7 +487,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Cited only for the committee’s request and Mr Dershowitz’s response. The article also repeats a withdrawn allegation that this site does not report. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.',
+    note: 'Cited only for the committee’s request, Mr Dershowitz’s response, and the Crimson’s statement that he was never charged with wrongdoing related to Epstein. The article also repeats a withdrawn allegation that this site does not report. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.',
     checked: '2026-12-18',
   },
   'hm-2025-summers': {
@@ -659,7 +675,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2019/4/19/epstein-donation-hasty-pudding/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Cited on /before-2008/ only for the phrase “pledged donations of up to $30 million”, which describes a pledge, not a gift.  Also cited, from 28 December 2026, for the sentence that the Hasty Pudding Institute’s chair and other representatives did not respond to multiple requests for comment; that use had its second, separate read on 28 December 2026.',
+    note: 'Cited on /before-2008/ only for the phrase “pledged donations of up to $30 million”, which describes a pledge, not a gift. Cited on /donors-and-community/ for the gifts from Gratitude America of $50,000 to the Hasty Pudding and $110,000 to Verse Video Education, and for the statement that Professor New declined to comment on the second. Also cited, from 28 December 2026, for the sentence that the Hasty Pudding Institute’s chair and other representatives did not respond to multiple requests for comment; that use had its second, separate read on 28 December 2026. Also cited for its account of changes to the Institute’s 2018 donors page in April 2019.',
     checked: '2026-12-18',
   },
   'crimson-2025-faculty-reax': {
@@ -681,7 +697,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/2/1/epstein-hillel-donations/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Used for the 2010–11 solicitations and Hillel’s statement. The article relays a second-hand allegation about a deceased former dean that this site does not repeat.',
+    note: 'Used for the 2010–11 solicitations and Hillel’s statement, for its account of the $2 million donation from Mr Wexner in 1991 and of Epstein’s own $50,000, and for the year of Mr Rosovsky’s death. The article relays a second-hand allegation about a deceased former dean that this site does not repeat.',
     checked: '2026-12-18',
   },
   'crimson-2026-wexner-reacts': {
@@ -956,11 +972,12 @@ export const sources: Record<string, Source> = {
   'techreview-2020-mit': {
     title: 'Eight revelations from MIT’s Jeffrey Epstein report',
     publisher: 'MIT Technology Review',
+    author: 'Angela Chen',
     date: '2020-01-10',
     url: 'https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/',
     grade: 'A2',
     topic: 'MIT',
-    note: 'Byline and date do not appear in the text as fetched; the date is from the URL.',
+    note: 'The byline and the date, 10 January 2020, are printed on the page and match its metadata.',
     checked: '2026-12-18',
   },
   'tech-2026-mit': {
@@ -1009,6 +1026,15 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'Press release of the committee minority. A1 for what it says; its assertions are not findings.',
     checked: '2026-12-18',
+  },
+  'hjd-2026-12-23-incoming-chair': {
+    title: '[Press release of 23 December 2026, cited only for its description of Representative Raskin as the committee’s incoming chair]',
+    publisher: 'U.S. House Committee on the Judiciary, Democrats',
+    date: '2026-12-23',
+    grade: 'A1',
+    topic: 'Harvard',
+    note: 'Cited only for Mr Raskin’s role. The headline and the web address are not given because they concern matters outside this site’s subject; the release can be found by its publisher and date. It does not mention Harvard.',
+    checked: '2026-12-28',
   },
   'cnn-2025-11-13-estate-documents': {
     title: 'What’s inside the thousands of Epstein estate documents released by House committee',
@@ -1232,9 +1258,9 @@ export const sources: Record<string, Source> = {
     author: 'Wyeth Renwick, Nirja J. Trivedi, and Annabel M. Yu',
     date: '2025-09-30',
     url: 'https://www.thecrimson.com/article/2025/9/30/epstein-harvard-emails-bloomberg/',
-    grade: 'B2',
+    grade: 'A2',
     topic: 'HMS and genetics',
-    note: 'Second-hand: the Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox. The Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. Used only for a budget line described alongside a 2006 email, as stated intent. The source does not date the budget.',
+    note: 'The Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox is second-hand: the Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. That account is used only for a budget line described alongside a 2006 email, as stated intent, and the ledger row on it is graded B2; the source does not date the budget. The article is graded A2 for what the Crimson reports itself: a statement Howard Gardner wrote to it, and that Professor Church and a University spokesperson did not respond to its requests for comment. Other emails the article relays are not set out on this site.',
     checked: '2026-12-22',
   },
   'tech-2020-goodwin-procter': {
@@ -1245,7 +1271,7 @@ export const sources: Record<string, Source> = {
     url: 'https://thetech.com/2020/01/10/goodwin-procter-report',
     grade: 'A2',
     topic: 'MIT',
-    note: 'MIT’s student newspaper on the Goodwin Procter report, with quotations from it. Used for the report’s wording “collective and significant errors in judgment”.',
+    note: 'MIT’s student newspaper on the Goodwin Procter report, with quotations from it. Used for the report’s wording “collective and significant errors in judgment”, and for what a member of the Executive Committee said about the second law firm.',
     checked: '2026-12-22',
   },
   'tech-2020-lloyd-denies': {
@@ -1433,6 +1459,18 @@ export const sources: Record<string, Source> = {
     topic: 'Law and background',
     note: 'CNN’s account of a report issued by the chair of the House Oversight Committee. The report itself was not read. CNN’s article does not mention Harvard.',
     checked: '2026-12-22',
+  },
+  'nbc-2026-11-10-oversight-report-doj-reply': {
+    title: 'House GOP report on Jeffrey Epstein rips Justice Department, urges further investigation',
+    publisher: 'NBC News',
+    author: 'Dareh Gregorian',
+    date: '2026-11-10',
+    url: 'https://www.aol.com/articles/house-republican-report-jeffrey-epstein-192100000.html',
+    grade: 'A2',
+    topic: 'Law and background',
+    note: 'An NBC News report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it; NBC News’s own page was not read. Cited only for the Justice Department’s statement in reply to the report by the chair of the House Oversight Committee. The report itself was not read. The article does not mention Harvard.',
+    checked: '2026-12-28',
+    copyOn: 'AOL',
   },
   'globe-2026-epstein-veto-override-ap': {
     title: 'Rebuke of Trump’s Epstein veto is a preview how his influence may wane as a lame duck',
@@ -1780,7 +1818,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Date taken from the web address; the page as read carries no date. A profile written in 2003, before the 2006 charges, resting on friends of Epstein and on two unnamed sources; University officials did not return calls and Epstein declined to comment. One faculty member it names is not carried on this site.',
+    note: 'Date taken from the web address; the page as read carries no date. A profile written in 2003, before the 2006 charges, resting on friends of Epstein and on two unnamed sources; University officials did not return calls and Epstein declined to comment. One faculty member it describes is cited without her name, for Epstein’s membership of a program committee.',
     checked: '2026-12-22',
   },
   'crimson-2003-people-in-news': {
@@ -1846,7 +1884,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Used for David Gergen’s account of an approach to the Kennedy School, the University spokesperson’s statement, the description of the 2003 commitment as a pledge, the dating of the Hillel gift and the 2006 charge, and one statement by Professor Dershowitz about the years before 2006. Other parts of the article are not carried on this site.  Also cited, from 28 December 2026, for the sentence reporting what Henry Rosovsky wrote in an e-mail about seminars, and for the sentence that an assistant for Lawrence Summers declined to comment; that use had its second, separate read on 28 December 2026.',
+    note: 'Used for David Gergen’s account of an approach to the Kennedy School, the University spokesperson’s statement, the description of the 2003 commitment as a pledge, the dating of the Hillel gift and the 2006 charge, and one statement by Professor Dershowitz about the years before 2006. Other parts of the article are not carried on this site.  Also cited, from 28 December 2026, for the sentence reporting what Henry Rosovsky wrote in an e-mail about seminars, and for the sentence that an assistant for Lawrence Summers declined to comment; that use had its second, separate read on 28 December 2026. Also cited for what a professor, not named on this site, wrote about Epstein’s place on an advisory board around 1998 and his funding of her research.',
     checked: '2026-12-22',
   },
   'mit-2019-reif-letter-0822': {
@@ -1890,8 +1928,19 @@ export const sources: Record<string, Source> = {
     url: 'https://news.mit.edu/2020/faq-fact-finding-report-jeffrey-epstein-0110',
     grade: 'A1',
     topic: 'MIT',
-    note: 'MIT’s own questions and answers about the Goodwin Procter report. It is not the report, which was not read. Used for the $850,000 total, for MIT’s statement about the “disqualified” coding, and for what MIT says of the law firm’s earlier work with it and its experience.',
+    note: 'MIT’s own questions and answers about the Goodwin Procter report. It is not the report, which was not read. Used for the $850,000 total, for MIT’s statement about the “disqualified” coding, for what MIT says of the law firm’s earlier work with it and its experience, for the recusals and the second law firm, and for the reasons MIT gives for the time the work took.',
     checked: '2026-12-22',
+  },
+  'mit-2022-campus-visitors-report': {
+    title: 'MIT Working Group on Campus Visitors and Safety: Final Report',
+    publisher: 'Massachusetts Institute of Technology',
+    author: 'MIT Working Group on Campus Visitors and Safety',
+    date: '2022-12-02',
+    url: 'https://orgchart.mit.edu/system/files/reports/visitors-and-safety_0.pdf',
+    grade: 'A1',
+    topic: 'MIT',
+    note: 'The working group’s own report, 18 pages, posted on MIT’s organization chart site. Used for its recommendations on campus visitors. It does not show which were carried out.',
+    checked: '2026-12-28',
   },
   'mit-2020-reif-letter-0110': {
     title: 'Letter from President Reif: Learning from the facts and taking action',
@@ -3226,11 +3275,11 @@ export const sources: Record<string, Source> = {
     title: 'Harvard Closes Fryer’s Research Lab As Sanctions Take Effect',
     publisher: 'The Harvard Crimson',
     author: 'Shera S. Avi-Yonah',
-    date: '2019-10-05',
+    date: '2019-10-04',
     url: 'https://www.thecrimson.com/article/2019/10/5/fryer-edlabs-closes/',
     grade: 'A2',
     topic: 'Campus safety',
-    note: 'Read in a saved copy on 28 December 2026. Date taken from the web address. Cited only for the Crimson’s sentences that Professor Fryer “has repeatedly denied the allegations” and did not respond to a request for comment; the first sentence goes on to give the Crimson’s own label for the allegations, which is not repeated on this site. Nothing else in the article is used.',
+    note: 'Read in a saved copy on 28 December 2026. Published 4 October 2019 according to the page’s metadata; the web address is dated 5 October 2019. Cited only for the Crimson’s sentences that Professor Fryer “has repeatedly denied the allegations” and did not respond to a request for comment; the first sentence goes on to give the Crimson’s own label for the allegations, which is not repeated on this site. Nothing else in the article is used.',
     checked: '2026-12-28',
   },
   'crimson-2022-02-04-comaroff-lawyers': {
@@ -3391,6 +3440,17 @@ export const sources: Record<string, Source> = {
     grade: 'A2',
     topic: 'Donors',
     note: 'An ABC News report, as carried by AOL. The date is the date AOL posted it; ABC News’s own page was not read, and the AOL page gives no lead byline. The headline and the web address are not given because they concern matters outside this site’s subject; the article can be found by its publisher and date. Cited only for two sentences of his that it quotes from the transcript, and for its report that he said his interactions with Epstein were limited to business and that he never witnessed Epstein commit a crime. The transcript was not read. The article does not mention MIT or Harvard, and nothing else in it is used.',
+    checked: '2026-12-28',
+    copyOn: 'AOL',
+  },
+  'abc-2026-07-21-dershowitz-committee': {
+    title: 'Comer calls it ‘unacceptable’ after Alan Dershowitz rejects Epstein panel appearance',
+    publisher: 'ABC News',
+    date: '2026-07-21',
+    url: 'https://www.aol.com/articles/comer-calls-unacceptable-alan-dershowitz-155724000.html',
+    grade: 'A2',
+    topic: 'Harvard',
+    note: 'An ABC News report, as carried by AOL, whose page as read gives no byline; ABC’s own page and the committee’s letter were not read. Cited only for the scheduling of the interview, the chair’s request and what Mr Dershowitz told ABC News. The article does not mention Harvard.',
     checked: '2026-12-28',
     copyOn: 'AOL',
   },

@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/2/1/epstein-hillel-donations/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Used for the 2010–11 solicitations and Hillel’s statement. The article relays a second-hand allegation about a deceased former dean that this site does not repeat.
+**Note on this source:** Used for the 2010–11 solicitations and Hillel’s statement, for its account of the $2 million donation from Mr Wexner in 1991 and of Epstein’s own $50,000, and for the year of Mr Rosovsky’s death. The article relays a second-hand allegation about a deceased former dean that this site does not repeat.
 
 ## Before you start
 
@@ -24,7 +24,7 @@
 
 > The Crimson reported, from Justice Department emails, that former leaders of Harvard Hillel solicited donations from Epstein in 2010 and 2011; Hillel’s executive director said it regretted the contact and had since revised its ethics standards.
 
-Caveat that must travel with it: The article does not report that any gift resulted. Hillel’s executive director said that those involved had not been affiliated with Hillel “for over a decade”. On the 1990s building gift, Hillel’s executive director said in 2019 that it was donated by Mr Wexner and his wife and facilitated by Epstein (P-33); Crimson articles give $2 million in 1991 and a $3.6 million building completed in 1994.
+Caveat that must travel with it: The article does not report that any gift resulted. Hillel’s executive director said that those involved had not been affiliated with Hillel “for over a decade”. The article also reports that Henry Rosovsky, a former dean of the Faculty of Arts and Sciences who died in 2022, was scheduled to meet Epstein at least four times in Cambridge between 2011 and 2013, and that he e-mailed Epstein after a meeting of April 2012; apart from that meeting it does not say which of the scheduled meetings took place, it records no comment made for him, and the records were not seen. On the 1990s building gift, Hillel’s executive director said in 2019 that it was donated by Mr Wexner and his wife and facilitated by Epstein (P-33); Crimson articles give $2 million in 1991 and a $3.6 million building completed in 1994.
 
 Also rests on: crimson-2019-wexner-hillel
 
@@ -105,7 +105,7 @@ Also rests on: crimson-2003-mogul-donor, crimson-2018-epstein-ties, crimson-2019
 
 **8. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
-> A donation for Harvard Hillel’s building. The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year. Mr Wexner did not respond to the Crimson’s request for comment in September 2019.
+> A donation for Harvard Hillel’s building. The Crimson’s accounts of this gift differ. In 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction”, and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift. In 2018 it gave the year as 1990. On 12 September 2019 it reported a statement by Harvard Hillel’s executive director: Epstein “facilitated” the gift, which “was donated by the Wexners”; the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991; and Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment for that article. The Crimson wrote in 2019 that Epstein was Mr Wexner’s financial adviser at the time of the gift. In 2026 it reported that Epstein arranged a $2 million donation from Mr Wexner for the building in 1991. The accounts still differ on the year.
 
 - [ ] Supported by the document as written.
 

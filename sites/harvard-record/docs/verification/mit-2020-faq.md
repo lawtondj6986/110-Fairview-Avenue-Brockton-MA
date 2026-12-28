@@ -10,7 +10,7 @@
 **Original:** https://news.mit.edu/2020/faq-fact-finding-report-jeffrey-epstein-0110  
 **Status:** checked 2026-12-22
 
-**Note on this source:** MIT’s own questions and answers about the Goodwin Procter report. It is not the report, which was not read. Used for the $850,000 total, for MIT’s statement about the “disqualified” coding, and for what MIT says of the law firm’s earlier work with it and its experience.
+**Note on this source:** MIT’s own questions and answers about the Goodwin Procter report. It is not the report, which was not read. Used for the $850,000 total, for MIT’s statement about the “disqualified” coding, for what MIT says of the law firm’s earlier work with it and its experience, for the recusals and the second law firm, and for the reasons MIT gives for the time the work took.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (6)
 
 ### M-15 · Documented activity · graded A1
 
@@ -46,13 +46,26 @@ Also rests on: tech-2019-ito-resigns
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### M-25 · Documented activity · graded A1
+
+> MIT’s president wrote on 9 September 2019: “Last Saturday, we retained the law firm Goodwin Procter to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” He wrote that the firm had been asked to explore all donations received by MIT, including “any donations that may have been received at the direction of Jeffrey Epstein”, and that such an investigation “will take time, on the order of a month.” MIT News reported on 31 October 2019 that the firm had told the Executive Committee of the MIT Corporation that its work in conducting interviews and reviewing documents “is nearly complete”. MIT published the findings on 10 January 2020.
+
+Caveat that must travel with it: MIT’s own statements about how its review was set up and how it stood on two dates. “Last Saturday” was 7 September 2019. The letter says the firm “will report back to me and to the Executive Committee of the MIT Corporation, MIT’s governing board.” It calls the work “this independent investigation”. The letter is dated by its page’s metadata and printed date; its web address ends in 0910. MIT’s explanation of the interval is the Executive Committee’s statement, quoted in MIT’s news release, that the work took four months, “longer than what was initially expected”, and that “the process expanded as new facts were found.” Its FAQ gives further reasons, among them the schedules of former employees and the privacy of those named.
+
+Also rests on: mit-2019-reif-letter-0909, mit-2019-updates-1031, mit-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ### M-30 · Documented activity · graded A2
 
 > The Tech reported, of MIT’s faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.”
 
-Caveat that must travel with it: A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The FAQ does not mention the faculty meeting. Nothing else in the article is used. The date is the one printed under the byline.
+Caveat that must travel with it: A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The same answer says that soon afterwards the Executive Committee of the MIT Corporation engaged a second law firm, Paul Weiss, which had “no prior relationship with MIT”, and that the Committee felt that firm’s “independence from the Institute was valuable.” The FAQ also says that MIT’s president and the Executive Vice President “recused themselves from the Executive Committee’s oversight of the fact-finding”, and that in October 2019 the chair of the Corporation, who had spoken with Joi Ito about Epstein, “recused himself as well”. The Tech reported on 10 January 2020 that a member of the Executive Committee said Paul Weiss assisted Goodwin Procter by “providing counsel and insight in the investigation and interpretation of the findings.” The FAQ does not mention the faculty meeting. Nothing else in the article on the faculty meeting is used. The date is the one printed under the byline.
 
-Also rests on: tech-2019-faculty-meeting, mit-2019-reif-letter-0909
+Also rests on: tech-2019-faculty-meeting, mit-2019-reif-letter-0909, tech-2020-goodwin-procter
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -72,7 +85,20 @@ Also rests on: techreview-2019-09-12-disqualified-interview, techreview-2019-09-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+### M-43 · Documented activity · graded A1
+
+> MIT’s news release says the Goodwin Procter report “draws upon 73 interviews with 59 individuals, as well as a review of more than 610,000 emails and documents”.
+
+Caveat that must travel with it: MIT’s own statement about the review it commissioned; the report itself was not read. Harvard’s 2020 report counts more than 40 individuals interviewed and more than 250,000 pages of documents. One counts pages and the other emails and documents, so the two are not like for like.
+
+Also rests on: mit-2020-report, harvard-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (7)
 
 **1. /comparison/**
 
@@ -88,17 +114,29 @@ Also rests on: techreview-2019-09-12-disqualified-interview, techreview-2019-09-
 
 **3. /donor-pathways/**
 
-> The Tech reported, of the faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.” The article gives no detail of those connections and does not say who raised the concerns. It records no response from the firm or from MIT on the point. A reported concern is not a finding. MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The FAQ does not mention the faculty meeting.
+> MIT’s president wrote to the MIT community on 9 September 2019: “Last Saturday, we retained the law firm Goodwin Procter to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” That Saturday was 7 September 2019. He wrote that the firm had been asked “to explore all donations received by MIT, both those that came directly from Jeffrey Epstein and his associated foundations, and any donations that may have been received at the direction of Jeffrey Epstein”, and that the investigation would also cover “who at MIT may have been aware of the donations.” The firm was to report to him and to the Executive Committee of the MIT Corporation. He called the work “this independent investigation”, and wrote that it “will take time, on the order of a month.” MIT News, which is MIT’s own news office, reported on 31 October 2019 that the firm had told the Executive Committee that its work in conducting interviews and reviewing documents “is nearly complete”. MIT published the findings on 10 January 2020. The Executive Committee said in its statement that day that the fact-finding had taken four months, “longer than what was initially expected”, and that “the process expanded as new facts were found.” MIT’s FAQ adds that many interviews were with former employees whose schedules had to be accommodated, that time was needed for the privacy of those named once the committee had decided to release the report in full, and that the committee did not want to release it during final examinations or the holidays.
 
 - [ ] Supported by the document as written.
 
-**4. /comparison/ (What was done with the money; MIT)**
+**4. /donor-pathways/**
+
+> The Tech reported, of the faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.” The article gives no detail of those connections and does not say who raised the concerns. It records no response from the firm or from MIT on the point. A reported concern is not a finding. MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The same answer says that soon afterwards the Executive Committee of the MIT Corporation engaged a second law firm, Paul Weiss, which had “no prior relationship with MIT”, and that the Committee felt that firm’s “independence from the Institute was valuable.” The FAQ also says that because the fact-finding “was likely to uncover facts both about President Reif and his direct reports”, the firm reported both to him and to the Executive Committee; that he and the Executive Vice President, who sat on that committee by virtue of their offices, “recused themselves from the Executive Committee’s oversight of the fact-finding”; and that in October 2019 the chair of the Corporation, who had spoken with the Media Lab’s former director, Joi Ito, about Epstein, “recused himself as well”. The FAQ does not mention the faculty meeting. The Tech reported on 10 January 2020 that a member of the Executive Committee said Paul Weiss assisted Goodwin Procter by “providing counsel and insight in the investigation and interpretation of the findings.”
+
+- [ ] Supported by the document as written.
+
+**5. /comparison/ (How the 2020 review was carried out; MIT)**
+
+> By the law firm Goodwin Procter, retained by MIT’s general counsel. The firm reported to the president and to the Executive Committee of the MIT Corporation. MIT’s news release says the 61-page report “draws upon 73 interviews with 59 individuals, as well as a review of more than 610,000 emails and documents”. MIT’s FAQ says the firm “has worked with the Institute in the past”, that the Executive Committee also engaged a second firm, Paul Weiss, with “no prior relationship with MIT”, and that the president recused himself from the committee’s oversight of the fact-finding. Harvard’s report counts pages and MIT’s release counts emails and documents, so the two figures are not like for like.
+
+- [ ] Supported by the document as written.
+
+**6. /comparison/ (What was done with the money; MIT)**
 
 > President Reif wrote on 22 August 2019: “we will commit an amount equal to the funds MIT received from any Epstein foundation to an appropriate charity that benefits his victims or other victims of sexual abuse.” He then put the total at approximately $800,000; the review found $850,000. On 27 January 2020 MIT announced that it had selected four nonprofits “to receive gifts totaling $850,000”. MIT’s review of the year, published on 22 December 2020, says: “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”.
 
 - [ ] Supported by the document as written.
 
-**5. /comparison/ (What this column rests on; MIT)**
+**7. /comparison/ (What this column rests on; MIT)**
 
 > Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters of 2019 and 2020 and MIT’s announcements, as published by MIT News; and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.
 

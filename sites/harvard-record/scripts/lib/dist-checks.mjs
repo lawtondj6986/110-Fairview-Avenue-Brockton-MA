@@ -201,3 +201,45 @@ export function shareCardProblems(pages, subject, built) {
   }
   return problems;
 }
+
+// ------------------------------------------------------------------------------------------- (g) AI wording
+
+/** The words the site used before the longer statement was written, and where each page that speaks of the comparisons has them. */
+export const AI_EARLIER = 'with the help of AI research tools';
+export const AI_EARLIER_PAGES = { 'index.html': 2, 'methodology/index.html': 2, 'status/index.html': 1 };
+export const AI_STATEMENT_PAGES = ['transparency/index.html', 'about/index.html', 'methodology/index.html'];
+/** A headline in the source register that contains the letters. */
+const AI_HEADLINES = /Oil, Lawsuits, AI: Inside/g;
+const AI_LOG = /^updates(\/index\.html|\.xml)$/;
+
+/**
+ * The site follows aiDisclosureApproved in src/config.ts. `files` is [path, text] for every page, feed and data file.
+ * Not approved: the only words about AI are the earlier ones, in their old places, and nothing links to a statement or
+ * says who did not compare what. Approved: the statement is on its three pages, and the earlier words stand only in
+ * old entries of the update log.
+ */
+export function aiWordingProblems(files, approved, statement) {
+  const problems = [];
+  const plain = (t) => decode(t.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ');
+  const count = (t, s) => t.split(s).length - 1;
+  const seen = new Map(files.map(([p, t]) => [p, { raw: t, text: plain(t) }]));
+  for (const [where, { raw, text }] of seen) {
+    const bad = (msg) => problems.push({ where, msg });
+    if (approved) {
+      if (!AI_LOG.test(where) && text.includes(AI_EARLIER)) bad(`still says “${AI_EARLIER}”, though the statement on AI tools is approved`);
+      continue;
+    }
+    const other = text.replaceAll(AI_EARLIER, '').replace(AI_HEADLINES, '').match(/.{0,40}(?:\bAI\b|[Aa]rtificial intelligence|[Ll]anguage model).{0,40}/);
+    if (other) bad(`words about AI that the publisher has not approved: “${other[0]}”`);
+    if (/\bid="ai"|\/transparency\/#ai/.test(raw)) bad('has or links to the section on AI tools, which is not approved');
+    const person = text.match(/no person (?:is known to have|has) (?:compared|made|checked)|does not mean a journalist|a person opening the cited documents/i);
+    if (person) bad(`says what the approved statement alone may say: “${person[0]}”`);
+  }
+  const need = approved ? Object.fromEntries(AI_STATEMENT_PAGES.map((p) => [p, 1])) : AI_EARLIER_PAGES;
+  for (const [p, n] of Object.entries(need)) {
+    const got = count(seen.get(p)?.text ?? '', approved ? statement : AI_EARLIER);
+    if (got !== n) problems.push({ where: p, msg: `carries the ${approved ? 'statement on AI tools' : `words “${AI_EARLIER}”`} ${got} time(s); expected ${n}` });
+  }
+  if (approved && !/\bid="ai"/.test(seen.get('transparency/index.html')?.raw ?? '')) problems.push({ where: 'transparency/index.html', msg: 'has no section with the id “ai”' });
+  return problems;
+}

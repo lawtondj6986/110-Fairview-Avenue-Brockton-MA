@@ -55,7 +55,7 @@
 
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1.5rem; }
 /* Small screens with the contents bar pinned to the top: a section linked to lands below it. */
-@media (max-width: 61.99rem) { html.js:has(.toc) { scroll-padding-top: 4.25rem; } }
+@media (max-width: 61.99rem) { html.js:has(.toc) { scroll-padding-top: 3.75rem; } }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 
 body {
@@ -145,6 +145,11 @@ small, .small { font-size: 0.875rem; }
 .nav summary, .lbl-l { display: none; }
 /* Record pages that are not in the full header row: shown in the phone menu only. */
 @media (min-width: 62rem) { .nav .nav-more { display: none; } }
+/* The full row fits on one line from 62rem only with slightly smaller type and gaps. */
+@media (min-width: 62rem) and (max-width: 71.99rem) {
+  .nav { font-size: 0.8125rem; }
+  .nav ul { column-gap: 0.8rem; }
+}
 /* The strapline is one line where it fits; on a narrow phone it is set on two lines on purpose. */
 .wordmark .strap span { font-size: inherit; }
 @media (max-width: 30rem) {
@@ -198,6 +203,7 @@ small, .small { font-size: 0.875rem; }
 .crumbs [aria-current] { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .eyebrow { font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.75rem; font-weight: 600; }
 .lede { font-size: 1.2em; line-height: 1.5; color: var(--ink); max-width: 62ch; }
+@media (max-width: 39.99rem) { .lede { font-size: 1.08em; } }
 .meta { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
 .meta li { margin: 0; min-width: 0; } /* min-width so a long unbroken word wraps inside the item instead of widening the page */
 .meta b { color: var(--ink); font-weight: 600; }
@@ -231,6 +237,10 @@ small, .small { font-size: 0.875rem; }
 .toc ol a:hover { color: var(--link); text-decoration: underline; }
 /* The section being read: a bar and a tint, not colour alone. */
 .toc ol a[aria-current] { border-left-color: var(--accent); background: var(--tint); }
+/* The subheadings of the section being read. */
+.toc li > ol { display: none; margin: 0 0 0.3rem 0.8rem; border-left: 0; font-size: 0.95em; }
+.toc li:has([aria-current]) > ol { display: block; }
+.toc li:has(li [aria-current]) > a { font-weight: 600; }
 .toc-cols ol { border-left: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(3.6rem, 1fr)); }
 .toc-cols ol a { padding-left: 0.5rem; font-variant-numeric: tabular-nums; }
 .toc-cols li:last-child { grid-column: 1 / -1; }
@@ -244,9 +254,11 @@ small, .small { font-size: 0.875rem; }
 }
 @media (max-width: 61.99rem) {
   /* A bar that stays at the top of a phone screen; it opens over the text and closes when a section is chosen. */
-  .js .toc { position: sticky; top: 0.5rem; z-index: 3; box-shadow: 0 1px 6px rgb(0 0 0 / 0.08); }
+  .js .toc { position: sticky; top: 0; z-index: 3; margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); border-inline: 0; border-radius: 0; box-shadow: 0 1px 6px rgb(0 0 0 / 0.08); }
   .js .toc details[open] { max-height: 65vh; overflow-y: auto; }
 }
+/* A phone held sideways has too little height for a bar that stays. */
+@media (max-height: 30rem) and (max-width: 61.99rem) { .js .toc { position: static; } }
 .to-top {
   position: fixed; right: 0.75rem; bottom: 0.75rem; z-index: 4; display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.95rem;
   font-family: var(--sans); font-size: 0.8rem; font-weight: 600; text-decoration: none;
@@ -261,17 +273,14 @@ small, .small { font-size: 0.875rem; }
 sup.cite { font-family: var(--sans); font-size: 0.68em; line-height: 0; font-weight: 600; margin-left: 0.1em; white-space: nowrap; }
 sup.cite a { text-decoration: none; padding: 0.1em 0.2em; border-radius: 2px; }
 sup.cite a:hover, sup.cite a:focus-visible { background: var(--tint); text-decoration: underline; }
-sup.cite.seq { margin-left: -0.12em; }
-sup.cite.seq::before { content: ','; color: var(--muted); margin-right: 0.1em; }
+sup.cite.seq { margin-left: 0; }
+/* The comma belongs to the number before it, so a run that wraps never starts a line with a comma. */
+sup.cite:has(+ wbr + .seq) a::after { content: ','; color: var(--muted); }
 /* In table cells, where markers sit close together, each marker is a 24px by 24px target. The lines of a cell are
    set at least 24px apart, so the targets on neighbouring lines do not overlap. The negative margins keep the box
    from adding to the height of its line, and the number stays where a raised number sits. */
 :is(td, th):has(sup.cite) { line-height: max(1.45em, 24px); }
 :is(td, th) sup.cite a { display: inline-block; box-sizing: border-box; min-width: 24px; height: 24px; line-height: 14px; padding: 0 0.2em 10px; margin-block: -6px -18px; text-align: center; }
-/* The comma moves inside the target before it, so that it sits against its number. */
-:is(td, th) sup.cite.seq { margin-left: 0; }
-:is(td, th) sup.cite.seq::before { content: none; }
-:is(td, th) sup.cite:has(+ wbr + .seq) a::after { content: ','; color: var(--muted); }
 /* A grade badge is taller than a line of cell text. Where markers follow one and may wrap beneath it, the lines are set further apart. */
 td:has(> .grade ~ sup.cite) { line-height: 1.9; }
 
@@ -340,6 +349,14 @@ tbody tr:last-child > * { border-bottom: 0; }
 /* A table whose long column headings may wrap, so that it fits the page instead of scrolling. */
 table.fit thead th { white-space: normal; }
 @media (min-width: 48rem) { table.fit { table-layout: fixed; } table.fit thead th:first-child { width: 13%; } }
+/* The comparison table is many screens tall: its header row stays in view. The wrapper must not scroll, or the header would stick to it and not to the window. */
+@media screen and (min-width: 64rem) {
+  .table-wrap:has(> table.cmp) { overflow-x: visible; }
+  table.cmp { border-collapse: separate; border-spacing: 0; }
+  table.cmp thead th { position: sticky; top: 0; z-index: 2; }
+  /* A back-link from the references stops below the header, not under it. */
+  table.cmp tbody a { scroll-margin-top: 4rem; }
+}
 
 /* A table of counts (class "num"): figures in columns of equal width, set to the right in tabular figures, with
    headings that may wrap. A set of such tables under one caption sits in figure.num-fig. Where a heading spans two
@@ -608,7 +625,9 @@ ol.briefing li { padding: 0.8rem 0; border-bottom: 1px solid var(--rule); margin
 ol.briefing p { margin: 0; }
 .b-claim { font-size: 1.02rem; }
 .b-meta { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; align-items: center; font-family: var(--sans); font-size: 0.8rem; margin-top: 0.35rem !important; }
-.b-caveat { font-size: 0.9rem; color: var(--muted); margin-top: 0.3rem !important; }
+/* As in the ledger: the limits and the response are set in the same size and colour as the claim. */
+.b-caveat { font-size: 1.02rem; margin-top: 0.35rem !important; }
+.b-caveat b { font-family: var(--sans); font-size: 0.78rem; font-weight: 600; }
 .print-btn { font: inherit; font-weight: 600; cursor: pointer; padding: 0.45rem 0.9rem; margin-right: 0.75rem; border: 1px solid var(--fill); border-radius: 4px; background: var(--fill); color: var(--on-fill); }
 
 /* ---------- Status meters ---------- */

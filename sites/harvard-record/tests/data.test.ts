@@ -348,7 +348,7 @@ test('meta description: the non-affiliation sentence comes first, and a long des
 
 test('the Clintons page: its ledger rows are checked against checked sources, none is an official finding, and the page keeps its limits', () => {
   const rows = claims.filter((c) => c.page === '/clintons-and-harvard/');
-  assert.equal(rows.length, 27);
+  assert.equal(rows.length, 28);
   for (const c of rows) {
     assert.match(c.id, /^C-\d{2}$/, c.id);
     assert.equal(c.topic, 'Clintons and Harvard', c.id);

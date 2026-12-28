@@ -21,7 +21,18 @@ export const site = {
 };
 
 /**
- * How AI tools were used. Printed word for word on /transparency/, /about/ and /methodology/, so that the three pages
+ * THE PUBLISHER DECIDES THIS. Whether the publisher has approved the longer statement below on how AI tools were used.
+ *   false  every page, feed and download carries the AI wording that the site had before the statement was written
+ *          (“made with the help of AI research tools”) and nothing more: /transparency/ has no section on AI, no page
+ *          links to one, and the update log does not mention one.
+ *   true   the statement is printed on /transparency/, /about/ and /methodology/, and every page that speaks of the
+ *          comparisons says that they were made with AI tools and links to it.
+ * Nothing else has to change with it. `node scripts/check-dist.mjs` checks the built site against the value set here.
+ */
+export const aiDisclosureApproved: boolean = false;
+
+/**
+ * How AI tools were used. Used only where aiDisclosureApproved is true. Printed word for word on /transparency/, /about/ and /methodology/, so that the three pages
  * cannot come to say different things (tests/transparency.test.ts). No page says that a person has compared a
  * statement with its source, because none is known to have done so. Change it here if that changes.
  */
@@ -38,8 +49,8 @@ export const askedForResponse =
 
 export const nav = [
   { href: '/', label: 'Overview' },
-  { href: '/program-for-evolutionary-dynamics/', label: 'PED', long: 'Program for Evolutionary Dynamics' },
-  { href: '/harvard-medical-school/', label: 'HMS', long: 'Harvard Medical School and the Personal Genome Project' },
+  { href: '/program-for-evolutionary-dynamics/', label: 'Evolutionary Dynamics', long: 'Program for Evolutionary Dynamics' },
+  { href: '/harvard-medical-school/', label: 'Medical School', long: 'Harvard Medical School and the Personal Genome Project' },
   { href: '/donor-pathways/', label: 'Donor pathways', long: 'Donors Epstein introduced: what the reviews found' },
   { href: '/harvard-reviews/', label: 'Reviews', long: 'Harvard’s reviews of its Epstein connections' },
   { href: '/document-releases/', label: '2025–26 releases', long: 'The 2025–26 document releases: affiliates named and responses' },
@@ -71,5 +82,5 @@ export const recordOrder: { href: string; label: string; long: string }[] = [
   byHref('/dna-genetics/'),
   byHref('/campus-safety/'),
   byHref('/comparison/'),
-  { href: '/clintons-and-harvard/', label: 'Clintons and Harvard', long: 'Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources read show and do not show' },
+  { href: '/clintons-and-harvard/', label: 'Clintons and Harvard', long: 'Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources we read show and do not show' },
 ] as { href: string; label: string; long: string }[];

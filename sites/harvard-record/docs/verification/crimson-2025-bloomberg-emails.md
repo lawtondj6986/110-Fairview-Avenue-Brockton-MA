@@ -6,11 +6,11 @@
 **Publisher:** The Harvard Crimson  
 **Author:** Wyeth Renwick, Nirja J. Trivedi, and Annabel M. Yu
 **Date:** 2025-09-30  
-**Grade:** B2  
+**Grade:** A2  
 **Original:** https://www.thecrimson.com/article/2025/9/30/epstein-harvard-emails-bloomberg/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Second-hand: the Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox. The Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. Used only for a budget line described alongside a 2006 email, as stated intent. The source does not date the budget.
+**Note on this source:** The Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox is second-hand: the Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. That account is used only for a budget line described alongside a 2006 email, as stated intent, and the ledger row on it is graded B2; the source does not date the budget. The article is graded A2 for what the Crimson reports itself: a statement Howard Gardner wrote to it, and that Professor Church and a University spokesperson did not respond to its requests for comment. Other emails the article relays are not set out on this site.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### G-25 · Stated intent · graded B2
 
@@ -31,33 +31,50 @@ Caveat that must travel with it: Second-hand: the Crimson did not review the ema
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+### B-49 · Documented activity · graded A2
 
-**1. /dna-genetics/**
+> The Crimson reported on 30 September 2025 that Howard Gardner, a professor at the Harvard Graduate School of Education, wrote in a statement to it that Epstein had funded some of his research in the 1990s and early 2000s.
 
-> A budget line for the Personal Genome Project Not dated in the source; a related email is from 2006 Second-hand: Epstein’s stated plan, as relayed by the Crimson from Bloomberg News’s account of emails from his inbox. The Crimson wrote that an itemised budget found in his email “showed plans to spend $1 million on the project”. Neither the email nor Bloomberg’s article was read for this site, and the Crimson did not review the emails. The sources read do not say that Professor Church knew of the budget, and none reports that this sum was paid. The Crimson wrote on 30 September 2025 that Professor Church did not respond to its requests for comment for that article, and that a University spokesperson did not respond either.
+Caveat that must travel with it: His own account, as the Crimson reported it. The article gives no amount and does not say whether the money was given through Harvard; the sources read do not say whether it is part of the total in Harvard’s 2020 report. He wrote: “Once he had been arrested, I made it clear to him that I could no longer accept any funding but, as a friend and beneficiary of his philanthropy, I tried to be supportive,” and: “Of course, no one I knew (which included dozens of Harvard faculty) had any idea of the nature and extent of Epstein’s crimes, which only became clear in the following years.”
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (6)
+
+**1. /before-2008/**
+
+> The Crimson reported on 30 September 2025 that Howard Gardner, a professor at the Harvard Graduate School of Education, wrote in a statement to it that Epstein had funded some of his research in the 1990s and early 2000s. He wrote: “Once he had been arrested, I made it clear to him that I could no longer accept any funding but, as a friend and beneficiary of his philanthropy, I tried to be supportive.” He added: “Of course, no one I knew (which included dozens of Harvard faculty) had any idea of the nature and extent of Epstein’s crimes, which only became clear in the following years.” The article gives no amount and does not say whether the money was given through Harvard, so it is not in the table above.
 
 - [ ] Supported by the document as written.
 
 **2. /dna-genetics/**
 
-> The Crimson reported on 30 September 2025 on a Bloomberg News investigation of more than 18,000 emails from Epstein’s inbox. What follows is second-hand, as relayed by the Crimson from that reporting: a few weeks before his 2006 indictment Epstein wrote in an email about his plans to fund the Harvard Personal Genome Project, run by Professor George Church, and an itemised budget found in his email “showed plans to spend $1 million on the project”.
+> A budget line for the Personal Genome Project Not dated in the source; a related email is from 2006 Second-hand: Epstein’s stated plan, as relayed by the Crimson from Bloomberg News’s account of emails from his inbox. The Crimson wrote that an itemised budget found in his email “showed plans to spend $1 million on the project”. Neither the email nor Bloomberg’s article was read for this site, and the Crimson did not review the emails. The sources read do not say that Professor Church knew of the budget, and none reports that this sum was paid. The Crimson wrote on 30 September 2025 that Professor Church did not respond to its requests for comment for that article, and that a University spokesperson did not respond either.
 
 - [ ] Supported by the document as written.
 
 **3. /dna-genetics/**
 
+> The Crimson reported on 30 September 2025 on a Bloomberg News investigation of more than 18,000 emails from Epstein’s inbox. What follows is second-hand, as relayed by the Crimson from that reporting: a few weeks before his 2006 indictment Epstein wrote in an email about his plans to fund the Harvard Personal Genome Project, run by Professor George Church, and an itemised budget found in his email “showed plans to spend $1 million on the project”.
+
+- [ ] Supported by the document as written.
+
+**4. /dna-genetics/**
+
 > This is stated intent, reported at second hand: Epstein’s plan, as relayed by the Crimson from Bloomberg. The sources read do not say that Professor Church knew of the budget. The Crimson states that it “did not directly review any of the emails”, and we have not read Bloomberg’s article. A plan in a budget is not a gift. No source read for this page reports that $1 million was paid to the project. STAT separately reported a donation to Professor Church’s laboratory from 2005 to 2007 without giving an amount, and the sources read do not say whether the two are related. The Crimson wrote on 30 September 2025 that Professor Church did not respond to its requests for comment for that article, and that a University spokesperson did not respond either.
 
 - [ ] Supported by the document as written.
 
-**4. /harvard-medical-school/**
+**5. /harvard-medical-school/**
 
 > Harvard’s 2020 report gives $686,000 as the total of Epstein’s earlier gifts in support of Professor Church’s work, in a footnote, without dates or a count of gifts. STAT, which gives the dates 2005 to 2007, gives no amount. The Crimson, relaying Bloomberg News, reported that an itemised budget found in Epstein’s email “showed plans to spend $1 million” on the Personal Genome Project; the email it describes alongside it was written a few weeks before his 2006 indictment. A plan is not a gift, and no source read reports that the sum was paid. See the DNA and genetics record .
 
 - [ ] Supported by the document as written.
 
-**5. /harvard-medical-school/ (Timeline: 2006 (date of the related email))**
+**6. /harvard-medical-school/ (Timeline: 2006 (date of the related email))**
 
 > A budget line for the Personal Genome Project. Second-hand, as relayed by the Crimson from Bloomberg News’s account of emails from Epstein’s inbox: a few weeks before his 2006 indictment Epstein wrote of plans to fund the Personal Genome Project, and an itemised budget found in his email “showed plans to spend $1 million on the project”. The Crimson did not review the emails. A plan is not a gift, and no source read reports that the sum was paid. The sources read do not say that Professor Church knew of the budget. The Crimson wrote on 30 September 2025 that he did not respond to its requests for comment for that article.
 

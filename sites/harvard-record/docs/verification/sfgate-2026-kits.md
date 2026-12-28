@@ -33,9 +33,9 @@ Caveat that must travel with it: Stated purpose was ancestry gifts for co-worker
 
 ### G-10 · Nothing on record · graded A2
 
-> None of the sources read for the DNA and genetics page reports a shared genetic database, a research output or an operating programme relating the DNA-related items listed there.
+> CNN describes the Personal Genome Project as a “public global database of genetic information from volunteers”. None of the sources read for the DNA and genetics page reports a separate database, a research output or an operating programme that joins the DNA-related items listed there.
 
-Caveat that must travel with it: A statement of absence across the sources read; the sources do not themselves address the question.
+Caveat that must travel with it: A statement of absence across the sources read, some of which were read only in part. Three of the items listed concern the Personal Genome Project itself: a budget line, Epstein’s enrolment and the cell lines.
 
 Also rests on: cnn-2026-thakuria
 
