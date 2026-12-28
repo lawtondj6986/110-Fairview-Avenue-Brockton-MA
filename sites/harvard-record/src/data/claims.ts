@@ -2856,4 +2856,25 @@ export const claims: Claim[] = [
     caveat: 'A statement of what CNN was not told, as of that date. It does not say that either professor is or is not within the review. For Professor Church the same report is at G-22. Harvard Magazine reported on 12 February 2026 that a University spokesperson “did not specify a timeline for the expanded probe or give details about which Harvard donors and other affiliates will be included.”',
     checked: '2026-12-28',
   },
+  {
+    id: 'P-40', page: '/donors-and-community/', topic: 'Institutional response',
+    claim: 'The Crimson reported that Lawrence Summers briefly addressed his communication with Epstein during an undergraduate course on 18 November 2025, and quoted him: “Some of you will have seen my statement of regret, expressing my shame with respect to what I did in communication with Mr. Epstein, and that I’ve said that I’m going to step back from public activity part time,” and “I think it’s very important to fulfill my teaching obligations. And so, with your permission, we’re going to go forward and talk about the material in the class,”.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-students', 'crimson-2025-summers-teaching'],
+    caveat: 'His own words, as the Crimson quoted them from a video that students had posted to social media; the video was not seen for this site. The article says “On Tuesday”, which was 18 November 2025. His spokesperson said the next day that his co-teachers would complete the remaining three class sessions of the courses he had been teaching with them (N-06).',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'M-39', page: '/donor-pathways/', topic: 'MIT',
+    claim: 'MIT’s president, L. Rafael Reif, wrote on 10 January 2020, of administrators whom the passage does not name: “I regret that MIT did not have sufficient policies and processes in place to guide these senior administrators in facing these conflicting pressures. I also wish they had taken to heart the concerns others brought to them and simply put a stop to the Epstein funding, rather than improvising guidelines to allow the gifts under certain constraints.” His next sentence was: “Knowing these individual administrators, I am certain that they were acting in good faith, striving to advance the work of our faculty.”',
+    state: 'activity', grade: 'A1', sources: ['mit-2020-reif-letter-0110'],
+    caveat: 'His own statement, in a letter to the MIT community on the day the review was published. What the review found about MIT’s senior team is at M-03 and M-07.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'M-40', page: '/comparison/', topic: 'MIT',
+    claim: 'MIT’s two ad hoc committees were formed in October 2019. The Tech wrote that month that the committee on gift processes would use “various case studies of the gifts received by the Institute, including Jeffrey Epstein’s donations” to identify improvements. It reported that, asked at a public forum on 21 May 2020 whether previous donations would be reassessed under the new guidelines, a member of the committee on guidelines for outside engagements said that it was “forward-looking” and did not consider previous donors, though the committee on gift processes could evaluate donations retroactively.',
+    state: 'intent', grade: 'A2', sources: ['mit-2020-draft-reports-letter', 'tech-2019-10-23-two-committees', 'tech-2020-05-24-engagements-forum'],
+    caveat: 'The first quotation is The Tech’s description of planned work; the committee’s charge was not read. The answer at the forum is The Tech’s paraphrase, with one quoted word, and the question as reported does not mention Epstein. The sources read do not report whether earlier donations were evaluated in that way. What the committees’ reports were reported to recommend is at M-21, and what followed is at M-22.',
+    checked: '2026-12-28',
+  },
 ];

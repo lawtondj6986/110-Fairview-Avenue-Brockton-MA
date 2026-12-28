@@ -11,7 +11,7 @@ links: []
 
 Federal law protects genetic information in three main settings. The Genetic Information
 Nondiscrimination Act covers health insurance (for example 42 U.S.C. § 300gg-53) and employment (42
-U.S.C. § 2000ff-1). The HIPAA Privacy Rule covers health plans, health care providers that transmit
+U.S.C. § 2000ff-1). The HIPAA Privacy Rule covers health plans, health care clearinghouses, health care providers that transmit
 health information electronically in covered transactions, and their business associates (45 C.F.R.
 § 160.103). Research rules cover federally conducted, supported or regulated studies (45 C.F.R. §
 46.101). Much is left outside. State laws address some of what remains, and they do so unevenly.

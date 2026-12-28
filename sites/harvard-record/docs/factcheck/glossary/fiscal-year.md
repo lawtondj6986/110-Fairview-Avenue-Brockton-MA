@@ -5,12 +5,12 @@
 **File:** `src/content/glossary/fiscal-year.md`  
 **Page:** `/glossary/fiscal-year/`  
 **Group:** Fundraising and development  
-**Risk score:** 9
+**Risk score:** 13
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (4)
+## Statements to check (5)
 
 1. Many American universities use a fiscal year that begins on July 1 and ends on June 30, which fits the academic calendar.
    - Flags: Date or year, Other number
@@ -26,6 +26,10 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 4. A Form 990 covers the organization's fiscal year, so read the beginning and ending dates stated on the return and do not rely on the year in its label alone.
    - Flags: Other number
+   - [ ] Confirmed. Source: ______
+
+5. The Internal Revenue Service's instructions for the 2025 Form 990, as they read in December 2026, state one exception: compensation in Part VII "must be reported for the calendar year ending with or within the organization's tax year." Check the current text.
+   - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
 ## Links to open (0)

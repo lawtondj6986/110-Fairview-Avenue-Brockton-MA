@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-2. The HIPAA Privacy Rule covers health plans, health care providers that transmit health information electronically in covered transactions, and their business associates (45 C.F.R. § 160.103).
+2. The HIPAA Privacy Rule covers health plans, health care clearinghouses, health care providers that transmit health information electronically in covered transactions, and their business associates (45 C.F.R. § 160.103).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

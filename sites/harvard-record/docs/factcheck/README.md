@@ -7,7 +7,7 @@ statutes or agency pages. This register lists every sentence that makes a checka
 (a number, date, dollar threshold, deadline, legal citation, recent change or absolute claim) and every
 external link. Work from the top: the list is ordered by risk, and law explainers weigh most.
 
-**Scope:** 518 files; 264 have something to check; 755 flagged statements; 118 links.
+**Scope:** 518 files; 264 have something to check; 756 flagged statements; 118 links.
 
 | Flag | Statements |
 |---|---|
@@ -16,10 +16,10 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | Percentage or rate | 10 |
 | Deadline or period | 19 |
 | Threshold or count | 18 |
-| Date or year | 193 |
+| Date or year | 194 |
 | Recent change (may be out of date) | 30 |
 | Absolute statement | 150 |
-| Other number | 571 |
+| Other number | 572 |
 
 | # | File | Group | Statements | Links | Risk |
 |---|---|---|---|---|---|
@@ -77,23 +77,23 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | 52 | [glossary/preponderance-of-the-evidence](glossary/preponderance-of-the-evidence.md) | Law and compliance | 2 | 0 | 14 |
 | 53 | [guides/method-stating-an-absence](guides/method-stating-an-absence.md) | Research methods | 4 | 0 | 14 |
 | 54 | [guides/primer-human-subjects-research-oversight](guides/primer-human-subjects-research-oversight.md) | Primers | 3 | 0 | 14 |
-| 55 | [guides/method-federal-agency-records-and-foia-reading-rooms](guides/method-federal-agency-records-and-foia-reading-rooms.md) | Research methods | 2 | 2 | 13 |
-| 56 | [guides/method-finding-nonprofit-filings](guides/method-finding-nonprofit-filings.md) | Research methods | 9 | 2 | 13 |
-| 57 | [guides/primer-prospect-research-and-ratings](guides/primer-prospect-research-and-ratings.md) | Primers | 6 | 0 | 13 |
-| 58 | [guides/template-federal-foia-request](guides/template-federal-foia-request.md) | Templates | 2 | 1 | 13 |
-| 59 | [glossary/donor-advised-fund](glossary/donor-advised-fund.md) | Law and compliance | 2 | 0 | 12 |
-| 60 | [glossary/office-of-research-integrity](glossary/office-of-research-integrity.md) | Research ethics | 3 | 2 | 11 |
-| 61 | [guides/read-a-form-990](guides/read-a-form-990.md) | Reading documents | 6 | 0 | 11 |
-| 62 | [glossary/margin-of-error](glossary/margin-of-error.md) | Records and sourcing | 2 | 0 | 10 |
-| 63 | [glossary/tax-exempt-status](glossary/tax-exempt-status.md) | Law and compliance | 3 | 1 | 10 |
-| 64 | [guides/evaluate-university-safety-record](guides/evaluate-university-safety-record.md) | Evaluating an institution | 4 | 0 | 10 |
-| 65 | [guides/primer-faculty-discipline](guides/primer-faculty-discipline.md) | Primers | 2 | 0 | 10 |
-| 66 | [guides/read-a-correction-or-update-note](guides/read-a-correction-or-update-note.md) | Reading documents | 4 | 0 | 10 |
-| 67 | [glossary/burden-of-proof](glossary/burden-of-proof.md) | Legal procedure | 1 | 0 | 9 |
-| 68 | [glossary/clear-and-convincing-evidence](glossary/clear-and-convincing-evidence.md) | Law and compliance | 1 | 0 | 9 |
-| 69 | [glossary/deliberate-indifference](glossary/deliberate-indifference.md) | Law and compliance | 1 | 0 | 9 |
-| 70 | [glossary/disciplinary-appeal](glossary/disciplinary-appeal.md) | Campus safety | 1 | 0 | 9 |
-| 71 | [glossary/fiscal-year](glossary/fiscal-year.md) | Fundraising and development | 4 | 0 | 9 |
+| 55 | [glossary/fiscal-year](glossary/fiscal-year.md) | Fundraising and development | 5 | 0 | 13 |
+| 56 | [guides/method-federal-agency-records-and-foia-reading-rooms](guides/method-federal-agency-records-and-foia-reading-rooms.md) | Research methods | 2 | 2 | 13 |
+| 57 | [guides/method-finding-nonprofit-filings](guides/method-finding-nonprofit-filings.md) | Research methods | 9 | 2 | 13 |
+| 58 | [guides/primer-prospect-research-and-ratings](guides/primer-prospect-research-and-ratings.md) | Primers | 6 | 0 | 13 |
+| 59 | [guides/template-federal-foia-request](guides/template-federal-foia-request.md) | Templates | 2 | 1 | 13 |
+| 60 | [glossary/donor-advised-fund](glossary/donor-advised-fund.md) | Law and compliance | 2 | 0 | 12 |
+| 61 | [glossary/office-of-research-integrity](glossary/office-of-research-integrity.md) | Research ethics | 3 | 2 | 11 |
+| 62 | [guides/read-a-form-990](guides/read-a-form-990.md) | Reading documents | 6 | 0 | 11 |
+| 63 | [glossary/margin-of-error](glossary/margin-of-error.md) | Records and sourcing | 2 | 0 | 10 |
+| 64 | [glossary/tax-exempt-status](glossary/tax-exempt-status.md) | Law and compliance | 3 | 1 | 10 |
+| 65 | [guides/evaluate-university-safety-record](guides/evaluate-university-safety-record.md) | Evaluating an institution | 4 | 0 | 10 |
+| 66 | [guides/primer-faculty-discipline](guides/primer-faculty-discipline.md) | Primers | 2 | 0 | 10 |
+| 67 | [guides/read-a-correction-or-update-note](guides/read-a-correction-or-update-note.md) | Reading documents | 4 | 0 | 10 |
+| 68 | [glossary/burden-of-proof](glossary/burden-of-proof.md) | Legal procedure | 1 | 0 | 9 |
+| 69 | [glossary/clear-and-convincing-evidence](glossary/clear-and-convincing-evidence.md) | Law and compliance | 1 | 0 | 9 |
+| 70 | [glossary/deliberate-indifference](glossary/deliberate-indifference.md) | Law and compliance | 1 | 0 | 9 |
+| 71 | [glossary/disciplinary-appeal](glossary/disciplinary-appeal.md) | Campus safety | 1 | 0 | 9 |
 | 72 | [glossary/formal-complaint](glossary/formal-complaint.md) | Law and compliance | 1 | 0 | 9 |
 | 73 | [glossary/hostile-environment](glossary/hostile-environment.md) | Law and compliance | 1 | 0 | 9 |
 | 74 | [glossary/informal-resolution](glossary/informal-resolution.md) | Law and compliance | 1 | 0 | 9 |

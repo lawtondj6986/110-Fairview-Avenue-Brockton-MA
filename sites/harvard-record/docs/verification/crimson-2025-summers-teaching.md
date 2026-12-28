@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### N-06 · Documented activity · graded A2
 
@@ -31,7 +31,20 @@ Also rests on: cnn-2025-11-19-harvard-review-summers
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### P-40 · Documented activity · graded A2
+
+> The Crimson reported that Lawrence Summers briefly addressed his communication with Epstein during an undergraduate course on 18 November 2025, and quoted him: “Some of you will have seen my statement of regret, expressing my shame with respect to what I did in communication with Mr. Epstein, and that I’ve said that I’m going to step back from public activity part time,” and “I think it’s very important to fulfill my teaching obligations. And so, with your permission, we’re going to go forward and talk about the material in the class,”.
+
+Caveat that must travel with it: His own words, as the Crimson quoted them from a video that students had posted to social media; the video was not seen for this site. The article says “On Tuesday”, which was 18 November 2025. His spokesperson said the next day that his co-teachers would complete the remaining three class sessions of the courses he had been teaching with them (N-06).
+
+Also rests on: crimson-2025-students
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (3)
 
 **1. /document-releases/**
 
@@ -42,6 +55,12 @@ Also rests on: cnn-2025-11-19-harvard-review-summers
 **2. /document-releases/**
 
 > 19 November 2025 Summers announced that he had resigned from the board of OpenAI. He wrote: “In line with my announcement to step away from my public commitments, I have also decided to resign from the board of OpenAI.” His spokesperson said he would stop teaching for the semester and go on leave as director of the Mossavar-Rahmani Center. A Harvard spokesperson confirmed that he had communicated the decision to the University.
+
+- [ ] Supported by the document as written.
+
+**3. /donors-and-community/**
+
+> After the House committee’s release, the Crimson reported criticism from faculty members and calls from more than a dozen students for Summers to resign his professorship. Summers said in a statement that he was “deeply ashamed” of his actions. The Crimson reported that on 18 November 2025 he briefly addressed his communication with Epstein during an undergraduate General Education course that he co-taught, and quoted him from a video that students had posted to social media: “Some of you will have seen my statement of regret, expressing my shame with respect to what I did in communication with Mr. Epstein, and that I’ve said that I’m going to step back from public activity part time,” and “I think it’s very important to fulfill my teaching obligations. And so, with your permission, we’re going to go forward and talk about the material in the class,”. The video was not seen for this site. A Harvard spokesperson said on 18 November that the University would open a new review. A spokesperson for Summers said on 19 November that his co-teachers would complete the remaining three class sessions of the courses he had been teaching with them. What followed is on the Harvard reviews page.
 
 - [ ] Supported by the document as written.
 
