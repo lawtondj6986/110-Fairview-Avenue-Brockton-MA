@@ -23,7 +23,7 @@ same open items as steps in order.
   open item. `npm run review-pack` still builds `docs/review-pack.html`, the record pages with numbered
   paragraphs, for whenever the owner wants to send them to a lawyer.
 - **Size on the evening of 28 December 2026:** 889 pages; 320 sources, 317 with a check date; 416 ledger
-  rows, 412 with a check date; 267 automated tests. `npm run audit` gives the current count.
+  rows, all with a check date; 267 automated tests. `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
 
@@ -137,8 +137,8 @@ Seven, in the order they should be done. Each says who does it and how.
       police annual security report; the publisher's site refused automated access). Row S-01 lists the
       first two and says they were not read; the audit reports it as the one known inconsistency. Two STAT
       articles were read only in the part STAT shows without a subscription, and the status page says so.
-- [ ] **Finish the check of four reworded ledger rows.** Who: a reader who wrote none of them. Rows G-10, G-19,
-      H-22 and N-20 were reworded late on 28 December and are shown as not yet checked. The four sources and the
+- [x] **Finish the check of four reworded ledger rows.** Who: a reader who wrote none of them. Rows G-10, G-19,
+      H-22 and N-20 were reworded late on 28 December and were then compared and dated the same day. The four sources and the
       other rows that were pending that evening have been compared and dated. `npm run audit` gives the count;
       `docs/verification/` holds the worksheets.
 

@@ -138,7 +138,7 @@ export const reviews: TimelineEvent[] = [
   {
     date: '1 May 2026', iso: '2026-05-01',
     title: 'Reporting on development-office records',
-    body: 'The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, 47 contact reports, annual mailings to Epstein from 2009 to 2018, and a 2012 donor capacity rating. The Crimson reported that the 2020 report did not mention the rating or the annual mailings and did not explicitly discuss the contact reports. The records do not show any gift accepted after 2008. Harvard declined to comment on the records and said the current review would include more than 3 million Department of Justice documents.',
+    body: 'The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, 47 contact reports, annual mailings to Epstein from 2009 to 2018, and a 2012 donor capacity rating. The Crimson reported that the 2020 report did not mention the rating or the annual mailings and did not explicitly discuss the contact reports. The Crimson wrote that the records do not show that Harvard accepted any new gift from Epstein after President Faust, in 2008, barred officials from soliciting money from him. Harvard declined to comment on the records and said the current review would include more than 3 million Department of Justice documents.',
     kind: 'record', state: 'activity',
     cites: [{ id: 'crimson-2026-hms-rating' }],
   },

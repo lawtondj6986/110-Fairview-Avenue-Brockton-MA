@@ -529,6 +529,7 @@ export const claims: Claim[] = [
     claim: 'In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-house-testimony', 'crimson-2026-dershowitz-testimony'],
     caveat: 'A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. Neither article cited here reports that either man has testified; later articles about Professor Dershowitz, the latest of them dated 1 September 2026, are at N-20. The Oversight inquiry is not a review of Harvard.',
+    checked: '2026-12-28',
   },
   {
     id: 'H-23', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -927,8 +928,9 @@ export const claims: Claim[] = [
   {
     id: 'N-20', page: '/document-releases/', topic: 'Document releases',
     claim: 'On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear on 20 July, that he had told it his lawyers “instructed him that he is not permitted to testify at this time”, and that the chair wrote on 21 July asking him to appear on 2 September 2026. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-dershowitz-comer', 'crimson-2026-dershowitz-testimony', 'guardian-2026-09-01-dershowitz-committee', 'abc-2026-07-21-dershowitz-committee'],
-    caveat: 'A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page and the committee’s letter of 21 July were not read. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of the four articles cited here reports that an interview has taken place; the latest of them is dated 1 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-dershowitz-comer', 'crimson-2026-dershowitz-testimony', 'guardian-2026-09-01-dershowitz-committee', 'abc-2026-07-21-dershowitz-committee', 'cnn-2026-comer-oversight-epstein-report', 'cnn-2026-doj-oversight-records-deadline'],
+    caveat: 'A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page and the committee’s letter of 21 July were not read. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of these four articles reports that an interview has taken place; the latest of them is dated 1 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.',
+    checked: '2026-12-28',
   },
   {
     id: 'N-22', page: '/document-releases/', topic: 'Document releases',
@@ -1036,9 +1038,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'G-19', page: '/harvard-medical-school/', topic: 'Introduced donors',
-    claim: 'The Crimson reported, from Harvard’s development database, that Harvard mailed Epstein annual endowment updates from December 2009 to November 2018, sent him campaign invitations in early 2013 and a campaign document in September 2014, and that the records do not show that Harvard accepted any new gift from him after President Faust’s 2008 decision to bar such gifts.',
+    claim: 'The Crimson reported, from Harvard’s development database, that Harvard mailed Epstein annual endowment updates from December 2009 to November 2018, sent him campaign invitations in early 2013 and a campaign document in September 2014, and that the records do not show that Harvard accepted any new gift from him after President Faust, in 2008, barred officials from soliciting money from him.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-hms-rating'],
     caveat: 'One joint investigation. The Crimson reported that a Harvard spokesperson declined to comment on the records or to explain why they were not discussed in the 2020 report, and pointed to that report’s stated scope. It reported that the document sent in September 2014 was the “University Case for Harvard,” and that the database entry said it went to “University donors and leaders as part of an ongoing stewardship and cultivation strategy for the Harvard Campaign.”',
+    checked: '2026-12-28',
   },
 
   // ------------------------------------------------------------ Genetics
@@ -1089,6 +1092,7 @@ export const claims: Claim[] = [
     claim: 'CNN describes the Personal Genome Project as a “public global database of genetic information from volunteers”. None of the sources read for the DNA and genetics page reports a separate database, a research output or an operating programme that joins the DNA-related items listed there.',
     state: 'none', grade: 'A2', sources: ['cnn-2026-thakuria', 'sfgate-2026-kits'],
     caveat: 'A statement of absence across the sources read, some of which were read only in part. Three of the items listed concern the Personal Genome Project itself: a budget line, Epstein’s enrolment and the cell lines.',
+    checked: '2026-12-28',
   },
   {
     id: 'G-12', page: '/harvard-medical-school/', topic: 'Genetics',

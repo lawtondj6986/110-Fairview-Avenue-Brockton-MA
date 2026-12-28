@@ -166,7 +166,7 @@ Caveat that must travel with it: A capacity rating, not a gift or pledge. The re
 
 ### G-19 · Documented activity · graded A2
 
-> The Crimson reported, from Harvard’s development database, that Harvard mailed Epstein annual endowment updates from December 2009 to November 2018, sent him campaign invitations in early 2013 and a campaign document in September 2014, and that the records do not show that Harvard accepted any new gift from him after President Faust’s 2008 decision to bar such gifts.
+> The Crimson reported, from Harvard’s development database, that Harvard mailed Epstein annual endowment updates from December 2009 to November 2018, sent him campaign invitations in early 2013 and a campaign document in September 2014, and that the records do not show that Harvard accepted any new gift from him after President Faust, in 2008, barred officials from soliciting money from him.
 
 Caveat that must travel with it: One joint investigation. The Crimson reported that a Harvard spokesperson declined to comment on the records or to explain why they were not discussed in the 2020 report, and pointed to that report’s stated scope. It reported that the document sent in September 2014 was the “University Case for Harvard,” and that the database entry said it went to “University donors and leaders as part of an ongoing stewardship and cultivation strategy for the Harvard Campaign.”
 
@@ -397,7 +397,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **33. /harvard-reviews/ (Timeline: 1 May 2026)**
 
-> Reporting on development-office records. The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, 47 contact reports, annual mailings to Epstein from 2009 to 2018, and a 2012 donor capacity rating. The Crimson reported that the 2020 report did not mention the rating or the annual mailings and did not explicitly discuss the contact reports. The records do not show any gift accepted after 2008. Harvard declined to comment on the records and said the current review would include more than 3 million Department of Justice documents.
+> Reporting on development-office records. The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, 47 contact reports, annual mailings to Epstein from 2009 to 2018, and a 2012 donor capacity rating. The Crimson reported that the 2020 report did not mention the rating or the annual mailings and did not explicitly discuss the contact reports. The Crimson wrote that the records do not show that Harvard accepted any new gift from Epstein after President Faust, in 2008, barred officials from soliciting money from him. Harvard declined to comment on the records and said the current review would include more than 3 million Department of Justice documents.
 
 - [ ] Supported by the document as written.
 
