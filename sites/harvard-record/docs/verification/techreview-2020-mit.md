@@ -34,7 +34,7 @@ Also rests on: mit-2020-report
 
 ### M-03 · Documented activity · graded A1
 
-> Three MIT vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender, and approved later gifts under an informal framework that kept them relatively small and unpublicized.
+> MIT’s news release says the 2020 review found that three MIT vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender, and that they approved later gifts under an informal framework, “insisting that such donations remain relatively small and unpublicized.”
 
 Caveat that must travel with it: The review found the three acted in good faith and that MIT then had no policy on controversial gifts (see M-07).
 
@@ -75,7 +75,7 @@ Also rests on: mit-2020-report
 
 > MIT’s news release says the 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
 
-Caveat that must travel with it: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
+Caveat that must travel with it: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts, and that Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” A denial by Mr Gates’s spokesperson is at M-35. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
 
 Also rests on: mit-2020-report
 

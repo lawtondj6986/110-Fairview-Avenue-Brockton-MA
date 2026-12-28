@@ -24,7 +24,7 @@
 
 > On 19 February 2026 MIT’s student newspaper reported, in its own reading of emails that were not read for this site, that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.
 
-Caveat that must travel with it: The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response from either donor. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. It does not report that the money was Epstein’s.
+Caveat that must travel with it: The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response from either donor. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. What MIT’s news release says the 2020 review found about these gifts is at M-08, and a 2019 denial by Mr Gates’s spokesperson is at M-35. The Tech does not report that the money was Epstein’s.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

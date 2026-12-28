@@ -37,7 +37,7 @@ Also rests on: cnn-2025-11-13-estate-documents, crimson-2025-summers-steps-back
 
 > The Crimson reported, from the House release, that it reviewed hundreds of messages between Lawrence Summers and Epstein spanning 2013 to 2019, continuing until 5 July 2019, and that Summers does not appear to reference Epstein’s sex crimes in any of the messages it reviewed.
 
-Caveat that must travel with it: This is the Crimson’s description of documents this site has not itself examined. Harvard Magazine reported commentary that the emails did not suggest the commission of a crime.
+Caveat that must travel with it: This is the Crimson’s description of documents this site has not itself examined. Harvard Magazine reported commentary that the emails did not suggest the commission of a crime. In a statement to the Crimson, Summers wrote that his association with Epstein “was a major error of judgement”; his statements are at N-05.
 
 Also rests on: crimson-2025-summers-steps-back
 

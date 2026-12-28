@@ -37,7 +37,7 @@ Also rests on: crimson-2026-raskin
 
 > In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
 
-Caveat that must travel with it: A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.
+Caveat that must travel with it: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.
 
 Also rests on: crimson-2026-dershowitz-testimony
 
@@ -63,7 +63,7 @@ Also rests on: crimson-2025-review, crimson-2026-probe
 
 > On 14 November 2025 the Justice Department asked a federal prosecutor to investigate ties between Epstein and several prominent figures including Summers, after the President publicly urged it.
 
-Caveat that must travel with it: A request to investigate is not a finding. The sources searched to 27 December 2026 record no outcome (latest report: 11 June 2026); the Justice Department’s own site could not be searched. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
+Caveat that must travel with it: A request to investigate is not a finding. The Crimson’s report of the request repeated Summers’s statement to it of 12 November 2025 that his relationship with Epstein was a “major error of judgement”, and wrote that he had “otherwise stayed quiet” on the released documents; that statement and his later one of 17 November 2025 are at N-05. The sources searched to 27 December 2026 record no outcome (latest report: 11 June 2026); the Justice Department’s own site could not be searched. The Crimson noted that Summers had been a frequent critic of the President’s economic policies.
 
 Also rests on: crimson-2025-trump-doj
 
@@ -76,7 +76,7 @@ Also rests on: crimson-2025-trump-doj
 
 > No source checked for the document-releases page reports that any authority has accused a current or former Harvard employee of wrongdoing in relation to Epstein’s crimes, or that Harvard has published findings from its 2025–26 review.
 
-Caveat that must travel with it: An absence in the sources checked, the latest of which are dated 11 June and 18 July 2026. It is not a statement that nothing exists.
+Caveat that must travel with it: An absence in the sources checked for that page, which were searched to 27 December 2026 (latest report on the review: 17 June 2026; H-19). The Boston Globe’s statement that authorities had not accused any Harvard employees dates from February 2026 (N-03). It is not a statement that nothing exists.
 
 Also rests on: globe-2026-spotlight
 

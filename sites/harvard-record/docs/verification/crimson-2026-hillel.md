@@ -24,7 +24,7 @@
 
 > The Crimson reported, from Justice Department emails, that former leaders of Harvard Hillel solicited donations from Epstein in 2010 and 2011; Hillel’s executive director said it regretted the contact and had since revised its ethics standards.
 
-Caveat that must travel with it: The article does not report that any gift resulted. Those involved are no longer affiliated with Hillel. On the 1990s building gift, Hillel’s executive director said in 2019 that it was donated by Mr Wexner and his wife and facilitated by Epstein (P-33); Crimson articles give $2 million in 1991 and a $3.6 million building completed in 1994.
+Caveat that must travel with it: The article does not report that any gift resulted. Hillel’s executive director said that those involved had not been affiliated with Hillel “for over a decade”. On the 1990s building gift, Hillel’s executive director said in 2019 that it was donated by Mr Wexner and his wife and facilitated by Epstein (P-33); Crimson articles give $2 million in 1991 and a $3.6 million building completed in 1994.
 
 Also rests on: crimson-2019-wexner-hillel
 

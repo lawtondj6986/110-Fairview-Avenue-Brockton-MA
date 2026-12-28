@@ -352,7 +352,7 @@ test('the Clintons page: its ledger rows are checked against checked sources, no
   for (const c of rows) {
     assert.match(c.id, /^C-\d{2}$/, c.id);
     assert.equal(c.topic, 'Clintons and Harvard', c.id);
-    assert.ok(['2026-12-23', '2026-12-27'].includes(c.checked ?? ''), `${c.id}: the row was compared with its sources in the second read of 23 December 2026, or again after the independent read of 27 December`);
+    assert.ok(['2026-12-23', '2026-12-27', '2026-12-28'].includes(c.checked ?? ''), `${c.id}: the row was compared with its sources in the second read of 23 December 2026, or again in the reads of 27 or 28 December`);
     for (const id of c.sources) assert.ok(sources[id].checked, `${c.id}: cites ${id}, which carries no check date`);
     assert.notEqual(c.state, 'verified', `${c.id}: no row on this page is an official finding`);
     assert.ok(c.caveat, `${c.id}: every row on this page states its limits`);

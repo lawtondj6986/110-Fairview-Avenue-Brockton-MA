@@ -100,11 +100,11 @@ Also rests on: bacow-2020
 
 ### B-08 · Documented activity · graded A2
 
-> STAT reported that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007; Professor Church apologised for his “poor awareness and judgment”.
+> STAT reported that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007. The article reports his apology for meetings and phone calls with Epstein, including after the 2008 guilty plea; he told STAT: “I certainly apologize for my poor awareness and judgment”.
 
 Caveat that must travel with it: STAT gives no amount. Harvard’s 2020 report says in a footnote that Epstein “had previously provided gifts totaling $686,000 to support Professor Church’s work” (p. 13, footnote 8), without dates. CNN reported in 2026 that Professor Church has not been accused of wrongdoing in relation to Epstein’s crimes.
 
-Also rests on: stat-2019-church
+Also rests on: stat-2019-church, cnn-2026-donations
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -661,9 +661,9 @@ Also rests on: hks-2018-black
 
 > A letter of 17 June 2026 from the ranking member of the House Judiciary Committee asserts that Epstein facilitated $7 million in donations from Leon Black between 2011 and 2015 and that Harvard’s development staff had full knowledge of his involvement and encouraged it.
 
-Caveat that must travel with it: An assertion in a letter, not a finding. The report prints the statement of Mr Black’s representative that the gifts were made by Mr Black and that none of the funds were provided by Epstein (D-04). The letter cites Harvard’s 2020 report. The report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, which add to $7 million (p. 13). The report also refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), which is not among those three. It says development staff knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so” (p. 15). The phrase “full knowledge” is the letter’s wording, not the report’s. A Harvard spokesperson referred to the University’s continuing review.
+Caveat that must travel with it: An assertion in a letter, not a finding. The report prints the statement of Mr Black’s representative that the gifts were made by Mr Black and that none of the funds were provided by Epstein (D-04). The letter cites Harvard’s 2020 report. The report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, which add to $7 million (p. 13). The report also refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), which is not among those three. It says development staff knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so” (p. 15). The phrase “full knowledge” is the letter’s wording, not the report’s. The Crimson reported that a Harvard spokesperson confirmed the University had received the letter and referred to its earlier statements about its continuing review.
 
-Also rests on: raskin-2026
+Also rests on: raskin-2026, crimson-2026-raskin
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -1009,7 +1009,7 @@ Caveat that must travel with it: The report says none of the Committee members i
 
 > Harvard’s 2020 report says Epstein applied to be a Visiting Fellow on 1 September 2005, that Dr Kosslyn wrote his recommendation on 2 September 2005, that the application was approved on 3 September 2005, and that Epstein paid $10,072 in tuition and fees.
 
-Caveat that must travel with it: The report prints the application’s summary of his research objective and Dr Kosslyn’s letter of recommendation. It says Visiting Fellow status does not require an undergraduate degree, that Visiting Fellows “do typically have advanced degrees”, and that Epstein had no undergraduate degree. It says he did not have an office in the Psychology Department. Its third recommendation says: “It appears that Harvard should not have permitted Epstein to enroll as a Visiting Fellow” (p. 26). Report, pp. 5 to 8.
+Caveat that must travel with it: The report prints the application’s summary of his research objective and Dr Kosslyn’s letter of recommendation. It says Visiting Fellow status does not require an undergraduate degree, that Visiting Fellows “do typically have advanced degrees”, and that Epstein had no undergraduate degree. It says he did not have an office in the Psychology Department. Its third recommendation says: “It appears that Harvard should not have permitted Epstein to enroll as a Visiting Fellow” (p. 26). What Dr Kosslyn told the review, and his later statement, are at B-11. Report, pp. 5 to 8.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -1134,7 +1134,7 @@ Caveat that must travel with it: An absence in the sources read for this page, n
 
 > No source read for this site reports that Bill Clinton had any part in, or knowledge of, Epstein’s gifts to Harvard, his appointment as a Visiting Fellow or his office at the Program for Evolutionary Dynamics.
 
-Caveat that must travel with it: An absence in the sources read for this page, not proof of absence. It is not a finding. Four statements are set out on the page that concern him and a person or matter at Harvard and in which Epstein figures: rows N-14, C-10, C-11 and C-12. None of them says that the University dealt with him about Epstein. Row N-14 reports a call from Mr Summers, whom he called “the president of Harvard”; the Crimson’s report says Mr Summers told him that Epstein had contributed “several million dollars” to brain research, and does not say that the research was at Harvard or that the call concerned Harvard. Two later Crimson articles report the testimony in row N-14 again. Other sources read name him in reports about Epstein, in some cases in the same passage as a person at Harvard, without reporting any dealing between him and Harvard; those are outside this site’s subject and are not set out or counted. Harvard’s 2020 report mentions him once (C-11).
+Caveat that must travel with it: An absence in the sources read for this page, not proof of absence. It is not a finding. Four statements are set out on the page that concern him and a person or matter at Harvard and in which Epstein figures: rows N-14, C-10, C-11 and C-12. None of them says that the University dealt with him about Epstein. Row N-14 reports a call from Mr Summers, whom he called “the president of Harvard”; the Crimson’s report says he testified that Mr Summers described Epstein as having contributed “several million dollars” to brain research, and does not say that the research was at Harvard or that the call concerned Harvard. Two later Crimson articles report the testimony in row N-14 again. Other sources read name him in reports about Epstein, in some cases in the same passage as a person at Harvard, without reporting any dealing between him and Harvard; those are outside this site’s subject and are not set out or counted. Harvard’s 2020 report mentions him once (C-11).
 
 Also rests on: crimson-2026-clinton-summers
 

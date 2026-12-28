@@ -16,7 +16,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (5)
+## Ledger claims resting on this source (6)
 
 ### H-19 · Nothing on record · graded A2
 
@@ -73,6 +73,19 @@ Also rests on: raskin-2026
 Caveat that must travel with it: The sources searched to 27 December 2026 report no outcome (latest report: 9 October 2026; H-27). An absence in the sources read is not evidence that no outcome exists.
 
 Also rests on: raskin-2026, crimson-2026-nowak-academy, crimson-2026-rally-against-sexual-violence
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### D-07 · Stated intent · graded A1
+
+> A letter of 17 June 2026 from the ranking member of the House Judiciary Committee asserts that Epstein facilitated $7 million in donations from Leon Black between 2011 and 2015 and that Harvard’s development staff had full knowledge of his involvement and encouraged it.
+
+Caveat that must travel with it: An assertion in a letter, not a finding. The report prints the statement of Mr Black’s representative that the gifts were made by Mr Black and that none of the funds were provided by Epstein (D-04). The letter cites Harvard’s 2020 report. The report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, which add to $7 million (p. 13). The report also refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), which is not among those three. It says development staff knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so” (p. 15). The phrase “full knowledge” is the letter’s wording, not the report’s. The Crimson reported that a Harvard spokesperson confirmed the University had received the letter and referred to its earlier statements about its continuing review.
+
+Also rests on: raskin-2026, harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

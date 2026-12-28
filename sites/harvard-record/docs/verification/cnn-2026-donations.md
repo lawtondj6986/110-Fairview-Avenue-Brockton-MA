@@ -18,7 +18,20 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (9)
+## Ledger claims resting on this source (10)
+
+### B-08 · Documented activity · graded A2
+
+> STAT reported that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007. The article reports his apology for meetings and phone calls with Epstein, including after the 2008 guilty plea; he told STAT: “I certainly apologize for my poor awareness and judgment”.
+
+Caveat that must travel with it: STAT gives no amount. Harvard’s 2020 report says in a footnote that Epstein “had previously provided gifts totaling $686,000 to support Professor Church’s work” (p. 13, footnote 8), without dates. CNN reported in 2026 that Professor Church has not been accused of wrongdoing in relation to Epstein’s crimes.
+
+Also rests on: stat-2019-church, harvard-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### A-12 · Documented activity · graded A2
 
@@ -76,7 +89,7 @@ Also rests on: globe-2026-spotlight, ihe-2026-names
 
 > CNN reported, from released emails and public records, that in 2014 Epstein and George Church exchanged emails about an investment company for which Epstein picked the name “Georgarage” from three that Church suggested, and which Epstein’s lawyer registered in Delaware; the Boston Globe wrote that the two “formed a biotech investment firm together in 2014”.
 
-Caveat that must travel with it: Church did not reply to CNN or respond to the Globe. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. See G-18 for what CNN found about investment.
+Caveat that must travel with it: Professor Church did not reply to CNN’s requests for comment or respond to the Globe’s questions. The Globe’s article reports that he told STAT he regretted not treating Epstein’s 2008 admissions with sufficient gravity, and quotes him: “I felt he had served his time, and that was bad judgment”. CNN states he has not been accused of any wrongdoing in relation to Epstein’s crimes. See G-18 for what CNN found about investment.
 
 Also rests on: globe-2026-spotlight
 
@@ -199,7 +212,7 @@ Also rests on: hm-2026-probe
 
 **11. /program-for-evolutionary-dynamics/**
 
-> The Crimson reported, from the released records, that Professor Nowak “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties, including his private island and his ranch in Santa Fe. He did not immediately respond to the Crimson’s request for comment. CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million. The Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.
+> The Crimson reported that Professor Nowak “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties, including his private island and his ranch in Santa Fe. He did not immediately respond to the Crimson’s request for comment. CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million. The Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.
 
 - [ ] Supported by the document as written.
 

@@ -42,7 +42,7 @@ It also states what the record does not say:
 
 1. In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
    - The site classes this as: documented activity.
-   - It adds this caveat: A request to testify is not an accusation. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.
+   - It adds this caveat: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.
    - Sources: House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/
 
 2. The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”

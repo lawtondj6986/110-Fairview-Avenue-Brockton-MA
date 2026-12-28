@@ -24,7 +24,7 @@
 
 > After the 2020 report, Professor Seth Lloyd was placed on leave on 10 January 2020 and, The Tech reported, the head of the physics department suspended his secondary appointment in physics, as announced in an email of 4 February 2020; The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
 
-Caveat that must travel with it: The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-05) have ended. The 2026 article records no comment from him; his dispute of the report’s finding is at M-10. Nothing else in that article is used.
+Caveat that must travel with it: The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-05) have ended. The Tech’s sentence goes on to say that he has continued to teach “after receiving ‘training on professional conduct.’” The Provost’s decision of December 2020 had said he would be expected to undergo such training before resuming certain activities, including teaching (M-05). The 2026 article records no comment from him; his dispute of the report’s finding is at M-10. Nothing else in that article is used.
 
 Also rests on: mit-2020-reif-letter-0110, mit-2020-report, tech-2020-lloyd-physics
 

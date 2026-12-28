@@ -37,7 +37,7 @@ Also rests on: crimson-2026-raskin, raskin-2026, crimson-2026-nowak-academy
 
 > The Crimson reported on 9 October 2026 that organisers of a rally of more than 100 Harvard affiliates called for Harvard to redirect at least $8.9 million toward survivor support and legal assistance, and demanded that affiliates named in the Epstein files, including Lawrence Summers, be barred from teaching or receiving University resources.
 
-Caveat that must travel with it: Demands by the rally’s organisers, not findings. A name in the released files is not evidence of wrongdoing. The article records no response from Harvard or from Mr Summers.
+Caveat that must travel with it: Demands by the rally’s organisers, not findings. A name in the released files is not evidence of wrongdoing. The article records no response from Harvard or from Mr Summers. His earlier statements are at H-14 and H-18.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -48,7 +48,7 @@ Caveat that must travel with it: Demands by the rally’s organisers, not findin
 
 > A Crimson article of 9 October 2026 described Professor Nowak’s paid administrative leave as “pending an investigation into his Epstein ties” and reported no outcome.
 
-Caveat that must travel with it: A passing description in an article on another subject. An open investigation is not a finding. The article records no comment from him.
+Caveat that must travel with it: A passing description in an article on another subject. An open investigation is not a finding. The article records no comment from him; his statement to the Boston Globe of February 2026 is at H-18.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

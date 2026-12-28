@@ -26,7 +26,7 @@
 
 Caveat that must travel with it: He denies wrongdoing and has not been charged, and a second FBI email of the same day cited “limited evidence”; the label is wording in an internal government document as reported by the Crimson, not a charge or a finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document.
 
-Also rests on: crimson-2026-wexner-coconspirator, crimson-2026-wexner-100m
+Also rests on: crimson-2026-wexner-coconspirator, crimson-2026-wexner-100m, crimson-2026-probe, crimson-2026-wexner-students
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

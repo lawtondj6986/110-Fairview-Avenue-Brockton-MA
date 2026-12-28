@@ -22,11 +22,11 @@
 
 ### B-08 · Documented activity · graded A2
 
-> STAT reported that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007; Professor Church apologised for his “poor awareness and judgment”.
+> STAT reported that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007. The article reports his apology for meetings and phone calls with Epstein, including after the 2008 guilty plea; he told STAT: “I certainly apologize for my poor awareness and judgment”.
 
 Caveat that must travel with it: STAT gives no amount. Harvard’s 2020 report says in a footnote that Epstein “had previously provided gifts totaling $686,000 to support Professor Church’s work” (p. 13, footnote 8), without dates. CNN reported in 2026 that Professor Church has not been accused of wrongdoing in relation to Epstein’s crimes.
 
-Also rests on: harvard-2020-report
+Also rests on: harvard-2020-report, cnn-2026-donations
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

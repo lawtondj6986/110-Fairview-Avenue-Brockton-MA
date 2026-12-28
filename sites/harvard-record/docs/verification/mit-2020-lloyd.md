@@ -37,7 +37,7 @@ Also rests on: mit-2020-report
 
 > A majority of an MIT faculty panel found that Seth Lloyd violated MIT’s conflict of interest and faculty misconduct policies in connection with Epstein’s 2012 donations; a minority could not conclude either way, and the full panel found no violation over the 2005–2006 gift or the 2017 donation.
 
-Caveat that must travel with it: The panel did not find that he tried to circumvent MIT’s vetting process or sought to conceal the donor’s name.
+Caveat that must travel with it: The panel did not find that he tried to circumvent MIT’s vetting process or sought to conceal the donor’s name. The Provost wrote that Professor Lloyd “understands and accepts that the outcome of this disciplinary process should be shared openly.” His January 2020 dispute of the earlier Goodwin Procter report is at M-10, and other statements of his are at M-28 and M-37.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

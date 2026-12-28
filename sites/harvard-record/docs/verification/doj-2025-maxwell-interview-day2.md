@@ -112,7 +112,7 @@ Caveat that must travel with it: Her account in a proffer interview; untested. T
 
 > In an untested account given in a 2025 proffer interview, Ghislaine Maxwell, asked why Epstein had or wanted his relationships with Harvard and MIT, said: “So I think that that may have come with Wexner. I’m not sure, but that’s something that I think that Wexner maybe had a relationship with Harvard, and that he used that relationship to, I believe, he funded a lot.”
 
-Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 2, pp. 280 to 281. The answer continues with further hedges and ends “-- organize the fund, or I don’t know.” It is not clear whether “he” means Epstein or Mr Wexner, and the site does not resolve it. She was asked no follow-up question. No response from Mr Wexner to the interview is recorded in the sources read; Harvard’s 2020 report does not mention him.
+Caveat that must travel with it: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 2, pp. 280 to 281. The answer continues with further hedges and ends “-- organize the fund, or I don’t know.” It is not clear whether “he” means Epstein or Mr Wexner, and the site does not resolve it. She was asked no follow-up question. No response from Mr Wexner to the interview is recorded in the sources read; his own statements are at P-04. Harvard’s 2020 report does not mention him.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

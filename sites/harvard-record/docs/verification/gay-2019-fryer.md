@@ -22,7 +22,7 @@
 
 > On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that Harvard’s Office for Dispute Resolution had concluded that Roland Fryer “engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment”; he was placed on administrative leave for two years and his lab was closed.
 
-Caveat that must travel with it: An institutional finding. In 2021 he apologised for “insensitive and inappropriate comments.” No source read reports any connection between him and Jeffrey Epstein.
+Caveat that must travel with it: An institutional finding. The Crimson wrote on 10 July 2019 that he “has repeatedly denied the allegations” (S-28). In 2021 he apologised for “insensitive and inappropriate comments.” No source read reports any connection between him and Jeffrey Epstein.
 
 Also rests on: hm-2019-fryer, crimson-2021-fryer
 

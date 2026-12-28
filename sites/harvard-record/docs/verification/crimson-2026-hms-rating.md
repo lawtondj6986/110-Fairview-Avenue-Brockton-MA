@@ -37,7 +37,7 @@ Also rests on: crimson-2026-rugby
 
 > The Crimson reported that in August 2004 members of the Mind, Brain, and Behavior advisory committee solicited Epstein for a brain imaging facility, and that in October 2005 Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.”
 
-Caveat that must travel with it: A solicitation, not a gift: the article does not say any gift resulted. Both pre-date the arrest. Dr Kosslyn did not respond to the Crimson’s requests for comment.
+Caveat that must travel with it: A solicitation, not a gift: the article does not say any gift resulted. Both pre-date the arrest. The article says Dr Kosslyn did not respond to requests for comment on a December 2003 dinner and his involvement in the 2020 review; it does not say whether he was asked about the 2005 email. It reports that he has previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known. What he told the 2020 review is at B-11.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -70,7 +70,7 @@ Caveat that must travel with it: These meetings pre-date the 2006 arrest by 13 t
 
 ### B-15 · Documented activity · graded A2
 
-> The Crimson reported, from contact reports in Harvard’s development database, a lunch, two dinners at the president’s residence, a flight on Epstein’s jet and other contacts between Lawrence Summers and Epstein from September 2003 to November 2005, during Mr Summers’s presidency.
+> The Crimson reported, from contact reports in Harvard’s development database, a lunch, two dinners at the president’s residence and a flight on Epstein’s jet involving Lawrence Summers and Epstein between September 2003 and November 2004, during Mr Summers’s presidency. It wrote that the reports also refer to “a cancelled January 2005 dinner, a thank you message for an October 2005 lunch, and a scheduled November 2005 meeting in Massachusetts Hall.”
 
 Caveat that must travel with it: All pre-date the 2006 arrest. Mr Summers’s spokesperson said “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” Mr Summers has called the association “a major error of judgement.”
 
@@ -238,7 +238,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **9. /before-2008/**
 
-> The same article describes approaches to Epstein for research funding. In August 2004 members of the Mind, Brain, and Behavior advisory committee wrote to him seeking support for a brain imaging facility, asking for his “personal help and generosity.” In an October 2005 email chain Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.” A memo from a March 2006 “brain storming session” with Dr Kosslyn and Epstein referred to possible support for a “portfolio of possibilities.” All three pre-date the arrest as the sources date it. The article does not say that any gift resulted. Dr Kosslyn did not respond to the Crimson’s requests for comment.
+> The same article describes approaches to Epstein for research funding. In August 2004 members of the Mind, Brain, and Behavior advisory committee wrote to him seeking support for a brain imaging facility, asking for his “personal help and generosity.” In an October 2005 email chain Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.” A memo from a March 2006 “brain storming session” with Dr Kosslyn and Epstein referred to possible support for a “portfolio of possibilities.” All three pre-date the arrest as the sources date it. The article does not say that any gift resulted, or whether Dr Kosslyn was asked about the email or the memo.
 
 - [ ] Supported by the document as written.
 

@@ -22,9 +22,11 @@
 
 ### A-11 · Documented activity · graded A2
 
-> The Crimson reported, from the released Justice Department records, that Professor Nowak made contact with Epstein at least 150 times after the conviction, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties including his private island and his ranch in Santa Fe.
+> The Crimson reported that Professor Nowak made contact with Epstein at least 150 times after the conviction, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties including his private island and his ranch in Santa Fe.
 
-Caveat that must travel with it: Newspaper reporting from released records, not a finding. Professor Nowak did not immediately respond to the Crimson’s request for comment. He is not accused of a crime.
+Caveat that must travel with it: Newspaper reporting, not a finding. Except for the schedule, the Crimson’s article does not say which records these statements come from. Professor Nowak did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes”. The Globe wrote: “Authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes.”
+
+Also rests on: globe-2026-spotlight
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,9 +37,9 @@ Caveat that must travel with it: Newspaper reporting from released records, not 
 
 > On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted and that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.
 
-Caveat that must travel with it: Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”
+Caveat that must travel with it: Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. In a statement to the Boston Globe, in its article of 25 February 2026, he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”
 
-Also rests on: hm-2026-summers
+Also rests on: hm-2026-summers, globe-2026-spotlight
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -80,7 +82,7 @@ Also rests on: crimson-2026-cafh-investigations
 
 **2. /program-for-evolutionary-dynamics/**
 
-> The Crimson reported, from the released records, that Professor Nowak “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties, including his private island and his ranch in Santa Fe. He did not immediately respond to the Crimson’s request for comment. CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million. The Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.
+> The Crimson reported that Professor Nowak “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties, including his private island and his ranch in Santa Fe. He did not immediately respond to the Crimson’s request for comment. CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million. The Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.
 
 - [ ] Supported by the document as written.
 

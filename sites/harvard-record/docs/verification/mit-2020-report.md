@@ -46,7 +46,7 @@ Caveat that must travel with it: Professor Lloyd disputed the review’s finding
 
 ### M-03 · Documented activity · graded A1
 
-> Three MIT vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender, and approved later gifts under an informal framework that kept them relatively small and unpublicized.
+> MIT’s news release says the 2020 review found that three MIT vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender, and that they approved later gifts under an informal framework, “insisting that such donations remain relatively small and unpublicized.”
 
 Caveat that must travel with it: The review found the three acted in good faith and that MIT then had no policy on controversial gifts (see M-07).
 
@@ -100,7 +100,7 @@ Also rests on: techreview-2020-mit
 
 > MIT’s news release says the 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
 
-Caveat that must travel with it: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
+Caveat that must travel with it: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts, and that Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” A denial by Mr Gates’s spokesperson is at M-35. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
 
 Also rests on: techreview-2020-mit
 
@@ -139,7 +139,7 @@ Also rests on: mit-2019-preliminary-0912
 
 > After the 2020 report, Professor Seth Lloyd was placed on leave on 10 January 2020 and, The Tech reported, the head of the physics department suspended his secondary appointment in physics, as announced in an email of 4 February 2020; The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
 
-Caveat that must travel with it: The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-05) have ended. The 2026 article records no comment from him; his dispute of the report’s finding is at M-10. Nothing else in that article is used.
+Caveat that must travel with it: The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-05) have ended. The Tech’s sentence goes on to say that he has continued to teach “after receiving ‘training on professional conduct.’” The Provost’s decision of December 2020 had said he would be expected to undergo such training before resuming certain activities, including teaching (M-05). The 2026 article records no comment from him; his dispute of the report’s finding is at M-10. Nothing else in that article is used.
 
 Also rests on: mit-2020-reif-letter-0110, tech-2020-lloyd-physics, tech-2026-02-10-lloyd-teaching
 

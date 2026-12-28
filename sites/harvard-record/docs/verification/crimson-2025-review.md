@@ -63,7 +63,7 @@ Also rests on: crimson-2026-probe, hm-2026-probe
 
 > The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.
 
-Caveat that must travel with it: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16.
+Caveat that must travel with it: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16. The articles record no response from Mr Black on this gift and do not say whether he was asked.
 
 Also rests on: crimson-2025-poetry
 
