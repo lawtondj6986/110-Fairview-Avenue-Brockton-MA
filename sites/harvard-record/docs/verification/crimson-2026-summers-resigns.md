@@ -31,9 +31,15 @@ Also rests on: hm-2026-summers
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+## Sentences on the site that cite this source (2)
 
 **1. /document-releases/**
+
+> On 25 February 2026 Harvard announced that Lawrence Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year. Harvard said the resignation as co-director had been accepted “in connection with the ongoing review by the University”. That is not a finding. He said: “I have made the difficult decision to retire from my Harvard professorship at the end of this academic year.”
+
+- [ ] Supported by the document as written.
+
+**2. /document-releases/**
 
 > 25 February 2026 Harvard announced that the Kennedy School’s dean had accepted Summers’s resignation as co-director of the Mossavar-Rahmani Center, and that he would leave his academic and faculty appointments at the end of the academic year and remain on leave until then. Harvard’s statement and Harvard Magazine say he will “retire.” The Crimson’s report says he will “resign” and relinquish his University Professorship.
 

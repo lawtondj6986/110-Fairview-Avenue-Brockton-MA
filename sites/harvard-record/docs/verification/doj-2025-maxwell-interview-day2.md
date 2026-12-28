@@ -197,123 +197,135 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day1
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (20)
+## Sentences on the site that cite this source (22)
 
 **1. /ghislaine-maxwell/**
 
-> The interview. On 24 and 25 July 2025 the Deputy Attorney General, Todd Blanche, interviewed her. The Associated Press reported that the interview took place “at a Florida courthouse over two days”, and that she was afterwards transferred to a prison camp in Bryan, Texas. The Justice Department published redacted transcripts and the audio recordings; its page is marked “Updated August 22, 2025”. This site read both transcripts in full on 22 December 2026, apart from the word index printed after each. It did not listen to the audio.
+> Neither day’s transcript records an oath or affirmation. That is an absence in the transcript, not a finding that no oath was given off the record.
 
 - [ ] Supported by the document as written.
 
 **2. /ghislaine-maxwell/**
 
-> The second day repeated none of the warnings. It opens: “And we are here for a recorded proffer agreement with Ms. Maxwell.” The Deputy Attorney General said: “And the same -- the same kind of rules apply.”
+> Asked “Who else?” in a list of people Epstein knew, she said: “He had a group of scientists that he was very, very friendly with, all centered around Harvard.” The transcript does not make clear whether “He” is Epstein or a person she had just named. This is her account in a proffer interview, and it is untested.
 
 - [ ] Supported by the document as written.
 
 **3. /ghislaine-maxwell/**
 
-> Who was present. The appearances pages list the Deputy Attorney General, a second Justice Department official, an FBI special agent and a deputy U.S. marshal, and three lawyers for Maxwell. The appearances pages list no one representing any person she was asked about, and the transcript records no one questioning her on behalf of anyone else.
+> The interview. On 24 and 25 July 2025 the Deputy Attorney General, Todd Blanche, interviewed her. The Associated Press reported that the interview took place “at a Florida courthouse over two days”, and that she was afterwards transferred to a prison camp in Bryan, Texas. The Justice Department published redacted transcripts and the audio recordings; its page is marked “Updated August 22, 2025”. This site read both transcripts in full on 22 December 2026, apart from the word index printed after each. It did not listen to the audio.
 
 - [ ] Supported by the document as written.
 
 **4. /ghislaine-maxwell/**
 
-> Her own statements about her memory. She said: “my memory’s not as good as it was”, and attributed that to the conditions of her detention. On the second day: “I don’t want to hold myself to the dates because I really --”, to which he replied: “No, no. I’m not holding you to dates.” She also said: “I think the press has been very contaminating, so I just -- it’s hard sometimes to separate those stories from your memory sometimes.”
+> The second day repeated none of the warnings. It opens: “And we are here for a recorded proffer agreement with Ms. Maxwell.” The Deputy Attorney General said: “And the same -- the same kind of rules apply.”
 
 - [ ] Supported by the document as written.
 
 **5. /ghislaine-maxwell/**
 
-> The interviewer challenged some answers and not others. At the end of the first day, speaking of materials she had brought with her, he told her: “I’m not asking you to corroborate anything.” On some subjects he put the trial evidence to her, saying at one point: “I am stuck with the witnesses at trial and what was said at trial on that issue.” None of the answers quoted on this page about Harvard, MIT or the people named below was challenged with a document, except where this page says so.
+> Who was present. The appearances pages list the Deputy Attorney General, a second Justice Department official, an FBI special agent and a deputy U.S. marshal, and three lawyers for Maxwell. The appearances pages list no one representing any person she was asked about, and the transcript records no one questioning her on behalf of anyone else.
 
 - [ ] Supported by the document as written.
 
 **6. /ghislaine-maxwell/**
 
-> On her place in Epstein’s business: “I was not part of Epstein’s business world, except tangentially and obviously.” Also: “but I worked in his office.” And: “I ran that office. I mean, ran. I didn’t -- I was responsible for the staff.” On the second day: “Did he grift? I don’t -- I don’t know, because I wasn’t really in his business.”
+> Her own statements about her memory. She said: “my memory’s not as good as it was”, and attributed that to the conditions of her detention. On the second day: “I don’t want to hold myself to the dates because I really --”, to which he replied: “No, no. I’m not holding you to dates.” She also said: “I think the press has been very contaminating, so I just -- it’s hard sometimes to separate those stories from your memory sometimes.”
 
 - [ ] Supported by the document as written.
 
 **7. /ghislaine-maxwell/**
 
-> On meeting his clients: “Epstein wouldn’t really let me meet his clients.” The transcriber marked the words just before that sentence as indiscernible. But of one client: “I also traveled with him and Les, and I was in business meetings with them on the plane when they were there.” And: “So I was present for some of their meetings in some of their business, and I listened.”
+> The interviewer challenged some answers and not others. At the end of the first day, speaking of materials she had brought with her, he told her: “I’m not asking you to corroborate anything.” On some subjects he put the trial evidence to her, saying at one point: “I am stuck with the witnesses at trial and what was said at trial on that issue.” None of the answers quoted on this page about Harvard, MIT or the people named below was challenged with a document, except where this page says so.
 
 - [ ] Supported by the document as written.
 
 **8. /ghislaine-maxwell/**
 
-> On Epstein’s links with scientists: “I was not responsible for these -- for this area of interest.” In the same answer, of another research institute, which this page does not name: “Those -- that relationship came through me, so I -- that’s me.” She limited the second statement to that one institute.
+> On her place in Epstein’s business: “I was not part of Epstein’s business world, except tangentially and obviously.” Also: “but I worked in his office.” And: “I ran that office. I mean, ran. I didn’t -- I was responsible for the staff.” On the second day: “Did he grift? I don’t -- I don’t know, because I wasn’t really in his business.”
 
 - [ ] Supported by the document as written.
 
 **9. /ghislaine-maxwell/**
 
-> The first mention. The Deputy Attorney General had been asking her to list people Epstein knew. The question was: “Who else?” Her answer begins and continues with the names of two people who have died, which this page omits. The rest of it, with the omissions marked by breaks in the quotation, was: “He had a group of scientists that he was very, very friendly with, all centered around Harvard.” That sentence follows directly on the first of the omitted names, and the transcript does not make clear whether “He” is that person or Epstein; this page does not say which. Then: “Martin Nowak, who’s a mathematician.” Then: “Epstein would have dinners at the house that I was tasked to organize and the scientists were a very major component of that. They weren’t social dinners as much as they were scientific. He would discuss whatever he would discuss. But if you were in the area of brain cognition or -- he would invite them to the house and they would come, all of them. All -- any name you can name, they would be there.” She did not say which house, or when. Apart from the three names in that answer she named no scientist there, and “any name you can name” is her phrase, not a list.
+> On meeting his clients: “Epstein wouldn’t really let me meet his clients.” The transcriber marked the words just before that sentence as indiscernible. But of one client: “I also traveled with him and Les, and I was in business meetings with them on the plane when they were there.” And: “So I was present for some of their meetings in some of their business, and I listened.”
 
 - [ ] Supported by the document as written.
 
 **10. /ghislaine-maxwell/**
 
-> MIT. He then said: “So let’s talk about that top -- that relation -- those -- those associations or relationships he had with the mathematicians or -- and with Harvard, and I think with MIT, to some extent as well.” The transcript records her reply as: “Official (indiscernible) MIT too, yeah.” Part of that reply could not be made out by the transcriber. It is the only thing she said about MIT by name.
+> On Epstein’s links with scientists: “I was not responsible for these -- for this area of interest.” In the same answer, of another research institute, which this page does not name: “Those -- that relationship came through me, so I -- that’s me.” She limited the second statement to that one institute.
 
 - [ ] Supported by the document as written.
 
 **11. /ghislaine-maxwell/**
 
-> Why he had the ties. The question was: “What -- from what you observed, what’s the reason behind him having -- developing those ties with Harvard, with MIT, and with certain professors and others associated with those institutions?” Her answer, again omitting a name: “He really was profoundly interested in that area of science and in the brain”, and “it -- it came, I believe, from a genuine area of interest, not from anything ...” The answer trails off in the transcript.
+> The first mention. The Deputy Attorney General had been asking her to list people Epstein knew. The question was: “Who else?” Her answer begins and continues with the names of two people who have died, which this page omits. The rest of it, with the omissions marked by breaks in the quotation, was: “He had a group of scientists that he was very, very friendly with, all centered around Harvard.” That sentence follows directly on the first of the omitted names, and the transcript does not make clear whether “He” is that person or Epstein; this page does not say which. Then: “Martin Nowak, who’s a mathematician.” Then: “Epstein would have dinners at the house that I was tasked to organize and the scientists were a very major component of that. They weren’t social dinners as much as they were scientific. He would discuss whatever he would discuss. But if you were in the area of brain cognition or -- he would invite them to the house and they would come, all of them. All -- any name you can name, they would be there.” She did not say which house, or when. Apart from the three names in that answer she named no scientist there, and “any name you can name” is her phrase, not a list. Professor Nowak’s response. No response to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions include “I had no knowledge of his crimes”.
 
 - [ ] Supported by the document as written.
 
 **12. /ghislaine-maxwell/**
 
-> How the friendships came about. He asked: “And how did he -- how did he become friends with them? How -- how was he able to spend time with them? Meaning, did he donate to the university and then they were kind of --”. She said: “I don’t if the chicken or the egg came first.” And: “But -- but when I met him first, I mean, he was already doing a lot of this stuff. This is not -- I -- I’ve read, so this is why I’m saying this.” She has said she met Epstein in 1991. Then: “I was not responsible for these -- for this area of interest.”
+> MIT. He then said: “So let’s talk about that top -- that relation -- those -- those associations or relationships he had with the mathematicians or -- and with Harvard, and I think with MIT, to some extent as well.” The transcript records her reply as: “Official (indiscernible) MIT too, yeah.” Part of that reply could not be made out by the transcriber. It is the only thing she said about MIT by name.
 
 - [ ] Supported by the document as written.
 
 **13. /ghislaine-maxwell/**
 
-> Wexner and Harvard. He came back to the subject: “why do you think, from what you saw or what you heard, he had the relationship or wanted to have the relationships that he had with Harvard and with -- and with MIT?” Her whole answer was: “So I think that that may have come with Wexner. I’m not sure, but that’s something that I think that Wexner maybe had a relationship with Harvard, and that he used that relationship to, I believe, he funded a lot. And if he didn’t, that his clients of which Wexner obviously was one, would fund. And he would -- he would then make -- he would arrange the fund or --” and, after an interruption, “-- organize the fund, or I don’t know.”
+> Why he had the ties. The question was: “What -- from what you observed, what’s the reason behind him having -- developing those ties with Harvard, with MIT, and with certain professors and others associated with those institutions?” Her answer, again omitting a name: “He really was profoundly interested in that area of science and in the brain”, and “it -- it came, I believe, from a genuine area of interest, not from anything ...” The answer trails off in the transcript.
 
 - [ ] Supported by the document as written.
 
 **14. /ghislaine-maxwell/**
 
-> He asked: “Okay. Larry Summers, the former Secretary of the Treasury. Do you know that person?” She said: “I did, yes.” He asked: “How?” She said: “I met Mr. Summers through Mr. Epstein.” He asked: “And the same question, just generally time period, are you talking about early 2000s, ’90s, a little after that?” She said: “I honestly really don’t know.” After a digression, which is described under other reported contact , he asked: “Mr. Summers, do you know why -- do you know what his relationship was with Mr. Epstein; business, personal, both, or don’t you know?” She said: “I think he spoke to Mr. Epstein about business a lot, but I think they were friends. They were friendly.” He asked: “Do you know whether Mr. Summers ever traveled on Mr. Epstein’s planes to any of the properties that Mr. Epstein owned?” She said: “He may have, but I don’t think, if he did, I was on any of the flights. I mean, those are another issues. I mean, I went -- I traveled so, so much that I really -- the flights just blur.” This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
+> How the friendships came about. He asked: “And how did he -- how did he become friends with them? How -- how was he able to spend time with them? Meaning, did he donate to the university and then they were kind of --”. She said: “I don’t if the chicken or the egg came first.” And: “But -- but when I met him first, I mean, he was already doing a lot of this stuff. This is not -- I -- I’ve read, so this is why I’m saying this.” She has said she met Epstein in 1991. Then: “I was not responsible for these -- for this area of interest.”
 
 - [ ] Supported by the document as written.
 
 **15. /ghislaine-maxwell/**
 
-> She mentioned him once in the two days, in the answer quoted above: “Martin Nowak, who’s a mathematician.” She said nothing else about him, and she was not asked about him. The mention is her account, given in an interview in which the transcript records no oath; it is untested and is not a finding. The sentence “So I remember him.”, which comes just before his name in the transcript, refers to the person she had named first, not to him.
+> Wexner and Harvard. He came back to the subject: “why do you think, from what you saw or what you heard, he had the relationship or wanted to have the relationships that he had with Harvard and with -- and with MIT?” Her whole answer was: “So I think that that may have come with Wexner. I’m not sure, but that’s something that I think that Wexner maybe had a relationship with Harvard, and that he used that relationship to, I believe, he funded a lot. And if he didn’t, that his clients of which Wexner obviously was one, would fund. And he would -- he would then make -- he would arrange the fund or --” and, after an interruption, “-- organize the fund, or I don’t know.”
 
 - [ ] Supported by the document as written.
 
 **16. /ghislaine-maxwell/**
 
-> Day 2. She volunteered: “Wexner was, in my opinion, his closest friend in this time period from when I met him in ’91, right, all the way until-- well, ’til, I don’t know.” Describing Epstein’s business, she said: “I think the best thing is to focus only on Wexner’s business. So I was present for some of their meetings in some of their business, and I listened.” And: “He restructured, when I was there, Wexner’s business in its entirety, as I recollect.” Her statement about Mr Wexner and Harvard is quoted in full above . This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
+> He asked: “Okay. Larry Summers, the former Secretary of the Treasury. Do you know that person?” She said: “I did, yes.” He asked: “How?” She said: “I met Mr. Summers through Mr. Epstein.” He asked: “And the same question, just generally time period, are you talking about early 2000s, ’90s, a little after that?” She said: “I honestly really don’t know.” After a digression about a rental in Boston, which is described below , he asked: “Mr. Summers, do you know why -- do you know what his relationship was with Mr. Epstein; business, personal, both, or don’t you know?” She said: “I think he spoke to Mr. Epstein about business a lot, but I think they were friends. They were friendly.” He asked: “Do you know whether Mr. Summers ever traveled on Mr. Epstein’s planes to any of the properties that Mr. Epstein owned?” She said: “He may have, but I don’t think, if he did, I was on any of the flights. I mean, those are another issues. I mean, I went -- I traveled so, so much that I really -- the flights just blur.” This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
 
 - [ ] Supported by the document as written.
 
 **17. /ghislaine-maxwell/**
 
-> On the second day he asked her about a letter “that is attributed to you, associated with this birthday book from 2003”, which he said had just appeared in the press and which her lawyer might have shown her during a break. She said: “So, I don’t remember the letter.” She said it looked like her handwriting and her name, and: “it looks like it could be real, but I have no memory of writing that, and I don’t remember it at all.” On how contributions arrived: “Some were given the paper and they did their own thing. Some would send me some scrap of paper and I would put it on the thing. Some I didn’t get because they went straight to Epstein, and I was just told to put them in, like I said.”
+> She mentioned him once in the two days, in the answer quoted above: “Martin Nowak, who’s a mathematician.” She said nothing else about him, and she was not asked about him. The mention is her account, given in an interview in which the transcript records no oath; it is untested and is not a finding. The sentence “So I remember him.”, which comes just before his name in the transcript, refers to the person she had named first, not to him.
 
 - [ ] Supported by the document as written.
 
 **18. /ghislaine-maxwell/**
 
-> “A rental in Boston”. Separately, in the interview, she interrupted the questions about Mr Summers to add something to the previous day’s list of Epstein’s properties: “He had a rental in Boston as well, but it -- not for very long, but it was another place that I had to put together. And I only went with him once and he would go there independently of me. No, I would not go with him.” He asked: “Was that in the ’90s?” She said: “I think it was, yes.”
+> Day 2. She volunteered: “Wexner was, in my opinion, his closest friend in this time period from when I met him in ’91, right, all the way until-- well, ’til, I don’t know.” Describing Epstein’s business, she said: “I think the best thing is to focus only on Wexner’s business. So I was present for some of their meetings in some of their business, and I listened.” And: “He restructured, when I was there, Wexner’s business in its entirety, as I recollect.” Her statement about Mr Wexner and Harvard is quoted in full above . This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
 
 - [ ] Supported by the document as written.
 
 **19. /ghislaine-maxwell/**
 
-> No oath is recorded in either transcript Neither transcript records one. Not a finding that none was given.
+> On the second day he asked her about a letter “that is attributed to you, associated with this birthday book from 2003”, which he said had just appeared in the press and which her lawyer might have shown her during a break. She said: “So, I don’t remember the letter.” She said it looked like her handwriting and her name, and: “it looks like it could be real, but I have no memory of writing that, and I don’t remember it at all.” On how contributions arrived: “Some were given the paper and they did their own thing. Some would send me some scrap of paper and I would put it on the thing. Some I didn’t get because they went straight to Epstein, and I was just told to put them in, like I said.”
 
 - [ ] Supported by the document as written.
 
 **20. /ghislaine-maxwell/**
+
+> “A rental in Boston”. Separately, in the interview, she interrupted the questions about Mr Summers to add something to the previous day’s list of Epstein’s properties: “He had a rental in Boston as well, but it -- not for very long, but it was another place that I had to put together. And I only went with him once and he would go there independently of me. No, I would not go with him.” He asked: “Was that in the ’90s?” She said: “I think it was, yes.”
+
+- [ ] Supported by the document as written.
+
+**21. /ghislaine-maxwell/**
+
+> No oath is recorded in either transcript Neither transcript records one. Not a finding that none was given.
+
+- [ ] Supported by the document as written.
+
+**22. /ghislaine-maxwell/**
 
 > That she said the things quoted on this page The transcript records that the words were said, not that they are true. The grade is for the transcript as a document, not for what she says in it.
 

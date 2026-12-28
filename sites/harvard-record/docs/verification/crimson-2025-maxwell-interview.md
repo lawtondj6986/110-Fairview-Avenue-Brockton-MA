@@ -85,7 +85,7 @@ Also rests on: doj-2025-maxwell-interview-day2
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+## Sentences on the site that cite this source (9)
 
 **1. /document-releases/**
 
@@ -101,29 +101,41 @@ Also rests on: doj-2025-maxwell-interview-day2
 
 **3. /ghislaine-maxwell/**
 
-> His response. The Crimson, reporting on the interview in September 2025, wrote: “Summers did not respond to a request for comment.” That was the position in September 2025. On 17 November 2025 he told CNN: “I am deeply ashamed of my actions and recognize the pain they have caused. I take full responsibility for my misguided decision to continue communicating with Mr. Epstein”. That statement did not address the interview. His statements about his association with Epstein are at document releases .
+> The first mention. The Deputy Attorney General had been asking her to list people Epstein knew. The question was: “Who else?” Her answer begins and continues with the names of two people who have died, which this page omits. The rest of it, with the omissions marked by breaks in the quotation, was: “He had a group of scientists that he was very, very friendly with, all centered around Harvard.” That sentence follows directly on the first of the omitted names, and the transcript does not make clear whether “He” is that person or Epstein; this page does not say which. Then: “Martin Nowak, who’s a mathematician.” Then: “Epstein would have dinners at the house that I was tasked to organize and the scientists were a very major component of that. They weren’t social dinners as much as they were scientific. He would discuss whatever he would discuss. But if you were in the area of brain cognition or -- he would invite them to the house and they would come, all of them. All -- any name you can name, they would be there.” She did not say which house, or when. Apart from the three names in that answer she named no scientist there, and “any name you can name” is her phrase, not a list. Professor Nowak’s response. No response to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions include “I had no knowledge of his crimes”.
 
 - [ ] Supported by the document as written.
 
 **4. /ghislaine-maxwell/**
 
-> His response. No response to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions, including “I had no knowledge of his crimes,” are at Program for Evolutionary Dynamics .
+> Mr Wexner’s response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. He has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception.
 
 - [ ] Supported by the document as written.
 
 **5. /ghislaine-maxwell/**
 
-> His response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions are already on this site: he has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception. They are set out at Donors and community . Harvard’s 2020 report does not mention him.
+> His response. The Crimson, reporting on the interview in September 2025, wrote: “Summers did not respond to a request for comment.” That was the position in September 2025. On 17 November 2025 he told CNN: “I am deeply ashamed of my actions and recognize the pain they have caused. I take full responsibility for my misguided decision to continue communicating with Mr. Epstein”. That statement did not address the interview. His statements about his association with Epstein are at document releases .
 
 - [ ] Supported by the document as written.
 
 **6. /ghislaine-maxwell/**
 
+> His response. No response to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions, including “I had no knowledge of his crimes,” are at Program for Evolutionary Dynamics .
+
+- [ ] Supported by the document as written.
+
+**7. /ghislaine-maxwell/**
+
+> His response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions are already on this site: he has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception. They are set out at Donors and community . Harvard’s 2020 report does not mention him.
+
+- [ ] Supported by the document as written.
+
+**8. /ghislaine-maxwell/**
+
 > The sources read do not show that anyone named on this page has responded to what she said in the interview. The Crimson recorded in September 2025 that Mr Summers did not respond to its request.
 
 - [ ] Supported by the document as written.
 
-**7. /harvard-reviews/ (Timeline: 22 August 2025)**
+**9. /harvard-reviews/ (Timeline: 22 August 2025)**
 
 > Justice Department releases an interview transcript. The Department of Justice published redacted transcripts of a two-day interview with Ghislaine Maxwell, conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT. The transcript calls the interview “a proffer” and records no oath. The Crimson, reporting on it on 2 September 2025, cautioned that her credibility “remains in question”. This site read both transcripts in full on 22 December 2026. What she said about Harvard and about people named on this site is set out, with the terms of the interview and with each person’s response where one is recorded, on the page about Ghislaine Maxwell. Her statements are untested and this site does not adopt them.
 

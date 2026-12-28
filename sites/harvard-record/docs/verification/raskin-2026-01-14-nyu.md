@@ -37,7 +37,7 @@ Also rests on: raskin-2026-01-14-columbia
 
 **1. /harvard-reviews/**
 
-> The committee’s Democrats announced the letter the same day, together with one to Bard College, as an expansion of an inquiry that had begun with letters to two other universities. Mr. Raskin’s letters of 14 January 2026 to the heads of New York University and Columbia University each say that Epstein “donated millions of dollars to dozens of colleges such as Harvard University” and others; that is an assertion in a minority member’s letters to other universities, not a finding of the committee, and Harvard is named once in each letter, in that list, with no specific allegation made about it. The letters give no figure and no dates for Harvard. Harvard’s 2020 report found that Epstein gave $9,179,000 between 1998 and 2007 and that the University accepted no gift from him after his conviction in 2008.
+> Mr. Raskin’s letters of 14 January 2026 to the heads of New York University and Columbia University each say that Epstein “donated millions of dollars to dozens of colleges such as Harvard University” and others; that is an assertion in a minority member’s letters to other universities, not a finding of the committee, and Harvard is named once in each letter, in that list, with no specific allegation made about it. The letters give no figure and no dates for Harvard. Harvard’s 2020 report found that Epstein gave $9,179,000 between 1998 and 2007 and that the University accepted no gift from him after his conviction in 2008.
 
 - [ ] Supported by the document as written.
 

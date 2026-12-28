@@ -15,25 +15,14 @@ import FundingChart from '../components/FundingChart.astro';
   reviewed="2026-12-28"
   basis="Harvard’s 2020 report, read in full, and the General Counsel’s cover letter; Harvard Magazine and the Crimson; MIT’s January 2020 news release and its Provost’s letter"
 >
-  <Callout title="What this page was written from" plain>
-    <p>
-      Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and is cited
-      here by page.<Cite id="harvard-2020-report" loc="p. 1" /> The President’s message of 1 May 2020, which reproduces the General Counsel’s
-      cover letter, is cited for the letter’s own wording.<Cite id="bacow-2020" />
-      For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on
-      the Provost’s letter of 18 December 2020.<Cite id="mit-2020-report" /><Cite id="mit-2020-lloyd" />
-      Letters and remarks of MIT’s president are cited as MIT News published them. Reporting by The Tech, MIT’s
-      student newspaper, is attributed to it wherever it is used.
-    </p>
-  </Callout>
-
-  <h2 id="money">Where the documented money went</h2>
-  <p>
-    Every figure below comes from an institution’s own report or statement, and all bars share
-    one scale. The chart shows gifts that a record documents. It does not show influence, and it does not show that
-    anyone directed a gift.
-  </p>
-  <FundingChart />
+  <h2 id="summary">Summary</h2>
+  <ul>
+    <li>Harvard’s 2020 report says that between 2010 and 2015 donors whom Epstein introduced to Professors Martin Nowak and George Church “provided $7.5 million to support Professor Nowak’s work and $2 million to support Professor Church’s work.” It then says: “The donors denied that Epstein directed their donations to Harvard.”<Cite id="harvard-2020-report" loc="p. 3" /></li>
+    <li>Both introduced donors told Harvard’s review, through representatives, that the gifts were made with their own money, and the report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.”<Cite id="harvard-2020-report" loc="pp. 3, 14–15" /><Cite id="bacow-2020" /></li>
+    <li>The report says of fundraising staff at Harvard Medical School (HMS) and the Faculty of Arts and Sciences (FAS): “HMS and FAS development staff knew that Epstein played a role in arranging the donations to Professor Nowak and Professor Church; indeed, they encouraged his doing so.”<Cite id="harvard-2020-report" loc="p. 15" /> The General Counsel’s cover letter says that no one violated any Harvard policy in this regard because there was none.<Cite id="bacow-2020" /></li>
+    <li>MIT’s news release says the 2020 review of MIT found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, nine of them after his 2008 conviction.<Cite id="mit-2020-report" /></li>
+    <li>The same release says the review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.<Cite id="mit-2020-report" /></li>
+  </ul>
 
   <h2 id="review">What Harvard’s review said about introduced donors</h2>
   <p>
@@ -93,7 +82,7 @@ import FundingChart from '../components/FundingChart.astro';
     </table>
   </div>
 
-  <h2 id="who-knew">What the review found about who knew</h2>
+  <h2 id="who-knew">What Harvard’s review found about who knew</h2>
   <p>
     The decision to refuse Epstein’s own gifts was made at the top of the University. The report says that after
     taking office on 1 July 2007, and no later than November 2008, Harvard’s President concluded, after being briefed
@@ -146,8 +135,9 @@ import FundingChart from '../components/FundingChart.astro';
     firm Apollo Global Management.<Cite id="mit-2020-report" /> The report describes him as “a Harvard alumnus and
     donor in other respects to Harvard”.<Cite id="harvard-2020-report" loc="p. 14" />
   </p>
+  <h3 id="black-response">His response, as the report prints it</h3>
   <p>
-    <strong>His response, as the report prints it.</strong> The report says Mr Black told the review, through a
+    The report says Mr Black told the review, through a
     representative, that after Epstein made introductions he met the two professors to discuss their research. The
     representative’s written statement says that “Jeffrey Epstein introduced Mr. Black to the research that was being
     undertaken by Professors Church and Nowak”, and continues: “The gifts made in support of Professor Church’s and
@@ -166,6 +156,7 @@ import FundingChart from '../components/FundingChart.astro';
     charitable donations.”<Cite id="harvard-2020-report" loc="p. 15" /> The two statements give different dates. The report does not resolve the
     difference, and neither does this site.
   </p>
+  <h3 id="black-letter-2026">A congressional letter of June 2026</h3>
   <p>
     A letter of 17 June 2026 from the ranking member of the House Judiciary Committee to Harvard’s President cites
     the report. In a passage about Professor Nowak’s program, the letter asserts that Epstein “facilitated an additional $7 million
@@ -183,6 +174,7 @@ import FundingChart from '../components/FundingChart.astro';
     the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and
     standards of conduct.”<Cite id="crimson-2026-raskin" />
   </p>
+  <h3 id="gift-reported-2025">A gift reported in 2025</h3>
   <p>
     A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House
     of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money
@@ -196,6 +188,7 @@ import FundingChart from '../components/FundingChart.astro';
     The articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry
     in America.
   </p>
+  <h3 id="fellowship-gift-2018">A fellowship gift announced in 2018</h3>
   <Callout title="Two figures of $7.5 million that are not the same thing">
     <p>
       The $7.5 million in Harvard’s report is the sum given to support Professor Nowak’s work
@@ -270,7 +263,7 @@ import FundingChart from '../components/FundingChart.astro';
     former Media Lab director Joi Ito or professor of mechanical engineering Seth Lloyd, and not by the MIT
     administration or the Office of Resource Development.”<Cite id="mit-2020-report" />
   </p>
-  <h3>The Media Lab’s director and Professor Lloyd</h3>
+  <h3 id="mit-director">The Media Lab’s director</h3>
   <p>
     Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported.<Cite id="mit-2020-report" /><Cite id="techreview-2020-mit" />
     MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the
@@ -297,11 +290,12 @@ import FundingChart from '../components/FundingChart.astro';
     totaling $850,000 to nonprofits supporting survivors of sexual abuse”.<Cite id="mit-2020-nonprofits" /><Cite id="mit-2020-year-review" />
     These are MIT’s own statements.
   </p>
+  <h3 id="mit-lloyd">Professor Lloyd</h3>
   <p>
     Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he
     “purposefully decided not to alert” MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that
     he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was
-    placed on paid administrative leave when the findings were published.<Cite id="mit-2020-report" />
+    placed on paid administrative leave when the findings were published. The release records that he apologised to the survivors of Epstein’s abuse and pledged to give an amount matching his Epstein funding to charities for survivors of sexual abuse.<Cite id="mit-2020-report" />
     Professor Lloyd disputed the finding. The Tech and Inside Higher Ed reported that he wrote in a post of 16 January
     2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT knew the donor
     was Epstein and approved the donation with that knowledge. He also wrote that the accusation that he accepted money
@@ -311,6 +305,8 @@ import FundingChart from '../components/FundingChart.astro';
     Inside Higher Ed printed the clause about the money in full: the “accusation that I accepted money from Epstein is true and I stand by my previous apology for this lapse of judgment, which will continue to weigh on my conscience for the rest of my life.” It quoted him as writing that the report implies “that in my written apology, and in my expressions of regret I have ‘conceded’ to breaching ‘professional duties’ owed to MIT. I made no such concession.”<Cite id="ihe-2020-lloyd" />
     The Tech reported that he wrote that at the time he was “unaware” of MIT’s arrangement to accept Epstein’s money anonymously.<Cite id="tech-2020-lloyd-denies" />
     Inside Higher Ed wrote that he “did not provide immediate comment on the findings”,<Cite id="ihe-2020-lloyd" /> and The Tech had written on 15 August 2019: “Lloyd did not respond to The Tech’s request for comment.”<Cite id="tech-2019-epstein-donation" />
+  </p>
+  <p>
     Before the review, The Tech had reported on 29 August 2019 that Professor Lloyd, in a public statement,
     described his acceptance of grants from Epstein as “professional as well as moral failings.” That statement was
     not read for this site, and he declined The Tech’s request for comment for the article. In the same article
@@ -354,8 +350,15 @@ import FundingChart from '../components/FundingChart.astro';
     confirm Epstein’s involvement” in it. That is The Tech’s reading; the emails were not read for this site. The Tech said the 2020 report “did not conclusively address” whether
     what Epstein said about that gift was true. It also relayed a 2020 statement by a spokesperson for Mr Black that “no
     one from the investigation” had contacted him and that suggestions he did not cooperate were “categorically
-    false.”<Cite id="tech-2026-mit" /> The article, of 19 February 2026, records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response from either donor on this point. It reports
+    false.”<Cite id="tech-2026-mit" /> The article, of 19 February 2026, records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response to that article from either donor. It reports
     on who helped to arrange the gifts. It does not report that the money was Epstein’s.
+  </p>
+  <p>
+    In June 2026 Mr Gates made general statements about his meetings with Epstein. ABC News, in an article carried by AOL on 23 June 2026, reported from a transcript released that day that he told the House
+    Oversight Committee on 10 June 2026: “I was so focused on the possibility of raising funds for global health that I allowed that goal to override my better judgment,” and: “If the time I spent with Epstein lent him credibility, I am deeply sorry.” It reported
+    that he said his interactions with Epstein were limited to business and that he never witnessed Epstein commit a crime.<Cite id="abc-2026-06-23-gates-transcript" /> The Associated Press, in an article carried by AOL on 26 June 2026, reported that he said he had made a “grave error in judgment” by
+    meeting with Epstein.<Cite id="ap-2026-06-26-black-interview" /> Neither article mentions MIT, Harvard or the gift to the Media Lab, and his words are not a reply to
+    The Tech’s report. The Tampa Free Press, in an article carried by AOL on 24 June 2026 about the same transcript, wrote of a $2 million donation to MIT that he “explained that he had long supported the university’s medical research, but explicitly informed Epstein of this specific donation to stop the financier from repeatedly badgering him to make charitable contributions in Epstein’s own name.”<Cite id="tampafp-2026-06-24-gates-transcript" /> That is the newspaper’s paraphrase, and it does not mention the Media Lab. The transcript was not read.
   </p>
   <h3 id="mit-trust">A 2014 trust that named MIT as a contingent beneficiary</h3>
   <p>
@@ -371,6 +374,7 @@ import FundingChart from '../components/FundingChart.astro';
     trust. It carries a correction dated 6 February 2026, which concerns the article’s background section and not
     this passage. Nothing else in the article is used here.
   </p>
+  <h3 id="records-compared">The two records side by side</h3>
   <div class="table-wrap full">
     <table class="stack">
       <caption>How the two records differ, from the documents read</caption>
@@ -407,4 +411,24 @@ import FundingChart from '../components/FundingChart.astro';
     <li>The report names none of the development staff who knew of Epstein’s role, and its recommendations propose no action concerning any donor.<Cite id="harvard-2020-report" loc="pp. 15, 24–27" /></li>
     <li>Harvard’s second review, opened in November 2025 and widened in February 2026 to include donors, had published no findings in the sources read for this page, the latest of which is dated 17 June 2026. Harvard has not said which donors are within it.<Cite id="hm-2026-probe" /><Cite id="crimson-2026-raskin" /></li>
   </ul>
+
+  <Callout title="What this page was written from" plain>
+    <p>
+      Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and is cited
+      here by page.<Cite id="harvard-2020-report" loc="p. 1" /> The President’s message of 1 May 2020, which reproduces the General Counsel’s
+      cover letter, is cited for the letter’s own wording.<Cite id="bacow-2020" />
+      For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on
+      the Provost’s letter of 18 December 2020.<Cite id="mit-2020-report" /><Cite id="mit-2020-lloyd" />
+      Letters and remarks of MIT’s president are cited as MIT News published them. Reporting by The Tech, MIT’s
+      student newspaper, is attributed to it wherever it is used.
+    </p>
+  </Callout>
+
+  <h2 id="money">Where the documented money went</h2>
+  <p>
+    Every figure below comes from an institution’s own report or statement, and all bars share
+    one scale. The chart shows gifts that a record documents. It does not show influence, and it does not show that
+    anyone directed a gift.
+  </p>
+  <FundingChart />
 </Base>

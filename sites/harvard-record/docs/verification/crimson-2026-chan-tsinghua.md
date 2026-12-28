@@ -37,19 +37,19 @@ Also rests on: crimson-2026-probe
 
 **1. /donors-and-community/**
 
-> Relation to Harvard. Chan holds a doctorate from Harvard’s school of public health and founded the investment firm Morningside Group. Harvard Magazine reports that in 2014 he and his two brothers donated $350 million to that school, the second-largest gift in the University’s history, and that the school now bears their father’s name. The Crimson describes the same gift as Chan’s own.
+> Chan holds a doctorate from Harvard’s school of public health and founded the investment firm Morningside Group. Harvard Magazine reports that in 2014 he and his two brothers donated $350 million to that school, the second-largest gift in the University’s history, and that the school now bears their father’s name. The Crimson describes the same gift as Chan’s own.
 
 - [ ] Supported by the document as written.
 
 **2. /donors-and-community/**
 
-> Reported contact with Epstein. On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It comes from one outlet. The Crimson does not report any gift from Epstein connected to Chan, any payment or business between the two men, or any wrongdoing by Chan.
+> On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It comes from one outlet. The Crimson does not report any gift from Epstein connected to Chan, any payment or business between the two men, or any wrongdoing by Chan.
 
 - [ ] Supported by the document as written.
 
 **3. /donors-and-community/**
 
-> His response. The Crimson reported that Chan did not immediately respond to its request for comment on 30 January 2026, the day the emails were released. The sources checked record no later statement from him. The professor who made the introduction, who left Harvard in 2022, also did not immediately respond to the Crimson’s request that day; he had told the Crimson in an earlier email that his “only interaction” with Epstein had been through another professor and that he “did not know his background whatsoever.”
+> The Crimson reported that Chan did not immediately respond to its request for comment on 30 January 2026, the day the emails were released. The sources checked record no later statement from him. The professor who made the introduction, who left Harvard in 2022, also did not immediately respond to the Crimson’s request that day; he had told the Crimson in an earlier email that his “only interaction” with Epstein had been through another professor and that he “did not know his background whatsoever.”
 
 - [ ] Supported by the document as written.
 

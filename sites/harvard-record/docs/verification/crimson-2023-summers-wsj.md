@@ -56,13 +56,13 @@ Also rests on: crimson-2023-nowak, globe-2025-report-omitted-gift, crimson-2018-
 
 **2. /before-2008/**
 
-> The 2003 gift. The $6.5 million gift helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak. The report quotes the Program’s website as saying the Program was “established in 2003 by Harvard University President Lawrence H. Summers following an imaginative proposal by Jeffrey Epstein and” the then chair of the Mathematics Department, whom the website names. Those are the website’s words, not a finding of the report. The Program’s later history, and Harvard’s findings about it, are on its own page .
+> The $6.5 million gift helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak. The report quotes the Program’s website as saying the Program was “established in 2003 by Harvard University President Lawrence H. Summers following an imaginative proposal by Jeffrey Epstein and” the then chair of the Mathematics Department, whom the website names. Those are the website’s words, not a finding of the report. The Program’s later history, and Harvard’s findings about it, are on its own page .
 
 - [ ] Supported by the document as written.
 
 **3. /before-2008/**
 
-> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. His spokesperson’s response is given below. An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the gifts ).
+> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. His spokesperson’s response is given below . An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the pledge, as reported in 2003 ).
 
 - [ ] Supported by the document as written.
 
@@ -80,7 +80,7 @@ Also rests on: crimson-2023-nowak, globe-2025-report-omitted-gift, crimson-2018-
 
 **6. /document-releases/**
 
-> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she accepted the 2016 donation, and that she did not respond to the Crimson’s own requests for comment for its article of 11 December 2025. In 2023 a spokesperson for Summers told the Wall Street Journal that New’s nonprofit “regrets accepting funding from Epstein” and had later made a contribution “exceeding the amount received, to a group working against sex trafficking.”
+> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she accepted the 2016 donation, and that she did not respond to the Crimson’s own requests for comment for its article of 11 December 2025. In 2023 a spokesperson for Summers told the Wall Street Journal that New’s nonprofit “regrets accepting funding from Epstein” and had later made a contribution “exceeding the amount received, to a group working against sex trafficking.” The Boston Globe reported on 18 November 2025 that she did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein and was “deeply sorry for maintaining contact with him.” It reported that she said she made a personal donation in 2019, exceeding the amount Epstein gave her, to an organization that fights sex trafficking.
 
 - [ ] Supported by the document as written.
 

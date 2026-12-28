@@ -44,33 +44,45 @@ Also rests on: crimson-2026-wexner-100m
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+## Sentences on the site that cite this source (7)
 
 **1. /donors-and-community/**
 
-> Reported dealings with Epstein. The Crimson reports that Epstein served as Wexner’s financial adviser and that Wexner was one of his few publicly known clients until 2007. Wexner has said he ended the relationship in 2007 after learning of allegations of sexual misconduct against Epstein and discovering that Epstein had misappropriated funds from him. The Crimson also reports that Wexner’s lawyers told federal prosecutors in July 2019 that Epstein paid Wexner $100 million in 2008.
+> On 17 June 2026 the Kennedy School’s dean announced that Harvard’s Office of the President had determined that “the University’s legal obligations prohibit such a denaming” of the Wexner Building. Harvard has not identified the legal obligations. Wexner said that Harvard had not contacted him about the proposal and that he had “no idea” what they were.
 
 - [ ] Supported by the document as written.
 
 **2. /donors-and-community/**
 
-> 17 June 2026, a decision. The Kennedy School’s dean told the school by email that Harvard’s Office of the President had informed the school and the proposal’s submitters that “the University’s legal obligations prohibit such a denaming.” The proposal was turned down at the first stage of the process, a review by the Office of the President and Provost, and so was not examined by a school committee. The submitters said they were given no explanation of the legal obligations. In July 2026 the Crimson reported that Harvard had still not identified them. The Kennedy School published the dean’s message on its own website on 18 June 2026. In it he writes that “the Office of the President has informed me and those who submitted the request that the University’s legal obligations prohibit such a denaming.” The published message does not say what the obligations are. What Harvard’s own description of its process says about explanations is quoted under Policy .
+> The Crimson reports that Epstein served as Wexner’s financial adviser and that Wexner was one of his few publicly known clients until 2007. Wexner has said he ended the relationship in 2007 after learning of allegations of sexual misconduct against Epstein and discovering that Epstein had misappropriated funds from him. The Crimson also reports that Wexner’s lawyers told federal prosecutors in July 2019 that Epstein paid Wexner $100 million in 2008.
 
 - [ ] Supported by the document as written.
 
 **3. /donors-and-community/**
 
-> June 2026, steps the dean announced. In the same email the dean said Harvard’s policy left room for “some form of contextualization of Wexner’s past association with Jeffrey Epstein.” He announced an annual lecture, a visiting leader in residence, two research seminars and listening sessions. The email did not mention the proposed chair. The text the School published adds detail. The dean writes that “beginning in the fall I will initiate a process to explore potential ways to contextualize this part of our history.” The lecture “will be named for a prominent champion of women’s rights, to be determined in consultation with faculty, staff, and students”, and the first listening session was set for 9 July.
+> 17 June 2026, a decision. The Kennedy School’s dean told the school by email that Harvard’s Office of the President had informed the school and the proposal’s submitters that “the University’s legal obligations prohibit such a denaming.” The proposal was turned down at the first stage of the process, a review by the Office of the President and Provost, and so was not examined by a school committee. The submitters said they were given no explanation of the legal obligations. In July 2026 the Crimson reported that Harvard had still not identified them. The Kennedy School published the dean’s message on its own website on 18 June 2026. In it he writes that “the Office of the President has informed me and those who submitted the request that the University’s legal obligations prohibit such a denaming.” The published message does not say what the obligations are. What Harvard’s own description of its process says about explanations is quoted under Policy .
 
 - [ ] Supported by the document as written.
 
 **4. /donors-and-community/**
 
+> June 2026, steps the dean announced. In the same email the dean said Harvard’s policy left room for “some form of contextualization of Wexner’s past association with Jeffrey Epstein.” He announced an annual lecture, a visiting leader in residence, two research seminars and listening sessions. The email did not mention the proposed chair. The text the School published adds detail. The dean writes that “beginning in the fall I will initiate a process to explore potential ways to contextualize this part of our history.” The lecture “will be named for a prominent champion of women’s rights, to be determined in consultation with faculty, staff, and students”, and the first listening session was set for 9 July.
+
+- [ ] Supported by the document as written.
+
+**5. /donors-and-community/**
+
 > The denaming process. Harvard’s process for removing a name was set out in a 2021 report. A request goes first to the Office of the President and Provost. That review considers whether the proposal is eligible, whether there is a “substantial and reasonably persuasive” case, and whether any “gift or other legal agreement” would prevent removal. Only then does a committee appointed by the relevant school’s dean examine the case.
 
 - [ ] Supported by the document as written.
 
-**5. /ghislaine-maxwell/**
+**6. /ghislaine-maxwell/**
+
+> Mr Wexner’s response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. He has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception.
+
+- [ ] Supported by the document as written.
+
+**7. /ghislaine-maxwell/**
 
 > His response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions are already on this site: he has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception. They are set out at Donors and community . Harvard’s 2020 report does not mention him.
 

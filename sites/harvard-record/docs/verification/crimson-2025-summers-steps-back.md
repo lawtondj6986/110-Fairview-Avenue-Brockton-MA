@@ -72,21 +72,27 @@ Also rests on: crimson-2025-warren-summers, cnn-2025-11-17-summers-ashamed
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /document-releases/**
 
-> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The sources differ on the count and on the unit, and this page does not choose between them.
+> On 12 November 2025 the House Oversight Committee released documents received from Epstein’s estate. CNN described the release as an additional 20,000 pages; the Crimson as more than 20,000 documents in one article and 23,000 in another.
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> The Crimson reported, from the House release, that it had reviewed hundreds of messages between Summers and Epstein spanning 2013 to 2019, and that the two “regularly corresponded about women, politics, and Harvard-linked projects.” It added: “Summers does not appear to reference Epstein’s sex crimes in any of the messages reviewed by The Crimson.” The Crimson reported that the messages continued until 5 July 2019, one day before Epstein was arrested on federal sex-trafficking charges. Epstein had pleaded guilty to Florida state charges in 2008.
+> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The sources differ on the count and on the unit, and this page does not choose between them.
 
 - [ ] Supported by the document as written.
 
 **3. /document-releases/**
+
+> The Crimson reported, from the House release, that it had reviewed hundreds of messages between Summers and Epstein spanning 2013 to 2019, and that the two “regularly corresponded about women, politics, and Harvard-linked projects.” It added: “Summers does not appear to reference Epstein’s sex crimes in any of the messages reviewed by The Crimson.” The Crimson reported that the messages continued until 5 July 2019, one day before Epstein was arrested on federal sex-trafficking charges. Epstein had pleaded guilty to Florida state charges in 2008.
+
+- [ ] Supported by the document as written.
+
+**4. /document-releases/**
 
 > 17 and 18 November 2025 Summers said he would step back from public commitments while continuing to teach. He stepped down as an adviser to the Yale Budget Lab and his fellowship at the Center for American Progress ended. On 18 November the New York Times said it did not intend to renew his one-year contract as a contributing opinion writer.
 

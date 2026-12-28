@@ -195,55 +195,55 @@ Also rests on: sfgate-2026-kits
 
 **12. /harvard-medical-school/**
 
-> Sequencing the exome, a portion of the genome $1,000 Half of an “initial $2,000 investment”. Epstein’s staff sent a $2,000 cheque the same day. The physician said “a $2,000 check was provided to cover DNA sequencing”.
+> The physician’s statement to CNN reads, in part: “Mr. Epstein was enrolled in the Personal Genome Project, which would study his genetic predisposition to various health conditions. At one point, a $2,000 check was provided to cover DNA sequencing.” He said: “I was a physician-researcher and he [Epstein] was a research subject.” He added: “We also had early discussions about his potentially funding research, but that never materialized.” And he said: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes.” CNN reported that Massachusetts General Hospital “has no record of approving” him for studies described in the emails. CNN does not say that approval was required. CNN states that he “has not been publicly linked to Epstein before and is not accused of any wrongdoing”.
 
 - [ ] Supported by the document as written.
 
 **13. /harvard-medical-school/**
 
-> Sequencing fibroblasts, cells found in connective tissue $1,000 The other half of the initial $2,000.
+> Sequencing the exome, a portion of the genome $1,000 Half of an “initial $2,000 investment”. Epstein’s staff sent a $2,000 cheque the same day. The physician said “a $2,000 check was provided to cover DNA sequencing”.
 
 - [ ] Supported by the document as written.
 
 **14. /harvard-medical-school/**
 
-> Creating new stem cells Starting at $10,000 One of a range of options for future research. CNN did not find a record of payment.
+> Sequencing fibroblasts, cells found in connective tissue $1,000 The other half of the initial $2,000.
 
 - [ ] Supported by the document as written.
 
 **15. /harvard-medical-school/**
 
-> Sequencing the whole genome $11,400, or $21,000 with both parents An indicated cost. The invoice adds of the parents: “not sure if this is even feasible”. CNN did not find a record of payment.
+> Creating new stem cells Starting at $10,000 One of a range of options for future research. CNN did not find a record of payment.
 
 - [ ] Supported by the document as written.
 
 **16. /harvard-medical-school/**
 
-> “personalized longevity studies” An estimate, figure not reported A proposal to use gene editing. The physician wrote of editing stem cells “to introduce mutations in culture believed to increase longevity”. CNN did not find a record of payment.
+> Sequencing the whole genome $11,400, or $21,000 with both parents An indicated cost. The invoice adds of the parents: “not sure if this is even feasible”. CNN did not find a record of payment.
 
 - [ ] Supported by the document as written.
 
 **17. /harvard-medical-school/**
 
-> “The Venus Project” $160,000 The largest single item. The physician told CNN it was “an idea of Mr. Epstein that was very preliminary and never went anywhere”, and that Epstein “was interested in the genetics of facial features”. He added: “There was no funding, and no research.”
+> “personalized longevity studies” An estimate, figure not reported A proposal to use gene editing. The physician wrote of editing stem cells “to introduce mutations in culture believed to increase longevity”. CNN did not find a record of payment.
 
 - [ ] Supported by the document as written.
 
 **18. /harvard-medical-school/**
 
-> All projects described in the invoice $193,400 What CNN says the full breadth of the proposed projects “would have cost”. A priced proposal is not a payment.
+> “The Venus Project” $160,000 The largest single item. The physician told CNN it was “an idea of Mr. Epstein that was very preliminary and never went anywhere”, and that Epstein “was interested in the genetics of facial features”. He added: “There was no funding, and no research.”
 
 - [ ] Supported by the document as written.
 
 **19. /harvard-medical-school/**
 
-> CNN reports the $2,000 cheque in its own voice, from the emails, and the physician confirmed it. For the other services CNN says it “did not find a record of Epstein paying”. That is a statement about payment. CNN does not say whether any of the further work was done, apart from the physician’s statement that the Venus project had no funding and no research. CNN reports that emails between the physician, Epstein and his assistants continued until at least 2015, that the assistants sought to follow up on the initial work, and that Epstein at one point became annoyed at delays and threatened to report him to his superiors if results did not come quickly. The article does not say whether sequencing results were delivered.
+> All projects described in the invoice $193,400 What CNN says the full breadth of the proposed projects “would have cost”. A priced proposal is not a payment.
 
 - [ ] Supported by the document as written.
 
 **20. /harvard-medical-school/**
 
-> The physician’s statement to CNN reads, in part: “Mr. Epstein was enrolled in the Personal Genome Project, which would study his genetic predisposition to various health conditions. At one point, a $2,000 check was provided to cover DNA sequencing.” He said: “I was a physician-researcher and he [Epstein] was a research subject.” He added: “We also had early discussions about his potentially funding research, but that never materialized.” And he said: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes.” CNN reported that Massachusetts General Hospital “has no record of approving” him for studies described in the emails. CNN does not say that approval was required. CNN states that he “has not been publicly linked to Epstein before and is not accused of any wrongdoing”.
+> CNN reports the $2,000 cheque in its own voice, from the emails, and the physician confirmed it. For the other services CNN says it “did not find a record of Epstein paying”. That is a statement about payment. CNN does not say whether any of the further work was done, apart from the physician’s statement that the Venus project had no funding and no research. CNN reports that emails between the physician, Epstein and his assistants continued until at least 2015, that the assistants sought to follow up on the initial work, and that Epstein at one point became annoyed at delays and threatened to report him to his superiors if results did not come quickly. The article does not say whether sequencing results were delivered.
 
 - [ ] Supported by the document as written.
 

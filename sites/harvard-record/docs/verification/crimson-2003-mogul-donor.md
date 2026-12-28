@@ -151,19 +151,19 @@ Also rests on: doj-2025-maxwell-interview-day1
 
 **3. /before-2008/**
 
-> The pledge, as reported in 2003. The Crimson’s article of 7 February 2003 says Epstein pledged the money at a meeting “two weeks ago with University President Lawrence H. Summers”, which places the meeting in late January 2003. The article records no comment from Mr Summers or from Harvard. In May 2003 the Crimson reported that Henry Rosovsky, a former dean of the Faculty of Arts and Sciences, said discussions about the gift began “last spring”, around the time, the article says, that Professor Nowak met the then chair of the Mathematics Department, “with a final decision coming in late January.”
+> The Crimson’s article of 7 February 2003 says Epstein pledged the money at a meeting “two weeks ago with University President Lawrence H. Summers”, which places the meeting in late January 2003. The article records no comment from Mr Summers or from Harvard. In May 2003 the Crimson reported that Henry Rosovsky, a former dean of the Faculty of Arts and Sciences, said discussions about the gift began “last spring”, around the time, the article says, that Professor Nowak met the then chair of the Mathematics Department, “with a final decision coming in late January.”
 
 - [ ] Supported by the document as written.
 
 **4. /before-2008/**
 
-> Anonymity and terms. The May 2003 article reports that Epstein had wanted the gift to be anonymous. It quotes Alan Dershowitz, a professor at Harvard Law School whom it describes as Epstein’s friend: “He was very anxious to make this donation anonymously,” and “He didn’t want any building or anything named after him,” adding that “the school put some pressure on him to do it.” The article does not spell out what “it” was; it goes on to an unnamed source’s statement about a public donation. The article attributes to “A source familiar with the donation”, whom it does not name, the statement that Mr Summers “told Epstein a public donation would be in the best interest of the program because other donors would come forward on the basis of his support.” It attributes to “A University source”, also unnamed, the statement that the donation “is a general gift with no provisions of any kind in the terms.” The Crimson wrote that University officials “did not return repeated phone calls requesting information about his donation” and that Epstein “declined to comment for this article.” It records no comment from Mr Summers.
+> The May 2003 article reports that Epstein had wanted the gift to be anonymous. It quotes Alan Dershowitz, a professor at Harvard Law School whom it describes as Epstein’s friend: “He was very anxious to make this donation anonymously,” and “He didn’t want any building or anything named after him,” adding that “the school put some pressure on him to do it.” The article does not spell out what “it” was; it goes on to an unnamed source’s statement about a public donation. The article attributes to “A source familiar with the donation”, whom it does not name, the statement that Mr Summers “told Epstein a public donation would be in the best interest of the program because other donors would come forward on the basis of his support.” It attributes to “A University source”, also unnamed, the statement that the donation “is a general gift with no provisions of any kind in the terms.” The Crimson wrote that University officials “did not return repeated phone calls requesting information about his donation” and that Epstein “declined to comment for this article.” It records no comment from Mr Summers.
 
 - [ ] Supported by the document as written.
 
 **5. /before-2008/**
 
-> Earlier funding of Professor Nowak. The February 2003 article says Epstein had funded Professor Nowak’s studies before he took up his post at Harvard, “to the tune of $500,000, according to New York Magazine.” The February article attributes the figure to New York Magazine, which we have not read; the Crimson’s May 2003 article attributes the same figure to Professor Nowak: “Nowak says Epstein has been sponsoring his research—to the tune of $500,000—since the two met about three years ago.” Neither article describes it as a gift to Harvard.
+> The February 2003 article says Epstein had funded Professor Nowak’s studies before he took up his post at Harvard, “to the tune of $500,000, according to New York Magazine.” The February article attributes the figure to New York Magazine, which we have not read; the Crimson’s May 2003 article attributes the same figure to Professor Nowak: “Nowak says Epstein has been sponsoring his research—to the tune of $500,000—since the two met about three years ago.” Neither article describes it as a gift to Harvard.
 
 - [ ] Supported by the document as written.
 
@@ -175,7 +175,7 @@ Also rests on: doj-2025-maxwell-interview-day1
 
 **7. /before-2008/**
 
-> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said. The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above.
+> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said. The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above .
 
 - [ ] Supported by the document as written.
 
@@ -187,7 +187,7 @@ Also rests on: doj-2025-maxwell-interview-day1
 
 **9. /before-2008/**
 
-> Leslie Wexner. He appears in these articles as the friend who introduced Mr Rosovsky to Epstein, as Epstein’s client and as a donor to the Hillel building. The articles record no comment from him. His response to later reporting is given above.
+> Leslie Wexner. He appears in these articles as the friend who introduced Mr Rosovsky to Epstein, as Epstein’s client and as a donor to the Hillel building. The articles record no comment from him. His response to later reporting is given above .
 
 - [ ] Supported by the document as written.
 

@@ -96,7 +96,7 @@ Also rests on: cnn-2026-donations
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (22)
+## Sentences on the site that cite this source (23)
 
 **1. /comparison/**
 
@@ -106,7 +106,7 @@ Also rests on: cnn-2026-donations
 
 **2. /document-releases/**
 
-> 30 January 2026 Department of Justice Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed. A six-page letter of the same date, signed by the Attorney General and the Deputy Attorney General, gives the Department’s account of its own process, and its figures for that day’s release (“over 3 million responsive pages”) and for the total (“nearly 3.5 million pages”) agree with the press release. The letter says the collection “resulted in more than 6 million pages being identified as potentially responsive”, and explains the difference itself: over-collecting, with the duplication of files across offices, “necessarily means that the number of non-duplicative, responsive pages is significantly smaller than the total number of pages initially collected.” It says that “approximately 200,000 pages have been redacted or withheld based on various privileges”, that “inconsistencies will likely exist in how reviewers applied redactions”, and that pages in foreign languages, and files that could not be loaded for review because of technical issues, “have not been produced”. These are the Department’s statements about its own work, not findings by anyone else. The letter was read as text made by machine from a scanned copy, and it does not mention Harvard. On 14 February 2026 the Department sent the Senate and House Judiciary Committees the report that Section 3 of the Act requires. It includes a list of government officials and “politically exposed persons” whose names appear in the released files “at least once”, and says: “Names appear in the files released under the Act in a wide variety of contexts.” CNN reported that the letter “does not specify the degree to which the people were linked to or in contact with Epstein”, and that no one on the list other than Epstein and Maxwell has been charged in connection with Epstein’s crimes. Appearing on the list shows only that a name occurs in the files. This site takes no name from the list and does not say who is on it.
+> 30 January 2026 Department of Justice Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed. More on the Department’s letter of that date and its report to Congress of 14 February 2026 is below .
 
 - [ ] Supported by the document as written.
 
@@ -136,95 +136,101 @@ Also rests on: cnn-2026-donations
 
 **7. /donors-and-community/**
 
-> Harvard opened a review in November 2025, after a committee of the U.S. House of Representatives released a batch of Epstein’s emails. The University said on 18 November 2025 that it was “conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” The background is on the Harvard reviews page.
+> On 11 February 2026 a Harvard spokesperson confirmed that the University’s Epstein review would expand to include major donors identified in the Justice Department records. Harvard did not say which donors are covered, and being named on this page is not a statement that Harvard is reviewing that person.
 
 - [ ] Supported by the document as written.
 
 **8. /donors-and-community/**
 
-> On 30 January 2026 the Department of Justice released a much larger set of records, described on the document releases page. On 11 February 2026 a Harvard spokesperson confirmed to the Crimson that the review would expand to include major University donors identified in those records, and professors shown to have corresponded with Epstein. Harvard Magazine reported the same the next day.
+> Harvard opened a review in November 2025, after a committee of the U.S. House of Representatives released a batch of Epstein’s emails. The University said on 18 November 2025 that it was “conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” The background is on the Harvard reviews page.
 
 - [ ] Supported by the document as written.
 
 **9. /donors-and-community/**
 
-> Both outlets named three donors as appearing in the new records: Andrew Farkas, Leslie Wexner and Gerald Chan. Harvard did not. The spokesperson “did not specify which donors would be included in the probe” and gave no timeline. Being named below is not a statement that Harvard is reviewing that person.
+> On 30 January 2026 the Department of Justice released a much larger set of records, described on the document releases page. On 11 February 2026 a Harvard spokesperson confirmed to the Crimson that the review would expand to include major University donors identified in those records, and professors shown to have corresponded with Epstein. Harvard Magazine reported the same the next day.
 
 - [ ] Supported by the document as written.
 
 **10. /donors-and-community/**
 
-> Relation to Harvard. Chan holds a doctorate from Harvard’s school of public health and founded the investment firm Morningside Group. Harvard Magazine reports that in 2014 he and his two brothers donated $350 million to that school, the second-largest gift in the University’s history, and that the school now bears their father’s name. The Crimson describes the same gift as Chan’s own.
+> Both outlets named three donors as appearing in the new records: Andrew Farkas, Leslie Wexner and Gerald Chan. Harvard did not. The spokesperson “did not specify which donors would be included in the probe” and gave no timeline. Being named below is not a statement that Harvard is reviewing that person.
 
 - [ ] Supported by the document as written.
 
-**11. /harvard-reviews/**
+**11. /donors-and-community/**
 
-> On 18 November 2025 a Harvard spokesperson said in a statement that “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” The documents were emails released the previous week by a committee of the U.S. House of Representatives. The statement speaks of evaluating what actions may be warranted. It does not allege misconduct by anyone.
+> Chan holds a doctorate from Harvard’s school of public health and founded the investment firm Morningside Group. Harvard Magazine reports that in 2014 he and his two brothers donated $350 million to that school, the second-largest gift in the University’s history, and that the school now bears their father’s name. The Crimson describes the same gift as Chan’s own.
 
 - [ ] Supported by the document as written.
 
 **12. /harvard-reviews/**
 
-> The Department of Justice released a further, much larger set of records on 30 January 2026. On 11 February 2026 a Harvard spokesperson confirmed that the review would expand to include major donors identified in those records, and professors shown in them to have corresponded with Epstein. Until then the University had said the review was focused on Harvard affiliates, including faculty members. The spokesperson did not say which donors would be included or how long the review would continue. The people named in the releases are covered on the Document releases and Donors and community pages.
+> On 18 November 2025 a Harvard spokesperson said in a statement that “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” The documents were emails released the previous week by a committee of the U.S. House of Representatives. The statement speaks of evaluating what actions may be warranted. It does not allege misconduct by anyone.
 
 - [ ] Supported by the document as written.
 
 **13. /harvard-reviews/**
 
-> What prompted it In the President’s words, “the revelations regarding Jeffrey Epstein.” He asked for the review about two weeks before his message of 12 September 2019. A House committee’s release of Epstein emails in November 2025. Widened after the Department of Justice release of 30 January 2026.
+> The Department of Justice released a further, much larger set of records on 30 January 2026. On 11 February 2026 a Harvard spokesperson confirmed that the review would expand to include major donors identified in those records, and professors shown in them to have corresponded with Epstein. Until then the University had said the review was focused on Harvard affiliates, including faculty members. The spokesperson did not say which donors would be included or how long the review would continue. The people named in the releases are covered on the Document releases and Donors and community pages.
 
 - [ ] Supported by the document as written.
 
-**14. /**
+**14. /harvard-reviews/**
 
-> In March 2021 the Faculty of Arts and Sciences found policy violations, restricted a professor’s research and advising for two years and said the Program would close. In November 2025, after new documents were released, Harvard opened a second review, which it widened in February 2026.
+> What prompted it In the President’s words, “the revelations regarding Jeffrey Epstein.” He asked for the review about two weeks before his message of 12 September 2019. A House committee’s release of Epstein emails in November 2025. Widened after the Department of Justice release of 30 January 2026.
 
 - [ ] Supported by the document as written.
 
 **15. /**
 
-> Jeffrey Epstein was convicted in Florida in 2008. By November of that year Harvard’s President had decided that the University should accept no further gifts from him. Harvard’s 2020 report found that none were accepted after the conviction. It also found, without being able to fix an exact number, that he likely visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he took steps to interest other donors in supporting research at Harvard.
+> In March 2021 the Faculty of Arts and Sciences found policy violations, restricted a professor’s research and advising for two years and said the Program would close. In November 2025, after new documents were released, Harvard opened a second review, which it widened in February 2026.
 
 - [ ] Supported by the document as written.
 
 **16. /**
 
+> Jeffrey Epstein was convicted in Florida in 2008. By November of that year Harvard’s President had decided that the University should accept no further gifts from him. Harvard’s 2020 report found that none were accepted after the conviction. It also found, without being able to fix an exact number, that he likely visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he took steps to interest other donors in supporting research at Harvard.
+
+- [ ] Supported by the document as written.
+
+**17. /**
+
 > In November 2025 a committee of the U.S. House of Representatives released a batch of Epstein’s emails, and Harvard opened a new review. On 30 January 2026 the Department of Justice released a much larger set of documents. In February 2026 Harvard confirmed that the review would widen to include donors as well as faculty members. The sources read for this edition report no findings from that review.
 
 - [ ] Supported by the document as written.
 
-**17. /program-for-evolutionary-dynamics/**
+**18. /program-for-evolutionary-dynamics/**
 
 > Harvard began a new review in November 2025 after a House of Representatives committee released a batch of Epstein emails, and confirmed on 11 February 2026 that it would extend to donors and professors named in the Department of Justice records released on 30 January.
 
 - [ ] Supported by the document as written.
 
-**18. /program-for-evolutionary-dynamics/ (Timeline: 18 November 2025)**
+**19. /program-for-evolutionary-dynamics/ (Timeline: 18 November 2025)**
 
 > Harvard opens a new review. After a House of Representatives committee released a batch of Epstein emails, Harvard said it was reviewing information about individuals at Harvard included in them “to evaluate what actions may be warranted”.
 
 - [ ] Supported by the document as written.
 
-**19. /program-for-evolutionary-dynamics/ (Timeline: 30 January to 11 February 2026)**
+**20. /program-for-evolutionary-dynamics/ (Timeline: 30 January to 11 February 2026)**
 
 > Justice Department release; review widened. The Department of Justice released a further set of Epstein records on 30 January. On 11 February a Harvard spokesperson confirmed that the review would also cover donors and professors named in the new records. Inside Higher Ed reported that a search for Professor Nowak returns more than 4,000 documents in the Justice Department database. Harvard Magazine reported that his name appears more than 8,000 times in the files. The two outlets count different things, and neither gives a number of distinct messages.
 
 - [ ] Supported by the document as written.
 
-**20. /harvard-reviews/ (Timeline: 18 November 2025)**
+**21. /harvard-reviews/ (Timeline: 18 November 2025)**
 
 > Harvard opens a new review. After a House committee released Epstein emails, a Harvard spokesperson said the University was reviewing “information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.”
 
 - [ ] Supported by the document as written.
 
-**21. /harvard-reviews/ (Timeline: 11 February 2026)**
+**22. /harvard-reviews/ (Timeline: 11 February 2026)**
 
 > The review is widened to donors. Following the Department of Justice release of 30 January 2026, a spokesperson confirmed that the review would include major donors and further professors identified in those records. The spokesperson did not say which donors, or how long the review would continue.
 
 - [ ] Supported by the document as written.
 
-**22. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
+**23. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
 > Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and no finding had been reported in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
 

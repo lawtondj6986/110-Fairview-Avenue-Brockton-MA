@@ -98,93 +98,99 @@ Also rests on: hm-2025-in-the-news, harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (15)
+## Sentences on the site that cite this source (16)
 
 **1. /document-releases/**
 
-> 18 November 2025 Harvard confirmed that it was reviewing information about individuals at Harvard included in the released documents.
+> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein. The Crimson described the review as ongoing on 11 June 2026. No findings from it appear in the sources checked.
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard had published no finding about him in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).
+> 18 November 2025 Harvard confirmed that it was reviewing information about individuals at Harvard included in the released documents.
 
 - [ ] Supported by the document as written.
 
 **3. /document-releases/**
 
-> The Crimson reported, from the House release, that in a 2014 thread New and Epstein discussed a potential $500,000 contribution to the project, that she asked him for comments on a draft budget, and that she wrote: “It will absolutely be a Harvard gift,” adding that the donation “will count as Campaign success.” The sources checked do not say that a $500,000 gift was made. Harvard Magazine described the new information as “Epstein’s apparent role in soliciting a donation sometime in 2014 or 2015” for the project, and said the 2020 report had not mentioned it. The Crimson also reported that New wrote in the released emails that Epstein had helped broker a gift of an unspecified amount from a private-equity executive, and that the correspondence ran from 2013 to at least 2018. Donors named in the releases are covered at Donors and community .
+> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard had published no finding about him in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).
 
 - [ ] Supported by the document as written.
 
 **4. /document-releases/**
 
-> The Crimson reported that Harvard’s review covers New among other affiliates. A University spokesperson did not respond when the Crimson asked whether the review would examine the donations to her nonprofit. The sources checked record no finding or action by Harvard concerning her.
+> The Crimson reported, from the House release, that in a 2014 thread New and Epstein discussed a potential $500,000 contribution to the project, that she asked him for comments on a draft budget, and that she wrote: “It will absolutely be a Harvard gift,” adding that the donation “will count as Campaign success.” The sources checked do not say that a $500,000 gift was made. Harvard Magazine described the new information as “Epstein’s apparent role in soliciting a donation sometime in 2014 or 2015” for the project, and said the 2020 report had not mentioned it. The Crimson also reported that New wrote in the released emails that Epstein had helped broker a gift of an unspecified amount from a private-equity executive, and that the correspondence ran from 2013 to at least 2018. Donors named in the releases are covered at Donors and community .
 
 - [ ] Supported by the document as written.
 
 **5. /document-releases/**
 
-> The Crimson named Dershowitz among the faculty who appear in the documents covered by Harvard’s review. The sources checked record no finding or action by Harvard concerning him.
+> The Crimson reported that Harvard’s review covers New among other affiliates. A University spokesperson did not respond when the Crimson asked whether the review would examine the donations to her nonprofit. The sources checked record no finding or action by Harvard concerning her.
 
 - [ ] Supported by the document as written.
 
 **6. /document-releases/**
 
+> The Crimson named Dershowitz among the faculty who appear in the documents covered by Harvard’s review. The sources checked record no finding or action by Harvard concerning him.
+
+- [ ] Supported by the document as written.
+
+**7. /document-releases/**
+
 > 18 November 2025. Harvard said it was reviewing “information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.”
 
 - [ ] Supported by the document as written.
 
-**7. /donor-pathways/**
+**8. /donor-pathways/**
 
 > A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money from Mr Black “in a gift that she wrote Epstein helped broker.” A later Crimson article said Harvard’s 2020 report did not include that gift. The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. Professor New did not respond to the Crimson’s requests for comment for that article, of 11 December 2025, and neither did a University spokesperson. The Crimson reported in the same article that she had told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she took a donation from Epstein in 2016; her statements are set out at document releases . The articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry in America.
 
 - [ ] Supported by the document as written.
 
-**8. /harvard-reviews/**
-
-> Visiting Fellows. The Crimson reported in November 2025 that, in response to the 2020 report, Harvard had agreed to revise its procedures for appointing visiting fellows. The Crimson’s report of a meeting of the Faculty of Arts and Sciences on Tuesday 4 May 2021 describes the change. Emma Dench, the Dean of the Graduate School of Arts and Sciences, said the School had previously had requirements that technically prevented Epstein from being eligible for a visiting fellowship, but had lacked “safeguards” at the time of his appointment to review requested exceptions. “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean, and the GSAS Dean may consult with other faculty as the Dean deems appropriate,” she said. That is the Dean’s description, as the Crimson reported it. We have not seen the written policy.
-
-- [ ] Supported by the document as written.
-
 **9. /harvard-reviews/**
 
-> This item is not part of the Crimson’s investigation of May 2026. In an unsigned brief posted on 10 December 2025 for its issue of January and February 2026, Harvard Magazine wrote of the 2020 report: “Not mentioned was the donation Epstein apparently helped secure for” Elisa New, a professor emerita, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”. The words between the two quoted passages, which describe her, are left out here. The sentence is the magazine’s characterisation, and “apparently” is its word. It is not a finding. The brief does not say who gave the donation. The Crimson had reported in November 2025 that she accepted an unspecified amount of money from the donor Leon Black “in a gift that she wrote Epstein helped broker.” What the report itself says is this. It mentions no gift from Mr. Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. The brief records no response from Professor New or from Harvard on this point. Her statements to other outlets are on the Document releases page.
+> The Crimson reported in November 2025 that, in response to the 2020 report, Harvard had agreed to revise its procedures for appointing visiting fellows. The Crimson’s report of a meeting of the Faculty of Arts and Sciences on Tuesday 4 May 2021 describes the change. Emma Dench, the Dean of the Graduate School of Arts and Sciences, said the School had previously had requirements that technically prevented Epstein from being eligible for a visiting fellowship, but had lacked “safeguards” at the time of his appointment to review requested exceptions. “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean, and the GSAS Dean may consult with other faculty as the Dean deems appropriate,” she said. That is the Dean’s description, as the Crimson reported it. We have not seen the written policy.
 
 - [ ] Supported by the document as written.
 
 **10. /harvard-reviews/**
 
-> On 18 November 2025 a Harvard spokesperson said in a statement that “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” The documents were emails released the previous week by a committee of the U.S. House of Representatives. The statement speaks of evaluating what actions may be warranted. It does not allege misconduct by anyone.
+> This item is not part of the Crimson’s investigation of May 2026. In an unsigned brief posted on 10 December 2025 for its issue of January and February 2026, Harvard Magazine wrote of the 2020 report: “Not mentioned was the donation Epstein apparently helped secure for” Elisa New, a professor emerita, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”. The words between the two quoted passages, which describe her, are left out here. The sentence is the magazine’s characterisation, and “apparently” is its word. It is not a finding. The brief does not say who gave the donation. The Crimson had reported in November 2025 that she accepted an unspecified amount of money from the donor Leon Black “in a gift that she wrote Epstein helped broker.” What the report itself says is this. It mentions no gift from Mr. Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. The brief records no response from Professor New or from Harvard on this point. Her statements to other outlets are on the Document releases page.
 
 - [ ] Supported by the document as written.
 
 **11. /harvard-reviews/**
 
-> The subject is “individuals at Harvard” included in the released documents, widened in February 2026 to donors.
+> On 18 November 2025 a Harvard spokesperson said in a statement that “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” The documents were emails released the previous week by a committee of the U.S. House of Representatives. The statement speaks of evaluating what actions may be warranted. It does not allege misconduct by anyone.
 
 - [ ] Supported by the document as written.
 
 **12. /harvard-reviews/**
 
-> Who ran it Harvard’s General Counsel, one attorney from her office, and outside counsel (Foley Hoag). “The University.” Harvard has not said who is conducting it.
+> The subject is “individuals at Harvard” included in the released documents, widened in February 2026 to donors.
 
 - [ ] Supported by the document as written.
 
 **13. /harvard-reviews/**
 
+> Who ran it Harvard’s General Counsel, one attorney from her office, and outside counsel (Foley Hoag). “The University.” Harvard has not said who is conducting it.
+
+- [ ] Supported by the document as written.
+
+**14. /harvard-reviews/**
+
 > Scope Epstein’s donations, his appointment as a Visiting Fellow, and his relationship with the Program for Evolutionary Dynamics. Individuals at Harvard included in the released documents, and from February 2026 major donors identified in them.
 
 - [ ] Supported by the document as written.
 
-**14. /program-for-evolutionary-dynamics/ (Timeline: 18 November 2025)**
+**15. /program-for-evolutionary-dynamics/ (Timeline: 18 November 2025)**
 
 > Harvard opens a new review. After a House of Representatives committee released a batch of Epstein emails, Harvard said it was reviewing information about individuals at Harvard included in them “to evaluate what actions may be warranted”.
 
 - [ ] Supported by the document as written.
 
-**15. /harvard-reviews/ (Timeline: 18 November 2025)**
+**16. /harvard-reviews/ (Timeline: 18 November 2025)**
 
 > Harvard opens a new review. After a House committee released Epstein emails, a Harvard spokesperson said the University was reviewing “information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.”
 

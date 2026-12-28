@@ -70,39 +70,45 @@ Also rests on: ope-2026-campus-safety-data
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (6)
+## Sentences on the site that cite this source (7)
 
 **1. /campus-safety/**
 
-> Annual Security Report. Federal law (the Clery Act) requires each college or university that takes part in federal student aid programs to prepare, publish and distribute an annual security report every year. The Department of Education’s regulations require the report to be distributed to enrolled students and current employees by October 1 of each year, and list rape and fondling among the crimes to be counted. The duty is the institution’s. Harvard’s report is issued by its police department; the Crimson reported that the report covering 2025 was released on 1 October 2026. Counts depend on which locations are included, so read the tables and their notes together.
+> The Crimson reported, from Harvard’s annual security reports, 16 reported rapes in 2022, 17 in 2023, seven in 2024 and 12 in 2025. These are counts of reports, not a measure of how often the offence occurs.
 
 - [ ] Supported by the document as written.
 
 **2. /campus-safety/**
 
-> The Crimson reported on 2 October 2026 on the annual security report that Harvard’s police department released the day before, which covers calendar year 2025, and on 3 October 2025 on the report for 2024. The counts below are the Crimson’s reading of those reports. We could not open the reports themselves, so each figure is attributed to the Crimson and graded as reporting.
+> Annual Security Report. Federal law (the Clery Act) requires each college or university that takes part in federal student aid programs to prepare, publish and distribute an annual security report every year. The Department of Education’s regulations require the report to be distributed to enrolled students and current employees by October 1 of each year, and list rape and fondling among the crimes to be counted. The duty is the institution’s. Harvard’s report is issued by its police department; the Crimson reported that the report covering 2025 was released on 1 October 2026. Counts depend on which locations are included, so read the tables and their notes together.
 
 - [ ] Supported by the document as written.
 
 **3. /campus-safety/**
 
-> Reported rapes 16 17 7 12
+> The Crimson reported on 2 October 2026 on the annual security report that Harvard’s police department released the day before, which covers calendar year 2025, and on 3 October 2025 on the report for 2024. The counts below are the Crimson’s reading of those reports. We could not open the reports themselves, so each figure is attributed to the Crimson and graded as reporting.
 
 - [ ] Supported by the document as written.
 
 **4. /campus-safety/**
 
-> Stalking incidents Not given by the Crimson. The Department’s data: 6 on campus, 0 noncampus, 1 on public property 4 Not given by the Crimson. The Department’s data: 10 on campus, 0 noncampus, 0 on public property 13
+> Reported rapes 16 17 7 12
 
 - [ ] Supported by the document as written.
 
 **5. /campus-safety/**
 
-> These are counts of reports in the categories the Clery Act requires a university to disclose. The Crimson wrote in 2025 that the figures “only cover crimes the University is required to disclose under the Clery Act”. A count of reports is not a measure of how often an offence occurs. The Department of Education’s regulation under the Act lists four sex offences among the crimes to be counted: rape, fondling, incest and statutory rape; it is general text and gives no figure for Harvard. The 2026 article also says that total reported crime fell by 18 percent from 2024 to 2025.
+> Stalking incidents Not given by the Crimson. The Department’s data: 6 on campus, 0 noncampus, 1 on public property 4 Not given by the Crimson. The Department’s data: 10 on campus, 0 noncampus, 0 on public property 13
 
 - [ ] Supported by the document as written.
 
 **6. /campus-safety/**
+
+> These are counts of reports in the categories the Clery Act requires a university to disclose. The Crimson wrote in 2025 that the figures “only cover crimes the University is required to disclose under the Clery Act”. A count of reports is not a measure of how often an offence occurs. The Department of Education’s regulation under the Act lists four sex offences among the crimes to be counted: rape, fondling, incest and statutory rape; it is general text and gives no figure for Harvard. The 2026 article also says that total reported crime fell by 18 percent from 2024 to 2025.
+
+- [ ] Supported by the document as written.
+
+**7. /campus-safety/**
 
 > The two articles also give figures for reports of domestic violence: 10 for 2023 in the 2025 article, and 10 for 2025 in the 2026 article. They give different figures for 2024, and this page prints neither, because the report’s own table could not be read. The Department’s data give the cells Harvard submitted for 2024: 1 on campus, none on noncampus property and 5 on public property, which add up to 6. By campus, they are none on campus and 4 on public property for the Cambridge Campus, and 1 on campus and 1 on public property for the Longwood Campus.
 

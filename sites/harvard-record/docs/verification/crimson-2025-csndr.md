@@ -33,15 +33,21 @@ Also rests on: crimson-2024-hesma
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
 **1. /campus-safety/**
+
+> On 4 August 2025 Harvard announced that it would combine its Office for Gender Equity and Office for Community Conduct in a new Office for Community Support, Non-Discrimination, Rights, and Responsibilities.
+
+- [ ] Supported by the document as written.
+
+**2. /campus-safety/**
 
 > Complaint data. Harvard publishes annual figures on disclosures and formal complaints. The office responsible has been reorganised more than once. Since August 2025 it has been the Office for Community Support, Non-Discrimination, Rights, and Responsibilities, as the Crimson reported; see Policy changes . Check the University’s site for the current publisher.
 
 - [ ] Supported by the document as written.
 
-**2. /campus-safety/**
+**3. /campus-safety/**
 
 > The Crimson reported that in 2021 the Title IX Office and the Office for Sexual Assault Prevention and Response were dissolved and moved under the Office for Gender Equity as one entity. On 4 August 2025 Harvard announced that it would combine the Office for Gender Equity and the Office for Community Conduct in a new Office for Community Support, Non-Discrimination, Rights, and Responsibilities, led by the University’s Title IX coordinator. The Crimson reported that, according to the announcement, the consolidation does not change any existing University policies or eliminate resources, and that a mandatory e-learning module for all students, faculty, staff and postdoctoral fellows was introduced with it. “We recognized that our community was confused by different offices handling concerns that touched on issues of discrimination,” the coordinator told the Harvard Gazette, a University publication.
 

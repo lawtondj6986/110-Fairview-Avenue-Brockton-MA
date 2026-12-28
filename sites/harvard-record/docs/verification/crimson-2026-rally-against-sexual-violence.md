@@ -55,7 +55,7 @@ Caveat that must travel with it: A passing description in an article on another 
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (10)
+## Sentences on the site that cite this source (11)
 
 **1. /document-releases/**
 
@@ -83,35 +83,41 @@ Caveat that must travel with it: A passing description in an article on another 
 
 **5. /program-for-evolutionary-dynamics/**
 
-> 25 February 2026 Second paid leave, with a formal investigation into whether policies or standards of professional conduct were violated. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
+> On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct. An investigation is not a finding. Harvard Magazine reported on 27 February 2026 that he “is not accused of committing any crimes.” No outcome is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). In a statement to the Boston Globe on 25 February 2026, answering that newspaper’s questions about material in the released files, he wrote: “I had no knowledge of his crimes”.
 
 - [ ] Supported by the document as written.
 
 **6. /program-for-evolutionary-dynamics/**
 
-> On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to its request for comment for that article of 25 February 2026. The Boston Globe reported the same day, in its own words, that a Harvard spokesperson said the investigation “would follow established procedures for misconduct investigations, which allow professors to make a formal response to allegations.” Inside Higher Ed reported on 10 March 2026 that the University “will arrange for another professor to teach his one spring-term class on evolutionary dynamics.” Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
+> 25 February 2026 Second paid leave, with a formal investigation into whether policies or standards of professional conduct were violated. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
 
 - [ ] Supported by the document as written.
 
 **7. /program-for-evolutionary-dynamics/**
 
+> On 25 February 2026 the Crimson reported that Professor Nowak had been placed on paid administrative leave, effective immediately. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he had breached Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed the newly released material and recommended a formal inquiry. The Crimson reported that such investigations involve notice of allegations, opportunities for response, and a final determination by the Committee, and that Professor Nowak did not immediately respond to its request for comment for that article of 25 February 2026. The Boston Globe reported the same day, in its own words, that a Harvard spokesperson said the investigation “would follow established procedures for misconduct investigations, which allow professors to make a formal response to allegations.” Inside Higher Ed reported on 10 March 2026 that the University “will arrange for another professor to teach his one spring-term class on evolutionary dynamics.” Harvard Magazine reported: “The FAS has not disclosed the reasons for Nowak’s second administrative leave, and Nowak is not accused of committing any crimes.” His statement to the Boston Globe of the same date is quoted above . No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
+
+- [ ] Supported by the document as written.
+
+**8. /program-for-evolutionary-dynamics/**
+
 > On 17 June 2026 the ranking member of the House Judiciary Committee wrote to Harvard’s President requesting records, including records on Epstein’s relationship with Professor Nowak and the Program. The letter asserts that, other than the leave and one resignation, “no interim results or actions have been announced”. The letter’s statements are assertions by its author, not findings. The Crimson reported the same day that Harvard confirmed receipt and referred to its ongoing review, and described Professor Nowak as on paid leave while the Faculty’s formal investigation was open. A Crimson article of 9 October 2026 on another subject described the leave as “pending an investigation into his Epstein ties”; that is the latest status in the sources read for this page, and it is not a finding.
 
 - [ ] Supported by the document as written.
 
-**8. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
+**9. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
 
 > Nowak placed on paid leave a second time. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson’s report of that day says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. It reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
 
 - [ ] Supported by the document as written.
 
-**9. /harvard-reviews/ (Timeline: 9 October 2026)**
+**10. /harvard-reviews/ (Timeline: 9 October 2026)**
 
 > Rally organisers make demands concerning Epstein. The Crimson reported on 9 October that organisers of a rally against sexual violence held the evening before called for Harvard to redirect at least $8.9 million toward survivor support and legal assistance, and demanded that affiliates named in the Epstein files be barred from teaching or receiving University resources. These are demands, not findings. The article records no response from Harvard.
 
 - [ ] Supported by the document as written.
 
-**10. /comparison/ (Institutional response; Harvard)**
+**11. /comparison/ (Institutional response; Harvard)**
 
 > Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; no outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 

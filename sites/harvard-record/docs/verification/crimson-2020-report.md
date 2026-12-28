@@ -371,7 +371,7 @@ Also rests on: harvard-2020-report, globe-2020-seven-things, crimson-2020-05-13-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (20)
+## Sentences on the site that cite this source (21)
 
 **1. /before-2008/**
 
@@ -399,37 +399,37 @@ Also rests on: harvard-2020-report, globe-2020-seven-things, crimson-2020-05-13-
 
 **5. /harvard-reviews/**
 
-> The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The report is 27 pages long and is dated May 2020. Its title page lists three authors: the General Counsel, a Harvard University attorney, and a lawyer of Foley Hoag. The Boston Globe described the report in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. A footnote of the report says: “We have chosen not to identify by name any administrative personnel below the rank of vice president.”
+> The 2020 review was conducted by Harvard’s Vice President and General Counsel, Diane E. Lopez, with one attorney from her office and outside counsel from the firm Foley Hoag.
 
 - [ ] Supported by the document as written.
 
 **6. /harvard-reviews/**
 
-> Visiting Fellow. In 2005 the chair of the Psychology Department, Dr. Stephen Kosslyn, recommended Epstein’s admission as a Visiting Fellow. Epstein had given $200,000, in gifts of 1998 and 2002, to support Dr. Kosslyn’s work, and the application form did not require Dr. Kosslyn to disclose that. The report says Epstein “lacked the academic qualifications Visiting Fellows typically possess”, and: “We found no evidence that he engaged with Harvard students as a Visiting Fellow.” He was admitted again for 2006–07. “We understand that in September 2006, as a result of Epstein’s arrest, Epstein was asked to withdraw as a Visiting Fellow for the 2006-2007 academic year, and he did so.” The report records that Dr. Kosslyn told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community”. Dr. Kosslyn did not respond to the Crimson’s request for comment on the day of the report. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
+> The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The report is 27 pages long and is dated May 2020. Its title page lists three authors: the General Counsel, a Harvard University attorney, and a lawyer of Foley Hoag. The Boston Globe described the report in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. A footnote of the report says: “We have chosen not to identify by name any administrative personnel below the rank of vice president.”
 
 - [ ] Supported by the document as written.
 
 **7. /harvard-reviews/**
 
-> The Program. On the day of the report the Dean of the Faculty of Arts and Sciences placed Professor Nowak on paid administrative leave pending a review, and wrote that he would be “afforded appropriate participation in the FAS process.” In March 2021 the Dean announced that he had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program would be closed. Professor Nowak did not respond to the Crimson’s requests for comment in May 2020 or March 2021. He did make a statement on 26 March 2021, which the Boston Globe and Inside Higher Ed carried. In it he said: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe also quoted his lawyer: “It is a tired truth of organizational dynamics that individuals, and not institutions, are too often left alone to take responsibility when things go wrong,” she said. He told the Boston Globe in 2026: “I had no knowledge of his crimes.” The sequence is set out on the Program for Evolutionary Dynamics page.
+> Visiting Fellow. In 2005 the chair of the Psychology Department, Dr. Stephen Kosslyn, recommended Epstein’s admission as a Visiting Fellow. Epstein had given $200,000, in gifts of 1998 and 2002, to support Dr. Kosslyn’s work, and the application form did not require Dr. Kosslyn to disclose that. The report says Epstein “lacked the academic qualifications Visiting Fellows typically possess”, and: “We found no evidence that he engaged with Harvard students as a Visiting Fellow.” He was admitted again for 2006–07. “We understand that in September 2006, as a result of Epstein’s arrest, Epstein was asked to withdraw as a Visiting Fellow for the 2006-2007 academic year, and he did so.” The report records that Dr. Kosslyn told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community”. Dr. Kosslyn did not respond to the Crimson’s request for comment on the day of the report. The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known.
 
 - [ ] Supported by the document as written.
 
-**8. /program-for-evolutionary-dynamics/**
+**8. /harvard-reviews/**
 
-> The figure is the total for all of Harvard. It is not the amount given to this Program. The report counts 22 gifts totalling $8,443,000 between 1998 and 2006, before the charges against Epstein became public, and four more gifts totalling $736,000 accepted between July 2006 and 1 July 2007. The Crimson’s account refers to “22 gifts” as including the $736,000; in the report the four later gifts are additional.
+> On the day of the report the Dean of the Faculty of Arts and Sciences placed Professor Martin Nowak on paid administrative leave pending a review, and wrote that he would be “afforded appropriate participation in the FAS process.” In March 2021 the Dean announced that he had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program would be closed. Professor Nowak did not respond to the Crimson’s requests for comment in May 2020 or March 2021. He did make a statement on 26 March 2021, which the Boston Globe and Inside Higher Ed carried. In it he said: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe also quoted his lawyer: “It is a tired truth of organizational dynamics that individuals, and not institutions, are too often left alone to take responsibility when things go wrong,” she said. He told the Boston Globe in 2026: “I had no knowledge of his crimes.” The sequence is set out on the Program for Evolutionary Dynamics page.
 
 - [ ] Supported by the document as written.
 
 **9. /program-for-evolutionary-dynamics/**
 
-> Entry. The report says: “Before 2017, Professor Nowak had authorized PED to give Epstein and his assistants proximity cards, which permitted them to gain access to the building whenever they wished. PED also gave Epstein and his assistants the keypad code to enter the PED offices at any time.” In 2017 Harvard installed a card reader system that required Harvard identification cards. The report says the Program’s Chief Administrative Officer, whom it does not name, chose not to seek a temporary Harvard identification for Epstein, obtained unassigned visitor access cards from Harvard security, and sent two of them to an assistant of Epstein. She told Professor Nowak by email, and he “did not respond to that email.” Professor Nowak did not respond to the Crimson’s request for comment on the day of the report. The report concludes: “PED’s CAO thus, with Professor Nowak on notice, circumvented Harvard’s efforts to tighten its security procedures and permitted Epstein to continue to have unfettered access to PED’s offices.” It says the card, the passcode and the office key together gave Epstein “unlimited access to PED”, and adds: “It appears that this circumvented rules designed to limit access to Harvard space to individuals with legitimate reasons to be there.” It also says that “no Harvard rule would have forbidden Professor Nowak from inviting Epstein to visit PED as Nowak’s guest”. It recommended that the Faculty consider whether these actions violated Harvard rules.
+> The report says: “Before 2017, Professor Nowak had authorized PED to give Epstein and his assistants proximity cards, which permitted them to gain access to the building whenever they wished. PED also gave Epstein and his assistants the keypad code to enter the PED offices at any time.” In 2017 Harvard installed a card reader system that required Harvard identification cards. The report says the Program’s Chief Administrative Officer, whom it does not name, chose not to seek a temporary Harvard identification for Epstein, obtained unassigned visitor access cards from Harvard security, and sent two of them to an assistant of Epstein. She told Professor Nowak by email, and he “did not respond to that email.” Professor Nowak did not respond to the Crimson’s request for comment on the day of the report. The report concludes: “PED’s CAO thus, with Professor Nowak on notice, circumvented Harvard’s efforts to tighten its security procedures and permitted Epstein to continue to have unfettered access to PED’s offices.” It says the card, the passcode and the office key together gave Epstein “unlimited access to PED”, and adds: “It appears that this circumvented rules designed to limit access to Harvard space to individuals with legitimate reasons to be there.” It also says that “no Harvard rule would have forbidden Professor Nowak from inviting Epstein to visit PED as Nowak’s guest”. It recommended that the Faculty consider whether these actions violated Harvard rules.
 
 - [ ] Supported by the document as written.
 
 **10. /program-for-evolutionary-dynamics/**
 
-> A web presence. The report says that in mid-2013 Epstein’s publicist contacted Professor Nowak, and that “At the publicist’s request, and with Professor Nowak’s approval, the Program’s website added links to two websites maintained by Epstein’s foundations.” The report says one of those sites “falsely stated (and continues to falsely state)” that Epstein’s foundation had established the Program with “a $35 million gift to the university.” In 2014 the publicist asked for more, and the Program added a page that “included his photograph, a biography, and links to Epstein’s own websites”, reached by a tab labelled “Friends”, on which Epstein was the only entry. The Program also linked to an article the publicist had written, which repeated the $35 million figure. The Chief Administrative Officer told the review that she and Professor Nowak planned for the links to be temporary; he had no recollection of that plan, and the report says evidence suggests the link was removed at least once and restored after the publicist complained. “In October 2014, sexual assault survivor advocates contacted both PED and President Faust’s office about Epstein’s page on the PED site. In response, PED took the page down.” The report says that in agreeing to the page and the links “it appears that Professor Nowak failed adequately to consider Harvard’s interest in seeing that its name is well used.” Its summary says: “Professor Nowak approved each of these requests. We found no evidence that University or FAS leadership knew about these postings.” The report does not give the day on which the links first appeared. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report.
+> The report says that in mid-2013 Epstein’s publicist contacted Professor Nowak, and that “At the publicist’s request, and with Professor Nowak’s approval, the Program’s website added links to two websites maintained by Epstein’s foundations.” The report says one of those sites “falsely stated (and continues to falsely state)” that Epstein’s foundation had established the Program with “a $35 million gift to the university.” In 2014 the publicist asked for more, and the Program added a page that “included his photograph, a biography, and links to Epstein’s own websites”, reached by a tab labelled “Friends”, on which Epstein was the only entry. The Program also linked to an article the publicist had written, which repeated the $35 million figure. The Chief Administrative Officer told the review that she and Professor Nowak planned for the links to be temporary; he had no recollection of that plan, and the report says evidence suggests the link was removed at least once and restored after the publicist complained. “In October 2014, sexual assault survivor advocates contacted both PED and President Faust’s office about Epstein’s page on the PED site. In response, PED took the page down.” The report says that in agreeing to the page and the links “it appears that Professor Nowak failed adequately to consider Harvard’s interest in seeing that its name is well used.” Its summary says: “Professor Nowak approved each of these requests. We found no evidence that University or FAS leadership knew about these postings.” The report does not give the day on which the links first appeared. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
@@ -445,49 +445,55 @@ Also rests on: harvard-2020-report, globe-2020-seven-things, crimson-2020-05-13-
 
 - [ ] Supported by the document as written.
 
-**13. /program-for-evolutionary-dynamics/ (Timeline: 2010 to 2018)**
+**13. /program-for-evolutionary-dynamics/**
+
+> The figure is the total for all of Harvard. It is not the amount given to this Program. The report counts 22 gifts totalling $8,443,000 between 1998 and 2006, before the charges against Epstein became public, and four more gifts totalling $736,000 accepted between July 2006 and 1 July 2007. The Crimson’s account refers to “22 gifts” as including the $736,000; in the report the four later gifts are additional.
+
+- [ ] Supported by the document as written.
+
+**14. /program-for-evolutionary-dynamics/ (Timeline: 2010 to 2018)**
 
 > Likely more than 40 visits; access cards, keypad code and an office key. The report could not determine a precise number but says it is likely that Epstein visited the Program’s offices more than 40 times in this period, including visits as recently as October 2018; its table gives six likely visits in 2018. Before 2017 Professor Nowak had authorised the Program to give Epstein and his assistants proximity cards, and the Program also gave them the keypad code; they also had a key to Office 610, which the Program informally called “Jeffrey’s Office”. In 2017, when Harvard installed a card reader system, the Program’s Chief Administrative Officer sent two visitor access cards to an assistant of Epstein. Professor Nowak told the review the office was only nominally Epstein’s and was a visitor’s office. The report records that others who worked there believed it was reserved for Epstein’s use. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
-**14. /program-for-evolutionary-dynamics/ (Timeline: 2013 to 2014)**
+**15. /program-for-evolutionary-dynamics/ (Timeline: 2013 to 2014)**
 
 > Program website carries a page about Epstein. The report found that in 2013 Epstein’s publicist asked the Program to post links to his foundations’ websites on its Harvard website, and in 2014 asked Professor Nowak to feature Epstein in a full page, and that Professor Nowak approved each request. It says one of the linked sites falsely stated that Epstein’s foundation had given Harvard $35 million. In October 2014 sexual assault survivor advocates contacted the Program and President Faust’s office about the page, and the Program took it down. The report found no evidence that University or Faculty leadership knew about the postings. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
-**15. /program-for-evolutionary-dynamics/ (Timeline: 1 May 2020)**
+**16. /program-for-evolutionary-dynamics/ (Timeline: 1 May 2020)**
 
 > Report released; Nowak placed on paid leave. The General Counsel’s report was released. Dean Claudine Gay placed Professor Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated, and wrote that he would be afforded appropriate participation in that process. The President’s letter said a separate review had found $200,937 of Epstein’s gifts unspent, and that the money had been divided equally between two organisations that support victims of human trafficking and sexual assault. Professor Nowak did not respond to the Crimson’s request for comment.
 
 - [ ] Supported by the document as written.
 
-**16. /before-2008/ (Timeline: 1998 to 2002)**
+**17. /before-2008/ (Timeline: 1998 to 2002)**
 
 > $200,000 to support a psychology professor’s work. The report found that Epstein gave Harvard two gifts, one in 1998 and the other in 2002, totalling $200,000, to support the research of Stephen Kosslyn, who was chair of the Department of Psychology in 2005. Dr Kosslyn did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
-**17. /before-2008/ (Timeline: 2003)**
+**18. /before-2008/ (Timeline: 2003)**
 
 > $6.5 million for the Program for Evolutionary Dynamics. The largest gift, $6.5 million, helped to create the Program for Evolutionary Dynamics, led by Professor Martin Nowak.
 
 - [ ] Supported by the document as written.
 
-**18. /before-2008/ (Timeline: 2005 to 2006)**
+**19. /before-2008/ (Timeline: 2005 to 2006)**
 
 > Visiting Fellow in the Department of Psychology. Epstein applied on 1 September 2005 and was admitted on 3 September as a Visiting Fellow, on the recommendation of the department’s chair, Dr Kosslyn. The report concluded that he lacked the academic qualifications Visiting Fellows typically possess, and says the application form did not require Dr Kosslyn to disclose Epstein’s earlier support for his work. An administrator had recommended against admission. He was admitted again for 2006–07 on 21 April 2006. The report understood that in September 2006, as a result of his arrest, he was asked to withdraw, and did so; Harvard refunded his tuition on 15 September 2006. Dr Kosslyn did not respond to the Crimson’s request for comment on the day of the report.
 
 - [ ] Supported by the document as written.
 
-**19. /before-2008/ (Timeline: 2006)**
+**20. /before-2008/ (Timeline: 2006)**
 
 > Charge and arrest in Florida. The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson reported on 31 July 2006 that he had been charged with soliciting prostitution under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and pleaded not guilty in August. Harvard’s 2020 report gives no day or month for the arrest: it says the Crimson reported the news of criminal charges on 31 July 2006. The Crimson’s 2020 account of the report refers to “his September 2006 arrest”; in the report, September 2006 is the month in which he was asked to withdraw as a Visiting Fellow.
 
 - [ ] Supported by the document as written.
 
-**20. /comparison/ (What this column rests on; Harvard)**
+**21. /comparison/ (What this column rests on; Harvard)**
 
 > Harvard’s 2020 report, read in full on 22 December 2026, and the President’s message, which reproduces the General Counsel’s cover letter. Later events are from Harvard Magazine and the Crimson.
 

@@ -35,7 +35,7 @@ Caveat that must travel with it: A university spokesperson said “new board cha
 
 **1. /donors-and-community/**
 
-> At another university. Ohio State University, where several buildings carry Wexner’s name, has dealt with similar requests. Inside Higher Ed reported on 27 August 2026, citing Ohio State’s student newspaper, that Wexner had stepped down as chair of the board of the university’s Wexner Medical Center and would remain on the board as chair emeritus. A university spokesperson told Inside Higher Ed that “new board chairs always refresh the committee structure and appointments”, and that Wexner had stepped back as part of that process.
+> Ohio State University, where several buildings carry Wexner’s name, has dealt with similar requests. Inside Higher Ed reported on 27 August 2026, citing Ohio State’s student newspaper, that Wexner had stepped down as chair of the board of the university’s Wexner Medical Center and would remain on the board as chair emeritus. A university spokesperson told Inside Higher Ed that “new board chairs always refresh the committee structure and appointments”, and that Wexner had stepped back as part of that process.
 
 - [ ] Supported by the document as written.
 

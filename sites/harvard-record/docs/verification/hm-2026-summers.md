@@ -44,45 +44,51 @@ Also rests on: crimson-2026-summers-resigns
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+## Sentences on the site that cite this source (8)
 
 **1. /document-releases/**
 
-> 25 February 2026. “I have made the difficult decision to retire from my Harvard professorship at the end of this academic year. I will always be grateful to the thousands of students and colleagues I have been privileged to teach and work with since coming to Harvard as a graduate student 50 years ago.” He added that, “as President Emeritus and a retired professor,” he looked forward “in time to engaging in research, analysis, and commentary on a range of global economic issues.”
+> On 25 February 2026 Harvard announced that Lawrence Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year. Harvard said the resignation as co-director had been accepted “in connection with the ongoing review by the University”. That is not a finding. He said: “I have made the difficult decision to retire from my Harvard professorship at the end of this academic year.”
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> 25 February 2026 Harvard announced that the Kennedy School’s dean had accepted Summers’s resignation as co-director of the Mossavar-Rahmani Center, and that he would leave his academic and faculty appointments at the end of the academic year and remain on leave until then. Harvard’s statement and Harvard Magazine say he will “retire.” The Crimson’s report says he will “resign” and relinquish his University Professorship.
+> 25 February 2026. “I have made the difficult decision to retire from my Harvard professorship at the end of this academic year. I will always be grateful to the thousands of students and colleagues I have been privileged to teach and work with since coming to Harvard as a graduate student 50 years ago.” He added that, “as President Emeritus and a retired professor,” he looked forward “in time to engaging in research, analysis, and commentary on a range of global economic issues.”
 
 - [ ] Supported by the document as written.
 
 **3. /document-releases/**
 
-> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard had published no finding about him in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).
+> 25 February 2026 Harvard announced that the Kennedy School’s dean had accepted Summers’s resignation as co-director of the Mossavar-Rahmani Center, and that he would leave his academic and faculty appointments at the end of the academic year and remain on leave until then. Harvard’s statement and Harvard Magazine say he will “retire.” The Crimson’s report says he will “resign” and relinquish his University Professorship.
 
 - [ ] Supported by the document as written.
 
 **4. /document-releases/**
 
-> Martin Nowak, professor of mathematics and biology, was placed on paid administrative leave on 25 February 2026 pending further investigation by the Faculty of Arts and Sciences; no outcome had been reported in the sources read as of 9 October 2026, and an investigation is not a finding; his case and his statements are set out at Program for Evolutionary Dynamics . George Church, professor of genetics, is among the faculty members Harvard Magazine named as mentioned in the January 2026 files; the reporting about him and his statements are set out at Harvard Medical School . One report that followed the January 2026 release concerns MIT and not Harvard: The Tech, MIT’s student newspaper, wrote on 2 February 2026 that a trust of 2014 named MIT as a contingent beneficiary. That is The Tech’s reading of a document not read for this site, and being named as a contingent beneficiary is not a gift; the report is set out at Donor pathways .
+> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard had published no finding about him in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).
 
 - [ ] Supported by the document as written.
 
 **5. /document-releases/**
 
+> Martin Nowak, professor of mathematics and biology, was placed on paid administrative leave on 25 February 2026 pending further investigation by the Faculty of Arts and Sciences; no outcome had been reported in the sources read as of 9 October 2026, and an investigation is not a finding; his case and his statements are set out at Program for Evolutionary Dynamics . George Church, professor of genetics, is among the faculty members Harvard Magazine named as mentioned in the January 2026 files; the reporting about him and his statements are set out at Harvard Medical School . One report that followed the January 2026 release concerns MIT and not Harvard: The Tech, MIT’s student newspaper, wrote on 2 February 2026 that a trust of 2014 named MIT as a contingent beneficiary. That is The Tech’s reading of a document not read for this site, and being named as a contingent beneficiary is not a gift; the report is set out at Donor pathways .
+
+- [ ] Supported by the document as written.
+
+**6. /document-releases/**
+
 > 25 February 2026. Harvard announced Summers’s resignation from the Mossavar-Rahmani Center and his coming retirement, and confirmed Nowak’s leave. The Boston Globe reported that a Harvard spokesperson said officials were moving “expeditiously” to review the files, and that the University had declined to say who was conducting the review, what its timeline was, or whether any report would be made public.
 
 - [ ] Supported by the document as written.
 
-**6. /harvard-reviews/**
+**7. /harvard-reviews/**
 
 > On 25 February 2026 a Harvard spokesperson said that, “in connection with the ongoing review,” the Dean of the Harvard Kennedy School had accepted Lawrence Summers’s resignation as co-director of a research center there, and that Mr. Summers would retire from his academic and faculty appointments at the end of the academic year. Mr. Summers called the decision “difficult.” Harvard Magazine reported that he had earlier written that he was “deeply ashamed” of his actions and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
 
 - [ ] Supported by the document as written.
 
-**7. /harvard-reviews/ (Timeline: 25 February 2026)**
+**8. /harvard-reviews/ (Timeline: 25 February 2026)**
 
 > Two actions connected to the review. Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted and that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day.
 

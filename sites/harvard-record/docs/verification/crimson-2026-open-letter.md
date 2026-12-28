@@ -44,21 +44,27 @@ Caveat that must travel with it: Recorded only as to what the letter asks. Its c
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /donors-and-community/**
+
+> On 23 July 2026 the Crimson published an open letter from 156 Harvard affiliates asking the governing boards for an independent investigation, release of records, accountability with due process, the renaming of the Wexner Building and stronger donor vetting. Its statements are its authors’ own, and no reply from the governing boards was found.
+
+- [ ] Supported by the document as written.
+
+**2. /donors-and-community/**
 
 > stronger donor vetting, naming and denaming policies, and a fund for research and teaching on preventing sexual violence.
 
 - [ ] Supported by the document as written.
 
-**2. /harvard-reviews/**
+**3. /harvard-reviews/**
 
 > In July 2026 an open letter from 156 Harvard affiliates, published in the Crimson’s opinion pages, called for an independent investigation and said there was “limited procedural transparency” about who was leading the review. Five professors replied in a letter to the editor that the open letter’s proposed consequences for faculty were “deeply misguided.” Both are opinion pieces. They are covered on the Donors and community page.
 
 - [ ] Supported by the document as written.
 
-**3. /harvard-reviews/ (Timeline: July 2026)**
+**4. /harvard-reviews/ (Timeline: July 2026)**
 
 > Open letter and reply. An open letter from 156 Harvard affiliates called for an independent investigation. Five professors replied that its proposed consequences for faculty were “deeply misguided.” Both appeared in the Crimson’s opinion pages.
 

@@ -31,21 +31,27 @@ Also rests on: ihe-2014-hls-title-ix-agreement, hm-2015-brevia-ma15, ocr-2014-le
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /campus-safety/**
 
-> On 30 December 2014 the Crimson and Inside Higher Ed each reported that the U.S. Department of Education’s Office for Civil Rights had announced that day that it had found Harvard Law School in violation of Title IX and had entered a resolution agreement with Harvard. Harvard Magazine reported the finding and the agreement in a note dated 12 February 2015. The Crimson reported that the investigation followed a complaint filed in 2010, and that the school’s earlier policy had used a “clear and convincing” standard of evidence, a higher burden than the “preponderance” standard the Office preferred. It reported that the agreement required, among other things, a review of complaints from the 2012–13 and 2013–14 academic years.
+> The Crimson and Inside Higher Ed reported that the federal Office for Civil Rights announced on 30 December 2014 that it had found Harvard Law School in violation of Title IX and had entered a resolution agreement with Harvard. Neither the findings letter nor the agreement was read for this site.
 
 - [ ] Supported by the document as written.
 
 **2. /campus-safety/**
 
-> The reports differ on the date of the agreement. The Crimson says the agreement “was reached Dec. 23” and was announced on 30 December. Harvard Magazine says the Office and the Law School “entered into a resolution agreement” “On December 30”. We could not read the agreement, and we do not resolve the difference.
+> On 30 December 2014 the Crimson and Inside Higher Ed each reported that the U.S. Department of Education’s Office for Civil Rights had announced that day that it had found Harvard Law School in violation of Title IX and had entered a resolution agreement with Harvard. Harvard Magazine reported the finding and the agreement in a note dated 12 February 2015. The Crimson reported that the investigation followed a complaint filed in 2010, and that the school’s earlier policy had used a “clear and convincing” standard of evidence, a higher burden than the “preponderance” standard the Office preferred. It reported that the agreement required, among other things, a review of complaints from the 2012–13 and 2013–14 academic years.
 
 - [ ] Supported by the document as written.
 
 **3. /campus-safety/**
+
+> The reports differ on the date of the agreement. The Crimson says the agreement “was reached Dec. 23” and was announced on 30 December. Harvard Magazine says the Office and the Law School “entered into a resolution agreement” “On December 30”. We could not read the agreement, and we do not resolve the difference.
+
+- [ ] Supported by the document as written.
+
+**4. /campus-safety/**
 
 > The Crimson reported that the Office found that procedures the Law School adopted in September 2014 had already addressed many of the problems, and that the Office nonetheless identified “deficiencies” in both the Law School’s interim procedures and the University-wide policy. The Law School’s dean wrote that she was confident its most recently adopted procedures “comply with Title IX,” and the University said it “could and should do more.” The findings letter and the agreement are public documents. The site that hosts them refused access, and neither was read. They are listed so that a reader can find them; nothing on this page is taken from them.
 

@@ -40,15 +40,21 @@ Caveat that must travel with it: An absence in the sources checked (Crimson and 
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
 **1. /donors-and-community/**
+
+> On 9 November 2026 the dean announced a working group to propose ways to contextualise Wexner’s relationship with the school and his past ties to Epstein; the name remained on the building as of the Crimson’s report of 16 November 2026, and the sources searched to 27 December 2026 record no decision on any option. Wexner has repeatedly denied wrongdoing and has not been charged with a crime related to Epstein.
+
+- [ ] Supported by the document as written.
+
+**2. /donors-and-community/**
 
 > November 2026, a working group. On 9 November 2026 the dean announced a working group of faculty, staff and students, led by an emeritus lecturer. Its task is to gather views and present him with options to “appropriately contextualize the relationship between Leslie H. Wexner and HKS and acknowledge his historical ties to Epstein.” The Crimson reported that listening sessions had been held in July and September, and that the dean had not addressed the request for an endowed chair.
 
 - [ ] Supported by the document as written.
 
-**2. /donors-and-community/**
+**3. /donors-and-community/**
 
 > As of the Crimson’s report of 16 November 2026, Wexner’s name remained on the building. The working group is a body that proposes options. The sources searched to 27 December 2026 record no decision on any of them (latest report: 16 November 2026).
 

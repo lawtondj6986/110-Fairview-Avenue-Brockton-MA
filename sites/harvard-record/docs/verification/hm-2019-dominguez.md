@@ -29,17 +29,11 @@ Caveat that must travel with it: Harvard Magazine’s article of 9 May 2019 reco
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (1)
 
 **1. /campus-safety/**
 
-> Harvard Magazine reported that in March 2018, “after the Chronicle of Higher Education published stories detailing accusations” that Professor Domínguez had sexually harassed women during his career at Harvard, he announced his retirement from the government department. On 9 May 2019 the Dean of the Faculty of Arts and Sciences announced that Harvard’s Office for Dispute Resolution had found that he “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades.” His emeritus status was removed and he was disinvited from the campus and from Harvard-sponsored events.
-
-- [ ] Supported by the document as written.
-
-**2. /campus-safety/**
-
-> Harvard Magazine’s article of 9 May 2019 records no response from Professor Domínguez. The Chronicle’s articles could not be opened, and any response he gave there is not recorded here. The Crimson reported on 14 September 2022 that he “did not respond immediately to requests for comment”, and on 25 May 2023 that he “did not respond to multiple requests for comment.” No source read for this site reports any connection between him and Jeffrey Epstein. He is on this page because his case led Harvard to commission the external review of how it handles sexual harassment that is described next, and that review is part of the University’s campus-safety record.
+> Harvard Magazine reported that in March 2018, “after the Chronicle of Higher Education published stories detailing accusations” that Professor Domínguez had sexually harassed women during his career at Harvard, he announced his retirement from the government department. On 9 May 2019 the Dean of the Faculty of Arts and Sciences announced that Harvard’s Office for Dispute Resolution had found that he “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades.” His emeritus status was removed and he was disinvited from the campus and from Harvard-sponsored events. Harvard Magazine’s article of 9 May 2019 records no response from Professor Domínguez. The Chronicle’s articles could not be opened, and any response he gave there is not recorded here. The Crimson reported on 14 September 2022 that he “did not respond immediately to requests for comment”, and on 25 May 2023 that he “did not respond to multiple requests for comment.”
 
 - [ ] Supported by the document as written.
 

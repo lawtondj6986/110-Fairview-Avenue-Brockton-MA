@@ -107,7 +107,7 @@ Caveat that must travel with it: One clause of one sentence in a newspaper artic
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (11)
+## Sentences on the site that cite this source (12)
 
 **1. /before-2008/**
 
@@ -117,25 +117,25 @@ Caveat that must travel with it: One clause of one sentence in a newspaper artic
 
 **2. /before-2008/**
 
-> The pledge, as reported in 2003. The Crimson’s article of 7 February 2003 says Epstein pledged the money at a meeting “two weeks ago with University President Lawrence H. Summers”, which places the meeting in late January 2003. The article records no comment from Mr Summers or from Harvard. In May 2003 the Crimson reported that Henry Rosovsky, a former dean of the Faculty of Arts and Sciences, said discussions about the gift began “last spring”, around the time, the article says, that Professor Nowak met the then chair of the Mathematics Department, “with a final decision coming in late January.”
+> The Crimson’s article of 7 February 2003 says Epstein pledged the money at a meeting “two weeks ago with University President Lawrence H. Summers”, which places the meeting in late January 2003. The article records no comment from Mr Summers or from Harvard. In May 2003 the Crimson reported that Henry Rosovsky, a former dean of the Faculty of Arts and Sciences, said discussions about the gift began “last spring”, around the time, the article says, that Professor Nowak met the then chair of the Mathematics Department, “with a final decision coming in late January.”
 
 - [ ] Supported by the document as written.
 
 **3. /before-2008/**
 
-> Earlier funding of Professor Nowak. The February 2003 article says Epstein had funded Professor Nowak’s studies before he took up his post at Harvard, “to the tune of $500,000, according to New York Magazine.” The February article attributes the figure to New York Magazine, which we have not read; the Crimson’s May 2003 article attributes the same figure to Professor Nowak: “Nowak says Epstein has been sponsoring his research—to the tune of $500,000—since the two met about three years ago.” Neither article describes it as a gift to Harvard.
+> The February 2003 article says Epstein had funded Professor Nowak’s studies before he took up his post at Harvard, “to the tune of $500,000, according to New York Magazine.” The February article attributes the figure to New York Magazine, which we have not read; the Crimson’s May 2003 article attributes the same figure to Professor Nowak: “Nowak says Epstein has been sponsoring his research—to the tune of $500,000—since the two met about three years ago.” Neither article describes it as a gift to Harvard.
 
 - [ ] Supported by the document as written.
 
 **4. /before-2008/**
 
-> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. His spokesperson’s response is given below. An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the gifts ).
+> Lawrence Summers was president of Harvard from 2001 to 2006. The Crimson reported these entries from the contact reports for his presidency: a lunch with Epstein on 17 September 2003; a dinner on 2 December 2003 at Elmwood, the president’s official residence, with faculty guests; a flight from New York to Boston on Epstein’s private jet on 15 April 2004; a second dinner at Elmwood in November 2004; and references to a cancelled dinner in January 2005, a thank-you message for a lunch in October 2005 and a meeting scheduled in Massachusetts Hall in November 2005. His spokesperson’s response is given below . An earlier meeting is reported in another source: the Crimson’s article of 7 February 2003 says Epstein pledged the 2003 gift at a meeting with Mr Summers two weeks before (see the pledge, as reported in 2003 ).
 
 - [ ] Supported by the document as written.
 
 **5. /before-2008/**
 
-> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said. The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above.
+> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said. The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above .
 
 - [ ] Supported by the document as written.
 
@@ -165,11 +165,17 @@ Caveat that must travel with it: One clause of one sentence in a newspaper artic
 
 **10. /clintons-and-harvard/**
 
+> It does not show whether, when or why Epstein introduced Professor Martin Nowak to Bill Clinton, as the Crimson wrote on 7 February 2003 . The Crimson stated it in one clause and gave no source. The article records no comment on it from Mr Clinton or Professor Nowak, and the sources read record no response from either.
+
+- [ ] Supported by the document as written.
+
+**11. /clintons-and-harvard/**
+
 > On 7 February 2003, in an article about Epstein’s gift to Harvard, the Crimson wrote that Epstein had “forged connections with both academics and politicians”, and gave as an example that he “introduced Nowak to President Bill Clinton”. (marked as something said, not as something shown to have happened). Nowak is Professor Martin Nowak, whose work the gift supported.
 
 - [ ] Supported by the document as written.
 
-**11. /before-2008/ (Timeline: Late January 2003)**
+**12. /before-2008/ (Timeline: Late January 2003)**
 
 > A pledge at a meeting with President Summers. The Crimson reported on 7 February 2003 that Epstein pledged money for Professor Martin Nowak’s work at a meeting with President Lawrence Summers two weeks before. Its headline said he had donated $30 million. In September 2006 it reported that he had written a cheque for $6.5 million and had agreed to consider raising the total to $30 million after a review of the Program, which the University said had not yet taken place. Harvard’s 2020 report says the Crimson “and other sources” reported at the time that the gift was part of a $30 million pledge, and: “We found no Harvard record of such a pledge.” The 2003 article records no comment from Mr Summers.
 

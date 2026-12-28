@@ -72,7 +72,7 @@ Also rests on: cnn-2026-wexner-fbi-interest, crimson-2020-wexner-l-brands
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (6)
+## Sentences on the site that cite this source (8)
 
 **1. /before-2008/**
 
@@ -82,29 +82,41 @@ Also rests on: cnn-2026-wexner-fbi-interest, crimson-2020-wexner-l-brands
 
 **2. /donors-and-community/**
 
-> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. CNN reported in the same article that a spokesperson pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”; the attorney’s sentence continues. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
+> On 17 June 2026 the Kennedy School’s dean announced that Harvard’s Office of the President had determined that “the University’s legal obligations prohibit such a denaming” of the Wexner Building. Harvard has not identified the legal obligations. Wexner said that Harvard had not contacted him about the proposal and that he had “no idea” what they were.
 
 - [ ] Supported by the document as written.
 
 **3. /donors-and-community/**
 
-> The Crimson’s articles do not describe the document identically. The 10 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
+> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. CNN reported in the same article that a spokesperson pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”; the attorney’s sentence continues. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
 
 - [ ] Supported by the document as written.
 
 **4. /donors-and-community/**
 
-> Wexner gave a deposition to the House Oversight Committee in February 2026. The Crimson reports that he testified he had been “duped” by Epstein, and that lawmakers said afterwards they remained sceptical of his account.
+> The Crimson’s articles do not describe the document identically. The 10 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
 
 - [ ] Supported by the document as written.
 
 **5. /donors-and-community/**
 
+> Wexner gave a deposition to the House Oversight Committee in February 2026. The Crimson reports that he testified he had been “duped” by Epstein, and that lawmakers said afterwards they remained sceptical of his account.
+
+- [ ] Supported by the document as written.
+
+**6. /donors-and-community/**
+
 > Wexner’s reaction. Reached by the Crimson that day, Wexner said he was “appreciative,” that Harvard had not contacted him about the proposal, and that he had “no idea” what legal obligations the University meant. He said: “The only thing that I was guilty of is being stupid.” The Crimson reported that he “said he still believed Harvard had reached the right decision in declining to remove his name.” It reported: “A Harvard spokesperson did not respond to a request for comment on whether the University contacted Wexner, his lawyers, or the Wexner Foundation before reaching its decision.”
 
 - [ ] Supported by the document as written.
 
-**6. /ghislaine-maxwell/**
+**7. /ghislaine-maxwell/**
+
+> Mr Wexner’s response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. He has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception.
+
+- [ ] Supported by the document as written.
+
+**8. /ghislaine-maxwell/**
 
 > His response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions are already on this site: he has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception. They are set out at Donors and community . Harvard’s 2020 report does not mention him.
 

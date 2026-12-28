@@ -122,123 +122,135 @@ Also rests on: crimson-2025-review, hm-2026-probe
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (20)
+## Sentences on the site that cite this source (22)
 
 **1. /document-releases/**
 
-> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding or action by Harvard concerning her, as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
+> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein. The Crimson described the review as ongoing on 11 June 2026. No findings from it appear in the sources checked.
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> 11 February 2026. A spokesperson confirmed that the review would expand to include donors identified in the Justice Department records and professors shown in them to have corresponded with Epstein. He did not say which donors, or how long the review would continue.
+> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding or action by Harvard concerning her, as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
-**3. /donors-and-community/**
+**3. /document-releases/**
 
-> On 30 January 2026 the Department of Justice released a much larger set of records, described on the document releases page. On 11 February 2026 a Harvard spokesperson confirmed to the Crimson that the review would expand to include major University donors identified in those records, and professors shown to have corresponded with Epstein. Harvard Magazine reported the same the next day.
+> 11 February 2026. A spokesperson confirmed that the review would expand to include donors identified in the Justice Department records and professors shown in them to have corresponded with Epstein. He did not say which donors, or how long the review would continue.
 
 - [ ] Supported by the document as written.
 
 **4. /donors-and-community/**
 
-> Both outlets named three donors as appearing in the new records: Andrew Farkas, Leslie Wexner and Gerald Chan. Harvard did not. The spokesperson “did not specify which donors would be included in the probe” and gave no timeline. Being named below is not a statement that Harvard is reviewing that person.
+> On 11 February 2026 a Harvard spokesperson confirmed that the University’s Epstein review would expand to include major donors identified in the Justice Department records. Harvard did not say which donors are covered, and being named on this page is not a statement that Harvard is reviewing that person.
 
 - [ ] Supported by the document as written.
 
 **5. /donors-and-community/**
 
-> The Crimson’s articles do not describe the document identically. The 10 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
+> On 30 January 2026 the Department of Justice released a much larger set of records, described on the document releases page. On 11 February 2026 a Harvard spokesperson confirmed to the Crimson that the review would expand to include major University donors identified in those records, and professors shown to have corresponded with Epstein. Harvard Magazine reported the same the next day.
 
 - [ ] Supported by the document as written.
 
 **6. /donors-and-community/**
 
-> Relation to Harvard. Farkas, a 1982 graduate of Harvard College, is a real-estate investor who has chaired the Hasty Pudding Institute of 1770 since it was created in 2012. The Institute is the umbrella body for the Hasty Pudding Club, Hasty Pudding Theatricals and the Harvard Krokodiloes. The Crimson reports that he has donated millions of dollars to Harvard. A theatre in the former Hasty Pudding building was renamed Farkas Hall in 2011 in recognition of his financial support.
+> Both outlets named three donors as appearing in the new records: Andrew Farkas, Leslie Wexner and Gerald Chan. Harvard did not. The spokesperson “did not specify which donors would be included in the probe” and gave no timeline. Being named below is not a statement that Harvard is reviewing that person.
 
 - [ ] Supported by the document as written.
 
 **7. /donors-and-community/**
 
-> Reported dealings with Epstein. The Crimson reports that in 2007 Farkas and Epstein went into business together to operate a marina on St. Thomas. From the Justice Department records released in January 2026, the Crimson reports that the two men exchanged nearly 2,000 emails over more than a decade and visited each other’s properties, that meetings were scheduled as late as 8 April 2019, and that in a 2018 exchange Farkas told Epstein he considered himself “amongst your best friends.” The quotation is in the Crimson’s article of 11 February 2026. The count of emails, the visits and the meetings are in two other articles. Farkas wrote to the Crimson that his connections to Epstein were “professional, not personal”, and the New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime.” Two other Crimson articles put the number of emails at “thousands.” The Crimson also reports that Farkas coordinated Epstein’s donations to the Hasty Pudding Institute, which are set out below .
+> The Crimson’s articles do not describe the document identically. The 10 February 2026 article dates it to August 2019. An article of 23 February 2026 dates it to April 2019. The Crimson’s report on the widened review calls it an August 2019 Justice Department memo that referred to Wexner as a “potential co-conspirator,” and a June 2026 article says his name appears on two such lists from 2019. CNN, which reviewed the released files, describes two documents. One is a mid-August 2019 FBI document listing eight “co-conspirators” that included Wexner’s name and photograph and, CNN wrote, “included no details about why the individuals were labeled that way”. The other is a 2019 FBI document that, as CNN reports it, lists him as a “secondary” co-conspirator and carries the note: “There is limited evidence regarding his involvement.” The Crimson, then, places the “limited evidence” wording in an internal FBI email sent the day the list was circulated, and CNN places it in an FBI document that also uses the word “secondary”. CNN wrote in the same article: “Wexner has never been charged with a crime.” This page uses the first description and has not seen the documents themselves.
 
 - [ ] Supported by the document as written.
 
 **8. /donors-and-community/**
 
-> Reported contact with Epstein. On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It comes from one outlet. The Crimson does not report any gift from Epstein connected to Chan, any payment or business between the two men, or any wrongdoing by Chan.
+> Farkas, a 1982 graduate of Harvard College, is a real-estate investor who has chaired the Hasty Pudding Institute of 1770 since it was created in 2012. The Institute is the umbrella body for the Hasty Pudding Club, Hasty Pudding Theatricals and the Harvard Krokodiloes. The Crimson reports that he has donated millions of dollars to Harvard. A theatre in the former Hasty Pudding building was renamed Farkas Hall in 2011 in recognition of his financial support.
 
 - [ ] Supported by the document as written.
 
-**9. /harvard-medical-school/**
+**9. /donors-and-community/**
+
+> The Crimson reports that in 2007 Farkas and Epstein went into business together to operate a marina on St. Thomas. From the Justice Department records released in January 2026, the Crimson reports that the two men exchanged nearly 2,000 emails over more than a decade and visited each other’s properties, that meetings were scheduled as late as 8 April 2019, and that in a 2018 exchange Farkas told Epstein he considered himself “amongst your best friends.” The quotation is in the Crimson’s article of 11 February 2026. The count of emails, the visits and the meetings are in two other articles. Farkas wrote to the Crimson that his connections to Epstein were “professional, not personal”, and the New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime.” Two other Crimson articles put the number of emails at “thousands.” The Crimson also reports that Farkas coordinated Epstein’s donations to the Hasty Pudding Institute, which are set out below .
+
+- [ ] Supported by the document as written.
+
+**10. /donors-and-community/**
+
+> On 30 January 2026 the Crimson reported, from emails in the Justice Department release, that in November 2016 a Harvard mathematics professor introduced Chan to Epstein in connection with a proposal to establish a Boston-area branch of Tsinghua University, writing to Epstein that Chan was “interested in” the project and “interested in meeting you.” The Crimson reports that Epstein and Chan then arranged a lunch meeting in Harvard Square in December 2016 to discuss the proposal. The Crimson describes the talks as preliminary and says the plans never materialised. The reporting describes the arrangement of one meeting about one proposal. It comes from one outlet. The Crimson does not report any gift from Epstein connected to Chan, any payment or business between the two men, or any wrongdoing by Chan.
+
+- [ ] Supported by the document as written.
+
+**11. /harvard-medical-school/**
 
 > The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026). Harvard’s review was open at the date of that report. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
-**10. /harvard-reviews/**
+**12. /harvard-reviews/**
 
 > The Department of Justice released a further, much larger set of records on 30 January 2026. On 11 February 2026 a Harvard spokesperson confirmed that the review would expand to include major donors identified in those records, and professors shown in them to have corresponded with Epstein. Until then the University had said the review was focused on Harvard affiliates, including faculty members. The spokesperson did not say which donors would be included or how long the review would continue. The people named in the releases are covered on the Document releases and Donors and community pages.
 
 - [ ] Supported by the document as written.
 
-**11. /harvard-reviews/**
+**13. /harvard-reviews/**
 
 > The subject is “individuals at Harvard” included in the released documents, widened in February 2026 to donors.
 
 - [ ] Supported by the document as written.
 
-**12. /harvard-reviews/**
+**14. /harvard-reviews/**
 
 > Harvard has given no timeline.
 
 - [ ] Supported by the document as written.
 
-**13. /harvard-reviews/**
+**15. /harvard-reviews/**
 
 > Scope Epstein’s donations, his appointment as a Visiting Fellow, and his relationship with the Program for Evolutionary Dynamics. Individuals at Harvard included in the released documents, and from February 2026 major donors identified in them.
 
 - [ ] Supported by the document as written.
 
-**14. /**
+**16. /**
 
 > In March 2021 the Faculty of Arts and Sciences found policy violations, restricted a professor’s research and advising for two years and said the Program would close. In November 2025, after new documents were released, Harvard opened a second review, which it widened in February 2026.
 
 - [ ] Supported by the document as written.
 
-**15. /**
+**17. /**
 
 > In November 2025 a committee of the U.S. House of Representatives released a batch of Epstein’s emails, and Harvard opened a new review. On 30 January 2026 the Department of Justice released a much larger set of documents. In February 2026 Harvard confirmed that the review would widen to include donors as well as faculty members. The sources read for this edition report no findings from that review.
 
 - [ ] Supported by the document as written.
 
-**16. /program-for-evolutionary-dynamics/**
+**18. /program-for-evolutionary-dynamics/**
 
 > Harvard began a new review in November 2025 after a House of Representatives committee released a batch of Epstein emails, and confirmed on 11 February 2026 that it would extend to donors and professors named in the Department of Justice records released on 30 January.
 
 - [ ] Supported by the document as written.
 
-**17. /program-for-evolutionary-dynamics/ (Timeline: 30 January to 11 February 2026)**
+**19. /program-for-evolutionary-dynamics/ (Timeline: 30 January to 11 February 2026)**
 
 > Justice Department release; review widened. The Department of Justice released a further set of Epstein records on 30 January. On 11 February a Harvard spokesperson confirmed that the review would also cover donors and professors named in the new records. Inside Higher Ed reported that a search for Professor Nowak returns more than 4,000 documents in the Justice Department database. Harvard Magazine reported that his name appears more than 8,000 times in the files. The two outlets count different things, and neither gives a number of distinct messages.
 
 - [ ] Supported by the document as written.
 
-**18. /harvard-medical-school/ (Timeline: February to May 2026)**
+**20. /harvard-medical-school/ (Timeline: February to May 2026)**
 
 > Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or the physician arising from these documents.
 
 - [ ] Supported by the document as written.
 
-**19. /harvard-reviews/ (Timeline: 11 February 2026)**
+**21. /harvard-reviews/ (Timeline: 11 February 2026)**
 
 > The review is widened to donors. Following the Department of Justice release of 30 January 2026, a spokesperson confirmed that the review would include major donors and further professors identified in those records. The spokesperson did not say which donors, or how long the review would continue.
 
 - [ ] Supported by the document as written.
 
-**20. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
+**22. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
 > Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and no finding had been reported in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
 

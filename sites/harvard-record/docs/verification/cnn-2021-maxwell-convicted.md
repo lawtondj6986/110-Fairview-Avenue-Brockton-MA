@@ -44,21 +44,27 @@ Also rests on: crimson-2025-maxwell-interview
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /ghislaine-maxwell/**
 
-> Conviction. On 29 December 2021 a federal jury in New York found Maxwell guilty on five of six counts. CNN reported: “Maxwell, 60, was found guilty of five federal charges: sex trafficking of a minor, transporting a minor with the intent to engage in criminal sexual activity and three related counts of conspiracy.” It reported that she “was acquitted on the charge of enticing a minor to travel to engage in illegal sex acts.”
+> CNN reported that a federal jury in New York found Ghislaine Maxwell guilty on five of six counts on 29 December 2021, and that on 28 June 2022 she was sentenced to 20 years in prison. The Associated Press described her at the time as “Maxwell, who denies abusing anyone”.
 
 - [ ] Supported by the document as written.
 
 **2. /ghislaine-maxwell/**
 
-> What the outlets said about her credibility. The Crimson described her as a “Convicted sex trafficker” and wrote: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.” CNN reported on the day of the verdict in 2021: “Maxwell also faces two pending perjury charges related to a 2016 civil deposition.” No source read for this page says what became of those charges.
+> Conviction. On 29 December 2021 a federal jury in New York found Maxwell guilty on five of six counts. CNN reported: “Maxwell, 60, was found guilty of five federal charges: sex trafficking of a minor, transporting a minor with the intent to engage in criminal sexual activity and three related counts of conspiracy.” It reported that she “was acquitted on the charge of enticing a minor to travel to engage in illegal sex acts.”
 
 - [ ] Supported by the document as written.
 
 **3. /ghislaine-maxwell/**
+
+> What the outlets said about her credibility. The Crimson described her as a “Convicted sex trafficker” and wrote: “Maxwell’s credibility, however, remains in question. Federal prosecutors have accused her of lying under oath and she has faced perjury charges, with prosecutors saying she repeatedly misled courts to protect herself and Epstein.” CNN reported on the day of the verdict in 2021: “Maxwell also faces two pending perjury charges related to a 2016 civil deposition.” No source read for this page says what became of those charges.
+
+- [ ] Supported by the document as written.
+
+**4. /ghislaine-maxwell/**
 
 > Convicted on five of six counts, 29 December 2021; sentenced to 20 years, 28 June 2022
 

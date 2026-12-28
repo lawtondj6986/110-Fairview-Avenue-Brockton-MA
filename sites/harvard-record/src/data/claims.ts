@@ -924,9 +924,9 @@ export const claims: Claim[] = [
   },
   {
     id: 'N-20', page: '/document-releases/', topic: 'Document releases',
-    claim: 'On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-dershowitz-comer', 'crimson-2026-dershowitz-testimony'],
-    caveat: 'The Crimson wrote that it was unclear what legal obligations stood in the way. The sources searched to 27 December 2026 do not report that an interview has taken place (latest report: 18 July 2026). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report one.',
+    claim: 'On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-dershowitz-comer', 'crimson-2026-dershowitz-testimony', 'guardian-2026-09-01-dershowitz-committee'],
+    caveat: 'A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. The sources searched to 27 December 2026 do not report that an interview has taken place (latest report: 1 September 2026). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report one.',
     checked: '2026-12-28',
   },
   {
@@ -1219,7 +1219,7 @@ export const claims: Claim[] = [
     id: 'M-06', page: '/donor-pathways/', topic: 'MIT',
     claim: 'On 19 February 2026 MIT’s student newspaper reported, in its own reading of emails that were not read for this site, that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.',
     state: 'activity', grade: 'A2', sources: ['tech-2026-mit'],
-    caveat: 'The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response from either donor. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. What MIT’s news release says the 2020 review found about these gifts is at M-08, and a 2019 denial by Mr Gates’s spokesperson is at M-35. The Tech does not report that the money was Epstein’s.',
+    caveat: 'The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response to that report from either donor. What Mr Gates was reported in June 2026 to have told a House committee about a donation to MIT is at M-41. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. What MIT’s news release says the 2020 review found about these gifts is at M-08, and a 2019 denial by Mr Gates’s spokesperson is at M-35. The Tech does not report that the money was Epstein’s.',
     checked: '2026-12-28',
   },
   {
@@ -1522,10 +1522,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'N-27', page: '/document-releases/', topic: 'Document releases',
-    claim: 'CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter went to the Justice Department.',
-    state: 'activity', grade: 'A2', sources: ['cnn-2026-leon-black-lawsuit', 'cnn-2026-leon-black-contempt', 'globe-2026-leon-black-contempt-ap'],
-    caveat: 'A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. As of 16 September 2026, the date of the latest of the three articles, no decision by the Department and no ruling in the lawsuit is recorded.',
-    checked: '2026-12-22',
+    claim: 'CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter now goes to the Justice Department, which decides whether to prosecute. NBC News, in an article carried by AOL on 5 November 2026, wrote of the lawsuit: “The case is still being litigated.” It also wrote: “No charges have been filed against Black.”',
+    state: 'activity', grade: 'A2', sources: ['cnn-2026-leon-black-lawsuit', 'cnn-2026-leon-black-contempt', 'globe-2026-leon-black-contempt-ap', 'abc-2026-09-16-black-contempt', 'nbc-2026-09-16-black-contempt', 'nbc-2026-11-05-black-lawsuit-status'],
+    caveat: 'A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the six articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote; NBC News wrote that the House “voted unanimously” and that the measure passed “by unanimous consent”. ABC News reported on 16 September 2026 that the resolution had still to be certified by the Speaker of the House before it was sent to the U.S. attorney for the District of Columbia. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. The sources read record no decision by the Department and no ruling in the lawsuit (latest report: 5 November 2026); the court papers were not read. What he told the committee in June 2026 is at N-44.',
+    checked: '2026-12-28',
   },
   {
     id: 'P-23', page: '/donors-and-community/', topic: 'Institutional response',
@@ -2787,6 +2787,20 @@ export const claims: Claim[] = [
     checked: '2026-12-28',
   },
   {
+    id: 'N-44', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Associated Press, in an article carried by AOL on 26 June 2026, reported that Leon Black appeared that day before the House Oversight Committee for a voluntary closed-door interview, and that he maintained he was not aware of Epstein’s “nefarious activity” until 2019 and paid Epstein for legitimate purposes. CBS News quoted from his opening statement: “I want to state clearly that I did not know about this nefarious activity until Epstein was charged with trafficking in July 2019,” and: “I did know that Epstein pleaded guilty in June 2008 to state charges relating to prostitution involving a minor. Epstein told me that it was an isolated incident resulting from a fake ID. Five years after his conviction, I gave Epstein a second chance, as did many others. I wish I had not.”',
+    state: 'activity', grade: 'A2', sources: ['ap-2026-06-26-black-interview', 'cbs-2026-06-26-black-opening-statement'],
+    caveat: 'His own account, not a finding. “An isolated incident” is what he says Epstein told him. The statement itself was not read. The committee served two subpoenas on him that day; its chair said this was “a result of refusing to answer specific questions,” and his lawyer called it a “planned political stunt.” What followed is at N-27. Neither article mentions his gifts to Harvard or MIT.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'N-45', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that Alan Dershowitz was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.”',
+    state: 'activity', grade: 'A2', sources: ['nypost-2026-05-06-dershowitz-podcast'],
+    caveat: 'His own view, given in 2026 and recorded as what he said. The article was read as carried by AOL; the Post’s own page was not read and the recording was not checked. It was given after the Crimson’s sentence of 2023, which is at N-43. The Crimson has reported that he was never charged with wrongdoing related to Epstein.',
+    checked: '2026-12-28',
+  },
+  {
     id: 'P-35', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'CNN reported on 18 February 2026 that a spokesperson for Leslie Wexner pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”. The Crimson reported on 18 June 2026 that he “said he still believed Harvard had reached the right decision in declining to remove his name.”',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-wexner-fbi-interest', 'crimson-2026-wexner-reacts', 'crimson-2020-wexner-l-brands'],
@@ -2875,6 +2889,13 @@ export const claims: Claim[] = [
     claim: 'MIT’s two ad hoc committees were formed in October 2019. The Tech wrote that month that the committee on gift processes would use “various case studies of the gifts received by the Institute, including Jeffrey Epstein’s donations” to identify improvements. It reported that, asked at a public forum on 21 May 2020 whether previous donations would be reassessed under the new guidelines, a member of the committee on guidelines for outside engagements said that it was “forward-looking” and did not consider previous donors, though the committee on gift processes could evaluate donations retroactively.',
     state: 'intent', grade: 'A2', sources: ['mit-2020-draft-reports-letter', 'tech-2019-10-23-two-committees', 'tech-2020-05-24-engagements-forum'],
     caveat: 'The first quotation is The Tech’s description of planned work; the committee’s charge was not read. The answer at the forum is The Tech’s paraphrase, with one quoted word, and the question as reported does not mention Epstein. The sources read do not report whether earlier donations were evaluated in that way. What the committees’ reports were reported to recommend is at M-21, and what followed is at M-22.',
+    checked: '2026-12-28',
+  },
+  {
+    id: 'M-41', page: '/donor-pathways/', topic: 'MIT',
+    claim: 'ABC News, in an article carried by AOL on 23 June 2026, reported from a transcript released that day that Bill Gates told the House Oversight Committee on 10 June 2026: “I was so focused on the possibility of raising funds for global health that I allowed that goal to override my better judgment,” and: “If the time I spent with Epstein lent him credibility, I am deeply sorry.” The Associated Press, in an article carried by AOL on 26 June 2026, reported that he said he had made a “grave error in judgment” by meeting with Epstein. The Tampa Free Press, in an article carried by AOL on 24 June 2026 about the same transcript, wrote of a $2 million donation to MIT that he “explained that he had long supported the university’s medical research, but explicitly informed Epstein of this specific donation to stop the financier from repeatedly badgering him to make charitable contributions in Epstein’s own name.”',
+    state: 'activity', grade: 'A2', sources: ['abc-2026-06-23-gates-transcript', 'ap-2026-06-26-black-interview', 'tampafp-2026-06-24-gates-transcript'],
+    caveat: 'The statements quoted by ABC News and the Associated Press are general ones about his meetings with Epstein; neither article mentions MIT, Harvard or the gift to the Media Lab. The sentence about a donation to MIT is the Tampa Free Press’s paraphrase, and it does not mention the Media Lab. None of the three presents his words as a reply to The Tech’s report (M-06). ABC News also reported that he said his interactions with Epstein were limited to business and that he never witnessed Epstein commit a crime. The transcript was not read. His spokesperson’s denial that Epstein directed his giving is at M-35.',
     checked: '2026-12-28',
   },
 ];

@@ -55,21 +55,27 @@ Also rests on: crimson-2025-csndr
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /campus-safety/**
 
-> 2024 (Higher Education Sexual Misconduct and Awareness survey, ten universities) 35.1 percent of the 24,115 enrolled students invited, as the Crimson reported. Harvard’s president said the rate was more than 10 percentage points above the average of the participating universities. The Crimson reported that the share of female undergraduates who experienced sexual contact involving “physical force, inability to consent or stop what was happening, coercion, or without voluntary agreement” fell from 32.5 percent to 22.1 percent between the 2019 and 2024 surveys. Harvard’s president reported a statistically significant decline since 2019 and described prevalence as still “alarmingly high.” He added that only a minority of students who experienced harassing, controlling or abusive behavior reported it.
+> The Crimson reported that in the 2024 survey the share of female undergraduates at Harvard who experienced sexual contact involving “physical force, inability to consent or stop what was happening, coercion, or without voluntary agreement” fell from 32.5 percent in the 2019 survey to 22.1 percent, and that 35.1 percent of the students invited completed the survey.
 
 - [ ] Supported by the document as written.
 
 **2. /campus-safety/**
 
-> The Crimson reported that the 2024 questionnaire “replicated the 2019 AAU survey” so that schools could track changes since 2019. The 32.5 and 22.1 percent figures are for female undergraduates at Harvard. The same article reports that the share of undergraduate women at Harvard who believed a campus official would take a report of sexual assault or other sexual misconduct “very” or “extremely” seriously fell from 49.3 percent to 37.7 percent. “One instance of sexual assault or sexual harassment is too many,” Harvard’s president wrote in announcing the results. These are the Crimson’s figures from the survey report. We have not checked them against the published tables.
+> 2024 (Higher Education Sexual Misconduct and Awareness survey, ten universities) 35.1 percent of the 24,115 enrolled students invited, as the Crimson reported. Harvard’s president said the rate was more than 10 percentage points above the average of the participating universities. The Crimson reported that the share of female undergraduates who experienced sexual contact involving “physical force, inability to consent or stop what was happening, coercion, or without voluntary agreement” fell from 32.5 percent to 22.1 percent between the 2019 and 2024 surveys. Harvard’s president reported a statistically significant decline since 2019 and described prevalence as still “alarmingly high.” He added that only a minority of students who experienced harassing, controlling or abusive behavior reported it.
 
 - [ ] Supported by the document as written.
 
 **3. /campus-safety/**
+
+> The Crimson reported that the 2024 questionnaire “replicated the 2019 AAU survey” so that schools could track changes since 2019. The 32.5 and 22.1 percent figures are for female undergraduates at Harvard. The same article reports that the share of undergraduate women at Harvard who believed a campus official would take a report of sexual assault or other sexual misconduct “very” or “extremely” seriously fell from 49.3 percent to 37.7 percent. “One instance of sexual assault or sexual harassment is too many,” Harvard’s president wrote in announcing the results. These are the Crimson’s figures from the survey report. We have not checked them against the published tables.
+
+- [ ] Supported by the document as written.
+
+**4. /campus-safety/**
 
 > The Crimson reported that in 2021 the Title IX Office and the Office for Sexual Assault Prevention and Response were dissolved and moved under the Office for Gender Equity as one entity. On 4 August 2025 Harvard announced that it would combine the Office for Gender Equity and the Office for Community Conduct in a new Office for Community Support, Non-Discrimination, Rights, and Responsibilities, led by the University’s Title IX coordinator. The Crimson reported that, according to the announcement, the consolidation does not change any existing University policies or eliminate resources, and that a mandatory e-learning module for all students, faculty, staff and postdoctoral fellows was introduced with it. “We recognized that our community was confused by different offices handling concerns that touched on issues of discrimination,” the coordinator told the Harvard Gazette, a University publication.
 

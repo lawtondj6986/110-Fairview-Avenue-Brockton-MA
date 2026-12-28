@@ -33,9 +33,15 @@ Also rests on: cnn-2022-maxwell-sentenced
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+## Sentences on the site that cite this source (2)
 
 **1. /ghislaine-maxwell/**
+
+> CNN reported that a federal jury in New York found Ghislaine Maxwell guilty on five of six counts on 29 December 2021, and that on 28 June 2022 she was sentenced to 20 years in prison. The Associated Press described her at the time as “Maxwell, who denies abusing anyone”.
+
+- [ ] Supported by the document as written.
+
+**2. /ghislaine-maxwell/**
 
 > Sentence. On 28 June 2022 she was sentenced to 20 years in prison. CNN reported that she “was also sentenced to five years of supervised release and a $750,000 fine”, and that she “was sentenced on only three counts after the judge agreed that two of the conspiracy counts she faced were repetitive.” The Associated Press described her at the time as “Maxwell, who denies abusing anyone”.
 

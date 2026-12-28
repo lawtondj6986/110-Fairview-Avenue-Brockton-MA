@@ -50,7 +50,7 @@ Also rests on: crimson-2026-wexner-students, crimson-2026-wexner-denaming-filed
 
 **1. /donors-and-community/**
 
-> Reported dealings with Epstein. The Crimson reports that Epstein served as Wexner’s financial adviser and that Wexner was one of his few publicly known clients until 2007. Wexner has said he ended the relationship in 2007 after learning of allegations of sexual misconduct against Epstein and discovering that Epstein had misappropriated funds from him. The Crimson also reports that Wexner’s lawyers told federal prosecutors in July 2019 that Epstein paid Wexner $100 million in 2008.
+> The Crimson reports that Epstein served as Wexner’s financial adviser and that Wexner was one of his few publicly known clients until 2007. Wexner has said he ended the relationship in 2007 after learning of allegations of sexual misconduct against Epstein and discovering that Epstein had misappropriated funds from him. The Crimson also reports that Wexner’s lawyers told federal prosecutors in July 2019 that Epstein paid Wexner $100 million in 2008.
 
 - [ ] Supported by the document as written.
 

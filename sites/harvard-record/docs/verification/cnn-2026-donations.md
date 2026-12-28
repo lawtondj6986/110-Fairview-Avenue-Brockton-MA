@@ -152,7 +152,7 @@ Also rests on: hm-2026-probe
 
 **1. /before-2008/**
 
-> Genetics. STAT reported in August 2019 that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007. Professor Church said he met Epstein in 2006. He told STAT: “I certainly apologize for my poor awareness and judgment,” and said he understood the vetting of donors to be “the responsibility of the development office.” CNN reported in 2026 that he has not been accused of any wrongdoing in relation to Epstein’s crimes. His later contacts are covered on the Harvard Medical School page.
+> STAT reported in August 2019 that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007. Professor Church said he met Epstein in 2006. He told STAT: “I certainly apologize for my poor awareness and judgment,” and said he understood the vetting of donors to be “the responsibility of the development office.” CNN reported in 2026 that he has not been accused of any wrongdoing in relation to Epstein’s crimes. His later contacts are covered on the Harvard Medical School page.
 
 - [ ] Supported by the document as written.
 

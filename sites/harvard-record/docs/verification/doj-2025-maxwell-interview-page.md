@@ -58,7 +58,7 @@ Also rests on: doj-2025-maxwell-interview-day1, doj-2025-maxwell-interview-day2
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (6)
+## Sentences on the site that cite this source (7)
 
 **1. /document-releases/**
 
@@ -68,29 +68,35 @@ Also rests on: doj-2025-maxwell-interview-day1, doj-2025-maxwell-interview-day2
 
 **2. /ghislaine-maxwell/**
 
-> The interview. On 24 and 25 July 2025 the Deputy Attorney General, Todd Blanche, interviewed her. The Associated Press reported that the interview took place “at a Florida courthouse over two days”, and that she was afterwards transferred to a prison camp in Bryan, Texas. The Justice Department published redacted transcripts and the audio recordings; its page is marked “Updated August 22, 2025”. This site read both transcripts in full on 22 December 2026, apart from the word index printed after each. It did not listen to the audio.
+> The Deputy Attorney General interviewed her on 24 and 25 July 2025, and the Justice Department published redacted transcripts of both days.
 
 - [ ] Supported by the document as written.
 
 **3. /ghislaine-maxwell/**
 
-> The transcript is redacted. The Department’s page says: “Redactions of victim names and other identifying information have been applied.” The marking “DOJ REDACTION” appears 25 times in the first day’s transcript and 10 times in the second day’s, by this site’s count. The transcriber also marked passages as indiscernible.
+> The interview. On 24 and 25 July 2025 the Deputy Attorney General, Todd Blanche, interviewed her. The Associated Press reported that the interview took place “at a Florida courthouse over two days”, and that she was afterwards transferred to a prison camp in Bryan, Texas. The Justice Department published redacted transcripts and the audio recordings; its page is marked “Updated August 22, 2025”. This site read both transcripts in full on 22 December 2026, apart from the word index printed after each. It did not listen to the audio.
 
 - [ ] Supported by the document as written.
 
 **4. /ghislaine-maxwell/**
 
-> Interviewed on 24 and 25 July 2025; transcripts published, page marked updated 22 August 2025
+> The transcript is redacted. The Department’s page says: “Redactions of victim names and other identifying information have been applied.” The marking “DOJ REDACTION” appears 25 times in the first day’s transcript and 10 times in the second day’s, by this site’s count. The transcriber also marked passages as indiscernible.
 
 - [ ] Supported by the document as written.
 
 **5. /ghislaine-maxwell/**
 
+> Interviewed on 24 and 25 July 2025; transcripts published, page marked updated 22 August 2025
+
+- [ ] Supported by the document as written.
+
+**6. /ghislaine-maxwell/**
+
 > Readers who want the whole of what she said can read the transcripts themselves on the Justice Department’s page, which is linked in the references below. Page numbers on this page are the transcripts’ own, so each quotation can be checked against its context.
 
 - [ ] Supported by the document as written.
 
-**6. /harvard-reviews/ (Timeline: 22 August 2025)**
+**7. /harvard-reviews/ (Timeline: 22 August 2025)**
 
 > Justice Department releases an interview transcript. The Department of Justice published redacted transcripts of a two-day interview with Ghislaine Maxwell, conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT. The transcript calls the interview “a proffer” and records no oath. The Crimson, reporting on it on 2 September 2025, cautioned that her credibility “remains in question”. This site read both transcripts in full on 22 December 2026. What she said about Harvard and about people named on this site is set out, with the terms of the interview and with each person’s response where one is recorded, on the page about Ghislaine Maxwell. Her statements are untested and this site does not adopt them.
 

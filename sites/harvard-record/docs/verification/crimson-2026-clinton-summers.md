@@ -44,33 +44,39 @@ Also rests on: harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+## Sentences on the site that cite this source (6)
 
 **1. /clintons-and-harvard/**
 
-> The sources read record no later response from Lawrence Summers to Bill Clinton’s testimony about a call in 2001 or 2002. The Crimson wrote on 2 March 2026 that he “did not immediately respond”. Its article of 11 June 2026, which mentions the testimony again, records no comment from him on it. This limit is recorded in row N-14 of the ledger.
+> It does not show that a call from Lawrence Summers about Epstein in 2001 or 2002, which Bill Clinton described in testimony , took place as he described it. That is his account, as the Crimson reported it on 2 March 2026, and no source read corroborates it. The Crimson wrote: “Summers did not immediately respond to a request for comment.” The sources read record no later response from him on this point.
 
 - [ ] Supported by the document as written.
 
 **2. /clintons-and-harvard/**
 
-> On 27 February 2026 former President Bill Clinton gave a deposition to the House Oversight Committee. The Crimson reported it on 2 March 2026, after the committee released a recording. It reported him as testifying that Lawrence Summers, in a call in 2001 or 2002, described Epstein as an “information hungry person” who had contributed “several million dollars” to brain research, and that he then took trips on Epstein’s aircraft. Of that travel the Crimson quoted him: “Larry Summers, the president of Harvard, calls you out of the blue, says this guy wants to do it”. It reported: “Beyond the call, Clinton said he had no further communication with Summers related to Epstein.”
+> The sources read record no later response from Lawrence Summers to Bill Clinton’s testimony about a call in 2001 or 2002. The Crimson wrote on 2 March 2026 that he “did not immediately respond”. Its article of 11 June 2026, which mentions the testimony again, records no comment from him on it. This limit is recorded in row N-14 of the ledger.
 
 - [ ] Supported by the document as written.
 
 **3. /clintons-and-harvard/**
 
-> Mr Summers’s response. The Crimson wrote: “Summers did not immediately respond to a request for comment.” The sources read record no later response from him on this point.
+> On 27 February 2026 former President Bill Clinton gave a deposition to the House Oversight Committee. The Crimson reported it on 2 March 2026, after the committee released a recording. It reported him as testifying that Lawrence Summers, in a call in 2001 or 2002, described Epstein as an “information hungry person” who had contributed “several million dollars” to brain research, and that he then took trips on Epstein’s aircraft. Of that travel the Crimson quoted him: “Larry Summers, the president of Harvard, calls you out of the blue, says this guy wants to do it”. It reported: “Beyond the call, Clinton said he had no further communication with Summers related to Epstein.”
 
 - [ ] Supported by the document as written.
 
 **4. /clintons-and-harvard/**
 
+> Mr Summers’s response. The Crimson wrote: “Summers did not immediately respond to a request for comment.” The sources read record no later response from him on this point.
+
+- [ ] Supported by the document as written.
+
+**5. /clintons-and-harvard/**
+
 > Mr Clinton’s own statements. The Crimson reported of his testimony: “He said he was unaware of Epstein’s crimes at the time.” It quoted him: “Honestly, I never saw anything that I knew was illegal.” It reported that he said he was most interested in Epstein’s offer to fly him, his staff and his Secret Service detail, which it described as “travel he believed would accelerate his effort to expand global access to AIDS medication.” CNN wrote on 15 December 2025: “Bill Clinton has never been accused by law enforcement of any wrongdoing related to Epstein, and a spokesperson has repeatedly said he cut ties with Epstein before his arrest on federal charges in 2019 and didn’t know about his crimes.” CNN reported on 27 February 2026 that he said in his opening statement to the committee: “I saw nothing, and I did nothing wrong,”. CNN reported on 24 August 2025 that a spokesperson for him said: “As we have consistently said, the Clintons know nothing about Jeffrey Epstein’s terrible crimes.”
 
 - [ ] Supported by the document as written.
 
-**5. /document-releases/**
+**6. /document-releases/**
 
 > The Crimson reported on 2 March 2026 that former President Bill Clinton told the House Oversight Committee in a deposition on 27 February 2026 that Summers had described Epstein to him in a telephone call in 2001 or 2002, and that he then took trips on Epstein’s aircraft. He said he had no further communication with Summers about Epstein. This is Mr Clinton’s account. The Crimson reported on 2 March 2026 that Summers did not immediately respond to its request for comment; the sources read record no later response on this point. It reported of Mr Clinton’s testimony: “He said he was unaware of Epstein’s crimes at the time.” The testimony and its limits are set out on the page about the Clintons and Harvard .
 

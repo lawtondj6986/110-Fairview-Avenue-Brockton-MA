@@ -35,7 +35,7 @@ Caveat that must travel with it: Second-hand: the Crimson did not review the ema
 
 **1. /dna-genetics/**
 
-> A budget line for the Personal Genome Project Not dated in the source; a related email is from 2006 Second-hand: Epstein’s stated plan, as relayed by the Crimson from Bloomberg News’s account of emails from his inbox. The Crimson wrote that an itemised budget found in his email “showed plans to spend $1 million on the project”. Neither the email nor Bloomberg’s article was read for this site, and the Crimson did not review the emails. The sources read do not say that Professor Church knew of the budget, and none reports that this sum was paid.
+> A budget line for the Personal Genome Project Not dated in the source; a related email is from 2006 Second-hand: Epstein’s stated plan, as relayed by the Crimson from Bloomberg News’s account of emails from his inbox. The Crimson wrote that an itemised budget found in his email “showed plans to spend $1 million on the project”. Neither the email nor Bloomberg’s article was read for this site, and the Crimson did not review the emails. The sources read do not say that Professor Church knew of the budget, and none reports that this sum was paid. The Crimson wrote on 30 September 2025 that Professor Church did not respond to its requests for comment for that article, and that a University spokesperson did not respond either.
 
 - [ ] Supported by the document as written.
 

@@ -92,7 +92,7 @@ Also rests on: raskin-2026, harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (13)
+## Sentences on the site that cite this source (14)
 
 **1. /comparison/**
 
@@ -120,53 +120,59 @@ Also rests on: raskin-2026, harvard-2020-report
 
 **5. /harvard-reviews/**
 
-> The stated purpose is “to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”
+> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026).
 
 - [ ] Supported by the document as written.
 
 **6. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 27 December 2026. The latest that concerns Epstein is a CNN report of 25 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
+> The stated purpose is “to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.”
 
 - [ ] Supported by the document as written.
 
 **7. /harvard-reviews/**
 
-> Harvard’s response. A Harvard spokesperson confirmed that the University had received the letter and referred to its earlier statements about the review. The spokesperson wrote: “Jeffrey Epstein’s crimes were abhorrent and reprehensible, and the University is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.” We found no report of whether Harvard provided records by the date requested.
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 27 December 2026. The latest that concerns Epstein is a CNN report of 25 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
 
 - [ ] Supported by the document as written.
 
 **8. /harvard-reviews/**
 
-> Status Complete. A gift policy guide followed in 2020 and Faculty sanctions in 2021. Described as ongoing on 17 June 2026. No timeline given.
+> Harvard’s response. A Harvard spokesperson confirmed that the University had received the letter and referred to its earlier statements about the review. The spokesperson wrote: “Jeffrey Epstein’s crimes were abhorrent and reprehensible, and the University is committed to reviewing the documents expeditiously to determine what actions may be warranted, in line with Harvard’s policies and standards of conduct.” We found no report of whether Harvard provided records by the date requested.
 
 - [ ] Supported by the document as written.
 
-**9. /program-for-evolutionary-dynamics/**
+**9. /harvard-reviews/**
 
-> 25 February 2026 Second paid leave, with a formal investigation into whether policies or standards of professional conduct were violated. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
+> Status Complete. A gift policy guide followed in 2020 and Faculty sanctions in 2021. Described as ongoing on 17 June 2026. No timeline given.
 
 - [ ] Supported by the document as written.
 
 **10. /program-for-evolutionary-dynamics/**
 
+> 25 February 2026 Second paid leave, with a formal investigation into whether policies or standards of professional conduct were violated. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
+
+- [ ] Supported by the document as written.
+
+**11. /program-for-evolutionary-dynamics/**
+
 > On 17 June 2026 the ranking member of the House Judiciary Committee wrote to Harvard’s President requesting records, including records on Epstein’s relationship with Professor Nowak and the Program. The letter asserts that, other than the leave and one resignation, “no interim results or actions have been announced”. The letter’s statements are assertions by its author, not findings. The Crimson reported the same day that Harvard confirmed receipt and referred to its ongoing review, and described Professor Nowak as on paid leave while the Faculty’s formal investigation was open. A Crimson article of 9 October 2026 on another subject described the leave as “pending an investigation into his Epstein ties”; that is the latest status in the sources read for this page, and it is not a finding.
 
 - [ ] Supported by the document as written.
 
-**11. /program-for-evolutionary-dynamics/ (Timeline: 17 June 2026)**
+**12. /program-for-evolutionary-dynamics/ (Timeline: 17 June 2026)**
 
 > Congressional letter requests records. The ranking member of the House Judiciary Committee wrote to Harvard’s President asking for records by 1 July, including records on Epstein’s relationship with Professor Nowak and the Program. The letter asserts that Harvard’s earlier investigations were incomplete. Its assertions are not findings. A Harvard spokesperson confirmed receipt and referred to the University’s ongoing review. It reports no outcome of the Faculty’s investigation.
 
 - [ ] Supported by the document as written.
 
-**12. /harvard-reviews/ (Timeline: 17 June 2026)**
+**13. /harvard-reviews/ (Timeline: 17 June 2026)**
 
 > Congressional letter requests records. Representative Jamie Raskin, ranking Democrat on the House Judiciary Committee, wrote to Harvard’s president asserting that its earlier reviews were incomplete and asking for records by 1 July 2026. These are the author’s assertions, not findings. Harvard referred to its ongoing review.
 
 - [ ] Supported by the document as written.
 
-**13. /harvard-reviews/ (Timeline: 27 December 2026)**
+**14. /harvard-reviews/ (Timeline: 27 December 2026)**
 
 > No findings published. No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 17 June 2026).
 

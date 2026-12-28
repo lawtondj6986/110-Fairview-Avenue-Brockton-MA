@@ -59,7 +59,7 @@ Also rests on: crimson-2023-summers-wsj, crimson-2023-nowak, crimson-2018-epstei
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
 **1. /before-2008/**
 
@@ -67,7 +67,13 @@ Also rests on: crimson-2023-summers-wsj, crimson-2023-nowak, crimson-2018-epstei
 
 - [ ] Supported by the document as written.
 
-**2. /harvard-reviews/**
+**2. /document-releases/**
+
+> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she accepted the 2016 donation, and that she did not respond to the Crimson’s own requests for comment for its article of 11 December 2025. In 2023 a spokesperson for Summers told the Wall Street Journal that New’s nonprofit “regrets accepting funding from Epstein” and had later made a contribution “exceeding the amount received, to a group working against sex trafficking.” The Boston Globe reported on 18 November 2025 that she did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein and was “deeply sorry for maintaining contact with him.” It reported that she said she made a personal donation in 2019, exceeding the amount Epstein gave her, to an organization that fights sex trafficking.
+
+- [ ] Supported by the document as written.
+
+**3. /harvard-reviews/**
 
 > The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The report is 27 pages long and is dated May 2020. Its title page lists three authors: the General Counsel, a Harvard University attorney, and a lawyer of Foley Hoag. The Boston Globe described the report in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. A footnote of the report says: “We have chosen not to identify by name any administrative personnel below the rank of vice president.”
 

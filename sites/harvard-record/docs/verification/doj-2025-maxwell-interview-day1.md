@@ -197,7 +197,7 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day2
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (34)
+## Sentences on the site that cite this source (35)
 
 **1. /document-releases/**
 
@@ -207,197 +207,203 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day2
 
 **2. /ghislaine-maxwell/**
 
-> The interview. On 24 and 25 July 2025 the Deputy Attorney General, Todd Blanche, interviewed her. The Associated Press reported that the interview took place “at a Florida courthouse over two days”, and that she was afterwards transferred to a prison camp in Bryan, Texas. The Justice Department published redacted transcripts and the audio recordings; its page is marked “Updated August 22, 2025”. This site read both transcripts in full on 22 December 2026, apart from the word index printed after each. It did not listen to the audio.
+> Neither day’s transcript records an oath or affirmation. That is an absence in the transcript, not a finding that no oath was given off the record.
 
 - [ ] Supported by the document as written.
 
 **3. /ghislaine-maxwell/**
 
-> It was a proffer. The FBI agent present opened the recording: “Today we’re doing a proffer of Ms. Maxwell. The date is July 24th and the time is 10:12 a.m. This interview is being recorded.” The Deputy Attorney General then said she had been given “a copy of what’s called a proffer agreement”, and that her lawyer had approached him “about a week and a half or two weeks ago”. The written agreement is not reproduced in the transcript, and this site has not seen it.
+> The interview. On 24 and 25 July 2025 the Deputy Attorney General, Todd Blanche, interviewed her. The Associated Press reported that the interview took place “at a Florida courthouse over two days”, and that she was afterwards transferred to a prison camp in Bryan, Texas. The Justice Department published redacted transcripts and the audio recordings; its page is marked “Updated August 22, 2025”. This site read both transcripts in full on 22 December 2026, apart from the word index printed after each. It did not listen to the audio.
 
 - [ ] Supported by the document as written.
 
 **4. /ghislaine-maxwell/**
 
-> “Immunity”, as the Deputy Attorney General described it. He told her: “So what it means is that the government cannot use what you say today against you, with some exceptions, which we’ll talk about in a minute. But whatever you talk about today, you have what’s called immunity. So that means that the words that you say today, we cannot use against you in a case in chief, if we were ever to bring one.” He then described a further exception: if she or a witness for her later said something different, the government could use the interview in cross-examination. CNN summarised the terms this way: “The Justice Department gave Maxwell limited immunity so that she could discuss her criminal case but did not promise any other benefits in exchange for her testimony, according to the transcript.”
+> It was a proffer. The FBI agent present opened the recording: “Today we’re doing a proffer of Ms. Maxwell. The date is July 24th and the time is 10:12 a.m. This interview is being recorded.” The Deputy Attorney General then said she had been given “a copy of what’s called a proffer agreement”, and that her lawyer had approached him “about a week and a half or two weeks ago”. The written agreement is not reproduced in the transcript, and this site has not seen it.
 
 - [ ] Supported by the document as written.
 
 **5. /ghislaine-maxwell/**
 
-> It was not a cooperation agreement. “The most important part of this agreement is that this isn’t a cooperation agreement, meaning that by you meeting with us today, we’re really just meeting, I’m not promising to do anything.”
+> “Immunity”, as the Deputy Attorney General described it. He told her: “So what it means is that the government cannot use what you say today against you, with some exceptions, which we’ll talk about in a minute. But whatever you talk about today, you have what’s called immunity. So that means that the words that you say today, we cannot use against you in a case in chief, if we were ever to bring one.” He then described a further exception: if she or a witness for her later said something different, the government could use the interview in cross-examination. CNN summarised the terms this way: “The Justice Department gave Maxwell limited immunity so that she could discuss her criminal case but did not promise any other benefits in exchange for her testimony, according to the transcript.”
 
 - [ ] Supported by the document as written.
 
 **6. /ghislaine-maxwell/**
 
-> She was warned about false statements. “The most meaningful one of which is that, if you say something today that’s not true, that’s a lie, we can bring a prosecution against you for what’s called false statements.”
+> It was not a cooperation agreement. “The most important part of this agreement is that this isn’t a cooperation agreement, meaning that by you meeting with us today, we’re really just meeting, I’m not promising to do anything.”
 
 - [ ] Supported by the document as written.
 
 **7. /ghislaine-maxwell/**
 
-> No oath is recorded. The transcript of neither day records an oath or affirmation. The words “oath”, “sworn” and “swear” do not appear in the body of either transcript. The transcriber’s certificate certifies only “that said transcript is a true transcription of the audio recording”. This is a statement about what the transcript contains. It is not a statement that no oath was given off the record.
+> She was warned about false statements. “The most meaningful one of which is that, if you say something today that’s not true, that’s a lie, we can bring a prosecution against you for what’s called false statements.”
 
 - [ ] Supported by the document as written.
 
 **8. /ghislaine-maxwell/**
 
-> Who was present. The appearances pages list the Deputy Attorney General, a second Justice Department official, an FBI special agent and a deputy U.S. marshal, and three lawyers for Maxwell. The appearances pages list no one representing any person she was asked about, and the transcript records no one questioning her on behalf of anyone else.
+> No oath is recorded. The transcript of neither day records an oath or affirmation. The words “oath”, “sworn” and “swear” do not appear in the body of either transcript. The transcriber’s certificate certifies only “that said transcript is a true transcription of the audio recording”. This is a statement about what the transcript contains. It is not a statement that no oath was given off the record.
 
 - [ ] Supported by the document as written.
 
 **9. /ghislaine-maxwell/**
 
-> There was an unrecorded meeting first. The Deputy Attorney General said: “So before we started recording, we met for a few minutes.” Later on the first day he referred to something they had discussed “at, you know, 9:45 this morning”, which is before the recording began. What was said then is not in the transcript.
+> Who was present. The appearances pages list the Deputy Attorney General, a second Justice Department official, an FBI special agent and a deputy U.S. marshal, and three lawyers for Maxwell. The appearances pages list no one representing any person she was asked about, and the transcript records no one questioning her on behalf of anyone else.
 
 - [ ] Supported by the document as written.
 
 **10. /ghislaine-maxwell/**
 
-> Her own statements about her memory. She said: “my memory’s not as good as it was”, and attributed that to the conditions of her detention. On the second day: “I don’t want to hold myself to the dates because I really --”, to which he replied: “No, no. I’m not holding you to dates.” She also said: “I think the press has been very contaminating, so I just -- it’s hard sometimes to separate those stories from your memory sometimes.”
+> There was an unrecorded meeting first. The Deputy Attorney General said: “So before we started recording, we met for a few minutes.” Later on the first day he referred to something they had discussed “at, you know, 9:45 this morning”, which is before the recording began. What was said then is not in the transcript.
 
 - [ ] Supported by the document as written.
 
 **11. /ghislaine-maxwell/**
 
-> She used notes. Asked what she was reading from, she said: “I wrote some notes for the meeting.” The notes are not part of the release.
+> Her own statements about her memory. She said: “my memory’s not as good as it was”, and attributed that to the conditions of her detention. On the second day: “I don’t want to hold myself to the dates because I really --”, to which he replied: “No, no. I’m not holding you to dates.” She also said: “I think the press has been very contaminating, so I just -- it’s hard sometimes to separate those stories from your memory sometimes.”
 
 - [ ] Supported by the document as written.
 
 **12. /ghislaine-maxwell/**
 
-> The interviewer challenged some answers and not others. At the end of the first day, speaking of materials she had brought with her, he told her: “I’m not asking you to corroborate anything.” On some subjects he put the trial evidence to her, saying at one point: “I am stuck with the witnesses at trial and what was said at trial on that issue.” None of the answers quoted on this page about Harvard, MIT or the people named below was challenged with a document, except where this page says so.
+> She used notes. Asked what she was reading from, she said: “I wrote some notes for the meeting.” The notes are not part of the release.
 
 - [ ] Supported by the document as written.
 
 **13. /ghislaine-maxwell/**
 
-> On her place in Epstein’s business: “I was not part of Epstein’s business world, except tangentially and obviously.” Also: “but I worked in his office.” And: “I ran that office. I mean, ran. I didn’t -- I was responsible for the staff.” On the second day: “Did he grift? I don’t -- I don’t know, because I wasn’t really in his business.”
+> The interviewer challenged some answers and not others. At the end of the first day, speaking of materials she had brought with her, he told her: “I’m not asking you to corroborate anything.” On some subjects he put the trial evidence to her, saying at one point: “I am stuck with the witnesses at trial and what was said at trial on that issue.” None of the answers quoted on this page about Harvard, MIT or the people named below was challenged with a document, except where this page says so.
 
 - [ ] Supported by the document as written.
 
 **14. /ghislaine-maxwell/**
 
-> On meeting his clients: “Epstein wouldn’t really let me meet his clients.” The transcriber marked the words just before that sentence as indiscernible. But of one client: “I also traveled with him and Les, and I was in business meetings with them on the plane when they were there.” And: “So I was present for some of their meetings in some of their business, and I listened.”
+> On her place in Epstein’s business: “I was not part of Epstein’s business world, except tangentially and obviously.” Also: “but I worked in his office.” And: “I ran that office. I mean, ran. I didn’t -- I was responsible for the staff.” On the second day: “Did he grift? I don’t -- I don’t know, because I wasn’t really in his business.”
 
 - [ ] Supported by the document as written.
 
 **15. /ghislaine-maxwell/**
 
-> How the friendships came about. He asked: “And how did he -- how did he become friends with them? How -- how was he able to spend time with them? Meaning, did he donate to the university and then they were kind of --”. She said: “I don’t if the chicken or the egg came first.” And: “But -- but when I met him first, I mean, he was already doing a lot of this stuff. This is not -- I -- I’ve read, so this is why I’m saying this.” She has said she met Epstein in 1991. Then: “I was not responsible for these -- for this area of interest.”
+> On meeting his clients: “Epstein wouldn’t really let me meet his clients.” The transcriber marked the words just before that sentence as indiscernible. But of one client: “I also traveled with him and Les, and I was in business meetings with them on the plane when they were there.” And: “So I was present for some of their meetings in some of their business, and I listened.”
 
 - [ ] Supported by the document as written.
 
 **16. /ghislaine-maxwell/**
 
-> Day 1. Asked what Epstein did to make money, and whether he had clients, she said: “obviously there’s the one very famous client that everybody talks about, which is Les Wexner. That was a very important client to him.” Before describing what Epstein managed, she said: “And there’s some bits that I’ll be improvising --”, and: “I was not part of Epstein’s business world, except tangentially and obviously.” She said Epstein “structured or restructured The Limited.”
+> How the friendships came about. He asked: “And how did he -- how did he become friends with them? How -- how was he able to spend time with them? Meaning, did he donate to the university and then they were kind of --”. She said: “I don’t if the chicken or the egg came first.” And: “But -- but when I met him first, I mean, he was already doing a lot of this stuff. This is not -- I -- I’ve read, so this is why I’m saying this.” She has said she met Epstein in 1991. Then: “I was not responsible for these -- for this area of interest.”
 
 - [ ] Supported by the document as written.
 
 **17. /ghislaine-maxwell/**
 
-> He asked: “Did Mr. Wexner and Mr. Epstein -- are you aware of they -- of their falling out that they ultimately had?” She said: “I think -- I wasn’t there and I don’t know how it happened. I only know what Les has said in the press.”
+> Day 1. Asked what Epstein did to make money, and whether he had clients, she said: “obviously there’s the one very famous client that everybody talks about, which is Les Wexner. That was a very important client to him.” Before describing what Epstein managed, she said: “And there’s some bits that I’ll be improvising --”, and: “I was not part of Epstein’s business world, except tangentially and obviously.” She said Epstein “structured or restructured The Limited.”
 
 - [ ] Supported by the document as written.
 
 **18. /ghislaine-maxwell/**
 
-> He asked: “How about Leon Black?” She said: “Oh, I did meet Leon. I do know Leon.” Asked when she met him, she said she might have met him socially through other friends, and: “How Leon and Epstein became really good friends, I don’t -- I’m not sure.” He asked: “But not through you, as far as you recall?” She said: “No. Not through me as far as I know. No. I -- in fact, I’m -- I’m sure that’s not through me.” He asked: “Do you know what kind of work Mr. Epstein was doing for Mr. Black over the years?” She said: “Same as what he did for Wexner.” She gave no detail of that work, and she had said shortly before that she was not part of Epstein’s business world. This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
+> He asked: “Did Mr. Wexner and Mr. Epstein -- are you aware of they -- of their falling out that they ultimately had?” She said: “I think -- I wasn’t there and I don’t know how it happened. I only know what Les has said in the press.”
 
 - [ ] Supported by the document as written.
 
 **19. /ghislaine-maxwell/**
 
-> This page uses only what she said about how he and Epstein met. The question was: “Do you know whether he knew Mr. Epstein? Do you know the nature of their relationship?” She said: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually. Sorry. I think they met at the same Martha’s Vineyard” and went on to name a mutual acquaintance, whom this page does not name, adding: “I think that’s what happened. I think that’s it.” He asked: “And why do you think that?” She said: “Because it just popped into my head.” The rest of what she said about him is not used on this page. This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
+> He asked: “How about Leon Black?” She said: “Oh, I did meet Leon. I do know Leon.” Asked when she met him, she said she might have met him socially through other friends, and: “How Leon and Epstein became really good friends, I don’t -- I’m not sure.” He asked: “But not through you, as far as you recall?” She said: “No. Not through me as far as I know. No. I -- in fact, I’m -- I’m sure that’s not through me.” He asked: “Do you know what kind of work Mr. Epstein was doing for Mr. Black over the years?” She said: “Same as what he did for Wexner.” She gave no detail of that work, and she had said shortly before that she was not part of Epstein’s business world. This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
 
 - [ ] Supported by the document as written.
 
 **20. /ghislaine-maxwell/**
 
-> Meeting. “I met Mr. Epstein in 1991.” She said she was then looking for property for her father, “and Epstein told me that he was also looking to move from his apartment and would I help him?”
+> This page uses only what she said about how he and Epstein met. The question was: “Do you know whether he knew Mr. Epstein? Do you know the nature of their relationship?” She said: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually. Sorry. I think they met at the same Martha’s Vineyard” and went on to name a mutual acquaintance, whom this page does not name, adding: “I think that’s what happened. I think that’s it.” He asked: “And why do you think that?” She said: “Because it just popped into my head.” The rest of what she said about him is not used on this page. This is her account, given in an interview in which the transcript records no oath. It is untested and is not a finding.
 
 - [ ] Supported by the document as written.
 
 **21. /ghislaine-maxwell/**
 
-> Her description of the job. “The way that I thought of myself, or the way that I think is the best way to explain how I view my role, was as a general manager. Because each property, to me was like a -- a hotel.” And: “And I ran all the properties, the staff in the properties, the management of the properties that -- and all the construction.” She corrected herself on money: “And I managed the budgets. Well, not, I didn’t manage the budgets, I oversaw the budgets.”
+> Meeting. “I met Mr. Epstein in 1991.” She said she was then looking for property for her father, “and Epstein told me that he was also looking to move from his apartment and would I help him?”
 
 - [ ] Supported by the document as written.
 
 **22. /ghislaine-maxwell/**
 
-> Business. “I was not part of Epstein’s business world, except tangentially and obviously.” Her other statements on this point, which pull in different directions, are listed above .
+> Her description of the job. “The way that I thought of myself, or the way that I think is the best way to explain how I view my role, was as a general manager. Because each property, to me was like a -- a hotel.” And: “And I ran all the properties, the staff in the properties, the management of the properties that -- and all the construction.” She corrected herself on money: “And I managed the budgets. Well, not, I didn’t manage the budgets, I oversaw the budgets.”
 
 - [ ] Supported by the document as written.
 
 **23. /ghislaine-maxwell/**
 
-> When she was most involved. He said he wanted to stay with “the time where you were the most involved in his life”. She said: “The ’90s.” and “And the beginning -- beginning of the 2000s, yes.”
+> Business. “I was not part of Epstein’s business world, except tangentially and obviously.” Her other statements on this point, which pull in different directions, are listed above .
 
 - [ ] Supported by the document as written.
 
 **24. /ghislaine-maxwell/**
 
-> The relationship ending. “by 1999, our relationship had foundered.” And she said she “definitively knew that it was over after 9/11”.
+> When she was most involved. He said he wanted to stay with “the time where you were the most involved in his life”. She said: “The ’90s.” and “And the beginning -- beginning of the 2000s, yes.”
 
 - [ ] Supported by the document as written.
 
 **25. /ghislaine-maxwell/**
 
-> But still around. Asked whether, by the time she learned of the Florida case, she was no longer acting as his general manager, she said: “No. I was -- I was still around.” and “I wasn’t gone.” She went on: “I was traveling. I wasn’t daily”. Of the period when he went to jail: “My specific role then was very, very diminished.”
+> The relationship ending. “by 1999, our relationship had foundered.” And she said she “definitively knew that it was over after 9/11”.
 
 - [ ] Supported by the document as written.
 
 **26. /ghislaine-maxwell/**
 
-> Pay. “He had never stopped paying me.” Asked when the pay stopped: “2008, or ’09.” and “’09. When did he come out of jail? Whenever he came out of jail.”
+> But still around. Asked whether, by the time she learned of the Florida case, she was no longer acting as his general manager, she said: “No. I was -- I was still around.” and “I wasn’t gone.” She went on: “I was traveling. I wasn’t daily”. Of the period when he went to jail: “My specific role then was very, very diminished.”
 
 - [ ] Supported by the document as written.
 
 **27. /ghislaine-maxwell/**
 
-> Afterwards. Asked about her relationship with him between then and 2019, she said: “Almost nonexistent.”
+> Pay. “He had never stopped paying me.” Asked when the pay stopped: “2008, or ’09.” and “’09. When did he come out of jail? Whenever he came out of jail.”
 
 - [ ] Supported by the document as written.
 
 **28. /ghislaine-maxwell/**
 
-> Her account. On the first day he said: “But there’s recently been reports about a birthday book that you assembled for Mr. Epstein, I think, for his 50th birthday in 2003.” She said: “That’s true.” She said of Epstein: “He said, can you help coordinate it? And he organized who -- he called a lot of the people himself. I coordinated the putting together of the book. And some -- in some instances, I called people that asked them to contribute --”. And: “There was no -- there was no ask, but I wasn’t responsible for everybody in that book. And there were people that he would ask himself to contribute.” He asked: “do you remember specific names of individuals who did send letters or who did contribute?” She said: “It’s been so long. I want to tell you, but I don’t remember.” She named no one from Harvard as a contributor on either day.
+> Afterwards. Asked about her relationship with him between then and 2019, she said: “Almost nonexistent.”
 
 - [ ] Supported by the document as written.
 
 **29. /ghislaine-maxwell/**
 
-> The TerraMar Project was an organisation concerned with the oceans which, on her account, Maxwell started and ran after the years this site mainly covers. Asked what it was, she said: “I founded TerraMar in -- well, the idea of TerraMar came, I think in 2010.” Of its dates: “2010, ’11 is when it started. And then I ran it all the way up until whenever the Epstein drama struck and then I just shut it down.”
+> Her account. On the first day he said: “But there’s recently been reports about a birthday book that you assembled for Mr. Epstein, I think, for his 50th birthday in 2003.” She said: “That’s true.” She said of Epstein: “He said, can you help coordinate it? And he organized who -- he called a lot of the people himself. I coordinated the putting together of the book. And some -- in some instances, I called people that asked them to contribute --”. And: “There was no -- there was no ask, but I wasn’t responsible for everybody in that book. And there were people that he would ask himself to contribute.” He asked: “do you remember specific names of individuals who did send letters or who did contribute?” She said: “It’s been so long. I want to tell you, but I don’t remember.” She named no one from Harvard as a contributor on either day.
 
 - [ ] Supported by the document as written.
 
 **30. /ghislaine-maxwell/**
 
-> Interviewed on 24 and 25 July 2025; transcripts published, page marked updated 22 August 2025
+> The TerraMar Project was an organisation concerned with the oceans which, on her account, Maxwell started and ran after the years this site mainly covers. Asked what it was, she said: “I founded TerraMar in -- well, the idea of TerraMar came, I think in 2010.” Of its dates: “2010, ’11 is when it started. And then I ran it all the way up until whenever the Epstein drama struck and then I just shut it down.”
 
 - [ ] Supported by the document as written.
 
 **31. /ghislaine-maxwell/**
 
-> The interview was a proffer, described by the interviewer as carrying “immunity” with exceptions, and as not a cooperation agreement
+> Interviewed on 24 and 25 July 2025; transcripts published, page marked updated 22 August 2025
 
 - [ ] Supported by the document as written.
 
 **32. /ghislaine-maxwell/**
 
-> No oath is recorded in either transcript Neither transcript records one. Not a finding that none was given.
+> The interview was a proffer, described by the interviewer as carrying “immunity” with exceptions, and as not a cooperation agreement
 
 - [ ] Supported by the document as written.
 
 **33. /ghislaine-maxwell/**
 
+> No oath is recorded in either transcript Neither transcript records one. Not a finding that none was given.
+
+- [ ] Supported by the document as written.
+
+**34. /ghislaine-maxwell/**
+
 > That she said the things quoted on this page The transcript records that the words were said, not that they are true. The grade is for the transcript as a document, not for what she says in it.
 
 - [ ] Supported by the document as written.
 
-**34. /harvard-reviews/ (Timeline: 22 August 2025)**
+**35. /harvard-reviews/ (Timeline: 22 August 2025)**
 
 > Justice Department releases an interview transcript. The Department of Justice published redacted transcripts of a two-day interview with Ghislaine Maxwell, conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT. The transcript calls the interview “a proffer” and records no oath. The Crimson, reporting on it on 2 September 2025, cautioned that her credibility “remains in question”. This site read both transcripts in full on 22 December 2026. What she said about Harvard and about people named on this site is set out, with the terms of the interview and with each person’s response where one is recorded, on the page about Ghislaine Maxwell. Her statements are untested and this site does not adopt them.
 
