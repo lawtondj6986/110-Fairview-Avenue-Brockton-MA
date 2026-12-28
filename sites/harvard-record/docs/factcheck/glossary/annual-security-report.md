@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (2)
 
-1. Each covered institution must publish one by October 1, distribute it to current students and employees, and tell prospective students and employees that it is available.
+1. Each covered institution must publish one every year, distribute it to current students and employees by October 1, and tell prospective students and employees that it is available.
    - Flags: Date or year
    - [ ] Confirmed. Source: ______
 

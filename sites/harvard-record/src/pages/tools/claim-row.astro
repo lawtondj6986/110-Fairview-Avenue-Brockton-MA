@@ -71,13 +71,13 @@ const pages = nav.map((n) => n.href).filter((h) => h !== '/');
     <div id="cl-outputs" hidden>
       <div class="tool-output">
         <h4>TypeScript (src/data/claims.ts)</h4>
-        <pre id="cl-ts" tabindex="0" aria-label="Ledger row as TypeScript"></pre>
+        <pre id="cl-ts" tabindex="0" role="group" aria-label="Ledger row as TypeScript"></pre>
         <div class="tool-copy"><button type="button" class="tool-btn" data-copy="cl-ts">Copy TypeScript</button><span data-copy-status aria-live="polite"></span></div>
       </div>
       <div class="tool-output">
         <h4>CSV row</h4>
         <p class="small">Columns: {CSV_HEADER.join(', ')}. The first two, the download’s notice and the address of a response in the named index, are empty in a draft.</p>
-        <pre id="cl-csv" tabindex="0" aria-label="Ledger row as CSV"></pre>
+        <pre id="cl-csv" tabindex="0" role="group" aria-label="Ledger row as CSV"></pre>
         <div class="tool-copy"><button type="button" class="tool-btn" data-copy="cl-csv">Copy CSV</button><span data-copy-status aria-live="polite"></span></div>
       </div>
     </div>
@@ -101,7 +101,7 @@ const pages = nav.map((n) => n.href).filter((h) => h !== '/');
   </p>
   <p>
     The TypeScript output follows the layout of the existing rows. The CSV output escapes commas and quotation marks,
-    joins sources with spaces and writes the draft as a row not yet checked (“pending” in the checked column, “true”
+    joins sources with spaces and writes the draft as a row not yet checked (“not yet checked” in the checked column, “true”
     in the pending column and “Not yet checked” as the state shown), as the download does for such a row. The logic is in
     <code>src/lib/tools/claim-row.ts</code> and is unit-tested. To decide the state and grade in the first place, use
     the <a href="/tools/evidence-state/">evidence-state classifier</a> and the <a href="/tools/source-grader/">source grader</a>.

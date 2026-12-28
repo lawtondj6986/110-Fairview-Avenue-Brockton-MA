@@ -16,6 +16,7 @@ import { sentences, flags } from '../../scripts/lib/factcheck-rules.mjs';
 const srcList = Object.entries(sources);
 const srcChecked = srcList.filter(([, s]) => s.checked).length;
 const blocked = srcList.filter(([, s]) => !s.checked && s.unreadable);
+const partRead = srcList.filter(([, s]) => s.unreadable && /only the opening paragraphs/.test(s.unreadable));
 const byGrade = (['A1', 'A2', 'B1', 'B2'] as const).map((g) => {
   const all = srcList.filter(([, s]) => s.grade === g);
   return { g, total: all.length, done: all.filter(([, s]) => s.checked).length };
@@ -97,6 +98,20 @@ const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
           <thead><tr><th>Source</th><th>Why</th></tr></thead>
           <tbody>
             {blocked.map(([id, s]) => (<tr><th><a href={`/sources/${id}/`}>{s.title}</a></th><td data-label="Why">{s.unreadable}</td></tr>))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  )}
+
+  {partRead.length > 0 && (
+    <>
+      <h2 id="part-read">Sources that could be read only in part</h2>
+      <div class="table-wrap full">
+        <table class="stack">
+          <thead><tr><th>Source</th><th>Why</th></tr></thead>
+          <tbody>
+            {partRead.map(([id, s]) => (<tr><th><a href={`/sources/${id}/`}>{s.title}</a></th><td data-label="Why">{s.unreadable}</td></tr>))}
           </tbody>
         </table>
       </div>

@@ -132,9 +132,9 @@ export function sourcesJson<T extends CsvSource>(entries: [string, T][], built: 
   };
 }
 
-/** /sources.bib: the notice as comment lines, then one entry per source with its grade and check date in `note`. */
-export function sourcesBib(entries: [string, BibSource & { checked?: string }][], built: string): string {
-  const head = [exportNotice, SOURCE_ROWS_ARE, `File built ${built}.`, 'The response of each person or body named is printed in the named index: /named/ on the site.'].map((l) => `% ${l}`).join('\n');
+/** /sources.bib: the notice as comment lines, then one entry per source with its grade and check date in `note`. `base` is the site's address. */
+export function sourcesBib(entries: [string, BibSource & { checked?: string }][], built: string, base = ''): string {
+  const head = [exportNotice, SOURCE_ROWS_ARE, `File built ${built}.`, `The response of each person or body named is printed in the named index: ${base ? `${base}/named/` : '/named/ on the site'}.`].map((l) => `% ${l}`).join('\n');
   return `${head}\n\n` + entries.map(([id, s]) => toBibtex(id, s, { checked: s.checked ?? null })).join('\n\n') + '\n';
 }
 
@@ -146,12 +146,20 @@ export const bibEscape = (s: string): string => s.replace(/([&%$#_{}])/g, '\\$1'
 
 export interface BibSource { title: string; publisher: string; author?: string; date?: string; url?: string; grade: string }
 
+/**
+ * The authors as BibTeX reads them, with one "and" between two names. A credit that describes its authors (it holds
+ * a semicolon, or a comma inside brackets) is kept whole in braces. An agency named after the reporters is left out.
+ */
+const bibAuthors = (a: string): string => /;|\([^)]*,/.test(a)
+  ? `{${bibEscape(a)}}`
+  : bibEscape(a.replace(/, (Associated Press|MIT News Office)$/, '').replace(/,? and |, /g, ' and '));
+
 /** With `opts.checked` (a date, or null for a source not yet checked) the note says when the source was checked; the citation tool leaves it out. */
 export function toBibtex(id: string, s: BibSource, opts?: { checked: string | null }): string {
   const year = s.date?.slice(0, 4);
   const fields: [string, string | undefined][] = [
     ['title', `{${bibEscape(s.title)}}`],
-    ['author', s.author ? bibEscape(s.author.replace(/, (?=[^,]+ and )/g, ' and ').replace(/, /g, ' and ')) : undefined],
+    ['author', s.author ? bibAuthors(s.author) : undefined],
     ['organization', bibEscape(s.publisher)],
     ['year', year],
     ['url', s.url],

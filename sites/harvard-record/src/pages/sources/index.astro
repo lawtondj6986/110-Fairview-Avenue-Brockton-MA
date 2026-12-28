@@ -42,6 +42,7 @@ const gradeOrder = Object.keys(grades) as G[];
         <div><dt>url</dt><dd>The address of the original, where there is one.</dd></div>
         <div><dt>checked</dt><dd>The date the source was last opened and read for this site, or “not yet checked”. Before 28 December 2026 an unchecked source read “pending” here. In the BibTeX file the date is in each entry’s note, after the grade.</dd></div>
         <div><dt>note</dt><dd>What the source is cited for, and any limit on how it was read.</dd></div>
+        <div><dt>unreadable</dt><dd>In the JSON file only: why the original could not be opened, or could be read only in part. Absent for most sources.</dd></div>
       </dl>
       <p>The two columns “notice” and “response” were added in front on 28 December 2026; the other columns keep the order they had.</p>
     </details>

@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (3)
 
-1. The report is due by October 1 each year.
+1. Federal regulations require it to be distributed to students and employees by October 1 each year.
    - Flags: Date or year
    - [ ] Confirmed. Source: ______
 

@@ -32,6 +32,7 @@ import { reviewQuestions } from '../../lib/tools/review-independence';
     JavaScript is off, so no profile is produced. Print the page and mark each question by hand.
   </p>
   <form class="tool" id="ri-form" aria-label="Review independence questions">
+    <button type="submit" disabled hidden></button>
     <div class="tool-field" style="margin-bottom:1rem">
       <label for="ri-title">The review (optional)</label>
       <input id="ri-title" name="title" type="text" autocomplete="off" placeholder="Title, institution and date" />
@@ -46,7 +47,7 @@ import { reviewQuestions } from '../../lib/tools/review-independence';
     <div id="ri-detail"></div>
     <div class="tool-output">
       <h4>As plain text</h4>
-      <pre id="ri-text" tabindex="0" aria-label="The profile as plain text"></pre>
+      <pre id="ri-text" tabindex="0" role="group" aria-label="The profile as plain text"></pre>
       <div class="tool-copy"><button type="button" class="tool-btn" data-copy="ri-text">Copy text</button><button type="button" class="tool-btn" data-print>Print</button><span data-copy-status aria-live="polite"></span></div>
     </div>
   </section>

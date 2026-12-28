@@ -17,7 +17,8 @@ Education Act. It applies to every college and university, public or private, th
 federal student aid programs. Foreign institutions are excepted. Its premise is that students,
 employees and families are entitled to know about crime on and near campus.
 
-The act requires an institution to publish an annual security report by October 1 with three years
+The act requires an institution to publish an annual security report every year, which federal
+regulations require it to distribute by October 1, with three years
 of crime statistics and a set of policy statements, to keep a public daily crime log if it has a
 police or security department, to issue timely warnings and emergency notifications, and to submit
 its statistics to the U.S. Department of Education, which must make them available to the public.

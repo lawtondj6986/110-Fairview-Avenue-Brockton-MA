@@ -1,6 +1,6 @@
 ---
 term: "Annual Security Report"
-short: "The report every college covered by the Clery Act must publish by October 1 each year, with three years of campus crime statistics and statements of its security policies."
+short: "The report every college covered by the Clery Act must publish every year and distribute by October 1, with three years of campus crime statistics and statements of its security policies."
 category: "Campus safety"
 aliases: ["ASR", "annual security and fire safety report", "Clery report"]
 related: ["clery-act", "clery-geography", "daily-crime-log", "prevalence-vs-reported-incidents", "sex-offender-registration"]
@@ -8,7 +8,7 @@ checked: "2026-12-27"
 ---
 
 The annual security report, or ASR, is the main public document the Clery Act produces. Each covered
-institution must publish one by October 1, distribute it to current students and employees, and tell
+institution must publish one every year, distribute it to current students and employees by October 1, and tell
 prospective students and employees that it is available. Institutions with on-campus student housing
 also publish a fire safety report, often in the same document.
 

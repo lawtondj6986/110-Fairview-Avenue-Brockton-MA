@@ -71,6 +71,8 @@ export function wireTool(form: HTMLFormElement, key: string, update: (values: Re
   document.querySelectorAll<HTMLButtonElement>('[data-print]').forEach((b) => b.addEventListener('click', () => window.print()));
   wireCopy();
   run();
+  // After Back, the browser puts the answers in again once this has run.
+  window.addEventListener('pageshow', run);
 }
 
 /** Copy buttons: <button data-copy="target-id">. Falls back to selecting the text for a manual copy. */

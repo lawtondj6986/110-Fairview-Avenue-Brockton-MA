@@ -53,6 +53,9 @@ export const firstSentence = (text: string): string => sentences(text)[0] ?? '';
 export const anchor = (s: string): string =>
   s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+/** The label of a back-link in a reference list, counting from 0: a to z, then aa, ab, ac. */
+export const letters = (k: number): string => (k > 25 ? String.fromCharCode(96 + Math.floor(k / 26)) : '') + String.fromCharCode(97 + (k % 26));
+
 /**
  * A source's title as the register holds it is either the outlet's own headline or, where the headline is
  * withheld, this site's description of the item in square brackets.

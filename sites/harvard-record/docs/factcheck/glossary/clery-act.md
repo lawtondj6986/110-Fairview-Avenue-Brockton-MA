@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. The act requires an institution to publish an annual security report by October 1 with three years of crime statistics and a set of policy statements, to keep a public daily crime log if it has a police or security department, to issue timely warnings and emergency notifications, and to submit its statistics to the U.S.
+2. The act requires an institution to publish an annual security report every year, which federal regulations require it to distribute by October 1, with three years of crime statistics and a set of policy statements, to keep a public daily crime log if it has a police or security department, to issue timely warnings and emergency notifications, and to submit its statistics to the U.S.
    - Flags: Date or year
    - [ ] Confirmed. Source: ______
 

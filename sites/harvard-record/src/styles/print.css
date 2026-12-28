@@ -125,7 +125,7 @@
   }
 
   /* Shapes that carry meaning keep their fill. */
-  .grade, .state i, .fc-bar, .fc-track, .meter, .meter > span, .timeline > li::before, .tl-legend i {
+  .grade, .state i, .sx-status::before, .fc-bar, .fc-track, .meter, .meter > span, .timeline > li::before, .tl-legend i {
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   .figures { background: #999; border-color: #999; }

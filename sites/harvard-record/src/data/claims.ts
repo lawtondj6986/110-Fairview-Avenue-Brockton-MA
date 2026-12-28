@@ -2181,7 +2181,7 @@ export const claims: Claim[] = [
     id: 'G-27', page: '/harvard-medical-school/', topic: 'Access',
     claim: 'The Boston Globe wrote on 12 September 2019: “as late as 2012, a Harvard website detailing the schedule for professor George Church’s lab lists a meeting with Epstein in Nowak’s office”.',
     state: 'intent', grade: 'A2', sources: ['globe-2019-harvard-epstein-gifts'],
-    caveat: 'An entry on a schedule, as the Globe described it, and not a record that a meeting was held: the Globe does not say that the meeting took place, who was to attend it or on what date, and the words “as late as 2012” are all it gives about when; the website was not seen for this site. The Globe wrote in the same article: “Church has apologized for his ties to Epstein.” It does not say whether it asked him about the schedule. His apology to STAT in 2019 is at R-09. The Globe wrote that Professor Nowak did not respond to requests for comment for the article.',
+    caveat: 'An entry on a schedule, as the Globe described it, and not a record that a meeting was held: the Globe does not say that the meeting took place, who else was to attend it or on what date, and the words “as late as 2012” are all it gives about when; the website was not seen for this site. The Globe wrote in the same article: “Church has apologized for his ties to Epstein.” It does not say whether it asked him about the schedule. His apology to STAT in 2019 is at R-09. The Globe wrote that Professor Nowak did not respond to requests for comment for the article.',
     checked: '2026-12-28',
   },
   // ------------------------------------------------------------ Ghislaine Maxwell (added 22 December 2026)

@@ -7,8 +7,8 @@ order: 10
 ---
 
 Every college or university in the United States that takes part in federal student aid programs
-must publish an annual security report under a federal law known as the Clery Act. The report is due
-by October 1 each year. It is the one safety document that exists in roughly the same form at nearly
+must publish an annual security report under a federal law known as the Clery Act. Federal
+regulations require it to be distributed to students and employees by October 1 each year. It is the one safety document that exists in roughly the same form at nearly
 every institution, which makes it a natural starting point, provided you know what the numbers
 count.
 

@@ -7,7 +7,7 @@ import type { EvidenceState, Grade } from '../../data/grades.ts';
 import { csvCell, CLAIMS_CSV_HEADER, NOT_CHECKED, PENDING_LABEL } from '../export.ts';
 import { gradeRank, isGrade, strongestGrade, tsString } from './common.ts';
 
-export const CLAIM_TOPICS = ['Funding', 'Access', 'Institutional response', 'Introduced donors', 'Genetics', 'U.S. Virgin Islands', 'MIT', 'Campus safety', 'Law'] as const;
+export const CLAIM_TOPICS = ['Funding', 'Access', 'Institutional response', 'Introduced donors', 'Genetics', 'U.S. Virgin Islands', 'MIT', 'Campus safety', 'Law', 'Before 2008', 'Harvard reviews', 'Document releases', 'Clintons and Harvard'] as const;
 export const CLAIM_STATES: EvidenceState[] = ['intent', 'activity', 'verified', 'none'];
 export const CSV_HEADER = CLAIMS_CSV_HEADER;
 

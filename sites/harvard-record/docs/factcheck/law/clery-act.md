@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-2. An annual security report, published by October 1 each year.
+2. An annual security report, published every year and distributed by October 1.
    - Flags: Date or year
    - [ ] Confirmed. Source: ______
 

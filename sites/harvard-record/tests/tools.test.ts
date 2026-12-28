@@ -12,8 +12,9 @@ import { parseCount, parseEnrollment, ratePer1000, formatRate, computeRates, rat
 import {
   publisherToken, topicToken, suggestId, isSourceId, checkCitation, referenceText, sourceEntry, bibtexEntry,
 } from '../src/lib/tools/citation.ts';
-import { parseSources, checkClaim, claimObject, claimCsvRow, endsWithPeriod, CSV_HEADER } from '../src/lib/tools/claim-row.ts';
+import { parseSources, checkClaim, claimObject, claimCsvRow, endsWithPeriod, CSV_HEADER, CLAIM_TOPICS } from '../src/lib/tools/claim-row.ts';
 import { grades, states } from '../src/data/grades.ts';
+import { claims } from '../src/data/claims.ts';
 
 // ---------------------------------------------------------------- common
 test('common: answerOf ignores values outside the question options', () => {
@@ -398,6 +399,10 @@ test('claim: endsWithPeriod allows a closing quote', () => {
 
 test('claim: a valid draft passes', () => {
   assert.deepEqual(checkClaim(draft).errors, []);
+});
+
+test('claim: every topic in the ledger can be chosen, and no other', () => {
+  assert.deepEqual([...CLAIM_TOPICS].sort(), [...new Set(claims.map((c) => c.topic))].sort());
 });
 
 test('claim: required fields and formats', () => {

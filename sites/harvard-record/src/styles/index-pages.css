@@ -71,6 +71,7 @@
 
 /* Anything reached by its anchor stops below the sticky bar. --bar-h is set by the script that shows the bar. */
 [data-claim], [data-source], .lx-topic h2, .sx-group h2, .named, .named-group h2, [data-cat] h2 { scroll-margin-top: calc(var(--bar-h, 0px) + 0.9rem); }
+[data-claim] :is(a, button), [data-source] a, [data-term] a { scroll-margin-top: calc(var(--bar-h, 0px) + 0.5rem); }
 
 /* ---------- Jump lists and chips ---------- */
 .jump { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 0.9rem; margin: 1.5rem 0 0.5rem; font-family: var(--sans); font-size: 0.85rem; }
@@ -244,7 +245,6 @@ dl.terms.gx dd { margin-top: 0.3rem; font-size: 0.9rem; line-height: 1.5; color:
 .sr-panel { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.1rem 1.25rem; margin: 1rem 0; max-width: 46rem; font-size: 0.97rem; }
 .sr-panel > :last-child { margin-bottom: 0; }
 .sr-try { font-family: var(--sans); font-size: 0.85rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
-.sr-loading { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); }
 .sr-group { margin: 0 0 1.5rem; }
 .sr-group h2 { font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 1.75rem 0 0; padding: 0 0 0.4rem; border-top: 0; border-bottom: 2px solid var(--rule); }
 .sr-n { color: var(--muted); font-weight: 400; letter-spacing: 0; margin-left: 0.3rem; }

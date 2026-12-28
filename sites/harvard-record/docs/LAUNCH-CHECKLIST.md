@@ -22,11 +22,8 @@ same open items as steps in order.
   of that advice and says nothing about what was advised. A lawyer's read is therefore not listed as an
   open item. `npm run review-pack` still builds `docs/review-pack.html`, the record pages with numbered
   paragraphs, for whenever the owner wants to send them to a lawyer.
-- **Size on 28 December 2026:** 833 pages; 267 sources, 262 with a check date; 370 ledger rows, 364 with
-  a check date; 116 statements in the reference content not yet compared with an official text. What was
-  added on 28 December, and what a second read of it took out, is in `docs/progress/2026-12-28.md`.
-  A separate pass was still adding sources and ledger rows that afternoon (270 sources and 374 rows when
-  this file was last touched); `npm run audit` gives the current count.
+- **Size on the evening of 28 December 2026:** 875 pages; 309 sources, 306 with a check date; 398 ledger
+  rows, all with a check date; 228 automated tests. `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
 
@@ -119,26 +116,14 @@ Seven, in the order they should be done. Each says who does it and how.
       yet verified” is not sent until its sources are read (item (e)). A decision not to write to someone
       is recorded in `docs/progress/` with the name, the reason and the date.
 
-### (e) Five sources still unread, and six ledger rows resting on them
+### (e) Three sources still unread
 
 - [ ] **Read them, or leave them marked unread.** Who: the owner, or anyone who can open the documents.
-      `npm run audit` lists the five of the 267 sources that have no check date:
-
-      | Source id | What it is | Why it is unread | Ledger rows that wait on it |
-      |---|---|---|---|
-      | `stat-2026-tissue` | STAT article | paywall: only the opening paragraphs were read | G-01, G-02, G-21 |
-      | `stat-2026-mystery` | STAT article | paywall: only the opening paragraphs were read | G-02, G-12, G-16 |
-      | `ocr-2014-letter` | Office for Civil Rights letter of findings, 2014 | the hosting site refused access | S-01 |
-      | `ocr-2014-agreement` | Office for Civil Rights resolution agreement, 2014 | the hosting site refused access | S-01 |
-      | `hupd-asr` | Harvard police annual security report | the publisher's site refused automated access | none (cited once, on `/campus-safety/`) |
-
-      Six of the 370 ledger rows carry no check date because of them: G-01, G-02, G-12, G-16 and G-21 (on
-      `/harvard-medical-school/`) and S-01 (on `/campus-safety/`). How: open each document; compare every
-      statement that cites it (the source's record page under `/sources/` lists them); correct what
-      differs; add a `checked` date to the entry in `src/data/sources.ts` and to each row in
-      `src/data/claims.ts` once all its sources are dated; run `npm run check`; push. Until then the status
-      page lists the five as unread and the six rows show “Not yet checked” in place of an evidence state.
-      That is accurate as it stands.
+      `npm run audit` lists the three: `ocr-2014-letter` and `ocr-2014-agreement` (the Office for Civil
+      Rights letter and agreement of 2014; the hosting site refused access) and `hupd-asr` (the Harvard
+      police annual security report; the publisher's site refused automated access). Row S-01 lists the
+      first two and says they were not read; the audit reports it as the one known inconsistency. Two STAT
+      articles were read only in the part STAT shows without a subscription, and the status page says so.
 
 ### (f) Reference statements still unchecked
 
@@ -153,20 +138,11 @@ Seven, in the order they should be done. Each says who does it and how.
       has been read. Every reference page says it is general explanation, and each unfinished law
       explainer says it is checked in part, until then.
 
-### (g) Three sentences that have not had a read of their own
+### (g) Share card figures
 
-- [ ] **Have each compared with its source by a reader who did not write it.** Who: the maintainer
-      arranges it; the owner may do it. On 28 December a second read of that day's additions led to
-      changes, and three sentences were worded while those changes were being made. The second read did
-      not see them in their present form:
-      1. In George Church's entry in the index of names (`src/data/named.ts`, shown on `/named/#church`):
-         the sentence about an entry on a laboratory's schedule, as reported by the Boston Globe.
-      2. On `/document-releases/`: the sentence saying that Alan Dershowitz's reply about the birthday
-         album reaches the site at second hand, through CNN.
-      3. On `/faq/`: the answer about the annual security report.
-      How: open the source each cites (the source's record page under `/sources/` gives the address),
-      compare the sentence, correct what differs in the page, the ledger row and the index entry
-      together, and log any change in `src/data/updates.ts`.
+- [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
+      `public/og.png` are typed into `scripts/og-card.html` (309 sources and 398 claims on 28 December) and
+      nothing checks them against the data.
 
 ### Before every push (the maintainer)
 
@@ -179,6 +155,12 @@ If the site should not be public while these are open: Vercel → project → Se
 can require a login for production. That is the owner's decision.
 
 ## Done
+
+- [x] The three sentences that had not had a read of their own were read by a reader who did not write
+      them (28 December 2026). One was wrong and is corrected in the update log; two were narrowed.
+- [x] `scripts/smoke.mjs` tests the build it is given (28 December 2026). Until then it left its preview
+      server running, and a later run could read an older build. Its results from earlier that day are not
+      evidence; the pages were tested again after the repair.
 
 - [x] Vercel production branch set to `ccr-d7651432-x1refx` (23 December 2026). Every push builds and
       goes live.
@@ -221,7 +203,7 @@ confirmed.
 ### 1. Verification
 
 - [ ] `npm run audit -- --strict` exits cleanly: no source or claim is pending, none is unused. (On 28
-      December 2026: 5 of 267 sources and 6 of 370 claims pending. Item (e).)
+      December 2026: 3 of 309 sources pending, no claim pending; row S-01 lists two of the three. Item (e).)
 - [ ] `docs/factcheck/README.md` worked through for the reference content. (116 statements queued; 27 of
       34 law explainers carry a check date. Item (f).)
 - [ ] Every figure on the home page and in the “figures” strips has been read from the primary document

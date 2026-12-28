@@ -21,7 +21,7 @@ judge for themselves.
 
 Its main requirements are these.
 
-- An annual security report, published by October 1 each year. The report gives crime statistics for
+- An annual security report, published every year and distributed by October 1. The report gives crime statistics for
   the three most recent calendar years and a set of policy statements, for example on how to report
   crimes, how the campus is secured, and how the institution handles reports of sexual assault,
   dating violence, domestic violence and stalking.

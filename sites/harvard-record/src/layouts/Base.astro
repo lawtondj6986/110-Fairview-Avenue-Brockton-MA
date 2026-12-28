@@ -10,7 +10,7 @@ import { sources } from '../data/sources';
 import { grades } from '../data/grades';
 import { processCitations, formatDate, slugify } from '../lib/citations';
 import { linkTerms } from '../lib/terms';
-import { metaDescription } from '../lib/text';
+import { letters, metaDescription } from '../lib/text';
 import { getCollection } from 'astro:content';
 
 interface Props {
@@ -353,7 +353,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
                           <a class={`grade grade-${s.grade}`} href={`/methodology/#grade-${s.grade.toLowerCase()}`} title={`${s.grade}: ${grades[s.grade].label}`}>{s.grade}</a>{' '}
                           {s.url ? <a class="src-title" href={s.url} rel="noopener external">{s.title}</a> : <span class="src-title">{s.title}</span>}
                           <span class="back" aria-label="Back to text">
-                            {Array.from({ length: uses[id] }, (_, k) => <a href={`#cite-${i + 1}-${k + 1}`} aria-label={`Back to citation ${k + 1}`}>↑{uses[id] > 1 ? String.fromCharCode(97 + k) : ''}</a>)}
+                            {Array.from({ length: uses[id] }, (_, k) => <a href={`#cite-${i + 1}-${k + 1}`} aria-label={`Back to citation ${k + 1}`}>↑{uses[id] > 1 ? letters(k) : ''}</a>)}
                           </span>
                           <span class="src-meta">
                             {[s.author, s.publisher, fmt(s.date)].filter(Boolean).join(' · ')}

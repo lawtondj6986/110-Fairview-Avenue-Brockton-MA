@@ -68,6 +68,18 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-timeline]')) {
     if (count) count.textContent = f === 'all' ? '' : `Showing ${n} of ${items.length} entries`;
     mark();
   });
+  // A link to a year or an entry that the filter has hidden shows the whole timeline again and goes there.
+  const goTo = () => {
+    let id = '';
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const el = document.getElementById(id);
+    if (!el || !root.contains(el) || !el.closest('[data-year][hidden], .timeline > li[hidden]')) return;
+    bar.querySelector<HTMLButtonElement>('[data-filter="all"]')?.click();
+    el.scrollIntoView();
+  };
+  addEventListener('hashchange', goTo);
+  // A link to the place already in the address raises no hashchange.
+  document.addEventListener('click', (e) => { const a = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]'); if (a && a.hash.length > 1 && a.hash === location.hash) goTo(); });
 }
 
 // 4. Citation markers: the tooltip a mouse shows is the marker's accessible name (source, locator, grade).
@@ -91,8 +103,9 @@ addEventListener('keydown', (e) => {
 
 // 7. A table too wide for its column scrolls sideways inside its frame. Where the frame holds nothing that takes
 // the focus (no link or citation), the frame itself takes it, so that the arrow keys can scroll it, and it is
-// named after the table's caption or the heading the table sits under.
-const frames = [...document.querySelectorAll<HTMLElement>('.table-wrap')];
+// named after the table's caption or the heading the table sits under. The ledger's frames are left out: they never
+// scroll, and measuring them would lay out every topic that the browser has skipped as off screen.
+const frames = [...document.querySelectorAll<HTMLElement>('.table-wrap')].filter((f) => !f.closest('.lx-topic'));
 const sizeFrames = () => {
   for (const f of frames) {
     const scrolls = f.scrollWidth > f.clientWidth + 1;

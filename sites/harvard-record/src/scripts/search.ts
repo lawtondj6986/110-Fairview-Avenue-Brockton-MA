@@ -5,7 +5,7 @@
  * reader without it reaching the site's logs.
  */
 import { searchFold } from './search-words';
-import { markSpans, prepare, search, type Doc, type Index, type Kind, type RawIndex, type Result } from './search-core';
+import { hasTerm, markSpans, prepare, search, type Doc, type Index, type Kind, type RawIndex, type Result } from './search-core';
 import { sentences } from '../lib/text';
 
 const KINDS: { k: Kind; label: string; one: string; many: string }[] = [
@@ -69,8 +69,8 @@ function snippet(d: Doc, terms: string[]): string {
   if (d.k === 'n') return d.d;
   const all = sentences(d.d);
   if (all.length <= 1) return d.d;
-  const hit = all.findIndex((s, i) => i > 0 && terms.some((t) => searchFold(s).includes(t)));
-  if (hit === -1 || terms.some((t) => searchFold(all[0]).includes(t))) return all[0];
+  const hit = all.findIndex((s, i) => i > 0 && terms.some((t) => hasTerm(searchFold(s), t)));
+  if (hit === -1 || terms.some((t) => hasTerm(searchFold(all[0]), t))) return all[0];
   return `${all[0]}${hit > 1 ? ' …' : ''} ${all[hit]}`;
 }
 
@@ -124,13 +124,12 @@ async function run() {
     return;
   }
   let ix: Index;
-  // On a slow connection, say that the index is on its way. The note goes where the results will be.
+  // On a slow connection, say that the index is on its way, in the status line, which is read aloud. If the
+  // reader has typed more or cleared the box since, this run no longer speaks for the page.
   const slow = window.setTimeout(() => {
-    const p = document.createElement('p');
-    p.className = 'sr-loading';
-    p.textContent = 'Loading the index…';
+    if (input.value.trim() !== raw) return;
     idle.hidden = true;
-    results.replaceChildren(p);
+    status.textContent = 'Loading the index…';
   }, 500);
   try {
     ix = await load();
@@ -238,7 +237,11 @@ form.addEventListener('submit', async (e) => {
 input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(run, 80); });
 input.addEventListener('focus', () => { load().catch(() => {}); }, { once: true });
 document.querySelectorAll<HTMLButtonElement>('[data-try]').forEach((b) => b.addEventListener('click', () => { input.value = b.dataset.try ?? ''; input.focus(); run(); }));
-window.addEventListener('hashchange', () => { const v = fromAddress(); if (v !== input.value.trim()) { input.value = v; run(); } });
+// A link within the page ("Skip to content") changes the address too; it is not a query and leaves the search as it is.
+window.addEventListener('hashchange', () => { 
+  // The skip link: the search stays, and so does its address, so that Back and reload still find it.
+  if (location.hash && !new URLSearchParams(location.hash.slice(1)).has('q')) { const kept = input.value.trim(); if (kept) history.replaceState(history.state, '', `${location.pathname}#q=${encodeURIComponent(kept)}`); return; }
+  const v = fromAddress(); if (v !== input.value.trim()) { input.value = v; run(); } });
 
 /** The query in the address: after "#" as this page writes it, or after "?" as an outside link may give it. */
 function fromAddress(): string {

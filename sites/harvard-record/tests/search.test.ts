@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildIndex, prepare, search, shown, editDistance, tolerance, nearest, rowReference, markSpans, HONORIFICS, type Entry } from '../src/scripts/search-core.ts';
+import { buildIndex, prepare, search, shown, editDistance, tolerance, nearest, rowReference, markSpans, hasTerm, HONORIFICS, type Entry } from '../src/scripts/search-core.ts';
 import { words, amounts, queryTerms, searchFold, packGaps, unpackGaps } from '../src/scripts/search-words.ts';
 import { headlineOf, firstSentence, anchor } from '../src/lib/text.ts';
 import { named } from '../src/data/named.ts';
@@ -217,4 +217,94 @@ test('search, on the site’s data: a result never shows a withheld headline', (
   // No vocabulary word carries one either: the index is a public file.
   const raw = buildIndex(real);
   for (const t of terms) assert.ok(!raw.words.includes(t), `withheld term “${t}” in the index’s word list`);
+});
+
+// ---- Cases found by typing into the page on 28 December 2026.
+const urls = (q: string) => shown(search(site, q)).map((h) => h.d.u);
+
+test('search, on the site’s data: a possessive name gives the same results as the name', () => {
+  assert.deepEqual(queryTerms('Wexner’s'), ['wexner']);
+  assert.deepEqual(queryTerms("Church's lab"), ['church', 'lab']);
+  assert.deepEqual(queryTerms("Summers'"), ['summers']);
+  assert.deepEqual(queryTerms("'Wexner'"), ['wexner']);
+  for (const n of named.filter((n) => /^[A-Z][a-zí]+$/.test(n.sort) && n.name.endsWith(n.sort))) {
+    const plain = urls(n.sort);
+    for (const end of ["'s", '’s', '’']) assert.deepEqual(urls(n.sort + end), plain, n.sort + end);
+  }
+});
+
+test('search: a word that every JavaScript object carries is an ordinary word', () => {
+  for (const q of ['constructor', 'valueOf', 'toString', '__proto__', 'hasOwnProperty']) {
+    assert.doesNotThrow(() => search(site, q), q);
+    assert.ok(Array.isArray(search(site, q).marks), q);
+  }
+});
+
+test('search, on the site’s data: “Virginia” is not taken for a slip of “virgin”', () => {
+  assert.ok(site.lexicon.has('virgin'), 'the site has the word it was changed to');
+  assert.deepEqual(nearest(site, 'virginia'), []);
+  for (const q of ['Virginia', 'Virginia Giuffre', 'Virginia Roberts']) assert.deepEqual(search(site, q).corrected, [], q);
+  for (const q of ['Virginia', 'Virginia Giuffre']) assert.equal(search(site, q).hits.length, 0, q);
+  // One letter too many at the end is still put right.
+  assert.equal(nearest(site, 'wexnerr')[0], 'wexner');
+});
+
+test('search: a term of three letters or fewer counts only at the start of a word', () => {
+  assert.equal(hasTerm('the mit report', 'mit'), true);
+  assert.equal(hasTerm('(mit)', 'mit'), true);
+  assert.equal(hasTerm('commit to mitigate', 'mit'), true, 'a later word may begin with it');
+  assert.equal(hasTerm('admit, submit and committee', 'mit'), false);
+  assert.equal(hasTerm('evolutionary', 'ution'), true, 'a longer term may stand inside a word');
+  const cut = (text: string, marks: string[]) => markSpans(text, marks).map(([a, b]) => text.slice(a, b));
+  assert.deepEqual(cut('The MIT committee will admit it', ['mit']), ['MIT']);
+  // Every result for MIT has a word that begins with it, or its full name.
+  const byUrl = new Map(real.map((e) => [e.u, e]));
+  const r = search(site, 'MIT');
+  assert.ok(r.hits.length > 0);
+  for (const h of r.hits) {
+    const e = byUrl.get(h.d.u)!;
+    assert.match(searchFold(`${e.t} ${e.d} ${e.x}`), /(^|[^a-z0-9])mit|massachusetts institute of technology/, h.d.u);
+  }
+  assert.equal(urls('MIT')[0], `/named/#${anchor(named.find((n) => n.name.startsWith('Massachusetts Institute of Technology'))!.sort)}`);
+});
+
+test('search, on the site’s data: other forms of an indexed name open on the entry, with no spelling note', () => {
+  const entry = (part: string) => `/named/#${anchor(named.find((n) => n.name.includes(part))!.sort)}`;
+  for (const [typed, part] of [['William Clinton', 'Bill Clinton'], ['Stephen Hyman', 'Hyman'], ['Joichi Ito', 'Joi'], ['Marty Nowak', 'Nowak'], ['MGH', 'Massachusetts General Hospital']]) {
+    assert.equal(urls(typed)[0], entry(part), typed);
+    assert.deepEqual(search(site, typed).corrected, [], typed);
+  }
+});
+
+test('search, on the site’s data: a source id typed on its own gives that source’s record', () => {
+  for (const id of Object.keys(sources)) assert.deepEqual(urls(id), [`/sources/${id}/`], id);
+  assert.deepEqual(urls('Harvard-2020-Report'), ['/sources/harvard-2020-report/']);
+});
+
+test('search: words joined by a hyphen or a slash find what the separate words find', () => {
+  const same = (joined: string, apart: string) => assert.deepEqual(top(joined, 50), top(apart, 50), joined);
+  same('clery-geography', 'clery geography');
+  same('nowak/epstein', 'nowak epstein');
+  assert.ok(top('clery-geography').length > 0);
+  for (const q of ['1998-2007', '2003–2007', 'Harvard/MIT']) assert.ok(urls(q).length > 0, q);
+  // A date in figures is not split into bare numbers, and a ledger reference is still a reference.
+  assert.deepEqual(search(ix, '2020-05-01').hits, []);
+  assert.equal(search(ix, 'H-19').row, 'H-19');
+});
+
+test('search, on the site’s data: “row H-19” is the same search as “H-19”', () => {
+  for (const id of ['H-19', 'B-3']) {
+    const said = search(site, `row ${id}`);
+    assert.equal(said.relaxed, false);
+    assert.deepEqual(said.marks, search(site, id).marks);
+    assert.deepEqual(urls(`row ${id}`), urls(id));
+  }
+  assert.equal(urls('row B-3')[0], '/ledger/#B-03');
+});
+
+test('search, on the site’s data: a surname the site does not have is not changed to an everyday word, and short slips are still put right', () => {
+  for (const [typed, never] of [['farmer', 'former'], ['courtney', 'courtesy'], ['wild', 'mild']]) assert.ok(!nearest(site, typed).includes(never), `${typed} became ${never}`);
+  for (const [typed, want] of [['reveiw', 'review'], ['offce', 'office'], ['gfit', 'gift']]) assert.ok(nearest(site, typed).includes(want), typed);
+  // “roberts” inside “Robertson” is not most of “Virginia Roberts”.
+  assert.equal(search(site, 'Virginia Roberts').hits.length, 0);
 });

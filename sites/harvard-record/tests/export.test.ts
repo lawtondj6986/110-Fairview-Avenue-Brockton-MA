@@ -1,9 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { csvCell, toCsv, xmlEscape, bibEscape, toBibtex, rssDate, updateId, updateTitle, claimsCsv, claimCsvCells, CLAIMS_CSV_HEADER, CLAIMS_DATA_COLUMNS, SOURCES_CSV_HEADER, PENDING_LABEL, NOT_CHECKED, CLAIM_ROWS_ARE, SOURCE_ROWS_ARE, downloadNotice, buildDate, responsesByClaim, responsesBySource, sourcesCsv, sourceCsvCells, sourcesJson, claimsJson, sourcesBib } from '../src/lib/export.ts';
 import { named } from '../src/data/named.ts';
 import { sources } from '../src/data/sources.ts';
-import { anchor } from '../src/lib/text.ts';
+import { anchor, letters } from '../src/lib/text.ts';
 import { claims } from '../src/data/claims.ts';
 import { states } from '../src/data/grades.ts';
 
@@ -169,6 +170,39 @@ test('toBibtex builds a well-formed entry and omits missing fields', () => {
 test('toBibtex joins multiple authors with "and"', () => {
   const out = toBibtex('x', { title: 'T', publisher: 'P', author: 'Ann One, Bob Two and Cy Three', grade: 'A2' });
   assert.match(out, /author = \{Ann One and Bob Two and Cy Three\}/);
+});
+
+test('toBibtex: a serial comma gives one "and"; a credit that describes its authors is kept whole; an agency is not an author', () => {
+  const author = (a: string) => toBibtex('x', { title: 'T', publisher: 'P', author: a, grade: 'A2' }).match(/^  author = \{(.*)\},$/m)![1];
+  assert.equal(author('Ann One, Bob Two, and Cy Three'), 'Ann One and Bob Two and Cy Three');
+  assert.equal(author('Ann One and Bob Two'), 'Ann One and Bob Two');
+  assert.equal(author('Ann One, Vice President and General Counsel; Bob Two, Firm LLP'), '{Ann One, Vice President and General Counsel; Bob Two, Firm LLP}');
+  assert.equal(author('Staff (live updates, including wire reports)'), '{Staff (live updates, including wire reports)}');
+  assert.equal(author('Ann One and Bob Two, Associated Press'), 'Ann One and Bob Two');
+  assert.equal(author('Ann One, MIT News Office'), 'Ann One');
+  assert.equal(author('Associated Press'), 'Associated Press', 'an agency credited alone stays');
+  for (const [id, s] of Object.entries(sources)) {
+    if (!s.author) continue;
+    const a = toBibtex(id, s).match(/^  author = \{(.*)\},$/m)![1];
+    if (a.startsWith('{')) continue;
+    assert.doesNotMatch(a, /and and|,/, id);
+  }
+});
+
+test('sources.bib gives the address of the named index in full when it is given the site’s address', () => {
+  const entries = Object.entries(sources).slice(0, 1);
+  assert.match(sourcesBib(entries, '2026-12-28', 'https://example.org'), /\n% The response of each person or body named is printed in the named index: https:\/\/example\.org\/named\/\.\n/);
+  assert.match(sourcesBib(entries, '2026-12-28'), /named index: \/named\/ on the site\.\n/);
+  // The file on the site is built with that address.
+  assert.match(readFileSync(new URL('../src/pages/sources.bib.ts', import.meta.url), 'utf8'), /sourcesBib\(.*, site\.url\)/);
+});
+
+test('back-links in a reference list are labelled a to z, then aa, ab', () => {
+  assert.deepEqual([0, 1, 25, 26, 27, 51, 52, 66].map(letters), ['a', 'b', 'z', 'aa', 'ab', 'az', 'ba', 'bo']);
+  const all = Array.from({ length: 300 }, (_, k) => letters(k));
+  assert.equal(new Set(all).size, 300, 'no label twice');
+  for (const l of all) assert.match(l, /^[a-z]{1,2}$/);
+  assert.match(readFileSync(new URL('../src/layouts/Base.astro', import.meta.url), 'utf8'), /↑\{uses\[id\] > 1 \? letters\(k\) : ''\}/);
 });
 
 test('rssDate renders UTC midnight', () => {

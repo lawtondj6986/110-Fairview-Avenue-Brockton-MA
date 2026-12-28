@@ -449,7 +449,7 @@ ul.state-list > li > .state:first-child { display: flex; margin-bottom: 0.15rem;
 /* Chronology: the year is the divider, and stays in view while its entries are read. */
 .chron h2 { font-size: 1.5rem; font-variant-numeric: lining-nums tabular-nums; margin: 2.25rem 0 0; padding: 0.7rem 0 0.6rem; background: var(--paper); }
 .chron .timeline { margin: 0.75rem 0 0; }
-@media (min-width: 62rem) { .chron h2 { position: sticky; top: 0; z-index: 2; } }
+@media (min-width: 62rem) { .chron h2 { position: sticky; top: 0; z-index: 2; } .chron .timeline a { scroll-margin-top: 4rem; } }
 
 /* ---------- Cards (home) ---------- */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1rem; padding: 0; margin: 1.5rem 0; list-style: none; }
@@ -630,4 +630,5 @@ ol.briefing p { margin: 0; }
   .chip[aria-pressed='true'] .chip-n { color: HighlightText; }
   .toc ol a[aria-current] { border-left-color: Highlight; }
   .sr-results mark { forced-color-adjust: none; background: Mark; color: MarkText; }
+  .state i, .sx-status::before, :is(.tl-legend, .tl-filter) i, .timeline > li::before { forced-color-adjust: none; --ink: CanvasText; --muted: CanvasText; --bar: CanvasText; --paper: Canvas; }
 }

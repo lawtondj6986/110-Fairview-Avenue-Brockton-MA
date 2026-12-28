@@ -17,11 +17,13 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
+import { createServer } from 'node:net';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const root = fileURLToPath(new URL('..', import.meta.url));
-const PORT = 4398;
+// A port nothing is using: on a taken port `astro preview` moves to the next one, and the test would read the other server.
+const PORT = await new Promise((ok, no) => { const s = createServer(); s.once('error', no); s.listen(0, () => { const { port } = s.address(); s.close(() => ok(port)); }); });
 const base = `http://localhost:${PORT}`;
 const args = process.argv.slice(2);
 const all = args.includes('--all');
@@ -38,12 +40,18 @@ const generated = urls.filter((u) => !core.includes(u));
 const sample = all ? generated : ['glossary', 'law', 'guides', 'sources', 'tools'].flatMap((s) => generated.filter((u) => u.startsWith(`/${s}/`)).filter((_, i, a) => i === 0 || i === Math.floor(a.length / 2) || i === a.length - 1));
 const targets = [...core, ...sample];
 
-const server = spawn('npx', ['astro', 'preview', '--port', String(PORT), ...(folder ? ['--outDir', dist] : [])], { cwd: root, stdio: 'ignore' });
+// Node runs Astro directly: killing `npx` would leave the server it started running.
+const server = spawn(process.execPath, [join(root, 'node_modules/astro/astro.js'), 'preview', '--port', String(PORT), ...(folder ? ['--outDir', dist] : [])], { cwd: root, stdio: 'ignore' });
 const stop = () => { try { server.kill(); } catch {} };
 process.on('exit', stop);
 for (let i = 0; i < 40; i++) {
   try { if ((await fetch(base)).ok) break; } catch {}
   await new Promise((r) => setTimeout(r, 250));
+}
+// The pages served must be the build under test.
+for (const p of ['index.html', 'search-index.json', 'claims.json']) {
+  const served = await fetch(`${base}/${p === 'index.html' ? '' : p}`).then((r) => r.text()).catch(() => null);
+  if (served !== readFileSync(join(dist, p), 'utf8')) { console.error(`The preview server is not serving ${join(dist, p)}. Nothing was tested.`); process.exit(1); }
 }
 
 const problems = [];

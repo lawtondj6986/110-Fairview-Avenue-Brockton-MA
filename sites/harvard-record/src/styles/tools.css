@@ -29,6 +29,7 @@ fieldset.tq legend + * { clear: both; }
 .tool-field [aria-invalid='true'] { border-color: var(--ink); border-width: 2px; }
 
 .tool-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; margin: 1rem 0 0; }
+.tool-actions[hidden] { display: none; }
 .tool-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .tool-btn { font: inherit; font-family: var(--sans); font-size: 0.9rem; font-weight: 600; cursor: pointer; padding: 0.45rem 0.9rem; border: 1px solid var(--navy-2); border-radius: 4px; background: var(--surface); color: var(--ink); }
 .tool-btn:hover { background: var(--tint); }

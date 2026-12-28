@@ -111,6 +111,7 @@ export function initFilter(form: HTMLFormElement, opts: FilterOptions = {}): Fil
     for (const s of selects) s.value = '';
     letter = '';
     apply();
+    form.dispatchEvent(new Event('change')); // the "Filters (n)" label counts again
   };
 
   let timer = 0;
@@ -121,6 +122,8 @@ export function initFilter(form: HTMLFormElement, opts: FilterOptions = {}): Fil
   for (const b of letters) b.addEventListener('click', () => { letter = letter === b.dataset.lfLetter ? '' : b.dataset.lfLetter ?? ''; apply(); });
   clearBtn?.addEventListener('click', () => { clear(); (q ?? form.querySelector<HTMLElement>('select'))?.focus(); });
 
+  // Back can bring an address with other filters in it: the address is written again from the filters that are set.
+  window.addEventListener('popstate', apply);
   form.hidden = false;
   document.querySelectorAll<HTMLElement>('[data-lf-reveal]').forEach((e) => { e.hidden = false; });
   apply();
@@ -128,20 +131,27 @@ export function initFilter(form: HTMLFormElement, opts: FilterOptions = {}): Fil
 }
 
 /**
- * Makes sure the entry named in the address (…/#B-01) can be seen: if the filters in the address hide it,
- * they are cleared. Runs on load and whenever the fragment changes.
+ * Makes sure the entry or section named in the address (…/#B-01) can be seen: if the filters, or an order that
+ * takes the sections away, hide it, they are cleared. Runs on load and whenever the fragment changes.
  */
 export function revealTarget(handle: FilterHandle): void {
   const show = () => {
-    const id = decodeURIComponent(location.hash.slice(1));
+    let id = '';
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
     if (!id) return;
     const el = document.getElementById(id);
     if (!el) return;
     const item = handle.items.find((i) => i === el || i.contains(el));
-    if (item?.hidden) handle.clear();
-    if (item) requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }));
+    const groups = handle.form.dataset.groups;
+    const group = !item && groups ? el.closest<HTMLElement>(groups) : null;
+    const inHiddenGroup = Boolean(group?.hidden);
+    if (inHiddenGroup) { const sort = handle.form.querySelector<HTMLSelectElement>('select[name="sort"]'); if (sort) sort.value = ''; }
+    if (item?.hidden || inHiddenGroup) handle.clear();
+    if (item || inHiddenGroup) requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }));
   };
   window.addEventListener('hashchange', show);
+  // A link to the section already in the address raises no hashchange.
+  document.addEventListener('click', (e) => { const a = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]'); if (a && a.hash.length > 1 && a.hash === location.hash) show(); });
   show();
 }
 

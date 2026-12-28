@@ -45,9 +45,9 @@ export function amounts(s: string): { at: number; text: string; digits: string; 
   return out;
 }
 
-/** The words of a query. Small words are dropped unless nothing else was typed. */
+/** The words of a query. A possessive ending is dropped, as words() drops it ("Wexner's" and "Summers'" are searched as the names). Small words are dropped unless nothing else was typed. */
 export const queryTerms = (q: string): string[] => {
-  const all = searchFold(q).replace(/"/g, ' ').trim().split(/\s+/).map((w) => w.replace(/^[.,;:!?()]+|[.,;:!?()]+$/g, '')).filter(Boolean);
+  const all = searchFold(q).replace(/"/g, ' ').trim().split(/\s+/).map((w) => w.replace(/^[.,;:!?()]+|[.,;:!?()]+$/g, '').replace(/^'+/, '').replace(/'s?$/, '')).filter(Boolean);
   const kept = all.filter((w) => w.length > 1 && !STOP.has(w));
   return kept.length ? kept : all;
 };

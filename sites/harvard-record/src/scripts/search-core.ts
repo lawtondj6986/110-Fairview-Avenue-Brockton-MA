@@ -11,7 +11,10 @@
  *      ("Epstien", "Nowack", "Dershowits"), the search runs on that word and says so.
  *   5. Every remaining word must appear in an entry. If no entry has them all, the entries that have most of
  *      them are listed, and the page says so.
- *   6. Entries are ranked: the typed words as a phrase in a title, then whole words in a title, then the summary,
+ *   6. A term of three letters or fewer ("MIT", "PED") counts only where a word begins with it, not inside another word.
+ *   7. A source's id typed on its own ("harvard-2020-report") gives that source's record. Other words joined by a
+ *      hyphen or a slash that the site does not have as typed are searched as separate words.
+ *   8. Entries are ranked: the typed words as a phrase in a title, then whole words in a title, then the summary,
  *      then the full text. An entry in the named index whose name was typed is listed before everything else.
  */
 import { amounts, packGaps, queryTerms, searchFold, unpackGaps, words } from './search-words.ts';
@@ -50,8 +53,17 @@ export const KIND_ORDER: Kind[] = ['n', 'p', 'c', 's', 'g', 'l', 'h', 'q'];
 /** Words that stand before a name. Typed with another word they are not required to appear in an entry. */
 export const HONORIFICS = new Set(['prof', 'professor', 'dr', 'mr', 'mrs', 'ms', 'miss', 'president', 'dean', 'provost', 'sen', 'senator', 'rep', 'representative', 'judge', 'sir', 'lord']);
 
-/** Short forms of first names, each with the form the named index prints. */
-export const NICKNAMES: Record<string, string> = { larry: 'lawrence', les: 'leslie', marty: 'martin', steve: 'stephen', steven: 'stephen', bill: 'william', hilary: 'hillary' };
+/** Other forms of a name, each with the form the named index prints. */
+export const NICKNAMES: Record<string, string> = { larry: 'lawrence', les: 'leslie', marty: 'martin', steve: 'stephen', steven: 'stephen', bill: 'william', hilary: 'hillary', stephen: 'steven', joichi: 'joi', william: 'bill clinton', mgh: 'massachusetts general hospital', mit: 'massachusetts institute of technology' };
+/** The other form, or undefined. The check is for the list's own words, so that "constructor" is an ordinary word. */
+const otherForm = (w: string): string | undefined => (Object.prototype.hasOwnProperty.call(NICKNAMES, w) ? NICKNAMES[w] : undefined);
+
+/** Does a folded text contain the term? A term of three letters or fewer counts only at the start of a word. */
+export function hasTerm(text: string, term: string): boolean {
+  if (term.length > 3) return text.includes(term);
+  for (let at = text.indexOf(term); at !== -1; at = text.indexOf(term, at + 1)) if (at === 0 || !/[a-z0-9]/.test(text[at - 1])) return true;
+  return false;
+}
 
 // ---------------------------------------------------------------------------------------------- build
 
@@ -138,7 +150,11 @@ export function nearest(ix: Index, term: string): string[] {
   let found: { w: string; d: number; name: boolean; n: number }[] = [];
   for (const [w, info] of ix.lexicon) {
     if (w.length < 4 || /\d/.test(w)) continue;
+    if (term.length - w.length > 1 && term.startsWith(w)) continue; // "Virginia" is not a slip for "virgin"
     const d = editDistance(term, w, max);
+    // A short word becomes an ordinary one only for a letter missed, added or swapped, never for a letter replaced:
+    // a surname the site does not have is not a slip. No word becomes an ordinary one at two changes.
+    if (!info.name && (d > 1 || (d === 1 && term.length < 7 && term.length === w.length && [...term].sort().join('') !== [...w].sort().join('')))) continue;
     if (d <= max) found.push({ w, d, name: info.name, n: info.n });
   }
   if (!found.length) return [];
@@ -163,7 +179,7 @@ interface Term { forms: string[]; optional: boolean; weight: number }
 /** The entries in which any word of the full text contains the term. */
 function inText(ix: Index, form: string, into: Uint8Array): void {
   if (form.includes(' ')) return;
-  for (let w = 0; w < ix.vocab.length; w++) if (ix.vocab[w].includes(form)) for (const n of unpackGaps(ix.post[w])) into[n] = 1;
+  for (let w = 0; w < ix.vocab.length; w++) if (hasTerm(ix.vocab[w], form)) for (const n of unpackGaps(ix.post[w])) into[n] = 1;
 }
 
 /** Is the word anywhere on the site, in a title, a summary or the full text? */
@@ -177,25 +193,32 @@ export function search(ix: Index, query: string): Result {
   const empty: Result = { hits: [], marks: [], row: null, corrected: [], relaxed: false, order: [] };
   if (!q) return empty;
   const row = rowReference(ix, q);
+  // A source's id, as its record prints it, is that record and nothing else.
+  const own = q.includes('-') ? ix.docs.find((d) => d.u === `/sources/${q}/`) : undefined;
+  if (own) return { ...empty, hits: [{ d: own, s: 1, name: false }], order: ['s'] };
 
   // ---- The typed words: sums of money first, then the rest.
   const terms: Term[] = [];
   const marks: string[] = [];
   const corrected: Result['corrected'] = [];
-  let rest = q;
-  for (const a of amounts(q).reverse()) {
+  const said = row ? q.replace(/^row\s+/, '') : q; // "row H-19" is "H-19"
+  let rest = said;
+  for (const a of amounts(said).reverse()) {
     terms.push({ forms: [a.digits, a.plain, `$${a.digits}`], optional: false, weight: 1 });
     marks.push(a.plain, a.digits);
     rest = `${rest.slice(0, a.at)} ${rest.slice(a.at + a.text.length)}`;
   }
-  const typed = queryTerms(rest);
+  // Words joined by a hyphen or a slash that the site does not have as typed are searched one by one. A date in
+  // figures is left whole: its bare numbers would match loosely.
+  const typed = queryTerms(rest).flatMap((w) => (!row && /[-\/]/.test(w) && !/^\d{4}-\d\d-\d\d$/.test(w) && !known(ix, w) && words(w).length ? words(w) : [w]));
   const plain = typed.filter((w) => !HONORIFICS.has(w));
   const hasName = plain.length > 0 || terms.length > 0;
   for (const w of typed) {
     if (HONORIFICS.has(w) && hasName) { terms.push({ forms: [w], optional: true, weight: 0.5 }); continue; }
     const forms = [w];
-    if (NICKNAMES[w]) forms.push(NICKNAMES[w]);
-    if (!row && !known(ix, w)) {
+    const other = otherForm(w);
+    if (other) forms.push(other);
+    if (!row && !other && !known(ix, w)) {
       const near = nearest(ix, w);
       if (near.length) { forms.push(...near); corrected.push({ from: w, to: near[0] }); }
     }
@@ -226,11 +249,11 @@ export function search(ix: Index, query: string): Result {
         if (d.ft === form) s += 12;
         else if (d.tw.includes(form)) { s += 9; inTitle[i] = 1; }
         else if (d.tw.some((w) => w.startsWith(form))) s += 7;
-        else if (d.ft.includes(form)) s += 5;
+        else if (hasTerm(d.ft, form)) s += 5;
         if (d.ft === form) inTitle[i] = 1;
         // The summary and the full text count where the title does not have the word: an entry whose title is
         // the word is not ranked below another for defining it without repeating it.
-        if (!s) { if (d.fd.includes(form)) s += 2; if (text[i]) s += 1; }
+        if (!s) { if (hasTerm(d.fd, form)) s += 2; if (text[i]) s += 1; }
         // A word of a name in the named index: the entry counts for more, and a person (whose surname ends the
         // name) comes before a body that carries the same name.
         if (s && d.k === 'n' && inTitle[i]) s += d.tw[d.tw.length - 1] === form ? 8 : 6;
@@ -257,7 +280,9 @@ export function search(ix: Index, query: string): Result {
   let need = required;
   let top = 0;
   for (let i = 0; i < n; i++) if (matched[i] > top) top = matched[i];
-  const relaxed = required > 1 && top < required && top >= Math.ceil(required / 2);
+  // "Most of the words" needs one of them whole: "roberts" inside "Robertson" is not an answer.
+  const whole = terms.some((t) => !t.optional && t.forms.some((f) => ix.lexicon.has(f) || ix.vocab.includes(f)));
+  const relaxed = whole && required > 1 && top < required && top >= Math.ceil(required / 2);
   if (relaxed) need = top;
 
   // ---- Bonuses: the typed words as a phrase, every word in the title, and the ledger row asked for by reference.
@@ -321,7 +346,7 @@ export function markSpans(text: string, marks: string[]): [number, number][] {
   const spans: [number, number][] = [];
   for (const t of marks) {
     if (!t) continue;
-    for (let at = folded.indexOf(t); at !== -1; at = folded.indexOf(t, at + t.length)) spans.push([from[at], from[at + t.length - 1] + 1]);
+    for (let at = folded.indexOf(t); at !== -1; at = folded.indexOf(t, at + t.length)) if (t.length > 3 || at === 0 || !/[a-z0-9]/.test(folded[at - 1])) spans.push([from[at], from[at + t.length - 1] + 1]);
   }
   spans.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
   const out: [number, number][] = [];

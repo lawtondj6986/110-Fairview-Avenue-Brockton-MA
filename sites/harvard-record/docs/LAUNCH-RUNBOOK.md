@@ -27,7 +27,7 @@ The steps that remain to put the site on its own domain, in order. State on 27 D
 | 2 | A contact address for corrections and responses | the owner chooses, the maintainer sets | sending letters with an address in them |
 | 3 | Live-host checks | the owner or the maintainer | step 4 |
 | 4 | Switch the letters to the custom domain, then send or decide | the maintainer, then the owner | nothing |
-| 5 | Five unread sources, six ledger rows | the owner, or anyone who can open them | a clean strict audit |
+| 5 | Three unread sources, one ledger row | the owner, or anyone who can open them | a clean strict audit |
 | 6 | Reference statements still unchecked | the owner, or a person with the statutes | nothing |
 
 Steps 2, 5 and 6 do not wait for step 1 and can be done at any time.
@@ -109,12 +109,11 @@ Who: the maintainer regenerates; the owner sends.
    write to that person, with the reason and the date. The generator clears `docs/right-of-reply/` each
    time it runs, so notes do not belong there.
 
-### 5. Five unread sources, six ledger rows
+### 5. Three unread sources, one ledger row
 
-Who: the owner, or anyone who can open the documents. `npm run audit` lists them: `stat-2026-tissue` and
-`stat-2026-mystery` (STAT, behind a paywall), `ocr-2014-letter` and `ocr-2014-agreement` (the 2014
-federal letter and agreement), and `hupd-asr` (the police annual report). Ledger rows G-01, G-02, G-12,
-G-16, G-21 and S-01 rest on them and carry no check date.
+Who: the owner, or anyone who can open the documents. `npm run audit` lists them: `ocr-2014-letter` and
+`ocr-2014-agreement` (the 2014 federal letter and agreement) and `hupd-asr` (the police annual report).
+Ledger row S-01 cites the first two and says they were not read.
 
 For each: open the document, compare every statement that cites it, correct what differs, add a `checked`
 date in `src/data/sources.ts` (and in `src/data/claims.ts` for a row whose sources are now all dated),
