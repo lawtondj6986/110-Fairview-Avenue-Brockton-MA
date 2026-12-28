@@ -8,7 +8,7 @@
 
 **Role on the site:** Named as sources or for an official role  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-United States senator from Massachusetts and a former Harvard Law School professor, whose public statement about Lawrence Summers is reported on the document releases page.
+The site gives this reason:
+
+> United States senator from Massachusetts and a former Harvard Law School professor, whose public statement about Lawrence Summers is reported on the document releases page.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#warren, summarizes the record as follows:
 
 > CNN and the Crimson reported that on 17 November 2025 she urged Harvard to cut ties with Lawrence Summers.
 
@@ -40,12 +42,14 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. CNN and the Crimson reported that on 17 November 2025 Senator Elizabeth Warren urged Harvard to cut ties with Lawrence Summers; as the Crimson reported her statement, she said his continued relationship with Epstein showed “monumentally bad judgement” and that he “cannot be trusted to advise our nation’s politicians, policymakers, and institutions — or teach a generation of students at Harvard or anywhere else”.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as N-31 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row N-31) CNN and the Crimson reported that on 17 November 2025 Senator Elizabeth Warren urged Harvard to cut ties with Lawrence Summers; as the Crimson reported her statement, she said his continued relationship with Epstein showed “monumentally bad judgement” and that he “cannot be trusted to advise our nation’s politicians, policymakers, and institutions — or teach a generation of students at Harvard or anywhere else”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A senator’s opinion, not a finding. The statement was made to CNN, which prints “judgment”. The Crimson wrote that “Spokespeople for Harvard and Summers did not immediately respond to a request for comment on Warren’s remarks”; Mr Summers’s statement of the same evening is at N-05.
    - Sources: Sen. Elizabeth Warren Urges Harvard to Cut Ties With Summers After Epstein Emails Surface (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/18/warren-summers-harvard/; Larry Summers says he is ‘deeply ashamed’ after new Jeffrey Epstein emails and will pause public engagements (CNN, 2025) https://www.cnn.com/2025/11/17/politics/elizabeth-warren-larry-summers-harvard-epstein; Summers To Step Back From Public Commitments Amid Epstein Scandal (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/18/summers-steps-back-from-public-commitments-epstein/
 
-These statements appear on: https://harvard-public-record.vercel.app/document-releases/
+The matters above are set out on: https://harvard-public-record.vercel.app/document-releases/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -55,6 +59,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

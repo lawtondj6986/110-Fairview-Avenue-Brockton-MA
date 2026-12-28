@@ -114,12 +114,21 @@ export function initFilter(form: HTMLFormElement, opts: FilterOptions = {}): Fil
     form.dispatchEvent(new Event('change')); // the "Filters (n)" label counts again
   };
 
+  // A filter set part-way down a long list shortens the page: the reader is taken back to the start of what is left,
+  // not left at the foot of the page with the bar out of sight.
+  const applyFromStart = () => {
+    apply();
+    form.style.position = 'static'; // where the bar sits when it is not stuck
+    if (form.getBoundingClientRect().top < 0) form.scrollIntoView({ block: 'start', behavior: 'instant' });
+    form.style.position = '';
+  };
+
   let timer = 0;
   form.addEventListener('submit', (e) => e.preventDefault());
-  q?.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(apply, 90); });
+  q?.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(applyFromStart, 90); });
   q?.addEventListener('keydown', (e) => { if (e.key === 'Escape' && q.value) { e.preventDefault(); q.value = ''; apply(); } });
-  for (const s of selects) s.addEventListener('change', apply);
-  for (const b of letters) b.addEventListener('click', () => { letter = letter === b.dataset.lfLetter ? '' : b.dataset.lfLetter ?? ''; apply(); });
+  for (const s of selects) s.addEventListener('change', applyFromStart);
+  for (const b of letters) b.addEventListener('click', () => { letter = letter === b.dataset.lfLetter ? '' : b.dataset.lfLetter ?? ''; applyFromStart(); });
   clearBtn?.addEventListener('click', () => { clear(); (q ?? form.querySelector<HTMLElement>('select'))?.focus(); });
 
   // Back can bring an address with other filters in it: the address is written again from the filters that are set.

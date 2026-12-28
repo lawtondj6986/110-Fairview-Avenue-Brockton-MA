@@ -8,7 +8,7 @@
 
 **Role on the site:** Current and former Harvard faculty  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Professor emerita whose correspondence with Epstein about funding for her “Poetry in America” project was in the November 2025 House release.
+The site gives this reason:
+
+> Professor emerita whose correspondence with Epstein about funding for her “Poetry in America” project was in the November 2025 House release.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#new, summarizes the record as follows:
 
 > An Epstein foundation gave $110,000 to her nonprofit in 2016. Harvard’s 2020 report names her once, in a footnote that records that gift and says it was not a gift to Harvard and that the review did not examine its circumstances (p. 10, footnote 6). The Crimson reported, from the House release, that she accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker (row D-13); the two articles cited for that row do not say whether the gift went to Harvard or to her nonprofit. The Crimson reported a 2014 discussion with Epstein of a potential $500,000 contribution, and that the proposal said the planned funding “would underwrite interviews with prominent figures — including Bill Clinton” (row C-12). The Crimson reported on 11 December 2025 that PBS had stopped airing the programme; her spokesperson’s reply is under her response.
 
@@ -38,53 +40,55 @@ It also states what the record does not say:
 
 > The sources checked do not say the $500,000 contribution was made. The Crimson’s article does not say that Mr Clinton was interviewed, that he knew of the proposal or that he knew who was to pay for it. The Crimson reported in November and December 2025 that the review Harvard opened in November 2025 covers her among other affiliates, and that a University spokesperson did not respond when asked whether it would examine the donations to her nonprofit. An open review is not a finding. The sources checked record no finding by Harvard concerning her, no action beyond that review and no accusation of wrongdoing by any authority. Harvard Magazine wrote in December 2025 that Harvard’s 2020 report did not mention “the donation Epstein apparently helped secure for” her; that is the magazine’s characterisation, “apparently” is its word, and its brief records no response from her or from Harvard on the point.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > The Crimson reported that she told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation, and that she did not respond to the Crimson’s requests for its article of 11 December 2025. In that article her spokesperson disputed a Boston station’s account that it had severed ties with her in 2023, and said she had decided in 2022 to move the programme to Arizona PBS. In 2023, as the Crimson relayed it, a spokesperson for Lawrence Summers told the Wall Street Journal that her nonprofit “regrets accepting funding from Epstein” and later made a contribution “exceeding the amount received, to a group working against sex trafficking.” The Crimson reported in April 2019 that she declined to comment on the 2016 donation. The Boston Globe reported in July 2019 that she told WBUR she was “profoundly troubled” by the latest allegations against Epstein and that the funds had already been spent. The Boston Globe reported on 18 November 2025 that she did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein and was “deeply sorry for maintaining contact with him.” The Globe reported that she said she made a personal donation in 2019, exceeding the amount Epstein gave her, to an organization that fights sex trafficking.
 
 ## The individual statements and their sources
 
-1. The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as D-13 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row D-13) The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16. The two Crimson articles record no response from Mr Black on this gift and do not say whether he was asked; the Boston Globe’s article of 18 November 2025 about the gift (cited at N-16) says that a spokesperson for him declined to comment.
    - Sources: Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/; PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/
 
-2. The Crimson reported, from the House release, that in a 2014 thread Elisa New and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project and that she wrote it would “absolutely be a Harvard gift”.
-   - The site classes this as: stated intent or allegation.
+2. (Row N-15) The Crimson reported, from the House release, that in a 2014 thread Elisa New and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project and that she wrote it would “absolutely be a Harvard gift”.
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: The sources checked do not say the $500,000 contribution was made. Her statements, and the Crimson’s reports that she did not respond, are at N-16. The documented gift from an Epstein foundation to her nonprofit is $110,000 in 2016. Harvard’s 2020 report says of it and of a 2016 gift to the Hasty Pudding Institute: “Neither of these gifts was a gift to Harvard. For that reason, our review did not examine the circumstances surrounding these gifts” (p. 10, footnote 6).
    - Sources: Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-3. The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation and that she did not respond to the Crimson’s requests for comment; in 2023, as the Crimson relayed it, a spokesperson for Lawrence Summers told the Wall Street Journal that her nonprofit “regrets accepting funding from Epstein” and later made a contribution “exceeding the amount received, to a group working against sex trafficking.”
-   - The site classes this as: documented activity.
+3. (Row N-16) The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on Epstein gifts when she accepted the 2016 donation and that she did not respond to the Crimson’s requests for comment; in 2023, as the Crimson relayed it, a spokesperson for Lawrence Summers told the Wall Street Journal that her nonprofit “regrets accepting funding from Epstein” and later made a contribution “exceeding the amount received, to a group working against sex trafficking.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Second-hand as to her statement to the Globe about the bar on gifts: it is relayed by the Crimson, and the Globe article in which it appeared was not read. The 2023 statement was made to the Wall Street Journal by a spokesperson for Lawrence Summers and is given here as the Crimson relayed it; the Journal’s article was not read. That she did not respond to the Crimson is the Crimson’s own report. A Boston Globe article of 18 November 2025, which was read, reported that she did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein and was “deeply sorry for maintaining contact with him.”; it reported that she said she made a personal donation in 2019, exceeding the amount Epstein gave her, to an organization that fights sex trafficking.
    - Sources: PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/; Former Harvard President Lawrence Summers Met Repeatedly with Jeffrey Epstein (The Harvard Crimson, 2023) https://www.thecrimson.com/article/2023/5/5/epstein-summers-meeting/; Jeffrey Epstein helped broker a major gift for Larry Summers’ wife. She said it ‘changed everything’ for her at Harvard. (The Boston Globe, 2025) https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/
 
-4. The Crimson reported on 11 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.
-   - The site classes this as: documented activity.
+4. (Row N-17) The Crimson reported on 11 December 2025 that PBS had stopped airing “Poetry in America”, according to a PBS spokesperson; GBH said it severed ties with New in 2023, and her spokesperson said she chose in 2022 to move the show to Arizona PBS.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The accounts of GBH and of New’s spokesperson differ. The page gives both.
    - Source: PBS Cuts Ties With Former Harvard Professor Elisa New Following Epstein Email Release (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/
 
-5. Second-hand, as relayed by the Boston Globe in July 2019: Elisa New told WBUR she was “profoundly troubled” by the latest allegations against Epstein, and that the funds given to her nonprofit had already been spent.
-   - The site classes this as: documented activity.
+5. (Row P-32) Second-hand, as relayed by the Boston Globe in July 2019: Elisa New told WBUR she was “profoundly troubled” by the latest allegations against Epstein, and that the funds given to her nonprofit had already been spent.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Second-hand: the Globe relaying a statement to WBUR, whose report was not read. The Crimson reported in April 2019 that she declined to comment on the 2016 donation. Her later statements are on /document-releases/.
    - Sources: How Jeffrey Epstein made himself into a ‘Harvard man’ (The Boston Globe, 2019) https://www.bostonglobe.com/metro/2019/07/11/how-jeffrey-epstein-made-himself-into-harvard-man/m672RjwFJFwWOVzF9WRNjO/story.html; Charity Linked to Sex Offender and Harvard Donor Jeffrey Epstein Gave Thousands to Hasty Pudding, Professor’s TV Show (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/4/19/epstein-donation-hasty-pudding/
 
-6. Harvard’s 2020 report says in a footnote: “We have chosen not to identify by name any administrative personnel below the rank of vice president.” Another footnote says that two gifts of 2016 from an Epstein foundation, $50,000 to the Hasty Pudding Institute of 1770 and $110,000 to Verse Video Education, were not gifts to Harvard, and that “our review did not examine the circumstances surrounding these gifts.”
-   - The site classes this as: confirmed by an official finding.
+6. (Row H-39) Harvard’s 2020 report says in a footnote: “We have chosen not to identify by name any administrative personnel below the rank of vice president.” Another footnote says that two gifts of 2016 from an Epstein foundation, $50,000 to the Hasty Pudding Institute of 1770 and $110,000 to Verse Video Education, were not gifts to Harvard, and that “our review did not examine the circumstances surrounding these gifts.”
+   - The site classes this as: “Official finding”.
    - It adds this caveat: Statements of the report about its own method and scope. The report describes the Hasty Pudding Institute as a student social club and Verse Video Education as a non-profit whose president is a professor at Harvard. Report, p. 7, footnote 2, and p. 10, footnote 6.
    - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-7. Harvard Magazine wrote of Harvard’s 2020 report, in an unsigned brief posted on 10 December 2025: “Not mentioned was the donation Epstein apparently helped secure for” Professor Elisa New, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”.
-   - The site classes this as: documented activity.
+7. (Row H-50) Harvard Magazine wrote of Harvard’s 2020 report, in an unsigned brief posted on 10 December 2025: “Not mentioned was the donation Epstein apparently helped secure for” Professor Elisa New, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The magazine’s characterisation, not a finding; “apparently” is its word. The words between the two quoted passages, which describe her, are left out. The brief does not say who gave the donation. The Crimson reported in November 2025 a gift from Leon Black that she wrote Epstein helped broker (D-13). The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine (report, p. 10). The brief records no response from Professor New or from Harvard on this point. Her statements to other outlets are at N-16. The brief’s descriptions of Epstein are not adopted.
    - Sources: Harvard in the News (Harvard Magazine, 2025) https://www.harvardmagazine.com/university-news/harvard-summers-epstein-grade-inflation-class-2029; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/
 
-8. The Crimson reported, from the House release, that a proposal for a $500,000 contribution by Epstein to Elisa New’s “Poetry in America” project, which the two discussed in a 2014 thread, said the planned funding “would underwrite interviews with prominent figures — including Bill Clinton”.
-   - The site classes this as: stated intent or allegation.
+8. (Row C-12) The Crimson reported, from the House release, that a proposal for a $500,000 contribution by Epstein to Elisa New’s “Poetry in America” project, which the two discussed in a 2014 thread, said the planned funding “would underwrite interviews with prominent figures — including Bill Clinton”.
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: A plan stated in a funding proposal. The article does not say that Mr Clinton was interviewed, that he knew of the proposal or that he knew who was to pay for it, and it records no comment from him. The sources checked do not say that the $500,000 contribution was made (N-15). Professor New’s statements, and the Crimson’s reports that she did not respond, are at N-16. The other people the proposal named are not listed here.
    - Source: Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/
 
-These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/clintons-and-harvard/
+The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/clintons-and-harvard/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -93,7 +97,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

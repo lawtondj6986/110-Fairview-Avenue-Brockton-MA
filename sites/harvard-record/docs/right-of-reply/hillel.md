@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-An independent Jewish student centre at Harvard whose former leaders, the Crimson reported from Justice Department emails, solicited donations from Epstein in 2010 and 2011.
+The site gives this reason:
+
+> An independent Jewish student centre at Harvard whose former leaders, the Crimson reported from Justice Department emails, solicited donations from Epstein in 2010 and 2011.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#hillel, summarizes the record as follows:
 
 > The Crimson reported in 2026 that a $2 million donation for its building came from Leslie Wexner and that Epstein separately gave $50,000 at a fundraising dinner. In September 2019 the Crimson reported its executive director’s statement, made from Hillel’s records, that the leading gift for the building “was donated by the Wexners”, that Epstein “facilitated” it, that Epstein’s only recorded contribution was $50,000 at a fundraising dinner in 1991, and that the plaque bearing his name had been replaced. Crimson articles of 2003 and 2018 had described Epstein as one of the building’s funders.
 
@@ -38,38 +40,40 @@ It also states what the record does not say:
 
 > Hillel’s records and the plaque were not seen. Of the 2010 and 2011 solicitations, the reporting does not say a gift resulted. Its executive director said in 2026 that those involved had not been affiliated with Hillel “for over a decade.”
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > Of the solicitations of 2010 and 2011, its executive director said in a statement the Crimson reported in February 2026: “We regret that anyone associated with our organization contacted Mr. Epstein during the years in question, and in the intervening years Harvard Hillel has revised our ethics standards to prohibit interactions of this nature.” Of the building, its executive director wrote in 2019 that the $50,000 was given “long before his criminal activities became known,”. The Crimson reported that he did not respond to questions about whether Hillel planned to return or review the donations. The Boston Globe wrote in July 2019: “Hillel did not respond to repeated requests for comment.”
 
 ## The individual statements and their sources
 
-1. The Crimson reported in 2019 a statement by Harvard Hillel’s executive director that the naming gift for Hillel’s building was donated by Leslie Wexner and his wife, that Epstein facilitated it and did not contribute to it, and that Epstein himself gave $50,000 at a Hillel fundraising dinner in 1991; in 2026 it reported that in 1991 Epstein arranged a $2 million donation from Mr Wexner for the building’s construction.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as B-09 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row B-09) The Crimson reported in 2019 a statement by Harvard Hillel’s executive director that the naming gift for Hillel’s building was donated by Leslie Wexner and his wife, that Epstein facilitated it and did not contribute to it, and that Epstein himself gave $50,000 at a Hillel fundraising dinner in 1991; in 2026 it reported that in 1991 Epstein arranged a $2 million donation from Mr Wexner for the building’s construction.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Hillel’s 2019 statement dates it to a fundraising dinner in 1991. That is before 1998, the first year of gifts in Harvard’s review, and Hillel is a separate organisation; the sources read do not say in terms whether it is counted in the review’s total. Hillel’s records were not seen. See B-41.
    - Sources: Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/; Harvard Hillel Sought Donations From Epstein In 2010, 2011 After Conviction (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/1/epstein-hillel-donations/; ‘I Profoundly Regret Harvard's Past Association With Him’: Bacow Announces Univ. Will Donate Unspent Epstein Gifts (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/
 
-2. The Crimson reported, from Justice Department emails, that former leaders of Harvard Hillel solicited donations from Epstein in 2010 and 2011; Hillel’s executive director said it regretted the contact and had since revised its ethics standards.
-   - The site classes this as: documented activity.
+2. (Row P-13) The Crimson reported, from Justice Department emails, that former leaders of Harvard Hillel solicited donations from Epstein in 2010 and 2011; Hillel’s executive director said it regretted the contact and had since revised its ethics standards.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The article does not report that any gift resulted. Hillel’s executive director said that those involved had not been affiliated with Hillel “for over a decade”. On the 1990s building gift, Hillel’s executive director said in 2019 that it was donated by Mr Wexner and his wife and facilitated by Epstein (P-33); Crimson articles give $2 million in 1991 and a $3.6 million building completed in 1994.
    - Sources: Harvard Hillel Sought Donations From Epstein In 2010, 2011 After Conviction (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/1/epstein-hillel-donations/; Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/
 
-3. The Crimson’s accounts of the gift for Harvard Hillel’s building differ: in 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; in 2018 that Epstein “partnered” with Mr Wexner to fund it in 1990; in September 2019 it reported the statement of Hillel’s executive director that Epstein “facilitated” the gift, which “was donated by the Wexners”; and in 2026 that he arranged a $2 million donation from Mr Wexner in 1991.
-   - The site classes this as: documented activity.
+3. (Row B-32) The Crimson’s accounts of the gift for Harvard Hillel’s building differ: in 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; in 2018 that Epstein “partnered” with Mr Wexner to fund it in 1990; in September 2019 it reported the statement of Hillel’s executive director that Epstein “facilitated” the gift, which “was donated by the Wexners”; and in 2026 that he arranged a $2 million donation from Mr Wexner in 1991.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The page gives Hillel’s own 2019 statement, made from its records, as Hillel’s statement, beside the earlier descriptions. The accounts still differ on the year. The plaque and Hillel’s records were not seen. See B-09 and B-41.
    - Sources: Mogul Donor Gives Harvard More Than Money (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/; Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/; Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/; ‘I Profoundly Regret Harvard's Past Association With Him’: Bacow Announces Univ. Will Donate Unspent Epstein Gifts (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/; Harvard Hillel Sought Donations From Epstein In 2010, 2011 After Conviction (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/1/epstein-hillel-donations/
 
-4. On 12 September 2019 the Crimson reported a statement by Harvard Hillel’s executive director that Hillel’s records show Epstein never contributed funds to its building: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,”. He wrote that the only contribution on record from Epstein was $50,000 at a fundraising dinner in 1991 and that Hillel had replaced the plaque bearing Epstein’s name “several years ago”.
-   - The site classes this as: documented activity.
+4. (Row B-41) On 12 September 2019 the Crimson reported a statement by Harvard Hillel’s executive director that Hillel’s records show Epstein never contributed funds to its building: “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,”. He wrote that the only contribution on record from Epstein was $50,000 at a fundraising dinner in 1991 and that Hillel had replaced the plaque bearing Epstein’s name “several years ago”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Hillel’s own account, made from records that were not seen. Henry Rosovsky and Leslie Wexner did not respond to the Crimson’s requests for comment, and the director did not respond to questions about whether Hillel planned to return or review the donations. The article relays a 1991 New York Times report of a pledge to raise $2 million, which was not read.
    - Source: Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/
 
-5. Harvard Hillel’s executive director said in September 2019, as the Crimson reported, that the leading gift for Hillel’s building “was donated by the Wexners”, that Epstein “facilitated” it, that Epstein himself gave $50,000 at a fundraising dinner in 1991, and that a plaque bearing his name had been replaced.
-   - The site classes this as: documented activity.
+5. (Row P-33) Harvard Hillel’s executive director said in September 2019, as the Crimson reported, that the leading gift for Hillel’s building “was donated by the Wexners”, that Epstein “facilitated” it, that Epstein himself gave $50,000 at a fundraising dinner in 1991, and that a plaque bearing his name had been replaced.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The page gives Hillel’s own statement as Hillel’s statement. Hillel’s records were not seen. Henry Rosovsky and Leslie Wexner did not respond to the Crimson’s requests for comment. Same statement as B-41.
    - Source: Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/
 
-These statements appear on: https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/donors-and-community/
+The matters above are set out on: https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/donors-and-community/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -78,7 +82,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

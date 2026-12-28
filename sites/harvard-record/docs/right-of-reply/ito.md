@@ -8,7 +8,7 @@
 
 **Role on the site:** People at other institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Director of the MIT Media Lab until he resigned in September 2019; MIT’s news release on its 2020 review says Epstein’s gifts to the Media Lab were made from 2013 to 2017.
+The site gives this reason:
+
+> Director of the MIT Media Lab until he resigned in September 2019; MIT’s news release on its 2020 review says Epstein’s gifts to the Media Lab were made from 2013 to 2017.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#ito, summarizes the record as follows:
 
 > MIT’s news release says the review found that Epstein’s nine campus visits and all his gifts after the conviction were driven by Mr Ito or by Seth Lloyd, and that the Media Lab received $525,000. MIT’s president wrote on 7 September 2019 that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” The Crimson reported in January 2020 that he “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”. The Tech reported on 19 February 2026, from what it calls “Epstein Library documents”, that he and MIT’s Buddhist chaplain corresponded with Epstein from 2015 to 2017 about donations to a Buddhist nonprofit the chaplain founded (row M-12).
 
@@ -38,58 +40,60 @@ It also states what the record does not say:
 
 > MIT’s news release quotes the review’s report as saying that, since MIT then had no policy for handling controversial donors, the decision to accept the gifts made after the conviction “cannot be judged to be a policy violation,” and, in the next sentence: “But it is clear that the decision was the result of collective and significant errors in judgment that resulted in serious damage to the MIT community.” The two Crimson articles do not say which Harvard school his visiting appointment was in or when it ended.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Tech reported in September 2019 that, according to The New York Times, he said the New Yorker article that preceded his resignation was “full of factual errors.” The Tech reported that he wrote in an apology of 15 August 2019: “In all of my interactions with Epstein, I was never involved in, never heard him talk about, and never saw any evidence of the horrific acts that he was accused of. That said, I take full responsibility for my error in judgment.” The Tech also reported that Epstein had invested in several of his technology startup investment funds, and wrote: “Epstein’s investments in Ito’s funds will be returned, Ito wrote.” The sources read do not say whether they were returned. MIT Technology Review reported that at a meeting at the Media Lab on 4 September 2019 he “said he did not make the decision to accept Epstein’s funding on his own, but had asked many advisors to weigh in and had received a full due-diligence review from the university.” That is the magazine’s paraphrase of his own account. The magazine quoted him at the same meeting: “I’m part of the problem when I thought I was part of the solution,”. The Tech, reporting his resignation on 7 September 2019, quoted his email to the Media Lab: “I want to thank you for … allowing me begin to try to make amends,”; the omission is The Tech’s. He declined The Tech’s requests for further comment for its article of 21 August 2019, and did not immediately respond to requests for comment from The Tech or from MIT Technology Review on 7 September 2019. The Tech’s article of 19 February 2026 records no response from him and does not say whether he was asked.
 
 ## The individual statements and their sources
 
-1. MIT’s news release says nine of Epstein’s ten gifts to MIT were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-02 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row M-02) MIT’s news release says nine of Epstein’s ten gifts to MIT were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Professor Lloyd disputed the review’s finding about him (M-10); for the later faculty panel, see M-09. MIT’s news release says the three donations of 2012 and 2017 were “all to support Lloyd’s work”.
    - Source: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
 
-2. MIT’s news release says Epstein visited MIT nine times between 2013 and 2017, and that the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
-   - The site classes this as: documented activity.
+2. (Row M-04) MIT’s news release says Epstein visited MIT nine times between 2013 and 2017, and that the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Read from MIT’s news release, not from the report itself. The release does not say which visits each man arranged. Professor Lloyd’s dispute of the report’s finding about him is at M-10, and the faculty panel’s outcome at M-09.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
 
-3. Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
-   - The site classes this as: documented activity.
+3. (Row M-05) Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly. MIT’s president wrote that Mr Ito resigned as a professor and employee as well as director (M-16); MIT said donations totalling $850,000 were made (M-15); Professor Lloyd disputed the report’s finding about him (M-10); and The Tech reported in 2026 that he has continued to teach (M-18).
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
 
-4. MIT’s president wrote on 7 September 2019 that Joi Ito had resigned “as Director of the Media Lab and as a professor and employee of the Institute.”
-   - The site classes this as: documented activity.
+4. (Row M-16) MIT’s president wrote on 7 September 2019 that Joi Ito had resigned “as Director of the Media Lab and as a professor and employee of the Institute.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Tech reported that, according to The New York Times, Mr Ito said the New Yorker article that preceded his resignation was “full of factual errors.” That reply is third-hand here; neither article was read.
    - Sources: Letter regarding action on the Media Lab (MIT News, 2019) https://news.mit.edu/2019/letter-media-lab-action-0907; Media Lab Director Joi Ito resigns after efforts to hide his ties with Epstein are revealed (The Tech (MIT), 2019) https://thetech.com/2019/09/07/joi-ito-resigns
 
-5. The Crimson reported in January 2020 that Joichi Ito “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”.
-   - The site classes this as: documented activity.
+5. (Row M-23) The Crimson reported in January 2020 that Joichi Ito “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Neither article says which Harvard school the appointment was in or when it ended, and neither records a comment from Mr Ito. Both articles are chiefly about a lawsuit that this site does not cover. They were published on 15 January and 15 April 2020 according to the pages’ metadata; their web addresses are dated a day later.
    - Sources: Article of 15 January 2020 about a lawsuit brought by a Harvard Law School professor (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/1/16/lessig-nyt-lawsuit/; Article of 15 April 2020 about the end of a lawsuit brought by a Harvard Law School professor (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/4/16/lessig-drop-suit-epstein/
 
-6. The Tech reported on 15 August 2019 that Joi Ito wrote in an apology released that day: “In all of my interactions with Epstein, I was never involved in, never heard him talk about, and never saw any evidence of the horrific acts that he was accused of.” It reported that Epstein had invested in several of Mr Ito’s technology startup investment funds, and wrote: “Epstein’s investments in Ito’s funds will be returned, Ito wrote.”
-   - The site classes this as: documented activity.
+6. (Row M-29) The Tech reported on 15 August 2019 that Joi Ito wrote in an apology released that day: “In all of my interactions with Epstein, I was never involved in, never heard him talk about, and never saw any evidence of the horrific acts that he was accused of.” It reported that Epstein had invested in several of Mr Ito’s technology startup investment funds, and wrote: “Epstein’s investments in Ito’s funds will be returned, Ito wrote.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own statement, as The Tech quoted it; the apology itself was not read. His next sentence was: “That said, I take full responsibility for my error in judgment.” A statement that money will be returned is a statement of intent, and the sources read do not say whether it was returned. The Tech wrote that the investments were made “with Ito’s permission.” MIT’s director of media relations declined to give The Tech further details of Epstein’s donation to MIT, and wrote that the MIT News Office “does not typically comment on the details of gifts or gift agreements.” For his resignation in September 2019, see M-05 and M-16. Nothing the article says about any other person is used. The date is the one printed under the byline.
    - Source: MIT received thousands in donations from Epstein Interests (The Tech (MIT), 2019) https://thetech.com/2019/08/15/jeffrey-epstein-mit-donation
 
-7. The Tech reported that in 2017 Education Advance, which it describes as a nonprofit funded primarily by Epstein, donated $50,000 to the Prajnopaya Institute, a Buddhist nonprofit founded by MIT’s Buddhist chaplain whose 2017 tax form gave MIT’s address, and that the 2020 Goodwin Procter report does not mention the donation.
-   - The site classes this as: documented activity.
+7. (Row M-12) The Tech reported that in 2017 Education Advance, which it describes as a nonprofit funded primarily by Epstein, donated $50,000 to the Prajnopaya Institute, a Buddhist nonprofit founded by MIT’s Buddhist chaplain whose 2017 tax form gave MIT’s address, and that the 2020 Goodwin Procter report does not mention the donation.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: One outlet. The responses The Tech records: an MIT spokesperson said the institute is not an “MIT entity” and that the chaplain is not an MIT employee; a second chaplain denied that he solicited funding from Epstein and said the $50,000 was returned in 2019 “in its entirety”. The Tech wrote that the denial is contradicted by emails in the Epstein Library. The chaplain had not responded to The Tech at publication. The article also reports that the Media Lab’s then director corresponded with Epstein about donations to the institute; it records no response from him and does not say whether he was asked. Not a gift to MIT on MIT’s account.
    - Source: [Article of 19 February 2026 about MIT’s Buddhist chaplain and a 2017 donation; headline not reproduced because it names him] (The Tech (MIT), 2026)
 
-8. MIT Technology Review reported that at a meeting at the Media Lab on 4 September 2019 Joi Ito “said he did not make the decision to accept Epstein’s funding on his own, but had asked many advisors to weigh in and had received a full due-diligence review from the university.”
-   - The site classes this as: documented activity.
+8. (Row M-32) MIT Technology Review reported that at a meeting at the Media Lab on 4 September 2019 Joi Ito “said he did not make the decision to accept Epstein’s funding on his own, but had asked many advisors to weigh in and had received a full due-diligence review from the university.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own account, in the magazine’s paraphrase, from a journalist who attended the meeting; it is not a finding that a review took place, and the article does not say what the review consisted of or who the advisors were. The article adds: “Many more of his advisors, he said, encouraged him to proceed than cautioned against it.” The magazine is published by MIT, and the article says he was then on its board. The article’s main subject is a person this site does not name; nothing it says about him is used.
    - Source: Article of 5 September 2019 reporting a meeting at the MIT Media Lab on 4 September 2019 (headline not reproduced) (MIT Technology Review, 2019)
 
-9. MIT Technology Review quoted Joi Ito at a meeting at the Media Lab on 4 September 2019: “I’m part of the problem when I thought I was part of the solution,”. The Tech, reporting his resignation on 7 September 2019, quoted his email to the Media Lab: “I want to thank you for … allowing me begin to try to make amends,”.
-   - The site classes this as: documented activity.
+9. (Row M-36) MIT Technology Review quoted Joi Ito at a meeting at the Media Lab on 4 September 2019: “I’m part of the problem when I thought I was part of the solution,”. The Tech, reporting his resignation on 7 September 2019, quoted his email to the Media Lab: “I want to thank you for … allowing me begin to try to make amends,”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own words, as the two outlets quoted them. The omission in the second quotation is The Tech’s; neither the email nor a recording of the meeting was read. The Tech wrote on 21 August 2019 that he and a colleague “declined The Tech’s requests for further comment”, and on 7 September 2019 that he “did not immediately respond to The Tech’s request for comment”. MIT Technology Review wrote on 7 September 2019 that he, a development official and MIT “did not immediately respond to direct requests for comment”. His account of how the decision was made is at M-32.
    - Sources: Article of 5 September 2019 reporting a meeting at the MIT Media Lab on 4 September 2019 (headline not reproduced) (MIT Technology Review, 2019); Media Lab Director Joi Ito resigns after efforts to hide his ties with Epstein are revealed (The Tech (MIT), 2019) https://thetech.com/2019/09/07/joi-ito-resigns; Two academics to leave Media Lab over Epstein ties (The Tech (MIT), 2019) https://thetech.com/2019/08/21/academics-leave-media-lab-epstein-ties; Joi Ito, director of MIT Media Lab, resigns over ties to Jeffrey Epstein (MIT Technology Review, 2019) https://www.technologyreview.com/2019/09/07/133122/joi-ito-mit-media-lab-resignation-jeffrey-epstein-sex-abuse-donation/
 
-These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
+The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -98,7 +102,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

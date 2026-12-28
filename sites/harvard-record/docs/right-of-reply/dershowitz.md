@@ -8,7 +8,7 @@
 
 **Role on the site:** Current and former Harvard faculty  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Harvard Law School professor emeritus who was Epstein’s lawyer; named only for what the Crimson reported from the released emails, for a congressional request for his testimony in that capacity, and for what he told the Crimson in 2003 and 2018, and the Boston Globe in 2019, about Epstein and Harvard, and the New York Post in 2026 about having represented Epstein.
+The site gives this reason:
+
+> Harvard Law School professor emeritus who was Epstein’s lawyer; named only for what the Crimson reported from the released emails, for a congressional request for his testimony in that capacity, and for what he told the Crimson in 2003 and 2018, and the Boston Globe in 2019, about Epstein and Harvard, and the New York Post in 2026 about having represented Epstein.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#dershowitz, summarizes the record as follows:
 
 > The Crimson reported messages with Epstein as late as spring 2019, largely forwarded articles. The House Oversight Committee asked him in June 2026 to sit for an interview; in July 2026 he said his attorneys had told him he could not legally testify. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by that committee. The Crimson described him in 2003 as Epstein’s friend, reported that Epstein had introduced him to Stephen Kosslyn, with whom he then taught a course, and quoted him as saying of the 2003 gift, which he said Epstein had been “very anxious” to make anonymously, that “the school put some pressure on him to do it”; the article presents this as pressure to make the gift public. The Crimson reported in July 2025 that he said he “very possibly” sent Epstein a birthday card in 2003 but had “no recollection of it.”
 
@@ -38,7 +40,7 @@ It also states what the record does not say:
 
 > His 2003 remarks were made three years before the 2006 charges. The Crimson has reported that he was never charged with wrongdoing related to Epstein. The Crimson reported on 11 February 2026 that Harvard’s review had until recently been limited to documents released in November 2025, and that those documents detailed ties between Epstein and him. The sources checked record no finding by Harvard concerning him. An open review is not a finding. The sources searched to 27 December 2026 do not report that an interview has taken place (latest report: 1 September 2026). A request to testify is not an accusation. The latest sources read about the committee, dated 10 November and 25 December 2026, do not report one. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry. Maxwell’s statement about how he met Epstein is her account in a proffer interview, untested, and is not a finding of this site; nothing else she said about him is used. No response from him to the interview is recorded in the sources read.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > He told the Crimson in December 2018: “None of us ever, ever suspected that he had any connection with anybody underage.” In an interview for the Crimson’s article of November 2025 on the released emails he said his personal relationship with Epstein ended after the 2007 plea agreement: “Epstein and I did not get along personally after I represented him and helped get the deal.” The same article reported that he said he and Epstein had not spoken in the months leading up to Epstein’s death. He told the Crimson in June 2026 that he was “happy to appear” before the committee, though scheduled to be away on the date proposed. The Crimson reported on 18 July 2026 that he said his attorneys had told him he could not legally testify, and that he said he remained eager to testify. He told the Boston Globe in June 2026: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” Of the birthday album, the Crimson reported that he had said he “very possibly” sent Epstein a card but had “no recollection of it”, that he had added that he was unaware at the time of any crimes Epstein had committed, and that he did not respond to its request for comment in September 2025. CNN wrote on 9 September 2025 that he told the Wall Street Journal, of a letter bearing his name in the album: “It’s been a long time and I don’t recall the content of what I may have written.” That reply is relayed by CNN; the Journal’s article was not read. On the seminars and his professional relationship, he told the Boston Globe in July 2019 that the seminars at One Brattle Square were “very intellectual, very academic”, and: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.” The Crimson wrote on 3 May 2023 that he was one of two professors who “have said publicly they regret their association with Epstein.” That is the Crimson’s own sentence; it does not quote him or say when or where he said so. The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that he was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.” That was after the Crimson’s sentence of 2023; the recording was not checked. The Crimson reported that he could not be reached for comment on 31 July 2006.
 
@@ -48,72 +50,74 @@ Separately, under the heading “An untested account (Maxwell interview, 2025)�
 
 ## The individual statements and their sources
 
-1. In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-22 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row H-22) In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.
    - Sources: House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/
 
-2. The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
-   - The site classes this as: documented activity.
+2. (Row H-25) The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A request and a reply. The sources checked do not report that an interview has taken place (H-22).
    - Source: Dershowitz: House committee asks attorney to testify about Epstein (The Boston Globe, 2026) https://www.bostonglobe.com/2026/06/16/nation/dershowitz-house-committee-testimony-epstein/
 
-3. The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.
-   - The site classes this as: documented activity.
+3. (Row N-19) The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: He appears on the page only in his capacity as Epstein’s former lawyer. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any finding by Harvard concerning him. An open review is not a finding.
    - Source: Jeffrey Epstein Ridiculed Lawyer Alan Dershowitz in Private, New Emails Show (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/epstein-dershowitz-emails/
 
-4. On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”.
-   - The site classes this as: documented activity.
+4. (Row N-20) On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. The sources searched to 27 December 2026 do not report that an interview has taken place (latest report: 1 September 2026). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report one.
    - Sources: Dershowitz Asked to Testify Before House Oversight Committee in July on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/; [Article of 1 September 2026, cited only for two sentences about the date of Alan Dershowitz’s appearance before the House Oversight Committee] (The Guardian, 2026)
 
-5. The Crimson reported on 10 September 2025 that the House Oversight Committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, and that Martin Nowak, Alan Dershowitz and Stephen Kosslyn were listed in its table of contents, with letters bearing their signatures.
-   - The site classes this as: documented activity.
+5. (Row N-23) The Crimson reported on 10 September 2025 that the House Oversight Committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, and that Martin Nowak, Alan Dershowitz and Stephen Kosslyn were listed in its table of contents, with letters bearing their signatures.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The headline says the notes were “Apparently Signed”. Contributing to a birthday album in 2003 is not evidence of wrongdoing. The site does not describe any entry. The Crimson wrote of four of the people it named, these three among them, that “None of the four responded to requests for comment”; Dershowitz had said earlier that he “very possibly” sent a card but had “no recollection of it”. A Harvard spokesperson did not respond.
    - Source: Epstein’s Birthday Album Includes Notes Apparently Signed by Harvard Faculty, Administrators (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/9/10/epstein-birthday-album/
 
-6. The Crimson reported in May 2003 that Epstein had wanted the 2003 gift to be anonymous: Alan Dershowitz said he “was very anxious to make this donation anonymously” and that “the school put some pressure on him to do it”, words the article follows with an account of a public donation; an unnamed “source familiar with the donation” said Mr Summers told Epstein a public donation would be in the best interest of the program; and an unnamed “University source” described it as “a general gift with no provisions of any kind in the terms.”
-   - The site classes this as: documented activity.
+6. (Row B-30) The Crimson reported in May 2003 that Epstein had wanted the 2003 gift to be anonymous: Alan Dershowitz said he “was very anxious to make this donation anonymously” and that “the school put some pressure on him to do it”, words the article follows with an account of a public donation; an unnamed “source familiar with the donation” said Mr Summers told Epstein a public donation would be in the best interest of the program; and an unnamed “University source” described it as “a general gift with no provisions of any kind in the terms.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Rests on a friend of Epstein and two unnamed sources in one article. The Crimson wrote that University officials did not return repeated calls and that Epstein declined to comment; it records no comment from Mr Summers. The gift agreement was not seen.
    - Source: Mogul Donor Gives Harvard More Than Money (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/
 
-7. Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
-   - The site classes this as: documented activity.
+7. (Row B-31) Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes, and the 2003 articles do not say that any of these people knew of them. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
    - Sources: Magnate Donates $30M to Sciences (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/2/7/magnate-donates-30m-to-sciences-an/; Mogul Donor Gives Harvard More Than Money (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/; People in the News: Jeffrey E. Epstein (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/6/5/people-in-the-news-jeffrey-e/; Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/; Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/; Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/; Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/; Les Wexner Says He Is ‘Appreciative’ Harvard Will Keep His Name on HKS Building (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/19/wexner-reacts-to-no-denaming/
 
-8. Alan Dershowitz told the Boston Globe in July 2019 that Epstein had hosted lunches and seminars at One Brattle Square, which he sometimes attended and described as “very intellectual, very academic”, and said: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
-   - The site classes this as: documented activity.
+8. (Row B-40) Alan Dershowitz told the Boston Globe in July 2019 that Epstein had hosted lunches and seminars at One Brattle Square, which he sometimes attended and described as “very intellectual, very academic”, and said: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own statements about the seminars and about his professional relationship with Epstein, as the Globe quoted them. Nothing else in the article about him is used.
    - Source: How Jeffrey Epstein made himself into a ‘Harvard man’ (The Boston Globe, 2019) https://www.bostonglobe.com/metro/2019/07/11/how-jeffrey-epstein-made-himself-into-harvard-man/m672RjwFJFwWOVzF9WRNjO/story.html
 
-9. In an untested account given in a 2025 proffer interview, Ghislaine Maxwell, asked whether Alan Dershowitz knew Epstein, said: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually.” She then said she thought they met through a mutual acquaintance, and, asked why she thought so, said: “Because it just popped into my head.”
-   - The site classes this as: stated intent or allegation.
+9. (Row X-17) In an untested account given in a 2025 proffer interview, Ghislaine Maxwell, asked whether Alan Dershowitz knew Epstein, said: “I know that he was Epstein’s lawyer. I don’t know if they had any relationship prior to that. I don’t remember. Oh, I do actually.” She then said she thought they met through a mutual acquaintance, and, asked why she thought so, said: “Because it just popped into my head.”
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: Her account in a proffer interview; untested. The grade describes the document, a transcript published by the Justice Department, not the truth of what she says. Day 1, pp. 155 to 156. The acquaintance is not named on this site. Nothing else she said about him is used. The Crimson reported in 2003 that he said he met Epstein through “mutual friends.” No response from him to the interview is recorded in the sources read.
    - Sources: Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; Mogul Donor Gives Harvard More Than Money (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/
 
-10. Second-hand as to the Wall Street Journal’s report, which was not read: the Crimson reported on 18 July 2025 that the Journal had named Harvard affiliates among those who sent letters for the album, and stated of its own basis: “Reporters from the Journal reviewed the album containing Epstein’s birthday letters but did not publish images. The Crimson has not reviewed any of its contents.”
-   - The site classes this as: documented activity.
+10. (Row X-21) Second-hand as to the Wall Street Journal’s report, which was not read: the Crimson reported on 18 July 2025 that the Journal had named Harvard affiliates among those who sent letters for the album, and stated of its own basis: “Reporters from the Journal reviewed the album containing Epstein’s birthday letters but did not publish images. The Crimson has not reviewed any of its contents.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Journal’s article was not read, and nothing either newspaper says about the content of any letter is repeated. The Crimson reported that Professor Dershowitz said he “very possibly” sent a birthday card but had “no recollection of it.”, and that Mr Wexner “could not be reached for comment” and had previously said he “severed all ties with Epstein in 2007 and never spoke with him again.” Contributing to a birthday album is not evidence of wrongdoing.
    - Source: Prominent Harvard Affiliates Sent Birthday Letters to Jeffrey Epstein, WSJ Reports (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/7/19/harvard-affiliates-epstein-album/
 
-11. Second-hand, as relayed by CNN on 9 September 2025 in an article it labels analysis: Alan Dershowitz told the Wall Street Journal, of a letter bearing his name in the birthday album released that week: “It’s been a long time and I don’t recall the content of what I may have written.”
-   - The site classes this as: documented activity.
+11. (Row N-36) Second-hand, as relayed by CNN on 9 September 2025 in an article it labels analysis: Alan Dershowitz told the Wall Street Journal, of a letter bearing his name in the birthday album released that week: “It’s been a long time and I don’t recall the content of what I may have written.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Second-hand: CNN relays the Journal, whose article was not read. Contributing to a birthday album in 2003 is not evidence of wrongdoing, and the site does not describe any entry. What he told the Crimson earlier, that he “very possibly” sent a card but had “no recollection of it”, is at N-23.
    - Source: 5 takeaways from the new Epstein documents (CNN, 2025) https://www.cnn.com/2025/09/09/politics/new-epstein-documents-takeaways
 
-12. The Crimson wrote on 3 May 2023 that Alan Dershowitz was one of two professors who “have said publicly they regret their association with Epstein.”
-   - The site classes this as: documented activity.
+12. (Row N-43) The Crimson wrote on 3 May 2023 that Alan Dershowitz was one of two professors who “have said publicly they regret their association with Epstein.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Crimson’s own sentence; it does not quote him or say when or where he said so. The other professor is not named on this site. The Crimson reported that he could not be reached for comment on 31 July 2006. What he told the Crimson in November 2025 is at N-19.
    - Sources: Jeffrey Epstein Met With Harvard Professor Martin Nowak and Noam Chomsky in 2015 in Harvard Office (The Harvard Crimson, 2023) https://www.thecrimson.com/article/2023/5/3/epstein-nowak-chomsky-meeting-2015/; Billionaire Harvard Donor Arrested For Soliciting Prostitutes (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/7/31/billionaire-harvard-donor-arrested-for-soliciting/
 
-13. The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that Alan Dershowitz was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.”
-   - The site classes this as: documented activity.
+13. (Row N-45) The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that Alan Dershowitz was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own view, given in 2026 and recorded as what he said. The article was read as carried by AOL; the Post’s own page was not read and the recording was not checked. It was given after the Crimson’s sentence of 2023, which is at N-43. The Crimson has reported that he was never charged with wrongdoing related to Epstein.
    - Source: [Article of 6 May 2026 about the newspaper’s podcast interview with Alan Dershowitz, cited only for his answer about having represented Epstein] (New York Post, 2026)
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/ghislaine-maxwell/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/ghislaine-maxwell/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -122,7 +126,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-The employer in 2014 of the physician who sent the June 2014 invoice.
+The site gives this reason:
+
+> The employer in 2014 of the physician who sent the June 2014 invoice.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#massachusetts-general-hospital, summarizes the record as follows:
 
 > CNN reports that the hospital “has no record of approving” him for studies described in the emails.
 
@@ -40,12 +42,14 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as G-05 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row G-05) CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”. CNN states that he “is not accused of any wrongdoing”.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-medical-school/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-medical-school/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -55,6 +59,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

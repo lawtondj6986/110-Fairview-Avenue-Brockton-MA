@@ -8,7 +8,7 @@
 
 **Role on the site:** Current and former Harvard faculty  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Professor of physics whose contact with Epstein the Crimson reported from the January 2026 Justice Department release.
+The site gives this reason:
+
+> Professor of physics whose contact with Epstein the Crimson reported from the January 2026 Justice Department release.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#randall, summarizes the record as follows:
 
 > The Crimson reported emails, calls and meetings over nearly a decade, continuing after 2008, and that documents indicate a brief visit to Epstein’s island and a flight on his aircraft on 30 November 2014. The Crimson noted that her statement did not address the 2014 flight.
 
@@ -38,23 +40,25 @@ It also states what the record does not say:
 
 > The Crimson reported on 11 February 2026 that a spokesperson confirmed Harvard’s review would cover professors shown in the released files to have corresponded with Epstein, and it names her among those whose correspondence the files include. The sources checked record no accusation of wrongdoing, and no finding by Harvard concerning her. An open review is not a finding.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > She wrote to the Crimson: “I am appalled by the full extent of allegations against him and deeply regret maintaining contact.” She wrote that she was introduced to him in 2004 at a dinner hosted by her then literary agent. The Boston Globe reported on 4 February 2026 that in a further statement she said she never received any research funding from Epstein, and quoted her: “I am appalled by the crimes that were revealed and the terrible harm he caused his victims,” and: “I deeply regret maintaining contact.”
 
 ## The individual statements and their sources
 
-1. The Crimson reported on 1 February 2026, from the Justice Department release, that Professor Lisa Randall’s contact with Epstein spanned nearly a decade and continued after 2008, and that documents indicate a brief visit to his island and a flight on his aircraft on 30 November 2014; she said she deeply regrets maintaining contact.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as N-18 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row N-18) The Crimson reported on 1 February 2026, from the Justice Department release, that Professor Lisa Randall’s contact with Epstein spanned nearly a decade and continued after 2008, and that documents indicate a brief visit to his island and a flight on his aircraft on 30 November 2014; she said she deeply regrets maintaining contact.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Crimson noted that her statement did not address the 2014 flight. The Boston Globe reported on 4 February 2026 that she said she never received any research funding from Epstein. No source checked records any finding by Harvard concerning her, or any accusation of wrongdoing.
    - Sources: Harvard Professor Lisa Randall Maintained Years of Contact with Epstein, Flew on Jet (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/1/lisa-randall-epstein-ties/; Harvard professor Lisa Randall corresponded with Epstein, docs show (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/04/metro/harvard-epstein-docs-lisa-randall-emails/
 
-2. Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 11 June 2026.
-   - The site classes this as: documented activity.
+2. (Row N-21) Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 11 June 2026.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: No findings from the review appear in the sources checked.
    - Sources: Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/; Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/
 
-These statements appear on: https://harvard-public-record.vercel.app/document-releases/
+The matters above are set out on: https://harvard-public-record.vercel.app/document-releases/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -63,7 +67,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

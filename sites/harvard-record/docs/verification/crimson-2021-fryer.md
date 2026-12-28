@@ -46,7 +46,7 @@ Caveat that must travel with it: As the Crimson reported. No source read reports
 
 **1. /campus-safety/**
 
-> He returned to teaching and research in July 2021, barred from advisory or supervisory roles for a further two years. In a statement shared with his department he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply”.
+> He returned to teaching and research in July 2021, barred from advisory or supervisory roles for a further two years. In a statement shared with his department he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply”. The Crimson reported that he wrote that he had “proposed a plan to both make amends and ensure this never happens again” and that he had also apologised to the complainants separately.
 
 - [ ] Supported by the document as written.
 

@@ -8,7 +8,7 @@
 
 **Role on the site:** Donors  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-A donor to Harvard’s school of public health, named by the Crimson and Harvard Magazine among donors appearing in the 2026 release.
+The site gives this reason:
+
+> A donor to Harvard’s school of public health, named by the Crimson and Harvard Magazine among donors appearing in the 2026 release.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#chan, summarizes the record as follows:
 
 > The Crimson reports that a Harvard professor introduced him to Epstein in November 2016 about a proposed Tsinghua University branch in Boston and that a lunch was arranged for December 2016. The plans never materialised.
 
@@ -38,23 +40,25 @@ It also states what the record does not say:
 
 > One outlet. The record does not show that the lunch took place, or any gift, payment or business between him and Epstein. The Crimson does not report any wrongdoing by him. The sources read do not report that Harvard has said he is within its review.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > He did not immediately respond to the Crimson’s request for comment on 30 January 2026. The sources checked record no later statement.
 
 ## The individual statements and their sources
 
-1. On 11 February 2026 a Harvard spokesperson confirmed that the University’s Epstein review would expand to include major donors identified in the Justice Department records; Harvard did not say which donors are covered.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as P-01 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row P-01) On 11 February 2026 a Harvard spokesperson confirmed that the University’s Epstein review would expand to include major donors identified in the Justice Department records; Harvard did not say which donors are covered.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Crimson and Harvard Magazine, not Harvard, name Andrew Farkas, Leslie Wexner and Gerald Chan. Being named is not a statement that Harvard is reviewing that person. No findings published.
    - Sources: Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; Harvard’s Epstein Probe Widened (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/harvard-epstein-probe-donors
 
-2. The Crimson reported, from Justice Department emails, that in November 2016 a Harvard mathematics professor introduced Gerald Chan to Epstein about a proposed Boston-area branch of Tsinghua University and that the two arranged a lunch for December 2016; the plans never materialised.
-   - The site classes this as: documented activity.
+2. (Row P-12) The Crimson reported, from Justice Department emails, that in November 2016 a Harvard mathematics professor introduced Gerald Chan to Epstein about a proposed Boston-area branch of Tsinghua University and that the two arranged a lunch for December 2016; the plans never materialised.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. One outlet. Chan did not immediately respond to the Crimson’s request on 30 January 2026; no later statement was found.
    - Sources: Jeffrey Epstein, Gerald Chan Coordinated on Proposed Tsinghua University Campus in Boston (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/1/31/epstein-chan-proposed-tsinghua-campus/; Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/
 
-These statements appear on: https://harvard-public-record.vercel.app/donors-and-community/
+The matters above are set out on: https://harvard-public-record.vercel.app/donors-and-community/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -63,7 +67,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

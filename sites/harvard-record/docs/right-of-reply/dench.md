@@ -8,7 +8,7 @@
 
 **Role on the site:** Named as sources or for an official role  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Dean of the Graduate School of Arts and Sciences in 2021, quoted on the reviews page on the revised procedure for Visiting Fellow appointments.
+The site gives this reason:
+
+> Dean of the Graduate School of Arts and Sciences in 2021, quoted on the reviews page on the revised procedure for Visiting Fellow appointments.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#dench, summarizes the record as follows:
 
 > The Crimson reported that she told a faculty meeting on 4 May 2021: “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean”.
 
@@ -40,12 +42,14 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. The Crimson reported that at the same meeting the Dean of the Graduate School of Arts and Sciences, Emma Dench, said of Visiting Fellow appointments: “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean, and the GSAS Dean may consult with other faculty as the Dean deems appropriate,”.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-37 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row H-37) The Crimson reported that at the same meeting the Dean of the Graduate School of Arts and Sciences, Emma Dench, said of Visiting Fellow appointments: “Those safeguards are now in place, so any requested exceptions to the written policy must be personally reviewed and decided by the GSAS Dean, and the GSAS Dean may consult with other faculty as the Dean deems appropriate,”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: This is the Dean’s description as the Crimson reported it; the written policy was not read.
    - Sources: Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/; Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -55,6 +59,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

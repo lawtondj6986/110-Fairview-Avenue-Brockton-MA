@@ -8,7 +8,7 @@
 
 **Role on the site:** Named only on the campus-safety page; no source connects them with Jeffrey Epstein  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-No source read connects him with Jeffrey Epstein; he is named only on the campus-safety page. Former Harvard government professor whose case led to an external review of how the University handles sexual harassment.
+The site gives this reason:
+
+> No source read connects him with Jeffrey Epstein; he is named only on the campus-safety page. Former Harvard government professor whose case led to an external review of how the University handles sexual harassment.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#dominguez, summarizes the record as follows:
 
 > On 9 May 2019 Harvard announced a finding that he “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades.” His emeritus status was removed and he was disinvited from the campus. Harvard Magazine reported that he had announced his retirement in March 2018, after the Chronicle of Higher Education published accusations against him.
 
@@ -38,23 +40,25 @@ It also states what the record does not say:
 
 > No source read connects him to Jeffrey Epstein; he is on the campus-safety page because his case led to the external review described there.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > Harvard Magazine’s article of 9 May 2019 records no response from him. The Chronicle’s articles could not be opened, and any response he gave there is not recorded here. The Crimson reported on 14 September 2022 that he “did not respond immediately to requests for comment”, and on 25 May 2023 that he “did not respond to multiple requests for comment.”
 
 ## The individual statements and their sources
 
-1. On 9 May 2019 Harvard announced a finding that Jorge Domínguez “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades,” and removed his emeritus status.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as S-06 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row S-06) On 9 May 2019 Harvard announced a finding that Jorge Domínguez “engaged in unwelcome sexual conduct toward several individuals, on multiple occasions over a period spanning nearly four decades,” and removed his emeritus status.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Harvard Magazine’s article of 9 May 2019 records no response from him. The Chronicle of Higher Education’s 2018 articles could not be opened, and any response he gave there is not recorded. No source read reports any connection between him and Jeffrey Epstein.
    - Source: Jorge Domínguez Loses Emeritus Status (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/05/jorge-dom-nguez-loses-emeritus-status
 
-2. Releasing the External Review Committee’s report in February 2021, Harvard’s president accepted its recommendations and apologised for the University’s failure to enforce a 1983 sanction; the Crimson reported that the review found a “permissive culture regarding sexual harassment.”
-   - The site classes this as: documented activity.
+2. (Row S-07) Releasing the External Review Committee’s report in February 2021, Harvard’s president accepted its recommendations and apologised for the University’s failure to enforce a 1983 sanction; the Crimson reported that the review found a “permissive culture regarding sexual harassment.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The committee’s report itself has not been checked; this rests on the president’s letter and the Crimson’s account.
    - Sources: Report of the External Review Committee to Review Sexual Harassment at Harvard University (Harvard University, Office of the President, 2021) https://www.harvard.edu/president/news/2021/report-of-the-external-review-committee-to-review-sexual-harassment/; One Year After an External Review into Sexual Harassment at Harvard, Three Recommendations Remain Unfulfilled (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/3/11/dominguez-nine-recommendations-update
 
-These statements appear on: https://harvard-public-record.vercel.app/campus-safety/
+The matters above are set out on: https://harvard-public-record.vercel.app/campus-safety/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -63,7 +67,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

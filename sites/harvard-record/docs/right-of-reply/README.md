@@ -9,7 +9,8 @@ One draft per person or body named on the site. The launch checklist requires th
 person is offered a reply, or that a decision not to write is recorded with the reason.
 
 Order of work: verify the sources first (`npm run verify:build`), regenerate these drafts, then review
-each letter, find a direct private address, and send. People named only as recipients of a gift should be
+each letter, find a press office, a published professional address or a representative on record, and send.
+People named only as recipients of a gift should be
 written to as carefully as anyone else: the letter tells them exactly how little the site says.
 
 | Name | Role | Letter | Status |
@@ -42,7 +43,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Robert Garcia | Named as sources or for an official role | [draft](garcia.md) | Statements verified. Ready to review and send. |
 | Bill Gates | Donors | [draft](gates.md) | Statements verified. Ready to review and send. |
 | Claudine Gay | Harvard officers and staff | [draft](gay.md) | Statements verified. Ready to review and send. |
-| David R. Gergen | Named as sources or for an official role | [draft](gergen.md) | Statements verified. Ready to review and send. |
+| David R. Gergen | Named as sources or for an official role | none | Deceased (the Crimson, 18 June 2026: he “died last July”). No letter is drafted. |
 | Goodwin Procter | Institutions | [draft](goodwin-procter.md) | Statements verified. Ready to review and send. |
 | Harvard Graduate Council | Institutions | [draft](graduate-council.md) | Statements verified. Ready to review and send. |
 | Harvard University | Institutions | [draft](harvard.md) | Statements verified. Ready to review and send. |
@@ -68,7 +69,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Lisa J. Randall | Current and former Harvard faculty | [draft](randall.md) | Statements verified. Ready to review and send. |
 | Jamie Raskin | Named as sources or for an official role | [draft](raskin.md) | Statements verified. Ready to review and send. |
 | L. Rafael Reif | People at other institutions | [draft](reif.md) | Statements verified. Ready to review and send. |
-| Henry A. Rosovsky | Harvard officers and staff | [draft](rosovsky.md) | Statements verified. Ready to review and send. |
+| Henry A. Rosovsky | Harvard officers and staff | none | Deceased (2022, as his entry records). No letter is drafted. |
 | Neil L. Rudenstine | Harvard officers and staff | [draft](rudenstine.md) | Statements verified. Ready to review and send. |
 | Michael D. Smith | Harvard officers and staff | [draft](smith.md) | Statements verified. Ready to review and send. |
 | Southern Trust Company | Institutions | [draft](southern-trust.md) | Statements verified. Ready to review and send. |
@@ -81,8 +82,5 @@ written to as carefully as anyone else: the letter tells them exactly how little
 
 ## Decisions not to write
 
-Record here anyone you decide not to contact, and why.
-
-| Name | Reason | Decided by | Date |
-|---|---|---|---|
-| | | | |
+Record in `docs/progress/` anyone you decide not to contact, with the reason and the date, and keep there the
+record of each letter sent. This folder is cleared each time the drafts are regenerated, so notes made in it are lost.

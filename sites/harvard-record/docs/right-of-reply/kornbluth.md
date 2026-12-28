@@ -8,7 +8,7 @@
 
 **Role on the site:** Named as sources or for an official role  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-President of MIT in 2026, quoted on the comparison page on whether MIT had opened a new review.
+The site gives this reason:
+
+> President of MIT in 2026, quoted on the comparison page on whether MIT had opened a new review.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#kornbluth, summarizes the record as follows:
 
 > The Tech reported that she said on 11 February 2026 that the administration was not then running an internal investigation into the newly released files and that it was “premature to say how we’re going to proceed”.
 
@@ -40,12 +42,14 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. The Tech reported that MIT’s president, Sally Kornbluth, said in an interview on 11 February 2026 that the Institute’s administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-11 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row M-11) The Tech reported that MIT’s president, Sally Kornbluth, said in an interview on 11 February 2026 that the Institute’s administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A statement of the position as of 11 February 2026. She said it was “premature to say how we’re going to proceed” and declined to comment on individual cases. The sources read report no later decision by MIT.
    - Source: MIT to “monitor” the release of Epstein files before probe decision, President Kornbluth says (The Tech (MIT), 2026) https://thetech.com/2026/02/19/kornbluth-interview-02-11-26
 
-These statements appear on: https://harvard-public-record.vercel.app/comparison/
+The matters above are set out on: https://harvard-public-record.vercel.app/comparison/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -55,6 +59,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

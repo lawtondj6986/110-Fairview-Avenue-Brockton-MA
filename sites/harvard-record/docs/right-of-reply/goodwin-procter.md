@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-The law firm MIT retained in September 2019 to investigate Epstein’s interactions with MIT; its report is the basis of MIT’s 2020 news release.
+The site gives this reason:
+
+> The law firm MIT retained in September 2019 to investigate Epstein’s interactions with MIT; its report is the basis of MIT’s 2020 news release.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#goodwin-procter, summarizes the record as follows:
 
 > MIT’s president wrote on 9 September 2019 that MIT had retained the firm “to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” This site read MIT’s news release about the firm’s report, not the report itself. The Tech reported that at MIT’s faculty meeting of 18 September 2019 faculty members “raised concerns about previous close connections between MIT and the firm Goodwin Procter”; it gave no detail of them (row M-30). A reported concern is not a finding. MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.”
 
@@ -38,43 +40,45 @@ It also states what the record does not say:
 
 > Nothing about its individual lawyers is stated on this site. The Tech reported in February 2026 that the report does not mention a 2017 donation to the Prajnopaya Institute (row M-12); that is The Tech’s statement about the report, which was not read.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > Of Professor Lloyd’s dispute of its finding, the firm said in a statement MIT released that while he “disagrees with the report, we are fully confident the findings in the report are consistent with the evidence and information that we collected, including from Professor Lloyd.” The Tech reported on 26 September 2019, in an article on the investigation, that the firm declined its request for comment.
 
 ## The individual statements and their sources
 
-1. MIT’s news release says the 2020 review found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, the earliest being $100,000 in 2002.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-01 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row M-01) MIT’s news release says the 2020 review found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, the earliest being $100,000 in 2002.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Read from MIT’s news release about the Goodwin Procter report, not from the report itself.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
 
-2. Seth Lloyd disputed the Goodwin Procter report’s finding about him: The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false” and that MIT knew the donor was Epstein and approved the donation with that knowledge.
-   - The site classes this as: documented activity.
+2. (Row M-10) Seth Lloyd disputed the Goodwin Procter report’s finding about him: The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false” and that MIT knew the donor was Epstein and approved the donation with that knowledge.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own statement, read through two news reports; the post itself was not read. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. Goodwin Procter said, in a statement MIT released, that while he “disagrees with the report, we are fully confident the findings in the report are consistent with the evidence and information that we collected, including from Professor Lloyd.” For the later faculty panel, see M-09.
    - Sources: Seth Lloyd denies he hid Epstein’s identity from MIT, says he followed MIT policies (The Tech (MIT), 2020) https://thetech.com/2020/01/23/seth-lloyd-report-comments; Seth Lloyd Pushes Back on MIT’s Epstein Report (Inside Higher Ed, 2020) https://www.insidehighered.com/quicktakes/2020/01/20/seth-lloyd-pushes-back-mits-epstein-report
 
-3. The Tech reported that in 2017 Education Advance, which it describes as a nonprofit funded primarily by Epstein, donated $50,000 to the Prajnopaya Institute, a Buddhist nonprofit founded by MIT’s Buddhist chaplain whose 2017 tax form gave MIT’s address, and that the 2020 Goodwin Procter report does not mention the donation.
-   - The site classes this as: documented activity.
+3. (Row M-12) The Tech reported that in 2017 Education Advance, which it describes as a nonprofit funded primarily by Epstein, donated $50,000 to the Prajnopaya Institute, a Buddhist nonprofit founded by MIT’s Buddhist chaplain whose 2017 tax form gave MIT’s address, and that the 2020 Goodwin Procter report does not mention the donation.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: One outlet. The responses The Tech records: an MIT spokesperson said the institute is not an “MIT entity” and that the chaplain is not an MIT employee; a second chaplain denied that he solicited funding from Epstein and said the $50,000 was returned in 2019 “in its entirety”. The Tech wrote that the denial is contradicted by emails in the Epstein Library. The chaplain had not responded to The Tech at publication. The article also reports that the Media Lab’s then director corresponded with Epstein about donations to the institute; it records no response from him and does not say whether he was asked. Not a gift to MIT on MIT’s account.
    - Source: [Article of 19 February 2026 about MIT’s Buddhist chaplain and a 2017 donation; headline not reproduced because it names him] (The Tech (MIT), 2026)
 
-4. MIT’s president wrote on 9 September 2019: “Last Saturday, we retained the law firm Goodwin Procter to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” He wrote that the firm had been asked to explore all donations received by MIT, including “any donations that may have been received at the direction of Jeffrey Epstein”, and that such an investigation “will take time, on the order of a month.” MIT News reported on 31 October 2019 that the firm had told the Executive Committee of the MIT Corporation that its work in conducting interviews and reviewing documents “is nearly complete”. MIT published the findings on 10 January 2020.
-   - The site classes this as: documented activity.
+4. (Row M-25) MIT’s president wrote on 9 September 2019: “Last Saturday, we retained the law firm Goodwin Procter to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” He wrote that the firm had been asked to explore all donations received by MIT, including “any donations that may have been received at the direction of Jeffrey Epstein”, and that such an investigation “will take time, on the order of a month.” MIT News reported on 31 October 2019 that the firm had told the Executive Committee of the MIT Corporation that its work in conducting interviews and reviewing documents “is nearly complete”. MIT published the findings on 10 January 2020.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: MIT’s own statements about how its review was set up and how it stood on two dates. “Last Saturday” was 7 September 2019. The letter says the firm “will report back to me and to the Executive Committee of the MIT Corporation, MIT’s governing board.” It calls the work “this independent investigation”. The letter is dated by its page’s metadata and printed date; its web address ends in 0910. This row gives the dates and draws nothing from the interval between them.
    - Sources: Letter regarding updates on the Media Lab (MIT News, 2019) https://news.mit.edu/2019/letter-regarding-updates-media-lab-0910; MIT announces updates on fact-finding and reviews of external engagements (MIT News, 2019) https://news.mit.edu/2019/mit-announces-updates-fact-finding-reviews-external-engagements-1031; MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
 
-5. The Tech reported, of MIT’s faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.”
-   - The site classes this as: documented activity.
+5. (Row M-30) The Tech reported, of MIT’s faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The FAQ does not mention the faculty meeting. Nothing else in the article is used. The date is the one printed under the byline.
    - Sources: President Reif addresses ties between MIT and Epstein at faculty meeting (The Tech (MIT), 2019) https://thetech.com/2019/09/19/faculty-meeting-epstein-ties; Letter regarding updates on the Media Lab (MIT News, 2019) https://news.mit.edu/2019/letter-regarding-updates-media-lab-0910; Jeffrey Epstein and MIT: FAQs (MIT News, 2020) https://news.mit.edu/2020/faq-fact-finding-report-jeffrey-epstein-0110
 
-6. The Tech reported on 26 September 2019 that MIT’s president, L. Rafael Reif, said in an interview that the Goodwin Procter investigation was expected to take about six weeks, and that he said: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.”
-   - The site classes this as: documented activity.
+6. (Row M-31) The Tech reported on 26 September 2019 that MIT’s president, L. Rafael Reif, said in an interview that the Goodwin Procter investigation was expected to take about six weeks, and that he said: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His words as The Tech reports them from its own interview; no recording or transcript was read. The expected length is what he said on that date, not a record of how long the investigation took. His next sentence was: “I also feel responsible for the culture of MIT, in that I believe that the culture of MIT to some extent played a role in decision-making,”. The Tech wrote: “Goodwin Procter declined The Tech’s request for comment.”
    - Source: Goodwin Procter investigation discovers letter signed by President Reif (The Tech (MIT), 2019) https://thetech.com/2019/09/26/goodwin-procter-reif-signed-letter
 
-These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
+The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -83,7 +87,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

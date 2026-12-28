@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Leslie Wexner’s foundation, which funded fellowships at Harvard Kennedy School.
+The site gives this reason:
+
+> Leslie Wexner’s foundation, which funded fellowships at Harvard Kennedy School.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#wexner-foundation, summarizes the record as follows:
 
 > It announced in October 2023 that it was ending its 34-year relationship with Harvard over the University’s response to the 7 October 2023 attack on Israel.
 
@@ -40,12 +42,14 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as P-02 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row P-02) Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. The Crimson’s article of July 2026 also says that the Wexner Foundation announced in October 2023 that it was ending its 34-year partnership with the University, and that the foundation said it was doing so over Harvard’s response to the attack on Israel of 7 October 2023 and a student group statement about the violence; the article does not report that decision as related to Epstein.
    - Sources: Les Wexner Gave $100 Million More to Harvard Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/17/wexner-donor-records-uncovered/; Article of 9 February 2020 about Leslie Wexner and his company (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/2/10/wexner-l-brands/
 
-These statements appear on: https://harvard-public-record.vercel.app/donors-and-community/
+The matters above are set out on: https://harvard-public-record.vercel.app/donors-and-community/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -55,6 +59,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

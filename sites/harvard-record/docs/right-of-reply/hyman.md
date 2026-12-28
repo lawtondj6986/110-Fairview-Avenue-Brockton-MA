@@ -8,7 +8,7 @@
 
 **Role on the site:** Harvard officers and staff  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Provost in 2003; reported as a guest at a dinner Epstein attended.
+The site gives this reason:
+
+> Provost in 2003; reported as a guest at a dinner Epstein attended.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#hyman, summarizes the record as follows:
 
 > The Crimson reports he was a faculty guest at the 2 December 2003 dinner at the president’s residence.
 
@@ -38,18 +40,20 @@ It also states what the record does not say:
 
 > Nothing beyond attendance at one dinner.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > The Crimson reported that he said he could not recall the dinner, wrote in a statement that he occasionally saw Epstein at donor receptions but never personally interacted with him, and said he was not interviewed for the 2020 report. It quoted him: “There were good records of my calendar as provost, and I imagine the committee had access to them.”
 
 ## The individual statements and their sources
 
-1. The Crimson reported that guests at a 2 December 2003 dinner with Epstein at the president’s residence included then-Provost Steven Hyman, who said he could not recall the dinner and never personally interacted with Epstein.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as B-17 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row B-17) The Crimson reported that guests at a 2 December 2003 dinner with Epstein at the president’s residence included then-Provost Steven Hyman, who said he could not recall the dinner and never personally interacted with Epstein.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Attendance at a dinner is all that is reported. Dr Hyman said he was not interviewed for the 2020 report.
    - Source: Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
-These statements appear on: https://harvard-public-record.vercel.app/before-2008/
+The matters above are set out on: https://harvard-public-record.vercel.app/before-2008/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -58,7 +62,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

@@ -45,13 +45,19 @@ const { named, roleLabels } = await import('../src/data/named.ts');
 const { claims } = await import('../src/data/claims.ts');
 const { sources } = await import('../src/data/sources.ts');
 const { site } = await import('../src/config.ts');
+const { states } = await import('../src/data/grades.ts');
+const { responseSearchedLine } = await import('../src/lib/named-response.ts');
 
 const slug = (s) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const stateLabel = { intent: 'stated intent or allegation', activity: 'documented activity', verified: 'confirmed by an official finding', none: 'a statement that no record was found' };
+/** Named under another role in the index, but a body and not a person. */
+const BODIES = new Set(['Debra and Leon Black Family Foundation', 'Pablo Torre Finds Out']);
 const byId = new Map(claims.map((c) => [c.id, c]));
 
 /** People who cannot be written to, with the reason recorded in the index instead of a letter. */
-const NO_LETTER = { 'Jeffrey Epstein': 'Deceased (2019). No letter is drafted. Consider whether the estate should be offered a reply on the U.S. Virgin Islands material.' };
+const NO_LETTER = { 'Jeffrey Epstein': 'Deceased (2019). No letter is drafted. Consider whether the estate should be offered a reply on the U.S. Virgin Islands material.',
+  'Henry A. Rosovsky': 'Deceased (2022, as his entry records). No letter is drafted.',
+  'David R. Gergen': 'Deceased (the Crimson, 18 June 2026: he “died last July”). No letter is drafted.',
+};
 
 /** Whether every source behind every claim about this entry has been checked. */
 const verified = (n) => n.claims.every((id) => byId.get(id)?.sources.every((s) => sources[s]?.checked));
@@ -64,7 +70,8 @@ export function draftLetter(n, opts = {}) {
   const preview = (opts.domainLive ?? !PREVIEW_URL) ? null : PREVIEW_ADDRESS;
   const email = opts.correctionsEmail ?? site.correctionsEmail;
   const mine = n.claims.map((id) => byId.get(id)).filter(Boolean);
-  const isBody = n.role === 'institution';
+  const isBody = n.role === 'institution' || BODIES.has(n.name);
+  const searched = responseSearchedLine(n);
   const salutation = isBody ? `To the press office, ${n.name}` : `Dear ${n.name}`;
   // Addresses in the letter are ones the recipient can open today.
   const base = preview ?? site.url;
@@ -81,7 +88,7 @@ export function draftLetter(n, opts = {}) {
     '',
     `**Role on the site:** ${roleLabels[n.role]}  `,
     `**Verification status of the statements below:** ${verified(n) ? 'all sources checked' : 'NOT YET VERIFIED. Do not send.'}  `,
-    `**Send to:** ______________________ (a direct, private address; never a public post)  `,
+    `**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  `,
     `**Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)`,
     '',
     '---',
@@ -107,11 +114,13 @@ export function draftLetter(n, opts = {}) {
     '',
     '## Why your name appears',
     '',
-    n.why,
+    'The site gives this reason:',
+    '',
+    `> ${n.why}`,
     '',
     '## What the site says',
     '',
-    'The site summarizes the record as follows:',
+    `Your entry in the site’s index of people and bodies, ${base}/named/#${slug(n.sort)}, summarizes the record as follows:`,
     '',
     `> ${[n.recordSays, n.recordMore].filter(Boolean).join(' ')}`,
     '',
@@ -119,18 +128,20 @@ export function draftLetter(n, opts = {}) {
     '',
     `> ${n.recordDoesNotSay}`,
     '',
-    ...(n.response ? ['It records this response from you:', '', `> ${n.response}`, ''] : []),
+    ...(n.response || searched ? ['Under the heading “Response” it prints this:', '', `> ${n.response ?? searched}`, ''] : []),
     ...(n.account ? ['Separately, under the heading “An untested account (Maxwell interview, 2025)”, it relays this:', '', `> ${n.account}`, ''] : []),
     '## The individual statements and their sources',
     '',
+    `These are rows of the site’s claim ledger, ${base}/ledger/. A letter and number such as ${n.claims[0]} is the reference of a row there. The classes are explained at ${base}/methodology/.`,
+    '',
     ...mine.flatMap((c, i) => [
-      `${i + 1}. ${c.claim}`,
-      `   - The site classes this as: ${stateLabel[c.state]}.`,
+      `${i + 1}. (Row ${c.id}) ${c.claim}`,
+      `   - The site classes this as: “${states[c.state].label}”.`,
       ...(c.caveat ? [`   - It adds this caveat: ${c.caveat}`] : []),
       `   - Source${c.sources.length > 1 ? 's' : ''}: ${c.sources.map((id) => `${sources[id].title} (${sources[id].publisher}${sources[id].date ? `, ${sources[id].date.slice(0, 4)}` : ''})${sources[id].url ? ` ${sources[id].url}` : ''}`).join('; ')}`,
       '',
     ]),
-    `These statements appear on: ${n.pages.map((p) => `${base}${p}`).join(', ')}`,
+    `The matters above are set out on: ${n.pages.map((p) => `${base}${p}`).join(', ')}`,
     ...(preview ? ['', `After the launch the same pages will be at the same paths under ${site.url}.`] : []),
     '',
     '## What I am asking',
@@ -139,8 +150,10 @@ export function draftLetter(n, opts = {}) {
     '   public source I can check.',
     '2. Is anything missing that a fair account should include?',
     n.response
-      ? '3. Is the response recorded above still your position, and is it accurately stated?'
+      ? '3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.'
       : '3. Would you like a response from you to appear beside these statements? If so, please send the wording.',
+    '',
+    'If you can, please reply by ____________. A reply that comes later will be treated in the same way.',
     '',
     '## What happens to your reply',
     '',
@@ -207,7 +220,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     'person is offered a reply, or that a decision not to write is recorded with the reason.',
     '',
     'Order of work: verify the sources first (`npm run verify:build`), regenerate these drafts, then review',
-    'each letter, find a direct private address, and send. People named only as recipients of a gift should be',
+    'each letter, find a press office, a published professional address or a representative on record, and send.',
+    'People named only as recipients of a gift should be',
     'written to as carefully as anyone else: the letter tells them exactly how little the site says.',
     '',
     '| Name | Role | Letter | Status |',
@@ -216,11 +230,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     '',
     '## Decisions not to write',
     '',
-    'Record here anyone you decide not to contact, and why.',
-    '',
-    '| Name | Reason | Decided by | Date |',
-    '|---|---|---|---|',
-    '| | | | |',
+    'Record in `docs/progress/` anyone you decide not to contact, with the reason and the date, and keep there the',
+    'record of each letter sent. This folder is cleared each time the drafts are regenerated, so notes made in it are lost.',
     '',
   ].join('\n');
   writeFileSync(join(outDir, 'README.md'), index);

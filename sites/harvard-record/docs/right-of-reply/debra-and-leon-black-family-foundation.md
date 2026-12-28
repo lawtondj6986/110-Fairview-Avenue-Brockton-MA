@@ -8,29 +8,31 @@
 
 **Role on the site:** Donors  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
 
-Dear Debra and Leon Black Family Foundation,
+To the press office, Debra and Leon Black Family Foundation,
 
 I am writing on behalf of Harvard Public Record Project, an independent reference site that summarizes what public
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+The site refers to Debra and Leon Black Family Foundation. It is online now at a preview address, https://harvard-public-record.vercel.app,
 ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
 error and to respond. Any response you send for publication will be printed beside the passages it
 concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Donor of a 2018 gift announced by Harvard Kennedy School.
+The site gives this reason:
+
+> Donor of a 2018 gift announced by Harvard Kennedy School.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#debra-and-leon-black-family-foundation, summarizes the record as follows:
 
 > On 18 October 2018 Harvard Kennedy School announced a $7.5 million gift from the foundation for fellowships for U.S. veterans and active duty military members.
 
@@ -40,37 +42,39 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. Harvard Kennedy School’s announcement of the Debra and Leon Black Family Foundation’s 2018 gift of $7.5 million for military and veteran fellowships does not mention Epstein.
-   - The site classes this as: a statement that no record was found.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as D-06 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row D-06) Harvard Kennedy School’s announcement of the Debra and Leon Black Family Foundation’s 2018 gift of $7.5 million for military and veteran fellowships does not mention Epstein.
+   - The site classes this as: “Nothing on record”.
    - It adds this caveat: A statement of absence, and all that the announcement shows. This site found no source connecting the fellowship gift to Epstein. It is a different $7.5 million from the sum in D-01. The statement of Mr Black’s representative printed in Harvard’s 2020 report describes this pledge separately from the gifts in support of Professors Church and Nowak (report, p. 14).
    - Sources: $7.5 Million Gift from Debra and Leon Black Family Foundation to Support U.S. Military and Veteran Fellowship Program (Harvard Kennedy School, 2018) https://www.hks.harvard.edu/announcements/75-million-gift-debra-and-leon-black-family-foundation-support-us-military-and; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-2. Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein introduced to Professor Martin Nowak provided $7.5 million to support his work. It lists four gifts: $500,000 from a foundation on 10 September 2010, and $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015 from Leon and Debra Black or the Black Family Foundation.
-   - The site classes this as: confirmed by an official finding.
+2. (Row D-01) Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein introduced to Professor Martin Nowak provided $7.5 million to support his work. It lists four gifts: $500,000 from a foundation on 10 September 2010, and $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015 from Leon and Debra Black or the Black Family Foundation.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The report says: “Our review did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors. The donors denied that Epstein directed their donations to Harvard.” The four amounts add to $7.5 million. The report names the foundation that gave the first gift; it is not named here. The General Counsel’s cover letter names neither the faculty member nor the donors. Report, pp. 3 and 13.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; 7 things to know about the report on Jeffrey Epstein’s ties to Harvard (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/7-things-know-about-report-jeffrey-epsteins-ties-harvard/; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
 
-3. A footnote of Harvard’s 2020 report says: “We note that public filings indicate that Epstein was a trustee of the Black Foundation through 2012.” It prints the reply of Mr Black’s representative, which says that Epstein was one of seven trustees, that he “resigned as a Trustee of the Foundation in July 2007, at the family’s request”, and that he “played no operational role at the Foundation and never managed or controlled any funds managed by Mr. Black”.
-   - The site classes this as: confirmed by an official finding.
+3. (Row D-16) A footnote of Harvard’s 2020 report says: “We note that public filings indicate that Epstein was a trustee of the Black Foundation through 2012.” It prints the reply of Mr Black’s representative, which says that Epstein was one of seven trustees, that he “resigned as a Trustee of the Foundation in July 2007, at the family’s request”, and that he “played no operational role at the Foundation and never managed or controlled any funds managed by Mr. Black”.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The two statements differ on the date and the report prints both without resolving the difference. The representative’s statement also says Epstein never had discretionary authority to use any funds managed by Mr Black to make charitable donations. The report says its review did not reveal any evidence that Epstein’s money was used for the gifts (D-04). Report, p. 15, footnote 9.
    - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-4. Harvard’s 2020 report says that Leon Black told the review, through a representative, that after Epstein made introductions he met Professors George Church and Martin Nowak to discuss their research. It prints the representative’s statement, which says: “The gifts made in support of Professor Church’s and Professor Nowak’s research were made by Mr. Black. None of the funds were provided by Mr. Epstein and no attempt was made to conceal the source of these gifts.”
-   - The site classes this as: confirmed by an official finding.
+4. (Row D-04) Harvard’s 2020 report says that Leon Black told the review, through a representative, that after Epstein made introductions he met Professors George Church and Martin Nowak to discuss their research. It prints the representative’s statement, which says: “The gifts made in support of Professor Church’s and Professor Nowak’s research were made by Mr. Black. None of the funds were provided by Mr. Epstein and no attempt was made to conceal the source of these gifts.”
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The report says records relating to one of the gifts “included a contemporaneous email from Epstein’s accountant corroborating that the Blacks and the Black Foundation, not Epstein, funded the gift”, and that its review “did not reveal any evidence showing that the Blacks used Epstein’s money to make these donations.” It also says that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (D-10). The amounts and dates are at D-01 and D-02. Report, pp. 13 to 15.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
 
-5. A letter of 17 June 2026 from the ranking member of the House Judiciary Committee asserts that Epstein facilitated $7 million in donations from Leon Black between 2011 and 2015 and that Harvard’s development staff had full knowledge of his involvement and encouraged it.
-   - The site classes this as: stated intent or allegation.
+5. (Row D-07) A letter of 17 June 2026 from the ranking member of the House Judiciary Committee asserts that Epstein facilitated $7 million in donations from Leon Black between 2011 and 2015 and that Harvard’s development staff had full knowledge of his involvement and encouraged it.
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: An assertion in a letter, not a finding. The report prints the statement of Mr Black’s representative that the gifts were made by Mr Black and that none of the funds were provided by Epstein (D-04). The letter cites Harvard’s 2020 report. The report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, which add to $7 million (p. 13). The report also refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), which is not among those three. It says development staff knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so” (p. 15). The phrase “full knowledge” is the letter’s wording, not the report’s. The Crimson reported that a Harvard spokesperson confirmed the University had received the letter and referred to its earlier statements about its continuing review.
    - Sources: Letter to Dr. Alan M. Garber, President, Harvard University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Raskin Slams Harvard’s Epstein Probes, Demands Records From University (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/17/raskin-slams-harvard-epstein-probes/
 
-6. Harvard’s 2020 report says that Epstein’s accountant and other staff “played a role in facilitating the Black donations”, acting as an intermediary between Professors Nowak and Church and the donor. The cover letter says that for one of the two introduced donors the review established that Epstein or his associates helped to facilitate the gift transactions.
-   - The site classes this as: confirmed by an official finding.
+6. (Row D-10) Harvard’s 2020 report says that Epstein’s accountant and other staff “played a role in facilitating the Black donations”, acting as an intermediary between Professors Nowak and Church and the donor. The cover letter says that for one of the two introduced donors the review established that Epstein or his associates helped to facilitate the gift transactions.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, p. 15.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
 
-These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/
+The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -80,6 +84,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

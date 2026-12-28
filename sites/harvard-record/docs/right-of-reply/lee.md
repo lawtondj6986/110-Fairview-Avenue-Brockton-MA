@@ -8,7 +8,7 @@
 
 **Role on the site:** Harvard officers and staff  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Vice President for Alumni Affairs and Development in 2020.
+The site gives this reason:
+
+> Vice President for Alumni Affairs and Development in 2020.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#lee, summarizes the record as follows:
 
 > He was asked to carry the new gift procedures into development practice and co-signed the reply to student groups. Harvard Magazine quoted him in 2020 on the new gift policy’s rule about donors with a family member applying for admission. President Bacow said in May 2021 that fundraising deans across the schools now report to the holder of his office. Harvard’s 2020 report says President Bacow had already directed the leaders of the development staff of most Harvard schools to have a reporting relationship to him (p. 24).
 
@@ -40,27 +42,29 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-11 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row H-11) Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. A dated copy of the guide was not seen.
    - Sources: Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/; Student Groups Call For Increased Transparency in Harvard’s New Gift Policies (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/; Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/
 
-2. The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance.
-   - The site classes this as: documented activity.
+2. (Row H-36) The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: This is President Bacow’s description as the Crimson reported it; the written policies were not read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
    - Sources: Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-3. Harvard Magazine reported in its issue of September and October 2020 that Harvard’s new gift policy states: “Harvard will not accept a gift anonymously that it would not accept publicly. Corporations are not granted anonymity.” It reported that large corporate gifts and naming gifts require Gift Policy Committee review, and quoted Vice President Brian Lee: “[G]ifts will not be solicited from donors and prospective donors who are known to have a family member applying for admission to Harvard.”
-   - The site classes this as: documented activity.
+3. (Row H-38) Harvard Magazine reported in its issue of September and October 2020 that Harvard’s new gift policy states: “Harvard will not accept a gift anonymously that it would not accept publicly. Corporations are not granted anonymity.” It reported that large corporate gifts and naming gifts require Gift Policy Committee review, and quoted Vice President Brian Lee: “[G]ifts will not be solicited from donors and prospective donors who are known to have a family member applying for admission to Harvard.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Quoted from the policy and from a Harvard Gazette interview by Harvard Magazine; neither the policy nor the Gazette article was read.
    - Source: New Harvard gift policy and more (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/08/jhj-news-briefs-so20
 
-4. Harvard’s 2020 report recommended that, when Harvard has determined that it should not accept gifts from a donor, it “also should instruct its faculty and development staff not to ask that donor to solicit funds from others”; that the Faculty of Arts and Sciences require a faculty member recommending a Visiting Fellow to disclose whether the candidate has provided financial support for his work; and that Harvard report its findings about the Program to the Faculty Affairs Office and, for the Program’s Chief Administrative Officer, to the Faculty’s Associate Dean for Human Resources.
-   - The site classes this as: confirmed by an official finding.
+4. (Row H-40) Harvard’s 2020 report recommended that, when Harvard has determined that it should not accept gifts from a donor, it “also should instruct its faculty and development staff not to ask that donor to solicit funds from others”; that the Faculty of Arts and Sciences require a faculty member recommending a Visiting Fellow to disclose whether the candidate has provided financial support for his work; and that Harvard report its findings about the Program to the Faculty Affairs Office and, for the Program’s Chief Administrative Officer, to the Faculty’s Associate Dean for Human Resources.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The report says that where there is a potential conflict of interest, or the candidate has no doctoral degree, the application should be reviewed by a second faculty member. On the Program it says: “accountability for Epstein’s unlimited access must rest in the first instance with PED’s Chief Administrative Officer, and, ultimately, with Nowak”. The recommendations asked the Faculty to determine whether further action should be taken; they are not themselves findings of a policy violation. The Faculty’s 2021 outcome is R-03. The report notes that President Bacow had already given the leaders of the development staff of most Harvard schools a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24). Report, pp. 25 to 27.
    - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -70,6 +74,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

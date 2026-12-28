@@ -8,7 +8,7 @@
 
 **Role on the site:** Named as sources or for an official role  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Ranking Democrat on the House Oversight Committee; CNN described him in December 2026 as its incoming chair.
+The site gives this reason:
+
+> Ranking Democrat on the House Oversight Committee; CNN described him in December 2026 as its incoming chair.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#garcia, summarizes the record as follows:
 
 > He said he wanted Lawrence Summers to testify. CNN reported in November 2026 that, reacting to the committee chair’s report, he criticised the Republicans’ work as “incomplete”, and that he will soon lead the committee. Newsweek, in an article carried by AOL on 15 December 2026, reported that he had released a report on how the committee would continue its investigation in the new Congress; the report was not read. CNN reported on 25 December 2026 that the Justice Department declined to deliver, by 24 December, records about Epstein that he had requested, and that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them. NBC News, in an article carried by AOL on 25 December 2026, reported that the Associate Attorney General wrote in a letter to him that the Department had “not refused to comply with its legal obligations to produce the Epstein files”, and quoted a statement by him: “This Christmas, Trump’s Department of Justice has signaled a clear intent to double down on its illegal White House cover-up”.
 
@@ -40,27 +42,29 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-22 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row H-22) In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.
    - Sources: House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/
 
-2. CNN reported on 10 November 2026 that the chair of the House Oversight Committee had issued a 137-page report on the committee’s 15-month Epstein investigation; CNN’s account of the report does not mention Harvard.
-   - The site classes this as: documented activity.
+2. (Row N-26) CNN reported on 10 November 2026 that the chair of the House Oversight Committee had issued a 137-page report on the committee’s 15-month Epstein investigation; CNN’s account of the report does not mention Harvard.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The report itself was not read. Nothing is inferred from CNN’s account about what the report says or does not say about Harvard. The committee’s ranking Democrat called the work “incomplete.”
    - Source: Outgoing Republican chairman to DOJ and Democrats: Keep investigating Jeffrey Epstein (CNN, 2026) https://www.cnn.com/2026/11/10/politics/outgoing-republican-chairman-jeffrey-epstein-investigation
 
-3. CNN reported on 25 December 2026 that the Justice Department declined to deliver, by 24 December, records about Epstein that Representative Robert Garcia, the incoming chair of the House Oversight Committee, had requested, and that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them. NBC News, in an article carried by AOL on 25 December 2026, reported that the Associate Attorney General wrote in a letter to Garcia that the Department had “not refused to comply with its legal obligations to produce the Epstein files”, and quoted a statement by Garcia: “This Christmas, Trump’s Department of Justice has signaled a clear intent to double down on its illegal White House cover-up”. The Guardian, in an article carried by AOL on 26 December 2026, wrote that “No new files have been uploaded to the Justice Department’s Epstein library since the new law was passed earlier this month”.
-   - The site classes this as: documented activity.
+3. (Row N-35) CNN reported on 25 December 2026 that the Justice Department declined to deliver, by 24 December, records about Epstein that Representative Robert Garcia, the incoming chair of the House Oversight Committee, had requested, and that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them. NBC News, in an article carried by AOL on 25 December 2026, reported that the Associate Attorney General wrote in a letter to Garcia that the Department had “not refused to comply with its legal obligations to produce the Epstein files”, and quoted a statement by Garcia: “This Christmas, Trump’s Department of Justice has signaled a clear intent to double down on its illegal White House cover-up”. The Guardian, in an article carried by AOL on 26 December 2026, wrote that “No new files have been uploaded to the Justice Department’s Epstein library since the new law was passed earlier this month”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The outlets’ accounts of an exchange of letters; the letters were not read. As CNN reports it, the Department’s reply said the files had been available to members of Congress un-redacted for months in a reading room at the Department. One quoted statement from each side is given, as NBC News reports them; each is that side’s characterisation and not a finding. Other remarks each side made about the other are not set out here. The Guardian’s sentence is its own statement as of 26 December 2026. The dates of the NBC News and Guardian articles are the dates AOL posted them; the outlets’ own pages were not read. None of the three articles mentions Harvard.
    - Sources: Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve (CNN, 2026) https://www.cnn.com/2026/12/25/politics/epstein-files-democrats-justice-trump-christmas-eve; New law on Epstein files sparks fight between Democrats and DOJ (NBC News, 2026) https://www.aol.com/articles/law-epstein-files-sparks-fight-195901000.html; Democrats ramp up pressure on DoJ to release additional Epstein documents (The Guardian, 2026) https://www.aol.com/articles/democrats-ramp-pressure-doj-release-172442000.html
 
-4. The Associated Press, in an article carried by AOL on 18 December 2026, reported that the law on the Epstein files enacted over the President’s veto in December 2026 gives state attorneys general, Epstein’s survivors and members of Congress “the right to sue to force compliance”, and that the administration “says it will fight the measure in court”. Reuters reported, in articles carried by AOL on 17 and 18 December 2026, that Epstein victims had sued to slow the release of more files, so that victims’ identities are not made public, that another lawsuit seeks to compel disclosure, and that Oklahoma had become “the first state known to sue the administration over its release of files on Jeffrey Epstein”.
-   - The site classes this as: documented activity.
+4. (Row N-46) The Associated Press, in an article carried by AOL on 18 December 2026, reported that the law on the Epstein files enacted over the President’s veto in December 2026 gives state attorneys general, Epstein’s survivors and members of Congress “the right to sue to force compliance”, and that the administration “says it will fight the measure in court”. Reuters reported, in articles carried by AOL on 17 and 18 December 2026, that Epstein victims had sued to slow the release of more files, so that victims’ identities are not made public, that another lawsuit seeks to compel disclosure, and that Oklahoma had become “the first state known to sue the administration over its release of files on Jeffrey Epstein”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: News accounts; the law and the lawsuits were not read, and the articles report no ruling. A lawsuit states what one side asks for and is not a finding. Reuters reported that the Attorney General said parts of the law conflict with the Constitution or existing laws, and that the Justice Department did not immediately respond to its request for comment on Oklahoma’s lawsuit. Newsweek reported on 15 December 2026 that the ranking Democrat on the House Oversight Committee had released a report on how the committee would continue its investigation in the new Congress; the report was not read. None of the articles listed mentions Harvard.
    - Sources: Rebuke of Trump’s Epstein veto is a preview how his influence may wane as a lame duck (The Boston Globe (Associated Press), 2026) https://www.bostonglobe.com/2026/12/18/nation/trump-epstein-veto-congress; Trump administration gears up for a legal fight over new Epstein files law (Associated Press, 2026) https://www.aol.com/articles/trump-administration-gears-legal-fight-200746000.html; DOJ threatens to challenge Epstein files law, backing Trump (Reuters, 2026) https://www.aol.com/articles/us-justice-dept-may-challenge-180034000.html; Republican-led state becomes first to sue DOJ over Epstein after Trump veto override (Reuters, 2026) https://www.aol.com/articles/republican-led-state-becomes-first-224646000.html; Trump faces Epstein bill signature deadline as Democrats share inquiry plan (Newsweek, 2026) https://www.aol.com/articles/trump-faces-epstein-bill-signature-235032000.html
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -70,6 +74,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

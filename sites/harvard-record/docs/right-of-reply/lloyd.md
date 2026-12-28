@@ -8,7 +8,7 @@
 
 **Role on the site:** People at other institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-MIT professor of mechanical engineering who received gifts from Epstein.
+The site gives this reason:
+
+> MIT professor of mechanical engineering who received gifts from Epstein.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#lloyd, summarizes the record as follows:
 
 > MIT’s review recorded $225,000 in gifts after the conviction and concluded, in the report’s words as MIT’s news release quotes them, that he “purposefully decided not to alert the Institute to Epstein’s criminal record” in 2012; he disputed the finding, as set out under his response. MIT’s release says the review also found that he received a personal gift of $60,000 from Epstein in 2005 or 2006, which he acknowledged was deposited into a personal bank account and not reported to MIT; the faculty panel found no violation over it. A majority of a faculty panel found two policy violations over the 2012 gifts. In December 2020 the Provost imposed five years of restrictions and required professional-conduct training before he resumed teaching. He was placed on leave on 10 January 2020, and The Tech reported in February 2020 that the head of the physics department had suspended his secondary appointment in physics. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
 
@@ -38,58 +40,60 @@ It also states what the record does not say:
 
 > The sources read do not say whether his physics appointment was restored or whether the five years of restrictions have ended. The Tech’s 2026 article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. A minority of the panel could not conclude either way. The full panel found no violation over the 2005–2006 gift or the 2017 donation, and did not find that he tried to circumvent vetting or conceal the donor’s name.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > MIT’s release records that he apologised to the survivors of Epstein’s abuse and pledged to donate an amount matching his Epstein funding. The Provost wrote that he “understands and accepts that the outcome of this disciplinary process should be shared openly.” He disputed the Goodwin Procter report’s finding in a post of 16 January 2020, as The Tech and Inside Higher Ed reported it: the accusation that he hid Epstein’s identity from MIT was “completely false”, and “I never hid the identity of Epstein as the donor prior to the donation being accepted.” He wrote that the accusation that he accepted money from Epstein “is true and I stand by my previous apology for this lapse of judgment”. Inside Higher Ed printed the clause in full: the “accusation that I accepted money from Epstein is true and I stand by my previous apology for this lapse of judgment, which will continue to weigh on my conscience for the rest of my life.” It quoted him as writing that the report implies “that in my written apology, and in my expressions of regret I have ‘conceded’ to breaching ‘professional duties’ owed to MIT. I made no such concession.” The Tech quoted him as writing: “MIT knew that the donor was Epstein and fully approved the donation with this knowledge”. It reported that he wrote that at the time he was “unaware” of MIT’s arrangement to accept Epstein’s money anonymously, and that, because Epstein’s personal gift to him, which that passage dates to 2006, came before the 2008 conviction, “accepting an unrestricted personal grant from him for performing scientific research was unproblematic” at the time. Goodwin Procter replied, in a statement MIT released, that while he “disagrees with the report, we are fully confident the findings in the report are consistent with the evidence and information that we collected, including from Professor Lloyd.” Earlier, The Tech reported on 29 August 2019 that in a public statement he described his acceptance of grants from Epstein as “professional as well as moral failings.” He declined The Tech’s request for comment for that article. The Tech reported on 15 August 2019 that he did not respond to its request for comment, and Inside Higher Ed wrote in January 2020 that he “did not provide immediate comment on the findings”.
 
 ## The individual statements and their sources
 
-1. MIT’s news release says nine of Epstein’s ten gifts to MIT were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-02 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row M-02) MIT’s news release says nine of Epstein’s ten gifts to MIT were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Professor Lloyd disputed the review’s finding about him (M-10); for the later faculty panel, see M-09. MIT’s news release says the three donations of 2012 and 2017 were “all to support Lloyd’s work”.
    - Source: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
 
-2. MIT’s news release says Epstein visited MIT nine times between 2013 and 2017, and that the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
-   - The site classes this as: documented activity.
+2. (Row M-04) MIT’s news release says Epstein visited MIT nine times between 2013 and 2017, and that the review found the visits were unknown to MIT’s senior leadership and were driven by the Media Lab’s director or by Seth Lloyd.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Read from MIT’s news release, not from the report itself. The release does not say which visits each man arranged. Professor Lloyd’s dispute of the report’s finding about him is at M-10, and the faculty panel’s outcome at M-09.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
 
-3. Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
-   - The site classes this as: documented activity.
+3. (Row M-05) Joi Ito resigned as director of the Media Lab on 7 September 2019; Seth Lloyd was placed on paid administrative leave in January 2020 and in December 2020 was given five years of disciplinary restrictions and required to undergo professional-conduct training before resuming teaching.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Mr Ito, Professor Lloyd and MIT’s president apologised to survivors and pledged matching donations. The Provost wrote that Professor Lloyd understands and accepts that the outcome should be shared openly. MIT’s president wrote that Mr Ito resigned as a professor and employee as well as director (M-16); MIT said donations totalling $850,000 were made (M-15); Professor Lloyd disputed the report’s finding about him (M-10); and The Tech reported in 2026 that he has continued to teach (M-18).
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
 
-4. A majority of an MIT faculty panel found that Seth Lloyd violated MIT’s conflict of interest and faculty misconduct policies in connection with Epstein’s 2012 donations; a minority could not conclude either way, and the full panel found no violation over the 2005–2006 gift or the 2017 donation.
-   - The site classes this as: confirmed by an official finding.
+4. (Row M-09) A majority of an MIT faculty panel found that Seth Lloyd violated MIT’s conflict of interest and faculty misconduct policies in connection with Epstein’s 2012 donations; a minority could not conclude either way, and the full panel found no violation over the 2005–2006 gift or the 2017 donation.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The panel did not find that he tried to circumvent MIT’s vetting process or sought to conceal the donor’s name. The Provost wrote that Professor Lloyd “understands and accepts that the outcome of this disciplinary process should be shared openly.” His January 2020 dispute of the earlier Goodwin Procter report is at M-10, and other statements of his are at M-28 and M-37.
    - Source: Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
 
-5. Seth Lloyd disputed the Goodwin Procter report’s finding about him: The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false” and that MIT knew the donor was Epstein and approved the donation with that knowledge.
-   - The site classes this as: documented activity.
+5. (Row M-10) Seth Lloyd disputed the Goodwin Procter report’s finding about him: The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false” and that MIT knew the donor was Epstein and approved the donation with that knowledge.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own statement, read through two news reports; the post itself was not read. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. Goodwin Procter said, in a statement MIT released, that while he “disagrees with the report, we are fully confident the findings in the report are consistent with the evidence and information that we collected, including from Professor Lloyd.” For the later faculty panel, see M-09.
    - Sources: Seth Lloyd denies he hid Epstein’s identity from MIT, says he followed MIT policies (The Tech (MIT), 2020) https://thetech.com/2020/01/23/seth-lloyd-report-comments; Seth Lloyd Pushes Back on MIT’s Epstein Report (Inside Higher Ed, 2020) https://www.insidehighered.com/quicktakes/2020/01/20/seth-lloyd-pushes-back-mits-epstein-report
 
-6. After the 2020 report, Professor Seth Lloyd was placed on leave on 10 January 2020 and, The Tech reported, the head of the physics department suspended his secondary appointment in physics, as announced in an email of 4 February 2020; The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
-   - The site classes this as: documented activity.
+6. (Row M-18) After the 2020 report, Professor Seth Lloyd was placed on leave on 10 January 2020 and, The Tech reported, the head of the physics department suspended his secondary appointment in physics, as announced in an email of 4 February 2020; The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-05) have ended. The Tech’s sentence goes on to say that he has continued to teach “after receiving ‘training on professional conduct.’” The Provost’s decision of December 2020 had said he would be expected to undergo such training before resuming certain activities, including teaching (M-05). The 2026 article records no comment from him; his dispute of the report’s finding is at M-10. Nothing else in that article is used.
    - Sources: Letter from President Reif: Learning from the facts and taking action (MIT News, 2020) https://news.mit.edu/2020/letter-president-reif-fact-finding-report-0110; MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Physics department suspends Seth Lloyd’s secondary appointment (The Tech (MIT), 2020) https://thetech.com/2020/02/13/seth-lloyd-secondary-appointment-suspended; [Article of 10 February 2026 about a former MIT lecturer, cited only for one passage about Professor Seth Lloyd] (The Tech (MIT), 2026)
 
-7. The Tech reported on 29 August 2019 that Professor Seth Lloyd, in a public statement, described his acceptance of grants from Epstein as “professional as well as moral failings.” In the same article MIT’s Provost told The Tech, of Epstein’s gifts to MIT: “We understand these gifts were accepted utilizing MIT’s normal, internal processes of acceptance and processing of gifts, so we need to look at those processes and consider whether there are lessons to be learned.”
-   - The site classes this as: documented activity.
+7. (Row M-28) The Tech reported on 29 August 2019 that Professor Seth Lloyd, in a public statement, described his acceptance of grants from Epstein as “professional as well as moral failings.” In the same article MIT’s Provost told The Tech, of Epstein’s gifts to MIT: “We understand these gifts were accepted utilizing MIT’s normal, internal processes of acceptance and processing of gifts, so we need to look at those processes and consider whether there are lessons to be learned.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Professor Lloyd’s own words, as The Tech quoted them from a statement that was not read for this site. The Tech wrote that he “accepted a grant from Epstein in 2012, and another in 2017”; MIT’s news release counts three donations in those years (M-02). The Tech wrote in the same article that he “also apologized to Epstein’s victims and promised to direct money to survivors of sexual abuse and trafficking in public statements.” He declined The Tech’s request for comment for that article. The Provost’s statement was made in August 2019, before the Goodwin Procter report and the faculty panel; for what they found about the 2012 gifts, and for Professor Lloyd’s dispute of the report, see M-09 and M-10. The article also relays his account of his earlier contacts with Epstein, which is not used. The date is the one printed under the byline.
    - Source: President Reif apologizes to Epstein victims (The Tech (MIT), 2019) https://thetech.com/2019/08/29/epstein-donations-working-group
 
-8. MIT’s president, L. Rafael Reif, wrote on 12 September 2019 that he “apparently signed” on 16 August 2012 a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd, which he did not recall; that Epstein gifts “were discussed at at least one of MIT’s regular senior team meetings, and I was present”; that “we could and should have asked more questions about Jeffrey Epstein and about his interactions with Joi”; and, of those failures: “I take responsibility for those errors.”
-   - The site classes this as: documented activity.
+8. (Row M-17) MIT’s president, L. Rafael Reif, wrote on 12 September 2019 that he “apparently signed” on 16 August 2012 a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd, which he did not recall; that Epstein gifts “were discussed at at least one of MIT’s regular senior team meetings, and I was present”; that “we could and should have asked more questions about Jeffrey Epstein and about his interactions with Joi”; and, of those failures: “I take responsibility for those errors.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own statements in a preliminary letter. MIT’s news release says the 2020 review concluded that he was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them (M-07), and quotes the report as finding “no evidence” that he or anyone else involved in sending the 2012 letter “had any knowledge that Epstein had a criminal record or was controversial in any way”. Both statements are carried; the site does not weigh one against the other.
    - Sources: Letter regarding preliminary fact-finding about MIT and Jeffrey Epstein (MIT News, 2019) https://news.mit.edu/2019/letter-preliminary-facts-0912; MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
 
-9. Inside Higher Ed quoted Seth Lloyd’s post of January 2020: the “accusation that I accepted money from Epstein is true and I stand by my previous apology for this lapse of judgment, which will continue to weigh on my conscience for the rest of my life.” It quoted him as writing that the Goodwin Procter report implies “that in my written apology, and in my expressions of regret I have ‘conceded’ to breaching ‘professional duties’ owed to MIT. I made no such concession.” The Tech reported that he wrote that at the time he was “unaware” of MIT’s arrangement to accept Epstein’s money anonymously.
-   - The site classes this as: documented activity.
+9. (Row M-37) Inside Higher Ed quoted Seth Lloyd’s post of January 2020: the “accusation that I accepted money from Epstein is true and I stand by my previous apology for this lapse of judgment, which will continue to weigh on my conscience for the rest of my life.” It quoted him as writing that the Goodwin Procter report implies “that in my written apology, and in my expressions of regret I have ‘conceded’ to breaching ‘professional duties’ owed to MIT. I made no such concession.” The Tech reported that he wrote that at the time he was “unaware” of MIT’s arrangement to accept Epstein’s money anonymously.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own words, as the two outlets quoted them; the post itself was not read. His dispute of the report’s finding, and the investigating lawyers’ reply, are at M-10; the faculty panel’s findings are at M-09. The Tech wrote on 15 August 2019: “Lloyd did not respond to The Tech’s request for comment.” Inside Higher Ed wrote that he “did not provide immediate comment on the findings”.
    - Sources: Seth Lloyd Pushes Back on MIT’s Epstein Report (Inside Higher Ed, 2020) https://www.insidehighered.com/quicktakes/2020/01/20/seth-lloyd-pushes-back-mits-epstein-report; Seth Lloyd denies he hid Epstein’s identity from MIT, says he followed MIT policies (The Tech (MIT), 2020) https://thetech.com/2020/01/23/seth-lloyd-report-comments; MIT received thousands in donations from Epstein Interests (The Tech (MIT), 2019) https://thetech.com/2019/08/15/jeffrey-epstein-mit-donation
 
-These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
+The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -98,7 +102,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

@@ -8,7 +8,7 @@
 
 **Role on the site:** Named as sources or for an official role  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Chair of the House Oversight Committee in 2026.
+The site gives this reason:
+
+> Chair of the House Oversight Committee in 2026.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#comer, summarizes the record as follows:
 
 > He said he planned to interview Alan Dershowitz. CNN reported that he issued a 137-page report on the committee’s investigation in November 2026, and that he criticised Leon Black’s lawsuit against the committee. CNN quoted him on 25 February 2026, before the committee’s depositions of Bill and Hillary Clinton: “No one is accusing the Clintons of any wrongdoing,” and “We just have a lot of questions.”
 
@@ -40,37 +42,39 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-22 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row H-22) In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. No report found, in sources dated up to 10 November 2026, that either man has testified. The Oversight inquiry is not a review of Harvard.
    - Sources: House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/
 
-2. The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
-   - The site classes this as: documented activity.
+2. (Row H-25) The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A request and a reply. The sources checked do not report that an interview has taken place (H-22).
    - Source: Dershowitz: House committee asks attorney to testify about Epstein (The Boston Globe, 2026) https://www.bostonglobe.com/2026/06/16/nation/dershowitz-house-committee-testimony-epstein/
 
-3. On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”.
-   - The site classes this as: documented activity.
+3. (Row N-20) On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. The sources searched to 27 December 2026 do not report that an interview has taken place (latest report: 1 September 2026). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report one.
    - Sources: Dershowitz Asked to Testify Before House Oversight Committee in July on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/; Dershowitz Told By Attorneys He Cannot Legally Testify on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/18/dershowitz-epstein-testimony/; [Article of 1 September 2026, cited only for two sentences about the date of Alan Dershowitz’s appearance before the House Oversight Committee] (The Guardian, 2026)
 
-4. CNN reported on 10 November 2026 that the chair of the House Oversight Committee had issued a 137-page report on the committee’s 15-month Epstein investigation; CNN’s account of the report does not mention Harvard.
-   - The site classes this as: documented activity.
+4. (Row N-26) CNN reported on 10 November 2026 that the chair of the House Oversight Committee had issued a 137-page report on the committee’s 15-month Epstein investigation; CNN’s account of the report does not mention Harvard.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The report itself was not read. Nothing is inferred from CNN’s account about what the report says or does not say about Harvard. The committee’s ranking Democrat called the work “incomplete.”
    - Source: Outgoing Republican chairman to DOJ and Democrats: Keep investigating Jeffrey Epstein (CNN, 2026) https://www.cnn.com/2026/11/10/politics/outgoing-republican-chairman-jeffrey-epstein-investigation
 
-5. CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter now goes to the Justice Department, which decides whether to prosecute. NBC News, in an article carried by AOL on 5 November 2026, wrote of the lawsuit: “The case is still being litigated.” It also wrote: “No charges have been filed against Black.”
-   - The site classes this as: documented activity.
+5. (Row N-27) CNN reported that Leon Black sued the House Oversight Committee in September 2026 to block its subpoenas and did not appear for a deposition on 3 September; CNN and the Associated Press reported that on 16 September 2026 the House held him in contempt of Congress and that the matter now goes to the Justice Department, which decides whether to prosecute. NBC News, in an article carried by AOL on 5 November 2026, wrote of the lawsuit: “The case is still being litigated.” It also wrote: “No charges have been filed against Black.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the six articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote; NBC News wrote that the House “voted unanimously” and that the measure passed “by unanimous consent”. ABC News reported on 16 September 2026 that the resolution had still to be certified by the Speaker of the House before it was sent to the U.S. attorney for the District of Columbia. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. The sources read record no decision by the Department and no ruling in the lawsuit (latest report: 5 November 2026); the court papers were not read. What he told the committee in June 2026 is at N-44.
    - Sources: Billionaire investor Leon Black sues and declines to testify in House committee’s Epstein investigation (CNN, 2026) https://www.cnn.com/2026/09/03/politics/leon-black-lawsuit-epstein-investigation; House holds billionaire investor Leon Black in contempt over Epstein probe (CNN, 2026) https://www.cnn.com/2026/09/16/politics/leon-black-epstein-subpoenas; House holds billionaire Leon Black in contempt of Congress over Epstein investigation (The Boston Globe (Associated Press), 2026) https://www.bostonglobe.com/2026/09/16/nation/leon-black-epstein-congress/; House votes to hold Leon Black in contempt of Congress in Epstein probe (ABC News, 2026) https://www.aol.com/articles/house-votes-hold-leon-black-192043000.html; House votes to hold Epstein associate Leon Black in contempt of Congress (NBC News, 2026) https://www.aol.com/articles/house-votes-hold-epstein-associate-184159000.html; [Article of 5 November 2026 about another lawsuit filed by Leon Black, cited only for the state of his lawsuit against the House Oversight Committee and for its sentences on charges and on a review by Apollo] (NBC News, 2026) https://www.aol.com/articles/billionaire-leon-black-sues-rep-020335000.html
 
-6. The Associated Press, in an article carried by AOL on 26 June 2026, reported that Leon Black appeared that day before the House Oversight Committee for a voluntary closed-door interview, and that he maintained he was not aware of Epstein’s “nefarious activity” until 2019 and paid Epstein for legitimate purposes. CBS News quoted from his opening statement: “I want to state clearly that I did not know about this nefarious activity until Epstein was charged with trafficking in July 2019,” and: “I did know that Epstein pleaded guilty in June 2008 to state charges relating to prostitution involving a minor. Epstein told me that it was an isolated incident resulting from a fake ID. Five years after his conviction, I gave Epstein a second chance, as did many others. I wish I had not.”
-   - The site classes this as: documented activity.
+6. (Row N-44) The Associated Press, in an article carried by AOL on 26 June 2026, reported that Leon Black appeared that day before the House Oversight Committee for a voluntary closed-door interview, and that he maintained he was not aware of Epstein’s “nefarious activity” until 2019 and paid Epstein for legitimate purposes. CBS News quoted from his opening statement: “I want to state clearly that I did not know about this nefarious activity until Epstein was charged with trafficking in July 2019,” and: “I did know that Epstein pleaded guilty in June 2008 to state charges relating to prostitution involving a minor. Epstein told me that it was an isolated incident resulting from a fake ID. Five years after his conviction, I gave Epstein a second chance, as did many others. I wish I had not.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His own account, not a finding. “An isolated incident” is what he says Epstein told him. The statement itself was not read. The committee served two subpoenas on him that day; its chair said this was “a result of refusing to answer specific questions,” and his lawyer called it a “planned political stunt.” What followed is at N-27. Neither article mentions his gifts to Harvard or MIT.
    - Sources: Lawmakers subpoena billionaire Leon Black after contentious interview on Epstein payments (Associated Press, 2026) https://www.aol.com/articles/billionaire-investor-leon-black-set-120441000.html; Billionaire Leon Black subpoenaed to return to House Epstein panel in 3 weeks (CBS News, 2026) https://www.aol.com/articles/billionaire-leon-black-expected-testify-100010000.html
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/clintons-and-harvard/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/clintons-and-harvard/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -80,6 +84,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

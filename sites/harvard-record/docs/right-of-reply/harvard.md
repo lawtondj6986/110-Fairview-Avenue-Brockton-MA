@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-The institution whose public record this site reviews.
+The site gives this reason:
+
+> The institution whose public record this site reviews.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#harvard, summarizes the record as follows:
 
 > Published a review of Epstein’s connections in 2020, sanctioned a faculty member in 2021 and said then that a program would be shut down, and opened a second review in 2025 that it widened in 2026.
 
@@ -38,48 +40,50 @@ It also states what the record does not say:
 
 > No findings from the second review had been published in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). An open review is not a finding.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > A Harvard spokesperson wrote in a statement of 18 November 2025: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” The Crimson reported on 11 December 2025 that a University spokesperson did not respond to its request for comment on whether Harvard would investigate donations made to a professor’s nonprofit in its new review. Harvard Magazine reported on 12 February 2026 that a University spokesperson “did not specify a timeline for the expanded probe or give details about which Harvard donors and other affiliates will be included.” CNN wrote on 19 February 2026 that, in response to questions, Harvard referred it to the statement of 18 November 2025, and also wrote: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.” The Crimson reported on 18 June 2026 that a Harvard spokesperson did not respond to its request for comment on whether the University contacted Leslie Wexner, his lawyers or the Wexner Foundation before reaching its decision on the name of a Kennedy School building.
 
 ## The individual statements and their sources
 
-1. Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. It says that after taking office on 1 July 2007 President Drew Faust decided that Harvard should no longer accept gifts from him, and that records indicate the decision was made no later than November 2008.
-   - The site classes this as: confirmed by an official finding.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as F-03 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row F-03) Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. It says that after taking office on 1 July 2007 President Drew Faust decided that Harvard should no longer accept gifts from him, and that records indicate the decision was made no later than November 2008.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The report says: “We have been unable to determine precisely when she made that decision, but records indicate it was no later than November 2008.” The finding concerns gifts to Harvard from Epstein himself. The report says no formal record of the decision was made. Report, pp. 3 and 10.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Martin Nowak Placed on Leave a Second Time (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein
 
-2. On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.
-   - The site classes this as: documented activity.
+2. (Row R-02) On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The leave was pending a review, not a finding. Professor Nowak did not respond to the Crimson’s request for comment.
    - Sources: Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
 
-3. On 25 March 2021 Dean Claudine Gay announced that Professor Nowak’s actions had been found to violate several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements; she imposed two-year restrictions on his research and advising and said the Program would be shut down.
-   - The site classes this as: documented activity.
+3. (Row R-03) On 25 March 2021 Dean Claudine Gay announced that Professor Nowak’s actions had been found to violate several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements; she imposed two-year restrictions on his research and advising and said the Program would be shut down.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: He had the opportunity to participate in the review, kept his appointments in both departments and continued to teach. The Dean was to decide at two years whether to restore privileges. He did not respond to the Crimson’s request for comment. He did make a statement the next day, which the Boston Globe and Inside Higher Ed carried (R-13), and the Globe reported a statement from his lawyer (R-14).
    - Sources: Martin Nowak Sanctioned for Jeffrey Epstein Involvement (Harvard Magazine, 2021) https://www.harvardmagazine.com/2021/03/martin-nowak-sanctioned-for-jeffrey-epstein-involvement; Gay Levies Sanctions Against Prof. Nowak for Contacts With Jeffrey Epstein (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/3/26/gay-sanctions-nowak-epstein/
 
-4. Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in newly released Epstein documents, and confirmed on 11 February 2026 that the review would extend to donors and professors named in the Justice Department records released on 30 January 2026.
-   - The site classes this as: documented activity.
+4. (Row R-05) Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in newly released Epstein documents, and confirmed on 11 February 2026 that the review would extend to donors and professors named in the Justice Department records released on 30 January 2026.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: No findings of this review are reported in the sources read.
    - Sources: Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/; Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; Harvard’s Epstein Probe Widened (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/harvard-epstein-probe-donors
 
-5. On 18 November 2025 Harvard said it was reviewing information concerning individuals at Harvard included in newly released Epstein documents “to evaluate what actions may be warranted.”
-   - The site classes this as: documented activity.
+5. (Row H-15) On 18 November 2025 Harvard said it was reviewing information concerning individuals at Harvard included in newly released Epstein documents “to evaluate what actions may be warranted.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The statement does not allege misconduct by anyone.
    - Sources: Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/; Harvard’s Epstein Probe Widened (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/harvard-epstein-probe-donors
 
-6. CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.”
-   - The site classes this as: documented activity.
+6. (Row H-55) CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A statement of what CNN was not told, as of that date. It does not say that either professor is or is not within the review. For Professor Church the same report is at G-22. Harvard Magazine reported on 12 February 2026 that a University spokesperson “did not specify a timeline for the expanded probe or give details about which Harvard donors and other affiliates will be included.”
    - Sources: How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive; Harvard’s Epstein Probe Widened (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/harvard-epstein-probe-donors
 
-7. CNN reported on 18 February 2026 that a spokesperson for Leslie Wexner pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”. The Crimson reported on 18 June 2026 that he “said he still believed Harvard had reached the right decision in declining to remove his name.”
-   - The site classes this as: documented activity.
+7. (Row P-35) CNN reported on 18 February 2026 that a spokesperson for Leslie Wexner pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”. The Crimson reported on 18 June 2026 that he “said he still believed Harvard had reached the right decision in declining to remove his name.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His attorney’s statement and his own, recorded as what they said. The attorney’s sentence continues; the rest is not given here, and the court document was not read. The Crimson reported in the same article of June 2026 that a Harvard spokesperson “did not respond to a request for comment on whether the University contacted Wexner, his lawyers, or the Wexner Foundation before reaching its decision.” The Crimson reported that he did not respond to its request for comment for an article of 9 February 2020. What he said of his deposition is at P-34.
    - Sources: Epstein files offer new clues about FBI interest in his billionaire benefactor (CNN, 2026) https://www.cnn.com/2026/02/18/us/les-wexner-epstein-files-ohio-invs; Les Wexner Says He Is ‘Appreciative’ Harvard Will Keep His Name on HKS Building (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/19/wexner-reacts-to-no-denaming/; Article of 9 February 2020 about Leslie Wexner and his company (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/2/10/wexner-l-brands/
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/campus-safety/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/campus-safety/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -88,7 +92,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

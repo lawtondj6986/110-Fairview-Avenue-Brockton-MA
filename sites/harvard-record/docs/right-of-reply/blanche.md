@@ -8,7 +8,7 @@
 
 **Role on the site:** Named as sources or for an official role  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Deputy Attorney General of the United States in July 2025, when he conducted the interview of Ghislaine Maxwell whose published transcript is quoted on this site. CNN described him in December 2026 as Attorney General.
+The site gives this reason:
+
+> Deputy Attorney General of the United States in July 2025, when he conducted the interview of Ghislaine Maxwell whose published transcript is quoted on this site. CNN described him in December 2026 as Attorney General.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#blanche, summarizes the record as follows:
 
 > The transcripts record that he interviewed her on 24 and 25 July 2025, told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted.
 
@@ -40,27 +42,29 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. The Deputy Attorney General interviewed Ghislaine Maxwell on 24 and 25 July 2025, and the Justice Department published redacted transcripts of both days, of 338 pages in all, on a page marked “Updated August 22, 2025”.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as X-04 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row X-04) The Deputy Attorney General interviewed Ghislaine Maxwell on 24 and 25 July 2025, and the Justice Department published redacted transcripts of both days, of 338 pages in all, on a page marked “Updated August 22, 2025”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Both transcripts were read in full on 22 December 2026 except the word index after each; the audio was not listened to. The place of the interview, “a Florida courthouse”, is as the Associated Press reported it. The Department’s page says: “Redactions of victim names and other identifying information have been applied.” Transcript pp. 1 to 2 and 216 to 217.
    - Sources: Maxwell Interview (U.S. Department of Justice, 2025) https://www.justice.gov/maxwell-interview; Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; Maxwell Interview Transcript Day 2 (Redacted): interview of Ghislaine Maxwell, 25 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25%20(Redacted).pdf; Jeffrey Epstein’s former girlfriend, Ghislaine Maxwell, is transferred to a prison camp in Texas (The Boston Globe (Associated Press), 2025) https://www.bostonglobe.com/2025/08/01/nation/ghislaine-maxwell-prison-texas/
 
-2. The Justice Department published, on a page marked “Updated August 22, 2025”, redacted transcripts of a two-day interview with Ghislaine Maxwell that the Deputy Attorney General conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT.
-   - The site classes this as: documented activity.
+2. (Row N-29) The Justice Department published, on a page marked “Updated August 22, 2025”, redacted transcripts of a two-day interview with Ghislaine Maxwell that the Deputy Attorney General conducted on 24 and 25 July 2025, in which she was asked about Epstein’s relationships with Harvard and MIT.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Both days of the transcript were read in full on 22 December 2026, except the word index after each. The questions about Harvard and MIT are on day 2, pp. 277 to 281. The Crimson reported the release on 2 September 2025. The grade describes the document, not the truth of what she says in it. The fuller account is on the page about Ghislaine Maxwell, rows X-04 to X-25 (there are no rows X-13 or X-18).
    - Sources: Maxwell Interview (U.S. Department of Justice, 2025) https://www.justice.gov/maxwell-interview; Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; Maxwell Interview Transcript Day 2 (Redacted): interview of Ghislaine Maxwell, 25 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25%20(Redacted).pdf; [Article of 2 September 2025 on the Justice Department’s release of the transcript of an interview with Ghislaine Maxwell, cited only for three passages about people already named on this site] (The Harvard Crimson, 2025)
 
-3. The transcript records the FBI agent present opening the interview as “a proffer”, and the Deputy Attorney General referring to “a proffer agreement”, telling Ghislaine Maxwell “you have what’s called immunity”, with exceptions, and saying: “The most important part of this agreement is that this isn’t a cooperation agreement, meaning that by you meeting with us today, we’re really just meeting, I’m not promising to do anything.”
-   - The site classes this as: documented activity.
+3. (Row X-05) The transcript records the FBI agent present opening the interview as “a proffer”, and the Deputy Attorney General referring to “a proffer agreement”, telling Ghislaine Maxwell “you have what’s called immunity”, with exceptions, and saying: “The most important part of this agreement is that this isn’t a cooperation agreement, meaning that by you meeting with us today, we’re really just meeting, I’m not promising to do anything.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Day 1, pp. 2 to 5. He also warned her: “if you say something today that’s not true, that’s a lie, we can bring a prosecution against you for what’s called false statements.” The word “immunity” is his description; the written agreement is not in the transcript and was not seen. The state records that the transcript carries these words.
    - Sources: Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; August 22, 2025 – Justice Department releases transcripts from Ghislaine Maxwell’s interview (CNN, 2025) https://www.cnn.com/politics/live-news/ghislaine-maxwell-jeffrey-epstein-doj-documents-08-22-25
 
-4. Neither day’s transcript records an oath or affirmation; the first day’s records that the Deputy Attorney General and Ghislaine Maxwell met before the recording began, and the appearances pages list two Justice Department officials, an FBI special agent, a deputy U.S. marshal and three lawyers for her.
-   - The site classes this as: a statement that no record was found.
+4. (Row X-06) Neither day’s transcript records an oath or affirmation; the first day’s records that the Deputy Attorney General and Ghislaine Maxwell met before the recording began, and the appearances pages list two Justice Department officials, an FBI special agent, a deputy U.S. marshal and three lawyers for her.
+   - The site classes this as: “Nothing on record”.
    - It adds this caveat: An absence in the transcript, not a finding that no oath was given off the record: the words “oath”, “sworn” and “swear” do not appear in the body of either day. Day 1, pp. 1, 3 and 215; day 2, pp. 216 to 218. On day 2 he said only: “And the same -- the same kind of rules apply.” The appearances pages list no one representing any person she was asked about.
    - Sources: Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; Maxwell Interview Transcript Day 2 (Redacted): interview of Ghislaine Maxwell, 25 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25%20(Redacted).pdf
 
-These statements appear on: https://harvard-public-record.vercel.app/ghislaine-maxwell/
+The matters above are set out on: https://harvard-public-record.vercel.app/ghislaine-maxwell/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -70,6 +74,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

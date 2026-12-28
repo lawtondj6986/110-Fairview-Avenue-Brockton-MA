@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Maker of the test kits ordered in 2017.
+The site gives this reason:
+
+> Maker of the test kits ordered in 2017.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#23andme, summarizes the record as follows:
 
 > SFGate reports that it queried a 30-kit order and cancelled it under its terms of service.
 
@@ -38,23 +40,25 @@ It also states what the record does not say:
 
 > Nothing adverse is reported.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > A representative told SFGate that compliance review of large orders is standard protocol meant to prevent unauthorised reselling.
 
 ## The individual statements and their sources
 
-1. SFGate reported that around summer 2017 Epstein’s former executive assistant attempted to order 30 23andMe kits, just over $6,000, for a business executive based in Dubai, whom SFGate names, that the company asked about the order, and that it cancelled the order around July 2017.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as G-08 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row G-08) SFGate reported that around summer 2017 Epstein’s former executive assistant attempted to order 30 23andMe kits, just over $6,000, for a business executive based in Dubai, whom SFGate names, that the company asked about the order, and that it cancelled the order around July 2017.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Stated purpose was ancestry gifts for co-workers. SFGate also reports the kits were flown to Dubai and does not reconcile that with the cancellation. Being sent or offered a kit implies nothing about the recipient. No comment from him is recorded.
    - Source: Jeffrey Epstein’s assistant ordered so many 23andMe kits, the company asked why (SFGate, 2026) https://www.sfgate.com/bayarea/article/epstein-assistant-23andme-21331634.php
 
-2. SFGate reported that in March 2017 Epstein’s former executive assistant ordered several 23andMe kits from Amazon with a note that they were “for Jeffrey to give as gifts”, and that it is unclear who received them.
-   - The site classes this as: documented activity.
+2. (Row G-15) SFGate reported that in March 2017 Epstein’s former executive assistant ordered several 23andMe kits from Amazon with a note that they were “for Jeffrey to give as gifts”, and that it is unclear who received them.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: No recipient is named in any source read.
    - Source: Jeffrey Epstein’s assistant ordered so many 23andMe kits, the company asked why (SFGate, 2026) https://www.sfgate.com/bayarea/article/epstein-assistant-23andme-21331634.php
 
-These statements appear on: https://harvard-public-record.vercel.app/dna-genetics/
+The matters above are set out on: https://harvard-public-record.vercel.app/dna-genetics/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -63,7 +67,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

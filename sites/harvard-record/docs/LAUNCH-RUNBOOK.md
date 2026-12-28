@@ -1,6 +1,6 @@
 # Launch runbook
 
-The steps that remain to put the site on its own domain, in order. State on 27 December 2026.
+The steps that remain to put the site on its own domain, in order. State on 28 December 2026.
 `docs/LAUNCH-CHECKLIST.md` carries the same items with boxes to tick.
 
 ## Where things stand
@@ -105,7 +105,8 @@ Who: the maintainer regenerates; the owner sends.
 2. If step 2 is done, the drafts give the contact address. If not, each asks for a reply to the address
    it was sent from, and must be sent from an address that can receive one.
 3. The owner reads each draft against its page, fills in the dates (reply-by at least ten working days
-   later), and sends it to a direct private address; or records, in `docs/progress/`, a decision not to
+   later), and sends it to a press office, a published professional address or a representative
+   on record, not a home address; or records, in `docs/progress/`, a decision not to
    write to that person, with the reason and the date. The generator clears `docs/right-of-reply/` each
    time it runs, so notes do not belong there.
 
@@ -121,9 +122,9 @@ date in `src/data/sources.ts` (and in `src/data/claims.ts` for a row whose sourc
 
 ### 6. Reference statements still unchecked
 
-Who: the owner, or a person with access to the statutes and regulations. The status page counts 375
-statements in the reference content that have not been compared with an official text: 187 in the
-glossary, 151 in the guides and 37 in the 7 law explainers marked “checked in part”.
+Who: the owner, or a person with access to the statutes and regulations. On 28 December 2026
+the status page counts 150 statements in the reference content that have not been compared with an
+official text: 50 in the glossary, 31 in the guides and 69 in the 7 law explainers marked “checked in part”.
 `docs/factcheck/README.md` lists them file by file. The pages say what they are until this is done.
 
 ## Every push is a release
@@ -151,6 +152,8 @@ Deployments shows the error, and the fix is a new push.
 
 ## Rolling back
 
-Vercel → Deployments → the previous production deployment → ⋯ → Instant Rollback. To take the site off
+Vercel → Deployments → the previous production deployment → ⋯ → Instant Rollback. After a rollback, a new
+push is built but does not go live by itself: when the fix is built, open it under Deployments → ⋯ →
+Promote to Production. That puts it live and makes later pushes go live again. To take the site off
 the domain, remove the domain under Settings → Domains; to take it offline at the Vercel address as well,
 turn on Deployment Protection for production.

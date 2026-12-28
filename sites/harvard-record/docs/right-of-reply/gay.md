@@ -8,7 +8,7 @@
 
 **Role on the site:** Harvard officers and staff  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Dean of the Faculty of Arts and Sciences in 2020 and 2021.
+The site gives this reason:
+
+> Dean of the Faculty of Arts and Sciences in 2020 and 2021.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#gay, summarizes the record as follows:
 
 > She placed Professor Nowak on paid leave on 1 May 2020 and announced the findings and sanctions on 25 March 2021.
 
@@ -38,23 +40,25 @@ It also states what the record does not say:
 
 > The sources read do not say who decided to lift the restrictions in 2023.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > Of her decision she wrote on 25 March 2021, as Harvard Magazine quoted her, that the sanctions were “proportionate to the severity of the behavior observed and seek to uphold and further our shared community standards, while keeping the way open to productivity and improvement.”
 
 ## The individual statements and their sources
 
-1. On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as R-02 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row R-02) On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The leave was pending a review, not a finding. Professor Nowak did not respond to the Crimson’s request for comment.
    - Sources: Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
 
-2. On 25 March 2021 Dean Claudine Gay announced that Professor Nowak’s actions had been found to violate several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements; she imposed two-year restrictions on his research and advising and said the Program would be shut down.
-   - The site classes this as: documented activity.
+2. (Row R-03) On 25 March 2021 Dean Claudine Gay announced that Professor Nowak’s actions had been found to violate several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements; she imposed two-year restrictions on his research and advising and said the Program would be shut down.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: He had the opportunity to participate in the review, kept his appointments in both departments and continued to teach. The Dean was to decide at two years whether to restore privileges. He did not respond to the Crimson’s request for comment. He did make a statement the next day, which the Boston Globe and Inside Higher Ed carried (R-13), and the Globe reported a statement from his lawyer (R-14).
    - Sources: Martin Nowak Sanctioned for Jeffrey Epstein Involvement (Harvard Magazine, 2021) https://www.harvardmagazine.com/2021/03/martin-nowak-sanctioned-for-jeffrey-epstein-involvement; Gay Levies Sanctions Against Prof. Nowak for Contacts With Jeffrey Epstein (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/3/26/gay-sanctions-nowak-epstein/
 
-These statements appear on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/
+The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -63,7 +67,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

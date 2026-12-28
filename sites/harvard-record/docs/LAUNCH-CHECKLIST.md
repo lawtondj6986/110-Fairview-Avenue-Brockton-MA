@@ -22,8 +22,8 @@ same open items as steps in order.
   of that advice and says nothing about what was advised. A lawyer's read is therefore not listed as an
   open item. `npm run review-pack` still builds `docs/review-pack.html`, the record pages with numbered
   paragraphs, for whenever the owner wants to send them to a lawyer.
-- **Size on the evening of 28 December 2026:** 875 pages; 309 sources, 306 with a check date; 398 ledger
-  rows, all with a check date; 228 automated tests. `npm run audit` gives the current count.
+- **Size on the evening of 28 December 2026:** 880 pages; 314 sources, 311 with a check date; 399 ledger
+  rows, all with a check date; 231 automated tests. `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
 
@@ -67,7 +67,10 @@ Seven, in the order they should be done. Each says who does it and how.
 
 - [ ] **Run these and compare each answer.** Who: the owner or the maintainer, from any computer with a
       terminal; ten minutes. `curl -sI` prints the response headers only. Header names may print in lower
-      case.
+      case. Copy the commands from the rendered page (GitHub shows it), not from the raw file: there each
+      `|` in the table is written with a backslash before it, and the command will not work. Step 3 of
+      `docs/LAUNCH-RUNBOOK.md` has a short form without those backslashes: run its first line (`D=…`)
+      first, and copy each command without the note that starts at `#`.
 
       | # | Command | Expected answer |
       |---|---|---|
@@ -94,6 +97,13 @@ Seven, in the order they should be done. Each says who does it and how.
       repeat. If any of rows 3 to 9 differs, `vercel.json` is not being applied as written: tell the
       maintainer before going on. The same commands with `https://harvard-public-record.vercel.app` in
       place of the domain (rows 2 to 11) check the address that is live today, and can be run now.
+- [ ] **Redirect the Vercel address to the domain.** Who: the owner. Only after every row above passes, and
+      not before: until then the Vercel address is the only one that shows the site. Vercel → project →
+      Settings → Domains → `harvard-public-record.vercel.app` → Edit → redirect to
+      `www.harvarduniversityalumni.com`, permanent (308). Otherwise the whole site stays readable, and open
+      to search engines, at two addresses. Then `curl -sI https://harvard-public-record.vercel.app/ledger/`
+      should give `308` with `location: https://www.harvarduniversityalumni.com/ledger/`. If the domain is
+      ever removed from the project, undo this redirect first.
 - [ ] **Submit the sitemap** (`https://www.harvarduniversityalumni.com/sitemap-index.xml`) in Google
       Search Console and Bing Webmaster Tools. Who: the owner. Only after the rows above pass.
 - [ ] **Paste two addresses into a link-preview checker**: the home page should show the card that reads
@@ -110,7 +120,8 @@ Seven, in the order they should be done. Each says who does it and how.
       sent somewhere else (`docs/progress/`).
 - [ ] **Send the letters, or record a decision not to.** Who: the owner. No letter is recorded as sent.
       Read each draft against the page it describes, fill in the date and a reply-by date at least ten
-      working days later, and send it to a direct private address. While no contact address is set
+      working days later, and send it to a press office, a published professional
+      address or a representative on record, not a home address. While no contact address is set
       (item (b)) each letter asks for a reply to the address it was sent from and promises no other, so it
       must be sent from an address that can receive a reply. A draft whose index line says “Statements not
       yet verified” is not sent until its sources are read (item (e)). A decision not to write to someone
@@ -128,10 +139,10 @@ Seven, in the order they should be done. Each says who does it and how.
 ### (f) Reference statements still unchecked
 
 - [ ] **Work through the queue, or leave it counted.** Who: the owner, or a person with access to the
-      statutes and regulations. The status page counts 116 sentences in the reference content that state a
+      statutes and regulations. The status page counts 150 sentences in the reference content that state a
       number, date, threshold, deadline, citation or absolute rule and have not been compared with an
-      official text: 49 in the glossary (101 of the 398 entries carry a check date), 30 in the guides (64
-      of the 94 carry a check date) and 37 in the 7 law explainers that are marked “checked in part” (27
+      official text: 50 in the glossary (101 of the 398 entries carry a check date), 31 in the guides (64
+      of the 94 carry a check date) and 69 in the 7 law explainers that are marked “checked in part” (27
       of the 34 carry a check date). The figure was 375 on 27 December. How: `docs/factcheck/README.md`
       lists them file by file, law explainers first. For each, read the official text, correct the
       sentence, and add `checked: "YYYY-MM-DD"` to the file in `src/content/` when every statement in it
@@ -141,8 +152,9 @@ Seven, in the order they should be done. Each says who does it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (309 sources and 398 claims on 28 December) and
-      nothing checks them against the data.
+      `public/og.png` are typed into `scripts/og-card.html` (314 sources and 399 claims on 28 December).
+      `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
+      whether the image was rendered again.
 
 ### Before every push (the maintainer)
 
@@ -203,16 +215,16 @@ confirmed.
 ### 1. Verification
 
 - [ ] `npm run audit -- --strict` exits cleanly: no source or claim is pending, none is unused. (On 28
-      December 2026: 3 of 309 sources pending, no claim pending; row S-01 lists two of the three. Item (e).)
-- [ ] `docs/factcheck/README.md` worked through for the reference content. (116 statements queued; 27 of
+      December 2026: 3 of 314 sources pending, no claim pending; row S-01 lists two of the three. Item (e).)
+- [ ] `docs/factcheck/README.md` worked through for the reference content. (150 statements queued; 27 of
       34 law explainers carry a check date. Item (f).)
 - [ ] Every figure on the home page and in the “figures” strips has been read from the primary document
       by a person. (Harvard's 2020 report was read in full on 22 December 2026 in the copy the Boston
       Globe posted on DocumentCloud, with the help of AI research tools. Harvard's own address for it
       refuses automated access; a person can open it in a browser and compare.)
 - [ ] `npm run check:links` has been run from a machine with open network access.
-- [ ] The three sentences in item (g) have been read against their sources by someone who did not write
-      them.
+- [x] The three sentences that had not had a read of their own have been read against their sources by a
+      reader who did not write them (28 December 2026; see “Done”).
 
 ### 2. People
 

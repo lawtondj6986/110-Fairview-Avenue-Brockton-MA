@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-The foundation that made a $1.5 million grant to the Program for Evolutionary Dynamics in 2015, named in Harvard’s 2020 report.
+The site gives this reason:
+
+> The foundation that made a $1.5 million grant to the Program for Evolutionary Dynamics in 2015, named in Harvard’s 2020 report.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#templeton-foundation, summarizes the record as follows:
 
 > Harvard’s 2020 report says the foundation required a letter attesting that matching funds had been secured, and concluded that Professor Nowak and the Program’s Chief Administrative Officer “provided false information to the Templeton Foundation about the actual source of the ‘additional funding’ the foundation required” (p. 17).
 
@@ -40,22 +42,24 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. Harvard’s 2020 report concluded that Professor Nowak and the Program’s Chief Administrative Officer “provided false information to the Templeton Foundation about the actual source of the ‘additional funding’ the foundation required”. Its recommendations say that he “knowingly approved PED’s supplying false information to a grantor”, and that Harvard should report the finding to the Faculty Affairs Office in the Faculty of Arts and Sciences. The cover letter refers to “interactions concerning one grant application”.
-   - The site classes this as: confirmed by an official finding.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as F-09 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row F-09) Harvard’s 2020 report concluded that Professor Nowak and the Program’s Chief Administrative Officer “provided false information to the Templeton Foundation about the actual source of the ‘additional funding’ the foundation required”. Its recommendations say that he “knowingly approved PED’s supplying false information to a grantor”, and that Harvard should report the finding to the Faculty Affairs Office in the Faculty of Arts and Sciences. The cover letter refers to “interactions concerning one grant application”.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: A conclusion of Harvard’s review, which it referred to the Faculty for decision; the Faculty’s 2021 outcome is R-03. Professor Nowak did not respond to the Crimson’s request for comment. The report says it is not clear whether the foundation knew that Epstein’s gift had long been spent, or whether the precise source of the funds, rather than the existence of sufficient funds, was of significance to it in making the grant. It records that funds given by another donor remained available for the project and that Professor Nowak “had no explanation for this representation”, and says in a footnote, of a statement made to the foundation in 2018: “We understand that the Templeton Foundation has no record of this statement in its files.” The details are at F-13. Report, pp. 16 to 17 and 27.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
 
-2. Harvard’s 2020 report says: “In 2015, Epstein played an indirect but significant role in assisting Professor Nowak in securing a $1.5 million grant from the John Templeton Foundation.”
-   - The site classes this as: confirmed by an official finding.
+2. (Row F-10) Harvard’s 2020 report says: “In 2015, Epstein played an indirect but significant role in assisting Professor Nowak in securing a $1.5 million grant from the John Templeton Foundation.”
+   - The site classes this as: “Official finding”.
    - It adds this caveat: This is the only grant application the report describes (pp. 16 to 17), and the report’s fourth recommendation refers to “the misstatements to a grantor about the source of ‘matching’ funds” (p. 26). See F-09 and F-13. Report, p. 16.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; FAS Places Prof. Nowak On Leave After Report Finds Epstein Used His Program to Rehabilitate Image (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/epstein-review-nowak-leave/
 
-3. Harvard’s 2020 report says that the Program applied in 2014 to the John Templeton Foundation for $3 million, that the foundation would consider granting half and required a letter attesting that the other half had been secured, and that Epstein’s accountant sent a letter from one of Epstein’s foundations saying it had established a gift to the Program in 2003 that would be applied to the project. The report says: “This statement was false in two respects: first, Enhanced Education had never provided support to Nowak’s program and, second, the funds that Epstein had provided had long been spent.”
-   - The site classes this as: confirmed by an official finding.
+3. (Row F-13) Harvard’s 2020 report says that the Program applied in 2014 to the John Templeton Foundation for $3 million, that the foundation would consider granting half and required a letter attesting that the other half had been secured, and that Epstein’s accountant sent a letter from one of Epstein’s foundations saying it had established a gift to the Program in 2003 that would be applied to the project. The report says: “This statement was false in two respects: first, Enhanced Education had never provided support to Nowak’s program and, second, the funds that Epstein had provided had long been spent.”
+   - The site classes this as: “Official finding”.
    - It adds this caveat: Enhanced Education is the Epstein foundation that signed the letter. The report says the Program then had money on hand from another donor’s gifts of 2014 and 2015, and that at least one employee of the foundation knew that. It says some foundation staff knew of the connection between Enhanced Education and Epstein. It says that in 2018 the Program’s Chief Administrative Officer told a researcher to state in the final report to the foundation that a gift from Enhanced Education had been used, and that “This statement was also false”; a footnote says the reviewers “understand that the Templeton Foundation has no record of this statement in its files.” The report’s conclusion and its limits are at F-09. Report, pp. 16 to 17.
    - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-These statements appear on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/
+The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -65,6 +69,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

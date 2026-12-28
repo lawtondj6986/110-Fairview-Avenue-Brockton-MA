@@ -366,7 +366,10 @@ table.num thead th[rowspan] { position: sticky; left: 0; }
   table.num thead th { font-size: 0.68rem; letter-spacing: 0.02em; }
   table.num thead tr + tr th { font-size: 0.72rem; }
   table.num :is(thead, tbody) th:first-child { width: 3.2rem; }
-  table.num-2 { min-width: 31rem; }
+  table.num-2 { min-width: 35rem; }
+}
+@media (min-width: 48rem) {
+  table.num-2 :is(th, td) { padding-inline: 0.45rem; } /* so that “Fondling” stays on one line */
 }
 
 /* Stack rows into cards on small screens. Cells carry data-label. */

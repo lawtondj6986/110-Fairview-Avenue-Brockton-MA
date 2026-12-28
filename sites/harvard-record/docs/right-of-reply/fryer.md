@@ -8,7 +8,7 @@
 
 **Role on the site:** Named only on the campus-safety page; no source connects them with Jeffrey Epstein  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-No source read connects him with Jeffrey Epstein; he is named only on the campus-safety page. Harvard economics professor sanctioned in 2019.
+The site gives this reason:
+
+> No source read connects him with Jeffrey Epstein; he is named only on the campus-safety page. Harvard economics professor sanctioned in 2019.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#fryer, summarizes the record as follows:
 
 > In July 2019 the Dean wrote that Harvard’s Office for Dispute Resolution had concluded that he engaged in unwelcome sexual conduct toward several individuals, creating a hostile work environment. He was placed on administrative leave for two years and his lab was closed. The Crimson reported that he returned to teaching and research in July 2021, barred from advisory or supervisory roles for two further years; that is his status as of the latest source read, of 2021.
 
@@ -38,28 +40,30 @@ It also states what the record does not say:
 
 > No source read connects him to Jeffrey Epstein. The Dean’s letter does not say whether the leave was paid.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
-> In 2021 he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply”. The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”, and: “He did not respond to a request for comment on EdLabs’s closure or his current employment.”
+> In 2021 he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply”. The Crimson reported that he wrote that he had “proposed a plan to both make amends and ensure this never happens again” and that he had also apologised to the complainants separately. The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”, and: “He did not respond to a request for comment on EdLabs’s closure or his current employment.”
 
 ## The individual statements and their sources
 
-1. On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that Harvard’s Office for Dispute Resolution had concluded that Roland Fryer “engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment”; he was placed on administrative leave for two years and his lab was closed.
-   - The site classes this as: confirmed by an official finding.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as S-09 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row S-09) On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that Harvard’s Office for Dispute Resolution had concluded that Roland Fryer “engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment”; he was placed on administrative leave for two years and his lab was closed.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: An institutional finding. The Crimson wrote on 10 July 2019 that he “has repeatedly denied the allegations” (S-28). In 2021 he apologised for “insensitive and inappropriate comments.” No source read reports any connection between him and Jeffrey Epstein.
    - Sources: Letter from Dean Claudine Gay concerning Professor Roland Fryer (Harvard Faculty of Arts and Sciences (copy hosted by WBUR), 2019) https://media.wbur.org/wp/2019/07/Gay_letter.pdf; Harvard Sanctions Economist Roland Fryer (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/07/harvard-sanctions-economist-roland-fryer; Harvard Restores Prof. Fryer’s Teaching, Research Roles After Two-Year Sexual Harassment Suspension (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/7/7/fryer-returns-from-suspension/
 
-2. Roland Fryer returned to teaching and research in July 2021, barred from advisory or supervisory roles for two years.
-   - The site classes this as: documented activity.
+2. (Row S-10) Roland Fryer returned to teaching and research in July 2021, barred from advisory or supervisory roles for two years.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: As the Crimson reported. No source read reports any connection between him and Jeffrey Epstein.
    - Source: Harvard Restores Prof. Fryer’s Teaching, Research Roles After Two-Year Sexual Harassment Suspension (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/7/7/fryer-returns-from-suspension/
 
-3. The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”.
-   - The site classes this as: documented activity.
+3. (Row S-28) The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Crimson’s own sentences in two news reports; neither quotes a denial or says when or where it was made. The second sentence goes on to give the Crimson’s own label for the allegations, which is not repeated here, and is followed by: “He did not respond to a request for comment on EdLabs’s closure or his current employment.” Harvard’s finding is at S-09, with his apology of 2021 in its caveat. No source read reports any connection between him and Jeffrey Epstein.
    - Sources: Harvard Places Fryer on Administrative Leave, Levies Sanctions (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/7/10/fryer-administrative-leave/; Harvard Closes Fryer’s Research Lab As Sanctions Take Effect (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/5/fryer-edlabs-closes/
 
-These statements appear on: https://harvard-public-record.vercel.app/campus-safety/
+The matters above are set out on: https://harvard-public-record.vercel.app/campus-safety/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -68,7 +72,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

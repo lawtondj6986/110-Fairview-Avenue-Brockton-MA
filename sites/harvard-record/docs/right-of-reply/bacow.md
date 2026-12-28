@@ -8,7 +8,7 @@
 
 **Role on the site:** Harvard officers and staff  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Harvard’s president in 2019 and 2020; announced and released the first review.
+The site gives this reason:
+
+> Harvard’s president in 2019 and 2020; announced and released the first review.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#bacow, summarizes the record as follows:
 
 > In a message of 12 September 2019 he wrote that he had asked two weeks earlier for a review of Epstein’s donations, and that he profoundly regretted Harvard’s past association with Epstein. He published the report on 1 May 2020. The Crimson reported that in an interview on 7 October 2019 he said an outside law firm, which it identified as Foley Hoag, was assisting the review, and that he declined to commit to releasing its results, and that on 4 May 2021 he told a faculty meeting that fundraising deans across the schools now report to the Vice President for Alumni Affairs and Development. Harvard Magazine reported that in a conversation in December 2019 he described a review of the gifts policy whose result “is intended by the end of the academic year to be a written policy for the entire community, made public”.
 
@@ -38,57 +40,59 @@ It also states what the record does not say:
 
 > The General Counsel’s letter notes that no senior official in office in 2020 had made decisions about accepting gifts from Epstein.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > Of the earlier policies for reviewing gifts he told the faculty in May 2021, as the Crimson reported, that “they failed us here” because the University lacked a centralized system to “implement the policies as they were written.” “Our decentralized structure was such that it was possible for a decision to be made by the president not to accept a gift from a donor, and for various parts of the institution not to hear that,” he said.
 
 ## The individual statements and their sources
 
-1. On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as R-01 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row R-01) On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University and asked for a further review of his donations and of his appointment as a Visiting Fellow.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The report gives the same date for the message and says the General Counsel then engaged outside counsel (p. 2).
    - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-2. On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.
-   - The site classes this as: documented activity.
+2. (Row R-02) On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The leave was pending a review, not a finding. Professor Nowak did not respond to the Crimson’s request for comment.
    - Sources: Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
 
-3. The President’s letter of 1 May 2020 said a separate review had found $200,937 of Epstein’s gifts unspent, and that the money had been divided equally between My Life My Choice and Girls Educational & Mentoring Services.
-   - The site classes this as: documented activity.
+3. (Row F-05) The President’s letter of 1 May 2020 said a separate review had found $200,937 of Epstein’s gifts unspent, and that the money had been divided equally between My Life My Choice and Girls Educational & Mentoring Services.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The figure comes from a separate review described in the President’s letter. Harvard’s 2020 report does not mention it.
    - Sources: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-4. On 12 September 2019 President Lawrence Bacow told the Harvard community that he had asked two weeks earlier for a review of Epstein’s donations and that the review was continuing.
-   - The site classes this as: documented activity.
+4. (Row H-01) On 12 September 2019 President Lawrence Bacow told the Harvard community that he had asked two weeks earlier for a review of Epstein’s donations and that the review was continuing.
+   - The site classes this as: “Documented activity”.
    - Sources: A Message to the Community Regarding Jeffrey Epstein (Harvard University, Office of the President, 2019) https://www.harvard.edu/president/news/2019/a-message-to-the-community-regarding-jeffrey-epstein/; ‘I Profoundly Regret Harvard's Past Association With Him’: Bacow Announces Univ. Will Donate Unspent Epstein Gifts (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/
 
-5. The September 2019 message reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after Epstein’s June 2008 guilty plea, a gift rejected after his conviction, and an unspent balance of $186,000 to be redirected to organizations supporting victims.
-   - The site classes this as: documented activity.
+5. (Row H-02) The September 2019 message reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after Epstein’s June 2008 guilty plea, a gift rejected after his conviction, and an unspent balance of $186,000 to be redirected to organizations supporting victims.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: These were interim figures “based on current information.” The 2020 review gave a total of $9,179,000.
    - Source: A Message to the Community Regarding Jeffrey Epstein (Harvard University, Office of the President, 2019) https://www.harvard.edu/president/news/2019/a-message-to-the-community-regarding-jeffrey-epstein/
 
-6. In an interview on Monday 7 October 2019 President Bacow told the Crimson that an external law firm was assisting the Office of the General Counsel’s review; the Crimson reported that the University had hired the Boston firm Foley Hoag, and wrote that he “declined to commit the University to releasing the results of the review after it is completed.”
-   - The site classes this as: documented activity.
+6. (Row H-31) In an interview on Monday 7 October 2019 President Bacow told the Crimson that an external law firm was assisting the Office of the General Counsel’s review; the Crimson reported that the University had hired the Boston firm Foley Hoag, and wrote that he “declined to commit the University to releasing the results of the review after it is completed.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: He said: “I don’t know what the results of the review will be,” and “We’ll make that decision when the time comes.” Harvard published the report on 1 May 2020 (H-03, H-05).
    - Source: Harvard Retains External Counsel to Assist Epstein Internal Review (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/10/bacow-epstein-external-review/
 
-7. The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance.
-   - The site classes this as: documented activity.
+7. (Row H-36) The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: This is President Bacow’s description as the Crimson reported it; the written policies were not read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
    - Sources: Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-8. Harvard Magazine reported, in a brief posted on 7 February 2020, on a conversation with President Lawrence Bacow in December 2019 about a review of the University’s gifts policy. It wrote that the result “is intended by the end of the academic year to be a written policy for the entire community, made public”, and added: “as the current gift policy is not”. It reported him as saying that “Harvard does not accept anonymously any gift that it would be embarrassed to accept publicly”, and that he expected that to be spelled out.
-   - The site classes this as: stated intent or allegation.
+8. (Row H-51) Harvard Magazine reported, in a brief posted on 7 February 2020, on a conversation with President Lawrence Bacow in December 2019 about a review of the University’s gifts policy. It wrote that the result “is intended by the end of the academic year to be a written policy for the entire community, made public”, and added: “as the current gift policy is not”. It reported him as saying that “Harvard does not accept anonymously any gift that it would be embarrassed to accept publicly”, and that he expected that to be spelled out.
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: The magazine’s account of what he said, not direct quotation of him, and a statement of what a review was intended to produce. For the gift policy guide that the Crimson reported Harvard released in 2020, and for Harvard Magazine’s description of it, see H-11 and H-38. This site has not compared that guide with what the President described, and this row does not say that the two are the same.
    - Source: Professor arrested, giving guidelines, and a grad-student union update (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/02/news-briefs-professor-arrested-grad-student-union
 
-9. The Crimson reported in late May 2019 that President Bacow had said earlier that month “I don’t know the specifics of the Jeffrey Epstein donation or his relationship to the University, actually,” and “I’m not going to speculate.”
-   - The site classes this as: documented activity.
+9. (Row H-42) The Crimson reported in late May 2019 that President Bacow had said earlier that month “I don’t know the specifics of the Jeffrey Epstein donation or his relationship to the University, actually,” and “I’m not going to speculate.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: As the Crimson reports it; the interview itself was not read. Said before Epstein’s arrest in July 2019 and before the President’s message of 12 September 2019. The Crimson also reported that the Senior Fellow of the Harvard Corporation “declined to comment on Epstein’s donation, a gift about which Bacow has also refused to answer questions.”; he is referred to on this site by his role.
    - Source: The Ethics of Harvard Fundraising (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/5/28/donation-guidelines/
 
-These statements appear on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/
+The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -97,7 +101,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

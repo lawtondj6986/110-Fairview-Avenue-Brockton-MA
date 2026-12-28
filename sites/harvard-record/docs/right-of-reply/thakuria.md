@@ -8,7 +8,7 @@
 
 **Role on the site:** People at other institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Physician who sent Epstein the February 2014 proposal and June 2014 invoice reported by CNN.
+The site gives this reason:
+
+> Physician who sent Epstein the February 2014 proposal and June 2014 invoice reported by CNN.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#thakuria, summarizes the record as follows:
 
 > CNN reports he was a senior doctor at Massachusetts General Hospital affiliated with a genomic studies project at Harvard Medical School, sent an invoice with an initial $2,000 for sequencing that Epstein’s staff paid, and that the full breadth of the projects on the invoice would have cost $193,400; CNN found no record of payment beyond the $2,000. CNN reports that the hospital “has no record of approving” him for studies described in the emails.
 
@@ -38,48 +40,50 @@ It also states what the record does not say:
 
 > CNN states that he “has not been publicly linked to Epstein before and is not accused of any wrongdoing”. A Harvard representative said he was not directly employed by Harvard or the Wyss Institute. CNN does not say whether results were delivered or further work was done. CNN does not say that the hospital’s approval was required.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > He told CNN: “I was a physician-researcher and he [Epstein] was a research subject.” He added: “We also had early discussions about his potentially funding research, but that never materialized.” And: “I feel terrible about what his victims went through, and I regret at that time not knowing more about his background and the extent of his crimes.” Of the Venus project: “There was no funding, and no research.”
 
 ## The individual statements and their sources
 
-1. CNN reported that a June 2014 invoice from a physician (named at G-05) included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as G-03 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row G-03) CNN reported that a June 2014 invoice from a physician (named at G-05) included an initial $2,000, $1,000 to sequence the exome and $1,000 to sequence fibroblasts, and Epstein’s staff sent a $2,000 cheque the same day.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: CNN reports the cheque in its own voice and the physician confirmed it. CNN does not say whether results were delivered. CNN states he is not accused of any wrongdoing.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-2. CNN reported that the full breadth of the projects on the invoice would have cost $193,400, including a $160,000 item called “The Venus Project”; CNN did not find a record of Epstein paying for them.
-   - The site classes this as: stated intent or allegation.
+2. (Row G-04) CNN reported that the full breadth of the projects on the invoice would have cost $193,400, including a $160,000 item called “The Venus Project”; CNN did not find a record of Epstein paying for them.
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: CNN’s statement is about payment, not performance. The physician said the Venus project had no funding and no research.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-3. CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
-   - The site classes this as: documented activity.
+3. (Row G-05) CNN reported that Joseph Thakuria was in 2014 a senior doctor at Massachusetts General Hospital, affiliated with a genomic studies project at Harvard Medical School, and a Harvard representative said he was not directly employed by Harvard or the Wyss Institute.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”. CNN states that he “is not accused of any wrongdoing”.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-4. The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN: “Mr. Epstein was enrolled in the Personal Genome Project”, and added: “I was a physician-researcher and he [Epstein] was a research subject”. STAT wrote on 4 March 2026 that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”.
-   - The site classes this as: documented activity.
+4. (Row G-12) The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN: “Mr. Epstein was enrolled in the Personal Genome Project”, and added: “I was a physician-researcher and he [Epstein] was a research subject”. STAT wrote on 4 March 2026 that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The first part is the physician’s own account; CNN states that he “is not accused of any wrongdoing”. The STAT sentence was read in the part of the article STAT shows without a subscription; the rest was not read. The verb “revealed” is STAT’s. Nothing read gives the date of enrolment or a consent record.
    - Sources: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard; A new mystery emerges about Epstein’s involvement in Harvard genetics study (STAT, 2026) https://www.statnews.com/2026/03/04/jeffrey-epstein-new-mystery-harvard-genetics-project-george-church/
 
-5. CNN reported that in February 2014 the physician (named at G-05) sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.
-   - The site classes this as: stated intent or allegation.
+5. (Row G-13) CNN reported that in February 2014 the physician (named at G-05) sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: The physician said early discussions about funding research “never materialized”.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-6. CNN reported that emails between the physician (named at G-05), Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.
-   - The site classes this as: documented activity.
+6. (Row G-14) CNN reported that emails between the physician (named at G-05), Epstein and his assistants continued until at least 2015 and that the assistants sought to follow up on the initial work.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: CNN does not say whether results were delivered.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-7. The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.
-   - The site classes this as: documented activity.
+7. (Row G-17) The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN that George Church introduced him to Epstein as a potential research subject for the Personal Genome Project.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The physician’s account. Church did not return CNN’s request for comment. CNN states Church has not been accused of any wrongdoing related to Epstein.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/dna-genetics/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/dna-genetics/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -88,7 +92,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

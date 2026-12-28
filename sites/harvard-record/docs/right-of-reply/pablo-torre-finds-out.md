@@ -8,29 +8,31 @@
 
 **Role on the site:** Named as sources or for an official role  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
 
-Dear Pablo Torre Finds Out,
+To the press office, Pablo Torre Finds Out,
 
 I am writing on behalf of Harvard Public Record Project, an independent reference site that summarizes what public
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
+The site refers to Pablo Torre Finds Out. It is online now at a preview address, https://harvard-public-record.vercel.app,
 ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
 error and to respond. Any response you send for publication will be printed beside the passages it
 concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Podcast that carried out the May 2026 database review with the Crimson.
+The site gives this reason:
+
+> Podcast that carried out the May 2026 database review with the Crimson.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#pablo-torre-finds-out, summarizes the record as follows:
 
 > The Crimson credits the programme as its partner in obtaining or reviewing the Harvard records behind articles it published in April, May and July 2026. The article of May 2026 reports that Harvard’s 2020 report did not mention a 2012 donor rating for Epstein or annual mailings to him, and did not explicitly discuss 47 contact reports.
 
@@ -40,27 +42,29 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, that the 2020 report did not mention a July 2012 Harvard Medical School donor rating for Epstein or annual endowment mailings to him from 2009 to 2018, and did not explicitly discuss 47 contact reports dated 1992 to 2018.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-12 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row H-12) The Crimson and Pablo Torre Finds Out reported, from Harvard’s development database, that the 2020 report did not mention a July 2012 Harvard Medical School donor rating for Epstein or annual endowment mailings to him from 2009 to 2018, and did not explicitly discuss 47 contact reports dated 1992 to 2018.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Single-outlet reporting on the records. A capacity rating is not a gift. Compared with the report on 22 December 2026: it mentions no donor rating, no annual endowment mailings and no contact reports as such. It says Harvard’s development records “reveal that Harvard courted Epstein as a potential donor as early as 1992”, that “the development office continued to include Epstein on development communications”, and that it invited him to the 2013 kick-off of the capital campaign, which its records show he did not attend (pp. 5 and 13). The same article says the records do not show any gift accepted after 2008. Harvard declined to comment on the records and pointed to the report’s stated scope.
    - Sources: Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-2. A joint review of Harvard’s internal development database by the Crimson and Pablo Torre Finds Out reported that Harvard Medical School generated a $75 million “active” donor rating for Epstein in July 2012, placing his giving capacity between $50 million and $99.9 million.
-   - The site classes this as: documented activity.
+2. (Row D-08) A joint review of Harvard’s internal development database by the Crimson and Pablo Torre Finds Out reported that Harvard Medical School generated a $75 million “active” donor rating for Epstein in July 2012, placing his giving capacity between $50 million and $99.9 million.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A capacity rating, not a gift or pledge. The records do not explain why it was generated and do not show any new gift accepted. One joint investigation. A Harvard spokesperson declined to comment on the records but gave a statement on the 2020 report’s scope.
    - Source: Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
-3. The Crimson reported, from documents it obtained, that in June 2004 Harvard established a $25,000 “Jeffrey E. Epstein Fund for Women’s Athletics” with a preference for women’s rugby, and that President Lawrence Summers wrote to thank Epstein a month later; a Harvard spokesperson confirmed the gift is included in the review’s total.
-   - The site classes this as: documented activity.
+3. (Row B-07) The Crimson reported, from documents it obtained, that in June 2004 Harvard established a $25,000 “Jeffrey E. Epstein Fund for Women’s Athletics” with a preference for women’s rugby, and that President Lawrence Summers wrote to thank Epstein a month later; a Harvard spokesperson confirmed the gift is included in the review’s total.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Mr Summers’s spokesperson said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions.”
    - Sources: Women’s Rugby Players Were Told to Keep a $25,000 Gift Quiet. The Donor Was Epstein. (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/30/epstein-rugby-donation/; Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
-4. Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
-   - The site classes this as: documented activity.
+4. (Row P-02) Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. The Crimson’s article of July 2026 also says that the Wexner Foundation announced in October 2023 that it was ending its 34-year partnership with the University, and that the foundation said it was doing so over Harvard’s response to the attack on Israel of 7 October 2023 and a student group statement about the violence; the article does not report that decision as related to Epstein.
    - Sources: Les Wexner Gave $100 Million More to Harvard Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/17/wexner-donor-records-uncovered/; Article of 9 February 2020 about Leslie Wexner and his company (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/2/10/wexner-l-brands/
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/donors-and-community/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/donors-and-community/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -70,6 +74,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

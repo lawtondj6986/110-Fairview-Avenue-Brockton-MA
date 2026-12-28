@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-One of three companies discussed in the 2014 investment-company emails.
+The site gives this reason:
+
+> One of three companies discussed in the 2014 investment-company emails.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#androcyte, summarizes the record as follows:
 
 > CNN reports emails discussing possible investments through Georgarage in three businesses, of which this was one.
 
@@ -38,18 +40,20 @@ It also states what the record does not say:
 
 > CNN found no evidence Epstein invested.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > Its founder told CNN that on a conference call Epstein proposed becoming chairman of the company’s board, and said: “I did not like anything about Mr Epstein’s proposal and immediately afterwards … told that to George and that was the end of it.”
 
 ## The individual statements and their sources
 
-1. CNN found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed for the investment company.
-   - The site classes this as: a statement that no record was found.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as G-18 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row G-18) CNN found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed for the investment company.
+   - The site classes this as: “Nothing on record”.
    - It adds this caveat: CNN’s statement about the released files. eGenesis said it received no funding from Georgarage or Epstein. Androcyte’s founder said he rejected Epstein’s proposal.
    - Source: How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-medical-school/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-medical-school/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -58,7 +62,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

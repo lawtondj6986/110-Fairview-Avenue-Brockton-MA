@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Named in the U.S. Virgin Islands Government’s press release on the settlement it announced in 2022, which calls it “an Epstein company”.
+The site gives this reason:
+
+> Named in the U.S. Virgin Islands Government’s press release on the settlement it announced in 2022, which calls it “an Epstein company”.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#southern-trust, summarizes the record as follows:
 
 > The territory’s Attorney General alleged that it made fraudulent misrepresentations to obtain tax benefits. The case settled in 2022.
 
@@ -38,19 +40,25 @@ It also states what the record does not say:
 
 > The press release reports no court ruling on the allegation and does not describe the company’s business. The sources read for the DNA and genetics record do not report that the company did genetic work.
 
+Under the heading “Response” it prints this:
+
+> No published response was found in the pages read for this site, which were searched for one on 28 December 2026.
+
 ## The individual statements and their sources
 
-1. The Government of the Virgin Islands alleged that Southern Trust Company made fraudulent misrepresentations to the Economic Development Authority about its qualifications for tax benefits.
-   - The site classes this as: stated intent or allegation.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as V-03 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row V-03) The Government of the Virgin Islands alleged that Southern Trust Company made fraudulent misrepresentations to the Economic Development Authority about its qualifications for tax benefits.
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: An allegation in a settled case, taken from the Government’s press release, which reports no court ruling on it. The complaint itself has not been read.
    - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate Of Jeffrey Epstein And Co-Defendants For Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
 
-2. The settlement announced on 30 November 2022 provides for $105 million in cash plus half the proceeds of the sale of Little St. James, and the release says it will also return more than $80 million in tax benefits.
-   - The site classes this as: documented activity.
+2. (Row V-04) The settlement announced on 30 November 2022 provides for $105 million in cash plus half the proceeds of the sale of Little St. James, and the release says it will also return more than $80 million in tax benefits.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The release does not itemise the $80 million separately from the $105 million. It records no admission of liability and no statement from the defendants.
    - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate Of Jeffrey Epstein And Co-Defendants For Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
 
-These statements appear on: https://harvard-public-record.vercel.app/dna-genetics/
+The matters above are set out on: https://harvard-public-record.vercel.app/dna-genetics/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -60,6 +68,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

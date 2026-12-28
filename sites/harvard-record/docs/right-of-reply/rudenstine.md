@@ -8,7 +8,7 @@
 
 **Role on the site:** Harvard officers and staff  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-President of Harvard in 1992–93, named in the Crimson’s account of development contact reports.
+The site gives this reason:
+
+> President of Harvard in 1992–93, named in the Crimson’s account of development contact reports.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#rudenstine, summarizes the record as follows:
 
 > The Crimson reports, from Harvard’s development database, that he “met briefly with Epstein” in October 1992 during a four-day “Harvard tour”, and met him at least three more times over the next year: at a dinner in March 1993 and a lunch in June 1993, where seeking gifts from another donor was discussed, and in October 1993, to get feedback on an early draft of priorities for a capital campaign.
 
@@ -38,18 +40,20 @@ It also states what the record does not say:
 
 > The sources read do not report any dealing between him and Epstein beyond those meetings. They pre-date the arrest by 13 to 14 years. The 2020 report does not name him.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > The article records no response from him and does not say whether he was asked.
 
 ## The individual statements and their sources
 
-1. The Crimson reported, from Harvard’s development database, that President Neil Rudenstine met Epstein in October 1992 and at least three more times in 1993, including a March 1993 dinner with Henry Rosovsky at which a cultivation strategy for the donor Leslie Wexner was discussed.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as B-14 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row B-14) The Crimson reported, from Harvard’s development database, that President Neil Rudenstine met Epstein in October 1992 and at least three more times in 1993, including a March 1993 dinner with Henry Rosovsky at which a cultivation strategy for the donor Leslie Wexner was discussed.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: These meetings pre-date the 2006 arrest by 13 to 14 years. The records were not seen by this site and Harvard declined to comment on them. The article records no response from Mr Rudenstine or Mr Wexner on this point; Mr Rosovsky died in 2022.
    - Source: Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
-These statements appear on: https://harvard-public-record.vercel.app/before-2008/
+The matters above are set out on: https://harvard-public-record.vercel.app/before-2008/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -58,7 +62,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

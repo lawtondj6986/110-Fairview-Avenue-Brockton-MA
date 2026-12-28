@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-A Harvard-affiliated student and alumni organisation that received gifts from Epstein’s charities.
+The site gives this reason:
+
+> A Harvard-affiliated student and alumni organisation that received gifts from Epstein’s charities.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#hasty-pudding, summarizes the record as follows:
 
 > The Crimson reports at least $375,000 from Epstein’s charities between 2013 and 2019. The Institute says it has given more than that amount to other organisations. The Crimson reported that on 7 October 2019, after a petition by undergraduates, it announced a $50,000 donation to Girls Educational and Mentoring Services.
 
@@ -38,53 +40,55 @@ It also states what the record does not say:
 
 > Harvard’s 2020 report mentions it once, in a footnote recording a $50,000 gift in 2016 from an Epstein foundation and saying that this was not a gift to Harvard and that the review did not examine it (p. 10, footnote 6). The Crimson reported in November 2025 that the Institute’s chair wrote that the donations of 2018 and 2019 had also been redirected, that he declined to provide documentation or to identify the charities that received the funds, and that he supplied an undated list of the Institute’s charitable donations, which he wrote was not exhaustive but included “the redirection of contributions received” from Epstein. It reported in February 2026 that the graduate board “did not identify specific nonprofits, amounts, or dates associated with any additional donations” beyond the $50,000 donation to Girls Educational and Mentoring Services announced on 7 October 2019.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > Its graduate board said donations “are fungible” and that the Institute “has donated well over the amount of the donations in question to worthy organizations.” In November 2025 its chair wrote, in a statement on behalf of the graduate board, that a list of its contributions provided “more than adequate proof of the philanthropic core of The Pudding and its perpetual focus on doing right”, and: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The New York Times reported in July 2026 that its governing board did not reply to requests for comment, and that a Harvard spokesperson said the University played “no role in its management or governance.” The Crimson reported in October 2019 that its spokesperson did not respond to requests for comment on whether criticism had prompted that announcement, and the Boston Globe reported in July 2019 that it did not respond to requests for comment.
 
 ## The individual statements and their sources
 
-1. The Crimson reported, from Justice Department records, that Farkas and Epstein exchanged nearly 2,000 emails over more than a decade, had a business partnership in a Virgin Islands marina and visited each other’s properties; Farkas said his connections to Epstein were “professional, not personal” and that there has never been any allegation or evidence of wrongdoing by him.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as P-09 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row P-09) The Crimson reported, from Justice Department records, that Farkas and Epstein exchanged nearly 2,000 emails over more than a decade, had a business partnership in a Virgin Islands marina and visited each other’s properties; Farkas said his connections to Epstein were “professional, not personal” and that there has never been any allegation or evidence of wrongdoing by him.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Newspaper reporting of released records. Other Crimson articles say “thousands” of emails. He is not accused of a crime. He also wrote: “I regret my association with Mr. Epstein and condemn his crimes.”
    - Sources: Hasty Pudding Theatricals Graduate Board Member Resigns, Calls Board’s Handling of Epstein Ties ‘Horrifying’ (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/21/hpt-graduate-advisory-board-resignation/; Epstein Gave $225,000 More to Hasty Pudding Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/2/epstein-hasty-pudding-donations/
 
-2. In February 2026 Hasty Pudding Theatricals undergraduates petitioned the Institute’s graduate council for Farkas to resign as chair, and separate alumni and department petitions asked Harvard to rename Farkas Hall.
-   - The site classes this as: documented activity.
+2. (Row P-10) In February 2026 Hasty Pudding Theatricals undergraduates petitioned the Institute’s graduate council for Farkas to resign as chair, and separate alumni and department petitions asked Harvard to rename Farkas Hall.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Petitions, not formal denaming requests. No decision on the name and no change of chair is recorded in the sources checked, the latest of which on this point is dated July 2026 (P-25). Farkas and the graduate council did not respond to the Crimson.
    - Source: ‘The Graduate Board Needs to Act’: Hasty Pudding Affiliates Call for Farkas’ Resignation Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/18/hasty-pudding-farkas-petition/
 
-3. The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged. In November 2025 it described the gifts of 2018 and 2019 as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” Its reporting of September 2019 says of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.”
-   - The site classes this as: documented activity.
+3. (Row P-11) The Crimson reported, from Justice Department records, that Epstein gave the Hasty Pudding Institute at least $375,000 between 2013 and 2019, against $150,000 previously acknowledged. In November 2025 it described the gifts of 2018 and 2019 as “gifts the organization did not disclose when it publicly addressed an earlier Epstein-linked donation.” Its reporting of September 2019 says of Epstein and the Institute: “As recently as April 17, the organization’s website listed him among donors who gave more than $50,000 in 2018. He is not on the roster of 2019 donors.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Crimson’s review of the year, of 29 December 2019, says the Hasty Pudding “had listed Epstein as a 2018” donor under the title “Guardian of the Sphinx”, which it calls “a term delineating its top-tier donors.” A listing among donors who gave more than $50,000 does not state the exact amount given or the charity through which a gift came, and the sources read do not say whether the listing for 2018 and the 2018 gift reported in 2025 are the same gift. The president of the Theatricals did not respond to the Crimson’s requests for comment in September 2019. The Crimson reported in November 2025 that the Institute’s chair, Andrew Farkas, wrote that the 2018 and 2019 donations had also been redirected; that he declined to provide documentation or to identify the charities that received the funds; and that he supplied an undated list of the Institute’s charitable donations, which he wrote was not exhaustive but included “the redirection of contributions received” from Epstein. His statement on behalf of the graduate board is at P-37. In February 2026 the graduate board said that the Pudding “has donated well over the amount of the donations in question to worthy organizations”; the Crimson reported that the board did not identify specific nonprofits, amounts or dates for any donation beyond the $50,000 already made public.
    - Sources: Epstein Gave $225,000 More to Hasty Pudding Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/2/epstein-hasty-pudding-donations/; Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/; Hasty Pudding Theatricals Undergrads Petition Grad Members to Donate Epstein-Linked Funds (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/26/pudding-epstein-petition/; Epstein Donations Come Under Scrutiny (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/12/30/top-10-epstein/
 
-4. The New York Times reported in July 2026 that at least 175 people had signed the three petitions concerning Farkas; a Harvard spokesperson said the University played “no role” in the Hasty Pudding Institute’s management or governance, and the University said it had received no official request to remove the name from Farkas Hall.
-   - The site classes this as: documented activity.
+4. (Row P-25) The New York Times reported in July 2026 that at least 175 people had signed the three petitions concerning Farkas; a Harvard spokesperson said the University played “no role” in the Hasty Pudding Institute’s management or governance, and the University said it had received no official request to remove the name from Farkas Hall.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A petition is not a formal denaming request. Farkas told the Times that naming the hall after his late father “is and always will be one of my proudest moments”; the Times wrote that he “has never been accused of any criminal behavior or charged with any crime.” The Institute’s governing board did not reply to the Times.
    - Source: Should Epstein’s friends be punished? An elite Harvard club is torn. (The Boston Globe (republishing The New York Times), 2026) https://www.bostonglobe.com/2026/07/15/nation/should-epsteins-friends-be-punished-an-elite-harvard-club-is-torn/
 
-5. The Crimson reported that on Monday 7 October 2019, after an August 2019 petition by undergraduates in Hasty Pudding Theatricals, the Hasty Pudding Institute announced a $50,000 donation to Girls Educational and Mentoring Services.
-   - The site classes this as: documented activity.
+5. (Row P-31) The Crimson reported that on Monday 7 October 2019, after an August 2019 petition by undergraduates in Hasty Pudding Theatricals, the Hasty Pudding Institute announced a $50,000 donation to Girls Educational and Mentoring Services.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Institute’s spokesperson and the Theatricals’ president did not respond to the Crimson’s requests for comment on whether criticism prompted the announcement. The press release was not read.
    - Sources: Hasty Pudding Donates to Anti-Sex Trafficking Nonprofit Following Criticism of Epstein Donations (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/10/hpt-donates-after-epstein-petition/; Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/
 
-6. Harvard’s 2020 report says in a footnote: “We have chosen not to identify by name any administrative personnel below the rank of vice president.” Another footnote says that two gifts of 2016 from an Epstein foundation, $50,000 to the Hasty Pudding Institute of 1770 and $110,000 to Verse Video Education, were not gifts to Harvard, and that “our review did not examine the circumstances surrounding these gifts.”
-   - The site classes this as: confirmed by an official finding.
+6. (Row H-39) Harvard’s 2020 report says in a footnote: “We have chosen not to identify by name any administrative personnel below the rank of vice president.” Another footnote says that two gifts of 2016 from an Epstein foundation, $50,000 to the Hasty Pudding Institute of 1770 and $110,000 to Verse Video Education, were not gifts to Harvard, and that “our review did not examine the circumstances surrounding these gifts.”
+   - The site classes this as: “Official finding”.
    - It adds this caveat: Statements of the report about its own method and scope. The report describes the Hasty Pudding Institute as a student social club and Verse Video Education as a non-profit whose president is a professor at Harvard. Report, p. 7, footnote 2, and p. 10, footnote 6.
    - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-7. As of February 2026, the date of the later source, Andrew Farkas had chaired the Hasty Pudding Institute since 2012, and a theatre was renamed Farkas Hall in 2011 in recognition of his financial support.
-   - The site classes this as: documented activity.
+7. (Row P-08) As of February 2026, the date of the later source, Andrew Farkas had chaired the Hasty Pudding Institute since 2012, and a theatre was renamed Farkas Hall in 2011 in recognition of his financial support.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: None.
    - Sources: Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/
 
-8. The Crimson reported in November 2025 that Andrew Farkas wrote, in a statement on behalf of the Hasty Pudding Institute’s graduate board, that a list of the Institute’s contributions provided “more than adequate proof of the philanthropic core of The Pudding and its perpetual focus on doing right”, and: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.”
-   - The site classes this as: documented activity.
+8. (Row P-37) The Crimson reported in November 2025 that Andrew Farkas wrote, in a statement on behalf of the Hasty Pudding Institute’s graduate board, that a list of the Institute’s contributions provided “more than adequate proof of the philanthropic core of The Pudding and its perpetual focus on doing right”, and: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Institute’s own statement, through its chair. The Crimson reported in the same article that he declined to provide documentation or to identify the recipients. The Crimson reported on 19 April 2019 that he and other representatives of the Pudding “did not respond to multiple requests for comment.”
    - Sources: Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/; Charity Linked to Sex Offender and Harvard Donor Jeffrey Epstein Gave Thousands to Hasty Pudding, Professor’s TV Show (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/4/19/epstein-donation-hasty-pudding/
 
-These statements appear on: https://harvard-public-record.vercel.app/donors-and-community/
+The matters above are set out on: https://harvard-public-record.vercel.app/donors-and-community/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -93,7 +97,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

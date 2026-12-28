@@ -8,7 +8,7 @@
 
 **Role on the site:** Named only on the campus-safety page; no source connects them with Jeffrey Epstein  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-No source read connects him with Jeffrey Epstein; he is named only on the campus-safety page. Former Harvard professor placed on unpaid leave in 2022.
+The site gives this reason:
+
+> No source read connects him with Jeffrey Epstein; he is named only on the campus-safety page. Former Harvard professor placed on unpaid leave in 2022.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#comaroff, summarizes the record as follows:
 
 > Harvard said reviews found that he engaged in verbal conduct violating its sexual harassment and professional conduct policies, and sanctioned him in January 2022. The Crimson reported that he retired on 30 June 2024 and had not been granted emeritus status; a Faculty spokesperson declined to comment on the status.
 
@@ -38,33 +40,35 @@ It also states what the record does not say:
 
 > He was not a party to the lawsuit brought against the University by three graduate students, which was settled in August 2024. Harvard’s announced finding concerned verbal conduct; the sources read report no other finding by Harvard against him. No source read connects him to Jeffrey Epstein.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > He said: “I categorically deny all the accusations against me and object strongly to the University’s failure to accord me a fair process”. On his retirement, he wrote in a post on his website that the allegations and their aftermath had “no bearing on my decision to retire.” His lawyer told the Crimson in 2024 that the “understanding is that his emeritus status has not been determined”. The Crimson reported on 4 February 2022 that his lawyers wrote in a press release about the sanctions that “Title IX investigators found John Comaroff responsible solely for verbal sexual harassment”; that is their description, and the press release was not read. On 16 May 2022 the Crimson quoted a statement by his lawyers about the lawsuit: “We note that the lawsuit’s claims are unproven, and its most serious allegations were found, in Harvard’s multiple investigations, to be unsupported by the evidence,”; that is his lawyers’ description of Harvard’s investigations, not Harvard’s.
 
 ## The individual statements and their sources
 
-1. On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as S-11 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row S-11) On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Harvard’s announced finding concerned verbal conduct; the sources read report no other finding by Harvard against him. No source read reports any connection between him and Jeffrey Epstein.
    - Sources: Harvard statements (10 February 2022) (Harvard University, Media Relations, 2022) https://www.harvard.edu/media-relations/2022/02/10/harvard-statements/; Harvard Anthropology Prof. John Comaroff Placed on Leave Following Sexual Harassment, Professional Misconduct Inquiries (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/1/21/comaroff-unpaid-leave
 
-2. In August 2024 three graduate students who had sued the University over its handling of the allegations settled, and the case was dismissed with prejudice by agreement.
-   - The site classes this as: documented activity.
+2. (Row S-12) In August 2024 three graduate students who had sued the University over its handling of the allegations settled, and the case was dismissed with prejudice by agreement.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Settlement terms undisclosed. John Comaroff was not a party. The suit’s claims were allegations, which Harvard said in 2022 it disputed. The Crimson reported that Harvard did not immediately respond to its request for comment and that Comaroff’s attorney declined to comment.
    - Sources: Harvard Settles High-Profile Lawsuit Over Comaroff Harassment Allegations (The Harvard Crimson, 2024) https://www.thecrimson.com/article/2024/8/15/harvard-settles-comaroff-lawsuit; Harvard statements (10 February 2022) (Harvard University, Media Relations, 2022) https://www.harvard.edu/media-relations/2022/02/10/harvard-statements/
 
-3. John Comaroff retired on 30 June 2024 without emeritus status.
-   - The site classes this as: documented activity.
+3. (Row S-13) John Comaroff retired on 30 June 2024 without emeritus status.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: He said the allegations had no bearing on his decision to retire. His lawyer told the Crimson that the “understanding is that his emeritus status has not been determined”. No source read reports any connection between him and Jeffrey Epstein.
    - Source: Embattled Harvard Professor John Comaroff Retires Without Emeritus Status (The Harvard Crimson, 2024) https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status
 
-4. The Crimson reported on 4 February 2022 that lawyers representing John Comaroff wrote in a press release about the sanctions that “Title IX investigators found John Comaroff responsible solely for verbal sexual harassment”. On 16 May 2022 it quoted a statement by his lawyers about the lawsuit against the University: “We note that the lawsuit’s claims are unproven, and its most serious allegations were found, in Harvard’s multiple investigations, to be unsupported by the evidence,”.
-   - The site classes this as: documented activity.
+4. (Row S-29) The Crimson reported on 4 February 2022 that lawyers representing John Comaroff wrote in a press release about the sanctions that “Title IX investigators found John Comaroff responsible solely for verbal sexual harassment”. On 16 May 2022 it quoted a statement by his lawyers about the lawsuit against the University: “We note that the lawsuit’s claims are unproven, and its most serious allegations were found, in Harvard’s multiple investigations, to be unsupported by the evidence,”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His lawyers’ statements, recorded as what they said. The press release was not read, and the second statement is their description of Harvard’s investigations, not Harvard’s. Harvard’s announced finding is at S-11. He was not a party to the lawsuit, which was settled in August 2024 (S-12). No source read reports any connection between him and Jeffrey Epstein.
    - Sources: 38 Harvard Faculty Sign Open Letter Questioning Results of Misconduct Investigations into Prof. John Comaroff (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/2/4/comaroff-sanctions-open-letter/; More than a Quarter of Surveyed Faculty Know Someone in their Department Who Experienced Sexual Harassment (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/5/16/faculty-survey-sexual-harassment/
 
-These statements appear on: https://harvard-public-record.vercel.app/campus-safety/
+The matters above are set out on: https://harvard-public-record.vercel.app/campus-safety/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -73,7 +77,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

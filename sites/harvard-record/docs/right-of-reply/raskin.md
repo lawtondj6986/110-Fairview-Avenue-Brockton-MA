@@ -8,7 +8,7 @@
 
 **Role on the site:** Named as sources or for an official role  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Ranking Democrat on the House Judiciary Committee; author of the 17 June 2026 letter.
+The site gives this reason:
+
+> Ranking Democrat on the House Judiciary Committee; author of the 17 June 2026 letter.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#raskin, summarizes the record as follows:
 
 > He asserted that Harvard’s earlier reviews were incomplete and requested records by 1 July 2026.
 
@@ -40,27 +42,29 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. In a letter of 17 June 2026 the ranking Democrat on the House Judiciary Committee asserted that Harvard’s earlier investigations were incomplete and asked Harvard for seven categories of records, including any review reports, by 1 July 2026.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-20 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row H-20) In a letter of 17 June 2026 the ranking Democrat on the House Judiciary Committee asserted that Harvard’s earlier investigations were incomplete and asked Harvard for seven categories of records, including any review reports, by 1 July 2026.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Assertions by the letter’s author, a minority member; not findings and not a subpoena. The letter dates Harvard’s reviews to 2008 and 2019, which differs from Harvard’s account. No report found of whether Harvard provided records.
    - Sources: Letter to Dr. Alan M. Garber, President, Harvard University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf; Raskin Slams Harvard’s Epstein Probes, Demands Records From University (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/17/raskin-slams-harvard-epstein-probes/; Judiciary Democrats Expand Investigation Into How Epstein Leveraged Ties to Universities to Further His Crimes and Lure Victims (U.S. House Committee on the Judiciary, Democrats, 2026) https://democrats-judiciary.house.gov/media-center/press-releases/judiciary-democrats-expand-investigation-into-how-epstein-leveraged-ties-to-universities-to-further-his-crimes-and-lure-victims
 
-2. Letters of 14 January 2026 from Representative Jamie Raskin, the ranking Democrat on the House Judiciary Committee, to the heads of New York University and Columbia University each say that Epstein “donated millions of dollars to dozens of colleges such as Harvard University” and others.
-   - The site classes this as: stated intent or allegation.
+2. (Row H-53) Letters of 14 January 2026 from Representative Jamie Raskin, the ranking Democrat on the House Judiciary Committee, to the heads of New York University and Columbia University each say that Epstein “donated millions of dollars to dozens of colleges such as Harvard University” and others.
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: An assertion in a minority member’s letters to other universities, not a finding of the committee. Harvard is named once in each letter, in that list, and neither letter makes a specific allegation about it. The letters give no figure and no dates for Harvard. Harvard’s 2020 report found that Epstein gave Harvard $9,179,000 between 1998 and 2007 (B-01) and that the University accepted no gift from him after his conviction in 2008. For his letter of 17 June 2026 to Harvard, and Harvard’s response to it, see H-20. The letters’ accounts of what survivors told the minority staff are not used.
    - Sources: Letter to the President of New York University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-01-14-raskin-to-mills-nyu-re-epstein.pdf; Letter to the Acting President of Columbia University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-01-14-raskin-to-shipman-columbia-re-epstein_0.pdf
 
-3. On 17 June 2026 the ranking member of the House Judiciary Committee wrote to Harvard’s President requesting records, including records on Epstein’s relationship with Professor Nowak and the Program; Harvard confirmed receipt and referred to its ongoing review.
-   - The site classes this as: documented activity.
+3. (Row R-08) On 17 June 2026 the ranking member of the House Judiciary Committee wrote to Harvard’s President requesting records, including records on Epstein’s relationship with Professor Nowak and the Program; Harvard confirmed receipt and referred to its ongoing review.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The fact of the letter and its requests is A1. Its characterisations are assertions by its author, not findings, and it carries no response from anyone it names.
    - Sources: Letter to Dr. Alan M. Garber, President, Harvard University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf; Raskin Slams Harvard’s Epstein Probes, Demands Records From University (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/17/raskin-slams-harvard-epstein-probes/
 
-4. A letter of 17 June 2026 from the ranking member of the House Judiciary Committee asserts that Epstein facilitated $7 million in donations from Leon Black between 2011 and 2015 and that Harvard’s development staff had full knowledge of his involvement and encouraged it.
-   - The site classes this as: stated intent or allegation.
+4. (Row D-07) A letter of 17 June 2026 from the ranking member of the House Judiciary Committee asserts that Epstein facilitated $7 million in donations from Leon Black between 2011 and 2015 and that Harvard’s development staff had full knowledge of his involvement and encouraged it.
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: An assertion in a letter, not a finding. The report prints the statement of Mr Black’s representative that the gifts were made by Mr Black and that none of the funds were provided by Epstein (D-04). The letter cites Harvard’s 2020 report. The report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, which add to $7 million (p. 13). The report also refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), which is not among those three. It says development staff knew that Epstein played a role in arranging the donations and “indeed, they encouraged his doing so” (p. 15). The phrase “full knowledge” is the letter’s wording, not the report’s. The Crimson reported that a Harvard spokesperson confirmed the University had received the letter and referred to its earlier statements about its continuing review.
    - Sources: Letter to Dr. Alan M. Garber, President, Harvard University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Raskin Slams Harvard’s Epstein Probes, Demands Records From University (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/17/raskin-slams-harvard-epstein-probes/
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/donor-pathways/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/donor-pathways/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -70,6 +74,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

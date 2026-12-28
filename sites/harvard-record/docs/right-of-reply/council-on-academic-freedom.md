@@ -8,7 +8,7 @@
 
 **Role on the site:** Institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Five of its co-presidents replied to the July 2026 open letter. A working group within it was reported in April 2026 to be pressing for changes to how Harvard investigates professors.
+The site gives this reason:
+
+> Five of its co-presidents replied to the July 2026 open letter. A working group within it was reported in April 2026 to be pressing for changes to how Harvard investigates professors.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#council-on-academic-freedom, summarizes the record as follows:
 
 > They argued that sanctioning people for “legitimizing” Epstein would threaten freedom of speech and association. The Crimson reported on 17 April 2026 that the working group was gathering information, and a co-president said: “It is not a formal Harvard process.”
 
@@ -40,17 +42,19 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-1. On 30 July 2026 five professors, co-presidents of the Council on Academic Freedom at Harvard writing in their own names, replied that sanctioning people for “legitimizing” Epstein would threaten freedom of speech and association.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as P-16 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row P-16) On 30 July 2026 five professors, co-presidents of the Council on Academic Freedom at Harvard writing in their own names, replied that sanctioning people for “legitimizing” Epstein would threaten freedom of speech and association.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The letter states that it represents the writers’ own views and not necessarily those of the Council.
    - Source: To the Editor: On Epstein and Freedom of Association (The Harvard Crimson (opinion), 2026) https://www.thecrimson.com/article/2026/7/30/letter-cafh-epstein-freedom-of-association/
 
-2. The Crimson reported on 17 April 2026 that a working group within the Council on Academic Freedom at Harvard was pressing senior administrators to change how the University investigates professors, after investigations that the Crimson said included “inquiries tied to faculty connections with” Epstein; a co-president said: “It is not a formal Harvard process.”
-   - The site classes this as: documented activity.
+2. (Row H-29) The Crimson reported on 17 April 2026 that a working group within the Council on Academic Freedom at Harvard was pressing senior administrators to change how the University investigates professors, after investigations that the Crimson said included “inquiries tied to faculty connections with” Epstein; a co-president said: “It is not a formal Harvard process.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: A faculty group’s effort, described as at an early stage, not a University process. The quoted statements name no particular investigation and the article reports no finding that any investigation was unfair. A Harvard spokesperson did not respond to the Crimson’s request for comment.
    - Source: Faculty Group Pushes Top Administrators To Reform Faculty Investigations (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/17/cafh-faculty-investigations/
 
-These statements appear on: https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/harvard-reviews/
+The matters above are set out on: https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/harvard-reviews/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -60,6 +64,8 @@ After the launch the same pages will be at the same paths under https://www.harv
    public source I can check.
 2. Is anything missing that a fair account should include?
 3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

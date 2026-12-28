@@ -8,7 +8,7 @@
 
 **Role on the site:** Current and former Harvard faculty  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Chair of the Department of Psychology in 2005; Harvard’s review made findings about his recommendation of Epstein as a Visiting Fellow.
+The site gives this reason:
+
+> Chair of the Department of Psychology in 2005; Harvard’s review made findings about his recommendation of Epstein as a Visiting Fellow.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#kosslyn, summarizes the record as follows:
 
 > Harvard’s 2020 report found that he recommended Epstein’s admission as a Visiting Fellow, that Epstein had given $200,000 to support his work in two gifts of 1998 and 2002, and that the application form did not require him to disclose that (pp. 3, 5 and 26). It says he acknowledged that Epstein was not qualified to conduct aspects of the research his proposal outlined (p. 6), and that the Graduate School of Arts and Sciences approved a second year; the file does not state whether he provided a recommendation for it (p. 8). It quotes an email of November 2008 in which he, then Divisional Dean for Social Sciences, relayed that President Faust was opposed to taking Epstein’s money (p. 10). The Crimson reports that he was among the faculty guests at a dinner on 2 December 2003 that Epstein attended, and that in an October 2005 email chain he wrote that he saw Epstein “as a prospect for lots of things”; it does not say whether he was asked about the email. The Crimson reported in February 2003 that he “has also received research money from Epstein” and quoted him as writing that Epstein was “one of the most intellectual people I’ve ever met”. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by the House Oversight Committee. The report says he recalled that Epstein “was barely ever around” during the fellowship (p. 8). Harvard Magazine wrote that he left Harvard’s faculty in 2011.
 
@@ -38,73 +40,75 @@ It also states what the record does not say:
 
 > Neither the report nor the cover letter says he broke a Harvard rule; the report says the application form did not require the disclosure, and records that he told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community” (pp. 7 and 26). The report makes no recommendation concerning him personally. The sources read do not report that he knew of Epstein’s sex trafficking. His 2003 remarks were made three years before the 2006 charges. Contributing to a birthday album in 2003 is not evidence of wrongdoing; the site does not describe the entry.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > The Crimson reported in 2026 that he had previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known. He did not respond to the Crimson’s request for comment on 1 May 2020, or to its request in September 2025 about the birthday album, and the Boston Globe also reported that he did not respond to its request for comment on 1 May 2020. The Crimson reported that he could not be reached for comment in December 2018, and that he did not respond to its requests in 2026 about the December 2003 dinner and his involvement in the 2020 review.
 
 ## The individual statements and their sources
 
-1. The 2020 review found that Dr. Stephen Kosslyn, then chair of the Psychology Department, recommended Epstein’s admission as a Visiting Fellow in 2005, that Epstein had given $200,000 to support his work, that the application form did not require him to disclose that, and that Epstein lacked the usual academic qualifications.
-   - The site classes this as: confirmed by an official finding.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-08 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row H-08) The 2020 review found that Dr. Stephen Kosslyn, then chair of the Psychology Department, recommended Epstein’s admission as a Visiting Fellow in 2005, that Epstein had given $200,000 to support his work, that the application form did not require him to disclose that, and that Epstein lacked the usual academic qualifications.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The report says he told the review he recommended Epstein “because he believed Epstein could contribute to the intellectual life of the community”. Dr. Kosslyn did not respond to the Crimson in May 2020; he has said he was unaware of Epstein’s sex trafficking. Report, pp. 3, 5 to 7 and 26.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
-2. Harvard’s 2020 report found that Epstein had given Harvard two gifts, one in 1998 and the other in 2002, totalling $200,000, to support the research of Dr Stephen Kosslyn.
-   - The site classes this as: confirmed by an official finding.
+2. (Row B-06) Harvard’s 2020 report found that Epstein had given Harvard two gifts, one in 1998 and the other in 2002, totalling $200,000, to support the research of Dr Stephen Kosslyn.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: Report, pp. 3 and 5.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
 
-3. Harvard’s 2020 report found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein had earlier given Harvard $200,000 to support Dr Kosslyn’s work, which the application form did not require him to disclose; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.
-   - The site classes this as: confirmed by an official finding.
+3. (Row B-11) Harvard’s 2020 report found that Epstein was admitted as a Visiting Fellow in 2005 on the recommendation of the Psychology Department’s chair, Dr Stephen Kosslyn; that Epstein had earlier given Harvard $200,000 to support Dr Kosslyn’s work, which the application form did not require him to disclose; and that Epstein lacked the academic qualifications Visiting Fellows typically possess.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The report does not say Dr Kosslyn broke a rule. It records that he told the review “that he recommended Epstein because he believed Epstein could contribute to the intellectual life of the community”, and that he acknowledged Epstein was not qualified to conduct aspects of the research his proposal outlined. He has said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known. Report, pp. 3, 5 to 8 and 26.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Asked Its Lawyers to Review the University’s Ties to Jeffrey Epstein. Here’s What They Found. (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/; Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
-4. The Crimson reported that in August 2004 members of the Mind, Brain, and Behavior advisory committee solicited Epstein for a brain imaging facility, and that in October 2005 Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.”
-   - The site classes this as: stated intent or allegation.
+4. (Row B-18) The Crimson reported that in August 2004 members of the Mind, Brain, and Behavior advisory committee solicited Epstein for a brain imaging facility, and that in October 2005 Dr Kosslyn wrote that he saw Epstein “as a prospect for lots of things.”
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: A solicitation, not a gift: the article does not say any gift resulted. Both pre-date the arrest. The article says Dr Kosslyn did not respond to requests for comment on a December 2003 dinner and his involvement in the 2020 review; it does not say whether he was asked about the 2005 email. It reports that he has previously said he was unaware of Epstein’s sex trafficking and “would have had nothing to do with him” if he had known. What he told the 2020 review is at B-11.
    - Source: Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
-5. The Crimson reported on 10 September 2025 that the House Oversight Committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, and that Martin Nowak, Alan Dershowitz and Stephen Kosslyn were listed in its table of contents, with letters bearing their signatures.
-   - The site classes this as: documented activity.
+5. (Row N-23) The Crimson reported on 10 September 2025 that the House Oversight Committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, and that Martin Nowak, Alan Dershowitz and Stephen Kosslyn were listed in its table of contents, with letters bearing their signatures.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The headline says the notes were “Apparently Signed”. Contributing to a birthday album in 2003 is not evidence of wrongdoing. The site does not describe any entry. The Crimson wrote of four of the people it named, these three among them, that “None of the four responded to requests for comment”; Dershowitz had said earlier that he “very possibly” sent a card but had “no recollection of it”. A Harvard spokesperson did not respond.
    - Source: Epstein’s Birthday Album Includes Notes Apparently Signed by Harvard Faculty, Administrators (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/9/10/epstein-birthday-album/
 
-6. Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
-   - The site classes this as: documented activity.
+6. (Row B-31) Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes, and the 2003 articles do not say that any of these people knew of them. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
    - Sources: Magnate Donates $30M to Sciences (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/2/7/magnate-donates-30m-to-sciences-an/; Mogul Donor Gives Harvard More Than Money (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/; People in the News: Jeffrey E. Epstein (The Harvard Crimson, 2003) https://www.thecrimson.com/article/2003/6/5/people-in-the-news-jeffrey-e/; Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/; Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/; Email Cache Reveals How Former Harvard President Larry Summers Stayed in Jeffrey Epstein’s Orbit (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/; Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/; Les Wexner Says He Is ‘Appreciative’ Harvard Will Keep His Name on HKS Building (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/19/wexner-reacts-to-no-denaming/
 
-7. Harvard’s 2020 report says Dr Stephen Kosslyn told the review that Epstein did little of the work his plan outlined and, in Dr Kosslyn’s recollection, “was barely ever around.” The Boston Globe reported that Dr Kosslyn did not respond to its request for comment on 1 May 2020.
-   - The site classes this as: documented activity.
+7. (Row B-38) Harvard’s 2020 report says Dr Stephen Kosslyn told the review that Epstein did little of the work his plan outlined and, in Dr Kosslyn’s recollection, “was barely ever around.” The Boston Globe reported that Dr Kosslyn did not respond to its request for comment on 1 May 2020.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The phrase is the report’s account of what he said. Report, p. 8.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Jeffrey Epstein’s Harvard ties were extensive, new report reveals (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/
 
-8. Harvard Magazine wrote in 2020 that Dr Stephen Kosslyn “left Harvard’s faculty in 2011”.
-   - The site classes this as: documented activity.
+8. (Row B-39) Harvard Magazine wrote in 2020 that Dr Stephen Kosslyn “left Harvard’s faculty in 2011”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The magazine’s statement, in a parenthesis; it gives no reason and none is implied here. President Bacow’s 2019 message describes him as a former faculty member.
    - Source: Jeffrey Epstein’s Harvard ties detailed in official report (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/06/jhj-epstein-extensive-reach
 
-9. Harvard’s 2020 report says that an administrator in the Special Students and Visiting Fellows Office of the Graduate School of Arts and Sciences recommended to the School’s Administrative Dean that Harvard not admit Epstein as a Visiting Fellow, and that the administrator recalls that the Administrative Dean spoke to Dr Kosslyn and concluded that Epstein should be admitted.
-   - The site classes this as: confirmed by an official finding.
+9. (Row B-12) Harvard’s 2020 report says that an administrator in the Special Students and Visiting Fellows Office of the Graduate School of Arts and Sciences recommended to the School’s Administrative Dean that Harvard not admit Epstein as a Visiting Fellow, and that the administrator recalls that the Administrative Dean spoke to Dr Kosslyn and concluded that Epstein should be admitted.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The report names neither official. It says neither the Administrative Dean nor Dr Kosslyn recalled the conversation, and that the Administrative Dean said administrative deans “would typically defer to the wishes of the department chair.” It says the magazine profile of Epstein that the administrator had printed “described no criminal conduct on Epstein’s part.” Report, p. 7.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; FAS Places Prof. Nowak On Leave After Report Finds Epstein Used His Program to Rehabilitate Image (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/5/2/epstein-review-nowak-leave/
 
-10. Harvard’s 2020 report says: “No formal record was made of President Faust’s decision”, and “we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It says that afterwards “the development office sent mixed signals on the subject.”
-   - The site classes this as: confirmed by an official finding.
+10. (Row B-21) Harvard’s 2020 report says: “No formal record was made of President Faust’s decision”, and “we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It says that afterwards “the development office sent mixed signals on the subject.”
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money. Report, pp. 10 and 13.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Martin Nowak Placed on Leave a Second Time (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein
 
-11. Harvard’s 2020 report says Epstein applied to be a Visiting Fellow on 1 September 2005, that Dr Kosslyn wrote his recommendation on 2 September 2005, that the application was approved on 3 September 2005, and that Epstein paid $10,072 in tuition and fees.
-   - The site classes this as: confirmed by an official finding.
+11. (Row B-43) Harvard’s 2020 report says Epstein applied to be a Visiting Fellow on 1 September 2005, that Dr Kosslyn wrote his recommendation on 2 September 2005, that the application was approved on 3 September 2005, and that Epstein paid $10,072 in tuition and fees.
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The report prints the application’s summary of his research objective and Dr Kosslyn’s letter of recommendation. It says Visiting Fellow status does not require an undergraduate degree, that Visiting Fellows “do typically have advanced degrees”, and that Epstein had no undergraduate degree. It says he did not have an office in the Psychology Department. Its third recommendation says: “It appears that Harvard should not have permitted Epstein to enroll as a Visiting Fellow” (p. 26). What Dr Kosslyn told the review, and his later statement, are at B-11. Report, pp. 5 to 8.
    - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-12. Harvard’s 2020 report says: “We understand that in September 2006, as a result of Epstein’s arrest, Epstein was asked to withdraw as a Visiting Fellow for the 2006-2007 academic year, and he did so.” Of his time as a Visiting Fellow it says: “We found no evidence that he engaged with Harvard students as a Visiting Fellow.”
-   - The site classes this as: confirmed by an official finding.
+12. (Row B-37) Harvard’s 2020 report says: “We understand that in September 2006, as a result of Epstein’s arrest, Epstein was asked to withdraw as a Visiting Fellow for the 2006-2007 academic year, and he did so.” Of his time as a Visiting Fellow it says: “We found no evidence that he engaged with Harvard students as a Visiting Fellow.”
+   - The site classes this as: “Official finding”.
    - It adds this caveat: The first sentence dates the request to withdraw, not the arrest. The General Counsel’s letter limits its own sentence to undergraduate students; the report’s sentence does not. See A-06 for the class sessions the report records, one of them from Dr Kosslyn’s recollection. Report, p. 3.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; 7 things to know about the report on Jeffrey Epstein’s ties to Harvard (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/7-things-know-about-report-jeffrey-epsteins-ties-harvard/
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/document-releases/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/document-releases/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -113,7 +117,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

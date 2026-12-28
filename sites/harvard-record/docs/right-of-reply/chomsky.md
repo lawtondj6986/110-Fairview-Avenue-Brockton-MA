@@ -8,7 +8,7 @@
 
 **Role on the site:** People at other institutions  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Named once, on the page about the Program for Evolutionary Dynamics, as the person who confirmed to the Crimson that a meeting reported by the Wall Street Journal took place. The Crimson described him in 2023 as a professor at the University of Arizona and an emeritus professor at MIT.
+The site gives this reason:
+
+> Named once, on the page about the Program for Evolutionary Dynamics, as the person who confirmed to the Crimson that a meeting reported by the Wall Street Journal took place. The Crimson described him in 2023 as a professor at the University of Arizona and an emeritus professor at MIT.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#chomsky, summarizes the record as follows:
 
 > The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met him, Professor Martin Nowak and “other unidentified academics” in March 2015; the Journal’s report was not read. The Crimson wrote: “The meeting took place at Nowak’s Harvard office at 1 Brattle Square, Chomsky confirmed Tuesday.” It reported that he wrote that the group discussed neuroscience and computer science.
 
@@ -38,23 +40,25 @@ It also states what the record does not say:
 
 > He is named only as a source for the fact of one meeting, which is not a finding about him. The article reports no gift, payment or wrongdoing by him, and this site draws none. The Crimson does not describe him as a member of Harvard’s faculty; it notes that he “served as a member of the Society of Fellows at Harvard University in the 1950s.” Harvard’s 2020 report does not name him. What the article relays from the Journal about other meetings is not used on this site; the Crimson wrote: “The Journal could not verify whether all scheduled meetings actually occurred.” He declined to name the other Harvard faculty present, writing that “it would be improper to subject others to slanderous attacks.”
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > He told the Crimson that he and his wife “knew him and met with him a number of times.” He wrote: “Like all of those in Cambridge who met and knew him, we knew that he had been convicted and served his time, which means that he re-enters society under prevailing norms”; his sentence continues, and he added: “I’ve had no pause about close friends who spent many years in prison, and were released. That's quite normal in free societies.” Asked whether he regretted the association, he wrote: “I’ve met [all] sorts of people, including major war criminals. I don’t regret having met any of them.” The square brackets are the Crimson’s. Inside Higher Ed reported on 19 November 2025 that when the Wall Street Journal asked him about his relationship with Epstein for an article of 2023, he said: “First response is that it is none of your business. Or anyone’s. Second is that I knew him and we met occasionally.” That reply is relayed by Inside Higher Ed; the Journal’s article was not read.
 
 ## The individual statements and their sources
 
-1. The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met Professor Martin Nowak, Noam Chomsky and “other unidentified academics” in March 2015; and that the meeting “took place at Nowak’s Harvard office at 1 Brattle Square, Chomsky confirmed Tuesday.”
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as A-20 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row A-20) The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met Professor Martin Nowak, Noam Chomsky and “other unidentified academics” in March 2015; and that the meeting “took place at Nowak’s Harvard office at 1 Brattle Square, Chomsky confirmed Tuesday.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Second-hand as to the Wall Street Journal, whose report on Epstein’s schedules was not read; the Crimson wrote: “The Journal could not verify whether all scheduled meetings actually occurred.” That this meeting took place, and where, rests on what Professor Chomsky told the Crimson; Tuesday was 2 May 2023. The Crimson described him as a professor at the University of Arizona and an emeritus professor at MIT. He is named only because the Crimson names him as the participant who confirmed the meeting. He wrote that the group discussed neuroscience and computer science, and that he and his wife “knew him and met with him a number of times.” He wrote: “Like all of those in Cambridge who met and knew him, we knew that he had been convicted and served his time, which means that he re-enters society under prevailing norms”; his sentence continues, and he added: “I’ve had no pause about close friends who spent many years in prison, and were released. That's quite normal in free societies.” Asked whether he regretted the association, he wrote: “I’ve met [all] sorts of people, including major war criminals. I don’t regret having met any of them.” (the square brackets are the Crimson’s). He declined to name the other Harvard faculty present, writing that “it would be improper to subject others to slanderous attacks.” The article reports no gift, payment or wrongdoing by him, and this site draws none. Professor Nowak “did not respond to a request for comment for this article.” A University spokesperson declined to comment and referred the Crimson to the 2020 report. Another Harvard spokesperson “declined to comment on Nowak’s current status or whether Gay had made a decision on restoring his privileges.” The article’s descriptions of Epstein and of his arrest of 2006 are not adopted.
    - Source: Jeffrey Epstein Met With Harvard Professor Martin Nowak and Noam Chomsky in 2015 in Harvard Office (The Harvard Crimson, 2023) https://www.thecrimson.com/article/2023/5/3/epstein-nowak-chomsky-meeting-2015/
 
-2. Second-hand, as relayed by Inside Higher Ed on 19 November 2025: when the Wall Street Journal asked Noam Chomsky about his relationship with Epstein for an article of 2023, he said: “First response is that it is none of your business. Or anyone’s. Second is that I knew him and we met occasionally.”
-   - The site classes this as: documented activity.
+2. (Row A-21) Second-hand, as relayed by Inside Higher Ed on 19 November 2025: when the Wall Street Journal asked Noam Chomsky about his relationship with Epstein for an article of 2023, he said: “First response is that it is none of your business. Or anyone’s. Second is that I knew him and we met occasionally.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Second-hand: Inside Higher Ed relays the Journal, whose article was not read, and gives no date for the reply beyond the year. Recorded as his own published reply; it is not a finding about him. He is named on this site only as the participant who confirmed one meeting, and what he told the Crimson in May 2023 is at A-20. Nothing else that Inside Higher Ed reports about him is used.
    - Source: 5 Higher Ed Names in the Epstein Files (Inside Higher Ed, 2025) https://www.insidehighered.com/news/governance/executive-leadership/2025/11/19/5-higher-ed-names-epstein-files
 
-These statements appear on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/
+The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -63,7 +67,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

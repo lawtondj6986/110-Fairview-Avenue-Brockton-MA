@@ -8,7 +8,7 @@
 
 **Role on the site:** Harvard officers and staff  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Interim president of Harvard in 2006, named for what the Crimson reported of Harvard’s response when Epstein was charged.
+The site gives this reason:
+
+> Interim president of Harvard in 2006, named for what the Crimson reported of Harvard’s response when Epstein was charged.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#bok, summarizes the record as follows:
 
 > The Crimson reported on 13 September 2006 that he wrote that he was unfamiliar with the specific details of Epstein’s donation and stood by his 1979 open letter on accepting controversial gifts. It had reported that he could not be reached on 31 July 2006 and did not respond to requests for comment that week. Harvard’s 2020 report repeats the Crimson’s account of his email (p. 9).
 
@@ -38,18 +40,20 @@ It also states what the record does not say:
 
 > Nothing beyond those statements. The sources read do not say that he took part in accepting the 2003 gift, which was made before his interim presidency, and they record no request that Harvard return it.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > His e-mail to the Crimson, as reported on 13 September 2006, is his recorded response.
 
 ## The individual statements and their sources
 
-1. The Crimson reported on 13 September 2006 that a Harvard spokesman said the University “is not considering returning this gift”, and that the interim president, Derek Bok, wrote that he was unfamiliar with the details of the donation and stood by a 1979 open letter on accepting controversial gifts. It had reported on 31 July 2006 that he could not be reached and on 4 August 2006 that he did not respond to requests for comment.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as B-27 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row B-27) The Crimson reported on 13 September 2006 that a Harvard spokesman said the University “is not considering returning this gift”, and that the interim president, Derek Bok, wrote that he was unfamiliar with the details of the donation and stood by a 1979 open letter on accepting controversial gifts. It had reported on 31 July 2006 that he could not be reached and on 4 August 2006 that he did not respond to requests for comment.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The spokesman is not named. No request by anyone that Harvard return the gift is recorded in the sources read; a 2019 Crimson article says the University “refused to return” it (B-22). In December 2018 a University spokesperson declined to comment on questions about Epstein, including whether Harvard planned to return the donation. Harvard’s 2020 report repeats the spokesman’s statement and Mr Bok’s email as the Crimson reported them (p. 9).
    - Sources: Harvard To Keep Epstein Gift (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/9/13/harvard-to-keep-epstein-gift-after/; Billionaire Harvard Donor Arrested For Soliciting Prostitutes (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/7/31/billionaire-harvard-donor-arrested-for-soliciting/; Donor Charged With Soliciting Sex from Women (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/8/4/donor-charged-with-soliciting-sex-from/; Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/; ‘I Profoundly Regret Harvard's Past Association With Him’: Bacow Announces Univ. Will Donate Unspent Epstein Gifts (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-These statements appear on: https://harvard-public-record.vercel.app/before-2008/
+The matters above are set out on: https://harvard-public-record.vercel.app/before-2008/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -58,7 +62,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

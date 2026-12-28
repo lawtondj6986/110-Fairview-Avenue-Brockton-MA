@@ -8,7 +8,7 @@
 
 **Role on the site:** Donors  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Named in MIT’s 2020 news release and in The Tech’s 2026 report as the donor of a gift to the MIT Media Lab that Epstein said he had arranged.
+The site gives this reason:
+
+> Named in MIT’s 2020 news release and in The Tech’s 2026 report as the donor of a gift to the MIT Media Lab that Epstein said he had arranged.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#gates, summarizes the record as follows:
 
 > MIT’s news release says Epstein said in 2014 that he had arranged an anonymous $2 million gift from him. It says the law firm that conducted the review “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals”, and that the review found no evidence that the money was Epstein’s. The Tech reported on 19 February 2026 that released emails “appear to contradict” his representatives’ 2020 statement. That is The Tech’s reading; the emails were not read for this site.
 
@@ -38,33 +40,35 @@ It also states what the record does not say:
 
 > No document read says the money was Epstein’s. The Tech’s wording is hedged and it records no new comment from him; the sources read record no later response to that report.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > His representatives told MIT’s investigators that his support for MIT had “always been completely independent of Mr. Epstein.” MIT Technology Review reported on 7 September 2019 that a spokesperson for him said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker that was not read: “A spokesperson for Gates denied that Epstein directed his donations, the article said.” MIT Technology Review wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.” In general statements, which are not a reply about the gift to MIT: ABC News, in an article carried by AOL on 23 June 2026, reported from a transcript released that day that he told the House Oversight Committee on 10 June 2026: “I was so focused on the possibility of raising funds for global health that I allowed that goal to override my better judgment,” and: “If the time I spent with Epstein lent him credibility, I am deeply sorry.” It reported that he said his interactions with Epstein were limited to business and that he never witnessed Epstein commit a crime. The Associated Press, in an article carried by AOL on 26 June 2026, reported that he said he had made a “grave error in judgment” by meeting with Epstein. Neither article mentions MIT or Harvard. On a $2 million donation to MIT, the Tampa Free Press, in an article carried by AOL on 24 June 2026 about the same transcript, wrote that he “explained that he had long supported the university’s medical research, but explicitly informed Epstein of this specific donation to stop the financier from repeatedly badgering him to make charitable contributions in Epstein’s own name.” That is the newspaper’s paraphrase, and it does not mention the Media Lab. The transcript was not read.
 
 ## The individual statements and their sources
 
-1. On 19 February 2026 MIT’s student newspaper reported, in its own reading of emails that were not read for this site, that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-06 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row M-06) On 19 February 2026 MIT’s student newspaper reported, in its own reading of emails that were not read for this site, that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Tech’s hedges are kept. It records no new comment from Mr Gates, Mr Black or MIT, and the sources read record no later response to that report from either donor. What Mr Gates was reported in June 2026 to have told a House committee about a donation to MIT is at M-41. It relays a 2020 statement by Mr Black’s spokesperson that no one from the investigation contacted him. What MIT’s news release says the 2020 review found about these gifts is at M-08, and a 2019 denial by Mr Gates’s spokesperson is at M-35. The Tech does not report that the money was Epstein’s.
    - Source: New emails show Epstein’s ties to MIT donations from Bill Gates, Leon Black, previously missed by 2020 investigation (The Tech (MIT), 2026) https://thetech.com/2026/02/19/epstein-mit-26-gates-black
 
-2. MIT’s news release says the 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
-   - The site classes this as: a statement that no record was found.
+2. (Row M-08) MIT’s news release says the 2020 review found no evidence that gifts to the Media Lab from Bill Gates or Leon Black were Epstein’s money.
+   - The site classes this as: “Nothing on record”.
    - It adds this caveat: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts, and that Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” A denial by Mr Gates’s spokesperson is at M-35. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
 
-3. MIT Technology Review reported on 7 September 2019 that a spokesperson for Bill Gates said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker: “A spokesperson for Gates denied that Epstein directed his donations, the article said.”
-   - The site classes this as: documented activity.
+3. (Row M-35) MIT Technology Review reported on 7 September 2019 that a spokesperson for Bill Gates said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker: “A spokesperson for Gates denied that Epstein directed his donations, the article said.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: His spokesperson’s denial, as two outlets reported it. The New Yorker’s article was not read, so The Tech’s sentence reaches this site at second hand. MIT Technology Review also wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.” The magazine is published by MIT. What MIT’s review found about the gift is at M-08, and The Tech’s reading of emails released in 2026 is at M-06.
    - Sources: Joi Ito, director of MIT Media Lab, resigns over ties to Jeffrey Epstein (MIT Technology Review, 2019) https://www.technologyreview.com/2019/09/07/133122/joi-ito-mit-media-lab-resignation-jeffrey-epstein-sex-abuse-donation/; Media Lab Director Joi Ito resigns after efforts to hide his ties with Epstein are revealed (The Tech (MIT), 2019) https://thetech.com/2019/09/07/joi-ito-resigns; MIT’s “disqualified” donors aren’t necessarily banned from donating, says Media Lab whistleblower (MIT Technology Review, 2019)
 
-4. ABC News, in an article carried by AOL on 23 June 2026, reported from a transcript released that day that Bill Gates told the House Oversight Committee on 10 June 2026: “I was so focused on the possibility of raising funds for global health that I allowed that goal to override my better judgment,” and: “If the time I spent with Epstein lent him credibility, I am deeply sorry.” The Associated Press, in an article carried by AOL on 26 June 2026, reported that he said he had made a “grave error in judgment” by meeting with Epstein. The Tampa Free Press, in an article carried by AOL on 24 June 2026 about the same transcript, wrote of a $2 million donation to MIT that he “explained that he had long supported the university’s medical research, but explicitly informed Epstein of this specific donation to stop the financier from repeatedly badgering him to make charitable contributions in Epstein’s own name.”
-   - The site classes this as: documented activity.
+4. (Row M-41) ABC News, in an article carried by AOL on 23 June 2026, reported from a transcript released that day that Bill Gates told the House Oversight Committee on 10 June 2026: “I was so focused on the possibility of raising funds for global health that I allowed that goal to override my better judgment,” and: “If the time I spent with Epstein lent him credibility, I am deeply sorry.” The Associated Press, in an article carried by AOL on 26 June 2026, reported that he said he had made a “grave error in judgment” by meeting with Epstein. The Tampa Free Press, in an article carried by AOL on 24 June 2026 about the same transcript, wrote of a $2 million donation to MIT that he “explained that he had long supported the university’s medical research, but explicitly informed Epstein of this specific donation to stop the financier from repeatedly badgering him to make charitable contributions in Epstein’s own name.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The statements quoted by ABC News and the Associated Press are general ones about his meetings with Epstein; neither article mentions MIT, Harvard or the gift to the Media Lab. The sentence about a donation to MIT is the Tampa Free Press’s paraphrase, and it does not mention the Media Lab. None of the three presents his words as a reply to The Tech’s report (M-06). ABC News also reported that he said his interactions with Epstein were limited to business and that he never witnessed Epstein commit a crime. The transcript was not read. His spokesperson’s denial that Epstein directed his giving is at M-35.
    - Sources: [Article of 23 June 2026 on the transcript of Bill Gates’s interview with the House Oversight Committee, cited only for his general statement about his meetings with Epstein] (ABC News, 2026); Lawmakers subpoena billionaire Leon Black after contentious interview on Epstein payments (Associated Press, 2026) https://www.aol.com/articles/billionaire-investor-leon-black-set-120441000.html; [Article of 24 June 2026 on the transcript of Bill Gates’s interview with the House Oversight Committee, cited only for what it says he explained about a donation to MIT] (Tampa Free Press, 2026)
 
-These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/
+The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -73,7 +77,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 

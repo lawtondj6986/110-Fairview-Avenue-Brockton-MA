@@ -8,7 +8,7 @@
 
 **Role on the site:** Harvard officers and staff  
 **Verification status of the statements below:** all sources checked  
-**Send to:** ______________________ (a direct, private address; never a public post)  
+**Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
 ---
@@ -26,11 +26,13 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Provost in 2020 and chair of the Gift Policy Committee; president in 2026 and addressee of the congressional letter.
+The site gives this reason:
+
+> Provost in 2020 and chair of the Gift Policy Committee; president in 2026 and addressee of the congressional letter.
 
 ## What the site says
 
-The site summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#garber, summarizes the record as follows:
 
 > He led the gift policy work after the 2020 report and described the guide as a living document. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide. Harvard Magazine wrote in December 2019 that he had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.
 
@@ -38,38 +40,40 @@ It also states what the record does not say:
 
 > The congressional letter is addressed to him as president; it makes no assertion about his conduct.
 
-It records this response from you:
+Under the heading “Response” it prints this:
 
 > On the confidentiality of the committee’s membership, he and a Vice President wrote on 7 August 2020, in reply to student groups, that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,”.
 
 ## The individual statements and their sources
 
-1. Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
-   - The site classes this as: documented activity.
+These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-11 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+
+1. (Row H-11) Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. A dated copy of the guide was not seen.
    - Sources: Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/; Student Groups Call For Increased Transparency in Harvard’s New Gift Policies (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/; Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/
 
-2. In a letter of 17 June 2026 the ranking Democrat on the House Judiciary Committee asserted that Harvard’s earlier investigations were incomplete and asked Harvard for seven categories of records, including any review reports, by 1 July 2026.
-   - The site classes this as: documented activity.
+2. (Row H-20) In a letter of 17 June 2026 the ranking Democrat on the House Judiciary Committee asserted that Harvard’s earlier investigations were incomplete and asked Harvard for seven categories of records, including any review reports, by 1 July 2026.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: Assertions by the letter’s author, a minority member; not findings and not a subpoena. The letter dates Harvard’s reviews to 2008 and 2019, which differs from Harvard’s account. No report found of whether Harvard provided records.
    - Sources: Letter to Dr. Alan M. Garber, President, Harvard University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf; Raskin Slams Harvard’s Epstein Probes, Demands Records From University (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/17/raskin-slams-harvard-epstein-probes/; Judiciary Democrats Expand Investigation Into How Epstein Leveraged Ties to Universities to Further His Crimes and Lure Victims (U.S. House Committee on the Judiciary, Democrats, 2026) https://democrats-judiciary.house.gov/media-center/press-releases/judiciary-democrats-expand-investigation-into-how-epstein-leveraged-ties-to-universities-to-further-his-crimes-and-lure-victims
 
-3. In an interview on Thursday 24 October 2019 Provost Alan Garber, chair of the Gift Policy Committee, told the Crimson there “may well” be occasions when a gift should be returned; the Crimson reported that a University spokesperson “again declined to provide information about the committee for this story.”
-   - The site classes this as: documented activity.
+3. (Row H-32) In an interview on Thursday 24 October 2019 Provost Alan Garber, chair of the Gift Policy Committee, told the Crimson there “may well” be occasions when a gift should be returned; the Crimson reported that a University spokesperson “again declined to provide information about the committee for this story.”
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: The Crimson reported that the spokesperson had declined in May 2019 to provide a copy of the gift policy or the names of the committee’s members. The spokesperson is not named on this site.
    - Source: Provost Garber Calls for ‘Principled Approach’ to Reviewing Gifts (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/29/garber-gift-review/
 
-4. The Crimson reported on 8 April 2026, citing attendees of a closed-door session of the Faculty of Arts and Sciences held on 7 April, that President Alan Garber said a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”
-   - The site classes this as: stated intent or allegation.
+4. (Row H-28) The Crimson reported on 8 April 2026, citing attendees of a closed-door session of the Faculty of Arts and Sciences held on 7 April, that President Alan Garber said a decision on Lawrence Summers’s emeritus status was still pending, and that a Harvard spokesperson “later confirmed in a statement to The Crimson that Summers would not hold the title after his retirement at the end of the academic year.”
+   - The site classes this as: “Stated intent”.
    - It adds this caveat: Known from the Crimson’s description of a spokesperson’s statement, which the article does not quote. No reason is given, and the article does not say the decision was made in connection with the review or which emeritus title is meant. It records no response from Mr Summers. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).
    - Source: Garber Tells Faculty DOJ Antisemitism Suit Has ‘Meritless’ Claims, Overlooks Harvard’s Efforts (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/9/garber-doj-lawsuit/
 
-5. Harvard Magazine wrote, in a news brief dated 6 December 2019, that Provost Alan Garber, who chairs Harvard’s gift-policy committee, had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.
-   - The site classes this as: documented activity.
+5. (Row H-52) Harvard Magazine wrote, in a news brief dated 6 December 2019, that Provost Alan Garber, who chairs Harvard’s gift-policy committee, had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.
+   - The site classes this as: “Documented activity”.
    - It adds this caveat: One sentence in an unsigned brief about other universities. It does not say who asked him or when, and records no explanation from him. The Crimson reported that a University spokesperson declined in May 2019 and again in October 2019 to name the committee’s members (H-41 and H-32). In August 2020 he and a Vice President wrote, in reply to student groups, that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,” (H-11).
    - Source: Nobel laureates, HBS dean stepping down, Allston options, and more (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/12/brevia
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/
+The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -78,7 +82,9 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Is the response recorded above still your position, and is it accurately stated?
+3. Is what the site prints under “Response” accurate and complete? If you would like a response, or a further one, to appear, please send the wording.
+
+If you can, please reply by ____________. A reply that comes later will be treated in the same way.
 
 ## What happens to your reply
 
