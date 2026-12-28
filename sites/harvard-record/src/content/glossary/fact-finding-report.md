@@ -17,8 +17,9 @@ separate what documents show from what witnesses recalled, and note where accoun
 Individuals may be named, identified by role or anonymized, depending on the institution's choices
 and privacy considerations.
 
-A fact-finding report is not a judicial finding. Nobody testified under oath, there was no
-cross-examination, and the people discussed may not have had a chance to respond. The standard of
+A fact-finding report is not a judicial finding. The people interviewed have usually not
+testified under oath or been cross-examined, and the people discussed may not have had a chance to
+respond. The standard of
 proof is whatever the investigators adopted, and is sometimes not stated. A reader should check the
 method section first, then note the scope limits, then distinguish findings from recommendations and
 from characterizations in any covering letter or press release, which may be more favorable to the

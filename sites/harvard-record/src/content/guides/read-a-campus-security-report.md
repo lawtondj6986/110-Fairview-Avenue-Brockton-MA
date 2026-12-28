@@ -43,6 +43,7 @@ The statistics are sorted by offense, by location and by year.
   statutory rape), robbery, aggravated assault, burglary, motor vehicle theft and arson.
 - Offenses added by the Violence Against Women Act amendments: domestic violence, dating violence
   and stalking.
+- Hazing incidents, which an amendment of 2024 added to the statute.
 - Hate crimes, meaning listed offenses motivated by bias, reported by category of bias.
 - Arrests and referrals for disciplinary action for weapons, drug and liquor law violations.
 

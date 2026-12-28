@@ -26,7 +26,7 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Vice President and General Counsel; led the 2020 review with outside counsel.
+Harvard’s Vice President and General Counsel at the time of the 2020 review, which she led with outside counsel.
 
 ## What the site says
 
@@ -36,7 +36,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> Her letter says she was a line attorney from 1994 to 2011 with no particular responsibility for advising on gift acceptance.
+> On why her office conducted the review, her letter says: “It was not necessary for the Harvard Corporation to engage independent counsel for this review because none of the officers or other relevant senior officials currently in office made any decisions regarding accepting gifts from Epstein, given the 2008 decision not to accept gifts from him.” It says she was a line attorney in the office from 1994 to 2011 “with no particular responsibility for advising about gift acceptance.”
 
 ## The individual statements and their sources
 

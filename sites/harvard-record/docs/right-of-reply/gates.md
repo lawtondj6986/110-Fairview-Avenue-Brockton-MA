@@ -32,7 +32,7 @@ Named in MIT’s 2020 news release and in The Tech’s 2026 report as the donor 
 
 The site summarizes the record as follows:
 
-> MIT’s news release says Epstein said in 2014 that he had arranged an anonymous $2 million gift from him. It says the review found no evidence that the money was Epstein’s. The Tech reported on 19 February 2026 that released emails “appear to contradict” his representatives’ 2020 statement. That is The Tech’s reading; the emails were not read for this site.
+> MIT’s news release says Epstein said in 2014 that he had arranged an anonymous $2 million gift from him. It says the law firm that conducted the review “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals”, and that the review found no evidence that the money was Epstein’s. The Tech reported on 19 February 2026 that released emails “appear to contradict” his representatives’ 2020 statement. That is The Tech’s reading; the emails were not read for this site.
 
 It also states what the record does not say:
 

@@ -19,7 +19,7 @@ threshold and not a judicial test. In most jurisdictions, statements made in cou
 protected from defamation claims, which allows parties to plead freely.
 
 An allegation remains an allegation until it is admitted by the other side, or established by a
-verdict, judgment or formal finding. If a case settles or is dismissed on procedural grounds, the
-allegations are never resolved either way. Careful writing attributes each allegation to its source
+verdict, judgment or formal finding. If a case settles without admissions or findings, or is dismissed on
+procedural grounds, that case does not resolve the allegations either way. Careful writing attributes each allegation to its source
 and document, avoids presenting it as fact, and records the response of the person or institution it
 concerns.

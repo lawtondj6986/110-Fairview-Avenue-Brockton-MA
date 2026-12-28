@@ -186,7 +186,7 @@ Also rests on: crimson-2026-cambridge-house
 
 ### X-24 · Nothing on record · graded A1
 
-> No source read for this site records a Harvard degree, appointment, fellowship or gift connected with Ghislaine Maxwell, or correspondence between her and an officer of Harvard, and Harvard’s 2020 report does not mention her.
+> No source read for this site records a Harvard degree, appointment, fellowship or gift connected with Ghislaine Maxwell, and Harvard’s 2020 report does not mention her.
 
 Caveat that must travel with it: An absence in the sources read, not a finding that there was none. The report was searched for her name on 22 December 2026. No source read reports her at the offices of the Program for Evolutionary Dynamics or at an event on campus, and she described no visit to Harvard in the interview.
 

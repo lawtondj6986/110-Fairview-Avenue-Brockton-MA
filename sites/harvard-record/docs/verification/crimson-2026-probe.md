@@ -24,7 +24,7 @@
 
 > The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
 
-Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).
+Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026; H-19). CNN wrote that neither Church nor Martin Nowak “has been accused of any wrongdoing in relation to Epstein’s crimes”, and that they did not reply to requests for comment. An open review is not a finding.
 
 Also rests on: cnn-2026-donations
 
@@ -122,7 +122,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (22)
+## Sentences on the site that cite this source (23)
 
 **1. /document-releases/**
 
@@ -132,7 +132,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **2. /document-releases/**
 
-> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding or action by Harvard concerning her, as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
+> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding by Harvard concerning her, as of 15 July 2026, the date of the latest report on the review read. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -174,7 +174,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **9. /donors-and-community/**
 
-> The Crimson reports that in 2007 Farkas and Epstein went into business together to operate a marina on St. Thomas. From the Justice Department records released in January 2026, the Crimson reports that the two men exchanged nearly 2,000 emails over more than a decade and visited each other’s properties, that meetings were scheduled as late as 8 April 2019, and that in a 2018 exchange Farkas told Epstein he considered himself “amongst your best friends.” The quotation is in the Crimson’s article of 11 February 2026. The count of emails, the visits and the meetings are in two other articles. Farkas wrote to the Crimson that his connections to Epstein were “professional, not personal”, and the New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime.” Two other Crimson articles put the number of emails at “thousands.” The Crimson also reports that Farkas coordinated Epstein’s donations to the Hasty Pudding Institute, which are set out below .
+> The Crimson reports that in 2007 Farkas and Epstein went into business together to operate a marina on St. Thomas. From the Justice Department records released in January 2026, the Crimson reports that the two men exchanged nearly 2,000 emails over more than a decade and visited each other’s properties, that meetings were scheduled as late as 8 April 2019, and that in a 2018 exchange Farkas told Epstein he considered himself “amongst your best friends.” The quotation is in the Crimson’s article of 11 February 2026. The count of emails, the visits and the meetings are in two other articles. In a statement to the Crimson published on 1 February 2026, before the article that carries that quotation, Farkas had written that his connections to Epstein were “professional, not personal”, and the New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime.” Two other Crimson articles put the number of emails at “thousands.” The Crimson also reports that Farkas coordinated Epstein’s donations to the Hasty Pudding Institute, which are set out below .
 
 - [ ] Supported by the document as written.
 
@@ -186,7 +186,7 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **11. /harvard-medical-school/**
 
-> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026). Harvard’s review was open at the date of that report. An open review is not a finding.
+> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, in the sources searched to 27 December 2026. The latest report on the review, in an article of The New York Times that the Boston Globe republished on 15 July 2026, reports a University spokesperson as saying that Harvard was reviewing its ties to Epstein. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -252,7 +252,13 @@ Also rests on: crimson-2025-review, hm-2026-probe
 
 **22. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and no finding had been reported in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. CNN reported that Harvard did not respond when asked whether the review includes Professor Church. No finding had been reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). An open review is not a finding.
+
+- [ ] Supported by the document as written.
+
+**23. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
+
+> Harvard’s 2020 report and the President’s message, for the gifts; STAT’s 2019 interview with Professor Church; the Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them; and the Crimson and Harvard Magazine on Harvard’s second review.
 
 - [ ] Supported by the document as written.
 

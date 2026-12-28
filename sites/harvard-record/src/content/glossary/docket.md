@@ -20,6 +20,7 @@ The docket is the best guide to the status of a case. It shows whether claims we
 whether a judgment was entered, or whether the case simply stopped after a notice of settlement. It
 also shows gaps, such as sealed entries.
 
-A docket entry is a label, usually written by the filing party or the clerk, and is not a ruling.
-The title of a motion describes what a party asked for, not what the judge decided. To learn the
+A docket entry is usually a label written by the filing party or the clerk, not a ruling. Some
+short orders, however, are entered as text on the docket itself. The title of a motion
+describes what a party asked for, not what the judge decided. To learn the
 outcome, find the order that resolved it.

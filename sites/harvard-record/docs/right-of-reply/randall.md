@@ -36,18 +36,18 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> The sources checked record no accusation of wrongdoing, and no finding or action by Harvard concerning her.
+> The Crimson reported on 11 February 2026 that a spokesperson confirmed Harvard’s review would cover professors shown in the released files to have corresponded with Epstein, and it names her among those whose correspondence the files include. The sources checked record no accusation of wrongdoing, and no finding by Harvard concerning her. An open review is not a finding.
 
 It records this response from you:
 
-> “I am appalled by the full extent of allegations against him and deeply regret maintaining contact.” She wrote that she was introduced to him in 2004 at a dinner hosted by her then literary agent.
+> She wrote to the Crimson: “I am appalled by the full extent of allegations against him and deeply regret maintaining contact.” She wrote that she was introduced to him in 2004 at a dinner hosted by her then literary agent. The Boston Globe reported on 4 February 2026 that in a further statement she said she never received any research funding from Epstein, and quoted her: “I am appalled by the crimes that were revealed and the terrible harm he caused his victims,” and: “I deeply regret maintaining contact.”
 
 ## The individual statements and their sources
 
 1. The Crimson reported on 1 February 2026, from the Justice Department release, that Professor Lisa Randall’s contact with Epstein spanned nearly a decade and continued after 2008, and that documents indicate a brief visit to his island and a flight on his aircraft on 30 November 2014; she said she deeply regrets maintaining contact.
    - The site classes this as: documented activity.
-   - It adds this caveat: The Crimson noted that her statement did not address the 2014 flight. No source checked records any finding or action by Harvard concerning her, or any accusation of wrongdoing.
-   - Source: Harvard Professor Lisa Randall Maintained Years of Contact with Epstein, Flew on Jet (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/1/lisa-randall-epstein-ties/
+   - It adds this caveat: The Crimson noted that her statement did not address the 2014 flight. The Boston Globe reported on 4 February 2026 that she said she never received any research funding from Epstein. No source checked records any finding by Harvard concerning her, or any accusation of wrongdoing.
+   - Sources: Harvard Professor Lisa Randall Maintained Years of Contact with Epstein, Flew on Jet (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/1/lisa-randall-epstein-ties/; Harvard professor Lisa Randall corresponded with Epstein, docs show (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/04/metro/harvard-epstein-docs-lisa-randall-emails/
 
 2. Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein; the Crimson described the review as ongoing on 11 June 2026.
    - The site classes this as: documented activity.

@@ -22,7 +22,7 @@
 
 > The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.
 
-Caveat that must travel with it: He appears on the page only in his capacity as Epstein’s former lawyer. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any action by Harvard concerning him.
+Caveat that must travel with it: He appears on the page only in his capacity as Epstein’s former lawyer. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any finding by Harvard concerning him. An open review is not a finding.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -39,7 +39,7 @@ Caveat that must travel with it: He appears on the page only in his capacity as 
 
 **2. /document-releases/**
 
-> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Epstein and I did not get along personally after I represented him and helped get the deal,” he said. The Crimson has reported that he was never charged with wrongdoing related to Epstein. The Crimson wrote on 3 May 2023 that he was one of two professors who “have said publicly they regret their association with Epstein.” That is the Crimson’s own sentence; it does not quote him or say when or where he said so. The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that he was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.” That is his own view, given after the Crimson’s sentence of 2023; the recording was not checked. The Crimson reported that he could not be reached for comment on 31 July 2006.
+> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Epstein and I did not get along personally after I represented him and helped get the deal,” he said. The Crimson has reported that he was never charged with wrongdoing related to Epstein. The Crimson wrote on 3 May 2023 that he was one of two professors who “have said publicly they regret their association with Epstein.” That is the Crimson’s own sentence; it does not quote him or say when or where he said so. The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that he was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.” That is his own view, given after the Crimson’s sentence of 2023; the recording was not checked. In an earlier article, of 31 July 2006, about the charge then brought against Epstein in Florida, the Crimson reported that Dershowitz, who had been hired to defend Epstein, could not be reached for comment.
 
 - [ ] Supported by the document as written.
 

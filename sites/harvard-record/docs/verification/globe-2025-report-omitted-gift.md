@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Cited on /harvard-reviews/ for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer, and in ledger row N-16 and the index of names for Professor Elisa New’s reply to the Globe: that she did not respond to its detailed questions, her statement of regret, and her 2019 donation. The rest of its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.  Also cited, from 28 December 2026, for the sentence reporting what a spokesperson for Lawrence Summers said in response to the Globe’s questions about Harvard’s 2020 report; that use had its second, separate read on 28 December 2026.
+**Note on this source:** Cited on /harvard-reviews/ for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer, and in ledger row N-16 and the index of names for Professor Elisa New’s reply to the Globe: that she did not respond to its detailed questions, her statement of regret, and her 2019 donation. Also cited, on /donor-pathways/, on /harvard-reviews/ and in ledger row D-13, for its statement that a spokesperson for Leon Black declined to comment; Professor New’s reply is also given on /document-releases/ and /clintons-and-harvard/. The rest of its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.  Also cited, from 28 December 2026, for the sentence reporting what a spokesperson for Lawrence Summers said in response to the Globe’s questions about Harvard’s 2020 report; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -59,7 +59,7 @@ Also rests on: crimson-2023-summers-wsj, crimson-2023-nowak, crimson-2018-epstei
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (6)
 
 **1. /before-2008/**
 
@@ -67,15 +67,33 @@ Also rests on: crimson-2023-summers-wsj, crimson-2023-nowak, crimson-2018-epstei
 
 - [ ] Supported by the document as written.
 
-**2. /document-releases/**
+**2. /clintons-and-harvard/**
 
-> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she accepted the 2016 donation, and that she did not respond to the Crimson’s own requests for comment for its article of 11 December 2025. In 2023 a spokesperson for Summers told the Wall Street Journal that New’s nonprofit “regrets accepting funding from Epstein” and had later made a contribution “exceeding the amount received, to a group working against sex trafficking.” The Boston Globe reported on 18 November 2025 that she did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein and was “deeply sorry for maintaining contact with him.” It reported that she said she made a personal donation in 2019, exceeding the amount Epstein gave her, to an organization that fights sex trafficking.
+> Limits and responses. This is a plan stated in a funding proposal. Nothing in the article says that Mr Clinton was interviewed, that he knew of the proposal, or that he knew who was to pay for it. The article records no comment from him. The sources checked do not say that the $500,000 contribution was made. The Boston Globe reported, in an article of 18 November 2025 read as updated on 12 December 2025, that Professor New did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein, which the article does not say was this $500,000, and was “deeply sorry for maintaining contact with him.” Her other statements are on the document releases page (C-12).
 
 - [ ] Supported by the document as written.
 
-**3. /harvard-reviews/**
+**3. /document-releases/**
+
+> The Crimson reported that New told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she accepted the 2016 donation, and that she did not respond to the Crimson’s own requests for comment for its article of 11 December 2025. In 2023 a spokesperson for Summers told the Wall Street Journal that New’s nonprofit “regrets accepting funding from Epstein” and had later made a contribution “exceeding the amount received, to a group working against sex trafficking.” The Boston Globe reported, in an article of 18 November 2025 read as updated on 12 December 2025, that she did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein and was “deeply sorry for maintaining contact with him.” It reported that she said she made a personal donation in 2019, exceeding the amount Epstein gave her, to an organization that fights sex trafficking.
+
+- [ ] Supported by the document as written.
+
+**4. /donor-pathways/**
+
+> A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money from Mr Black “in a gift that she wrote Epstein helped broker.” A later Crimson article said Harvard’s 2020 report did not include that gift. The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. Professor New did not respond to the Crimson’s requests for comment for that article, of 11 December 2025, and neither did a University spokesperson. The Crimson reported in the same article that she had told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she took a donation from Epstein in 2016; her statements are set out at document releases . The two Crimson articles record no response from Mr Black on this gift and do not say whether he was asked; the Boston Globe’s article of 18 November 2025 about it says that a spokesperson for him declined to comment. The Crimson articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry in America.
+
+- [ ] Supported by the document as written.
+
+**5. /harvard-reviews/**
 
 > The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The report is 27 pages long and is dated May 2020. Its title page lists three authors: the General Counsel, a Harvard University attorney, and a lawyer of Foley Hoag. The Boston Globe described the report in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. A footnote of the report says: “We have chosen not to identify by name any administrative personnel below the rank of vice president.”
+
+- [ ] Supported by the document as written.
+
+**6. /harvard-reviews/**
+
+> This item is not part of the Crimson’s investigation of May 2026. In an unsigned brief posted on 10 December 2025 for its issue of January and February 2026, Harvard Magazine wrote of the 2020 report: “Not mentioned was the donation Epstein apparently helped secure for” Elisa New, a professor emerita, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”. The words between the two quoted passages, which describe her, are left out here. The sentence is the magazine’s characterisation, and “apparently” is its word. It is not a finding. The brief does not say who gave the donation. The Crimson had reported in November 2025 that she accepted an unspecified amount of money from the donor Leon Black “in a gift that she wrote Epstein helped broker.” What the report itself says is this. It mentions no gift from Mr. Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. The brief records no response from Professor New or from Harvard on this point. The Boston Globe reported, in an article of 18 November 2025 read as updated on 12 December 2025, that she did not respond to its detailed questions; that she said she regretted accepting another gift, made directly by Epstein, and was “deeply sorry for maintaining contact with him”; and that a spokesperson for Mr. Black declined to comment. Her statements to other outlets are on the Document releases page.
 
 - [ ] Supported by the document as written.
 

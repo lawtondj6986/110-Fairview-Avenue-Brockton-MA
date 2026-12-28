@@ -14,9 +14,9 @@ to information, but it does mean a well-framed request is often answered.
 
 ## Know what kind of institution you are asking
 
-Public universities are generally subject to their state's public records law. Anyone can file a
-request, and the institution must respond within the time the statute sets, subject to exemptions.
-The laws vary considerably by state. Some states exempt certain donor records or records of
+Public universities are generally subject to their state's public records law. In many
+states anyone can file a request. The institution must respond within the time the statute sets,
+subject to exemptions. The laws vary considerably by state, including on who may ask. Some states exempt certain donor records or records of
 affiliated fundraising foundations. Check the current statute and the university's public records
 office page.
 
@@ -36,7 +36,8 @@ These ask for things that already exist, are not confidential, and cost little t
   a review report that was announced.
 - The membership and charge of a committee.
 - Whether a specific public commitment was carried out, and where that is documented.
-- The three most recent Form 990 returns, which a filing organization must provide on request.
+- The three most recent Form 990 returns, which a filing organization must generally provide on
+  request unless it has already made them widely available.
 - Aggregate figures: number of complaints received in a year, number of gifts reviewed by a gift
   committee, number declined.
 - The process: who decides, in what order, and with what appeal.

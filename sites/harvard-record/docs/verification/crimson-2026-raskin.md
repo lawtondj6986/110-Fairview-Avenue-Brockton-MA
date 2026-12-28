@@ -20,11 +20,11 @@
 
 ### H-19 · Nothing on record · graded A2
 
-> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026). The most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.
+> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 15 July 2026). The Crimson described it as ongoing on 11 and 17 June 2026, and the New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson said Harvard was reviewing its ties to Epstein, including “some donors.”
 
 Caveat that must travel with it: An absence in the sources searched (the Crimson, Harvard Magazine and Harvard’s own site, as each listed its pages on 27 December 2026; the methodology page describes the searches), not proof that nothing exists. An open review is not a finding about any person.
 
-Also rests on: crimson-2026-house-testimony
+Also rests on: crimson-2026-house-testimony, globe-2026-hasty-pudding-farkas-nyt
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -96,13 +96,13 @@ Also rests on: raskin-2026, harvard-2020-report
 
 **1. /comparison/**
 
-> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on a question that MIT’s review left open. Harvard’s second review was still described as ongoing on 17 June 2026, the date of the latest report on it read for this page.
+> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on Epstein’s claim that he arranged two gifts to MIT. The Tech wrote that the 2020 report left many questions about that claim unanswered; MIT’s news release says the review did not find evidence to support it. The Crimson described Harvard’s second review as ongoing on 17 June 2026. The latest report on it read for this page is an article of The New York Times that the Boston Globe republished on 15 July 2026; it says that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.”
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The review had published no finding in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
+> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” The review had published no finding in the sources searched to 27 December 2026 (latest report: 15 July 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -114,13 +114,13 @@ Also rests on: raskin-2026, harvard-2020-report
 
 **4. /donor-pathways/**
 
-> Harvard’s second review, opened in November 2025 and widened in February 2026 to include donors, had published no findings in the sources read for this page, the latest of which is dated 17 June 2026. Harvard has not said which donors are within it.
+> Harvard’s second review, opened in November 2025 and widened in February 2026 to include donors, had published no findings in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). Those sources do not report that Harvard has said which donors are within it.
 
 - [ ] Supported by the document as written.
 
 **5. /harvard-reviews/**
 
-> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026).
+> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 15 July 2026).
 
 - [ ] Supported by the document as written.
 
@@ -132,7 +132,7 @@ Also rests on: raskin-2026, harvard-2020-report
 
 **7. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 27 December 2026. The latest that concerns Epstein is a CNN report of 25 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” That is the most recent news report of its status that we found. The latest article we read is dated 27 December 2026. Of the articles cited on this site, the latest that concerns Epstein is a Guardian report, carried by AOL on 26 December 2026, which does not mention Harvard. The latest cited that reports on a matter at Harvard concerning Epstein is the Crimson’s article of 16 November 2026. A Reuters factbox, carried by AOL on 17 December 2026, mentions Harvard only in what it says of Lawrence Summers: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.” No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 15 July 2026).
 
 - [ ] Supported by the document as written.
 
@@ -144,7 +144,7 @@ Also rests on: raskin-2026, harvard-2020-report
 
 **9. /harvard-reviews/**
 
-> Status Complete. A gift policy guide followed in 2020 and Faculty sanctions in 2021. Described as ongoing on 17 June 2026. No timeline given.
+> Status Complete. A gift policy guide followed in 2020 and Faculty sanctions in 2021. Described as ongoing on 17 June 2026; a report republished on 15 July 2026 said that a University spokesperson had said Harvard was reviewing its ties to Epstein. No timeline given.
 
 - [ ] Supported by the document as written.
 
@@ -174,7 +174,7 @@ Also rests on: raskin-2026, harvard-2020-report
 
 **14. /harvard-reviews/ (Timeline: 27 December 2026)**
 
-> No findings published. No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 17 June 2026).
+> No findings published. No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 15 July 2026).
 
 - [ ] Supported by the document as written.
 

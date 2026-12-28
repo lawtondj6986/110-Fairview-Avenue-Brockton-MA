@@ -115,4 +115,4 @@ reading a redacted document](/guides/read-a-redacted-document/).
 Give the date, the sender and recipients as shown, the source of the release, and the Bates or
 exhibit number. Quote exactly, indicate omissions, and describe the message in terms it supports:
 "wrote," "told," "proposed," "said he planned." This site's [methodology page](/methodology/)
-describes how released correspondence is labeled.
+says how documents from the Justice Department release are cited.

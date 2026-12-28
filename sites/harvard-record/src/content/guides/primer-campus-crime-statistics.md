@@ -36,9 +36,10 @@ counted.
 - In certain categories. The law lists the offenses: criminal homicide, sex offenses, robbery,
   aggravated assault, burglary, motor vehicle theft and arson; hate crimes; dating violence,
   domestic violence and stalking; and arrests and disciplinary referrals for liquor, drug and
-  weapons violations. The statute also now calls for statistics on hazing incidents. Definitions
-  are drawn from the FBI's crime reporting programs, not from state
-  criminal codes.
+  weapons violations. The statute also now calls for statistics on hazing incidents. Most
+  definitions are drawn from the FBI's crime reporting programs. Dating violence, domestic violence,
+  stalking and hazing are defined in federal law and regulations instead. The domestic violence
+  definition also refers to local domestic or family violence laws.
 - During a calendar year. Crimes are counted in the year they were reported, which may differ from
   the year they happened.
 

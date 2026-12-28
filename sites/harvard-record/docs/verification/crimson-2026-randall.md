@@ -22,7 +22,9 @@
 
 > The Crimson reported on 1 February 2026, from the Justice Department release, that Professor Lisa Randall’s contact with Epstein spanned nearly a decade and continued after 2008, and that documents indicate a brief visit to his island and a flight on his aircraft on 30 November 2014; she said she deeply regrets maintaining contact.
 
-Caveat that must travel with it: The Crimson noted that her statement did not address the 2014 flight. No source checked records any finding or action by Harvard concerning her, or any accusation of wrongdoing.
+Caveat that must travel with it: The Crimson noted that her statement did not address the 2014 flight. The Boston Globe reported on 4 February 2026 that she said she never received any research funding from Epstein. No source checked records any finding by Harvard concerning her, or any accusation of wrongdoing.
+
+Also rests on: globe-2026-02-04-randall
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -39,7 +41,7 @@ Caveat that must travel with it: The Crimson noted that her statement did not ad
 
 **2. /document-releases/**
 
-> In a statement to the Crimson on 31 January 2026, Randall said she was introduced to Epstein in 2004 at a dinner hosted by her then literary agent, and that she attended a gravity conference in St. Thomas in 2006 that Epstein sponsored. She wrote: “I am appalled by the full extent of allegations against him and deeply regret maintaining contact.” The Crimson noted that her statement did not address the 2014 flight.
+> In a statement to the Crimson on 31 January 2026, Randall said she was introduced to Epstein in 2004 at a dinner hosted by her then literary agent, and that she attended a gravity conference in St. Thomas in 2006 that Epstein sponsored. She wrote: “I am appalled by the full extent of allegations against him and deeply regret maintaining contact.” The Crimson noted that her statement did not address the 2014 flight. The Boston Globe reported on 4 February 2026 that in a further statement she said she never received any research funding from Epstein, and quoted her: “I am appalled by the crimes that were revealed and the terrible harm he caused his victims,” and: “I deeply regret maintaining contact.”
 
 - [ ] Supported by the document as written.
 

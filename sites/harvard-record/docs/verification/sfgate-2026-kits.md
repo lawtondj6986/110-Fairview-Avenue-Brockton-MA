@@ -33,7 +33,7 @@ Caveat that must travel with it: Stated purpose was ancestry gifts for co-worker
 
 ### G-10 · Nothing on record · graded A2
 
-> None of the sources read for the page reports a shared genetic database, a research output or an operating programme relating these items.
+> None of the sources read for the DNA and genetics page reports a shared genetic database, a research output or an operating programme relating the DNA-related items listed there.
 
 Caveat that must travel with it: A statement of absence across the sources read; the sources do not themselves address the question.
 
@@ -57,7 +57,7 @@ Caveat that must travel with it: No recipient is named in any source read.
 
 ### L-03 · Nothing on record · graded A2
 
-> None of the sources read for the page alleges a violation of GINA in connection with this material.
+> None of the sources read for the DNA and genetics page alleges a violation of the Genetic Information Nondiscrimination Act (GINA) in connection with the material described there.
 
 Caveat that must travel with it: A statement of absence across the sources read; no source addresses GINA.
 

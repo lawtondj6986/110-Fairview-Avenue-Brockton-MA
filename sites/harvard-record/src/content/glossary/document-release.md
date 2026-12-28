@@ -21,5 +21,6 @@ and files may be released in stages.
 
 Inclusion in a release is not a finding. A person's name can appear because they were a witness, a
 correspondent, a subject of a tip that went nowhere, or an entry in someone's address book. An
-official release establishes that the documents are authentic records of the releasing body. It does
-not vouch for the truth of every statement in them. Careful use cites the specific document.
+official release usually shows that the releasing body held the documents. It does not establish
+that each one is genuine, because a release can include material sent in by outsiders, and it does
+not vouch for the truth of the statements in them. Careful use cites the specific document.

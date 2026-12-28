@@ -23,7 +23,7 @@ _None. This source is used for context or corroboration only._
 
 **1. /campus-safety/**
 
-> In February 2025, after federal Title IX rules issued under the previous administration were struck down, Harvard changed the definition of sexual harassment in its Interim Title IX Sexual Harassment Policy, removing harassment based on sexual orientation or gender identity. The University said that conduct remains prohibited under its Interim Other Sexual Misconduct Policy and that its procedures were unchanged.
+> In February 2025 the Crimson reported that Harvard had changed the definition of sexual harassment in its Interim Title IX Sexual Harassment Policy, removing “harassment based on sexual orientation and/or gender identity”, to abide by President Trump’s executive order of 20 January 2025. The Crimson also reported that a federal judge had struck down the previous administration’s Title IX rules on 9 January 2025, and that Harvard’s revisions made in accordance with those rules were never implemented. It reported that such harassment remains prohibited under Harvard’s Interim Other Sexual Misconduct Policy, as a footnote added to the Title IX policy on 4 February indicates, and that, according to the University’s Title IX coordinator, the procedures were unchanged.
 
 - [ ] Supported by the document as written.
 

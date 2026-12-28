@@ -19,6 +19,6 @@ failures also occur, in which a visual bar is laid over text that remains in the
 
 Responsible readers follow two rules. First, do not guess. The length or position of a black bar is
 not a sound basis for inferring a name, and publishing such a guess can attach a serious implication
-to the wrong person. Second, do not treat redaction as a sign of guilt or concealment. Most
-redactions protect bystanders and victims. A redaction shows that something was withheld. It gives
-no information about what that content says.
+to the wrong person. Second, do not treat redaction as a sign of guilt or concealment. Many
+redactions protect bystanders and victims. A redaction shows that something was withheld. By itself
+it does not show what that content says.

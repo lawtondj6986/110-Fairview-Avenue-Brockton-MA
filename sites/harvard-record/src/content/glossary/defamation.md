@@ -12,8 +12,8 @@ by state, but a claim generally requires a false statement of fact about an iden
 communicated to at least one other person, made with the required degree of fault, and causing harm
 to reputation.
 
-Several features set the boundaries. Truth is a defense, so a substantially true statement is not
-defamatory however damaging it is. Statements of pure opinion, which cannot be proven true or false,
+Several features set the boundaries. Truth is a defense, so a substantially true statement is
+generally not actionable however damaging it is. Statements of pure opinion, which cannot be proven true or false,
 are generally protected, although an opinion that implies undisclosed false facts may not be. The
 level of fault depends on who is suing. Public officials and public figures must show that the
 speaker knew the statement was false or acted with reckless disregard for whether it was, a standard

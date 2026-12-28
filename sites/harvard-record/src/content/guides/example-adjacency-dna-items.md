@@ -16,16 +16,21 @@ present them as one undertaking. This example shows why.
 
 Laid out by date, the items in the current ledger are these.
 
+- 2006, the year of a related email; the budget itself is undated. At second hand, the Crimson,
+  relaying Bloomberg News, reported that an itemized budget found in Epstein's email showed plans to
+  spend $1 million on the Personal Genome Project (Ledger G-25) [@crimson-2025-bloomberg-emails].
+  Stated intent. The Crimson did not review the emails, and Bloomberg's article was not read. A plan
+  is not a gift, and no source read reports that the sum was paid or that Professor Church knew of
+  the budget. The Crimson wrote that he did not respond to its requests for comment.
 - By summer 2013. A physician, whom the Medical School page names once, told CNN that Epstein was enrolled in the Personal Genome Project
   as a research subject, and STAT reported that released documents showed he had been a participant
   (Ledger G-12) [@cnn-2026-thakuria]. Documented activity.
 - Summer 2013. STAT reported that a push to prioritize his sample led to what it called "a crisis
   in Church's lab", and that internal pushback stopped any special treatment (Ledger G-01)
-  [@stat-2026-tissue]. Documented activity. The article was read only in part. The visible text does
-  not say who asked for priority. Professor Church's response, read in an excerpt published by the
-  Boston Globe, is in Ledger G-23: he verified the details of the incident and clarified that he had
-  not personally pushed for Epstein to receive any special treatment within his study
-  [@globe-2026-church-tissue].
+  [@stat-2026-tissue]. Documented activity. The article was read only in part, and that part does
+  not say who asked for priority. In an excerpt published by the Boston Globe, Professor Church
+  verified the details of the incident and clarified that he had not personally pushed for special
+  treatment (Ledger G-23) [@globe-2026-church-tissue].
 - 2013. STAT reported that cell lines containing his DNA were created as part of the same study
   (Ledger G-02) [@stat-2026-mystery]. Documented activity, from one outlet, read only in part.
 - June 2014. An invoice from the physician included an initial $2,000 for exome and fibroblast
@@ -42,15 +47,16 @@ Laid out by date, the items in the current ledger are these.
   gifts for co-workers.
 - November 2022. The Government of the Virgin Islands, announcing a settlement, said it had alleged
   that Southern Trust Company made fraudulent misrepresentations about its qualifications for tax
-  benefits (Ledger V-03) [@usvi-2022-settlement]. Stated intent. No court ruled on the allegation.
+  benefits (Ledger V-03) [@usvi-2022-settlement]. Stated intent. The release reports no court ruling.
 
 ## Step 2: ask what the items share
 
-Set side by side, the items share a subject (DNA, broadly) and one person. That is all the list
+Set side by side, the items share one person, and all but the last concern DNA, broadly. The last
+concerns a company's tax benefits, and the release cited does not mention DNA. That is all the list
 itself shows.
 
-They do not share a date: they spread over about nine years. They do not share actors. The kits were
-ordered by an office assistant. The sequencing involved a hospital physician. The sample dispute
+They do not share a date: counting from the 2006 email, they spread over about sixteen years. They
+do not share actors. The kits were ordered by an office assistant. The sequencing involved a hospital physician. The sample dispute
 involved a university laboratory. The allegation was made by a government about a company's tax
 benefits. They do not share an evidence state either. Some are documented activity and some are stated
 intent.
@@ -60,13 +66,12 @@ intent.
 The method's central test is whether any source relates the items to one another. Adjacency in a
 list is not a relationship. A source has to say what the relationship is.
 
-In one place, sources do. The physician told CNN that Epstein was enrolled in the Personal Genome
-Project, and Ledger G-17 records his statement that Professor Church introduced him to Epstein as a
-potential research subject for that project. So the 2013 sample and the 2014 sequencing can be
-described together as parts of one person's participation in one study, because the people involved
-describe them that way. The caveat on G-17 travels with it: this is the physician's account, Professor
-Church did not return CNN's request for comment, and CNN states that he has not been accused of any
-wrongdoing related to Epstein.
+In two places, sources do. The budget line, the enrollment and the cell lines all concern the Personal
+Genome Project. And the physician's statement to CNN mentions the $2,000 check in the sentence after
+the one on Epstein's enrollment in that project. Ledger G-17 also records his statement that Professor
+Church introduced him to Epstein as a potential research subject for it. The caveat on G-17 travels
+with it: this is the physician's account, Professor Church did not return CNN's request for comment,
+and CNN states that he has not been accused of any wrongdoing related to Epstein.
 
 That is where the joining stops. [Ledger G-10](/ledger/#G-10) records that none of the sources read
 for the page reports a shared genetic database, a research output or an operating program relating
@@ -86,14 +91,14 @@ its business. That detail came from documents the site could not open, and it wa
 detail cannot serve as a frame.
 
 The second is the test kits. SFGate reports the orders as retail purchases with a stated purpose of
-gifts. The caveat on G-08 notes one loose end that SFGate leaves open: it also reports that the kits
-were flown to Dubai, and does not reconcile that with the cancellation. A loose end is a reason to
-say the account is incomplete. It is not a reason to supply a purpose the source does not give.
+gifts. It also reports that the 30 kits were flown to Dubai, and does not reconcile that with the
+cancellation (Ledger G-08). A loose end is a reason to say the account is incomplete. It is not a
+reason to supply a purpose the source does not give.
 
 ## Writing the items honestly
 
-The DNA and genetics record describes each item in its own section, at its own state, and closes
-with an assessment that lists them without joining them. A heading such as "the DNA program" would
+The DNA and genetics record describes each item at its own state, and opens with main points
+that say how far the sources relate them. A heading such as "the DNA program" would
 assert in three words what no source states. So would verbs such as "linked" or "part of," which
 name a relationship without saying what it is.
 
@@ -103,7 +108,7 @@ Useful wording keeps each item separate:
   projects on the invoice."
 - "An assistant ordered retail test kits. SFGate says it is unclear who received the first order."
 - "The Government alleged that the company misrepresented its qualifications for tax benefits. The
-  case settled, and no court ruled on the allegation."
+  case settled, and the release reports no court ruling on the allegation."
 
 ## Fairness to the people in the list
 

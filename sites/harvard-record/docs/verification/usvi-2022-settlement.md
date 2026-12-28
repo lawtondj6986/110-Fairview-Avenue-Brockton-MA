@@ -23,7 +23,7 @@
 
 > The Government of the Virgin Islands alleged that Southern Trust Company made fraudulent misrepresentations to the Economic Development Authority about its qualifications for tax benefits.
 
-Caveat that must travel with it: An allegation in a settled case, taken from the Government’s press release. No court ruled on it. The complaint itself has not been read.
+Caveat that must travel with it: An allegation in a settled case, taken from the Government’s press release, which reports no court ruling on it. The complaint itself has not been read.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -45,7 +45,7 @@ Caveat that must travel with it: The release does not itemise the $80 million se
 
 **1. /dna-genetics/**
 
-> Southern Trust Company’s tax benefits Settled November 2022 The Government of the Virgin Islands alleged that the company made fraudulent misrepresentations about its qualifications for the benefits. The case settled. No court ruled on the allegation.
+> Southern Trust Company’s tax benefits Settled November 2022 The Government of the Virgin Islands alleged that the company made fraudulent misrepresentations about its qualifications for the benefits. The case settled, and the release reports no court ruling on the allegation. The release does not describe the company’s business, and no source read for this page reports that it carried out genetic work.
 
 - [ ] Supported by the document as written.
 
@@ -57,7 +57,7 @@ Caveat that must travel with it: The release does not itemise the $80 million se
 
 **3. /dna-genetics/**
 
-> On Southern Trust the release says: “The Government alleged that Southern Trust Company, an Epstein company, made fraudulent misrepresentations to the Virgin Islands Economic Development Authority regarding its qualifications for EDC tax benefits.” That is an allegation by the Government in a case that was settled. No court ruled on it. The release is the Government’s own account. It does not say that the defendants admitted liability, and it carries no statement from them.
+> On Southern Trust the release says: “The Government alleged that Southern Trust Company, an Epstein company, made fraudulent misrepresentations to the Virgin Islands Economic Development Authority regarding its qualifications for EDC tax benefits.” That is an allegation by the Government in a case that was settled. The release reports no court ruling on it. The release is the Government’s own account. It does not say that the defendants admitted liability, and it carries no statement from them.
 
 - [ ] Supported by the document as written.
 

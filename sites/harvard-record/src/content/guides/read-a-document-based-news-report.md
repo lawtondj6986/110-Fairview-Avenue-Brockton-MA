@@ -129,5 +129,5 @@ set may be partial. Good reporting says what it can about provenance and seeks t
 
 Give the outlet, headline, date and web address. Describe the claim with the same degree of
 certainty the article used, and name the kind of document behind it. This site's [sources
-page](/sources/) separates primary documents from reporting about them, and the [methodology
-page](/methodology/) explains why.
+page](/sources/) gives primary documents and reporting about them different grades, and the
+[methodology page](/methodology/) defines the grades.

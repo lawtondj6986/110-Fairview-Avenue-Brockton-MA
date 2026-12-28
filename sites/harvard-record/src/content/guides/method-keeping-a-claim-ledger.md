@@ -68,7 +68,8 @@ Nothing is deleted. When a claim is withdrawn, mark the row withdrawn, with the 
 history is part of the record and supports any correction notice you publish.
 
 Rows about named living people get extra care. Set a minimum grade for them before you start. This
-site requires A1 or A2. Record any denial or response in the row so it travels with the claim.
+site uses A1 or A2 wherever one was found. It grades B2, and labels second-hand, the few rows that
+rest only on a second-hand account. Record any denial or response in the row so it travels with the claim.
 
 ## Reviewing the ledger
 

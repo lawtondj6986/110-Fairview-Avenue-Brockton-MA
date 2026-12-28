@@ -20,6 +20,6 @@ compromise easier, since neither side has to win the argument about what happene
 The clause should be read for exactly what it says. It does not show that the allegations were
 false, and it does not show that they were true. It leaves the factual question unresolved. Some
 agreements go further and do contain admissions, such as an agreed statement of facts, and a guilty
-plea in a criminal case is an admission by definition. Readers should therefore check whether a
+plea in a criminal case is ordinarily an admission. Readers should therefore check whether a
 particular document includes a non-admission clause, an agreed statement of facts, or both, and
 report it accordingly.

@@ -164,7 +164,7 @@ Caveat that must travel with it: One joint investigation.
 
 > Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
 
-Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes, and the 2003 articles do not say that any of these people knew of them. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2025-summers-emails, globe-2026-spotlight, crimson-2026-wexner-reacts
 
@@ -232,7 +232,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **8. /before-2008/**
 
-> The Crimson reported that the guests at the December 2003 dinner included Steven Hyman, then the provost, Dr Kosslyn and two other psychologists. Dr Hyman “said he could not recall the dinner” and wrote that he “occasionally saw Epstein at donor receptions but never personally interacted with him.” He said he was not interviewed for the 2020 report. Dr Kosslyn and the two other psychologists did not respond to the Crimson’s requests for comment.
+> The Crimson reported that the guests at the December 2003 dinner included Steven Hyman, then the provost, Dr Kosslyn and two other psychologists. Dr Hyman “said he could not recall the dinner” and wrote that he occasionally saw Epstein at donor receptions but never personally interacted with him. He said he was not interviewed for the 2020 report, and wrote: “There were good records of my calendar as provost, and I imagine the committee had access to them.” Dr Kosslyn and the two other psychologists did not respond to the Crimson’s requests for comment.
 
 - [ ] Supported by the document as written.
 
@@ -268,7 +268,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **14. /harvard-medical-school/**
 
-> The same article reports other entries in the database. Harvard mailed Epstein annual updates on the endowment funds he had established from December 2009 to November 2018. In early 2013 he received save-the-date cards and invitations to the launches of the University’s and the Faculty of Arts and Sciences’ fundraising campaigns. In September 2014 Harvard sent him a campaign document that the database entry describes as part of “an ongoing stewardship and cultivation strategy”. The article states: “The records do not show that Harvard accepted any new gift from Epstein after Faust’s mandate.”
+> The same article reports other entries in the database. From December 2009 to November 2018 Harvard mailed Epstein annual updates on endowment funds he had established at the University. In early 2013 he received save-the-date cards and invitations to the launches of the University’s and the Faculty of Arts and Sciences’ fundraising campaigns. In September 2014 Harvard sent him a campaign document that the database entry describes as part of “an ongoing stewardship and cultivation strategy”. The article states: “The records do not show that Harvard accepted any new gift from Epstein after Faust’s mandate.”
 
 - [ ] Supported by the document as written.
 
@@ -352,7 +352,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **28. /harvard-medical-school/ (Timeline: July 2012)**
 
-> A $75 million donor rating. The Crimson and Pablo Torre Finds Out reported, from Harvard’s internal development database, that Harvard Medical School generated a $75 million “active” donor rating for Epstein, placing his giving capacity between $50 million and $99.9 million. The article says the records do not explain why the rating was generated and do not show that Harvard accepted any new gift from Epstein. A Harvard spokesperson declined to comment on the records and gave a statement about the scope of the 2020 report.
+> A $75 million donor rating. The Crimson and Pablo Torre Finds Out reported, from Harvard’s internal development database, that Harvard Medical School generated a $75 million “active” donor rating for Epstein, placing his giving capacity between $50 million and $99.9 million. The article says the records do not explain why the rating was generated and do not show that Harvard accepted any new gift from Epstein after President Faust, in 2008, barred officials from soliciting money from him. A Harvard spokesperson declined to comment on the records and gave a statement about the scope of the 2020 report.
 
 - [ ] Supported by the document as written.
 

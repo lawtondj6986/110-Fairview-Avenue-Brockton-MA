@@ -12,7 +12,7 @@ links:
 A Federalwide Assurance, or FWA, is an agreement between a research institution and the Department
 of Health and Human Services. By filing it with the Office for Human Research Protections, the
 institution promises that human subjects research supported by HHS, and by other agencies that
-accept the assurance, will be reviewed by a registered institutional review board and conducted
+accept the assurance, will, unless the rule exempts it, be reviewed by a registered institutional review board and conducted
 according to federal rules. Each assurance has a number, and grant applications and IRB documents
 often cite it.
 

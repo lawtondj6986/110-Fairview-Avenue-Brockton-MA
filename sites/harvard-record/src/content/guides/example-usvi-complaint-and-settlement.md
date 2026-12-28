@@ -32,7 +32,7 @@ does not know the wording of the pleading, and it does not quote it.
 [Ledger V-03](/ledger/#V-03) records that the Government of the Virgin Islands alleged that Southern
 Trust Company made fraudulent misrepresentations to the Economic Development Authority about its
 qualifications for tax benefits [@usvi-2022-settlement]. Graded A1. State: stated intent. Caveat: an
-allegation in a settled case, taken from the Government's press release. No court ruled on it. The
+allegation in a settled case, taken from the Government's press release, which reports no court ruling on it. The
 complaint itself has not been read.
 
 [Ledger V-04](/ledger/#V-04) records that the settlement announced on 30 November 2022 provides for
@@ -62,7 +62,7 @@ The attribution table in the site's style guide gives the wording for a claim in
 complaint alleges that ..." Never "the lawsuit shows." Because the site read the release and not the
 complaint, the honest subject is the Government: "The Government alleged that Southern Trust Company
 made fraudulent misrepresentations about its qualifications for the tax benefits." The verb is
-"alleged." The paragraph then says that the case settled and that no court ruled.
+"alleged." The paragraph then says that the case settled and that the release reports no court ruling on the allegation.
 
 Verbs to avoid follow from the same rule. "Found," "established" and "showed" would each turn the
 allegation into a finding. "Admitted" would assert something the release does not record. The caveat
@@ -115,8 +115,8 @@ Put together, a fair paragraph reads like this: "On 30 November 2022 the Attorne
 U.S. Virgin Islands announced a settlement of the Government's case against Epstein's estate and
 co-defendants, for $105 million in cash plus half the proceeds of the sale of Little St. James. The
 release says the Government had alleged that Southern Trust Company made fraudulent
-misrepresentations about its qualifications for tax benefits. No court ruled on that allegation, and
-the release records no admission of liability and no statement from the defendants."
+misrepresentations about its qualifications for tax benefits. The
+release reports no court ruling on that allegation, and it records no admission of liability and no statement from the defendants."
 
 Every clause in that paragraph has a ledger row, and none is written above its state. For the
 general approach to these documents, see [how to read a civil

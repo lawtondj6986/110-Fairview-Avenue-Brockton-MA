@@ -22,8 +22,10 @@ The same black box can mean very different things depending on who applied it.
 - A party in litigation. Court rules require certain personal identifiers, such as full Social
   Security numbers and the names of minors, to be removed from public filings. Parties may also
   redact privileged or confidential material, sometimes under a protective order from the court.
-- A congressional committee or an institution releasing documents voluntarily. No statute governs
-  these redactions. The releasing body decides.
+- A congressional committee or an institution releasing documents voluntarily. Usually no
+  public records law sets these redactions, and the releasing body decides. Privacy laws can still
+  limit what it releases. Federal law, for example, restricts what a university can release from
+  student records.
 - A journalist or publisher, to protect a source or a private individual.
 
 Find any cover letter, index or note that came with the release. It often explains the categories of

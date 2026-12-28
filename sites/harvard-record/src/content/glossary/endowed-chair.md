@@ -21,4 +21,5 @@ Funding a chair does not give the donor the right to choose the professor, revie
 or remove them. Institutions that have allowed donors a formal role in selection have been
 criticized on academic freedom grounds, and most policies rule it out. A chair is also distinct from
 tenure. A tenured professor may hold no chair, and a chair holder keeps tenure if the chair is
-reassigned. The name on a chair records where the money came from, not a continuing relationship.
+reassigned. The name on a chair may be the donor's or that of someone the donor chose to honor, and it does not
+by itself show who gave the money or a continuing relationship.

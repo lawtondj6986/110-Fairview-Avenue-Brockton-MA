@@ -9,6 +9,7 @@ import { before2008 } from '../data/timelines';
 ---
 <Base
   terms
+  termExclude={["covered-entity"]}
   title="Before the conviction: 1992 to 2008"
   heading="Before the conviction: gifts, appointments and contacts, 1992 to 2008"
   description="What Harvard’s 2020 review and later reporting record about Jeffrey Epstein’s gifts to Harvard, his Visiting Fellow appointment and his contacts with University leaders before his 2008 conviction."
@@ -16,7 +17,7 @@ import { before2008 } from '../data/timelines';
   lede="Harvard’s review counted $9,179,000 in gifts from Epstein, all made between 1998 and 2007. This page sets out what the sources say about those gifts, his 2005 appointment as a Visiting Fellow, and his recorded contacts with University leaders."
   reviewed="2026-12-28"
   published="2026-12-16"
-  basis="Harvard’s 2020 report, read in full, and the General Counsel’s letter; Crimson reporting from Harvard’s development records; Crimson articles of 2002, 2003, 2006, 2018 and 2019"
+  basis="Harvard’s 2020 report, read in full, and the General Counsel’s letter; Crimson reporting from Harvard’s development records; Crimson articles of 2003, 2006, 2018 to 2020, 2023, 2025 and 2026; and articles from STAT, CNN, the Boston Globe and Harvard Magazine"
 >
   <ul class="figures full">
     <li><span class="num">$9,179,000</span><span class="lbl">Gifts to Harvard, made 1998 to 2007<Cite id="harvard-2020-report" loc="p. 3" /></span></li>
@@ -112,7 +113,7 @@ import { before2008 } from '../data/timelines';
         <tr><th>1998 to 2002</th><td data-label="Recipient or purpose">Support for the work of Dr Stephen Kosslyn, Department of Psychology</td><td data-label="Amount">$200,000, in two gifts of 1998 and 2002</td><td data-label="Who says so">Harvard’s report</td><td data-label="Source"><Grade g="A1" /><Cite id="harvard-2020-report" loc="pp. 3, 5" /></td></tr>
         <tr><th>2003</th><td data-label="Recipient or purpose">To help create the Program for Evolutionary Dynamics</td><td data-label="Amount">$6,500,000</td><td data-label="Who says so">Harvard’s report</td><td data-label="Source"><Grade g="A1" /><Cite id="harvard-2020-report" loc="pp. 3, 5" /></td></tr>
         <tr><th>June 2004</th><td data-label="Recipient or purpose">“Jeffrey E. Epstein Fund for Women’s Athletics”, with a preference for women’s rugby</td><td data-label="Amount">$25,000</td><td data-label="Who says so">The Crimson, from documents it obtained; a Harvard spokesperson confirmed the gift is in the review’s total</td><td data-label="Source"><Grade g="A2" /><Cite id="crimson-2026-rugby" /></td></tr>
-        <tr><th>2005 to 2007, by STAT’s account; the report gives no dates</th><td data-label="Recipient or purpose">Support for Professor George Church’s work, Harvard Medical School; STAT describes unrestricted funding for his laboratory</td><td data-label="Amount">$686,000, in “gifts”</td><td data-label="Who says so">The amount is from a footnote of Harvard’s report; the dates are from STAT’s interview with Professor Church</td><td data-label="Source"><Grade g="A1" /><Cite id="harvard-2020-report" loc="p. 13" /><Cite id="stat-2019-church" /></td></tr>
+        <tr><th>2005 to 2007, by STAT’s account; the report gives no dates</th><td data-label="Recipient or purpose">Support for Professor George Church’s work, Harvard Medical School; STAT describes unrestricted funding for his laboratory</td><td data-label="Amount">$686,000, in “gifts”</td><td data-label="Who says so">The amount is from a footnote of Harvard’s report; the dates are from STAT’s article</td><td data-label="Source"><Grade g="A1" /><Cite id="harvard-2020-report" loc="p. 13" /><Cite id="stat-2019-church" /></td></tr>
         <tr><th>July 2006 to 1 July 2007</th><td data-label="Recipient or purpose">Four gifts: two to support work at the Medical School ($586,000) and two to support faculty of the Faculty of Arts and Sciences ($150,000)</td><td data-label="Amount">$736,000</td><td data-label="Who says so">Harvard’s report</td><td data-label="Source"><Grade g="A1" /><Cite id="harvard-2020-report" loc="p. 10" /></td></tr>
         <tr><th>1998 to 2007</th><td data-label="Recipient or purpose">All gifts to Harvard faculty and programs</td><td data-label="Amount">$9,179,000</td><td data-label="Who says so">Harvard’s report</td><td data-label="Source"><Grade g="A1" /><Cite id="harvard-2020-report" loc="p. 3" /></td></tr>
       </tbody>
@@ -214,8 +215,8 @@ import { before2008 } from '../data/timelines';
   <h4 id="gift-genetics">Genetics</h4>
   <p>
     STAT reported in August 2019 that Epstein contributed unrestricted funding to Professor
-    George Church’s laboratory from 2005 to 2007. Professor Church said he met Epstein in 2006. He told STAT: “I
-    certainly apologize for my poor awareness and judgment,” and said he understood the vetting of donors to be “the
+    George Church’s laboratory from 2005 to 2007. Professor Church said he met Epstein in 2006. STAT reported that he apologised for having meetings and phone calls with Epstein, including after the 2008 guilty plea: “I
+    certainly apologize for my poor awareness and judgment,” he said. He also said he understood the vetting of donors to be “the
     responsibility of the development office.”<Cite id="stat-2019-church" /> CNN reported in 2026 that he has not
     been accused of any wrongdoing in relation to Epstein’s crimes.<Cite id="cnn-2026-donations" /> His later
     contacts are covered on the <a href="/harvard-medical-school/">Harvard Medical School</a> page.
@@ -486,8 +487,9 @@ import { before2008 } from '../data/timelines';
   <p>
     The Crimson reported that the guests at the December 2003 dinner included Steven Hyman, then the provost, Dr
     Kosslyn and two other psychologists. Dr Hyman “said he could not recall the dinner” and wrote that he
-    “occasionally saw Epstein at donor receptions but never personally interacted with him.” He said he was not
-    interviewed for the 2020 report. Dr Kosslyn and the two other psychologists did not respond to the Crimson’s
+    occasionally saw Epstein at donor receptions but never personally interacted with him. He said he was not
+    interviewed for the 2020 report, and wrote: “There were good records of my calendar as provost, and I imagine the
+    committee had access to them.” Dr Kosslyn and the two other psychologists did not respond to the Crimson’s
     requests for comment.<Cite id="crimson-2026-hms-rating" />
   </p>
   <p>
@@ -503,8 +505,8 @@ import { before2008 } from '../data/timelines';
   <p>
     Crimson articles of February, May and June 2003 described Epstein’s relationships with people at Harvard. They
     were written three years before the 2006 charges. What follows is what those articles state and what the people
-    named said then. None of it is an account of his crimes, and no source read for this page says that any of
-    these people knew of them at the time.
+    named said then. None of it is an account of his crimes, and the articles do not say that any of
+    these people knew of them.
   </p>
   <ul>
     <li><strong>Lawrence Summers.</strong> The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said.<Cite id="crimson-2003-mogul-donor" /> The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.”<Cite id="crimson-2003-magnate-30m" /> Neither article records a comment from Mr Summers. His later statements are given <a href="#summers-response">above</a>.</li>
@@ -602,7 +604,7 @@ import { before2008 } from '../data/timelines';
     <li>The 2003 articles quote friends and beneficiaries of Epstein. Apart from the statements quoted above, they record no comment from Mr Summers, from Harvard’s officials or from Epstein.</li>
     <li>We have not seen the development contact reports. They are known here only through the Crimson’s description, and Harvard declined to comment on them.</li>
     <li>The contact reports, as described, record that meetings took place and, in a few cases, their subject. They do not record what else was said.</li>
-    <li>No source read for this page, the report included, says that anyone at Harvard knew of Epstein’s crimes before the allegations became public. The General Counsel’s letter describes the period as “the years before Epstein’s criminal activity became known to the public.”<Cite id="bacow-2020" /></li>
+    <li>Harvard’s 2020 report and the General Counsel’s letter do not say that anyone at Harvard knew of Epstein’s crimes before the allegations became public. The General Counsel’s letter describes the period as “the years before Epstein’s criminal activity became known to the public.”<Cite id="bacow-2020" /></li>
     <li>The report found no evidence that Epstein engaged with Harvard students while he was a Visiting Fellow. That statement is limited to what the review could establish, and the report records Dr Kosslyn’s recollection of one class session Epstein sat in on at which undergraduates were present.<Cite id="harvard-2020-report" loc="pp. 3, 8" /></li>
     <li>The report could not determine when President Faust made her decision, beyond that it was after 1 July 2007 and no later than November 2008, or whether it came before or after the guilty plea.<Cite id="harvard-2020-report" loc="p. 10" /> The sources do not agree on whether it is best described as a decision not to accept gifts or a bar on soliciting them.</li>
     <li>The report does not mention Leslie Wexner, Henry Rosovsky, Neil Rudenstine or Harvard Hillel.</li>

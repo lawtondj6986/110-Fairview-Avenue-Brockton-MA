@@ -26,7 +26,7 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Chair of the Hasty Pudding Institute and the donor for whom Farkas Hall is named, named by the Crimson and Harvard Magazine among donors appearing in the 2026 release.
+Chair of the Hasty Pudding Institute and a donor to Harvard. The Crimson reports that a theatre was renamed Farkas Hall in 2011 to recognise his financial support; the New York Times reports that he said he had chosen the honour for his father. He is named by the Crimson and Harvard Magazine among donors appearing in the 2026 release.
 
 ## What the site says
 
@@ -36,7 +36,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> The New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime”. No formal denaming request, decision on the hall or change of chair is recorded; Harvard said in July 2026 that it had received no official request. Harvard has not said he is within its review. The New York Times and the Crimson have also reported on investments he oversees for Harvard, which petitions cited; neither outlet reports that Epstein had any part in those investments, and they are not set out in this entry. The Crimson wrote in September 2026 that he “has not been accused of participating in Epstein’s crimes.” The Globe does not say that he knew he had been named in the will or ever acted as executor.
+> The New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime”. No formal denaming request, decision on the hall or change of chair is recorded; Harvard said in July 2026 that it had received no official request. The sources read do not report that Harvard has said he is within its review. The New York Times and the Crimson have also reported on investments he oversees for Harvard; neither outlet reports that Epstein had any part in those investments, and they are not set out in this entry. The Crimson wrote in September 2026 that he “has not been accused of participating in Epstein’s crimes.” The Globe does not say that he knew he had been named in the will or ever acted as executor.
 
 It records this response from you:
 

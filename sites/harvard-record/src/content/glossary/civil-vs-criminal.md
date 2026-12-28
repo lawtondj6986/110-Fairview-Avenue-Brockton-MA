@@ -7,8 +7,8 @@ related: ["burden-of-proof", "preponderance-of-the-evidence", "conviction", "pla
 ---
 
 The legal system handles wrongdoing through two separate tracks. A criminal case is prosecuted by
-the government in the name of the public. The possible outcomes are conviction or acquittal, and a
-conviction can bring imprisonment, probation, fines and a criminal record. The prosecution must
+the government in the name of the public. It may end in a conviction, in an acquittal, or with the
+charges dismissed without either. A conviction can bring imprisonment, probation, fines and a criminal record. The prosecution must
 prove guilt beyond a reasonable doubt, and the defendant has constitutional protections such as the
 right to counsel and the right not to testify.
 

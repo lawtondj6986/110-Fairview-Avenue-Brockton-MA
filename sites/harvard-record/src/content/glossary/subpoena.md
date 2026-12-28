@@ -18,7 +18,7 @@ them in the court's name without a judge's prior approval.
 Other bodies have subpoena power too. Grand juries use subpoenas to gather evidence in criminal
 investigations. Many government agencies can issue administrative subpoenas. Committees of Congress
 and state legislatures can issue them under their own rules. The recipient may object, negotiate the
-scope, or ask a court to quash or narrow the demand, for example because it is unduly burdensome or
+scope or, for many kinds of subpoena, ask a court to quash or narrow the demand, for example because it is unduly burdensome or
 seeks privileged material. Ignoring a valid subpoena can result in contempt.
 
 Receiving a subpoena carries no implication of wrongdoing. It means only that someone believes the

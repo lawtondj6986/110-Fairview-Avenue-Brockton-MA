@@ -15,7 +15,8 @@ the buildings their role requires. Affiliates and visiting scholars receive acce
 unit requests it. Members of the public may enter open areas and attend public events. The policy
 states who can authorize access to a building (often a building manager, department administrator or
 laboratory head), how after-hours entry works, and how access ends when a person's status ends.
-Private universities own their property and may exclude any person. They typically do so by a
+Subject to limits such as civil rights law and the rights of tenants, private universities may
+generally exclude people from their own property. They typically do so by a
 written no-trespass notice issued through campus police or security.
 
 In practice, access decisions are local. A department or a principal investigator can often sponsor

@@ -16,9 +16,9 @@ sourced when written can drift out of date. A verification date tells the reader
 which the check holds, and tells whoever maintains the record which entries are due for review.
 
 On this site, an entry in the source register carries a date once the statements that cite it have
-been compared with the saved text of the source in a separate pass. Entries without a date are
-labelled "pending check" and should be treated as provisional: either that comparison has not been
-made, or the source could not be opened or could be read only in part. Details are at `/methodology/` and `/sources/`.
+been compared with the saved text of the source in a separate pass. An entry without a date
+is labelled "could not be opened" where the source could not be opened or could be read only in part,
+and "pending check" where that comparison has not been made. Both should be treated as provisional. Details are at `/methodology/` and `/sources/`.
 
 A verification date is a limited assurance. It means the citation was checked against the source on
 that day. It does not mean the source is correct, and it does not cover anything that has happened

@@ -332,10 +332,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'B-24', page: '/before-2008/', topic: 'Access',
-    claim: 'No source read for this page, Harvard’s 2020 report included, says that anyone at Harvard knew of Epstein’s crimes before the allegations became public.',
+    claim: 'Harvard’s 2020 report and the General Counsel’s letter do not say that anyone at Harvard knew of Epstein’s crimes before the allegations became public.',
     state: 'none', grade: 'A1', sources: ['bacow-2020', 'harvard-2020-report'],
     caveat: 'An absence in the sources read, not a finding that no one knew. The report was read in full on 22 December 2026; it makes no finding either way on the point.',
-    checked: '2026-12-22',
+    checked: '2026-12-28',
   },
 
   // ------------------------------------------------------------ Institutional response
@@ -374,8 +374,8 @@ export const claims: Claim[] = [
     id: 'G-22', page: '/harvard-medical-school/', topic: 'Institutional response',
     claim: 'The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-probe', 'cnn-2026-donations'],
-    caveat: 'No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).',
-    checked: '2026-12-27',
+    caveat: 'No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026; H-19). CNN wrote that neither Church nor Martin Nowak “has been accused of any wrongdoing in relation to Epstein’s crimes”, and that they did not reply to requests for comment. An open review is not a finding.',
+    checked: '2026-12-28',
   },
   {
     id: 'H-01', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -496,17 +496,17 @@ export const claims: Claim[] = [
   },
   {
     id: 'H-18', page: '/harvard-reviews/', topic: 'Institutional response',
-    claim: 'On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted and that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.',
+    claim: 'On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted, and added that he had announced that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.',
     state: 'activity', grade: 'A2', sources: ['hm-2026-summers', 'crimson-2026-nowak-leave', 'globe-2026-spotlight'],
     caveat: 'Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. In a statement to the Boston Globe, in its article of 25 February 2026, he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”',
     checked: '2026-12-28',
   },
   {
     id: 'H-19', page: '/harvard-reviews/', topic: 'Institutional response',
-    claim: 'No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026). The most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.',
-    state: 'none', grade: 'A2', sources: ['crimson-2026-house-testimony', 'crimson-2026-raskin'],
+    claim: 'No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 15 July 2026). The Crimson described it as ongoing on 11 and 17 June 2026, and the New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson said Harvard was reviewing its ties to Epstein, including “some donors.”',
+    state: 'none', grade: 'A2', sources: ['crimson-2026-house-testimony', 'crimson-2026-raskin', 'globe-2026-hasty-pudding-farkas-nyt'],
     caveat: 'An absence in the sources searched (the Crimson, Harvard Magazine and Harvard’s own site, as each listed its pages on 27 December 2026; the methodology page describes the searches), not proof that nothing exists. An open review is not a finding about any person.',
-    checked: '2026-12-27',
+    checked: '2026-12-28',
   },
   {
     id: 'H-20', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -560,9 +560,9 @@ export const claims: Claim[] = [
     id: 'P-02', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-100m', 'crimson-2020-wexner-l-brands'],
-    caveat: 'The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift.',
+    caveat: 'The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. The Crimson’s article of July 2026 also says that the Wexner Foundation announced in October 2023 that it was ending its 34-year partnership with the University, and that the foundation said it was doing so over Harvard’s response to the attack on Israel of 7 October 2023 and a student group statement about the violence; the article does not report that decision as related to Epstein.',
     history: 'The sentences about the two wordings of the $42 million were added on 22 December 2026.',
-    checked: '2026-12-22',
+    checked: '2026-12-28',
   },
   {
     id: 'P-03', page: '/donors-and-community/', topic: 'Institutional response',
@@ -744,8 +744,8 @@ export const claims: Claim[] = [
     id: 'R-06', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-nowak-leave', 'hm-2026-nowak', 'globe-2026-spotlight', 'raskin-2026'],
-    caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).',
-    checked: '2026-12-27',
+    caveat: 'An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) dates the leave one day later. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes”. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).',
+    checked: '2026-12-28',
   },
   {
     id: 'R-07', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
@@ -848,8 +848,8 @@ export const claims: Claim[] = [
     id: 'N-09', page: '/document-releases/', topic: 'Document releases',
     claim: 'On 25 February 2026 Harvard announced that Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year, remaining on leave until then; Harvard and Harvard Magazine say “retire”, the Crimson says “resign”.',
     state: 'activity', grade: 'A2', sources: ['hm-2026-summers', 'crimson-2026-summers-resigns'],
-    caveat: 'Harvard described the step as made in connection with its ongoing review. It is not a finding. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).',
-    checked: '2026-12-27',
+    caveat: 'Harvard described its acceptance of his resignation as co-director as made in connection with its ongoing review; in its statement as Harvard Magazine quotes it, those words are not used of the retirement. Neither is a finding. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).',
+    checked: '2026-12-28',
   },
   {
     id: 'N-10', page: '/document-releases/', topic: 'Document releases',
@@ -911,15 +911,15 @@ export const claims: Claim[] = [
   {
     id: 'N-18', page: '/document-releases/', topic: 'Document releases',
     claim: 'The Crimson reported on 1 February 2026, from the Justice Department release, that Professor Lisa Randall’s contact with Epstein spanned nearly a decade and continued after 2008, and that documents indicate a brief visit to his island and a flight on his aircraft on 30 November 2014; she said she deeply regrets maintaining contact.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-randall'],
-    caveat: 'The Crimson noted that her statement did not address the 2014 flight. No source checked records any finding or action by Harvard concerning her, or any accusation of wrongdoing.',
-    checked: '2026-12-18',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-randall', 'globe-2026-02-04-randall'],
+    caveat: 'The Crimson noted that her statement did not address the 2014 flight. The Boston Globe reported on 4 February 2026 that she said she never received any research funding from Epstein. No source checked records any finding by Harvard concerning her, or any accusation of wrongdoing.',
+    checked: '2026-12-28',
   },
   {
     id: 'N-19', page: '/document-releases/', topic: 'Document releases',
     claim: 'The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.',
     state: 'activity', grade: 'A2', sources: ['crimson-2025-dershowitz-emails'],
-    caveat: 'He appears on the page only in his capacity as Epstein’s former lawyer. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any action by Harvard concerning him.',
+    caveat: 'He appears on the page only in his capacity as Epstein’s former lawyer. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any finding by Harvard concerning him. An open review is not a finding.',
     checked: '2026-12-18',
   },
   {
@@ -933,7 +933,7 @@ export const claims: Claim[] = [
     id: 'N-22', page: '/document-releases/', topic: 'Document releases',
     claim: 'No source checked for the document-releases page reports that any authority has accused a current or former Harvard employee of wrongdoing in relation to Epstein’s crimes, or that Harvard has published findings from its 2025–26 review.',
     state: 'none', grade: 'A2', sources: ['globe-2026-spotlight', 'crimson-2026-house-testimony'],
-    caveat: 'An absence in the sources checked for that page, which were searched to 27 December 2026 (latest report on the review: 17 June 2026; H-19). The Boston Globe’s statement that authorities had not accused any Harvard employees dates from February 2026 (N-03). It is not a statement that nothing exists.',
+    caveat: 'An absence in the sources checked for that page, which were searched to 27 December 2026 (latest report on the review: 15 July 2026; H-19). The Boston Globe’s statement that authorities had not accused any Harvard employees dates from February 2026 (N-03). It is not a statement that nothing exists.',
     checked: '2026-12-28',
   },
 
@@ -1023,7 +1023,7 @@ export const claims: Claim[] = [
     id: 'D-13', page: '/donor-pathways/', topic: 'Introduced donors',
     claim: 'The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.',
     state: 'activity', grade: 'A2', sources: ['crimson-2025-review', 'crimson-2025-poetry'],
-    caveat: 'The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16. The articles record no response from Mr Black on this gift and do not say whether he was asked.',
+    caveat: 'The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16. The two Crimson articles record no response from Mr Black on this gift and do not say whether he was asked; the Boston Globe’s article of 18 November 2025 about the gift (cited at N-16) says that a spokesperson for him declined to comment.',
     checked: '2026-12-28',
   },
   {
@@ -1086,10 +1086,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'G-10', page: '/dna-genetics/', topic: 'Genetics',
-    claim: 'None of the sources read for the page reports a shared genetic database, a research output or an operating programme relating these items.',
+    claim: 'None of the sources read for the DNA and genetics page reports a shared genetic database, a research output or an operating programme relating the DNA-related items listed there.',
     state: 'none', grade: 'A2', sources: ['cnn-2026-thakuria', 'sfgate-2026-kits'],
     caveat: 'A statement of absence across the sources read; the sources do not themselves address the question.',
-    checked: '2026-12-18',
+    checked: '2026-12-28',
   },
   {
     id: 'G-12', page: '/harvard-medical-school/', topic: 'Genetics',
@@ -1150,9 +1150,9 @@ export const claims: Claim[] = [
   {
     id: 'G-24', page: '/harvard-medical-school/', topic: 'Genetics',
     claim: 'STAT wrote, in the excerpt published by the Globe, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”; it reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity.',
-    state: 'activity', grade: 'A2', sources: ['globe-2026-church-tissue'],
-    caveat: 'He told STAT: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”. The hedge “suggest” is STAT’s. The excerpt does not set out what the details were.',
-    checked: '2026-12-22',
+    state: 'activity', grade: 'A2', sources: ['globe-2026-church-tissue', 'stat-2019-church'],
+    caveat: 'He told STAT: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”. The hedge “suggest” is STAT’s. The excerpt does not set out what the details were. On whether the 2008 conviction had given him pause, he had told STAT for its article of 5 August 2019 that he read “a couple of news articles” but that “they weren’t clear enough for me to know there was a serious problem.”',
+    checked: '2026-12-28',
   },
   {
     id: 'G-25', page: '/dna-genetics/', topic: 'Genetics',
@@ -1167,8 +1167,8 @@ export const claims: Claim[] = [
     id: 'V-03', page: '/dna-genetics/', topic: 'U.S. Virgin Islands',
     claim: 'The Government of the Virgin Islands alleged that Southern Trust Company made fraudulent misrepresentations to the Economic Development Authority about its qualifications for tax benefits.',
     state: 'intent', grade: 'A1', sources: ['usvi-2022-settlement'],
-    caveat: 'An allegation in a settled case, taken from the Government’s press release. No court ruled on it. The complaint itself has not been read.',
-    checked: '2026-12-18',
+    caveat: 'An allegation in a settled case, taken from the Government’s press release, which reports no court ruling on it. The complaint itself has not been read.',
+    checked: '2026-12-28',
   },
   {
     id: 'V-04', page: '/dna-genetics/', topic: 'U.S. Virgin Islands',
@@ -1487,10 +1487,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'L-03', page: '/dna-genetics/', topic: 'Law',
-    claim: 'None of the sources read for the page alleges a violation of GINA in connection with this material.',
+    claim: 'None of the sources read for the DNA and genetics page alleges a violation of the Genetic Information Nondiscrimination Act (GINA) in connection with the material described there.',
     state: 'none', grade: 'A2', sources: ['cnn-2026-thakuria', 'sfgate-2026-kits'],
     caveat: 'A statement of absence across the sources read; no source addresses GINA.',
-    checked: '2026-12-18',
+    checked: '2026-12-28',
   },
   {
     id: 'N-23', page: '/document-releases/', topic: 'Document releases',
@@ -1689,8 +1689,8 @@ export const claims: Claim[] = [
     id: 'B-31', page: '/before-2008/', topic: 'Before 2008',
     claim: 'Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.',
     state: 'activity', grade: 'A2', sources: ['crimson-2003-magnate-30m', 'crimson-2003-mogul-donor', 'crimson-2003-people-in-news', 'crimson-2018-epstein-ties', 'crimson-2026-hms-rating', 'crimson-2025-summers-emails', 'globe-2026-spotlight', 'crimson-2026-wexner-reacts'],
-    caveat: 'Statements made in 2003, three years before the 2006 charges; none is an account of his crimes and no source read says any of these people knew of them then. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.',
-    checked: '2026-12-22',
+    caveat: 'Statements made in 2003, three years before the 2006 charges; none is an account of his crimes, and the 2003 articles do not say that any of these people knew of them. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.',
+    checked: '2026-12-28',
   },
   {
     id: 'B-32', page: '/before-2008/', topic: 'Funding',
@@ -2196,8 +2196,8 @@ export const claims: Claim[] = [
     id: 'X-02', page: '/ghislaine-maxwell/', topic: 'Document releases',
     claim: 'CNN reported that on 28 June 2022 Ghislaine Maxwell was sentenced to 20 years in prison, and that she “was also sentenced to five years of supervised release and a $750,000 fine”; the Associated Press described her at the time as “Maxwell, who denies abusing anyone”.',
     state: 'activity', grade: 'A2', sources: ['cnn-2022-maxwell-sentenced', 'globe-2022-maxwell-sentenced-ap'],
-    caveat: 'CNN reported that she was sentenced on three counts because the judge agreed that two conspiracy counts were repetitive. The Justice Department’s own press release could not be opened.',
-    checked: '2026-12-22',
+    caveat: 'CNN reported that she was sentenced on three counts because the judge agreed that two conspiracy counts were repetitive. The Associated Press reported that, when she had a chance to speak at her sentencing, she said that it was her “greatest regret of my life that I ever met Jeffrey Epstein.” The Justice Department’s own press release could not be opened.',
+    checked: '2026-12-28',
   },
   {
     id: 'X-03', page: '/ghislaine-maxwell/', topic: 'Document releases',
@@ -2346,10 +2346,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'X-24', page: '/ghislaine-maxwell/', topic: 'Document releases',
-    claim: 'No source read for this site records a Harvard degree, appointment, fellowship or gift connected with Ghislaine Maxwell, or correspondence between her and an officer of Harvard, and Harvard’s 2020 report does not mention her.',
+    claim: 'No source read for this site records a Harvard degree, appointment, fellowship or gift connected with Ghislaine Maxwell, and Harvard’s 2020 report does not mention her.',
     state: 'none', grade: 'A1', sources: ['harvard-2020-report', 'doj-2025-maxwell-interview-day1', 'doj-2025-maxwell-interview-day2'],
     caveat: 'An absence in the sources read, not a finding that there was none. The report was searched for her name on 22 December 2026. No source read reports her at the offices of the Program for Evolutionary Dynamics or at an event on campus, and she described no visit to Harvard in the interview.',
-    checked: '2026-12-22',
+    checked: '2026-12-28',
   },
   {
     id: 'X-25', page: '/ghislaine-maxwell/', topic: 'Document releases',
@@ -2485,9 +2485,9 @@ export const claims: Claim[] = [
   {
     id: 'M-30', page: '/donor-pathways/', topic: 'MIT',
     claim: 'The Tech reported, of MIT’s faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.”',
-    state: 'activity', grade: 'A2', sources: ['tech-2019-faculty-meeting', 'mit-2019-reif-letter-0909'],
-    caveat: 'A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). Nothing else in the article is used. The date is the one printed under the byline.',
-    checked: '2026-12-23',
+    state: 'activity', grade: 'A2', sources: ['tech-2019-faculty-meeting', 'mit-2019-reif-letter-0909', 'mit-2020-faq'],
+    caveat: 'A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The FAQ does not mention the faculty meeting. Nothing else in the article is used. The date is the one printed under the byline.',
+    checked: '2026-12-28',
   },
   {
     id: 'M-31', page: '/comparison/', topic: 'MIT',
@@ -2801,6 +2801,13 @@ export const claims: Claim[] = [
     checked: '2026-12-28',
   },
   {
+    id: 'N-46', page: '/document-releases/', topic: 'Document releases',
+    claim: 'The Associated Press, in an article carried by AOL on 18 December 2026, reported that the law on the Epstein files enacted over the President’s veto in December 2026 gives state attorneys general, Epstein’s survivors and members of Congress “the right to sue to force compliance”, and that the administration “says it will fight the measure in court”. Reuters reported, in articles carried by AOL on 17 and 18 December 2026, that Epstein victims had sued to slow the release of more files, so that victims’ identities are not made public, that another lawsuit seeks to compel disclosure, and that Oklahoma had become “the first state known to sue the administration over its release of files on Jeffrey Epstein”.',
+    state: 'activity', grade: 'A2', sources: ['globe-2026-epstein-veto-override-ap', 'ap-2026-12-18-epstein-law-court', 'reuters-2026-12-17-doj-challenge', 'reuters-2026-12-18-oklahoma-lawsuit', 'newsweek-2026-12-15-oversight-plan'],
+    caveat: 'News accounts; the law and the lawsuits were not read, and the articles report no ruling. A lawsuit states what one side asks for and is not a finding. Reuters reported that the Attorney General said parts of the law conflict with the Constitution or existing laws, and that the Justice Department did not immediately respond to its request for comment on Oklahoma’s lawsuit. Newsweek reported on 15 December 2026 that the ranking Democrat on the House Oversight Committee had released a report on how the committee would continue its investigation in the new Congress; the report was not read. None of the articles listed mentions Harvard.',
+    checked: '2026-12-28',
+  },
+  {
     id: 'P-35', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'CNN reported on 18 February 2026 that a spokesperson for Leslie Wexner pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”. The Crimson reported on 18 June 2026 that he “said he still believed Harvard had reached the right decision in declining to remove his name.”',
     state: 'activity', grade: 'A2', sources: ['cnn-2026-wexner-fbi-interest', 'crimson-2026-wexner-reacts', 'crimson-2020-wexner-l-brands'],
@@ -2853,7 +2860,7 @@ export const claims: Claim[] = [
     id: 'R-17', page: '/program-for-evolutionary-dynamics/', topic: 'Institutional response',
     claim: 'Lawrence Lessig, a professor at Harvard Law School, wrote in an opinion article in the Harvard Crimson in April 2021 that “Nowak has not been punished for associating with Epstein”. Of a charge which, he wrote, the Dean’s notification to Professor Nowak made about the source of matching funds reported to the Templeton Foundation, he wrote: “The Templeton Foundation was neither confused nor misled, meaning there could be no ‘misrepresentation.’” He also wrote: “Rather, Nowak is being disciplined because of offenses that are plainly not offenses at all, or that when committed, were not viewed as anything more than simple mistakes.” In the same article he wrote: “It was wrong for Harvard to continue any association with Epstein after 2008.”',
     state: 'intent', grade: 'A2', sources: ['crimson-2021-lessig-opinion'],
-    caveat: 'One professor’s published argument, in an opinion article. It is not a finding and it is not this site’s view. It rests on his reading of letters and e-mails that were not read for this site, among them the Dean’s notification, and the article records no reply from Harvard. The reports of the March 2021 findings read for this site do not mention the grant; what Harvard’s 2020 report concluded about the Templeton Foundation, and how it qualified that conclusion, is on the page under “The grant”. The Faculty’s findings of March 2021 are at R-03, and the Crimson reported in 2026 that the underlying findings were not overturned (R-04). What the article says about other people is not used.',
+    caveat: 'One professor’s published argument, in an opinion article. It is not a finding and it is not this site’s view. It rests on his reading of letters and e-mails that were not read for this site, among them the Dean’s notification, and the article records no reply from Harvard. The reports of the March 2021 findings read for this site do not list the grant among those findings; the Boston Globe’s report mentions it only as something Harvard’s 2020 report had found. What Harvard’s 2020 report concluded about the Templeton Foundation, and how it qualified that conclusion, is on the page under “The grant”. The Faculty’s findings of March 2021 are at R-03, and the Crimson reported in 2026 that the underlying findings were not overturned (R-04). What the article says about other people is not used.',
     checked: '2026-12-28',
   },
   {

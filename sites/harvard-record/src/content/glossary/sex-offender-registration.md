@@ -6,8 +6,9 @@ aliases: ["sex offender registry", "SORNA"]
 related: ["conviction", "plea-agreement", "annual-security-report", "non-prosecution-agreement"]
 ---
 
-Sex offender registration is a consequence of conviction, not a separate punishment imposed by a
-judge case by case. A federal law passed in 2006, the Sex Offender Registration and Notification
+Sex offender registration is a consequence that the law attaches to conviction for certain offenses.
+States may also classify registrants in their own way, for example by an individual risk assessment,
+so a state's level is not necessarily the same as a federal tier. A federal law passed in 2006, the Sex Offender Registration and Notification
 Act, requires each jurisdiction it covers to keep a registry. It sets minimum national standards,
 sorts offenders into three tiers with different registration periods, and makes it a federal crime,
 in some circumstances, to fail to register.

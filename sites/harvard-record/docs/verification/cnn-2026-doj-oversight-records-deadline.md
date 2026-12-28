@@ -33,7 +33,7 @@ Also rests on: nbc-2026-epstein-law-doj-garcia, guardian-2026-doj-no-new-files
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+## Sentences on the site that cite this source (4)
 
 **1. /document-releases/**
 
@@ -55,13 +55,7 @@ Also rests on: nbc-2026-epstein-law-doj-garcia, guardian-2026-doj-no-new-files
 
 **4. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 27 December 2026. The latest that concerns Epstein is a CNN report of 25 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
-
-- [ ] Supported by the document as written.
-
-**5. /harvard-reviews/**
-
-> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. The sources searched to 27 December 2026 do not report that either man has testified (latest report: 1 September 2026, about Professor Dershowitz only, set out on the document releases page). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report that either has.
+> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, and that he remained eager to do so. It reported that a spokesperson for the committee said the committee had contacted his attorney to reschedule. The sources searched to 27 December 2026 do not report that either man has testified (latest report: 1 September 2026, about Professor Dershowitz only, set out on the document releases page). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report that either has.
 
 - [ ] Supported by the document as written.
 

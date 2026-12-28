@@ -20,7 +20,7 @@
 
 ### H-18 · Documented activity · graded A2
 
-> On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted and that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.
+> On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted, and added that he had announced that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.
 
 Caveat that must travel with it: Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. In a statement to the Boston Globe, in its article of 25 February 2026, he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”
 
@@ -35,7 +35,7 @@ Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight
 
 > On 25 February 2026 Harvard announced that Summers had resigned as co-director of the Mossavar-Rahmani Center and would leave his academic and faculty appointments at the end of the academic year, remaining on leave until then; Harvard and Harvard Magazine say “retire”, the Crimson says “resign”.
 
-Caveat that must travel with it: Harvard described the step as made in connection with its ongoing review. It is not a finding. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).
+Caveat that must travel with it: Harvard described its acceptance of his resignation as co-director as made in connection with its ongoing review; in its statement as Harvard Magazine quotes it, those words are not used of the retirement. Neither is a finding. No source searched to 27 December 2026 confirms that the retirement took effect (latest report: 9 October 2026; the article cited at H-27).
 
 Also rests on: crimson-2026-summers-resigns
 
@@ -44,7 +44,7 @@ Also rests on: crimson-2026-summers-resigns
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (8)
+## Sentences on the site that cite this source (9)
 
 **1. /document-releases/**
 
@@ -66,7 +66,7 @@ Also rests on: crimson-2026-summers-resigns
 
 **4. /document-releases/**
 
-> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard had published no finding about him in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).
+> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard had published no finding about him in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026).
 
 - [ ] Supported by the document as written.
 
@@ -82,15 +82,21 @@ Also rests on: crimson-2026-summers-resigns
 
 - [ ] Supported by the document as written.
 
-**7. /harvard-reviews/**
+**7. /document-releases/**
 
-> On 25 February 2026 a Harvard spokesperson said that, “in connection with the ongoing review,” the Dean of the Harvard Kennedy School had accepted Lawrence Summers’s resignation as co-director of a research center there, and that Mr. Summers would retire from his academic and faculty appointments at the end of the academic year. Mr. Summers called the decision “difficult.” Harvard Magazine reported that he had earlier written that he was “deeply ashamed” of his actions and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
+> Harvard had published no findings from its 2025–26 review in the sources searched to 27 December 2026 (latest report: 15 July 2026). Harvard said that Summers’s resignation as co-director of the Mossavar-Rahmani Center had been accepted “in connection with the ongoing review by the University”. Neither that resignation nor any other resignation or leave described above is a finding.
 
 - [ ] Supported by the document as written.
 
-**8. /harvard-reviews/ (Timeline: 25 February 2026)**
+**8. /harvard-reviews/**
 
-> Two actions connected to the review. Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted and that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day.
+> On 25 February 2026 a Harvard spokesperson said that, “in connection with the ongoing review,” the Dean of the Harvard Kennedy School had accepted Lawrence Summers’s resignation as co-director of a research center there. The spokesperson said in addition that Mr. Summers had announced that he would retire from his academic and faculty appointments at the end of the academic year; that sentence, as Harvard Magazine quotes it, does not mention the review. Mr. Summers called his decision to retire “difficult.” Harvard Magazine reported that he had earlier written that he was “deeply ashamed” of his actions and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.”
+
+- [ ] Supported by the document as written.
+
+**9. /harvard-reviews/ (Timeline: 25 February 2026)**
+
+> A resignation, a planned retirement and a paid leave are announced. Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted. It said in addition that he had announced that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes.”
 
 - [ ] Supported by the document as written.
 

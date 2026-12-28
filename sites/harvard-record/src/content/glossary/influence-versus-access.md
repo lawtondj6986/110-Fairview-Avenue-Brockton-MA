@@ -12,7 +12,8 @@ university, and evidence of one is not evidence of the other.
 Access is contact and presence: meetings with the president or leading faculty, invitations to
 private events, visits to laboratories, a seat on an advisory board, a title, a campus office or a
 building pass. Fundraising practice offers access deliberately, as part of cultivation and
-stewardship, and institutions do not regard it as improper. Influence is an effect on decisions:
+stewardship. Whether a particular title, office or building pass was permitted depends on the
+institution's own rules at the time. Influence is an effect on decisions:
 what is researched, who is hired, admitted or honored, how a complaint is handled, what the
 institution says publicly. Policies on academic freedom and gift acceptance are designed to prevent
 donors from having this kind of effect.

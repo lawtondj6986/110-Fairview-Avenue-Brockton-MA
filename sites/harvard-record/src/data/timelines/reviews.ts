@@ -68,9 +68,9 @@ export const reviews: TimelineEvent[] = [
   {
     date: 'March 2021', iso: '2021-03-25',
     title: 'Faculty of Arts and Sciences acts on the report',
-    body: 'The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”',
+    body: 'The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” Harvard Magazine reported in February 2026 that the Faculty lifted the limits on his research and advising in 2023.',
     kind: 'response', state: 'activity',
-    cites: [{ id: 'hm-2021-nowak' }, { id: 'crimson-2021-nowak' }, { id: 'globe-2021-nowak-sanctions' }, { id: 'ihe-2021-nowak-punished' }],
+    cites: [{ id: 'hm-2021-nowak' }, { id: 'crimson-2021-nowak' }, { id: 'globe-2021-nowak-sanctions' }, { id: 'ihe-2021-nowak-punished' }, { id: 'hm-2026-nowak' }],
   },
   {
     date: '4 May 2021', iso: '2021-05-04',
@@ -116,10 +116,10 @@ export const reviews: TimelineEvent[] = [
   },
   {
     date: '25 February 2026', iso: '2026-02-25',
-    title: 'Two actions connected to the review',
-    body: 'Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted and that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day.',
+    title: 'A resignation, a planned retirement and a paid leave are announced',
+    body: 'Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted. It said in addition that he had announced that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes.”',
     kind: 'response', state: 'activity',
-    cites: [{ id: 'hm-2026-summers' }, { id: 'crimson-2026-nowak-leave' }],
+    cites: [{ id: 'hm-2026-summers' }, { id: 'crimson-2026-nowak-leave' }, { id: 'globe-2026-spotlight' }],
   },
   {
     date: '8 April 2026', iso: '2026-04-08',
@@ -173,8 +173,8 @@ export const reviews: TimelineEvent[] = [
   {
     date: '27 December 2026', iso: '2026-12-27',
     title: 'No findings published',
-    body: 'No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 17 June 2026).',
+    body: 'No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 15 July 2026).',
     kind: 'record', state: 'none',
-    cites: [{ id: 'crimson-2026-raskin' }],
+    cites: [{ id: 'crimson-2026-raskin' }, { id: 'globe-2026-hasty-pudding-farkas-nyt' }],
   },
 ];

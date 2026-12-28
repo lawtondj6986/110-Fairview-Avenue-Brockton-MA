@@ -51,9 +51,10 @@ the allegation was made. It is not a source for the truth of the allegation.
 ## Set a source threshold for people
 
 Decide in advance what quality of source a claim about a named living person requires, and hold to
-it. On this site, such a claim needs a primary official record or established reporting that tracks
-the record (grades A1 and A2 on the [methodology page](/methodology/)). Thin or unverified material
-is not used for claims about named people. If the only support for a claim about a person is a
+it. On this site, such a claim rests on a primary official record or established reporting that tracks
+the record (grades A1 and A2 on the [methodology page](/methodology/)) wherever one was found. A few
+ledger rows about a named person rest only on a second-hand account. The ledger grades those B2 and
+labels them second-hand, and the sentence on the page names the outlet that relays the account. If the only support for a claim about a person is a
 single uncorroborated account, the fair course is usually not to publish it.
 
 ## Include denials and responses

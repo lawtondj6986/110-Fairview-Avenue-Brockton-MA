@@ -12,8 +12,8 @@ occurred, lists the legal claims (often called counts or causes of action), and 
 plaintiff wants, such as money damages or a court order. Some state courts call the same document a
 petition.
 
-Filing the complaint and serving it on the defendant starts the case. The defendant must then
-respond, usually with an answer or a motion to dismiss. Complaints are normally public records,
+In federal court, filing the complaint starts the case. Some state rules differ. The complaint must
+then be formally delivered to the defendant, a step called service. The defendant must then respond, usually with an answer or a motion to dismiss. Complaints are normally public records,
 available from the court's docket, and are often the most detailed public account of a dispute at
 its early stage.
 

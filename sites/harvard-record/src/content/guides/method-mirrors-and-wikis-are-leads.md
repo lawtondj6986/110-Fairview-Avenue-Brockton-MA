@@ -84,7 +84,9 @@ not confirm it. Even that should be avoided where a named living person is conce
 repeating an unverified claim still spreads it.
 
 On this site's grading scale, set out on the [methodology page](/methodology/), untraced material is
-at best B2 (thin or unverified), and a factual claim about a named living person needs A1 or A2. In
+at best B2 (thin or unverified), and a factual claim about a named living person rests on an A1 or A2
+source wherever one was found. The few exceptions are second-hand accounts relayed by an established
+outlet, and the ledger labels them second-hand. Unofficial mirrors and wikis are not cited here at all. In
 practice this means that nothing from a mirror or wiki alone can support such a claim.
 
 ## Reference works in general

@@ -10,7 +10,7 @@
 **Original:** https://news.mit.edu/2020/faq-fact-finding-report-jeffrey-epstein-0110  
 **Status:** checked 2026-12-22
 
-**Note on this source:** MIT’s own questions and answers about the Goodwin Procter report. It is not the report, which was not read. Used for the $850,000 total and for MIT’s statement about the “disqualified” coding.
+**Note on this source:** MIT’s own questions and answers about the Goodwin Procter report. It is not the report, which was not read. Used for the $850,000 total, for MIT’s statement about the “disqualified” coding, and for what MIT says of the law firm’s earlier work with it and its experience.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### M-15 · Documented activity · graded A1
 
@@ -46,6 +46,19 @@ Also rests on: tech-2019-ito-resigns
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### M-30 · Documented activity · graded A2
+
+> The Tech reported, of MIT’s faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.”
+
+Caveat that must travel with it: A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The FAQ does not mention the faculty meeting. Nothing else in the article is used. The date is the one printed under the byline.
+
+Also rests on: tech-2019-faculty-meeting, mit-2019-reif-letter-0909
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ### M-33 · Documented activity · graded A2
 
 > MIT Technology Review printed on 12 September 2019 an interview with a former Media Lab fundraiser, who said of the “disqualified” status in MIT’s donor database: “Usually, it just indicates it would be a waste of time for a development officer to pursue this relationship”, and: “From my experience, there wasn’t a ‘banned’ list.” A note in the magazine’s report of 7 September 2019 says that, following publication, it obtained a letter by a former MIT Provost “that confirmed Epstein was not listed as a ‘disqualified’ donor.”
@@ -59,7 +72,7 @@ Also rests on: techreview-2019-09-12-disqualified-interview, techreview-2019-09-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (4)
+## Sentences on the site that cite this source (5)
 
 **1. /comparison/**
 
@@ -73,13 +86,19 @@ Also rests on: techreview-2019-09-12-disqualified-interview, techreview-2019-09-
 
 - [ ] Supported by the document as written.
 
-**3. /comparison/ (What was done with the money; MIT)**
+**3. /donor-pathways/**
+
+> The Tech reported, of the faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.” The article gives no detail of those connections and does not say who raised the concerns. It records no response from the firm or from MIT on the point. A reported concern is not a finding. MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The FAQ does not mention the faculty meeting.
+
+- [ ] Supported by the document as written.
+
+**4. /comparison/ (What was done with the money; MIT)**
 
 > President Reif wrote on 22 August 2019: “we will commit an amount equal to the funds MIT received from any Epstein foundation to an appropriate charity that benefits his victims or other victims of sexual abuse.” He then put the total at approximately $800,000; the review found $850,000. On 27 January 2020 MIT announced that it had selected four nonprofits “to receive gifts totaling $850,000”. MIT’s review of the year, published on 22 December 2020, says: “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”.
 
 - [ ] Supported by the document as written.
 
-**4. /comparison/ (What this column rests on; MIT)**
+**5. /comparison/ (What this column rests on; MIT)**
 
 > Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters of 2019 and 2020 and MIT’s announcements, as published by MIT News; and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.
 

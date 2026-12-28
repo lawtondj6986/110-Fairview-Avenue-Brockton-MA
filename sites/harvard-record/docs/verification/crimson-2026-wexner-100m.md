@@ -22,7 +22,7 @@
 
 > Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
 
-Caveat that must travel with it: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift.
+Caveat that must travel with it: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. The Crimson’s article of July 2026 also says that the Wexner Foundation announced in October 2023 that it was ending its 34-year partnership with the University, and that the foundation said it was doing so over Harvard’s response to the attack on Israel of 7 October 2023 and a student group statement about the violence; the article does not report that decision as related to Epstein.
 
 Also rests on: crimson-2020-wexner-l-brands
 
@@ -79,7 +79,7 @@ Also rests on: crimson-2026-wexner-denaming-rejected
 
 **4. /donors-and-community/**
 
-> The Crimson reports that Epstein served as Wexner’s financial adviser and that Wexner was one of his few publicly known clients until 2007. Wexner has said he ended the relationship in 2007 after learning of allegations of sexual misconduct against Epstein and discovering that Epstein had misappropriated funds from him. The Crimson also reports that Wexner’s lawyers told federal prosecutors in July 2019 that Epstein paid Wexner $100 million in 2008.
+> The Crimson reports that Epstein served as Wexner’s financial adviser and that Wexner was one of his few publicly known clients until 2007. Wexner has said he ended the relationship in 2007 after learning of allegations of sexual misconduct against Epstein and discovering that Epstein had misappropriated funds from him. The Crimson also reports that in a 2019 letter Wexner said Epstein “misappropriated vast sums of money from me and my family”, and that Wexner’s lawyers told federal prosecutors in July 2019 that Epstein paid Wexner $100 million in 2008. A Crimson article of June 2026 gives the lawyers’ account as being that the payment was made “to even the till.”
 
 - [ ] Supported by the document as written.
 

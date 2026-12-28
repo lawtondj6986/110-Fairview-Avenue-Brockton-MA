@@ -26,7 +26,7 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-An independent Jewish student centre at Harvard whose former leaders approached Epstein for donations.
+An independent Jewish student centre at Harvard whose former leaders, the Crimson reported from Justice Department emails, solicited donations from Epstein in 2010 and 2011.
 
 ## What the site says
 
@@ -36,11 +36,11 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> Hillel’s records and the plaque were not seen. Of the 2010 and 2011 solicitations, the reporting does not say a gift resulted. Those involved are no longer affiliated with Hillel.
+> Hillel’s records and the plaque were not seen. Of the 2010 and 2011 solicitations, the reporting does not say a gift resulted. Its executive director said in 2026 that those involved had not been affiliated with Hillel “for over a decade.”
 
 It records this response from you:
 
-> “We regret that anyone associated with our organization contacted Mr. Epstein during the years in question, and in the intervening years Harvard Hillel has revised our ethics standards to prohibit interactions of this nature.” Of the building, its executive director wrote in 2019 that the $50,000 was given “long before his criminal activities became known,”. The Crimson reported that he did not respond to questions about whether Hillel planned to return or review the donations. The Boston Globe wrote in July 2019: “Hillel did not respond to repeated requests for comment.”
+> Of the solicitations of 2010 and 2011, its executive director said in a statement the Crimson reported in February 2026: “We regret that anyone associated with our organization contacted Mr. Epstein during the years in question, and in the intervening years Harvard Hillel has revised our ethics standards to prohibit interactions of this nature.” Of the building, its executive director wrote in 2019 that the $50,000 was given “long before his criminal activities became known,”. The Crimson reported that he did not respond to questions about whether Hillel planned to return or review the donations. The Boston Globe wrote in July 2019: “Hillel did not respond to repeated requests for comment.”
 
 ## The individual statements and their sources
 

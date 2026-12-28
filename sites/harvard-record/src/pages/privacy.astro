@@ -21,7 +21,18 @@ import { site } from '../config';
   <h2 id="search">Search</h2>
   <p>
     The search page works entirely in your browser. What you type is matched against an index file downloaded from
-    this site and is not sent anywhere.
+    this site and is not sent anywhere. The search box on the “Page not found” page is different: it opens the search
+    page with your words in the page address, so they reach the hosting provider as part of the page requested. The
+    filter boxes on list pages, such as the claim ledger and the source register, work in your browser but also put
+    your words in the page address. They can then reach the hosting provider, for example if that address is loaded
+    again, if someone opens a copy of it, or when you follow a link from it to another page of this site.
+  </p>
+
+  <h2 id="tools">Tools</h2>
+  <p>
+    The answers you give in the tools stay in your browser. Some tools offer a box marked “Remember my answers on this
+    device”. If you tick it, your answers are kept in this browser’s local storage until you untick it or clear your
+    answers.
   </p>
 
   <h2 id="email">If you write to us</h2>

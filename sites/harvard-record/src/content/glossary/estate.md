@@ -20,6 +20,7 @@ set up a claims program to resolve many similar claims outside court. Criminal p
 contrast, ends with the defendant's death.
 
 A suit against an estate seeks recovery from the assets the person left, not from the heirs or the
-representative personally. A payment by an estate is a settlement like any other and usually
-includes no admission. Since the deceased person cannot answer, allegations first made after death
+representative personally. A payment by an estate may follow a settlement, a claims program or
+a court judgment. A settlement by an estate, like any other, usually includes no admission, so read
+its terms. Since the deceased person cannot answer, allegations first made after death
 should be reported with particular care about their status.

@@ -174,7 +174,7 @@ Also rests on: tech-2019-10-03-student-forum
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (27)
+## Sentences on the site that cite this source (28)
 
 **1. /comparison/**
 
@@ -194,145 +194,151 @@ Also rests on: tech-2019-10-03-student-forum
 
 - [ ] Supported by the document as written.
 
-**4. /donor-pathways/**
+**4. /comparison/**
 
-> MIT’s news release says the 2020 review of MIT found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, nine of them after his 2008 conviction.
+> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on Epstein’s claim that he arranged two gifts to MIT. The Tech wrote that the 2020 report left many questions about that claim unanswered; MIT’s news release says the review did not find evidence to support it. The Crimson described Harvard’s second review as ongoing on 17 June 2026. The latest report on it read for this page is an article of The New York Times that the Boston Globe republished on 15 July 2026; it says that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.”
 
 - [ ] Supported by the document as written.
 
 **5. /donor-pathways/**
 
-> The same release says the review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
+> MIT’s news release says the 2020 review of MIT found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, nine of them after his 2008 conviction.
 
 - [ ] Supported by the document as written.
 
 **6. /donor-pathways/**
 
-> The cover letter names no donor. The report does. It lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, and refers to Mr Black’s $2 million gift to support Professor Church’s work. Leon Black is a co-founder of the private equity firm Apollo Global Management. The report describes him as “a Harvard alumnus and donor in other respects to Harvard”.
+> The same release says the review found that no senior team member violated any law, breached any MIT policy or acted for personal gain in connection with Epstein’s donations, and that certain senior team members made significant mistakes of judgment in accepting them.
 
 - [ ] Supported by the document as written.
 
 **7. /donor-pathways/**
 
-> On 10 January 2020 the Massachusetts Institute of Technology published the findings of a review by the law firm Goodwin Procter. According to MIT’s news release, Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017. The earliest was $100,000 in 2002. The other nine were all made after his 2008 conviction and included $525,000 to the MIT Media Lab and $225,000 to support the work of Seth Lloyd, a professor of mechanical engineering. The Media Lab turned down a further $25,000 that Epstein offered in February 2019.
+> The cover letter names no donor. The report does. It lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2,000,000 on 22 November 2011, $4,000,000 on 29 December 2014 and $1,000,000 on 30 October 2015, and refers to Mr Black’s $2 million gift to support Professor Church’s work. Leon Black is a co-founder of the private equity firm Apollo Global Management. The report describes him as “a Harvard alumnus and donor in other respects to Harvard”.
 
 - [ ] Supported by the document as written.
 
 **8. /donor-pathways/**
 
-> MIT’s president wrote to the MIT community on 9 September 2019: “Last Saturday, we retained the law firm Goodwin Procter to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” That Saturday was 7 September 2019. He wrote that the firm had been asked “to explore all donations received by MIT, both those that came directly from Jeffrey Epstein and his associated foundations, and any donations that may have been received at the direction of Jeffrey Epstein”, and that the investigation would also cover “who at MIT may have been aware of the donations.” The firm was to report to him and to the Executive Committee of the MIT Corporation. He called the work “this independent investigation”, and wrote that it “will take time, on the order of a month.” MIT News, which is MIT’s own news office, reported on 31 October 2019 that the firm had told the Executive Committee that its work in conducting interviews and reviewing documents “is nearly complete”. MIT published the findings on 10 January 2020.
+> On 10 January 2020 the Massachusetts Institute of Technology published the findings of a review by the law firm Goodwin Procter. According to MIT’s news release, Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017. The earliest was $100,000 in 2002. The other nine were all made after his 2008 conviction and included $525,000 to the MIT Media Lab and $225,000 to support the work of Seth Lloyd, a professor of mechanical engineering. The Media Lab turned down a further $25,000 that Epstein offered in February 2019.
 
 - [ ] Supported by the document as written.
 
 **9. /donor-pathways/**
 
-> The review concluded that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. It found that three vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender. MIT then had no policy on controversial gifts. The three approved later gifts under an informal framework of their own, which, in the report’s words, required “that such donations remain relatively small and unpublicized.” MIT Technology Review described the conditions as anonymity and no publicity by Epstein. MIT News wrote on 10 February 2022, in its article on the decision of the president, L. Rafael Reif, to step down, that “an independent review of the matter concluded that Reif was not involved in approving MIT’s decision to accept the Epstein donations.” MIT’s news release of 10 January 2020 says that a statement by the Executive Committee of the MIT Corporation affirmed the Executive Committee’s “full confidence in [President Reif’s] leadership of MIT.”; the square brackets are MIT’s. The Tech reported on 3 October 2019 that he told a forum of students: “I want to begin by saying, with my whole heart, that I am deeply sorry for the actions I took and failed to take that have been part of bringing this trouble to all of you, the students of MIT,”; the quotation begins part of the way through his sentence.
+> MIT’s president wrote to the MIT community on 9 September 2019: “Last Saturday, we retained the law firm Goodwin Procter to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” That Saturday was 7 September 2019. He wrote that the firm had been asked “to explore all donations received by MIT, both those that came directly from Jeffrey Epstein and his associated foundations, and any donations that may have been received at the direction of Jeffrey Epstein”, and that the investigation would also cover “who at MIT may have been aware of the donations.” The firm was to report to him and to the Executive Committee of the MIT Corporation. He called the work “this independent investigation”, and wrote that it “will take time, on the order of a month.” MIT News, which is MIT’s own news office, reported on 31 October 2019 that the firm had told the Executive Committee that its work in conducting interviews and reviewing documents “is nearly complete”. MIT published the findings on 10 January 2020.
 
 - [ ] Supported by the document as written.
 
 **10. /donor-pathways/**
 
-> The release quotes two findings about those officials side by side. The first: “We find that no Senior Team member violated any law, breached any MIT policy, or acted in pursuit of personal gain in connection with Epstein’s donations.” The second: “Certain Senior Team members, however, made significant mistakes of judgment in deciding to accept Epstein’s post-conviction donations.” The report says the three vice presidents were “acting in good faith”. It also says that, because MIT had no policy at the time, the decision “cannot be judged to be a policy violation”, and that it “was the result of collective and significant errors in judgment that resulted in serious damage to the MIT community.”
+> The review concluded that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. It found that three vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender. MIT then had no policy on controversial gifts. The three approved later gifts under an informal framework of their own, which, in the report’s words, required “that such donations remain relatively small and unpublicized.” MIT Technology Review described the conditions as anonymity and no publicity by Epstein. MIT News wrote on 10 February 2022, in its article on the decision of the president, L. Rafael Reif, to step down, that “an independent review of the matter concluded that Reif was not involved in approving MIT’s decision to accept the Epstein donations.” MIT’s news release of 10 January 2020 says that a statement by the Executive Committee of the MIT Corporation affirmed the Executive Committee’s “full confidence in [President Reif’s] leadership of MIT.”; the square brackets are MIT’s. The Tech reported on 3 October 2019 that he told a forum of students: “I want to begin by saying, with my whole heart, that I am deeply sorry for the actions I took and failed to take that have been part of bringing this trouble to all of you, the students of MIT,”; the quotation begins part of the way through his sentence.
 
 - [ ] Supported by the document as written.
 
 **11. /donor-pathways/**
 
-> Epstein visited MIT nine times between 2013 and 2017. The release says the visits were unknown to any member of MIT’s senior leadership, and that the visits and all the gifts made after the conviction “were driven by either former Media Lab director Joi Ito or professor of mechanical engineering Seth Lloyd, and not by the MIT administration or the Office of Resource Development.”
+> The release quotes two findings about those officials side by side. The first: “We find that no Senior Team member violated any law, breached any MIT policy, or acted in pursuit of personal gain in connection with Epstein’s donations.” The second: “Certain Senior Team members, however, made significant mistakes of judgment in deciding to accept Epstein’s post-conviction donations.” The report says the three vice presidents were “acting in good faith”. It also says that, because MIT had no policy at the time, the decision “cannot be judged to be a policy violation”, and that it “was the result of collective and significant errors in judgment that resulted in serious damage to the MIT community.”
 
 - [ ] Supported by the document as written.
 
 **12. /donor-pathways/**
 
-> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” On 15 August 2019, before he resigned, he had released an apology. The Tech reported that he wrote: “In all of my interactions with Epstein, I was never involved in, never heard him talk about, and never saw any evidence of the horrific acts that he was accused of. That said, I take full responsibility for my error in judgment.” The Tech also reported that Epstein had invested in several of Mr Ito’s technology startup investment funds “with Ito’s permission”, and wrote: “Epstein’s investments in Ito’s funds will be returned, Ito wrote.” The sources read do not say whether they were returned. MIT’s director of media relations declined to give The Tech further details of Epstein’s donation to MIT, and wrote that the MIT News Office “does not typically comment on the details of gifts or gift agreements.” The apology itself was not read. MIT Technology Review reported that at a meeting at the Media Lab on 4 September 2019 he “said he did not make the decision to accept Epstein’s funding on his own, but had asked many advisors to weigh in and had received a full due-diligence review from the university.” That is the magazine’s paraphrase of his own account, not a finding. The magazine quoted him at the same meeting: “I’m part of the problem when I thought I was part of the solution,”. The Tech, reporting his resignation on 7 September 2019, quoted his email to the Media Lab: “I want to thank you for … allowing me begin to try to make amends,”; the omission is The Tech’s. He declined The Tech’s requests for further comment for its article of 21 August 2019, and did not immediately respond to requests for comment from The Tech or from MIT Technology Review on 7 September 2019. The Crimson reported in January 2020 that he “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”; neither article says which Harvard school the appointment was in or when it ended, and neither records a comment from him. The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse. A pledge is not a gift. MIT announced on 27 January 2020 that it had selected four nonprofits to receive gifts totalling $850,000, and its review of the year, published that December, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”. These are MIT’s own statements.
+> Epstein visited MIT nine times between 2013 and 2017. The release says the visits were unknown to any member of MIT’s senior leadership, and that the visits and all the gifts made after the conviction “were driven by either former Media Lab director Joi Ito or professor of mechanical engineering Seth Lloyd, and not by the MIT administration or the Office of Resource Development.”
 
 - [ ] Supported by the document as written.
 
 **13. /donor-pathways/**
 
-> Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he “purposefully decided not to alert” MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was placed on paid administrative leave when the findings were published. The release records that he apologised to the survivors of Epstein’s abuse and pledged to give an amount matching his Epstein funding to charities for survivors of sexual abuse. Professor Lloyd disputed the finding. The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT knew the donor was Epstein and approved the donation with that knowledge. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” that the findings were consistent with the evidence. The post itself was not read. Inside Higher Ed printed the clause about the money in full: the “accusation that I accepted money from Epstein is true and I stand by my previous apology for this lapse of judgment, which will continue to weigh on my conscience for the rest of my life.” It quoted him as writing that the report implies “that in my written apology, and in my expressions of regret I have ‘conceded’ to breaching ‘professional duties’ owed to MIT. I made no such concession.” The Tech reported that he wrote that at the time he was “unaware” of MIT’s arrangement to accept Epstein’s money anonymously. Inside Higher Ed wrote that he “did not provide immediate comment on the findings”, and The Tech had written on 15 August 2019: “Lloyd did not respond to The Tech’s request for comment.”
+> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” On 15 August 2019, before he resigned, he had released an apology. The Tech reported that he wrote: “In all of my interactions with Epstein, I was never involved in, never heard him talk about, and never saw any evidence of the horrific acts that he was accused of. That said, I take full responsibility for my error in judgment.” The Tech also reported that Epstein had invested in several of Mr Ito’s technology startup investment funds “with Ito’s permission”, and wrote: “Epstein’s investments in Ito’s funds will be returned, Ito wrote.” The sources read do not say whether they were returned. MIT’s director of media relations declined to give The Tech further details of Epstein’s donation to MIT, and wrote that the MIT News Office “does not typically comment on the details of gifts or gift agreements.” The apology itself was not read. MIT Technology Review reported that at a meeting at the Media Lab on 4 September 2019 he “said he did not make the decision to accept Epstein’s funding on his own, but had asked many advisors to weigh in and had received a full due-diligence review from the university.” That is the magazine’s paraphrase of his own account, not a finding. The magazine quoted him at the same meeting: “I’m part of the problem when I thought I was part of the solution,”. The Tech, reporting his resignation on 7 September 2019, quoted his email to the Media Lab: “I want to thank you for … allowing me begin to try to make amends,”; the omission is The Tech’s. He declined The Tech’s requests for further comment for its article of 21 August 2019, and did not immediately respond to requests for comment from The Tech or from MIT Technology Review on 7 September 2019. The Crimson reported in January 2020 that he “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”; neither article says which Harvard school the appointment was in or when it ended, and neither records a comment from him. The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse. A pledge is not a gift. MIT announced on 27 January 2020 that it had selected four nonprofits to receive gifts totalling $850,000, and its review of the year, published that December, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”. These are MIT’s own statements.
 
 - [ ] Supported by the document as written.
 
 **14. /donor-pathways/**
 
-> The release says that in 2014 Epstein said he had arranged an anonymous $2 million gift to the Media Lab from Bill Gates and an anonymous $5 million gift from Mr Black. According to the release, Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” It quotes the report: “We did not find any evidence that the money donated by Gates or Black actually was Epstein’s money”. MIT Technology Review reported that the investigators repeated a denial by the Gates Foundation and were not able to reach Mr Black’s representatives. MIT Technology Review had reported on 7 September 2019 that a spokesperson for Mr Gates said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker that was not read: “A spokesperson for Gates denied that Epstein directed his donations, the article said.” MIT Technology Review wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.”
+> Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he “purposefully decided not to alert” MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was placed on paid administrative leave when the findings were published. The release records that he apologised to the survivors of Epstein’s abuse and pledged to give an amount matching his Epstein funding to charities for survivors of sexual abuse. Professor Lloyd disputed the finding. The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT knew the donor was Epstein and approved the donation with that knowledge. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” that the findings were consistent with the evidence. The post itself was not read. Inside Higher Ed printed the clause about the money in full: the “accusation that I accepted money from Epstein is true and I stand by my previous apology for this lapse of judgment, which will continue to weigh on my conscience for the rest of my life.” It quoted him as writing that the report implies “that in my written apology, and in my expressions of regret I have ‘conceded’ to breaching ‘professional duties’ owed to MIT. I made no such concession.” The Tech reported that he wrote that at the time he was “unaware” of MIT’s arrangement to accept Epstein’s money anonymously. Inside Higher Ed wrote that he “did not provide immediate comment on the findings”, and The Tech had written on 15 August 2019: “Lloyd did not respond to The Tech’s request for comment.”
 
 - [ ] Supported by the document as written.
 
 **15. /donor-pathways/**
 
-> Both reviews found that no written policy covered the situation. Harvard’s General Counsel recommended more formal communication of decisions to refuse a donor and a wider remit for the Gift Policy Committee. At MIT the Executive Committee of the Corporation made recommendations, and the president listed policies and processes for decisions about controversial donors first among five requirements for action. MIT News wrote on 10 February 2022 that the recommendations of two committees on MIT’s external engagements and on gifts “are now being implemented”. What the sources read say about how far they were carried out is in the comparison table . Whether those changes are sufficient is a judgement this site leaves to the reader.
+> The release says that in 2014 Epstein said he had arranged an anonymous $2 million gift to the Media Lab from Bill Gates and an anonymous $5 million gift from Mr Black. According to the release, Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” It quotes the report: “We did not find any evidence that the money donated by Gates or Black actually was Epstein’s money”. MIT Technology Review reported that the investigators repeated a denial by the Gates Foundation and were not able to reach Mr Black’s representatives. MIT Technology Review had reported on 7 September 2019 that a spokesperson for Mr Gates said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker that was not read: “A spokesperson for Gates denied that Epstein directed his donations, the article said.” MIT Technology Review wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.”
 
 - [ ] Supported by the document as written.
 
 **16. /donor-pathways/**
 
-> The documents read do not show that any gift from an introduced donor was Epstein’s own money. Harvard’s report says its review did not reveal anything to establish that, and prints the donors’ statements that the money was theirs. MIT’s review found no evidence that the Gates or Black gifts were his money.
+> Both reviews found that no written policy covered the situation. Harvard’s General Counsel recommended more formal communication of decisions to refuse a donor and a wider remit for the Gift Policy Committee. At MIT the Executive Committee of the Corporation made recommendations, and the president listed policies and processes for decisions about controversial donors first among five requirements for action. MIT News wrote on 10 February 2022 that the recommendations of two committees on MIT’s external engagements and on gifts “are now being implemented”. What the sources read say about how far they were carried out is in the comparison table . Whether those changes are sufficient is a judgement this site leaves to the reader.
 
 - [ ] Supported by the document as written.
 
 **17. /donor-pathways/**
 
-> Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and is cited here by page. The President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, is cited for the letter’s own wording. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020. Letters and remarks of MIT’s president are cited as MIT News published them. Reporting by The Tech, MIT’s student newspaper, is attributed to it wherever it is used.
+> The documents read do not show that any gift from an introduced donor was Epstein’s own money. Harvard’s report says its review did not reveal anything to establish that, and prints the donors’ statements that the money was theirs. MIT’s review found no evidence that the Gates or Black gifts were his money.
 
 - [ ] Supported by the document as written.
 
-**18. /**
+**18. /donor-pathways/**
 
-> MIT’s news release on its 2020 review says the review found ten gifts from Epstein totalling $850,000, nine of them after the 2008 conviction; the report itself was not read for this site.
+> Harvard’s 2020 report was read in full on 22 December 2026, in the copy posted by the Boston Globe, and is cited here by page. The President’s message of 1 May 2020, which reproduces the General Counsel’s cover letter, is cited for the letter’s own wording. For MIT, the page rests on MIT’s news release about the Goodwin Procter report, not on the report itself, and on the Provost’s letter of 18 December 2020. Letters and remarks of MIT’s president are cited as MIT News published them. Reporting by The Tech, MIT’s student newspaper, is attributed to it wherever it is used.
 
 - [ ] Supported by the document as written.
 
 **19. /**
 
+> MIT’s news release on its 2020 review says the review found ten gifts from Epstein totalling $850,000, nine of them after the 2008 conviction; the report itself was not read for this site.
+
+- [ ] Supported by the document as written.
+
+**20. /**
+
 > Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s news release says the review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
 
 - [ ] Supported by the document as written.
 
-**20. /comparison/ (Epstein’s gifts before the 2008 conviction; MIT)**
+**21. /comparison/ (Epstein’s gifts before the 2008 conviction; MIT)**
 
 > One gift of $100,000 in 2002, the earliest of ten gifts totalling $850,000.
 
 - [ ] Supported by the document as written.
 
-**21. /comparison/ (Epstein’s own money after the conviction; MIT)**
+**22. /comparison/ (Epstein’s own money after the conviction; MIT)**
 
 > Nine gifts, including $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work. The Media Lab turned down a further $25,000 in February 2019. The Media Lab’s director and Professor Lloyd both apologised; Professor Lloyd disputed the review’s finding about him (see the row “Institutional finding”).
 
 - [ ] Supported by the document as written.
 
-**22. /comparison/ (Gifts from other donors; MIT)**
+**23. /comparison/ (Gifts from other donors; MIT)**
 
-> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The release says the 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
+> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The release says the 2020 review “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals”, and quotes the report as finding no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
 
 - [ ] Supported by the document as written.
 
-**23. /comparison/ (Access; MIT)**
+**24. /comparison/ (Access; MIT)**
 
 > Nine campus visits between 2013 and 2017, driven by the Media Lab’s director or by Professor Lloyd and unknown to MIT’s senior leadership, by MIT’s news release. Both apologised; Professor Lloyd disputed the review’s finding about him (see the row “Institutional finding”).
 
 - [ ] Supported by the document as written.
 
-**24. /comparison/ (Who inside the institution knew; MIT)**
+**25. /comparison/ (Who inside the institution knew; MIT)**
 
 > Three vice presidents knew of his gifts to the Media Lab and of his conviction from 2013. MIT’s news release says the review concluded that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. The president, L. Rafael Reif, had written on 12 September 2019 that investigators had found a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd: “I apparently signed this letter on August 16, 2012, about six weeks into my presidency. Although I do not recall it, it does bear my signature.” He also wrote that “Epstein gifts were discussed at at least one of MIT’s regular senior team meetings, and I was present”, that “we could and should have asked more questions about Jeffrey Epstein”, and: “I take responsibility for those errors.” MIT’s news release of January 2020 quotes the report on the 2012 letter: “There is no evidence that President Reif, or anyone else involved in sending the Presidential Acknowledgement letter in 2012, had any knowledge that Epstein had a criminal record or was controversial in any way”. In remarks prepared for the faculty meeting of 18 September 2019 he said of the 2012 letter: “I did not recognize the name, and I sign many standard thank-you letters every week.” Of the last of his letters to the community he said that readers had understood him “to be trying to distance myself from responsibility for the events and decisions involved”, and: “I especially regret that, since it is the opposite of what I intended.” MIT News, which is MIT’s own news office, wrote on 10 February 2022 that “an independent review of the matter concluded that Reif was not involved in approving MIT’s decision to accept the Epstein donations.”
 
 - [ ] Supported by the document as written.
 
-**25. /comparison/ (Institutional finding; MIT)**
+**26. /comparison/ (Institutional finding; MIT)**
 
 > No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. These are the report’s words as MIT’s news release quotes them. The release says the report concluded that Professor Lloyd “purposefully failed to inform MIT” that Epstein, a convicted sex offender, was the source of the 2012 gifts. Professor Lloyd disputed that in January 2020: The Tech and Inside Higher Ed reported that he wrote that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT “knew that the donor was Epstein and fully approved the donation with this knowledge”. The lawyers who led the investigation replied that they were “fully confident the findings in the Report are consistent with the evidence and information that we collected”. In December 2020 a majority of a faculty panel found that he violated two policies over the 2012 gifts by failing to tell MIT that Epstein was a convicted sex offender; a minority could not conclude either way. The panel did not find that he tried to circumvent MIT’s vetting or sought to conceal the donor’s name.
 
 - [ ] Supported by the document as written.
 
-**26. /comparison/ (Institutional response; MIT)**
+**27. /comparison/ (Institutional response; MIT)**
 
 > Joi Ito, the Media Lab’s director, resigned on 7 September 2019 “as Director of the Media Lab and as a professor and employee of the Institute”, in President Reif’s words. The Tech reported on 26 September 2019 that President Reif said in an interview that the investigation MIT had commissioned from the law firm Goodwin Procter was expected to take about six weeks; The Tech wrote in the same article that the firm declined its request for comment. In the same interview President Reif said: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.” President Reif wrote on 10 January 2020 that he had placed a senior faculty member, whom his letter does not name, on leave; MIT’s news release of that day names Professor Lloyd and calls it paid administrative leave. The Tech reported on 13 February 2020 that the head of the physics department had suspended Professor Lloyd’s secondary appointment in physics until a final decision, quoting an email of 4 February; the sources read do not say whether it was restored. In December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022”; the same article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. That article records no comment from him. Mr Ito and Professor Lloyd both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT on a new review.
 
 - [ ] Supported by the document as written.
 
-**27. /comparison/ (What this column rests on; MIT)**
+**28. /comparison/ (What this column rests on; MIT)**
 
 > Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters of 2019 and 2020 and MIT’s announcements, as published by MIT News; and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.
 

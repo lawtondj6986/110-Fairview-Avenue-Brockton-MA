@@ -35,7 +35,7 @@ Also rests on: globe-2026-spotlight
 
 ### H-18 · Documented activity · graded A2
 
-> On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted and that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.
+> On 25 February 2026 Harvard said that, in connection with the ongoing review, Lawrence Summers’s resignation as co-director of a Kennedy School center had been accepted, and added that he had announced that he would retire at the end of the academic year; the same week the Faculty of Arts and Sciences placed Professor Martin Nowak on paid leave and opened a formal investigation.
 
 Caveat that must travel with it: Neither is a published finding. The investigation of Professor Nowak is open; he did not immediately respond to the Crimson. In a statement to the Boston Globe, in its article of 25 February 2026, he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” Mr. Summers called his decision “difficult” and had said he was “deeply ashamed.”
 
@@ -50,7 +50,7 @@ Also rests on: hm-2026-summers, globe-2026-spotlight
 
 > On 25 February 2026 Professor Nowak was placed on paid administrative leave a second time, and Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether he violated Faculty or University policies or standards of professional conduct.
 
-Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) places the leave on the day after the Summers announcement of 25 February 2026. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).
+Caveat that must travel with it: An investigation, not a finding; he is not accused of a crime and the reasons are undisclosed. The congressional letter of 17 June 2026 (row H-20) dates the leave one day later. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes”. No outcome appears in the sources searched to 27 December 2026 (latest report: 9 October 2026; H-27).
 
 Also rests on: hm-2026-nowak, globe-2026-spotlight, raskin-2026
 
@@ -76,7 +76,7 @@ Also rests on: crimson-2026-cafh-investigations
 
 **1. /harvard-reviews/**
 
-> On the same day, 25 February 2026, the Crimson reported that Harvard had placed Professor Martin Nowak on paid administrative leave, and that the Dean of the Faculty of Arts and Sciences had written that the Faculty would conduct a formal investigation into whether he had violated Faculty or University policies or standards of professional conduct. That is an open investigation, not a finding. Professor Nowak did not immediately respond to the Crimson’s request for comment for that article. A Crimson article of 9 October 2026, on another subject, described the leave as “pending an investigation into his Epstein ties” and reported no outcome. No outcome is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). See the Program for Evolutionary Dynamics page.
+> On the same day, 25 February 2026, the Crimson reported that Harvard had placed Professor Martin Nowak on paid administrative leave, and that the Dean of the Faculty of Arts and Sciences had written that the Faculty would conduct a formal investigation into whether he had violated Faculty or University policies or standards of professional conduct. That is an open investigation, not a finding. Professor Nowak did not immediately respond to the Crimson’s request for comment for that article. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes,” and “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” A Crimson article of 9 October 2026, on another subject, described the leave as “pending an investigation into his Epstein ties” and reported no outcome. No outcome is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). See the Program for Evolutionary Dynamics page.
 
 - [ ] Supported by the document as written.
 
@@ -112,7 +112,7 @@ Also rests on: crimson-2026-cafh-investigations
 
 **7. /harvard-reviews/ (Timeline: 25 February 2026)**
 
-> Two actions connected to the review. Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted and that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day.
+> A resignation, a planned retirement and a paid leave are announced. Harvard said that, “in connection with the ongoing review,” Lawrence Summers’s resignation from a Kennedy School post had been accepted. It said in addition that he had announced that he would retire at the end of the academic year. The Faculty of Arts and Sciences placed Professor Nowak on paid leave and opened a formal investigation. Neither is a published finding of the review. Professor Nowak did not immediately respond to the Crimson’s request for comment that day; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes.”
 
 - [ ] Supported by the document as written.
 

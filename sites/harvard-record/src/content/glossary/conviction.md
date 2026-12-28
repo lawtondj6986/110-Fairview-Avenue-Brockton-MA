@@ -2,7 +2,7 @@
 term: "Conviction"
 short: "A court's formal determination that a person is guilty of a crime, following a guilty plea, a no contest plea, or a guilty verdict at trial."
 category: "Legal procedure"
-aliases: ["convicted", "guilty verdict", "acquittal"]
+aliases: ["convicted", "guilty verdict"]
 related: ["plea-agreement", "indictment", "sex-offender-registration", "burden-of-proof", "finding-vs-allegation"]
 ---
 

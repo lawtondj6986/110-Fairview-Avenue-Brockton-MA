@@ -23,5 +23,7 @@ where most state statutes define sexual offenses through force, threat, incapaci
 consent in terms that differ from campus policy. Conduct can therefore violate a college policy
 without being a crime.
 
-Affirmative consent defines what must be shown. It does not shift the burden of proof onto the
-accused, which remains with the institution under the applicable standard of evidence.
+Affirmative consent defines what must be shown. It is not in itself a rule about who must prove
+it. In a Title IX grievance process for sexual harassment, the federal regulation (34 C.F.R.
+§ 106.45, as it read in December 2026) places the burden of proof on the institution and not on the
+parties. Other campus proceedings follow the institution's own rules.

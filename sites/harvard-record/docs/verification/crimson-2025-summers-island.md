@@ -31,7 +31,7 @@ Caveat that must travel with it: The spokesperson said the trip “was long befo
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /before-2008/**
 
@@ -48,6 +48,12 @@ Caveat that must travel with it: The spokesperson said the trip “was long befo
 **3. /document-releases/**
 
 > Contacts between Summers and Epstein before 2008, including flights and a visit to Epstein’s island in December 2005 that a spokesperson for Summers confirmed to the Crimson in November 2025 and described as “a brief visit of less than a day,” are covered at Before 2008 .
+
+- [ ] Supported by the document as written.
+
+**4. /ghislaine-maxwell/**
+
+> The Crimson reported in November 2025, in an article that does not mention the interview, that publicly available flight logs list Mr Summers and Maxwell among the passengers on a flight on Epstein’s plane on 21 December 2005. His spokesperson told the Crimson that the trip that month included “a brief visit of less than a day to Mr. Epstein’s island” and that December 2005 “was long before Mr. Epstein was arrested for the first time”. The spokesperson’s statement, as the Crimson quotes it, does not mention Maxwell. The logs were not read for this site. A listing on a flight is not evidence of wrongdoing.
 
 - [ ] Supported by the document as written.
 

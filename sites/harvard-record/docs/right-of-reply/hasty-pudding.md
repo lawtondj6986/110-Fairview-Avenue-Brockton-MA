@@ -36,7 +36,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> Harvard’s 2020 report mentions it once, in a footnote recording a $50,000 gift in 2016 from an Epstein foundation and saying that this was not a gift to Harvard and that the review did not examine it (p. 10, footnote 6). The recipients, amounts and dates of those redirected donations have not been published, beyond one $50,000 donation to Girls Educational and Mentoring Services announced on 7 October 2019.
+> Harvard’s 2020 report mentions it once, in a footnote recording a $50,000 gift in 2016 from an Epstein foundation and saying that this was not a gift to Harvard and that the review did not examine it (p. 10, footnote 6). The Crimson reported in November 2025 that the Institute’s chair wrote that the donations of 2018 and 2019 had also been redirected, that he declined to provide documentation or to identify the charities that received the funds, and that he supplied an undated list of the Institute’s charitable donations, which he wrote was not exhaustive but included “the redirection of contributions received” from Epstein. It reported in February 2026 that the graduate board “did not identify specific nonprofits, amounts, or dates associated with any additional donations” beyond the $50,000 donation to Girls Educational and Mentoring Services announced on 7 October 2019.
 
 It records this response from you:
 

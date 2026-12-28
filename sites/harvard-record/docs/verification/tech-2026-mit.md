@@ -35,7 +35,7 @@ Caveat that must travel with it: The Tech’s hedges are kept. It records no new
 
 **1. /comparison/**
 
-> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on a question that MIT’s review left open. Harvard’s second review was still described as ongoing on 17 June 2026, the date of the latest report on it read for this page.
+> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on Epstein’s claim that he arranged two gifts to MIT. The Tech wrote that the 2020 report left many questions about that claim unanswered; MIT’s news release says the review did not find evidence to support it. The Crimson described Harvard’s second review as ongoing on 17 June 2026. The latest report on it read for this page is an article of The New York Times that the Boston Globe republished on 15 July 2026; it says that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.”
 
 - [ ] Supported by the document as written.
 
@@ -47,7 +47,7 @@ Caveat that must travel with it: The Tech’s hedges are kept. It records no new
 
 **3. /comparison/ (Gifts from other donors; MIT)**
 
-> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The release says the 2020 review found no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
+> MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The release says the 2020 review “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals”, and quotes the report as finding no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
 
 - [ ] Supported by the document as written.
 

@@ -28,7 +28,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-5. The Internal Revenue Service's instructions for the 2025 Form 990, as they read in December 2026, state one exception: compensation in Part VII "must be reported for the calendar year ending with or within the organization's tax year." Check the current text.
+5. The Internal Revenue Service's instructions for the 2025 Form 990, as they read in December 2026, state some exceptions.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

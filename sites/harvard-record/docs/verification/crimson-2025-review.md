@@ -63,7 +63,7 @@ Also rests on: crimson-2026-probe, hm-2026-probe
 
 > The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.
 
-Caveat that must travel with it: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16. The articles record no response from Mr Black on this gift and do not say whether he was asked.
+Caveat that must travel with it: The articles do not say whether the gift went to Harvard or to the nonprofit that produces her series. Professor New did not respond to the Crimson’s requests for comment for its article of 11 December 2025, and neither did a University spokesperson. Her other statements are at N-16. The two Crimson articles record no response from Mr Black on this gift and do not say whether he was asked; the Boston Globe’s article of 18 November 2025 about the gift (cited at N-16) says that a spokesperson for him declined to comment.
 
 Also rests on: crimson-2025-poetry
 
@@ -114,7 +114,7 @@ Also rests on: hm-2025-in-the-news, harvard-2020-report
 
 **3. /document-releases/**
 
-> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard had published no finding about him in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).
+> The sentence of Harvard’s 18 November 2025 statement that the Crimson quoted did not name Summers; the Crimson reported that the spokesperson confirmed the review would cover his connections with Epstein. It said: “the University is conducting a review of information concerning individuals at Harvard included in the newly released Jeffrey Epstein documents to evaluate what actions may be warranted.” On 25 February 2026 a Harvard spokesperson wrote that “in connection with the ongoing review by the University of documents related to Jeffrey Epstein that were recently released by the government,” the Kennedy School’s dean “has accepted Professor Lawrence H. Summers’s resignation from his leadership position as co-director of the Mossavar-Rahmani Center for Business and Government,” and that “Professor Summers has announced that he will retire from his academic and faculty appointments at Harvard at the end of this academic year and will remain on leave until that time.” Harvard had published no finding about him in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026).
 
 - [ ] Supported by the document as written.
 
@@ -126,13 +126,13 @@ Also rests on: hm-2025-in-the-news, harvard-2020-report
 
 **5. /document-releases/**
 
-> The Crimson reported that Harvard’s review covers New among other affiliates. A University spokesperson did not respond when the Crimson asked whether the review would examine the donations to her nonprofit. The sources checked record no finding or action by Harvard concerning her.
+> The Crimson reported that Harvard’s review covers New among other affiliates. A University spokesperson did not respond when the Crimson asked whether the review would examine the donations to her nonprofit. The sources checked record no finding by Harvard concerning her, and no action beyond that review. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
 **6. /document-releases/**
 
-> The Crimson named Dershowitz among the faculty who appear in the documents covered by Harvard’s review. The sources checked record no finding or action by Harvard concerning him.
+> The Crimson named Dershowitz among the faculty who appear in the documents covered by Harvard’s review. The sources checked record no finding by Harvard concerning him. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -144,7 +144,7 @@ Also rests on: hm-2025-in-the-news, harvard-2020-report
 
 **8. /donor-pathways/**
 
-> A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money from Mr Black “in a gift that she wrote Epstein helped broker.” A later Crimson article said Harvard’s 2020 report did not include that gift. The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. Professor New did not respond to the Crimson’s requests for comment for that article, of 11 December 2025, and neither did a University spokesperson. The Crimson reported in the same article that she had told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she took a donation from Epstein in 2016; her statements are set out at document releases . The articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry in America.
+> A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money from Mr Black “in a gift that she wrote Epstein helped broker.” A later Crimson article said Harvard’s 2020 report did not include that gift. The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. Professor New did not respond to the Crimson’s requests for comment for that article, of 11 December 2025, and neither did a University spokesperson. The Crimson reported in the same article that she had told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she took a donation from Epstein in 2016; her statements are set out at document releases . The two Crimson articles record no response from Mr Black on this gift and do not say whether he was asked; the Boston Globe’s article of 18 November 2025 about it says that a spokesperson for him declined to comment. The Crimson articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry in America.
 
 - [ ] Supported by the document as written.
 
@@ -156,7 +156,7 @@ Also rests on: hm-2025-in-the-news, harvard-2020-report
 
 **10. /harvard-reviews/**
 
-> This item is not part of the Crimson’s investigation of May 2026. In an unsigned brief posted on 10 December 2025 for its issue of January and February 2026, Harvard Magazine wrote of the 2020 report: “Not mentioned was the donation Epstein apparently helped secure for” Elisa New, a professor emerita, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”. The words between the two quoted passages, which describe her, are left out here. The sentence is the magazine’s characterisation, and “apparently” is its word. It is not a finding. The brief does not say who gave the donation. The Crimson had reported in November 2025 that she accepted an unspecified amount of money from the donor Leon Black “in a gift that she wrote Epstein helped broker.” What the report itself says is this. It mentions no gift from Mr. Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. The brief records no response from Professor New or from Harvard on this point. Her statements to other outlets are on the Document releases page.
+> This item is not part of the Crimson’s investigation of May 2026. In an unsigned brief posted on 10 December 2025 for its issue of January and February 2026, Harvard Magazine wrote of the 2020 report: “Not mentioned was the donation Epstein apparently helped secure for” Elisa New, a professor emerita, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”. The words between the two quoted passages, which describe her, are left out here. The sentence is the magazine’s characterisation, and “apparently” is its word. It is not a finding. The brief does not say who gave the donation. The Crimson had reported in November 2025 that she accepted an unspecified amount of money from the donor Leon Black “in a gift that she wrote Epstein helped broker.” What the report itself says is this. It mentions no gift from Mr. Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. The brief records no response from Professor New or from Harvard on this point. The Boston Globe reported, in an article of 18 November 2025 read as updated on 12 December 2025, that she did not respond to its detailed questions; that she said she regretted accepting another gift, made directly by Epstein, and was “deeply sorry for maintaining contact with him”; and that a spokesperson for Mr. Black declined to comment. Her statements to other outlets are on the Document releases page.
 
 - [ ] Supported by the document as written.
 

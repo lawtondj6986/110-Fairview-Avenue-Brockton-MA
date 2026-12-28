@@ -32,11 +32,11 @@ President of Harvard in 1992–93, named in the Crimson’s account of developme
 
 The site summarizes the record as follows:
 
-> The Crimson reports that he met Epstein in October 1992 and at least three more times in 1993, in connection with seeking gifts from another donor and a capital campaign.
+> The Crimson reports, from Harvard’s development database, that he “met briefly with Epstein” in October 1992 during a four-day “Harvard tour”, and met him at least three more times over the next year: at a dinner in March 1993 and a lunch in June 1993, where seeking gifts from another donor was discussed, and in October 1993, to get feedback on an early draft of priorities for a capital campaign.
 
 It also states what the record does not say:
 
-> Nothing beyond those meetings. They pre-date the arrest by 13 to 14 years. The 2020 report does not name him.
+> The sources read do not report any dealing between him and Epstein beyond those meetings. They pre-date the arrest by 13 to 14 years. The 2020 report does not name him.
 
 It records this response from you:
 

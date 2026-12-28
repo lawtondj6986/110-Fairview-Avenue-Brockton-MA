@@ -26,7 +26,7 @@ export const hms: TimelineEvent[] = [
   {
     date: 'July 2012', iso: '2012-07',
     title: 'A $75 million donor rating',
-    body: 'The Crimson and Pablo Torre Finds Out reported, from Harvard’s internal development database, that Harvard Medical School generated a $75 million “active” donor rating for Epstein, placing his giving capacity between $50 million and $99.9 million. The article says the records do not explain why the rating was generated and do not show that Harvard accepted any new gift from Epstein. A Harvard spokesperson declined to comment on the records and gave a statement about the scope of the 2020 report.',
+    body: 'The Crimson and Pablo Torre Finds Out reported, from Harvard’s internal development database, that Harvard Medical School generated a $75 million “active” donor rating for Epstein, placing his giving capacity between $50 million and $99.9 million. The article says the records do not explain why the rating was generated and do not show that Harvard accepted any new gift from Epstein after President Faust, in 2008, barred officials from soliciting money from him. A Harvard spokesperson declined to comment on the records and gave a statement about the scope of the 2020 report.',
     kind: 'record', state: 'activity',
     cites: [{ id: 'crimson-2026-hms-rating' }],
   },

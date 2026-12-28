@@ -2,7 +2,6 @@
 term: "Covered entity"
 short: "Under HIPAA, a health plan, a health care clearinghouse, or a health care provider that conducts standard transactions electronically. Only these, and their business associates, are bound by HIPAA rules."
 category: "Law and compliance"
-aliases: ["business associate", "hybrid entity"]
 related: ["hipaa", "ferpa", "genetic-information"]
 ---
 

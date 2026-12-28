@@ -58,8 +58,9 @@ A [formal complaint](/glossary/formal-complaint/) is a written request that the 
 investigate. Under those regulations it is filed by the complainant or signed by the Title IX
 coordinator. The coordinator may sign one even when the complainant does not wish to proceed, for
 example where there is a risk to others. The university must also decide whether the conduct falls
-within Title IX's jurisdiction. If it does not, the complaint may be dismissed from the Title IX
-process and handled under a separate conduct code.
+within Title IX's jurisdiction. If it does not, the regulations say the university must dismiss
+the complaint as to that conduct for Title IX purposes. It may still act under another part of its
+own conduct code.
 
 ## Step four: notice and informal resolution
 

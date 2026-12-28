@@ -42,7 +42,7 @@ is found and read, the article is not a source the site can cite.
 Before anything was removed, the other articles that could be read on the same
 subject were consulted. There were two. SFGate's report of 3 February 2026 covers test-kit orders in detail
 [@sfgate-2026-kits]. The Boston Globe's report of 25 February 2026 covers Epstein's dealings with
-Harvard at length. As the DNA and genetics record now states, neither article mentions the removed
+Harvard at length. Neither article mentions the removed
 recipients in this connection. The [source register](/sources/) notes that SFGate names no recipient
 other than the one discussed below.
 
@@ -52,9 +52,8 @@ So the removed statements had one source, and that source was gone. Nothing read
 
 Three courses were open.
 
-- Keep the statements with a warning. The site's [methodology](/methodology/) rules this out. A
-  factual claim about a named living person needs an A1 or A2 source, and a source nobody can open
-  cannot be graded at all.
+- Keep the statements with a warning. The site's [methodology](/methodology/) rules this out. It
+  says that nothing is confirmed from a source that cannot be opened.
 - Soften the statements, for example by dropping the names and keeping "several public figures."
   This is worse than it looks. An unnamed description invites guessing, and the claim underneath is
   still unsourced.
@@ -70,10 +69,10 @@ that" prints the claim again, with a name attached. For a claim that was wrong, 
 necessary. For a claim that is merely unsupported, and that concerns people who did nothing but
 appear in someone else's email, it does harm for no gain.
 
-The note on the page therefore describes the removal by kind: the first edition named other people
-as recipients of kits, on the strength of an article that can no longer be opened; the other
-articles read do not mention them in this connection; the statements have been removed. A reader
-learns what changed and why. No name is carried forward.
+The note on the page therefore says only that earlier statements that could not be checked were
+removed on 15 December 2026, and points to the [update log](/updates/). The log describes the removal by
+kind: test-kit emails naming well-known recipients, and a quotation from them, were removed because
+their only source could not be opened. A reader learns what changed and why. No name is carried forward.
 
 ## Step 6: restate what remains, as the source states it
 
@@ -115,8 +114,8 @@ false, and it is not a finding that it was true. If the original article, or the
 can later be read, the statements can be assessed again on what those documents say, at the grade
 they earn.
 
-Removal also does not erase the history. The page carries a note that it was rewritten after each
-source was checked against its original. The methodology says corrections are recorded in the
+Removal also does not erase the history. The page carries a note that earlier statements that
+could not be checked were removed on 15 December 2026. The methodology says corrections are recorded in the
 [update log](/updates/) and are never made silently.
 
 ## A sentence that works

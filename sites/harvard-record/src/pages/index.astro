@@ -113,7 +113,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
   <h2 id="scope">Scope</h2>
   <div class="scope full">
   <p>
-    Jeffrey Epstein was convicted in Florida in 2008.<Cite id="hm-2026-probe" /> By November of that year Harvard’s President
+    Jeffrey Epstein was convicted in Florida in 2008. Harvard’s 2020 report says he “pleaded guilty to charges involving solicitation of minors for prostitution.”<Cite id="hm-2026-probe" /><Cite id="harvard-2020-report" loc="p. 4" /> By November of that year Harvard’s President
     had decided that the University should accept no further gifts from him. Harvard’s 2020 report found that none were
     accepted after the conviction. It also found, without being able to fix an exact number, that he likely visited the offices of a research program he had funded more
     than 40 times between 2010 and 2018, and that he took steps to interest other donors in supporting research
@@ -167,7 +167,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
   <ol class="steps full">
     <li><h3>Written from the source</h3><p>Each record page was written from the saved text of the documents it cites, not from summaries of them.</p></li>
     <li><h3>Quotations compared with the source</h3><p>Quotations were compared with the saved text of the source by a program, and again in a separate pass made with the help of AI research tools. Where the saved text was partial, the status page says so.</p></li>
-    <li><h3>Read again in a separate pass</h3><p>The comparisons were made with the help of AI research tools, in separate passes, so that the pass that checks a statement is not the pass that wrote it. About one in nine statements needed a change, and each was changed and read again. The publisher is responsible for the result and for every correction.</p></li>
+    <li><h3>Read again in a separate pass</h3><p>The comparisons were made with the help of AI research tools, in separate passes, so that the pass that checks a statement is not the pass that wrote it. About one in eight of the statement-and-source pairs compared needed a change, and each was changed. The publisher is responsible for the result and for every correction.</p></li>
     <li><h3>Gaps are labelled</h3><p>Sources that could not be opened are listed on the <a href="/status/">status page</a>, and a source is dated as checked only when the statements citing it have passed.</p></li>
   </ol>
   <p class="sans small"><a href="/methodology/">Full methodology</a> · <a href="/ledger/">Claim ledger</a> · <a href="/named/">Fairness index</a> · <a href="/updates/">Corrections and update log</a></p>
@@ -181,7 +181,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     <ul class="research-grid">
       <li><a href="/sources/"><span class="num">{fmt(nSources)}</span><span class="lbl">sources in the register, {nPrimary} of them primary records</span></a></li>
       <li><a href="/status/"><span class="num">{fmt(nSourcesChecked)}</span><span class="lbl">sources whose every citing statement was compared with the source text, and corrected where it differed</span></a></li>
-      <li><a href="/methodology/#checks"><span class="num">{fmt(research.pairsChecked)}</span><span class="lbl">statement-and-source pairs read against the source a second time; {research.pairsChanged} were corrected</span></a></li>
+      <li><a href="/methodology/#checks"><span class="num">{fmt(research.pairsChecked)}</span><span class="lbl">statement-and-source pairs compared with the source text a second time, some of them quotations matched by program; {research.pairsChanged} were corrected</span></a></li>
       <li><a href="/ledger/"><span class="num">{fmt(nClaims)}</span><span class="lbl">claims in the public ledger, each with its evidence state and grade, and a caveat where one applies; {nClaimsChecked} carry a check date</span></a></li>
       <li><a href="/named/"><span class="num">{fmt(nNamed)}</span><span class="lbl">people and bodies in the fairness index, each with what the record says, what it does not, and their response</span></a></li>
       <li><a href="/reference/"><span class="num">{fmt(nGlossary + nLaw + nGuides)}</span><span class="lbl">reference entries ({nGlossary} glossary terms, {nLaw} law explainers, {nGuides} guides and templates): general explanations, with statements still to be checked against an official text</span></a></li>

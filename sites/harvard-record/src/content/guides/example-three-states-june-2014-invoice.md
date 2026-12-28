@@ -20,7 +20,7 @@ Massachusetts General Hospital, affiliated with a genomic studies project at Har
 and that a Harvard representative said he was not directly employed by Harvard or its Wyss Institute
 ([Ledger G-05](/ledger/#G-05)) [@cnn-2026-thakuria]. That row carries caveats that belong in any
 paragraph naming him: CNN reports that the hospital has no record of approving him for the studies
-described, a spokesperson said he left in 2022, and he is not accused of any wrongdoing.
+described, CNN does not say that approval was required, and he is not accused of any wrongdoing.
 
 Two features of the document matter before any line is sorted. First, the site has not read the
 invoice. It has read CNN's account of it, graded A2, because the [methodology](/methodology/) cites

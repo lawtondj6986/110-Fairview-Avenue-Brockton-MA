@@ -24,9 +24,9 @@
 
 > The Tech reported, of MIT’s faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.”
 
-Caveat that must travel with it: A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). Nothing else in the article is used. The date is the one printed under the byline.
+Caveat that must travel with it: A reported concern, not a finding. The article gives no detail of the connections, does not say who raised the concerns, and records no response from the firm or from MIT on the point. MIT’s president had called the firm’s work “this independent investigation” in his letter of 9 September 2019 (M-25). MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The FAQ does not mention the faculty meeting. Nothing else in the article is used. The date is the one printed under the byline.
 
-Also rests on: mit-2019-reif-letter-0909
+Also rests on: mit-2019-reif-letter-0909, mit-2020-faq
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -37,7 +37,7 @@ Also rests on: mit-2019-reif-letter-0909
 
 **1. /donor-pathways/**
 
-> The Tech reported, of the faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.” The article gives no detail of those connections and does not say who raised the concerns. It records no response from the firm or from MIT on the point. A reported concern is not a finding.
+> The Tech reported, of the faculty meeting of 18 September 2019: “Other faculty members raised concerns about previous close connections between MIT and the firm Goodwin Procter.” The article gives no detail of those connections and does not say who raised the concerns. It records no response from the firm or from MIT on the point. A reported concern is not a finding. MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The FAQ does not mention the faculty meeting.
 
 - [ ] Supported by the document as written.
 

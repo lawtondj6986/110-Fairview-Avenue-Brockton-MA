@@ -36,11 +36,11 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> CNN found no evidence Epstein invested.
+> CNN wrote that there is no evidence in the newly released files that Epstein ultimately invested in any of the three companies.
 
 It records this response from you:
 
-> A spokesperson told CNN the company did not receive any funding from Georgarage or from Epstein and is not aware of Georgarage appearing in its investment materials.
+> A spokesperson told CNN the company did not receive any funding from Georgarage or from Epstein, and said: “We are not aware of Georgarage appearing on any of the company’s investment materials, and the current leadership team has no knowledge of that entity,”.
 
 ## The individual statements and their sources
 

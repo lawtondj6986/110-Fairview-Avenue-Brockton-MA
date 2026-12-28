@@ -18,7 +18,20 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
+
+### H-19 · Nothing on record · graded A2
+
+> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 15 July 2026). The Crimson described it as ongoing on 11 and 17 June 2026, and the New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson said Harvard was reviewing its ties to Epstein, including “some donors.”
+
+Caveat that must travel with it: An absence in the sources searched (the Crimson, Harvard Magazine and Harvard’s own site, as each listed its pages on 27 December 2026; the methodology page describes the searches), not proof that nothing exists. An open review is not a finding about any person.
+
+Also rests on: crimson-2026-house-testimony, crimson-2026-raskin
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### P-23 · Documented activity · graded A2
 
@@ -42,35 +55,95 @@ Caveat that must travel with it: A petition is not a formal denaming request. Fa
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+## Sentences on the site that cite this source (15)
 
-**1. /donors-and-community/**
+**1. /comparison/**
 
-> The New York Times reported in July 2026 that at least 175 people had signed three petitions concerning Andrew Farkas; the University said it had received no official request to remove the name from Farkas Hall. Farkas told the Times that naming the hall after his late father “is and always will be one of my proudest moments”, and the Times wrote that he “has never been accused of any criminal behavior or charged with any crime.”
-
-- [ ] Supported by the document as written.
-
-**2. /donors-and-community/**
-
-> In an article republished by the Boston Globe on 15 July 2026, the New York Times reported a further relation. It wrote that Farkas “has overseen investments, which have not been previously reported, that are worth tens of millions of dollars for the university, according to tax and Securities and Exchange Commission documents.” The documents, it wrote, show “several dedicated investment entities created and managed by Farkas but owned entirely by the university, including a private commercial real estate vehicle created for the school in 2014 with a $10 million seed donation from Harvard.” The Times recorded both responses: “Representatives for Harvard, when asked about its investments with Farkas, said that the school did not publicly disclose its individual investments or managers. Through a representative, Farkas said that his company fully complied with all disclosure requirements and did not discuss client investments.”
+> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on Epstein’s claim that he arranged two gifts to MIT. The Tech wrote that the 2020 report left many questions about that claim unanswered; MIT’s news release says the review did not find evidence to support it. The Crimson described Harvard’s second review as ongoing on 17 June 2026. The latest report on it read for this page is an article of The New York Times that the Boston Globe republished on 15 July 2026; it says that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.”
 
 - [ ] Supported by the document as written.
 
-**3. /donors-and-community/**
+**2. /document-releases/**
 
-> The Crimson reports that in 2007 Farkas and Epstein went into business together to operate a marina on St. Thomas. From the Justice Department records released in January 2026, the Crimson reports that the two men exchanged nearly 2,000 emails over more than a decade and visited each other’s properties, that meetings were scheduled as late as 8 April 2019, and that in a 2018 exchange Farkas told Epstein he considered himself “amongst your best friends.” The quotation is in the Crimson’s article of 11 February 2026. The count of emails, the visits and the meetings are in two other articles. Farkas wrote to the Crimson that his connections to Epstein were “professional, not personal”, and the New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime.” Two other Crimson articles put the number of emails at “thousands.” The Crimson also reports that Farkas coordinated Epstein’s donations to the Hasty Pudding Institute, which are set out below .
+> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” The review had published no finding in the sources searched to 27 December 2026 (latest report: 15 July 2026). An open review is not a finding.
+
+- [ ] Supported by the document as written.
+
+**3. /donor-pathways/**
+
+> Harvard’s second review, opened in November 2025 and widened in February 2026 to include donors, had published no findings in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). Those sources do not report that Harvard has said which donors are within it.
 
 - [ ] Supported by the document as written.
 
 **4. /donors-and-community/**
 
-> In a statement to the Crimson published on 1 February 2026, Farkas wrote that his connections to Epstein were “professional, not personal”, and of Epstein: “He has zero ties to The Pudding other than as a contributor.” He wrote: “There has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere,” and: “I regret my association with Mr. Epstein and condemn his crimes.” In November 2025 he had written, on behalf of the Institute’s graduate board: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The Crimson reported that he did not respond to its later requests for comment on the petitions and on a board member’s resignation. The Crimson reported on 19 April 2019 that he and other representatives of the Pudding “did not respond to multiple requests for comment.” For its July 2026 article he gave the New York Times a statement in which, the Times wrote, he said he was proud to support Harvard and the Hasty Pudding, and added: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” The Times wrote: “Farkas has never been accused of any criminal behavior or charged with any crime.”
+> The New York Times reported in July 2026 that at least 175 people had signed three petitions concerning Andrew Farkas; the University said it had received no official request to remove the name from Farkas Hall. Farkas told the Times that naming the hall after his late father “is and always will be one of my proudest moments”, and the Times wrote that he “has never been accused of any criminal behavior or charged with any crime.”
 
 - [ ] Supported by the document as written.
 
 **5. /donors-and-community/**
 
+> In an article republished by the Boston Globe on 15 July 2026, the New York Times reported a further relation. It wrote that Farkas “has overseen investments, which have not been previously reported, that are worth tens of millions of dollars for the university, according to tax and Securities and Exchange Commission documents.” The documents, it wrote, show “several dedicated investment entities created and managed by Farkas but owned entirely by the university, including a private commercial real estate vehicle created for the school in 2014 with a $10 million seed donation from Harvard.” The Times recorded both responses: “Representatives for Harvard, when asked about its investments with Farkas, said that the school did not publicly disclose its individual investments or managers. Through a representative, Farkas said that his company fully complied with all disclosure requirements and did not discuss client investments.”
+
+- [ ] Supported by the document as written.
+
+**6. /donors-and-community/**
+
+> The Crimson reports that in 2007 Farkas and Epstein went into business together to operate a marina on St. Thomas. From the Justice Department records released in January 2026, the Crimson reports that the two men exchanged nearly 2,000 emails over more than a decade and visited each other’s properties, that meetings were scheduled as late as 8 April 2019, and that in a 2018 exchange Farkas told Epstein he considered himself “amongst your best friends.” The quotation is in the Crimson’s article of 11 February 2026. The count of emails, the visits and the meetings are in two other articles. In a statement to the Crimson published on 1 February 2026, before the article that carries that quotation, Farkas had written that his connections to Epstein were “professional, not personal”, and the New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime.” Two other Crimson articles put the number of emails at “thousands.” The Crimson also reports that Farkas coordinated Epstein’s donations to the Hasty Pudding Institute, which are set out below .
+
+- [ ] Supported by the document as written.
+
+**7. /donors-and-community/**
+
+> In a statement to the Crimson published on 1 February 2026, Farkas wrote that his connections to Epstein were “professional, not personal”, and of Epstein: “He has zero ties to The Pudding other than as a contributor.” He wrote: “There has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere,” and: “I regret my association with Mr. Epstein and condemn his crimes.” In November 2025 he had written, on behalf of the Institute’s graduate board: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The Crimson reported that he did not respond to its later requests for comment on the petitions and on a board member’s resignation. The Crimson reported on 19 April 2019 that he and other representatives of the Pudding “did not respond to multiple requests for comment.” For its July 2026 article he gave the New York Times a statement in which, the Times wrote, he said he was proud to support Harvard and the Hasty Pudding, and added: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” The Times wrote: “Farkas has never been accused of any criminal behavior or charged with any crime.”
+
+- [ ] Supported by the document as written.
+
+**8. /donors-and-community/**
+
 > July 2026, the count of signatures and Harvard’s statement. The New York Times reported that “At least 175 people” had signed the three petitions, among them dozens of professors and “all of the student leaders of Hasty Pudding Theatricals from the past academic year”. It described the Institute as a body that “operates independently from Harvard University, is governed by a five-member board of unpaid alumni volunteers, and raises its own funds.” A Harvard spokesperson said that the University played “no role in its management or governance.” The Times added: “The university said it had not received any official requests to remove the name from the building.” It also wrote: “Hasty Pudding’s governing board did not reply to multiple emails requesting comment.”
+
+- [ ] Supported by the document as written.
+
+**9. /donors-and-community/**
+
+> The sources checked do not report that Harvard has said which donors its widened review covers. The New York Times, in the article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” That is the latest report of a Harvard statement on the review in the sources checked, and they record no published findings from it. An open review is not a finding.
+
+- [ ] Supported by the document as written.
+
+**10. /harvard-medical-school/**
+
+> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, in the sources searched to 27 December 2026. The latest report on the review, in an article of The New York Times that the Boston Globe republished on 15 July 2026, reports a University spokesperson as saying that Harvard was reviewing its ties to Epstein. An open review is not a finding.
+
+- [ ] Supported by the document as written.
+
+**11. /harvard-reviews/**
+
+> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 15 July 2026).
+
+- [ ] Supported by the document as written.
+
+**12. /harvard-reviews/**
+
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” That is the most recent news report of its status that we found. The latest article we read is dated 27 December 2026. Of the articles cited on this site, the latest that concerns Epstein is a Guardian report, carried by AOL on 26 December 2026, which does not mention Harvard. The latest cited that reports on a matter at Harvard concerning Epstein is the Crimson’s article of 16 November 2026. A Reuters factbox, carried by AOL on 17 December 2026, mentions Harvard only in what it says of Lawrence Summers: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.” No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 15 July 2026).
+
+- [ ] Supported by the document as written.
+
+**13. /harvard-reviews/**
+
+> Status Complete. A gift policy guide followed in 2020 and Faculty sanctions in 2021. Described as ongoing on 17 June 2026; a report republished on 15 July 2026 said that a University spokesperson had said Harvard was reviewing its ties to Epstein. No timeline given.
+
+- [ ] Supported by the document as written.
+
+**14. /harvard-reviews/ (Timeline: 27 December 2026)**
+
+> No findings published. No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review opened in 2025 (latest report: 15 July 2026).
+
+- [ ] Supported by the document as written.
+
+**15. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
+
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. CNN reported that Harvard did not respond when asked whether the review includes Professor Church. No finding had been reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

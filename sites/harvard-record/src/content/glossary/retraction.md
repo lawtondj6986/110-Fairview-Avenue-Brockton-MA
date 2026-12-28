@@ -2,7 +2,7 @@
 term: "Retraction"
 short: "The formal withdrawal of a published article or statement because it is seriously flawed, unreliable or should not have been published."
 category: "Records and sourcing"
-aliases: ["retracted article", "withdrawal", "expression of concern"]
+aliases: ["retracted article", "withdrawal"]
 related: ["correction", "research-misconduct", "publication-ethics", "update-log", "defamation"]
 ---
 

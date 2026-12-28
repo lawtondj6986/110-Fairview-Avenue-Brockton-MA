@@ -2,7 +2,7 @@
 term: "Non-prosecution agreement"
 short: "A contract in which prosecutors agree not to bring charges, or further charges, against a person or company in return for meeting stated conditions."
 category: "Law and compliance"
-aliases: ["NPA", "deferred prosecution agreement"]
+aliases: ["NPA"]
 related: ["plea-agreement", "conviction", "indictment", "finding-vs-allegation"]
 ---
 

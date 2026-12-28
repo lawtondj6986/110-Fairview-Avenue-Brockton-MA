@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (5)
 
 ### B-08 · Documented activity · graded A2
 
@@ -57,6 +57,19 @@ Caveat that must travel with it: Article date is taken from its URL.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### G-24 · Documented activity · graded A2
+
+> STAT wrote, in the excerpt published by the Globe, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”; it reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity.
+
+Caveat that must travel with it: He told STAT: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”. The hedge “suggest” is STAT’s. The excerpt does not set out what the details were. On whether the 2008 conviction had given him pause, he had told STAT for its article of 5 August 2019 that he read “a couple of news articles” but that “they weren’t clear enough for me to know there was a serious problem.”
+
+Also rests on: globe-2026-church-tissue
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ### G-28 · Documented activity · graded A2
 
 > George Church told STAT in August 2019: “There should have been more conversations about, should we be doing this, should we be helping this guy? There was just a lot of nerd tunnel vision.”
@@ -68,17 +81,17 @@ Caveat that must travel with it: His own words, from the interview in which he a
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (9)
+## Sentences on the site that cite this source (11)
 
 **1. /before-2008/**
 
-> 2005 to 2007, by STAT’s account; the report gives no dates Support for Professor George Church’s work, Harvard Medical School; STAT describes unrestricted funding for his laboratory $686,000, in “gifts” The amount is from a footnote of Harvard’s report; the dates are from STAT’s interview with Professor Church
+> 2005 to 2007, by STAT’s account; the report gives no dates Support for Professor George Church’s work, Harvard Medical School; STAT describes unrestricted funding for his laboratory $686,000, in “gifts” The amount is from a footnote of Harvard’s report; the dates are from STAT’s article
 
 - [ ] Supported by the document as written.
 
 **2. /before-2008/**
 
-> STAT reported in August 2019 that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007. Professor Church said he met Epstein in 2006. He told STAT: “I certainly apologize for my poor awareness and judgment,” and said he understood the vetting of donors to be “the responsibility of the development office.” CNN reported in 2026 that he has not been accused of any wrongdoing in relation to Epstein’s crimes. His later contacts are covered on the Harvard Medical School page.
+> STAT reported in August 2019 that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007. Professor Church said he met Epstein in 2006. STAT reported that he apologised for having meetings and phone calls with Epstein, including after the 2008 guilty plea: “I certainly apologize for my poor awareness and judgment,” he said. He also said he understood the vetting of donors to be “the responsibility of the development office.” CNN reported in 2026 that he has not been accused of any wrongdoing in relation to Epstein’s crimes. His later contacts are covered on the Harvard Medical School page.
 
 - [ ] Supported by the document as written.
 
@@ -94,33 +107,45 @@ Caveat that must travel with it: His own words, from the interview in which he a
 
 - [ ] Supported by the document as written.
 
-**5. /harvard-medical-school/ (Timeline: 2005 to 2007)**
+**5. /harvard-medical-school/**
+
+> In the same excerpt STAT wrote, as far as the part of the article that could be read shows, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”. The wording and the hedge are STAT’s. The excerpt does not set out what those details were. Professor Church’s statement about what he knew in 2008 is given above. On whether the 2008 conviction had given him pause, he had told STAT in August 2019: “I did read a couple of news articles”, “but they weren’t clear enough for me to know there was a serious problem.” He added: “But that is still no excuse for me not being abreast of the news.” Only the opening of the STAT article and the Globe’s excerpt could be read; any further response from him in that article is not recorded here.
+
+- [ ] Supported by the document as written.
+
+**6. /harvard-medical-school/ (Timeline: 2005 to 2007)**
 
 > A donation to the Church laboratory. STAT reported that Epstein made a donation to Professor George Church’s laboratory from 2005 to 2007. A correction on the article says it was unrestricted funding. STAT gives no amount. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.” The report does not date those gifts or say how many there were, and STAT’s dates and the report’s figure may not describe exactly the same gifts.
 
 - [ ] Supported by the document as written.
 
-**6. /harvard-medical-school/ (Timeline: August 2019)**
+**7. /harvard-medical-school/ (Timeline: August 2019)**
 
 > Church apologises. Professor Church told STAT: “I certainly apologize for my poor awareness and judgment.” He said he had met and spoken with Epstein after the 2008 conviction, including six phone calls and meetings in 2014.
 
 - [ ] Supported by the document as written.
 
-**7. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard Medical School and the Personal Genome Project)**
+**8. /comparison/ (Epstein’s gifts before the 2008 conviction; Harvard Medical School and the Personal Genome Project)**
 
 > A donation to Professor George Church’s lab from 2005 to 2007, which STAT described as unrestricted funding. STAT gives no amount. A footnote of Harvard’s 2020 report (p. 13) gives $686,000 as the total of Epstein’s earlier gifts to support Professor Church’s work, without dates.
 
 - [ ] Supported by the document as written.
 
-**8. /comparison/ (Access; Harvard Medical School and the Personal Genome Project)**
+**9. /comparison/ (Access; Harvard Medical School and the Personal Genome Project)**
 
-> Meetings, calls and email with Professor Church; enrolment in the Personal Genome Project, by the physician’s statement to CNN.
+> Meetings, calls and email with Professor Church; enrolment in the Personal Genome Project, by the physician’s statement to CNN. Professor Church apologised in 2019 for meetings and phone calls with Epstein, telling STAT: “I certainly apologize for my poor awareness and judgment”.
 
 - [ ] Supported by the document as written.
 
-**9. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
+**10. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and no finding had been reported in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. CNN reported that Harvard did not respond when asked whether the review includes Professor Church. No finding had been reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). An open review is not a finding.
+
+- [ ] Supported by the document as written.
+
+**11. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
+
+> Harvard’s 2020 report and the President’s message, for the gifts; STAT’s 2019 interview with Professor Church; the Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them; and the Crimson and Harvard Magazine on Harvard’s second review.
 
 - [ ] Supported by the document as written.
 

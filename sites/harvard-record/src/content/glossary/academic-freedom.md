@@ -19,7 +19,7 @@ that would let a donor select faculty or shape research findings.
 
 Academic freedom has limits that are often misstated. It protects scholarly judgment within
 professional standards. It does not exempt a professor from rules on research integrity, financial
-disclosure, harassment, safety or the proper use of university resources. It also concerns what a
-scholar studies and says, not whom they may bring onto campus or accept money from. An institution
-can regulate a faculty member's choice of funders, visitors and affiliates without restricting the
-content of the scholarship, although where exactly that line falls is sometimes contested.
+disclosure, harassment, safety or the proper use of university resources. Its core is what
+a scholar studies and says. How far it reaches a scholar's choice of invited speakers, visitors or
+funders is contested. Institutions do regulate funders, visitors and affiliates, and such rules can
+operate without restricting the content of the scholarship.

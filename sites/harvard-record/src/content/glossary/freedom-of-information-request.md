@@ -18,8 +18,9 @@ courts. Each state has its own public records law covering state and local bodie
 name, scope, deadlines and exemptions.
 
 A request is made in writing and should describe the records sought clearly enough for staff to
-locate them. Anyone may file one, and a requester generally does not have to give a reason. The
-agency must search for the records and release them unless an exemption applies. Federal exemptions
+locate them. Under the federal act, generally any person may file one, a United States citizen or
+not. State laws set their own rules on who may ask. A requester generally does not have to give a
+reason. The agency must search for the records and release them unless an exemption applies. Federal exemptions
 cover, among other things, classified information, personal privacy, trade secrets, law enforcement
 records and internal deliberations. Agencies may redact exempt portions, charge fees in some
 circumstances, and often take much longer than the statutory deadlines. Denials can be appealed.

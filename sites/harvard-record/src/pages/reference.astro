@@ -22,7 +22,7 @@ const alphabet = [...'abcdefghijklmnopqrstuvwxyz'].filter((c) => used.has(c));
   </form>
   <ul class="cards full">
     <li><a class="card" href="/briefing/"><h2>The record on one page</h2><p>The key documented points with their evidence states and caveats, ready to print.</p><span class="more">Printable briefing</span></a></li>
-    <li><a class="card" href="/ledger/"><h2>Claim ledger</h2><p>Every factual claim the site makes, with its evidence state, grade, sources and caveats.</p><span class="more">{claims.length} claims</span></a></li>
+    <li><a class="card" href="/ledger/"><h2>Claim ledger</h2><p>The factual claims behind the site’s record pages, with the evidence state, grade, sources and caveats of each.</p><span class="more">{claims.length} claims</span></a></li>
     <li><a class="card" href="/sources/"><h2>Source register</h2><p>Every source cited, with a record page showing where it is used and what rests on it.</p><span class="more">{Object.keys(sources).length} sources</span></a></li>
     <li><a class="card" href="/named/"><h2>People and bodies named</h2><p>Why each name appears, what the cited record says, and what it does not say.</p><span class="more">Fairness index</span></a></li>
     <li><a class="card" href="/glossary/"><h2>Glossary</h2><p>Legal, fundraising, governance, genetics and sourcing terms in plain language.</p><span class="more">{g.length} terms</span></a></li>

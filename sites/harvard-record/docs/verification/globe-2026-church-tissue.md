@@ -61,7 +61,9 @@ Caveat that must travel with it: His own account, read in the Globe’s excerpt 
 
 > STAT wrote, in the excerpt published by the Globe, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”; it reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity.
 
-Caveat that must travel with it: He told STAT: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”. The hedge “suggest” is STAT’s. The excerpt does not set out what the details were.
+Caveat that must travel with it: He told STAT: “Multiple people were telling me various things that were mildly contradictory and I made the wrong call”. The hedge “suggest” is STAT’s. The excerpt does not set out what the details were. On whether the 2008 conviction had given him pause, he had told STAT for its article of 5 August 2019 that he read “a couple of news articles” but that “they weren’t clear enough for me to know there was a serious problem.”
+
+Also rests on: stat-2019-church
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -96,7 +98,7 @@ Caveat that must travel with it: He told STAT: “Multiple people were telling m
 
 **5. /harvard-medical-school/**
 
-> In the same excerpt STAT wrote, as far as the part of the article that could be read shows, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”. The wording and the hedge are STAT’s. The excerpt does not set out what those details were. Professor Church’s statement about what he knew in 2008 is given above. Only the opening of the STAT article and the Globe’s excerpt could be read; any further response from him in that article is not recorded here.
+> In the same excerpt STAT wrote, as far as the part of the article that could be read shows, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”. The wording and the hedge are STAT’s. The excerpt does not set out what those details were. Professor Church’s statement about what he knew in 2008 is given above. On whether the 2008 conviction had given him pause, he had told STAT in August 2019: “I did read a couple of news articles”, “but they weren’t clear enough for me to know there was a serious problem.” He added: “But that is still no excuse for me not being abreast of the news.” Only the opening of the STAT article and the Globe’s excerpt could be read; any further response from him in that article is not recorded here.
 
 - [ ] Supported by the document as written.
 
@@ -108,7 +110,7 @@ Caveat that must travel with it: He told STAT: “Multiple people were telling m
 
 **7. /harvard-medical-school/**
 
-> A second STAT article, on 4 March 2026, says that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”, its abbreviation for the project, and that as part of the study “cell lines containing Epstein’s DNA had been created in 2013”. It says that somebody “appears to have recently altered” the project’s public profile page “believed to belong to Epstein” so that it indicates he provided his consent to join the study on 31 January 2026, one day after the release and more than six years after his death. Those sentences were read in the part of the article STAT shows without a subscription; the rest was not read, and no other outlet’s report of them was found. The first article’s subheading reads: “Thirteen years later, the whereabouts of the sex offender’s skin cells are a mystery”. In the Globe’s excerpt STAT puts this as a question, whether remnants of his samples are in a freezer “somewhere at Harvard or its affiliated Boston hospitals”, and the excerpt does not answer it. STAT also wrote there that in the released emails Epstein “doesn’t spell out why he wanted his skin cells cultured for genome sequencing”. The hedges are STAT’s and we keep them. We could not read who STAT believes made the change, or why.
+> A second STAT article, on 4 March 2026, says that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”, its abbreviation for the project, and that as part of the study “cell lines containing Epstein’s DNA had been created in 2013”. It says that somebody “appears to have recently altered” the project’s public profile page “believed to belong to Epstein” so that it indicates he provided his consent to join the study on 31 January 2026, one day after the release and more than six years after his death. Those sentences were read in the part of the article STAT shows without a subscription; the rest was not read, and no other outlet’s report of the cell lines or of the change to the profile page was found. The first article’s subheading reads: “Thirteen years later, the whereabouts of the sex offender’s skin cells are a mystery”. In the Globe’s excerpt STAT puts this as a question, whether remnants of his samples are in a freezer “somewhere at Harvard or its affiliated Boston hospitals”, and the excerpt does not answer it. STAT also wrote there that in the released emails Epstein “doesn’t spell out why he wanted his skin cells cultured for genome sequencing”. The hedges are STAT’s and we keep them. We could not read who STAT believes made the change, or why.
 
 - [ ] Supported by the document as written.
 
@@ -126,7 +128,7 @@ Caveat that must travel with it: He told STAT: “Multiple people were telling m
 
 **10. /harvard-medical-school/**
 
-> The sources do not say who asked for the 2013 sample to be prioritised, where the 2013 cell lines are now, or who altered the profile page. Professor Church told STAT that he had not personally pushed for special treatment.
+> The parts of the sources we could read do not say who asked for the 2013 sample to be prioritised, where the 2013 cell lines are now, or who altered the profile page; the rest of the two STAT articles was not read. Professor Church told STAT that he had not personally pushed for special treatment.
 
 - [ ] Supported by the document as written.
 
@@ -150,13 +152,13 @@ Caveat that must travel with it: He told STAT: “Multiple people were telling m
 
 **14. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and no finding had been reported in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. CNN reported that Harvard did not respond when asked whether the review includes Professor Church. No finding had been reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
 **15. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
 
-> The Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them.
+> Harvard’s 2020 report and the President’s message, for the gifts; STAT’s 2019 interview with Professor Church; the Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them; and the Crimson and Harvard Magazine on Harvard’s second review.
 
 - [ ] Supported by the document as written.
 

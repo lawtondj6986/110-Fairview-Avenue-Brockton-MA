@@ -26,7 +26,7 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Epstein’s U.S. Virgin Islands company, described to a tax-incentive commission as an informatics consultancy.
+Named in the U.S. Virgin Islands Government’s press release on the settlement it announced in 2022, which calls it “an Epstein company”.
 
 ## What the site says
 
@@ -36,13 +36,13 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> No court ruled on the allegations. No public output shows that the company did genetic work.
+> The press release reports no court ruling on the allegation and does not describe the company’s business. The sources read for the DNA and genetics record do not report that the company did genetic work.
 
 ## The individual statements and their sources
 
 1. The Government of the Virgin Islands alleged that Southern Trust Company made fraudulent misrepresentations to the Economic Development Authority about its qualifications for tax benefits.
    - The site classes this as: stated intent or allegation.
-   - It adds this caveat: An allegation in a settled case, taken from the Government’s press release. No court ruled on it. The complaint itself has not been read.
+   - It adds this caveat: An allegation in a settled case, taken from the Government’s press release, which reports no court ruling on it. The complaint itself has not been read.
    - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate Of Jeffrey Epstein And Co-Defendants For Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
 
 2. The settlement announced on 30 November 2022 provides for $105 million in cash plus half the proceeds of the sale of Little St. James, and the release says it will also return more than $80 million in tax benefits.

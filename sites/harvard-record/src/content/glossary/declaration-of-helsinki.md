@@ -22,7 +22,7 @@ versions added provisions on registering studies in public databases, publishing
 positive results, disclosing funding and conflicts of interest, the use of placebos, and access to
 beneficial interventions after a trial.
 
-The Declaration is addressed primarily to physicians and is not itself legally binding. It gains
+The Declaration is not itself legally binding. It gains
 force indirectly, because national laws, research funders, ethics committees and medical journals
 incorporate or refer to it. It is one of several international ethics documents. U.S. federal
 regulations are based on their own framework and do not simply enact it.

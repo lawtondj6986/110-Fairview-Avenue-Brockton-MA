@@ -17,8 +17,9 @@ approval to create a center and review it periodically, though the rigor of this
 or initiative may be a degree offering, a center under another name, or simply a label attached to
 one professor's activities, sometimes created to match a donor's gift.
 
-None of these units is a separate legal entity. Gifts "to" a center are gifts to the university,
-restricted for that center's use. The name on the door also does not reveal how much oversight
+These units are usually not separate legal entities, though some affiliated institutes are
+separately incorporated. Where a center is part of the university, a gift "to" it is a gift to the
+university, restricted for that center's use. The name on the door also does not reveal how much oversight
 exists. A unit with an impressive title may consist of one professor and a single funding source,
 and it may answer in practice to no one beyond its director. Establishing who approved a unit, who
 funded it and to whom it reported is basic to understanding it.

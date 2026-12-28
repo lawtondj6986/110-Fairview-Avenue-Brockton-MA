@@ -130,8 +130,9 @@ Rows for absences. A statement that you found no record is a claim. Its "source"
 your search: where you looked, for what, and when. Grade does not apply in the usual way, so write
 "not applicable" and describe the search.
 
-Rows that name people. Decide your minimum grade in advance. This site requires A1 or A2 for factual
-claims about named living people. Fill in the finding-or-allegation field and the response field
+Rows that name people. Decide your minimum grade in advance. This site rests factual
+claims about named living people on A1 or A2 wherever one was found, and labels the few rows that
+rest only on a second-hand account B2 and second-hand. Fill in the finding-or-allegation field and the response field
 every time. If the response field is empty, look for a response before publishing.
 
 Date checked. Enter a date only when you have personally opened the source. If you worked from a

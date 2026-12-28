@@ -22,11 +22,11 @@
 
 ### H-19 · Nothing on record · graded A2
 
-> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026). The most recent news reports of its status found, dated 11 and 17 June 2026, describe it as ongoing.
+> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 15 July 2026). The Crimson described it as ongoing on 11 and 17 June 2026, and the New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson said Harvard was reviewing its ties to Epstein, including “some donors.”
 
 Caveat that must travel with it: An absence in the sources searched (the Crimson, Harvard Magazine and Harvard’s own site, as each listed its pages on 27 December 2026; the methodology page describes the searches), not proof that nothing exists. An open review is not a finding about any person.
 
-Also rests on: crimson-2026-raskin
+Also rests on: crimson-2026-raskin, globe-2026-hasty-pudding-farkas-nyt
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -76,7 +76,7 @@ Also rests on: crimson-2025-trump-doj
 
 > No source checked for the document-releases page reports that any authority has accused a current or former Harvard employee of wrongdoing in relation to Epstein’s crimes, or that Harvard has published findings from its 2025–26 review.
 
-Caveat that must travel with it: An absence in the sources checked for that page, which were searched to 27 December 2026 (latest report on the review: 17 June 2026; H-19). The Boston Globe’s statement that authorities had not accused any Harvard employees dates from February 2026 (N-03). It is not a statement that nothing exists.
+Caveat that must travel with it: An absence in the sources checked for that page, which were searched to 27 December 2026 (latest report on the review: 15 July 2026; H-19). The Boston Globe’s statement that authorities had not accused any Harvard employees dates from February 2026 (N-03). It is not a statement that nothing exists.
 
 Also rests on: globe-2026-spotlight
 
@@ -126,7 +126,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **5. /document-releases/**
 
-> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The review had published no finding in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
+> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” The review had published no finding in the sources searched to 27 December 2026 (latest report: 15 July 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -138,13 +138,13 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **7. /harvard-reviews/**
 
-> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 17 June 2026).
+> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 15 July 2026).
 
 - [ ] Supported by the document as written.
 
 **8. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. Those are the most recent news reports of its status that we found. The latest article we read is dated 27 December 2026. The latest that concerns Epstein is a CNN report of 25 December 2026, which does not mention Harvard. The latest that concerns both Epstein and Harvard is dated 16 November 2026. No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 17 June 2026).
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” That is the most recent news report of its status that we found. The latest article we read is dated 27 December 2026. Of the articles cited on this site, the latest that concerns Epstein is a Guardian report, carried by AOL on 26 December 2026, which does not mention Harvard. The latest cited that reports on a matter at Harvard concerning Epstein is the Crimson’s article of 16 November 2026. A Reuters factbox, carried by AOL on 17 December 2026, mentions Harvard only in what it says of Lawrence Summers: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.” No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 15 July 2026).
 
 - [ ] Supported by the document as written.
 
@@ -156,7 +156,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **10. /harvard-reviews/**
 
-> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, that he remained eager to do so, and that the committee had asked to reschedule. The sources searched to 27 December 2026 do not report that either man has testified (latest report: 1 September 2026, about Professor Dershowitz only, set out on the document releases page). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report that either has.
+> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s 2008 plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, and that he remained eager to do so. It reported that a spokesperson for the committee said the committee had contacted his attorney to reschedule. The sources searched to 27 December 2026 do not report that either man has testified (latest report: 1 September 2026, about Professor Dershowitz only, set out on the document releases page). The latest sources read about the committee, dated 10 November and 25 December 2026, do not report that either has.
 
 - [ ] Supported by the document as written.
 

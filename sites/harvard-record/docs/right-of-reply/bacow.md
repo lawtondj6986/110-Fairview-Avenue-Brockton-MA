@@ -32,7 +32,7 @@ Harvard’s president in 2019 and 2020; announced and released the first review.
 
 The site summarizes the record as follows:
 
-> He asked for the review in a message of 12 September 2019 (report, p. 2), published the report on 1 May 2020 and wrote that he profoundly regretted Harvard’s past association with Epstein. The Crimson reported that in an interview on 7 October 2019 he said an outside law firm, which it identified as Foley Hoag, was assisting the review, and that he declined to commit to releasing its results, and that on 4 May 2021 he told a faculty meeting that fundraising deans across the schools now report to the Vice President for Alumni Affairs and Development. Harvard Magazine reported that in a conversation in December 2019 he described a review of the gifts policy whose result “is intended by the end of the academic year to be a written policy for the entire community, made public”.
+> In a message of 12 September 2019 he wrote that he had asked two weeks earlier for a review of Epstein’s donations, and that he profoundly regretted Harvard’s past association with Epstein. He published the report on 1 May 2020. The Crimson reported that in an interview on 7 October 2019 he said an outside law firm, which it identified as Foley Hoag, was assisting the review, and that he declined to commit to releasing its results, and that on 4 May 2021 he told a faculty meeting that fundraising deans across the schools now report to the Vice President for Alumni Affairs and Development. Harvard Magazine reported that in a conversation in December 2019 he described a review of the gifts policy whose result “is intended by the end of the academic year to be a written policy for the entire community, made public”.
 
 It also states what the record does not say:
 
@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> Of the earlier gift-review policies he told the faculty in May 2021, as the Crimson reported: “they failed us here”.
+> Of the earlier policies for reviewing gifts he told the faculty in May 2021, as the Crimson reported, that “they failed us here” because the University lacked a centralized system to “implement the policies as they were written.” “Our decentralized structure was such that it was possible for a decision to be made by the president not to accept a gift from a donor, and for various parts of the institution not to hear that,” he said.
 
 ## The individual statements and their sources
 

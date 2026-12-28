@@ -13,8 +13,10 @@ office the institution's policy names as a place to report crimes; and officials
 responsibility for student and campus activities, including student housing, student discipline and
 campus judicial proceedings.
 
-The institution must include in its statistics every Clery crime reported to a CSA, so a CSA who
-receives a report passes it to the office that compiles the statistics. The report typically covers
+The institution must include in its statistics the Clery crimes reported to a CSA that occurred on or
+within its Clery geography, with a narrow exception for reports that police have fully investigated
+and formally determined to be unfounded. A CSA who receives a report therefore passes it to the
+office that compiles the statistics. The report typically covers
 what happened, when and where. It does not need to identify the people involved, and the CSA is not
 expected to investigate or to decide whether a crime really occurred. The information also feeds
 decisions about timely warnings.

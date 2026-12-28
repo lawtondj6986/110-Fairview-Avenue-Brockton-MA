@@ -2,7 +2,7 @@
 term: "Conflict of commitment"
 short: "A situation in which a faculty or staff member's outside activities take time or loyalty away from the duties they owe their institution."
 category: "University governance"
-aliases: ["Outside activities", "Outside professional activities", "Conflict of effort", "External commitments"]
+aliases: ["Conflict of effort"]
 related: ["donor-conflict-of-interest", "professional-conduct-policy", "principal-investigator", "provost", "sponsored-programs-office"]
 ---
 

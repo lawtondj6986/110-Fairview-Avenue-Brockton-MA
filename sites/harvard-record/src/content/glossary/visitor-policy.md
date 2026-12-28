@@ -16,8 +16,8 @@ in restricted areas, require sign-in at certain buildings, and limit how long a 
 visitor before a formal affiliation is needed. Laboratory visitor rules add safety training and may
 restrict work with hazardous materials. Separate requirements apply to minors on campus and, in some
 research settings, to foreign nationals under export control rules. Visits by prominent or
-high-profile people are usually arranged directly by the host and are not subject to any special
-approval unless they involve a public event.
+high-profile people may be arranged directly by the host. Whether they need any special approval
+depends on the institution's own rules.
 
 Visitor rules are among the least uniformly applied on a campus. In many academic buildings a guest
 of a professor needs no registration, so no record is created. Repeated visits can amount to a

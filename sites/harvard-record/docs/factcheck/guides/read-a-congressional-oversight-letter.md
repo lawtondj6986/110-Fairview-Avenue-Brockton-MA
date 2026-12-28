@@ -5,14 +5,18 @@
 **File:** `src/content/guides/read-a-congressional-oversight-letter.md`  
 **Page:** `/guides/read-a-congressional-oversight-letter/`  
 **Group:** Reading documents  
-**Risk score:** 2
+**Risk score:** 4
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (1)
+## Statements to check (2)
 
 1. Reporting the letter and never checking whether a response was given.
+   - Flags: Absolute statement
+   - [ ] Confirmed. Source: ______
+
+2. This site's methodology page says that a congressional letter is graded for what it says and is always described as an allegation or assertion.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

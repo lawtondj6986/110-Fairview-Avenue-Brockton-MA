@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> His account to the Crimson in December 2018 is his recorded statement.
+> In his own words to the Crimson in December 2018: “Somewhere along the way, serious questions began to arise about his past and at that point, we slowed the conversations way down and became very wary of making sure it was the right thing to do or not and eventually both he and we — the conversation waned and eventually ended several years ago”.
 
 ## The individual statements and their sources
 

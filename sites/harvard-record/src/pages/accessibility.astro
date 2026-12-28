@@ -12,15 +12,16 @@ import { site } from '../config';
     <li><strong>Reflow.</strong> Pages work at phone width without sideways scrolling. Wide tables turn into stacked cards with each value labeled.</li>
     <li><strong>Citations.</strong> Each citation link announces the source it points to and its grade, and each reference links back to where it was cited.</li>
     <li><strong>Motion.</strong> There is no animation. Smooth scrolling is turned off when your system asks for reduced motion.</li>
-    <li><strong>Without JavaScript.</strong> All content is readable with scripts turned off. Scripts add only conveniences: the filters on the timelines, ledger, source register, index of names, glossary and reference pages, the copy buttons, the marker for the current section in a page’s contents, and search.</li>
+    <li><strong>Without JavaScript.</strong> All content is readable with scripts turned off. Scripts add only conveniences: the filters on the timelines, ledger, source register, index of names, glossary and reference pages, the copy buttons, the marker for the current section in a page’s contents, search, and the interactive forms on the tools pages, which need scripts to work.</li>
     <li><strong>Print.</strong> Pages print cleanly, with the address of each source written out in the reference list.</li>
   </ul>
 
   <h2 id="tested">What has been tested</h2>
   <p>
-    Automated checks run on every build: one main heading per page, unique element identifiers, working internal
-    links and anchors, text alternatives, no sideways scrolling at phone width, and readable contrast. Automated
-    checks do not catch everything. The site has not yet had an independent audit or testing with screen-reader
+    Automated checks are run on the built site: one main heading per page, unique element identifiers, working
+    internal links and anchors, and text alternatives. A separate test in a browser looks for sideways scrolling at
+    phone width and for readable contrast in body text; unless it is told to cover every page, it covers the main
+    pages and a sample of the others. Automated checks do not catch everything. The site has not yet had an independent audit or testing with screen-reader
     users, and it does not claim formal conformance with a published standard.
   </p>
 

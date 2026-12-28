@@ -15,8 +15,8 @@ sections on future use, sharing with other researchers, commercial use and wheth
 results will be returned.
 
 The form is reviewed and approved by an ethics board, and the approved version is the one that must
-be used. Revised U.S. federal rules require the form to begin with a concise summary of the key
-information a reasonable person would want. A copy is given to the participant, and the research
+be used. Revised U.S. federal rules require it to begin with a concise and focused presentation of the
+key information most likely to help a person understand why they might or might not want to take part. A copy is given to the participant, and the research
 team keeps the signed original.
 
 A consent form is not the whole of informed consent, which is a process of explanation and

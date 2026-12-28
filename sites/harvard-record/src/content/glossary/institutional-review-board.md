@@ -20,7 +20,8 @@ Under the federal rules an IRB has at least five members and must include a scie
 non-scientist and someone not otherwise affiliated with the institution. The board examines the
 protocol and consent materials. To approve a study it must find, among other things, that risks are
 minimized and reasonable in relation to expected benefits, that participants are selected fairly,
-that informed consent will be obtained and documented, and that privacy is protected. It can approve
+that informed consent will be obtained and documented unless the rules allow a waiver, and that
+privacy is protected where appropriate. It can approve
 a study, require changes, or disapprove it, and it can suspend approved research.
 
 An IRB reviews what it is shown. It does not usually audit laboratories, verify funding sources or

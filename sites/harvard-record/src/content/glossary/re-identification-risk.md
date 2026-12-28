@@ -11,7 +11,7 @@ supposed to be de-identified. The usual route is linkage: combining the dataset 
 information, such as public records, social media or another database, until only one person fits.
 
 Genetic data carry particular risks, and several have been demonstrated in published research. A
-genome is unique. Surnames can sometimes be inferred from markers on the Y chromosome using
+genome sequence is unique to a person, apart from identical twins. Surnames can sometimes be inferred from markers on the Y chromosome using
 genealogy databases, and combined with age and place of residence this has been enough to identify
 research participants. Consumer genealogy databases allow a person to be found through relatives who
 have tested, even if that person never did. Details such as birth date, sex and postal code are also

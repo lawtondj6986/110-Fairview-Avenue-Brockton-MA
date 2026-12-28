@@ -1,6 +1,6 @@
 ---
 term: "Ranking member"
-short: "The most senior member of the minority party on a congressional committee or subcommittee, who leads that party's work on the panel."
+short: "The leading member of the minority party on a congressional committee or subcommittee, who leads that party's work on the panel."
 category: "Legal procedure"
 aliases: ["ranking minority member", "vice chair", "committee chair"]
 related: ["congressional-oversight-letter", "subpoena", "document-production"]

@@ -50,7 +50,7 @@ Also rests on: globe-2026-spotlight
 
 > The Crimson reported that a Harvard spokesperson confirmed the University’s review would cover professors shown in the released files to have corresponded with Epstein, and that the files include correspondence with George Church; CNN reported Harvard did not respond when asked whether the review includes him.
 
-Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026).
+Caveat that must travel with it: No finding by Harvard about Church or the physician named at G-05 is reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026; H-19). CNN wrote that neither Church nor Martin Nowak “has been accused of any wrongdoing in relation to Epstein’s crimes”, and that they did not reply to requests for comment. An open review is not a finding.
 
 Also rests on: crimson-2026-probe
 
@@ -148,11 +148,11 @@ Also rests on: hm-2026-probe
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (15)
+## Sentences on the site that cite this source (16)
 
 **1. /before-2008/**
 
-> STAT reported in August 2019 that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007. Professor Church said he met Epstein in 2006. He told STAT: “I certainly apologize for my poor awareness and judgment,” and said he understood the vetting of donors to be “the responsibility of the development office.” CNN reported in 2026 that he has not been accused of any wrongdoing in relation to Epstein’s crimes. His later contacts are covered on the Harvard Medical School page.
+> STAT reported in August 2019 that Epstein contributed unrestricted funding to Professor George Church’s laboratory from 2005 to 2007. Professor Church said he met Epstein in 2006. STAT reported that he apologised for having meetings and phone calls with Epstein, including after the 2008 guilty plea: “I certainly apologize for my poor awareness and judgment,” he said. He also said he understood the vetting of donors to be “the responsibility of the development office.” CNN reported in 2026 that he has not been accused of any wrongdoing in relation to Epstein’s crimes. His later contacts are covered on the Harvard Medical School page.
 
 - [ ] Supported by the document as written.
 
@@ -200,13 +200,13 @@ Also rests on: hm-2026-probe
 
 **9. /harvard-medical-school/**
 
-> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, in the sources searched to 27 December 2026 (latest report on the review: 17 June 2026). Harvard’s review was open at the date of that report. An open review is not a finding.
+> The Crimson reported on 11 February 2026 that a University spokesperson confirmed Harvard’s review would cover professors shown in the newly released files to have corresponded with Epstein, and that the files include correspondence with Professor Church. CNN reported on 19 February 2026 that Harvard did not respond to its questions about whether the review includes Professor Church, and that he remains employed at the University. The sources read for this page report no finding by Harvard about Professor Church or the physician arising from the 2026 documents, in the sources searched to 27 December 2026. The latest report on the review, in an article of The New York Times that the Boston Globe republished on 15 July 2026, reports a University spokesperson as saying that Harvard was reviewing its ties to Epstein. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
 **10. /harvard-reviews/**
 
-> The Boston Globe reported in late February 2026 that Harvard “has declined to answer questions about who is conducting the review, the timeline, or whether any report will be made public.” CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.”
+> The Boston Globe reported in late February 2026 that Harvard “has declined to answer questions about who is conducting the review, the timeline, or whether any report will be made public.” CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.” The same article says: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” It reports that neither replied to its requests for comment, that Professor George Church “apologized in 2019 for his association with Epstein”, and that Professor Martin Nowak had “expressed regret for helping develop the relationship between Harvard and Epstein.”
 
 - [ ] Supported by the document as written.
 
@@ -237,6 +237,12 @@ Also rests on: hm-2026-probe
 **15. /harvard-medical-school/ (Timeline: February to May 2026)**
 
 > Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or the physician arising from these documents.
+
+- [ ] Supported by the document as written.
+
+**16. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
+
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. CNN reported that Harvard did not respond when asked whether the review includes Professor Church. No finding had been reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). An open review is not a finding.
 
 - [ ] Supported by the document as written.
 

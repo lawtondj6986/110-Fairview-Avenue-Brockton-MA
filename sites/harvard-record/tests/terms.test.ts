@@ -99,3 +99,12 @@ test('does not link inside table header cells', () => {
   const r = linkTerms(html, terms);
   assert.match(r.html, /<th>Title IX<\/th><td><a class="term"/);
 });
+
+test('does not link words inside a quotation, even one that runs across inline tags', () => {
+  const r = linkTerms('<p>He wrote of “a capacity rating and <em>Title</em> IX, a capacity rating” in 2003.</p><p>A capacity rating is a score.</p>', terms);
+  assert.match(r.html, /<p>He wrote of “a capacity rating and <em>Title<\/em> IX, a capacity rating” in 2003\.<\/p>/);
+  assert.match(r.html, /<p>A <a class="term"/);
+  // A quotation left open does not reach the next paragraph.
+  assert.match(linkTerms('<p>“An open quotation</p><p>A capacity rating.</p>', terms).html, /class="term"/);
+  assert.match(linkTerms('<p>“Quoted” and then a capacity rating.</p>', terms).html, /class="term"/);
+});

@@ -32,11 +32,11 @@ Podcast that carried out the May 2026 database review with the Crimson.
 
 The site summarizes the record as follows:
 
-> Co-reported the records not discussed in the 2020 report.
+> The Crimson credits the programme as its partner in obtaining or reviewing the Harvard records behind articles it published in April, May and July 2026. The article of May 2026 reports that Harvard’s 2020 report did not mention a 2012 donor rating for Epstein or annual mailings to him, and did not explicitly discuss 47 contact reports.
 
 It also states what the record does not say:
 
-> Named for an official role only. No finding or allegation on this site concerns this programme.
+> It appears only as a source. No finding or allegation on this site concerns this programme.
 
 ## The individual statements and their sources
 
@@ -50,7 +50,17 @@ It also states what the record does not say:
    - It adds this caveat: A capacity rating, not a gift or pledge. The records do not explain why it was generated and do not show any new gift accepted. One joint investigation. A Harvard spokesperson declined to comment on the records but gave a statement on the 2020 report’s scope.
    - Source: Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/
+3. The Crimson reported, from documents it obtained, that in June 2004 Harvard established a $25,000 “Jeffrey E. Epstein Fund for Women’s Athletics” with a preference for women’s rugby, and that President Lawrence Summers wrote to thank Epstein a month later; a Harvard spokesperson confirmed the gift is included in the review’s total.
+   - The site classes this as: documented activity.
+   - It adds this caveat: Mr Summers’s spokesperson said his fundraising was conducted “with the full involvement of the development office and the university’s legal, financial and due diligence functions.”
+   - Sources: Women’s Rugby Players Were Told to Keep a $25,000 Gift Quiet. The Donor Was Epstein. (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/30/epstein-rugby-donation/; Harvard Promised a ‘Full’ Review of Its Epstein Ties. Its Own Files Reveal What It Left Out. (The Harvard Crimson, with Pablo Torre Finds Out, 2026) https://www.thecrimson.com/article/2026/5/1/epstein-harvard-hms-rating/
+
+4. Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. The Crimson’s article of July 2026 also says that the Wexner Foundation announced in October 2023 that it was ending its 34-year partnership with the University, and that the foundation said it was doing so over Harvard’s response to the attack on Israel of 7 October 2023 and a student group statement about the violence; the article does not report that decision as related to Epstein.
+   - Sources: Les Wexner Gave $100 Million More to Harvard Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/17/wexner-donor-records-uncovered/; Article of 9 February 2020 about Leslie Wexner and his company (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/2/10/wexner-l-brands/
+
+These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/donors-and-community/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 

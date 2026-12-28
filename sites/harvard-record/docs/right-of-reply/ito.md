@@ -26,7 +26,7 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Director of the MIT Media Lab during the period covered by MIT’s 2020 review.
+Director of the MIT Media Lab until he resigned in September 2019; MIT’s news release on its 2020 review says Epstein’s gifts to the Media Lab were made from 2013 to 2017.
 
 ## What the site says
 
@@ -36,7 +36,7 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> The review found that, because MIT had no policy on controversial donors, accepting the gifts could not be judged a policy violation. The two Crimson articles do not say which Harvard school his visiting appointment was in or when it ended.
+> MIT’s news release quotes the review’s report as saying that, since MIT then had no policy for handling controversial donors, the decision to accept the gifts made after the conviction “cannot be judged to be a policy violation,” and, in the next sentence: “But it is clear that the decision was the result of collective and significant errors in judgment that resulted in serious damage to the MIT community.” The two Crimson articles do not say which Harvard school his visiting appointment was in or when it ended.
 
 It records this response from you:
 

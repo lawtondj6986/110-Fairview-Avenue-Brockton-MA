@@ -81,7 +81,7 @@ Also rests on: crimson-2019-ethics-of-fundraising
 
 **4. /harvard-reviews/**
 
-> Status Complete. A gift policy guide followed in 2020 and Faculty sanctions in 2021. Described as ongoing on 17 June 2026. No timeline given.
+> Status Complete. A gift policy guide followed in 2020 and Faculty sanctions in 2021. Described as ongoing on 17 June 2026; a report republished on 15 July 2026 said that a University spokesperson had said Harvard was reviewing its ties to Epstein. No timeline given.
 
 - [ ] Supported by the document as written.
 

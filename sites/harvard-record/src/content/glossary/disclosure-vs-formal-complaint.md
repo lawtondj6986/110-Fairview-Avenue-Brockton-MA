@@ -10,8 +10,9 @@ Institutions distinguish several steps that everyday language lumps together as 
 disclosure is any occasion on which a person tells someone at the institution what happened. If the
 listener is a confidential resource, such as a counselor, the information normally goes no further.
 If the listener is an employee with a duty to report, the information reaches the Title IX office
-and becomes a report. A formal complaint is a further, deliberate step: a signed document asking the
-institution to investigate a named person.
+and becomes a report. A formal complaint is a further, deliberate step: a document, filed by the
+person affected or signed by the Title IX coordinator, that makes an allegation against a respondent
+and asks the institution to investigate.
 
 Each step has different consequences. After a report, the Title IX office contacts the person
 affected, offers supportive measures and explains the options. An investigation and decision

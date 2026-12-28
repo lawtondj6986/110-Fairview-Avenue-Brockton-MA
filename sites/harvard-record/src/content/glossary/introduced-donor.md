@@ -14,7 +14,7 @@ Introductions are a routine and valued source of new prospects. Trustees and cam
 expected to open their networks. Existing donors bring friends and business associates. Faculty
 members introduce people who have shown interest in their research. The development office usually
 records who made the introduction, and some institutions give informal credit to the introducer in
-their records, even though the gift legally belongs to the person who made it.
+their records, even though the legal donor is the person who made the gift.
 
 Introductions raise two questions for anyone reading a record. The first is attribution. When one
 person encourages or arranges gifts from others, internal notes may describe those gifts as

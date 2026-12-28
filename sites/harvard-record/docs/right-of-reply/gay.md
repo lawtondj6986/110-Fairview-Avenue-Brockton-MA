@@ -26,7 +26,7 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Dean of the Faculty of Arts and Sciences in 2020 and 2021 (referred to on the page by office).
+Dean of the Faculty of Arts and Sciences in 2020 and 2021.
 
 ## What the site says
 
@@ -37,6 +37,10 @@ The site summarizes the record as follows:
 It also states what the record does not say:
 
 > The sources read do not say who decided to lift the restrictions in 2023.
+
+It records this response from you:
+
+> Of her decision she wrote on 25 March 2021, as Harvard Magazine quoted her, that the sanctions were “proportionate to the severity of the behavior observed and seek to uphold and further our shared community standards, while keeping the way open to productivity and improvement.”
 
 ## The individual statements and their sources
 
@@ -59,7 +63,7 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

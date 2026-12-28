@@ -9,7 +9,10 @@ related: ["clery-act", "annual-security-report", "daily-crime-log", "prevalence-
 Clery geography is the map that decides whether an incident is counted in an institution's Clery
 statistics. It has three categories. On-campus means buildings and property the institution owns or
 controls within the same reasonably contiguous area and uses for its educational purposes, including
-residence halls, which are also reported as a separate subset. Noncampus means property owned or
+residence halls, which are also reported as a separate subset. On-campus also covers property within
+or reasonably contiguous to that area that the institution owns but another person controls, if
+students use it frequently and it supports institutional purposes, such as a food or other retail
+vendor. Noncampus means property owned or
 controlled by an officially recognized student organization, or property the institution owns or
 controls, uses for its educational purposes, and that is frequently used by students and is not
 within the main campus area. Public

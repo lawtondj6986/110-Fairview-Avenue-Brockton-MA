@@ -12,8 +12,9 @@ biospecimens through intervention or interaction, or whose identifiable private 
 biospecimens are used. A person can therefore be a research subject without ever meeting a
 researcher, for example when identifiable stored samples or records are studied.
 
-Participants have defined protections. They are entitled to the information needed for informed
-consent, to refuse or withdraw without penalty, to have risks minimized, and to have their privacy
+Participants have defined protections. They are generally entitled to the information needed for informed
+consent (a review board can waive consent in limited circumstances, and some research is exempt from
+these rules), to refuse or withdraw without penalty, to have risks minimized, and to have their privacy
 protected. Participants may be healthy volunteers or patients, and they may be paid, reimbursed or
 unpaid.
 

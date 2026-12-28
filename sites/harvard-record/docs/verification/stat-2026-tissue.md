@@ -87,7 +87,7 @@ Also rests on: globe-2026-church-tissue, globe-2026-spotlight, cnn-2026-donation
 
 **5. /harvard-medical-school/**
 
-> A second STAT article, on 4 March 2026, says that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”, its abbreviation for the project, and that as part of the study “cell lines containing Epstein’s DNA had been created in 2013”. It says that somebody “appears to have recently altered” the project’s public profile page “believed to belong to Epstein” so that it indicates he provided his consent to join the study on 31 January 2026, one day after the release and more than six years after his death. Those sentences were read in the part of the article STAT shows without a subscription; the rest was not read, and no other outlet’s report of them was found. The first article’s subheading reads: “Thirteen years later, the whereabouts of the sex offender’s skin cells are a mystery”. In the Globe’s excerpt STAT puts this as a question, whether remnants of his samples are in a freezer “somewhere at Harvard or its affiliated Boston hospitals”, and the excerpt does not answer it. STAT also wrote there that in the released emails Epstein “doesn’t spell out why he wanted his skin cells cultured for genome sequencing”. The hedges are STAT’s and we keep them. We could not read who STAT believes made the change, or why.
+> A second STAT article, on 4 March 2026, says that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”, its abbreviation for the project, and that as part of the study “cell lines containing Epstein’s DNA had been created in 2013”. It says that somebody “appears to have recently altered” the project’s public profile page “believed to belong to Epstein” so that it indicates he provided his consent to join the study on 31 January 2026, one day after the release and more than six years after his death. Those sentences were read in the part of the article STAT shows without a subscription; the rest was not read, and no other outlet’s report of the cell lines or of the change to the profile page was found. The first article’s subheading reads: “Thirteen years later, the whereabouts of the sex offender’s skin cells are a mystery”. In the Globe’s excerpt STAT puts this as a question, whether remnants of his samples are in a freezer “somewhere at Harvard or its affiliated Boston hospitals”, and the excerpt does not answer it. STAT also wrote there that in the released emails Epstein “doesn’t spell out why he wanted his skin cells cultured for genome sequencing”. The hedges are STAT’s and we keep them. We could not read who STAT believes made the change, or why.
 
 - [ ] Supported by the document as written.
 
@@ -117,7 +117,7 @@ Also rests on: globe-2026-church-tissue, globe-2026-spotlight, cnn-2026-donation
 
 **10. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
 
-> The Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them.
+> Harvard’s 2020 report and the President’s message, for the gifts; STAT’s 2019 interview with Professor Church; the Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them; and the Crimson and Harvard Magazine on Harvard’s second review.
 
 - [ ] Supported by the document as written.
 

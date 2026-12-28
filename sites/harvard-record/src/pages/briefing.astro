@@ -14,8 +14,8 @@ import { secondHandLabel } from '../lib/rows';
 const sections: { id: string; title: string; ids: string[] }[] = [
   { id: 'money', title: 'Money', ids: ['F-01', 'F-02', 'F-03', 'D-01', 'D-02', 'D-03', 'D-10', 'M-02'] },
   { id: 'access', title: 'Access', ids: ['A-01', 'A-02', 'A-04', 'A-06'] },
-  { id: 'genetics', title: 'Genetics', ids: ['G-01', 'G-03', 'G-04'] },
-  { id: 'response', title: 'What the institutions did', ids: ['R-02', 'R-03', 'R-05', 'R-06', 'D-11', 'M-07', 'M-05'] },
+  { id: 'genetics', title: 'Genetics', ids: ['G-01', 'G-23', 'G-03', 'G-04'] },
+  { id: 'response', title: 'What the institutions did', ids: ['R-02', 'R-03', 'R-13', 'R-04', 'R-05', 'R-06', 'D-11', 'M-07', 'M-05'] },
   { id: 'absent', title: 'What the record does not show', ids: ['G-10', 'M-08', 'S-14', 'L-03'] },
 ];
 const byId = new Map(claims.map((c) => [c.id, c]));
@@ -43,7 +43,7 @@ const pendingHere = sections.flatMap((s) => s.ids).filter((id) => !byId.get(id)!
       {pendingHere === 0
         ? 'Every point here has been compared with every source it cites.'
         : `${pendingHere} of the ${total} points here ${pendingHere === 1 ? 'is' : 'are'} still pending a check against every source cited; the ledger shows which.`}
-      {' '}Points about Harvard’s 2020 report cite the report itself, which was read in full on 22 December 2026. Being named in the record is not
+      {' '}Points about Harvard’s 2020 report cite the report itself, which was read in full on 22 December 2026. The 2008 conviction mentioned below is Epstein’s conviction in Florida; the report says he “pleaded guilty to charges involving solicitation of minors for prostitution.”<Cite id="harvard-2020-report" loc="p. 4" /> In quotations, PED is the Program for Evolutionary Dynamics, HMS is Harvard Medical School and FAS is the Faculty of Arts and Sciences; development staff are fundraising staff. Being named in the record is not
       evidence of wrongdoing; see <a href="/named/">people and bodies named</a> for what the record does and
       does not say about each person.
     </p>

@@ -317,7 +317,7 @@ Also rests on: harvard-2020-report, crimson-2020-report
 
 ### B-24 · Nothing on record · graded A1
 
-> No source read for this page, Harvard’s 2020 report included, says that anyone at Harvard knew of Epstein’s crimes before the allegations became public.
+> Harvard’s 2020 report and the General Counsel’s letter do not say that anyone at Harvard knew of Epstein’s crimes before the allegations became public.
 
 Caveat that must travel with it: An absence in the sources read, not a finding that no one knew. The report was read in full on 22 December 2026; it makes no finding either way on the point.
 
@@ -608,7 +608,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (99)
+## Sentences on the site that cite this source (100)
 
 **1. /before-2008/**
 
@@ -708,7 +708,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **17. /before-2008/**
 
-> No source read for this page, the report included, says that anyone at Harvard knew of Epstein’s crimes before the allegations became public. The General Counsel’s letter describes the period as “the years before Epstein’s criminal activity became known to the public.”
+> Harvard’s 2020 report and the General Counsel’s letter do not say that anyone at Harvard knew of Epstein’s crimes before the allegations became public. The General Counsel’s letter describes the period as “the years before Epstein’s criminal activity became known to the public.”
 
 - [ ] Supported by the document as written.
 
@@ -936,7 +936,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **55. /**
 
-> Jeffrey Epstein was convicted in Florida in 2008. By November of that year Harvard’s President had decided that the University should accept no further gifts from him. Harvard’s 2020 report found that none were accepted after the conviction. It also found, without being able to fix an exact number, that he likely visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he took steps to interest other donors in supporting research at Harvard.
+> Jeffrey Epstein was convicted in Florida in 2008. Harvard’s 2020 report says he “pleaded guilty to charges involving solicitation of minors for prostitution.” By November of that year Harvard’s President had decided that the University should accept no further gifts from him. Harvard’s 2020 report found that none were accepted after the conviction. It also found, without being able to fix an exact number, that he likely visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he took steps to interest other donors in supporting research at Harvard.
 
 - [ ] Supported by the document as written.
 
@@ -960,7 +960,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **59. /program-for-evolutionary-dynamics/**
 
-> The cover letter says Epstein maintained a relationship with Professor Nowak “over the next 15 years, including after Epstein’s release from prison”. It states that some members of the Harvard community continued their relationships with Epstein after his conviction, “but these relationships in and of themselves did not violate Harvard policies”, and that “inviting Epstein to campus did not violate any Harvard policies”. It identifies three aspects of his relationship to the Program that “do implicate Harvard policies”: his access to the Program’s offices, his treatment on its website, and interactions concerning one grant application. The report’s fourth recommendation asks the Faculty of Arts and Sciences to consider what further action should be taken on the same three matters. It says: “Epstein had no Harvard affiliation after he withdrew from his Visiting Fellow appointment in 2006. Yet he regularly visited, had card key access to, and was provided a designated office space within PED until 2018.”
+> The cover letter says Epstein maintained a relationship with Professor Nowak “over the next 15 years, including after Epstein’s release from prison”. It states that some members of the Harvard community continued their relationships with Epstein after his conviction, “but these relationships in and of themselves did not violate Harvard policies”, and that “inviting Epstein to campus did not violate any Harvard policies”. It identifies three aspects of his relationship to the Program that “do implicate Harvard policies”: his access to the Program’s offices, his treatment on its website, and interactions concerning one grant application. The report’s fourth recommendation is that Harvard “should consider what, if any, further actions should be taken” on the same three matters. It says: “Epstein had no Harvard affiliation after he withdrew from his Visiting Fellow appointment in 2006. Yet he regularly visited, had card key access to, and was provided a designated office space within PED until 2018.”
 
 - [ ] Supported by the document as written.
 
@@ -1200,7 +1200,13 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **99. /comparison/ (What this column rests on; Harvard)**
 
-> Harvard’s 2020 report, read in full on 22 December 2026, and the President’s message, which reproduces the General Counsel’s cover letter. Later events are from Harvard Magazine and the Crimson.
+> Harvard’s 2020 report, read in full on 22 December 2026, and the President’s message, which reproduces the General Counsel’s cover letter. Later events are from Harvard Magazine, the Crimson, the Boston Globe and Inside Higher Ed.
+
+- [ ] Supported by the document as written.
+
+**100. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
+
+> Harvard’s 2020 report and the President’s message, for the gifts; STAT’s 2019 interview with Professor Church; the Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them; and the Crimson and Harvard Magazine on Harvard’s second review.
 
 - [ ] Supported by the document as written.
 

@@ -32,11 +32,15 @@ Provost in 2020 and chair of the Gift Policy Committee; president in 2026 and ad
 
 The site summarizes the record as follows:
 
-> He led the gift policy work after the 2020 report and described the guide as a living document. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide. Harvard Magazine wrote in December 2019 that he had declined to make public the committee’s membership or the University’s policies, which it described as “under review”; he and a Vice President wrote in August 2020 that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,”.
+> He led the gift policy work after the 2020 report and described the guide as a living document. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide. Harvard Magazine wrote in December 2019 that he had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.
 
 It also states what the record does not say:
 
 > The congressional letter is addressed to him as president; it makes no assertion about his conduct.
+
+It records this response from you:
+
+> On the confidentiality of the committee’s membership, he and a Vice President wrote on 7 August 2020, in reply to student groups, that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,”.
 
 ## The individual statements and their sources
 
@@ -65,7 +69,7 @@ It also states what the record does not say:
    - It adds this caveat: One sentence in an unsigned brief about other universities. It does not say who asked him or when, and records no explanation from him. The Crimson reported that a University spokesperson declined in May 2019 and again in October 2019 to name the committee’s members (H-41 and H-32). In August 2020 he and a Vice President wrote, in reply to student groups, that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,” (H-11).
    - Source: Nobel laureates, HBS dean stepping down, Allston options, and more (Harvard Magazine, 2019) https://www.harvardmagazine.com/2019/12/brevia
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/
+These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 
@@ -74,7 +78,7 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

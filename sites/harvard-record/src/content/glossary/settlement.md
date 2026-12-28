@@ -13,8 +13,9 @@ appeal is pending. Most civil cases end this way.
 
 When a filed case settles, the parties usually submit a short notice or stipulation of dismissal.
 The agreement itself is normally not filed, and its terms, including the amount, are often
-confidential. There are exceptions. Class action settlements and settlements on behalf of minors
-require court approval and are therefore largely public. Settlements by government bodies are often
+confidential. There are exceptions. Class action settlements require
+court approval, which usually puts their terms on the public record. Settlements on behalf of minors
+often need court approval too, though details may be sealed or redacted. Settlements by government bodies are often
 obtainable under public records laws. Some states limit confidentiality clauses in cases involving
 sexual harassment or abuse.
 

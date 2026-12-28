@@ -7,6 +7,7 @@ import Callout from '../components/Callout.astro';
 ---
 <Base
   terms
+  termExclude={["compliance-review"]}
   title="The DNA and genetics record"
   description="A claim-by-claim ledger of the DNA-related material in the sources we have read, including the 2014 sequencing invoice and enrolment in the Personal Genome Project. Each claim is marked with its evidence state."
   eyebrow="DNA and genetics: what the sources report"
@@ -16,9 +17,12 @@ import Callout from '../components/Callout.astro';
 >
   <h2 id="assessment">Main points</h2>
   <p>
-    The sources read for this page do not relate these items to one another, except that CNN and STAT both place the
-    2014 invoice and the 2013 sample within Epstein’s participation in the Personal Genome Project. None of them
-    reports a shared database, a research output or an operating programme. What they report is a $2,000 payment for
+    Three of these items concern the Personal Genome Project: the budget line, the enrolment and the cell lines. The
+    physician’s statement to CNN mentions the $2,000 cheque in the sentence after the one on Epstein’s enrolment in
+    that project. The payment and the further proposals come from the same June 2014 invoice. Beyond that, the sources
+    read for this page do not relate these items to one another. CNN describes the project itself as a “public global
+    database of genetic information from volunteers”. None of the sources reports a separate database, a research
+    output or an operating programme that joins these items. What they report is a $2,000 payment for
     sequencing, further proposals for which CNN found no record of payment, enrolment in a research study in which
     cell lines were created, two orders of retail test kits, an allegation about a company’s tax benefits that ended
     in a settlement, and a budget line reported at second hand.
@@ -41,12 +45,12 @@ import Callout from '../components/Callout.astro';
       <tbody>
         <tr><th>A budget line for the Personal Genome Project</th><td data-label="Date">Not dated in the source; a related email is from 2006</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">Second-hand: Epstein’s stated plan, as relayed by the Crimson from Bloomberg News’s account of emails from his inbox. The Crimson wrote that an itemised budget found in his email “showed plans to spend $1 million on the project”. Neither the email nor Bloomberg’s article was read for this site, and the Crimson did not review the emails. The sources read do not say that Professor Church knew of the budget, and none reports that this sum was paid. The Crimson wrote on 30 September 2025 that Professor Church did not respond to its requests for comment for that article, and that a University spokesperson did not respond either.<Cite id="crimson-2025-bloomberg-emails" /></td><td data-label="Grade"><Grade g="B2" row /></td></tr>
         <tr><th>Payment for exome and fibroblast sequencing</th><td data-label="Date">June 2014</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">An initial $2,000 on an invoice from a Massachusetts General Hospital physician. CNN reports that Epstein’s staff sent a $2,000 cheque the same day, and the physician confirmed a cheque for that amount. CNN states that he “is not accused of any wrongdoing”.<Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>Stem-cell, whole-genome, gene-editing and “Venus” proposals</th><td data-label="Date">June 2014</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">CNN reports that the full breadth of the projects on the invoice would have cost $193,400. CNN did not find a record of payment for them.<Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
+        <tr><th>Stem-cell, whole-genome, gene-editing and “Venus” proposals</th><td data-label="Date">June 2014</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">CNN reports that the full breadth of the projects on the invoice would have cost $193,400. CNN did not find a record of payment for them. The physician told CNN that the “Venus” project was “an idea of Mr. Epstein that was very preliminary and never went anywhere”, and that “There was no funding, and no research.” CNN states that he “is not accused of any wrongdoing”.<Cite id="cnn-2026-thakuria" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
         <tr><th>Enrolment in the Personal Genome Project</th><td data-label="Date">By summer 2013</td><td data-label="Evidence state"><State s="activity" row="G-12" /></td><td data-label="What the source reports">The physician said in a statement to CNN that Epstein “was enrolled in the Personal Genome Project”, and added that Epstein “was a research subject”.<Cite id="cnn-2026-thakuria" /> STAT wrote that some of the released documents “revealed that Epstein had been a participant in the PGP”, its abbreviation for the project, and reported a dispute over his sample among the project’s staff in the summer of 2013.<Cite id="stat-2026-mystery" /><Cite id="stat-2026-tissue" /> The STAT sentences were read in the part of each article STAT shows without a subscription; the rest was not read.</td><td data-label="Grade"><Grade g="A2" /></td></tr>
         <tr><th>Cell lines containing his DNA</th><td data-label="Date">2013</td><td data-label="Evidence state"><State s="activity" row="G-02" /></td><td data-label="What the source reports">STAT wrote that some of the documents in the Justice Department release “revealed” that, as part of the study, “cell lines containing Epstein’s DNA had been created in 2013”. Read in the part of the article STAT shows without a subscription; the rest was not read. One outlet.<Cite id="stat-2026-mystery" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
         <tr><th>23andMe kits ordered from Amazon</th><td data-label="Date">March 2017</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">Ordered by an assistant, with a note that they were “for Jeffrey to give as gifts”. SFGate says it is unclear who received them.<Cite id="sfgate-2026-kits" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
         <tr><th>Attempted order of 30 kits for a business executive</th><td data-label="Date">Summer 2017</td><td data-label="Evidence state"><State s="activity" /></td><td data-label="What the source reports">An assistant attempted the order. The company asked about it and cancelled it around July 2017.<Cite id="sfgate-2026-kits" /></td><td data-label="Grade"><Grade g="A2" /></td></tr>
-        <tr><th>Southern Trust Company’s tax benefits</th><td data-label="Date">Settled November 2022</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">The Government of the Virgin Islands alleged that the company made fraudulent misrepresentations about its qualifications for the benefits. The case settled. No court ruled on the allegation.<Cite id="usvi-2022-settlement" /></td><td data-label="Grade"><Grade g="A1" /></td></tr>
+        <tr><th>Southern Trust Company’s tax benefits</th><td data-label="Date">Settled November 2022</td><td data-label="Evidence state"><State s="intent" /></td><td data-label="What the source reports">The Government of the Virgin Islands alleged that the company made fraudulent misrepresentations about its qualifications for the benefits. The case settled, and the release reports no court ruling on the allegation. The release does not describe the company’s business, and no source read for this page reports that it carried out genetic work.<Cite id="usvi-2022-settlement" /></td><td data-label="Grade"><Grade g="A1" /></td></tr>
       </tbody>
     </table>
   </div>
@@ -118,7 +122,7 @@ import Callout from '../components/Callout.astro';
     <p>
       As SFGate reports them, the emails show an office ordering an ordinary retail product, with ancestry gifts as
       the stated purpose. The article describes no research protocol and no collection of results, and it does not
-      relate the orders to the 2014 sequencing or to anything at Harvard. It does not say whether anyone used a kit.
+      relate the orders to the 2014 sequencing or to anything at Harvard. It does not say whether anyone used a kit from either order.
       The executive appears on this page only as the person for whom an order was placed. Being offered or sent a
       consumer test kit implies nothing about the person who receives it.
     </p>
@@ -136,7 +140,7 @@ import Callout from '../components/Callout.astro';
     On Southern Trust the release says: “The Government alleged that Southern Trust Company, an Epstein company, made
     fraudulent misrepresentations to the Virgin Islands Economic Development Authority regarding its qualifications
     for EDC tax benefits.”<Cite id="usvi-2022-settlement" /> That is an allegation by the Government in a case that
-    was settled. No court ruled on it. The release is the Government’s own account. It does not say that the
+    was settled. The release reports no court ruling on it. The release is the Government’s own account. It does not say that the
     defendants admitted liability, and it carries no statement from them.
   </p>
   <p>

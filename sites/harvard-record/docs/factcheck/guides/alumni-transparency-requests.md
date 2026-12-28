@@ -16,7 +16,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 
-2. The three most recent Form 990 returns, which a filing organization must provide on request.
+2. The three most recent Form 990 returns, which a filing organization must generally provide on request unless it has already made them widely available.
    - Flags: Other number
    - [ ] Confirmed. Source: ______
 

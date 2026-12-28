@@ -29,7 +29,9 @@ foundations that raise money for them usually do.
 
 - The IRS offers a public search tool for exempt organizations with copies of returns.
 - Several nonprofit data services publish returns at no charge, often with easier search.
-- The organization itself must provide copies of its three most recent returns on request.
+- The organization itself must generally provide copies of its three most recent returns on request.
+  It need not send copies if it has made them widely available, for example by posting them online,
+  as federal regulations allow.
 
 Search by legal name or by employer identification number (EIN). A university may comprise several
 legal entities, each with its own EIN and its own return.

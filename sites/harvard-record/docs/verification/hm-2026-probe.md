@@ -96,11 +96,11 @@ Also rests on: cnn-2026-donations
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (23)
+## Sentences on the site that cite this source (24)
 
 **1. /comparison/**
 
-> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on a question that MIT’s review left open. Harvard’s second review was still described as ongoing on 17 June 2026, the date of the latest report on it read for this page.
+> Both institutional reports date from 2020, before the Justice Department’s release of 30 January 2026. The Crimson has since reported items that were not explicitly included in Harvard’s 2020 review, and The Tech has reported emails bearing on Epstein’s claim that he arranged two gifts to MIT. The Tech wrote that the 2020 report left many questions about that claim unanswered; MIT’s news release says the review did not find evidence to support it. The Crimson described Harvard’s second review as ongoing on 17 June 2026. The latest report on it read for this page is an article of The New York Times that the Boston Globe republished on 15 July 2026; it says that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.”
 
 - [ ] Supported by the document as written.
 
@@ -118,7 +118,7 @@ Also rests on: cnn-2026-donations
 
 **4. /document-releases/**
 
-> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding or action by Harvard concerning her, as of 17 June 2026, the date of the latest report on the review read. An open review is not a finding.
+> On 11 February 2026 Harvard confirmed that its review would also cover professors shown in the newly released federal files to have corresponded with Epstein. The Crimson and Harvard Magazine named Randall among the faculty members mentioned in those files. The sources checked record no finding by Harvard concerning her, as of 15 July 2026, the date of the latest report on the review read. An open review is not a finding.
 
 - [ ] Supported by the document as written.
 
@@ -130,7 +130,7 @@ Also rests on: cnn-2026-donations
 
 **6. /donor-pathways/**
 
-> Harvard’s second review, opened in November 2025 and widened in February 2026 to include donors, had published no findings in the sources read for this page, the latest of which is dated 17 June 2026. Harvard has not said which donors are within it.
+> Harvard’s second review, opened in November 2025 and widened in February 2026 to include donors, had published no findings in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). Those sources do not report that Harvard has said which donors are within it.
 
 - [ ] Supported by the document as written.
 
@@ -190,7 +190,7 @@ Also rests on: cnn-2026-donations
 
 **16. /**
 
-> Jeffrey Epstein was convicted in Florida in 2008. By November of that year Harvard’s President had decided that the University should accept no further gifts from him. Harvard’s 2020 report found that none were accepted after the conviction. It also found, without being able to fix an exact number, that he likely visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he took steps to interest other donors in supporting research at Harvard.
+> Jeffrey Epstein was convicted in Florida in 2008. Harvard’s 2020 report says he “pleaded guilty to charges involving solicitation of minors for prostitution.” By November of that year Harvard’s President had decided that the University should accept no further gifts from him. Harvard’s 2020 report found that none were accepted after the conviction. It also found, without being able to fix an exact number, that he likely visited the offices of a research program he had funded more than 40 times between 2010 and 2018, and that he took steps to interest other donors in supporting research at Harvard.
 
 - [ ] Supported by the document as written.
 
@@ -232,7 +232,13 @@ Also rests on: cnn-2026-donations
 
 **23. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
-> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. It has not said who is included, and no finding had been reported in the sources searched to 27 December 2026 (latest report: 17 June 2026). An open review is not a finding.
+> Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. CNN reported that Harvard did not respond when asked whether the review includes Professor Church. No finding had been reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). An open review is not a finding.
+
+- [ ] Supported by the document as written.
+
+**24. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
+
+> Harvard’s 2020 report and the President’s message, for the gifts; STAT’s 2019 interview with Professor Church; the Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them; and the Crimson and Harvard Magazine on Harvard’s second review.
 
 - [ ] Supported by the document as written.
 

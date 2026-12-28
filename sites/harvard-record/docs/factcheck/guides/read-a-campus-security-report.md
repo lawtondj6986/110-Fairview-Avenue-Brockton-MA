@@ -5,22 +5,26 @@
 **File:** `src/content/guides/read-a-campus-security-report.md`  
 **Page:** `/guides/read-a-campus-security-report/`  
 **Group:** Reading documents  
-**Risk score:** 7
+**Risk score:** 11
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (3)
+## Statements to check (4)
 
 1. Federal regulations require it to be distributed to students and employees by October 1 each year.
    - Flags: Date or year
    - [ ] Confirmed. Source: ______
 
-2. Read the footnotes and any caveats about data from local police, which institutions must request but cannot always obtain.
+2. Hazing incidents, which an amendment of 2024 added to the statute.
+   - Flags: Date or year, Other number
+   - [ ] Confirmed. Source: ______
+
+3. Read the footnotes and any caveats about data from local police, which institutions must request but cannot always obtain.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 
-3. Many incidents, particularly sexual offenses, are never reported.
+4. Many incidents, particularly sexual offenses, are never reported.
    - Flags: Absolute statement
    - [ ] Confirmed. Source: ______
 

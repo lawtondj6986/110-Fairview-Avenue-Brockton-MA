@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### N-25 · Documented activity · graded A2
 
@@ -31,11 +31,24 @@ Caveat that must travel with it: The article does not name the bill, give its de
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### N-46 · Documented activity · graded A2
+
+> The Associated Press, in an article carried by AOL on 18 December 2026, reported that the law on the Epstein files enacted over the President’s veto in December 2026 gives state attorneys general, Epstein’s survivors and members of Congress “the right to sue to force compliance”, and that the administration “says it will fight the measure in court”. Reuters reported, in articles carried by AOL on 17 and 18 December 2026, that Epstein victims had sued to slow the release of more files, so that victims’ identities are not made public, that another lawsuit seeks to compel disclosure, and that Oklahoma had become “the first state known to sue the administration over its release of files on Jeffrey Epstein”.
+
+Caveat that must travel with it: News accounts; the law and the lawsuits were not read, and the articles report no ruling. A lawsuit states what one side asks for and is not a finding. Reuters reported that the Attorney General said parts of the law conflict with the Constitution or existing laws, and that the Justice Department did not immediately respond to its request for comment on Oklahoma’s lawsuit. Newsweek reported on 15 December 2026 that the ranking Democrat on the House Oversight Committee had released a report on how the committee would continue its investigation in the new Congress; the report was not read. None of the articles listed mentions Harvard.
+
+Also rests on: ap-2026-12-18-epstein-law-court, reuters-2026-12-17-doj-challenge, reuters-2026-12-18-oklahoma-lawsuit, newsweek-2026-12-15-oversight-plan
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (1)
 
 **1. /document-releases/**
 
-> December 2026 Congress The Associated Press reported, in an article the Boston Globe carried on 18 December 2026, that Congress had overridden the President’s veto of a bill on the release of further Epstein files. It gave the margins as “the House’s 415-5 vote and the Senate’s 98-1 vote” and noted that a bill passed over a veto by two-thirds of both chambers becomes law. It reported that the President had said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims”. The article does not name the bill, does not give its deadlines or say which records it covers, and does not mention Harvard. The sources checked record no release made under it. What CNN, NBC News and the Guardian reported about the law is below .
+> December 2026 Congress The Associated Press reported, in an article the Boston Globe carried on 18 December 2026, that Congress had overridden the President’s veto of a bill on the release of further Epstein files. It gave the margins as “the House’s 415-5 vote and the Senate’s 98-1 vote” and noted that a bill passed over a veto by two-thirds of both chambers becomes law. It reported that the President had said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims”. The article does not name the bill, does not give its deadlines or say which records it covers, and does not mention Harvard. The sources checked record no release made under it. What news outlets reported about the law is below .
 
 - [ ] Supported by the document as written.
 

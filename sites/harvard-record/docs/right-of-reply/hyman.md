@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> He said he could not recall the dinner, that he “occasionally saw Epstein at donor receptions but never personally interacted with him,” and that he was not interviewed for the 2020 report.
+> The Crimson reported that he said he could not recall the dinner, wrote in a statement that he occasionally saw Epstein at donor receptions but never personally interacted with him, and said he was not interviewed for the 2020 report. It quoted him: “There were good records of my calendar as provost, and I imagine the committee had access to them.”
 
 ## The individual statements and their sources
 

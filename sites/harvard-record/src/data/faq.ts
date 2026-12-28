@@ -94,7 +94,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'Is Harvard’s review finished?',
-        a: '<p>The 2020 review is complete and was published on 1 May 2020. A second review opened in November 2025, after a House committee released a batch of Epstein’s emails, and was widened in February 2026 to include donors, after the Justice Department’s release of 30 January 2026. Harvard has not said which donors or affiliates it covers. No report, interim findings or completion date had been published in the sources searched to 27 December 2026. The latest reports found, of 11 and 17 June 2026, describe the review as ongoing. An open review is not a finding about any person. Each page shows its own “last reviewed” date.</p>',
+        a: '<p>The 2020 review is complete and was published on 1 May 2020. A second review opened in November 2025, after a House committee released a batch of Epstein’s emails, and was widened in February 2026 to include donors, after the Justice Department’s release of 30 January 2026. The sources read do not report that Harvard has given a full list of the donors or affiliates it covers. No report, interim findings or completion date had been published in the sources searched to 27 December 2026. The Crimson described the review as ongoing on 11 and 17 June 2026, and the New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson said Harvard was reviewing its ties to Epstein, including “some donors.” An open review is not a finding about any person. Each record page shows its own “last reviewed” date.</p>',
       },
       {
         q: 'How does Harvard compare with MIT?',
@@ -140,7 +140,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'How often is the site updated?',
-        a: '<p>When a new public document appears or an error is found. Every page carries a “last reviewed” date, and every change is listed in the <a href="/updates/">update log</a>, which is also available as a feed.</p>',
+        a: '<p>When a new public document appears or an error is found. Each record page carries a “last reviewed” date, and every change is listed in the <a href="/updates/">update log</a>, which is also available as a feed.</p>',
       },
       {
         q: 'Can I cite or reuse this material?',

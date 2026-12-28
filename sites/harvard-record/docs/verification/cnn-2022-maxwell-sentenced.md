@@ -24,7 +24,7 @@
 
 > CNN reported that on 28 June 2022 Ghislaine Maxwell was sentenced to 20 years in prison, and that she “was also sentenced to five years of supervised release and a $750,000 fine”; the Associated Press described her at the time as “Maxwell, who denies abusing anyone”.
 
-Caveat that must travel with it: CNN reported that she was sentenced on three counts because the judge agreed that two conspiracy counts were repetitive. The Justice Department’s own press release could not be opened.
+Caveat that must travel with it: CNN reported that she was sentenced on three counts because the judge agreed that two conspiracy counts were repetitive. The Associated Press reported that, when she had a chance to speak at her sentencing, she said that it was her “greatest regret of my life that I ever met Jeffrey Epstein.” The Justice Department’s own press release could not be opened.
 
 Also rests on: globe-2022-maxwell-sentenced-ap
 
