@@ -23,29 +23,50 @@ same open items as steps in order.
   open item. `npm run review-pack` still builds `docs/review-pack.html`, the record pages with numbered
   paragraphs, for whenever the owner wants to send them to a lawyer.
 - **Size on the evening of 28 December 2026:** 890 pages; 321 sources, 318 with a check date; 418 ledger
-  rows, all with a check date; 267 automated tests. `npm run audit` gives the current count.
+  rows, all with a check date; 270 automated tests. `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
 
 ## Open items
 
-Seven, in the order they should be done. Each says who does it and how.
+Seven, (a) to (g), after one check that comes first. They are in the order they should be done. Each says who does
+it and how.
+
+### First: the site that is already public
+
+- [ ] **Before touching DNS, check the site that is already public.** Who: the owner, with the maintainer. The domain
+      will show whatever is deployed at the moment DNS changes.
+      1. In Vercel → project `harvard-public-record` → Deployments, the top production deployment says “Ready” and
+         shows the latest commit.
+      2. Open `https://harvard-public-record.vercel.app/` and look at the home page, `/ledger/`, `/search/` and
+         `/updates/`.
+      3. The maintainer runs rows 2 to 11 and row 14 of item (c) against that address.
+      Do not start (a) until this passes.
 
 ### (a) DNS at the registrar
 
 - [ ] **Point the domain at Vercel.** Who: the owner, signed in at the registrar where
       `harvarduniversityalumni.com` is held. How, in the registrar's DNS settings for the domain (often
       called “Advanced DNS” or “Manage DNS”):
-      1. Delete the parking records: every existing `A`, `CNAME`, `ALIAS` or “URL redirect” record whose
-         host is `@` or `www`. Leave `MX` and `TXT` records alone.
-      2. Add an `A` record: host `@`, value `216.150.1.1`, TTL automatic.
-      3. Add a `CNAME` record: host `www`, value `11ad4b21a75dc1d0.vercel-dns-016.com`, TTL automatic.
+      1. Before changing anything, take a screenshot of the whole DNS page, and copy down the type, host,
+         value and TTL of every record. This is your way back.
+      2. Remove only the parking records: the one for host `@` and the one for host `www` (each may be shown
+         as `A`, `CNAME`, `ALIAS` or “URL redirect”). If there is also an `AAAA` record for `@` or `www`, note it
+         and remove it too. Do not touch `MX`, `TXT`, `CAA` or any other record. If you see anything else for
+         `@` or `www` that you do not recognise, stop and ask.
+      3. Add an `A` record: host `@`, value `216.150.1.1`, TTL automatic.
+      4. Add a `CNAME` record: host `www`, value `11ad4b21a75dc1d0.vercel-dns-016.com`, TTL automatic.
          Some registrars want a full stop at the end of the value; use the form their page shows.
-      4. Save. Do not change the nameservers.
+      5. Save. Do not change the nameservers.
       Then: Vercel → project `harvard-public-record` → Settings → Domains. Both names should change to
       “Valid Configuration”, usually within an hour and at most two days. Vercel issues the certificate by
       itself once they do. If Vercel's Domains page shows different values from the two above, use the
       values Vercel shows: they are the ones it checks for.
+
+      To undo: delete the two records you added (`A` `@` `216.150.1.1` and `CNAME` `www`
+      `11ad4b21a75dc1d0.vercel-dns-016.com`) and type back the ones in your screenshot. The parking page returns,
+      usually within an hour. The site stays at `harvard-public-record.vercel.app` throughout, unless you have
+      already redirected that address (item (c)); if so, remove that redirect first.
 - [ ] **Do not treat the domain as live until item (c) passes.** Who: the same person.
 
 ### (b) A contact address for corrections and responses
@@ -65,8 +86,17 @@ Seven, in the order they should be done. Each says who does it and how.
 
 ### (c) Live-host checks, once DNS resolves
 
-- [ ] **Run these and compare each answer.** Who: the owner or the maintainer, from any computer with a
-      terminal; ten minutes. `curl -sI` prints the response headers only. Header names may print in lower
+- [ ] **See whether it worked, in a browser.** Who: the owner; five minutes, no terminal. Use a private window, and
+      also a phone with Wi-Fi off.
+      1. Open `https://www.harvarduniversityalumni.com/`: the first line reads “Independent project. Not affiliated
+         with…” and the browser shows no security warning.
+      2. Type `harvarduniversityalumni.com` without `www`: you arrive at the `www` address.
+      3. Open `/ledger`: the address becomes `/ledger/`.
+      4. Open `/no-such-page/`: the site’s own “not found” page appears.
+      5. Search for `Clery`: results appear.
+      If you see a parking page or a security warning, wait an hour and try again.
+- [ ] **For the maintainer: run these and compare each answer.** From a Mac or Linux terminal, or Git Bash on
+      Windows; ten minutes. PowerShell and the Command Prompt cannot run them. `curl -sI` prints the response headers only. Header names may print in lower
       case. Copy the commands from the rendered page (GitHub shows it), not from the raw file: there each
       `|` in the table is written with a backslash before it, and the command will not work. Step 3 of
       `docs/LAUNCH-RUNBOOK.md` has a short form without those backslashes: run its first line (`D=…`)
@@ -87,16 +117,16 @@ Seven, in the order they should be done. Each says who does it and how.
       | 11 | `curl -s -o /dev/null -w '%{http_code}\n' https://www.harvarduniversityalumni.com/no-such-page/` | `404` |
       | 12 | `curl -sv https://www.harvarduniversityalumni.com/ -o /dev/null 2>&1 \| grep -E 'subject:\|issuer:\|expire date:\|SSL certificate verify'` | a `subject` naming `www.harvarduniversityalumni.com`, an `expire date` in the future, and `SSL certificate verify ok.` |
       | 13 | the command in row 12 with `https://harvarduniversityalumni.com/` | the same, for the bare domain |
+      | 14 | `curl -sI https://www.harvarduniversityalumni.com/sources/crimson-2023-lopez-retires/` | `308` with `location: /updates/#2026-12-28-48` (a source record removed on 28 December, sent to the log entry that says so) |
 
-      In a browser: open the home page and see the non-affiliation notice as the first line; open
-      `/ledger`, and see the address bar change to `/ledger/`; open the Console tab on the home page,
+      In a browser: open the Console tab on the home page,
       `/ledger/`, `/search/` and `/briefing/` and see no blocked script or style; open `/updates.xml` and
       see the feed.
 
       If row 1 or 2 shows the parking page or a certificate error, DNS has not finished changing: wait and
-      repeat. If any of rows 3 to 9 differs, `vercel.json` is not being applied as written: tell the
+      repeat. If any of rows 3 to 9, or row 14, differs, `vercel.json` is not being applied as written: tell the
       maintainer before going on. The same commands with `https://harvard-public-record.vercel.app` in
-      place of the domain (rows 2 to 11) check the address that is live today, and can be run now.
+      place of the domain (rows 2 to 11 and 14) check the address that is live today: that is the first item above.
 - [ ] **Redirect the Vercel address to the domain.** Who: the owner. Only after every row above passes, and
       not before: until then the Vercel address is the only one that shows the site. Vercel → project →
       Settings → Domains → `harvard-public-record.vercel.app` → Edit → redirect to

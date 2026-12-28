@@ -7,8 +7,10 @@ export const site = {
   shortName: 'Public Record Project',
   tagline: 'An independent, public-source review of Jeffrey Epstein’s gifts to Harvard University, his access to it and the University’s response.',
   url: 'https://www.harvarduniversityalumni.com',
-  /** Date of the first edition. Pages published later pass their own date to the layout. */
-  firstPublished: '2026-11-20',
+  /** Date of the first edition, made before anyone could read the site. Pages written later pass their own date to the layout. */
+  firstEdition: '2026-11-20',
+  /** The day the site was put online for the public (docs/LAUNCH-CHECKLIST.md, “Done”). No page gives an earlier date of publication. */
+  publicSince: '2026-12-23',
   /** Owner's decision, 23 Dec 2026: no address is printed for now; the owner will supply one. Set it here and every page shows it. */
   correctionsEmail: '',
   /** Owner's decision, 23 Dec 2026: project name only; the About page says the publisher is a private individual, not named. */

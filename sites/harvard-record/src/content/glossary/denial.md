@@ -2,7 +2,7 @@
 term: "Denial"
 short: "A statement by a person or organization that an allegation or reported claim about them is untrue, in whole or in part."
 category: "Records and sourcing"
-aliases: ["rebuttal", "non-denial denial", "declined to comment"]
+aliases: ["rebuttal", "non-denial denial"]
 related: ["right-of-reply", "attribution", "no-evidence-of-vs-evidence-of-no", "corroboration", "on-the-record"]
 checked: "2026-12-28"
 ---

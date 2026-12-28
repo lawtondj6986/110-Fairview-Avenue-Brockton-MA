@@ -21,7 +21,7 @@ const alphabet = [...'abcdefghijklmnopqrstuvwxyz'].filter((c) => used.has(c));
     <p class="lbar-count"><span class="lf-count" data-lf-count role="status" aria-live="polite"></span> <button type="button" class="lbar-clear" data-lf-clear hidden>Show all sections</button></p>
   </form>
   <ul class="cards full">
-    <li><a class="card" href="/briefing/"><h2>The record in brief</h2><p>The key documented points with their evidence states and caveats, ready to print.</p><span class="more">Printable briefing</span></a></li>
+    <li><span id="the-record-on-one-page"></span><a class="card" href="/briefing/"><h2>The record in brief</h2><p>The key documented points with their evidence states and caveats, ready to print.</p><span class="more">Printable briefing</span></a></li>
     <li><a class="card" href="/ledger/"><h2>Claim ledger</h2><p>The factual claims behind the site’s record pages, with the evidence state, grade, sources and caveats of each.</p><span class="more">{claims.length} claims</span></a></li>
     <li><a class="card" href="/sources/"><h2>Source register</h2><p>Every source cited, with a record page showing where it is used and what rests on it.</p><span class="more">{Object.keys(sources).length} sources</span></a></li>
     <li><a class="card" href="/named/"><h2>People and bodies named</h2><p>Why each name appears, what the cited record says, and what it does not say.</p><span class="more">Fairness index</span></a></li>

@@ -16,6 +16,9 @@
 .js form[data-lf][hidden] { display: grid !important; }
 .js [data-lf-reveal][hidden],
 .js :is(#search-form, #status, #search-idle)[data-js-only][hidden] { display: block !important; }
+/* The search page is always at least a screen tall, so the foot of the page does not rise when the introduction
+   goes and drop again when the results arrive, under a finger about to tap. */
+.js main:has(#search-form) { min-height: 100vh; }
 
 /* ---------- Filter bar (sticky) ---------- */
 .lbar {

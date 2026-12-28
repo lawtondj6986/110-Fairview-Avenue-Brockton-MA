@@ -91,7 +91,7 @@ Also rests on: mit-2020-report, tech-2020-lloyd-denies, ihe-2020-lloyd
 
 **6. /comparison/ (What this column rests on; MIT)**
 
-> Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters of 2019 and 2020 and MIT’s announcements, as published by MIT News; and the Provost’s letter of December 2020. Professor Lloyd’s reply and the president’s 2026 remarks are read through The Tech and Inside Higher Ed; his own January 2020 post was not read.
+> Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters and remarks of 2019 and 2020 and MIT’s announcements, as published by MIT News; the Provost’s letter of December 2020; letters of 2020, 2021 and 2022 on gift acceptance, on MIT’s organization chart site; and the 2022 report of MIT’s working group on campus visitors. Professor Lloyd’s reply is read through The Tech and Inside Higher Ed; his own January 2020 post was not read. President Kornbluth’s 2026 remarks are read through The Tech.
 
 - [ ] Supported by the document as written.
 

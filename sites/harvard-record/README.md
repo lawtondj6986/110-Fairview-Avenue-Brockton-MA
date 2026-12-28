@@ -15,29 +15,16 @@ npm run build    # static site in dist/
 
 To deploy on Vercel, create a separate project and set its **Root Directory** to `sites/harvard-record`.
 
-## Before launch
+## Launch
 
-Nothing here should go live until these are done.
-
-- [ ] **Finish checking the sources.** In December 2026 the main pages were rewritten from the sources and
-      checked twice by automated reading (see `docs/progress/2026-12-18.md`). Run `npm run audit` for the current counts of sources and claims that carry a check date.
-      Harvard's 2020 report was read in full on 22 December 2026 in the copy posted by the Boston Globe (Harvard's
-      own address refuses automated requests; open it by hand to confirm it serves the same document). Still to do
-      by hand: the other sources the status page lists as unreadable, and work through `docs/factcheck/` for the reference content.
-- [ ] **Have a media lawyer read it.** The site names living people. The text keeps to attributed findings and
-      includes denials, but that is not a substitute for legal review.
-- [ ] **Consider the domain.** `harvarduniversityalumni.com` reads like an official alumni site. Harvard
-      enforces its trademarks, and a domain dispute is a real possibility whatever the disclaimers say. A neutral
-      domain would remove that risk.
-- [ ] Set the publisher name and corrections mailbox in `src/config.ts` (both marked `TODO`).
-- [ ] Resolve the open points listed under "Known gaps" below.
+The site has been public at `harvard-public-record.vercel.app` since 23 December 2026. The steps for the domain are in
+`docs/LAUNCH-CHECKLIST.md`.
 
 ## Known gaps in this edition
 
 - Harvard's 2020 report was read in the Boston Globe's DocumentCloud copy, not from Harvard's own address, which could not be opened.
 - Two STAT articles from 2026 are readable only above the paywall. Professor Church’s reply is read only in the excerpt the Boston Globe published.
-- The 2014 federal findings letter and agreement, the police annual report and one Chronicle article are unread.
-- Clery counts are deliberately not printed.
+- The 2014 federal findings letter and agreement and the police annual report are unread.
 - The New York Times article that STAT describes has not been checked against the original.
 - Status of Harvard's current review, and of Professor Nowak's leave, after the last report the site cites.
 
@@ -98,4 +85,4 @@ absence without a caveat, or an allegation marked as verified.
 
 **After any edit.** Change the page's `reviewed` date and add a line to `updates.ts`.
 
-Style rules are in `docs/STYLE.md`. The steps before going public are in `docs/LAUNCH-CHECKLIST.md`.
+Style rules are in `docs/STYLE.md`. The steps for putting the site on its domain are in `docs/LAUNCH-CHECKLIST.md`.

@@ -69,12 +69,11 @@ export function linkTerms(html: string, terms: GlossaryTerm[], opts: { base?: st
   const base = opts.base ?? '/glossary/';
   const exclude = new Set(opts.exclude ?? []);
 
-  // Map each surface form to its term; the first term to claim a form keeps it.
+  // Map each surface form to its term. An entry's own name beats another entry's alias; otherwise the first to claim a form keeps it.
   const byForm = new Map<string, GlossaryTerm>();
-  for (const t of terms) {
-    if (exclude.has(t.id)) continue;
+  const eligible = terms.filter((t) => !exclude.has(t.id));
+  for (const t of [...eligible.map((e) => ({ ...e, aliases: [] })), ...eligible])
     for (const f of surfaceForms(t)) if (!byForm.has(f)) byForm.set(f, t);
-  }
   if (!byForm.size) return { html, linked: [] };
 
   const forms = [...byForm.keys()].sort((a, b) => b.length - a.length);

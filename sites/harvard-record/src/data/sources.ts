@@ -1413,7 +1413,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/12/24/harvard-academic-workers-ratify-contract/',
     grade: 'A2',
     topic: 'Campus safety',
-    note: 'Published 23 December 2026 according to the page’s metadata; the web address is dated 24 December 2026. Reports that the union’s members voted 987 to 22 on Wednesday 23 December 2026 to ratify their first contract. Cited only for the result of the vote.',
+    note: 'Published 23 December 2026 according to the page’s metadata; the web address is dated 24 December 2026. Reports that the union’s members voted 987 to 22 on Wednesday 23 December 2026 to ratify their first contract. Cited for the result of the vote, what the final agreement says about discrimination and harassment cases, and the University’s statement.',
     checked: '2026-12-27',
   },
   'crimson-2026-haw-tentative': {
@@ -1642,7 +1642,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2025/12/04/metro/jeffrey-epstein-hasty-pudding-harvard/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Date taken from the page’s metadata. Cited only for two statements it carries: one by a spokesperson for Andrew Farkas and one on behalf of the Hasty Pudding’s alumni board. The gifts it reports are given on this site from other sources.',
+    note: 'Date taken from the page’s metadata. Cited only for two statements it carries, one by a spokesperson for Andrew Farkas and one on behalf of the Hasty Pudding’s alumni board, and for its sentence, credited to the Crimson, on what the Institute said it would do after the later gifts were reported. The gifts it reports are given on this site from other sources.',
     checked: '2026-12-28',
   },
   'globe-2025-doj-files-harvard-summers': {

@@ -18,7 +18,7 @@ interface Props {
   metaTitle?: string;    // a shorter text for the <title> element only, where the title is too long for a search result
   heading?: string;      // the h1, when it differs from the title (a source record's headline, a glossary term)
   crumb?: string;        // the last breadcrumb, when it differs from the title
-  published?: string;    // ISO date the page was first published, when later than the first edition
+  published?: string;    // ISO date the page was first added, when later than the first edition
   description: string;
   eyebrow?: string;
   lede?: string;
@@ -69,7 +69,8 @@ const cited = processCitations(rendered, sources, path);
 const { order, uses, headings: found } = cited;
 let body = cited.html;
 if (terms) {
-  const glossary = (await getCollection('glossary')).map((e) => ({ id: e.id, term: e.data.term, short: e.data.short, aliases: e.data.aliases }));
+  // Sorted: the collection comes in whatever order Astro's cache holds it, and where two entries share an alias the first keeps it.
+  const glossary = (await getCollection('glossary')).map((e) => ({ id: e.id, term: e.data.term, short: e.data.short, aliases: e.data.aliases })).sort((a, b) => (a.id < b.id ? -1 : 1));
   body = linkTerms(body, glossary, { exclude: termExclude }).html;
 }
 // A marker that directly follows another gets a separating comma. CSS alone cannot tell "directly follows"
@@ -125,7 +126,8 @@ const siteId = `${site.url}/#website`;
 const publisherId = `${site.url}/#publisher`;
 const pageId = isNotFound ? `${site.url}/#not-found` : `${canonical}#page`;
 const isArticle = article && !isHome;
-const firstPublished = published ?? site.firstPublished;
+// A page written before the site went online was published on the day it did.
+const firstPublished = published && published > site.publicSince ? published : site.publicSince;
 const changed = reviewed ?? modified;
 const lastModified = changed && isArticle && changed < firstPublished ? firstPublished : changed;
 // A record page with a long title takes its short name from recordOrder as its last breadcrumb, so the trail

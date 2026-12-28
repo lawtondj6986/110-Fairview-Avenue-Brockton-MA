@@ -32,13 +32,23 @@ The steps that remain to put the site on its own domain, in order. State on 28 D
 
 Steps 2, 5 and 6 do not wait for step 1 and can be done at any time.
 
+### Before step 1: the site that is already public
+
+In Vercel → Deployments, the top production deployment says “Ready” and shows the latest commit. Open
+`https://harvard-public-record.vercel.app/` and look at the home page, `/ledger/`, `/search/` and `/updates/`. The
+maintainer runs the commands of step 3 with `D=https://harvard-public-record.vercel.app` (all but the first and the
+last). The domain will show whatever is deployed when DNS changes, so do not start step 1 until this passes.
+
 ### 1. DNS at the registrar
 
 Who: the owner, signed in at the registrar that holds `harvarduniversityalumni.com`.
 
-1. Open the DNS settings for the domain.
-2. Delete the parking records: every `A`, `CNAME`, `ALIAS` or “URL redirect” record for the host `@` or
-   `www`. Leave `MX` and `TXT` records as they are. Do not change the nameservers.
+1. Open the DNS settings for the domain. Before changing anything, take a screenshot of the whole DNS page, and
+   copy down the type, host, value and TTL of every record. This is your way back.
+2. Remove only the parking records: the one for host `@` and the one for host `www` (each may be shown as `A`,
+   `CNAME`, `ALIAS` or “URL redirect”). If there is also an `AAAA` record for `@` or `www`, note it and remove it
+   too. Do not touch `MX`, `TXT`, `CAA` or any other record, and do not change the nameservers. If you see anything
+   else for `@` or `www` that you do not recognise, stop and ask.
 3. Add two records:
 
    | Type | Host | Value |
@@ -69,7 +79,9 @@ or in a letter promises one.
 ### 3. Live-host checks
 
 Who: the owner or the maintainer, once step 1 shows “Valid Configuration”. The checklist, item (c), has
-the full table of thirteen commands with the answer expected for each. The short form:
+a browser check that needs no terminal, and
+the full table of fourteen commands with the answer expected for each. The short form, for a
+Mac or Linux terminal or Git Bash on Windows:
 
 ```sh
 D=https://www.harvarduniversityalumni.com
@@ -80,6 +92,7 @@ curl -sI $D/ | grep -iE 'content-security-policy|x-frame-options|x-content-type-
 curl -sI $D/sources/harvard-2020-report/ | grep -i x-robots-tag               # x-robots-tag: noindex
 curl -sI $D/sources/ | grep -ci x-robots-tag                                  # 0
 for f in claims.csv claims.json sources.csv sources.json sources.bib search-index.json; do curl -sI $D/$f | grep -iE '^HTTP|x-robots-tag'; done   # 200 and noindex, six times
+curl -sI $D/sources/crimson-2023-lopez-retires/ | grep -iE '^HTTP|^location' # 308, location: /updates/#2026-12-28-48
 curl -sv $D/ -o /dev/null 2>&1 | grep -E 'subject:|expire date:|SSL certificate verify'   # the domain's name, a future date, "verify ok"
 ```
 
@@ -90,7 +103,8 @@ home page, `/ledger/`, `/search/` and `/briefing/`; three record pages read prop
 If the first command shows the parking page or a certificate error, DNS has not finished changing. If any
 other answer differs, stop and tell the maintainer: `vercel.json` is not being applied as written.
 
-When all of it passes: submit `https://www.harvarduniversityalumni.com/sitemap-index.xml` in Google Search
+When all of it passes, redirect `harvard-public-record.vercel.app` to `www.harvarduniversityalumni.com` (308) under
+Settings → Domains, as item (c) of the checklist says. Then submit `https://www.harvarduniversityalumni.com/sitemap-index.xml` in Google Search
 Console and Bing Webmaster Tools, and paste the home page and `/campus-safety/` into a link-preview
 checker. The first should show the card that names the subject; the second the card that carries only the
 project's name.
@@ -155,5 +169,10 @@ Deployments shows the error, and the fix is a new push.
 Vercel → Deployments → the previous production deployment → ⋯ → Instant Rollback. After a rollback, a new
 push is built but does not go live by itself: when the fix is built, open it under Deployments → ⋯ →
 Promote to Production. That puts it live and makes later pushes go live again. To take the site off
-the domain, remove the domain under Settings → Domains; to take it offline at the Vercel address as well,
+the domain: first, if `harvard-public-record.vercel.app` has been set to redirect to the domain, remove that
+redirect under Settings → Domains; then remove the domain there. To take it offline at the Vercel address as well,
 turn on Deployment Protection for production.
+
+To undo the DNS change: remove that same redirect first if it is in place, then delete the two records added in step 1
+(`A` `@` `216.150.1.1` and `CNAME` `www` `11ad4b21a75dc1d0.vercel-dns-016.com`) and type back the ones in your
+screenshot. The parking page returns, usually within an hour; the site stays at the Vercel address.

@@ -211,9 +211,14 @@ either direction. A page with no good neighbour shows no list. After adding or c
 of the pages it touches; if a pairing is wrong or could mislead, add it to the deny list with the reason.
 `tests/related.test.ts` fails if a denied pair is listed or if a listed pair lacks the shared terms.
 
-A law explainer or guide may carry `published: "YYYY-MM-DD"` in its frontmatter when it went up after
-21 November 2026; the date is used in the page's structured data only. Its `checked` date is used there as the
+A law explainer or guide may carry `published: "YYYY-MM-DD"` in its frontmatter when it was added after
+21 November 2026; the date is used in the page's structured data only, and there no page is said to have been
+published before the site was put online (`site.publicSince` in `src/config.ts`). Its `checked` date is used there as the
 date last modified.
+
+Two glossary entries should not list the same alias. Where they do, an entry named by the phrase wins, and otherwise
+the first by file name. When a published address is retired, add a line to `redirects` in `vercel.json`: a removed
+source record goes to the update log entry that says it was removed (`tests/vercel.test.mjs` holds the form).
 
 ## Page titles
 

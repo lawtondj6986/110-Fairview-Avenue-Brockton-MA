@@ -57,7 +57,7 @@ Caveat that must travel with it: Both hedges are STAT’s. Read in the part of t
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (8)
+## Sentences on the site that cite this source (7)
 
 **1. /dna-genetics/**
 
@@ -71,37 +71,31 @@ Caveat that must travel with it: Both hedges are STAT’s. Read in the part of t
 
 - [ ] Supported by the document as written.
 
-**3. /dna-genetics/**
-
-> The physician said in a statement to CNN that Epstein “was enrolled in the Personal Genome Project”, and added: “I was a physician-researcher and he [Epstein] was a research subject”. He said that a $2,000 cheque was provided to cover DNA sequencing, and that early discussions about Epstein funding research “never materialized”. He said he regrets not having known more at the time about Epstein’s background and the extent of his crimes. CNN states that he “is not accused of any wrongdoing”, that Professor George Church has not been accused of any wrongdoing related to Epstein, and that Professor Church did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month. The Harvard Medical School page sets out the full invoice, the 2013 dispute over the sample and the statements of those involved.
-
-- [ ] Supported by the document as written.
-
-**4. /harvard-medical-school/**
+**3. /harvard-medical-school/**
 
 > George Church is a professor at Harvard Medical School who leads the Personal Genome Project. CNN describes the project as a public database of genetic information from volunteers, and reports a Harvard representative as saying that it is overseen by Harvard’s Wyss Institute.
 
 - [ ] Supported by the document as written.
 
-**5. /harvard-medical-school/**
+**4. /harvard-medical-school/**
 
 > A second STAT article, on 4 March 2026, says that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”, its abbreviation for the project, and that as part of the study “cell lines containing Epstein’s DNA had been created in 2013”. It says that somebody “appears to have recently altered” the project’s public profile page “believed to belong to Epstein” so that it indicates he provided his consent to join the study on 31 January 2026, one day after the release and more than six years after his death. Those sentences were read in the part of the article STAT shows without a subscription; the rest was not read, and no other outlet’s report of the cell lines or of the change to the profile page was found. The first article’s subheading reads: “Thirteen years later, the whereabouts of the sex offender’s skin cells are a mystery”. In the Globe’s excerpt STAT puts this as a question, whether remnants of his samples are in a freezer “somewhere at Harvard or its affiliated Boston hospitals”, and the excerpt does not answer it. STAT also wrote there that in the released emails Epstein “doesn’t spell out why he wanted his skin cells cultured for genome sequencing”. The hedges are STAT’s and we keep them. We could not read who STAT believes made the change, or why.
 
 - [ ] Supported by the document as written.
 
-**6. /harvard-medical-school/ (Timeline: Summer 2013)**
+**5. /harvard-medical-school/ (Timeline: Summer 2013)**
 
 > A dispute over a sample. STAT reported that in the summer of 2013 the Personal Genome Project’s director of research learned that another member of the team was pushing to prioritise sequencing one sample, found that it was Epstein’s, and “immediately packed their belongings and headed for the exit, setting off a crisis in Church’s lab”; STAT wrote that interviews with lab members and emails it obtained “show that internal pushback succeeded in stopping any special treatment.” STAT wrote on 4 March 2026 that some of the documents in the Justice Department release “revealed” that, as part of the study, “cell lines containing Epstein’s DNA had been created in 2013”. The first article was read in the Boston Globe’s excerpt and in the part STAT shows without a subscription, the second in the part STAT shows without a subscription; the rest of each was not read. In the Boston Globe’s excerpt of the first, STAT reports that Professor Church verified the details and said he had not personally pushed for special treatment.
 
 - [ ] Supported by the document as written.
 
-**7. /comparison/ (DNA activity; Harvard Medical School and the Personal Genome Project)**
+**6. /comparison/ (DNA activity; Harvard Medical School and the Personal Genome Project)**
 
 > STAT wrote that some of the documents in the Justice Department release “revealed” that, as part of the Personal Genome Project, “cell lines containing Epstein’s DNA had been created in 2013”; that was read in the part of the article STAT shows without a subscription, and the rest was not read. CNN reported a June 2014 invoice that included $2,000 for exome and fibroblast sequencing, paid by cheque, and further proposals for which CNN found no record of payment.
 
 - [ ] Supported by the document as written.
 
-**8. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
+**7. /comparison/ (What this column rests on; Harvard Medical School and the Personal Genome Project)**
 
 > Harvard’s 2020 report and the President’s message, for the gifts; STAT’s 2019 interview with Professor Church; the Justice Department’s release, as reported by CNN, in the visible part of two paywalled STAT articles, and in the Boston Globe’s excerpt of one of them; and the Crimson and Harvard Magazine on Harvard’s second review.
 

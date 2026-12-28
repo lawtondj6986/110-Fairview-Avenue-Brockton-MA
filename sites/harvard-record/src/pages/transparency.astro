@@ -216,9 +216,10 @@ const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
     topics hold {otherTopics.reduce((n, r) => n + r.all, 0)} rows, none of which cites the review or rests on Harvard alone: {otherTopics.map((r) => r.t).join('; ')}.
   </p>
 
-  <h2 id="corrections">Corrections since launch</h2>
+  <h2 id="corrections">Corrections since the first edition</h2>
   <p>
-    The site was first published on {formatDate(site.firstPublished)}. The <a href="/updates/">update log</a> holds {corrections} correction entries since then. An
+    The first edition is dated {formatDate(site.firstEdition)}. The site was put online for the public on {formatDate(site.publicSince)}. The
+    <a href="/updates/">update log</a> holds {corrections} correction entries since the first edition. An
     entry can correct many statements, so this is not a count of errors; and an entry can stand under several headings
     below. Some entries marked “Update” also record a smaller correction. The number after a date is the entry’s
     number in the log.

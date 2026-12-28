@@ -42,7 +42,7 @@ const law = defineCollection({
     links,
     /** Date on which every checkable statement was compared with the statute or regulation text. */
     checked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
-    /** Date the explainer was first published, when later than 21 November 2026, the date the first set went up. Used in the page's structured data. */
+    /** Date the explainer was added, when later than 21 November 2026, the date of the first set. Used in the page's structured data, which gives no date before site.publicSince. */
     published: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   }),
 });
@@ -62,7 +62,7 @@ const guides = defineCollection({
     order: z.number().default(50),
     /** Date on which every checkable statement was compared with an official text. */
     checked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
-    /** Date the guide was first published, when later than 21 November 2026, the date the first set went up. Used in the page's structured data. */
+    /** Date the guide was added, when later than 21 November 2026, the date of the first set. Used in the page's structured data, which gives no date before site.publicSince. */
     published: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   }),
 });

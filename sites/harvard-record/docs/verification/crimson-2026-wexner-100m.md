@@ -16,7 +16,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### P-02 · Documented activity · graded A2
 
@@ -57,7 +57,20 @@ Also rests on: crimson-2026-wexner-denaming-rejected, crimson-2026-wexner-reacts
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+### P-34 · Documented activity · graded A2
+
+> In an interview with the Crimson on 17 June 2026, published on 19 June, Leslie Wexner said of his February 2026 deposition to the House Oversight Committee: “I didn’t know anything, I wasn’t guilty,” and called it “silly” and “a nothing burger”; he also said: “There was no question that I was afraid they were going to ask, because there was no question that I could be afraid of, because I didn’t do anything wrong,”.
+
+Caveat that must travel with it: His own statements. The same article reports that Democratic lawmakers who attended said afterwards that they doubted his account; he has repeatedly denied wrongdoing and has not been charged with a crime related to Epstein. Mr Wexner said a member of Congress, whom he did not name, left early and did not return; the Crimson added after publication that a spokesperson for a member of Congress who attended said the congresswoman “was in the deposition for hours — the entire morning and most of the afternoon, at least.” The accounts differ and the site does not choose. The interview date is read from “Wednesday” in an article published on Friday 19 June 2026.
+
+Also rests on: crimson-2026-wexner-deposition-interview
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (8)
 
 **1. /donors-and-community/**
 
@@ -85,17 +98,23 @@ Also rests on: crimson-2026-wexner-denaming-rejected, crimson-2026-wexner-reacts
 
 **5. /donors-and-community/**
 
-> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. CNN reported in the same article that a spokesperson pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”; the attorney’s sentence continues. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
+> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. CNN reported in the same article that a spokesperson pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”; the attorney’s sentence continues. Wexner told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
 
 - [ ] Supported by the document as written.
 
 **6. /donors-and-community/**
 
-> 17 June 2026, a decision. The Kennedy School’s dean told the school by email that Harvard’s Office of the President had informed the school and the proposal’s submitters that “the University’s legal obligations prohibit such a denaming.” The proposal was turned down at the first stage of the process, a review by the Office of the President and Provost, and so was not examined by a school committee. The submitters said they were given no explanation of the legal obligations. In July 2026 the Crimson reported that Harvard had still not identified them. The Kennedy School published the dean’s message on its own website on 18 June 2026. In it he writes that “the Office of the President has informed me and those who submitted the request that the University’s legal obligations prohibit such a denaming.” The published message does not say what the obligations are. What Harvard’s own description of its process says about explanations is quoted under Policy .
+> Wexner gave his own account of the deposition in an interview with the Crimson on 17 June 2026, published on 19 June. The Crimson describes it as “a nearly six-hour deposition”. “I didn’t know anything, I wasn’t guilty,” he said. “I was very happy to give the statement and the deposition to end it all.” He called the deposition “silly” and “a nothing burger”. He said few of the questions were asked by members of Congress, and added: “It was a photo op.” He also said: “There was no question that I was afraid they were going to ask, because there was no question that I could be afraid of, because I didn’t do anything wrong,”. The Crimson wrote that he “has long denied he knew anything about Epstein’s criminal behavior” and that in the interview he “repeated those claims and said Epstein had deceived him”. The Crimson reported that Democratic lawmakers who attended said afterwards that they doubted his account. Wexner has repeatedly denied wrongdoing and has not been charged with a crime related to Epstein. Wexner said that one member of Congress, whom he did not name, left the room about ten minutes into the questioning and did not return. After publication the Crimson added a statement from a spokesperson for a member of Congress who attended, who said the congresswoman “was in the deposition for hours — the entire morning and most of the afternoon, at least.” The two accounts differ, and this page does not choose between them.
 
 - [ ] Supported by the document as written.
 
 **7. /donors-and-community/**
+
+> 17 June 2026, a decision. The Kennedy School’s dean told the school by email that Harvard’s Office of the President had informed the school and the proposal’s submitters that “the University’s legal obligations prohibit such a denaming.” The proposal was turned down at the first stage of the process, a review by the Office of the President and Provost, and so was not examined by a school committee. The submitters said they were given no explanation of the legal obligations. In July 2026 the Crimson reported that Harvard had still not identified them. The Kennedy School published the dean’s message on its own website on 18 June 2026. In it he writes that “the Office of the President has informed me and those who submitted the request that the University’s legal obligations prohibit such a denaming.” The published message does not say what the obligations are. What Harvard’s own description of its process says about explanations is quoted under Policy .
+
+- [ ] Supported by the document as written.
+
+**8. /donors-and-community/**
 
 > The Crimson’s later articles describe the same gift in different words. One says that in 1991 Epstein “orchestrated” a $2 million donation from Wexner for the building’s construction and later gave $50,000 himself. Another says Wexner funded the building’s $3.6 million construction in 1994 in a deal Epstein facilitated, and a third that Wexner “helped fund” it. The 2019 article gives the building’s cost as roughly $3.6 million and its completion as 1994, and relays a 1991 New York Times report that four men, among them Epstein and Wexner, had pledged to raise $2 million for it. Crimson articles of 2003 and 2018 had described Epstein as one of the building’s funders; they are set beside Hillel’s statement on the Before 2008 page. On who gave the money, this page reports Hillel’s statement as Hillel’s statement. We have not seen Hillel’s records.
 

@@ -71,8 +71,8 @@ verified the details of the 2013 incident and clarified that he had not personal
 Epstein to receive any special treatment within his study [@globe-2026-church-tissue].
 
 [Ledger G-02](/ledger/#G-02) is similar. STAT reported that cell lines containing Epstein's DNA were
-created in 2013 as part of the Personal Genome Project, and a STAT subheading says the whereabouts
-of the cells are a mystery [@stat-2026-mystery]. That is STAT's description of the state of
+created in 2013 as part of the Personal Genome Project [@stat-2026-mystery], and the subheading of
+another STAT article says the whereabouts of the cells are a mystery [@stat-2026-tissue]. That is STAT's description of the state of
 knowledge. It does not mean the cells were destroyed, kept or used, and a sentence that implied any
 of those would add a fact.
 

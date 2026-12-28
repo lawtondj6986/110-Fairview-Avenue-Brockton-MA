@@ -42,7 +42,7 @@ It also states what the record does not say:
 
 Under the heading “Response” it prints this:
 
-> Of the solicitations of 2010 and 2011, its executive director said in a statement the Crimson reported in February 2026: “We regret that anyone associated with our organization contacted Mr. Epstein during the years in question, and in the intervening years Harvard Hillel has revised our ethics standards to prohibit interactions of this nature.” Of the building, its executive director at the time wrote in 2019 that the $50,000 was given “long before his criminal activities became known,”. The Crimson reported that he did not respond to questions about whether Hillel planned to return or review the donations. The Boston Globe wrote in July 2019: “Hillel did not respond to repeated requests for comment.”
+> Of the solicitations of 2010 and 2011, its executive director said in a statement the Crimson reported in February 2026: “We regret that anyone associated with our organization contacted Mr. Epstein during the years in question, and in the intervening years Harvard Hillel has revised our ethics standards to prohibit interactions of this nature.” Of the building, its executive director at the time wrote in 2019 that the $50,000 was given “long before his criminal activities became known,”. The Crimson reported that he did not respond to questions about whether Hillel planned to return or review the donations. The Boston Globe, reporting in July 2019 that the plaque was no longer there, wrote: “Hillel did not respond to repeated requests for comment.”
 
 ## The individual statements and their sources
 

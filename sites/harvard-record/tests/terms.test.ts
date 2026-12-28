@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { linkTerms, surfaceForms } from '../src/lib/terms.ts';
 
 const T = (id: string, term: string, aliases: string[] = []) => ({ id, term, short: `Definition of ${term}.`, aliases });
@@ -35,6 +37,18 @@ test('prefers the longest form', () => {
   const r = linkTerms('<p>Exome sequencing costs money. The exome is small.</p>', terms);
   assert.match(r.html, /href="\/glossary\/exome-sequencing\/"[^>]*>Exome sequencing</);
   assert.match(r.html, /href="\/glossary\/exome\/"[^>]*>exome</);
+});
+
+test('an entry named by a phrase keeps it over an entry that lists it as an alias, whatever the order', () => {
+  const own = T('interim-measures', 'Interim measures');
+  const alias = T('administrative-leave', 'Administrative leave', ['interim measures']);
+  for (const list of [[own, alias], [alias, own]]) assert.deepEqual(linkTerms('<p>It took interim measures.</p>', list).linked, ['interim-measures']);
+});
+
+test('“declined to comment” belongs to its own glossary entry and never to the entry on denials', () => {
+  const dir = fileURLToPath(new URL('../src/content/glossary/', import.meta.url));
+  const claims = readdirSync(dir).filter((f) => /^aliases:.*"declined to comment"/im.test(readFileSync(dir + f, 'utf8')));
+  assert.deepEqual(claims, ['declined-to-comment.md']);
 });
 
 test('matches a plural on the last word', () => {

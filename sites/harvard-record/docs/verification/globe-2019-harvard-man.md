@@ -44,7 +44,7 @@ Also rests on: crimson-2019-pudding-new
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
 **1. /before-2008/**
 
@@ -54,7 +54,13 @@ Also rests on: crimson-2019-pudding-new
 
 **2. /donors-and-community/**
 
-> The Crimson’s article of April 2019 also reported that Gratitude America gave $110,000 in 2016 to Verse Video Education, the nonprofit that funds “Poetry in America”, a television and digital project led by Elisa New, a Harvard professor of English. It wrote that she “declined to comment on the donation.” Second-hand, as relayed by the Boston Globe in July 2019: she told the radio station WBUR that she was “profoundly troubled” by the latest allegations against Epstein, and that the funds had already been spent. The Globe added that the Hasty Pudding Institute did not respond to its requests for comment. In the same article the Globe wrote: “Hillel did not respond to repeated requests for comment.” We have not read WBUR’s report. Her later statements, and what the 2025 release showed, are on the document releases page.
+> The Crimson’s article of April 2019 also reported that Gratitude America gave $110,000 in 2016 to Verse Video Education, the nonprofit that funds “Poetry in America”, a television and digital project led by Elisa New, a Harvard professor of English. It wrote that she “declined to comment on the donation.” Second-hand, as relayed by the Boston Globe in July 2019: she told the radio station WBUR that she was “profoundly troubled” by the latest allegations against Epstein, and that the funds had already been spent. The Globe added that the Hasty Pudding Institute did not respond to its requests for comment. We have not read WBUR’s report. Her later statements, and what the 2025 release showed, are on the document releases page.
+
+- [ ] Supported by the document as written.
+
+**3. /donors-and-community/**
+
+> On the earlier funding of Hillel’s building, Hillel made its own statement in 2019. On 12 September 2019 the Crimson reported that its executive director had written, in an e-mail the day before, that Hillel’s records show Epstein himself never contributed funds to the project. “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. Henry Rosovsky, the former dean for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication, and Wexner did not respond either. The Boston Globe had reported in July 2019 that the plaque was no longer there, according to a person it did not name, and that “Hillel did not respond to repeated requests for comment.”
 
 - [ ] Supported by the document as written.
 

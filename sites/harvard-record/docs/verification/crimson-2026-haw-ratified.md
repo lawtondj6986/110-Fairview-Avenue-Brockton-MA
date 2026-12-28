@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/12/24/harvard-academic-workers-ratify-contract/  
 **Status:** checked 2026-12-27
 
-**Note on this source:** Published 23 December 2026 according to the page’s metadata; the web address is dated 24 December 2026. Reports that the union’s members voted 987 to 22 on Wednesday 23 December 2026 to ratify their first contract. Cited only for the result of the vote.
+**Note on this source:** Published 23 December 2026 according to the page’s metadata; the web address is dated 24 December 2026. Reports that the union’s members voted 987 to 22 on Wednesday 23 December 2026 to ratify their first contract. Cited for the result of the vote, what the final agreement says about discrimination and harassment cases, and the University’s statement.
 
 ## Before you start
 
@@ -24,7 +24,7 @@
 
 > The Crimson reported that in a tentative first contract reached on 18 December 2026 Harvard’s union of non-tenure-track faculty and researchers dropped its request for independent arbitration in discrimination and harassment cases, proposing a compromise of “supportive measures” and a right to union representation in meetings.
 
-Caveat that must travel with it: A tentative agreement when the article was published. The Crimson later reported that members voted 987 to 22 on 23 December 2026 to ratify the contract. A University spokesperson did not immediately respond to the Crimson. The article refers to discrimination and harassment cases generally.
+Caveat that must travel with it: A tentative agreement when the article was published. The Crimson later reported that members voted 987 to 22 on 23 December 2026 to ratify the contract, that the final agreement allows union representatives to accompany workers to meetings about incidents relating to Harvard’s policies and “codifies ‘supportive measures’ for impacted workers”, and that a University spokesperson wrote that Harvard was “pleased” by the vote and would work with the union to implement the contract’s key provisions. For the first article a University spokesperson did not immediately respond to the Crimson. That article refers to discrimination and harassment cases generally.
 
 Also rests on: crimson-2026-haw-tentative
 
@@ -37,7 +37,7 @@ Also rests on: crimson-2026-haw-tentative
 
 **1. /campus-safety/**
 
-> In June 2025 the Crimson reported that Harvard, in a counterproposal to its graduate student union, rejected the union’s request to permit third-party arbitration in all discrimination and harassment cases. The union had sought arbitration “in Title IX and other gender-based and sexual misconduct cases”. A University spokesperson said the proposal “is aligned with the University’s position that the Non-Discrimination, Anti-Bullying, and Title IX policies are the appropriate processes for these concerns.” On 18 December 2026 the Crimson reported that the union of non-tenure-track faculty and researchers had reached a tentative agreement on a first contract that day, and that the union “dropped its ask for independent arbitration in discrimination and harassment cases”, proposing a compromise that would allow “supportive measures” for employees and a right to union representation in meetings about incidents under Harvard’s discrimination policies. A University spokesperson did not immediately respond to the Crimson’s request for comment. The agreement was subject to a ratification vote that was still open when the article was published. The Crimson later reported that members voted 987 to 22 on 23 December 2026 to ratify it.
+> In June 2025 the Crimson reported that Harvard, in a counterproposal to its graduate student union, rejected the union’s request to permit third-party arbitration in all discrimination and harassment cases. The union had sought arbitration “in Title IX and other gender-based and sexual misconduct cases”. A University spokesperson said the proposal “is aligned with the University’s position that the Non-Discrimination, Anti-Bullying, and Title IX policies are the appropriate processes for these concerns.” On 18 December 2026 the Crimson reported that the union of non-tenure-track faculty and researchers had reached a tentative agreement on a first contract that day, and that the union “dropped its ask for independent arbitration in discrimination and harassment cases”, proposing a compromise that would allow “supportive measures” for employees and a right to union representation in meetings about incidents under Harvard’s discrimination policies. A University spokesperson did not immediately respond to the Crimson’s request for comment. The agreement was subject to a ratification vote that was still open when the article was published. The Crimson later reported that members voted 987 to 22 on 23 December 2026 to ratify it, that the final agreement allows union representatives to accompany workers to meetings about incidents relating to Harvard’s policies and “codifies ‘supportive measures’ for impacted workers”, and that a University spokesperson wrote that Harvard was “pleased” by the vote and would work with the union to implement the contract’s key provisions.
 
 - [ ] Supported by the document as written.
 

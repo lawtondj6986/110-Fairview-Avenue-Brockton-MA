@@ -51,7 +51,7 @@ Caveat that must travel with it: A statement of absence from a copy that omits T
 
 **2. /dna-genetics/**
 
-> The copy of the statute we read is the one published by the Equal Employment Opportunity Commission, which omits Title I, the part on health insurance. That text does not mention life, disability or long-term-care insurance. Whether the Act extends to those kinds of insurance was not checked against the full text of the Act; treat that point as not yet checked.
+> The copy of the statute we read is the one published by the Equal Employment Opportunity Commission, which omits Title I, the part on health insurance. That text does not mention life, disability or long-term-care insurance. Whether the Act extends to those kinds of insurance was not checked against the full text of the Act; treat that point as not yet checked. The site’s explainer on Title I says that the Act does not apply to them, and notes that this statement does not come from the statute text read.
 
 - [ ] Supported by the document as written.
 

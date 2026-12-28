@@ -1420,7 +1420,7 @@ export const claims: Claim[] = [
     id: 'S-22', page: '/campus-safety/', topic: 'Campus safety',
     claim: 'The Crimson reported that in a tentative first contract reached on 18 December 2026 Harvard’s union of non-tenure-track faculty and researchers dropped its request for independent arbitration in discrimination and harassment cases, proposing a compromise of “supportive measures” and a right to union representation in meetings.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-haw-tentative', 'crimson-2026-haw-ratified'],
-    caveat: 'A tentative agreement when the article was published. The Crimson later reported that members voted 987 to 22 on 23 December 2026 to ratify the contract. A University spokesperson did not immediately respond to the Crimson. The article refers to discrimination and harassment cases generally.',
+    caveat: 'A tentative agreement when the article was published. The Crimson later reported that members voted 987 to 22 on 23 December 2026 to ratify the contract, that the final agreement allows union representatives to accompany workers to meetings about incidents relating to Harvard’s policies and “codifies ‘supportive measures’ for impacted workers”, and that a University spokesperson wrote that Harvard was “pleased” by the vote and would work with the union to implement the contract’s key provisions. For the first article a University spokesperson did not immediately respond to the Crimson. That article refers to discrimination and harassment cases generally.',
     checked: '2026-12-27',
   },
   {
@@ -2072,8 +2072,8 @@ export const claims: Claim[] = [
   {
     id: 'P-34', page: '/donors-and-community/', topic: 'Institutional response',
     claim: 'In an interview with the Crimson on 17 June 2026, published on 19 June, Leslie Wexner said of his February 2026 deposition to the House Oversight Committee: “I didn’t know anything, I wasn’t guilty,” and called it “silly” and “a nothing burger”; he also said: “There was no question that I was afraid they were going to ask, because there was no question that I could be afraid of, because I didn’t do anything wrong,”.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-deposition-interview'],
-    caveat: 'His own statements. The same article reports that Democratic lawmakers who attended said afterwards that they doubted his account; he has repeatedly denied wrongdoing and has not been charged with a crime. Mr Wexner said a member of Congress, whom he did not name, left early and did not return; the Crimson added after publication that a spokesperson for a member of Congress who attended said the congresswoman “was in the deposition for hours — the entire morning and most of the afternoon, at least.” The accounts differ and the site does not choose. The interview date is read from “Wednesday” in an article published on Friday 19 June 2026.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-deposition-interview', 'crimson-2026-wexner-100m'],
+    caveat: 'His own statements. The same article reports that Democratic lawmakers who attended said afterwards that they doubted his account; he has repeatedly denied wrongdoing and has not been charged with a crime related to Epstein. Mr Wexner said a member of Congress, whom he did not name, left early and did not return; the Crimson added after publication that a spokesperson for a member of Congress who attended said the congresswoman “was in the deposition for hours — the entire morning and most of the afternoon, at least.” The accounts differ and the site does not choose. The interview date is read from “Wednesday” in an article published on Friday 19 June 2026.',
     checked: '2026-12-22',
   },
   {
@@ -2343,7 +2343,7 @@ export const claims: Claim[] = [
     id: 'X-22', page: '/ghislaine-maxwell/', topic: 'Document releases',
     claim: 'Second-hand, as relayed by the Crimson in February 2026: a former housekeeper at a house Epstein rented near Harvard Square in the early 1990s said, in the Crimson’s words, that Ghislaine Maxwell “visited the house two or three times, never alone.”',
     state: 'intent', grade: 'B2', sources: ['crimson-2026-cambridge-house', 'doj-2025-maxwell-interview-day2'],
-    caveat: 'A single recollection, about thirty years later, that no other source read supports. The housekeeper is not named on this site. Separately, Ghislaine Maxwell said in the 2025 interview (day 2, pp. 271 to 272): “He had a rental in Boston as well”, and “I only went with him once”. That is her account in a proffer interview and is untested. No source read identifies the two as the same place, and the site does not treat them as the same place or as contradicting each other.',
+    caveat: 'A single recollection, about thirty years later, and no other source read gives a number of visits. The article’s opening sentence attributes its account of the house, including that Maxwell was among a “small circle of guests”, to the housekeeper and to “newly released Department of Justice records” together, and does not say which of the two supports that point. The housekeeper is not named on this site. Separately, Ghislaine Maxwell said in the 2025 interview (day 2, pp. 271 to 272): “He had a rental in Boston as well”, and “I only went with him once”. That is her account in a proffer interview and is untested. No source read identifies the two as the same place, and the site does not treat them as the same place or as contradicting each other.',
     history: 'Re-graded on 22 December 2026 from documented activity, A2, to B2.',
     checked: '2026-12-22',
   },

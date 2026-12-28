@@ -39,7 +39,7 @@ const headersFor = (path) => {
 const one = (path, key) => { const v = headersFor(path).get(key); return v?.length === 1 ? v[0] : v; };
 
 test('only known top-level settings, in the shapes Vercel accepts', () => {
-  assert.deepEqual(Object.keys(config).sort(), ['headers', 'trailingSlash']);
+  assert.deepEqual(Object.keys(config).sort(), ['headers', 'redirects', 'trailingSlash']);
   assert.equal(config.trailingSlash, true, 'must agree with trailingSlash: "always" in astro.config.mjs');
   assert.match(readFileSync(root + 'astro.config.mjs', 'utf8'), /trailingSlash:\s*'always'/);
   assert.ok(Array.isArray(config.headers) && config.headers.length <= 1024);
@@ -56,6 +56,24 @@ test('only known top-level settings, in the shapes Vercel accepts', () => {
     }
   }
   assert.equal(new Set(config.headers.map((r) => r.source)).size, config.headers.length, 'two rules with the same source');
+});
+
+test('each redirect is a literal old address that no page uses, sent for good to an address that exists', async () => {
+  const { updates } = await import('../src/data/updates.ts');
+  const { updateId } = await import('../src/lib/export.ts');
+  const { sources } = await import('../src/data/sources.ts');
+  const ids = new Set(updates.map((u, i) => updateId(u, i, updates.length)));
+  assert.ok(Array.isArray(config.redirects) && config.redirects.length >= 1);
+  assert.equal(new Set(config.redirects.map((r) => r.source)).size, config.redirects.length, 'two redirects from one address');
+  for (const r of config.redirects) {
+    assert.deepEqual(Object.keys(r).sort(), ['destination', 'permanent', 'source']);
+    assert.equal(r.permanent, true);
+    // Only addresses of removed source records so far, each sent to the log entry that records the removal.
+    const id = r.source.match(/^\/sources\/([a-z0-9-]+)\/$/)?.[1];
+    assert.ok(id && !(id in sources), `${r.source} must be the address of a source record that no longer exists`);
+    const entry = r.destination.match(/^\/updates\/#(\d{4}-\d{2}-\d{2}-\d+)$/)?.[1];
+    assert.ok(entry && ids.has(entry), `${r.destination} is not an entry in the update log`);
+  }
 });
 
 test('the security headers are sent, unchanged, on every kind of address', () => {
