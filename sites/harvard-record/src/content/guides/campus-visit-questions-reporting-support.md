@@ -1,5 +1,6 @@
 ---
 title: "Questions to ask on a campus visit about reporting and support"
+metaTitle: "Campus visit questions about reporting and support"
 description: "Specific questions about reporting options, confidential help and case handling to ask during a campus visit, with notes on what a clear answer sounds like."
 audience: "Prospective students"
 series: "Evaluating an institution"

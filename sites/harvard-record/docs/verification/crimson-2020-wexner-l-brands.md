@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### P-02 · Documented activity · graded A2
 
@@ -27,6 +27,19 @@
 Caveat that must travel with it: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift.
 
 Also rests on: crimson-2026-wexner-100m
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### P-35 · Documented activity · graded A2
+
+> CNN reported on 18 February 2026 that a spokesperson for Leslie Wexner pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”. The Crimson reported on 18 June 2026 that he “said he still believed Harvard had reached the right decision in declining to remove his name.”
+
+Caveat that must travel with it: His attorney’s statement and his own, recorded as what they said. The attorney’s sentence continues; the rest is not given here, and the court document was not read. The Crimson reported in the same article of June 2026 that a Harvard spokesperson “did not respond to a request for comment on whether the University contacted Wexner, his lawyers, or the Wexner Foundation before reaching its decision.” The Crimson reported that he did not respond to its request for comment for an article of 9 February 2020. What he said of his deposition is at P-34.
+
+Also rests on: cnn-2026-wexner-fbi-interest, crimson-2026-wexner-reacts
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

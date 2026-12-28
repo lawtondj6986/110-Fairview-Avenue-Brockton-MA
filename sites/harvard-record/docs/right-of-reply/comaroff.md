@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> He said: “I categorically deny all the accusations against me and object strongly to the University’s failure to accord me a fair process”. On his retirement, he wrote in a post on his website that the allegations and their aftermath had “no bearing on my decision to retire.” His lawyer told the Crimson in 2024 that the “understanding is that his emeritus status has not been determined”.
+> He said: “I categorically deny all the accusations against me and object strongly to the University’s failure to accord me a fair process”. On his retirement, he wrote in a post on his website that the allegations and their aftermath had “no bearing on my decision to retire.” His lawyer told the Crimson in 2024 that the “understanding is that his emeritus status has not been determined”. The Crimson reported on 4 February 2022 that his lawyers wrote in a press release about the sanctions that “Title IX investigators found John Comaroff responsible solely for verbal sexual harassment”; that is their description, and the press release was not read. On 16 May 2022 the Crimson quoted a statement by his lawyers about the lawsuit: “We note that the lawsuit’s claims are unproven, and its most serious allegations were found, in Harvard’s multiple investigations, to be unsupported by the evidence,”; that is his lawyers’ description of Harvard’s investigations, not Harvard’s.
 
 ## The individual statements and their sources
 
@@ -58,6 +58,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: He said the allegations had no bearing on his decision to retire. No source read reports any connection between him and Jeffrey Epstein.
    - Source: Embattled Harvard Professor John Comaroff Retires Without Emeritus Status (The Harvard Crimson, 2024) https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status
+
+4. The Crimson reported on 4 February 2022 that lawyers representing John Comaroff wrote in a press release about the sanctions that “Title IX investigators found John Comaroff responsible solely for verbal sexual harassment”. On 16 May 2022 it quoted a statement by his lawyers about the lawsuit against the University: “We note that the lawsuit’s claims are unproven, and its most serious allegations were found, in Harvard’s multiple investigations, to be unsupported by the evidence,”.
+   - The site classes this as: documented activity.
+   - It adds this caveat: His lawyers’ statements, recorded as what they said. The press release was not read, and the second statement is their description of Harvard’s investigations, not Harvard’s. Harvard’s announced finding is at S-11. He was not a party to the lawsuit, which was settled in August 2024 (S-12). No source read reports any connection between him and Jeffrey Epstein.
+   - Sources: 38 Harvard Faculty Sign Open Letter Questioning Results of Misconduct Investigations into Prof. John Comaroff (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/2/4/comaroff-sanctions-open-letter/; More than a Quarter of Surveyed Faculty Know Someone in their Department Who Experienced Sexual Harassment (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/5/16/faculty-survey-sexual-harassment/
 
 These statements appear on: https://harvard-public-record.vercel.app/campus-safety/
 

@@ -1,5 +1,6 @@
 ---
 title: "How a university investigates itself: internal reviews, outside counsel and special committees"
+metaTitle: "How a university investigates itself"
 description: "How a U.S. research university decides to examine its own conduct, who it asks to do the work, how scope, privilege and access shape what is found, what a final report usually contains, and the features that make a review credible."
 audience: "Everyone"
 series: "Primers"

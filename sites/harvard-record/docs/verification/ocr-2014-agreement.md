@@ -9,6 +9,8 @@
 **Original:** https://assets.documentcloud.org/documents/1386617/harvard-law-agreement.pdf  
 **Status:** PENDING CHECK
 
+**Note on this source:** Not read. Listed so that a reader can find the document. Nothing on this site is taken from it. The date given here is the one the Crimson reports, that the agreement “was reached Dec. 23”; Harvard Magazine says the parties entered into it “On December 30” (S-01). The hosting site refused access again on 28 December 2026.
+
 ## Before you start
 
 - [ ] The link opens the publisher's own copy of the document.
@@ -20,11 +22,11 @@
 
 ### S-01 · Documented activity · graded A2
 
-> The Crimson reported that in December 2014 the federal Office for Civil Rights found Harvard Law School in violation of Title IX, and a resolution agreement was reached.
+> The Crimson and Inside Higher Ed each reported that the federal Office for Civil Rights announced on 30 December 2014 that it had found Harvard Law School in violation of Title IX and had entered a resolution agreement with Harvard; Harvard Magazine reported the finding and the agreement in a note dated 12 February 2015.
 
-Caveat that must travel with it: Not yet checked against the finding itself: this is the Crimson’s report. The findings letter and agreement themselves could not be opened.
+Caveat that must travel with it: As reported: three press reports of the Office’s announcement. None reproduces the findings letter or the resolution agreement, and neither document was read: the site that hosts them refused access on 15 and 28 December 2026, so they are listed as not read and nothing is taken from them. The reports differ on the date of the agreement. The Crimson says the agreement “was reached Dec. 23” and that the Office announced it on Tuesday, 30 December; Harvard Magazine says the Office and the Law School “entered into a resolution agreement” “On December 30”. This site does not resolve the difference. Inside Higher Ed’s text shows no byline; it describes the agreement as one with “Harvard University and its law school”. No student complainant or respondent is named in any of the three. The Crimson names the law professor who filed the federal complaint in 2010; this site does not.
 
-Also rests on: crimson-2014-ocr, ocr-2014-letter
+Also rests on: crimson-2014-ocr, ihe-2014-hls-title-ix-agreement, hm-2015-brevia-ma15, ocr-2014-letter
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,7 +37,7 @@ Also rests on: crimson-2014-ocr, ocr-2014-letter
 
 **1. /campus-safety/**
 
-> The Office found that procedures the Law School adopted in September 2014 had already addressed many of the problems. The Crimson reported that the Office nonetheless identified “deficiencies” in both the Law School’s interim procedures and the University-wide policy. The Law School’s dean wrote that she was confident its most recently adopted procedures “comply with Title IX,” and the University said it “could and should do more.” The findings letter and the agreement are public documents.
+> The Crimson reported that the Office found that procedures the Law School adopted in September 2014 had already addressed many of the problems, and that the Office nonetheless identified “deficiencies” in both the Law School’s interim procedures and the University-wide policy. The Law School’s dean wrote that she was confident its most recently adopted procedures “comply with Title IX,” and the University said it “could and should do more.” The findings letter and the agreement are public documents. The site that hosts them refused access, and neither was read. They are listed so that a reader can find them; nothing on this page is taken from them.
 
 - [ ] Supported by the document as written.
 

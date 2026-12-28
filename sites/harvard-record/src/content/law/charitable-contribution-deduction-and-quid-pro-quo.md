@@ -1,5 +1,6 @@
 ---
 title: "Charitable contribution deductions and the quid pro quo disclosure rule"
+metaTitle: "Charitable deductions and the quid pro quo disclosure rule"
 citation: "26 U.S.C. §§ 170 and 6115"
 short: "The tax rules that let donors deduct gifts to charities, reduce the deduction by the value of anything received in return, and require charities to tell donors that value."
 jurisdiction: "Federal"

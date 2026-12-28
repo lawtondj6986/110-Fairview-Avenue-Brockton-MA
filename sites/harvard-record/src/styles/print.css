@@ -4,7 +4,22 @@
    navigation and controls are dropped, each reference prints its address
    and is not split across pages.
 ------------------------------------------------------------------- */
-@page { margin: 16mm 15mm 18mm; }
+@page {
+  margin: 16mm 15mm 19mm;
+  /* The foot of every sheet: the non-affiliation notice and the page's address on the left, the sheet number on
+     the right. The two strings come from the layout (src/layouts/Base.astro). A browser that does not print
+     page-margin boxes leaves them out; the notice and the address are also printed at the head of the first sheet. */
+  @bottom-left {
+    content: var(--print-notice) "\A" var(--print-url);
+    white-space: pre; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 6.5pt; line-height: 1.35; color: #222;
+    vertical-align: top; padding-top: 3.5mm; text-align: left;
+  }
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    white-space: nowrap; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 6.5pt; line-height: 1.35; color: #222;
+    vertical-align: top; padding-top: 3.5mm; text-align: right;
+  }
+}
 
 @media print {
   :root {
@@ -53,14 +68,29 @@
   h3 { font-size: 11.5pt; margin: 11pt 0 3pt; }
   p, li, dd, blockquote { orphans: 3; widows: 3; }
   .callout, .named, .card, .figures li, blockquote, pre,
-  ol.briefing li, ol.path li, dl.terms > div, details.faq { break-inside: avoid; }
+  ol.path li, dl.terms > div, details.faq { break-inside: avoid; }
+  /* A briefing point may run on to the next sheet; its statement is not split, and stays with its state and row. */
+  ol.briefing .b-claim { break-inside: avoid; break-after: avoid; }
+  ol.briefing .b-meta { break-after: avoid; }
+  /* An entry in the index of names may run on to the next sheet: most are longer than the space left on one.
+     A label is never left at the foot of a sheet without the text it heads. */
+  .named.nx { break-inside: auto; }
+  .named dt { break-after: avoid; }
+  .named.nx :is(.nx-brief, .nx-where) { break-inside: avoid; }
+  /* On paper the links are not tap targets: set inline, a comma is not carried to the start of a line. */
+  .named.nx .nx-where a { display: inline !important; padding: 0; }
   .callout { border-color: #999; }
   ol.briefing li { padding: 0.4rem 0; }
   /* Citation markers are not tap targets on paper: in table cells they return to plain raised numbers. */
   sup.cite a, :is(td, th) sup.cite a { display: inline; min-width: 0; height: auto; line-height: inherit; margin: 0; padding: 0; }
   :is(td, th):has(sup.cite), td:has(> .grade ~ sup.cite) { line-height: inherit; }
-  /* A long timeline entry may run on to the next page; its heading stays with its first lines. */
-  .timeline > li { break-inside: auto; }
+  /* A long timeline entry may run on to the next page; its heading stays with its first lines. The date sits
+     above the heading, as on a phone: a two-column entry cannot be split between sheets and leaves them part empty. */
+  .timeline > li { break-inside: auto; display: block; padding-left: 1.6rem; }
+  .timeline > li::after { left: calc(0.35rem - 1px); }
+  .timeline > li::before { left: 0; top: 0.3rem; }
+  .timeline time { text-align: left; padding-top: 0; break-after: avoid; }
+  .timeline h3 { margin-top: 0.15rem; }
   .timeline .tl-tags { break-before: avoid; }
 
   /* Tables: the header row repeats on each page. A long row may run on to the next page rather than leave half a page blank. */

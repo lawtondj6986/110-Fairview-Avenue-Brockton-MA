@@ -1,5 +1,6 @@
 ---
 title: "How money reaches a faculty member's lab: gifts, grants, sponsored research and discretionary funds"
+metaTitle: "How money reaches a faculty member's lab: gifts and grants"
 description: "The separate channels through which money reaches an individual professor's research group at a U.S. research university, which office controls each one, how much review each receives, and the records each produces."
 audience: "Researchers"
 series: "Primers"

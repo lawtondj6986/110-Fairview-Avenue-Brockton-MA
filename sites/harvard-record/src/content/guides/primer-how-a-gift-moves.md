@@ -1,5 +1,6 @@
 ---
 title: "How a gift moves through a university: from first conversation to endowed fund"
+metaTitle: "How a gift moves, from first conversation to endowed fund"
 description: "A plain-language walk through the life of a major gift at a typical U.S. research university, from the first meeting with a fundraiser to a signed agreement, an endowed fund and years of stewardship, with the documents each step leaves behind."
 audience: "Everyone"
 series: "Primers"

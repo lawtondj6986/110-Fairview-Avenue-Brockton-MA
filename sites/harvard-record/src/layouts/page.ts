@@ -78,3 +78,36 @@ for (const b of document.querySelectorAll<HTMLButtonElement>('.print-btn[data-pr
   b.hidden = false;
   b.addEventListener('click', () => window.print());
 }
+
+// 6. On a phone the section list and the on-page contents are drop-downs: Escape closes the one that holds the
+// focus and returns the focus to its button. On a wide screen both are always open and the key does nothing.
+addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape' || !matchMedia('(max-width: 61.99rem)').matches) return;
+  const box = (document.activeElement as HTMLElement | null)?.closest<HTMLDetailsElement>('#site-nav[open], #page-toc[open]');
+  if (!box) return;
+  box.open = false;
+  box.querySelector<HTMLElement>('summary')?.focus();
+});
+
+// 7. A table too wide for its column scrolls sideways inside its frame. Where the frame holds nothing that takes
+// the focus (no link or citation), the frame itself takes it, so that the arrow keys can scroll it, and it is
+// named after the table's caption or the heading the table sits under.
+const frames = [...document.querySelectorAll<HTMLElement>('.table-wrap')];
+const sizeFrames = () => {
+  for (const f of frames) {
+    const scrolls = f.scrollWidth > f.clientWidth + 1;
+    const ours = f.dataset.scrolls === '1';
+    if (scrolls && !ours && !f.hasAttribute('tabindex') && !f.querySelector('a[href], button, input, select, summary, [tabindex]')) {
+      const t = f.querySelector('table');
+      const by = t?.getAttribute('aria-labelledby');
+      const name = t?.querySelector('caption')?.textContent ?? t?.getAttribute('aria-label') ?? (by ? document.getElementById(by)?.textContent : '') ?? '';
+      f.tabIndex = 0;
+      f.setAttribute('role', 'region');
+      f.setAttribute('aria-label', `Table, scrolls sideways: ${name.trim().replace(/\s+/g, ' ').slice(0, 120)}`);
+      f.dataset.scrolls = '1';
+    } else if (!scrolls && ours) {
+      f.removeAttribute('tabindex'); f.removeAttribute('role'); f.removeAttribute('aria-label'); delete f.dataset.scrolls;
+    }
+  }
+};
+if (frames.length) { sizeFrames(); addEventListener('resize', sizeFrames); addEventListener('load', sizeFrames); }

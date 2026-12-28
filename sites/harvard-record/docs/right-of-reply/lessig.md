@@ -26,17 +26,17 @@ concerns, and every correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
-Harvard Law School professor quoted by the Crimson in May 2023.
+Harvard Law School professor quoted by the Crimson in May 2023, and the author of an opinion article in the Crimson in April 2021 about the findings on Professor Nowak.
 
 ## What the site says
 
 The site summarizes the record as follows:
 
-> He told the Crimson he felt Professor Nowak had been “scapegoated” by the 2020 report.
+> He told the Crimson he felt Professor Nowak had been “scapegoated” by the 2020 report. In an opinion article in the Crimson in April 2021 he wrote that Professor Nowak “is being disciplined because of offenses that are plainly not offenses at all, or that when committed, were not viewed as anything more than simple mistakes.” (row R-17).
 
 It also states what the record does not say:
 
-> He appears only as a source of comment. The remainder of his remarks, about another person, is not carried on this site.
+> He appears only as a source of comment. An opinion article is its author’s argument, not a finding, and not this site’s view. The remainder of his remarks, about another person, is not carried on this site, and what his article says about other people is not used.
 
 ## The individual statements and their sources
 
@@ -44,6 +44,11 @@ It also states what the record does not say:
    - The site classes this as: documented activity.
    - It adds this caveat: Rests on a department chair’s recollection; no University announcement was found. Harvard Magazine says the sanctions “were lifted by the FAS in 2023”. Harvard and Professor Nowak declined to comment.
    - Sources: Harvard Lifted Sanctions on Epstein-Associated Professor Martin Nowak in March (The Harvard Crimson, 2023) https://www.thecrimson.com/article/2023/5/22/nowak-sanctions-lifted/; Harvard Professor Martin Nowak Resigns From Austrian Academy Amid Epstein Scrutiny (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/2/nowak-austrian-academy-resignation/; Martin Nowak Placed on Leave a Second Time (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein
+
+2. Lawrence Lessig, a professor at Harvard Law School, wrote in an opinion article in the Harvard Crimson in April 2021 that “Nowak has not been punished for associating with Epstein”. Of a charge which, he wrote, the Dean’s notification to Professor Nowak made about the source of matching funds reported to the Templeton Foundation, he wrote: “The Templeton Foundation was neither confused nor misled, meaning there could be no ‘misrepresentation.’” He also wrote: “Rather, Nowak is being disciplined because of offenses that are plainly not offenses at all, or that when committed, were not viewed as anything more than simple mistakes.” In the same article he wrote: “It was wrong for Harvard to continue any association with Epstein after 2008.”
+   - The site classes this as: stated intent or allegation.
+   - It adds this caveat: One professor’s published argument, in an opinion article. It is not a finding and it is not this site’s view. It rests on his reading of letters and e-mails that were not read for this site, among them the Dean’s notification, and the article records no reply from Harvard. The reports of the March 2021 findings read for this site do not mention the grant; what Harvard’s 2020 report concluded about the Templeton Foundation, and how it qualified that conclusion, is on the page under “The grant”. The Faculty’s findings of March 2021 are at R-03, and the Crimson reported in 2026 that the underlying findings were not overturned (R-04). What the article says about other people is not used.
+   - Source: Epstein at Harvard: We’re Not Finished Yet (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/4/14/lessig-epstein-at-harvard/
 
 These statements appear on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/
 

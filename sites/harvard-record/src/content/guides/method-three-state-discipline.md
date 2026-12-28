@@ -1,5 +1,6 @@
 ---
 title: "The three-state discipline: stated intent, documented activity, official finding"
+metaTitle: "The three-state discipline: intent, activity, finding"
 description: "A method for sorting every claim by what the record actually shows: that something was said, that something was done, or that an official finding confirms it."
 audience: "Researchers"
 series: "Research methods"

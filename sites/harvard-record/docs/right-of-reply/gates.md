@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> His representatives told MIT’s investigators that his support for MIT had “always been completely independent of Mr. Epstein.”
+> His representatives told MIT’s investigators that his support for MIT had “always been completely independent of Mr. Epstein.” MIT Technology Review reported on 7 September 2019 that a spokesperson for him said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker that was not read: “A spokesperson for Gates denied that Epstein directed his donations, the article said.” MIT Technology Review wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.”
 
 ## The individual statements and their sources
 
@@ -53,6 +53,11 @@ It records this response from you:
    - The site classes this as: a statement that no record was found.
    - It adds this caveat: A finding of no evidence, made in 2020. MIT’s news release says Epstein said in 2014 that he had arranged the gifts. 2026 reporting concerns who helped arrange them, not whose money it was (see M-06).
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Eight revelations from MIT’s Jeffrey Epstein report (MIT Technology Review, 2020) https://www.technologyreview.com/2020/01/10/130928/mit-jeffrey-epstein-donations-media-lab-joi-ito-seth-lloyd-funding-ethics/
+
+3. MIT Technology Review reported on 7 September 2019 that a spokesperson for Bill Gates said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker: “A spokesperson for Gates denied that Epstein directed his donations, the article said.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: His spokesperson’s denial, as two outlets reported it. The New Yorker’s article was not read, so The Tech’s sentence reaches this site at second hand. MIT Technology Review also wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.” The magazine is published by MIT. What MIT’s review found about the gift is at M-08, and The Tech’s reading of emails released in 2026 is at M-06.
+   - Sources: Joi Ito, director of MIT Media Lab, resigns over ties to Jeffrey Epstein (MIT Technology Review, 2019) https://www.technologyreview.com/2019/09/07/133122/joi-ito-mit-media-lab-resignation-jeffrey-epstein-sex-abuse-donation/; Media Lab Director Joi Ito resigns after efforts to hide his ties with Epstein are revealed (The Tech (MIT), 2019) https://thetech.com/2019/09/07/joi-ito-resigns; MIT’s “disqualified” donors aren’t necessarily banned from donating, says Media Lab whistleblower (MIT Technology Review, 2019)
 
 These statements appear on: https://harvard-public-record.vercel.app/donor-pathways/
 

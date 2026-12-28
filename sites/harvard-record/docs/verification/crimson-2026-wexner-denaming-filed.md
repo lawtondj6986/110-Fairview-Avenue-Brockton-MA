@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### P-05 · Documented activity · graded A2
 
@@ -31,11 +31,24 @@ Caveat that must travel with it: The Graduate Council resolution did not call di
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### P-36 · Documented activity · graded A2
+
+> A Harvard Kennedy School spokesperson wrote in a statement that the Crimson reported in February 2026: “We take concerns raised by members of our community very seriously,” and “Jeffrey Epstein’s crimes are reprehensible.” In March 2026, after a formal proposal to remove Leslie Wexner’s name from a building was filed, a School spokesperson said in a statement: “We take concerns raised by members of our community very seriously,”.
+
+Caveat that must travel with it: The School’s own statements, as the Crimson reported them. Each went on to refer to the University’s review. The Crimson reported on 10 February 2026 that a spokesperson for the School “did not respond to a request for comment on whether Wexner’s name would be removed from the building.”
+
+Also rests on: crimson-2026-wexner-students, crimson-2026-wexner-coconspirator
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (2)
 
 **1. /donors-and-community/**
 
-> March 2026, a resolution and a formal proposal. The Harvard Graduate Council passed a resolution calling for a transparent, time-bound review of the building’s name under Harvard’s denaming policy. The resolution did not call directly for removal. Later the same week, on 13 March 2026, a group that included two Kennedy School professors and several student leaders filed a formal proposal under that policy. It asked for the name to be removed, for a digital exhibit setting out Wexner’s philanthropy and his relationship with Epstein, and for Harvard to raise funds for an endowed faculty chair on sexual harm and violence. A University spokesperson confirmed that the proposal had been received.
+> March 2026, a resolution and a formal proposal. The Harvard Graduate Council passed a resolution calling for a transparent, time-bound review of the building’s name under Harvard’s denaming policy. The resolution did not call directly for removal. Later the same week, on 13 March 2026, a group that included two Kennedy School professors and several student leaders filed a formal proposal under that policy. It asked for the name to be removed, for a digital exhibit setting out Wexner’s philanthropy and his relationship with Epstein, and for Harvard to raise funds for an endowed faculty chair on sexual harm and violence. A University spokesperson confirmed that the proposal had been received. A School spokesperson said in a statement: “We take concerns raised by members of our community very seriously,”.
 
 - [ ] Supported by the document as written.
 

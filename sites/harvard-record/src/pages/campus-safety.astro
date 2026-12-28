@@ -11,7 +11,7 @@ import Callout from '../components/Callout.astro';
   eyebrow="Campus safety"
   lede="This page summarises what official records and established reporting show about sexual misconduct at Harvard and how the University has responded. It is a reference for people weighing institutional culture. It is separate from the donor material elsewhere on this site."
   reviewed="2026-12-23"
-  basis="Federal civil-rights records; Harvard’s own surveys and reports; Harvard Crimson reporting"
+  basis="The Education Department’s campus crime data; the text of the statute and its regulation; Harvard’s own surveys, statements and reports; press reports"
 >
   <Callout title="How this page treats individuals" plain>
     <p>
@@ -38,6 +38,7 @@ import Callout from '../components/Callout.astro';
   <p>Figures change every year. These are the primary sources to read directly.</p>
   <ul>
     <li><strong>Annual Security Report.</strong> Federal law (the Clery Act) requires each college or university that takes part in federal student aid programs to prepare, publish and distribute an annual security report every year.<Cite id="lii-20-usc-1092" loc="subsection (f)(1)" /> The Department of Education’s regulations require the report to be distributed to enrolled students and current employees by October 1 of each year, and list rape and fondling among the crimes to be counted.<Cite id="lii-34-cfr-668-41" loc="paragraph (e)(1)" /><Cite id="lii-34-cfr-668-46" loc="paragraph (c)(1)(i)(B)" /> The duty is the institution’s. Harvard’s report is issued by its police department; the Crimson reported that the report covering 2025 was released on 1 October 2026.<Cite id="crimson-2026-hupd-report" /><Cite id="hupd-asr" /> Counts depend on which locations are included, so read the tables and their notes together.</li>
+    <li><strong>The Department of Education’s data.</strong> The Department’s Office of Postsecondary Education publishes the statistics that each institution submits to it, on its Campus Safety and Security data site, with files to download for each year. Harvard’s institution number there is 166027. The Department says it has not verified the figures institutions report.<Cite id="ope-2026-campus-safety-data" /> What it shows for Harvard is set out <a href="#clery">below</a>.</li>
     <li><strong>Student surveys.</strong> Harvard took part in national surveys in 2015 and 2019, and in 2024 in a survey taken with nine other universities.<Cite id="hm-2015-aau" /><Cite id="harvard-2024-hesma" /></li>
     <li><strong>Complaint data.</strong> Harvard publishes annual figures on disclosures and formal complaints. The office responsible has been reorganised more than once. Since August 2025 it has been the Office for Community Support, Non-Discrimination, Rights, and Responsibilities, as the Crimson reported; see <a href="#policy">Policy changes</a>.<Cite id="crimson-2025-csndr" /> Check the University’s site for the current publisher.</li>
   </ul>
@@ -76,16 +77,38 @@ import Callout from '../components/Callout.astro';
     are the Crimson’s reading of those reports. We could not open the reports themselves, so each figure is
     attributed to the Crimson and graded as reporting.<Cite id="crimson-2026-hupd-report" /><Cite id="crimson-2025-hupd-report" />
   </p>
+  <p>
+    There is a second source, and it is a primary one. The Department of Education publishes the statistics that
+    institutions submit to it under the Clery Act. Its data for Harvard were read on 28 December 2026 and are set
+    beside the Crimson’s figures in the table. They are the figures Harvard reported to the Department. The
+    Department says of all such figures: “The crime data reported by the institutions have not been subjected to
+    independent verification by the U.S. Department of Education. Therefore, the Department cannot vouch for the
+    accuracy of the data reported here.”<Cite id="ope-2026-campus-safety-data" /> The Department’s data stop at
+    calendar year 2024. 2025 is not yet in them.
+  </p>
   <div class="table-wrap">
     <table class="stack">
-      <caption>Reports counted in Harvard’s annual security reports, as the Crimson gives them. Where the articles read give no figure, the cell says so.</caption>
+      <caption>Reports counted in Harvard’s annual security reports, as the Crimson gives them, and the figures Harvard submitted to the Department of Education, as the Department publishes them for the University as a whole. In the Department’s rows each cell gives on campus + noncampus + public property; the sum is this site’s arithmetic. Where a source gives no figure, the cell says so.</caption>
       <thead><tr><th>Category</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>Source</th></tr></thead>
       <tbody>
         <tr><th>Reported rapes</th><td data-label="2022">16</td><td data-label="2023">17</td><td data-label="2024">7</td><td data-label="2025">12</td><td data-label="Source"><Grade g="A2" /><Cite id="crimson-2025-hupd-report" /><Cite id="crimson-2026-hupd-report" /></td></tr>
-        <tr><th>Stalking incidents</th><td data-label="2022">Not given</td><td data-label="2023">4</td><td data-label="2024">Not given</td><td data-label="2025">13</td><td data-label="Source"><Grade g="A2" /><Cite id="crimson-2026-hupd-report" /></td></tr>
+        <tr><th>Rape, in the Department of Education’s data</th><td data-label="2022">15 + 0 + 1 = 16</td><td data-label="2023">16 + 0 + 1 = 17</td><td data-label="2024">7 + 0 + 0 = 7</td><td data-label="2025">Not yet in the data</td><td data-label="Source"><Grade g="A1" /><Cite id="ope-2026-campus-safety-data" /></td></tr>
+        <tr><th>Stalking incidents</th><td data-label="2022">Not given by the Crimson. The Department’s data: 6 on campus, 0 noncampus, 1 on public property</td><td data-label="2023">4</td><td data-label="2024">Not given by the Crimson. The Department’s data: 10 on campus, 0 noncampus, 0 on public property</td><td data-label="2025">13</td><td data-label="Source"><Grade g="A2" /><Cite id="crimson-2026-hupd-report" /> <Grade g="A1" /><Cite id="ope-2026-campus-safety-data" /></td></tr>
+        <tr><th>Stalking, in the Department of Education’s data</th><td data-label="2022">6 + 0 + 1 = 7</td><td data-label="2023">4 + 0 + 0 = 4</td><td data-label="2024">10 + 0 + 0 = 10</td><td data-label="2025">Not yet in the data</td><td data-label="Source"><Grade g="A1" /><Cite id="ope-2026-campus-safety-data" /></td></tr>
+        <tr><th>Domestic violence, in the Department of Education’s data</th><td data-label="2022">0 + 0 + 5 = 5</td><td data-label="2023">2 + 0 + 8 = 10</td><td data-label="2024">1 + 0 + 5 = 6</td><td data-label="2025">Not yet in the data</td><td data-label="Source"><Grade g="A1" /><Cite id="ope-2026-campus-safety-data" /></td></tr>
       </tbody>
     </table>
   </div>
+  <p>
+    For the figures this page prints from both sources, the numbers are the same. For rape, the Department’s cells add up to 16 for 2022, 17
+    for 2023 and 7 for 2024, which are the Crimson’s figures. For stalking in 2023 they add up to 4, and for
+    domestic violence in 2023 to 10, which are again the Crimson’s figures. Each sum is this site’s arithmetic:
+    the on-campus, noncampus and public-property cells added together. The Department’s record gives each location
+    separately. Of the rapes on campus, its data place 13, 16 and 6 in student housing in the three years; those
+    are a subset of the on-campus figure and are not added again. The Department’s data also give what the
+    articles read do not: the stalking cells for 2022 and 2024, and the domestic-violence cells for
+    2024.<Cite id="ope-2026-campus-safety-data" />
+  </p>
   <p>
     These are counts of reports in the categories the Clery Act requires a university to disclose. The Crimson
     wrote in 2025 that the figures “only cover crimes the University is required to disclose under the Clery
@@ -96,25 +119,81 @@ import Callout from '../components/Callout.astro';
   </p>
   <p>
     The two articles also give figures for reports of domestic violence: 10 for 2023 in the 2025 article, and 10
-    for 2025 in the 2026 article. They give different figures for 2024, so this page prints no 2024 figure until
-    the report’s own table can be read.<Cite id="crimson-2025-hupd-report" /><Cite id="crimson-2026-hupd-report" />
+    for 2025 in the 2026 article. They give different figures for 2024, and this page prints neither, because the
+    report’s own table could not be read.<Cite id="crimson-2025-hupd-report" /><Cite id="crimson-2026-hupd-report" />
+    The Department’s data give the cells Harvard submitted for 2024: 1 on campus, none on noncampus property and 5
+    on public property, which add up to 6. By campus, they are none on campus and 4 on public property for the
+    Cambridge Campus, and 1 on campus and 1 on public property for the Longwood Campus.<Cite id="ope-2026-campus-safety-data" />
+  </p>
+  <p>
+    The Department’s data files go back further than the articles read for this page. The next table gives, for
+    Harvard’s Cambridge Campus, the cells in those files for calendar years 2005 to 2024.<Cite id="ope-2026-campus-safety-data" />
+  </p>
+  <div class="table-wrap">
+    <table class="stack">
+      <caption>Sex offences reported for Harvard’s Cambridge Campus in the Department of Education’s data files, calendar years 2005 to 2024: forcible sex offences to 2013; rape and fondling, counted separately, from 2014. “Blank” means the cell is empty in the Department’s file.</caption>
+      <thead><tr><th>Year</th><th>What is counted</th><th>On campus</th><th>Of which in student housing</th><th>Noncampus</th><th>Public property</th></tr></thead>
+      <tbody>
+        <tr><th>2005</th><td data-label="What is counted">Forcible sex offences</td><td data-label="On campus">12</td><td data-label="Of which in student housing">12</td><td data-label="Noncampus">Blank</td><td data-label="Public property">17</td></tr>
+        <tr><th>2006</th><td data-label="What is counted">Forcible sex offences</td><td data-label="On campus">18</td><td data-label="Of which in student housing">16</td><td data-label="Noncampus">Blank</td><td data-label="Public property">18</td></tr>
+        <tr><th>2007</th><td data-label="What is counted">Forcible sex offences</td><td data-label="On campus">15</td><td data-label="Of which in student housing">15</td><td data-label="Noncampus">Blank</td><td data-label="Public property">24</td></tr>
+        <tr><th>2008</th><td data-label="What is counted">Forcible sex offences</td><td data-label="On campus">15</td><td data-label="Of which in student housing">15</td><td data-label="Noncampus">Blank</td><td data-label="Public property">4</td></tr>
+        <tr><th>2009</th><td data-label="What is counted">Forcible sex offences</td><td data-label="On campus">17</td><td data-label="Of which in student housing">17</td><td data-label="Noncampus">Blank</td><td data-label="Public property">4</td></tr>
+        <tr><th>2010</th><td data-label="What is counted">Forcible sex offences</td><td data-label="On campus">31</td><td data-label="Of which in student housing">27</td><td data-label="Noncampus">Blank</td><td data-label="Public property">1</td></tr>
+        <tr><th>2011</th><td data-label="What is counted">Forcible sex offences</td><td data-label="On campus">21</td><td data-label="Of which in student housing">21</td><td data-label="Noncampus">Blank</td><td data-label="Public property">5</td></tr>
+        <tr><th>2012</th><td data-label="What is counted">Forcible sex offences</td><td data-label="On campus">31</td><td data-label="Of which in student housing">31</td><td data-label="Noncampus">Blank</td><td data-label="Public property">7</td></tr>
+        <tr><th>2013</th><td data-label="What is counted">Forcible sex offences</td><td data-label="On campus">35</td><td data-label="Of which in student housing">33</td><td data-label="Noncampus">0</td><td data-label="Public property">5</td></tr>
+        <tr><th>2014</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 33; fondling 6</td><td data-label="Of which in student housing">Rape 33; fondling 4</td><td data-label="Noncampus">Rape 0; fondling 1</td><td data-label="Public property">Rape 0; fondling 3</td></tr>
+        <tr><th>2015</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 34; fondling 6</td><td data-label="Of which in student housing">Rape 33; fondling 4</td><td data-label="Noncampus">Rape 0; fondling 0</td><td data-label="Public property">Rape 2; fondling 12</td></tr>
+        <tr><th>2016</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 27; fondling 10</td><td data-label="Of which in student housing">Rape 24; fondling 5</td><td data-label="Noncampus">Rape 0; fondling 0</td><td data-label="Public property">Rape 1; fondling 6</td></tr>
+        <tr><th>2017</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 35; fondling 10</td><td data-label="Of which in student housing">Rape 21; fondling 4</td><td data-label="Noncampus">Rape 0; fondling 0</td><td data-label="Public property">Rape 1; fondling 4</td></tr>
+        <tr><th>2018</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 30; fondling 14</td><td data-label="Of which in student housing">Rape 28; fondling 4</td><td data-label="Noncampus">Rape 1; fondling 0</td><td data-label="Public property">Rape 1; fondling 2</td></tr>
+        <tr><th>2019</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 26; fondling 7</td><td data-label="Of which in student housing">Rape 14; fondling 2</td><td data-label="Noncampus">Rape 0; fondling 0</td><td data-label="Public property">Rape 0; fondling 4</td></tr>
+        <tr><th>2020</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 16; fondling 5</td><td data-label="Of which in student housing">Rape 13; fondling 2</td><td data-label="Noncampus">Rape 0; fondling 0</td><td data-label="Public property">Rape 0; fondling 1</td></tr>
+        <tr><th>2021</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 21; fondling 5</td><td data-label="Of which in student housing">Rape 15; fondling 0</td><td data-label="Noncampus">Rape 0; fondling 0</td><td data-label="Public property">Rape 1; fondling 2</td></tr>
+        <tr><th>2022</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 15; fondling 20</td><td data-label="Of which in student housing">Rape 13; fondling 13</td><td data-label="Noncampus">Rape 0; fondling 0</td><td data-label="Public property">Rape 1; fondling 3</td></tr>
+        <tr><th>2023</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 16; fondling 6</td><td data-label="Of which in student housing">Rape 16; fondling 2</td><td data-label="Noncampus">Rape 0; fondling 0</td><td data-label="Public property">Rape 1; fondling 1</td></tr>
+        <tr><th>2024</th><td data-label="What is counted">Rape and fondling, counted separately</td><td data-label="On campus">Rape 7; fondling 3</td><td data-label="Of which in student housing">Rape 6; fondling 0</td><td data-label="Noncampus">Rape 0; fondling 0</td><td data-label="Public property">Rape 0; fondling 4</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    The categories changed in 2014, so the two periods are not like for like. The Department’s note reads: “Prior
+    to the 2015 collection, Rape and Fondling statistics were combined under Sex offenses – Forcible”. In the
+    files the combined category ends with calendar year 2013, and the separate counts of rape and fondling begin
+    with 2014. These are counts of reports. They are not counts of incidents, and they are not findings. The
+    Department has not verified them. A higher count can reflect more reporting. 2025 is not yet in the
+    Department’s data. The student-housing figures are a subset of the on-campus figures. Harvard’s Longwood
+    Campus in Boston has its own rows in the files, which are not in this table. They are not zero in every year:
+    for example, 13 forcible sex offences on public property in 2007, and 1 rape on campus in 2014 and 1 in
+    2016.<Cite id="ope-2026-campus-safety-data" />
   </p>
 
   <h2 id="federal">Federal civil-rights findings</h2>
   <h3>Harvard Law School, 2014</h3>
   <p>
-    On 30 December 2014 the Crimson reported that the U.S. Department of Education’s Office for Civil Rights had found
-    Harvard Law School in violation of Title IX, after an investigation that followed a complaint filed in 2010. The
-    school’s earlier policy had used a “clear and convincing” standard of evidence, a higher burden than the
-    “preponderance” standard the Office preferred. A resolution agreement was reached on 23 December 2014. It required,
-    among other things, a review of complaints from the 2012–13 and 2013–14 academic years.<Cite id="crimson-2014-ocr" />
+    On 30 December 2014 the Crimson and Inside Higher Ed each reported that the U.S. Department of Education’s Office
+    for Civil Rights had announced that day that it had found Harvard Law School in violation of Title IX and had
+    entered a resolution agreement with Harvard.<Cite id="crimson-2014-ocr" /><Cite id="ihe-2014-hls-title-ix-agreement" />
+    Harvard Magazine reported the finding and the agreement in a note dated 12 February 2015.<Cite id="hm-2015-brevia-ma15" />
+    The Crimson reported that the investigation followed a complaint filed in 2010, and that the school’s earlier
+    policy had used a “clear and convincing” standard of evidence, a higher burden than the “preponderance”
+    standard the Office preferred. It reported that the agreement required, among other things, a review of
+    complaints from the 2012–13 and 2013–14 academic years.<Cite id="crimson-2014-ocr" />
   </p>
   <p>
-    The Office found that procedures the Law School adopted in September 2014 had already addressed many of the
-    problems. The Crimson reported that the Office nonetheless identified “deficiencies” in both the Law School’s
+    The reports differ on the date of the agreement. The Crimson says the agreement “was reached Dec. 23” and was
+    announced on 30 December.<Cite id="crimson-2014-ocr" /> Harvard Magazine says the Office and the Law School
+    “entered into a resolution agreement” “On December 30”.<Cite id="hm-2015-brevia-ma15" /> We could not read the
+    agreement, and we do not resolve the difference.
+  </p>
+  <p>
+    The Crimson reported that the Office found that procedures the Law School adopted in September 2014 had already
+    addressed many of the problems, and that the Office nonetheless identified “deficiencies” in both the Law School’s
     interim procedures and the University-wide policy. The Law School’s dean wrote that she was confident its most
     recently adopted procedures “comply with Title IX,” and the University said it “could and should do more.”<Cite id="crimson-2014-ocr" /> The findings letter and the agreement are public
-    documents.<Cite id="ocr-2014-letter" /><Cite id="ocr-2014-agreement" />
+    documents. The site that hosts them refused access, and neither was read. They are listed so that a reader
+    can find them; nothing on this page is taken from them.<Cite id="ocr-2014-letter" /><Cite id="ocr-2014-agreement" />
   </p>
   <h3>Harvard College and the Faculty of Arts and Sciences</h3>
   <p>
@@ -142,6 +221,7 @@ import Callout from '../components/Callout.astro';
   <p>
     Harvard Magazine’s article of 9 May 2019 records no response from Professor Domínguez. The Chronicle’s
     articles could not be opened, and any response he gave there is not recorded here.<Cite id="hm-2019-dominguez" />
+    The Crimson reported on 14 September 2022 that he “did not respond immediately to requests for comment”,<Cite id="crimson-2022-09-14-non-response" /> and on 25 May 2023 that he “did not respond to multiple requests for comment.”<Cite id="crimson-2023-05-25-tenure" />
     No source read for this site reports any connection between him and Jeffrey Epstein. He is on this page because
     his case led Harvard to commission the external review of how it handles sexual harassment that is described
     next, and that review is part of the University’s campus-safety record.
@@ -163,6 +243,8 @@ import Callout from '../components/Callout.astro';
     hostile work environment over the course of several years,” and had also documented behavior that was not sexual
     harassment but violated the Faculty’s professional conduct policy. Professor Fryer was placed on administrative
     leave for two years and his research lab was closed.<Cite id="gay-2019-fryer" /><Cite id="hm-2019-fryer" />
+    The Crimson wrote that day: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.”<Cite id="crimson-2019-07-10-fryer-leave" />
+    On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”.<Cite id="crimson-2019-10-05-fryer-lab" />
   </p>
   <p>
     He returned to teaching and research in July 2021, barred from advisory or supervisory roles for a further two
@@ -177,11 +259,12 @@ import Callout from '../components/Callout.astro';
     administrative leave for the spring semester and limits on his teaching and advising through at least the 2022–23
     academic year.<Cite id="harvard-2022-statement" /> He said: “I categorically deny all the accusations against me
     and object strongly to the University’s failure to accord me a fair process and to respect my academic judgment.”<Cite id="crimson-2022-comaroff" />
+    The Crimson reported on 4 February 2022 that his lawyers wrote in a press release about the sanctions that “Title IX investigators found John Comaroff responsible solely for verbal sexual harassment”; that is their description, and the press release was not read.<Cite id="crimson-2022-02-04-comaroff-lawyers" />
   </p>
   <p>
     Three graduate students sued the University in 2022, alleging that it had failed to act on reports of harassment.
     Professor Comaroff was not a party to the case. Harvard said in 2022 that it disputed the allegations of the
-    lawsuit.<Cite id="harvard-2022-statement" /> In August 2024 the students settled with the University, and the
+    lawsuit.<Cite id="harvard-2022-statement" /> On 16 May 2022 the Crimson quoted a statement by his lawyers: “We note that the lawsuit’s claims are unproven, and its most serious allegations were found, in Harvard’s multiple investigations, to be unsupported by the evidence,”.<Cite id="crimson-2022-05-16-faculty-survey" /> That is his lawyers’ description of Harvard’s investigations, not Harvard’s; what Harvard announced is in the paragraph above. In August 2024 the students settled with the University, and the
     parties agreed to dismiss the case with prejudice. The Crimson reported that he and his attorneys “have repeatedly
     denied the allegations”, that Harvard did not immediately respond to its request for comment on the settlement, and
     that his attorney declined to comment.<Cite id="crimson-2024-comaroff-suit" /> He retired on 30 June 2024 without

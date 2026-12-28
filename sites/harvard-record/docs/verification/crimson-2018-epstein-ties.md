@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Used for David Gergen’s account of an approach to the Kennedy School, the University spokesperson’s statement, the description of the 2003 commitment as a pledge, the dating of the Hillel gift and the 2006 charge, and one statement by Professor Dershowitz about the years before 2006. Other parts of the article are not carried on this site.
+**Note on this source:** Used for David Gergen’s account of an approach to the Kennedy School, the University spokesperson’s statement, the description of the 2003 commitment as a pledge, the dating of the Hillel gift and the 2006 charge, and one statement by Professor Dershowitz about the years before 2006. Other parts of the article are not carried on this site.  Also cited, from 28 December 2026, for the sentence reporting what Henry Rosovsky wrote in an e-mail about seminars, and for the sentence that an assistant for Lawrence Summers declined to comment; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (6)
+## Ledger claims resting on this source (8)
 
 ### B-04 · Documented activity · graded A2
 
@@ -96,7 +96,31 @@ Caveat that must travel with it: One person’s recollection, given in 2018, of 
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (11)
+### B-46 · Documented activity · graded A2
+
+> The Crimson reported on 5 May 2023 that a spokesperson for Lawrence Summers said he “did not personally receive money from him”, meaning Epstein. It reported on 21 May 2023 that a spokesperson for him wrote that his involvement with the Program for Evolutionary Dynamics was entirely during his presidency and prior to Epstein’s arrest, and that Harvard’s gift procedures were followed. The Boston Globe reported on 18 November 2025 that a spokesperson for him “said he fully cooperated in an interview for the investigation, but declined to comment further.”
+
+Caveat that must travel with it: His spokespeople’s statements, as the newspapers reported them: the first two in the Crimson’s paraphrase, the third in the Globe’s. The first follows a statement the Crimson says was given to the Wall Street Journal, whose article was not read. The investigation in the third is Harvard’s 2020 review, about which the Globe had asked. The Crimson reported in December 2018 that an assistant for him declined to comment.
+
+Also rests on: crimson-2023-summers-wsj, crimson-2023-nowak, globe-2025-report-omitted-gift
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### B-47 · Documented activity · graded A2
+
+> The Crimson reported on 3 December 2018 that Henry Rosovsky wrote in an e-mail that the seminars took place at the offices of Harvard’s Program of Evolutionary Dynamics, as the Crimson named it, and that he “attended a couple of sessions and lost interest.”
+
+Caveat that must travel with it: His own account, as the Crimson reported it; the e-mail was not read. The seminars are those which, in the same article, Alan Dershowitz said Epstein had hosted in Cambridge. Mr Rosovsky died in 2022.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (13)
 
 **1. /before-2008/**
 
@@ -118,47 +142,59 @@ Caveat that must travel with it: One person’s recollection, given in 2018, of 
 
 **4. /before-2008/**
 
-> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. He later acted as one of Epstein’s lawyers; see document releases . In December 2018 he told the Crimson: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
+> The response from Mr Summers’s side, as the sources give it: a spokesperson said that “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson adds that Mr Summers “has previously said that his association with Epstein was ‘a major error of judgement,’” and that his spokesperson confirmed he was interviewed for the 2020 review. In 2023 the Crimson reported a spokesperson as saying that he did not solicit donations for the University from Epstein following his conviction and that he “deeply regrets being in contact with Epstein after his conviction.” The Crimson reported in the same article that the spokesperson said he “did not personally receive money from him.” The sentence follows a statement that the Crimson says the spokesperson gave to the Wall Street Journal, whose article was not read. The Crimson reported on 21 May 2023 that a spokesperson for him wrote that his involvement with the Program for Evolutionary Dynamics was entirely during his presidency and prior to Epstein’s arrest, and that Harvard’s gift procedures were followed. The Boston Globe reported on 18 November 2025 that, in response to its questions about Harvard’s 2020 report, a spokesperson for him “said he fully cooperated in an interview for the investigation, but declined to comment further.” The Crimson reported in December 2018 that an assistant for him declined to comment. His contacts after 2008, and what followed in 2025 and 2026, are covered on the document releases page.
 
 - [ ] Supported by the document as written.
 
 **5. /before-2008/**
 
-> The Crimson reported on 3 December 2018 that David Gergen, a professor at Harvard Kennedy School, said Epstein approached him about making a donation to the School, in an encounter that he “said took place around 2004 or 2005”. “It turned out he was serious and we, of course, had to do due diligence on him as we do on every donor, and the due diligence report that came back said that there were some questions about his past but that the University saw no reason not to receive the potential gift,” Mr Gergen said. The Crimson wrote: “Gergen said the idea for the donation was eventually scrapped.” In his words, “serious questions began to arise about his past and at that point, we slowed the conversations way down”, and “the conversation waned and eventually ended several years ago,” he said.
+> Henry Rosovsky. The May article calls him “Epstein’s oldest friend in the bunch” and quotes an e-mail about how they met, twelve years earlier: “we were introduced by a mutual friend, Mr. Leslie Wexner,” he wrote. That places the introduction in about 1991. The article says “Kosslyn and Rosovsky say Epstein has supported their research”. The gifts the sources itemise, listed in the table above, include none for his work. In June 2003 the Crimson quoted him: “I hope that he will, over time, become one of the leading supporters of science at Harvard,” he wrote. In December 2018 the Crimson wrote: “Rosovsky wrote in an email that the seminars took place at the offices of Harvard’s Program of Evolutionary Dynamics and that he ‘attended a couple of sessions and lost interest.’” The seminars are those which, in the same article, Professor Dershowitz said Epstein had hosted in Cambridge. Mr Rosovsky died in 2022.
 
 - [ ] Supported by the document as written.
 
 **6. /before-2008/**
 
-> This is Mr Gergen’s recollection, given in 2018, of events he placed in 2004 or 2005. He appears here only as the source of that account, speaking about his own part in a fundraising conversation. We have not seen the due-diligence report he describes, and the sources read do not date it or say who wrote it. No gift to the Kennedy School appears among the gifts the sources itemise. For the same article a University spokesperson declined to comment on any questions about Epstein: “We decline to comment,” the spokesperson wrote.
+> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. He later acted as one of Epstein’s lawyers; see document releases . In December 2018 he told the Crimson: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
 
 - [ ] Supported by the document as written.
 
 **7. /before-2008/**
 
-> A Crimson article of December 2018 refers to the time “When Epstein was first charged in July 2006”.
+> The Crimson reported on 3 December 2018 that David Gergen, a professor at Harvard Kennedy School, said Epstein approached him about making a donation to the School, in an encounter that he “said took place around 2004 or 2005”. “It turned out he was serious and we, of course, had to do due diligence on him as we do on every donor, and the due diligence report that came back said that there were some questions about his past but that the University saw no reason not to receive the potential gift,” Mr Gergen said. The Crimson wrote: “Gergen said the idea for the donation was eventually scrapped.” In his words, “serious questions began to arise about his past and at that point, we slowed the conversations way down”, and “the conversation waned and eventually ended several years ago,” he said.
 
 - [ ] Supported by the document as written.
 
 **8. /before-2008/**
 
-> An approach to the Kennedy School about 2004 to 2005, by one professor’s later account
+> This is Mr Gergen’s recollection, given in 2018, of events he placed in 2004 or 2005. He appears here only as the source of that account, speaking about his own part in a fundraising conversation. We have not seen the due-diligence report he describes, and the sources read do not date it or say who wrote it. No gift to the Kennedy School appears among the gifts the sources itemise. For the same article a University spokesperson declined to comment on any questions about Epstein: “We decline to comment,” the spokesperson wrote.
 
 - [ ] Supported by the document as written.
 
 **9. /before-2008/**
 
+> A Crimson article of December 2018 refers to the time “When Epstein was first charged in July 2006”.
+
+- [ ] Supported by the document as written.
+
+**10. /before-2008/**
+
+> An approach to the Kennedy School about 2004 to 2005, by one professor’s later account
+
+- [ ] Supported by the document as written.
+
+**11. /before-2008/**
+
 > The year of the Hillel building gift, and how articles before 2019 described Epstein’s part in it Sources differ
 
 - [ ] Supported by the document as written.
 
-**10. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
+**12. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
 > A donation for Harvard Hillel’s building. The Crimson reported in 2026 that Epstein arranged a $2 million donation from Leslie Wexner, whose financial adviser he then was, for the construction of Harvard Hillel’s building, and reported in 2019 that Epstein did not contribute to it. Earlier Crimson articles describe it differently: one of 2003 says the two “teamed up in the early 1990s to fund the construction” and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift; one of 2018 gives the year as 1990. Harvard Hillel’s executive director said in a statement the Crimson reported on 12 September 2019 that Epstein “facilitated” the gift, which “was donated by the Wexners”, that the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991, and that Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment. The accounts still differ on the year. Mr Wexner did not respond to the Crimson’s request for comment in September 2019.
 
 - [ ] Supported by the document as written.
 
-**11. /before-2008/ (Timeline: About 2004 to 2005)**
+**13. /before-2008/ (Timeline: About 2004 to 2005)**
 
 > An approach to the Kennedy School, by a professor’s later account. David Gergen, a Kennedy School professor, told the Crimson in 2018 that Epstein approached him about a donation to the School around 2004 or 2005, that a due-diligence report “said that there were some questions about his past but that the University saw no reason not to receive the potential gift”, and that the idea was later dropped. We have not seen the report. A University spokesperson declined to comment for that article.
 

@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> The Crimson reported in September 2019 that he did not respond to its requests for comment on the funding and dedication of the Hillel building that bears his name. Mr Rosovsky died in 2022.
+> The Crimson wrote on 3 December 2018: “Rosovsky wrote in an email that the seminars took place at the offices of Harvard’s Program of Evolutionary Dynamics and that he ‘attended a couple of sessions and lost interest.’” The seminars are those which, in the same article, Alan Dershowitz said Epstein had hosted in Cambridge. The Crimson reported in September 2019 that he did not respond to its requests for comment on the funding and dedication of the Hillel building that bears his name. Mr Rosovsky died in 2022.
 
 ## The individual statements and their sources
 
@@ -63,6 +63,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: Hillel’s own account, made from records that were not seen. Henry Rosovsky and Leslie Wexner did not respond to the Crimson’s requests for comment, and the director did not respond to questions about whether Hillel planned to return or review the donations. The article relays a 1991 New York Times report of a pledge to raise $2 million, which was not read.
    - Source: Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/
+
+5. The Crimson reported on 3 December 2018 that Henry Rosovsky wrote in an e-mail that the seminars took place at the offices of Harvard’s Program of Evolutionary Dynamics, as the Crimson named it, and that he “attended a couple of sessions and lost interest.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: His own account, as the Crimson reported it; the e-mail was not read. The seminars are those which, in the same article, Alan Dershowitz said Epstein had hosted in Cambridge. Mr Rosovsky died in 2022.
+   - Source: Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/
 
 These statements appear on: https://harvard-public-record.vercel.app/before-2008/
 

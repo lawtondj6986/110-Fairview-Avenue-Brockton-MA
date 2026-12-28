@@ -1,5 +1,6 @@
 ---
 title: "How a civil lawsuit unfolds, and what each filing establishes"
+metaTitle: "How a civil lawsuit unfolds"
 description: "The stages of a civil lawsuit in a U.S. court, from complaint to judgment or settlement, with a plain account of what each public filing does and does not establish about the facts."
 audience: "Everyone"
 series: "Primers"

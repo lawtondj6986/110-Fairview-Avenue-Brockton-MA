@@ -1,5 +1,6 @@
 ---
 title: "Section 117 of the Higher Education Act (foreign gifts and contracts)"
+metaTitle: "Section 117 of the Higher Education Act: foreign gifts"
 citation: "20 U.S.C. § 1011f"
 short: "The federal law that requires colleges receiving federal aid to report large gifts from, and contracts with, foreign sources to the Department of Education on fixed dates in January and July."
 jurisdiction: "Federal"

@@ -38,6 +38,10 @@ It also states what the record does not say:
 
 > No findings from the second review had been published in the sources read as of 17 June 2026, the date of the latest report on it. An open review is not a finding.
 
+It records this response from you:
+
+> The Crimson reported on 11 December 2025 that a University spokesperson did not respond to its request for comment on whether Harvard would investigate donations made to a professor’s nonprofit in its new review. Harvard Magazine reported on 12 February 2026 that a University spokesperson “did not specify a timeline for the expanded probe or give details about which Harvard donors and other affiliates will be included.” CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.” The Crimson reported on 18 June 2026 that a Harvard spokesperson did not respond to its request for comment on whether the University contacted Leslie Wexner, his lawyers or the Wexner Foundation before reaching its decision on the name of a Kennedy School building.
+
 ## The individual statements and their sources
 
 1. Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. It says that after taking office on 1 July 2007 President Drew Faust decided that Harvard should no longer accept gifts from him, and that records indicate the decision was made no later than November 2008.
@@ -60,6 +64,16 @@ It also states what the record does not say:
    - It adds this caveat: No findings of this review are reported in the sources read.
    - Sources: Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/; Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; Harvard’s Epstein Probe Widened (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/harvard-epstein-probe-donors
 
+5. CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: A statement of what CNN was not told, as of that date. It does not say that either professor is or is not within the review. For Professor Church the same report is at G-22. Harvard Magazine reported on 12 February 2026 that a University spokesperson “did not specify a timeline for the expanded probe or give details about which Harvard donors and other affiliates will be included.”
+   - Sources: How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive; Harvard’s Epstein Probe Widened (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/harvard-epstein-probe-donors
+
+6. CNN reported on 18 February 2026 that a spokesperson for Leslie Wexner pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”. The Crimson reported on 18 June 2026 that he “said he still believed Harvard had reached the right decision in declining to remove his name.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: His attorney’s statement and his own, recorded as what they said. The attorney’s sentence continues; the rest is not given here, and the court document was not read. The Crimson reported in the same article of June 2026 that a Harvard spokesperson “did not respond to a request for comment on whether the University contacted Wexner, his lawyers, or the Wexner Foundation before reaching its decision.” The Crimson reported that he did not respond to its request for comment for an article of 9 February 2020. What he said of his deposition is at P-34.
+   - Sources: Epstein files offer new clues about FBI interest in his billionaire benefactor (CNN, 2026) https://www.cnn.com/2026/02/18/us/les-wexner-epstein-files-ohio-invs; Les Wexner Says He Is ‘Appreciative’ Harvard Will Keep His Name on HKS Building (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/19/wexner-reacts-to-no-denaming/; Article of 9 February 2020 about Leslie Wexner and his company (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/2/10/wexner-l-brands/
+
 These statements appear on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/campus-safety/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
@@ -69,7 +83,7 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

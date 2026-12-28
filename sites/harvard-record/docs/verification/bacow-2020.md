@@ -786,7 +786,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **30. /harvard-medical-school/**
 
-> Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. STAT’s statement that Professor Church received funding “from Epstein or through his associates” after 2013 could not be read in full; it is given here only as far as the part of the article that could be read shows. The Globe’s excerpt of the article stops before any detail of that funding.
+> Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. STAT’s statement that Professor Church received funding “from Epstein or through his associates in the years immediately following the blowup” of 2013 was read in the part of the article STAT shows without a subscription; the rest was not read. The Globe’s excerpt of the article stops before any detail of that funding.
 
 - [ ] Supported by the document as written.
 
@@ -1134,7 +1134,7 @@ Also rests on: crimson-2021-faculty-meeting, harvard-2020-report
 
 **88. /comparison/ (Gifts from other donors; Harvard Medical School and the Personal Genome Project)**
 
-> $2 million between 2010 and 2015 to support Professor Church’s work from donors Epstein introduced (report, p. 3). The donors denied that Epstein directed the donations, and the report says its review did not reveal anything to establish that the money came from him. Not yet checked: STAT wrote in 2026, in the part of a paywalled article that could be read, that released files show Professor Church “received funding from Epstein or through his associates” after 2013. No amount or detail was read, the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records, and Harvard’s report found no gift from Epstein himself after 2008. The part read records no response from Professor Church on this point in particular.
+> $2 million between 2010 and 2015 to support Professor Church’s work from donors Epstein introduced (report, p. 3). The donors denied that Epstein directed the donations, and the report says its review did not reveal anything to establish that the money came from him. Not yet checked: STAT wrote in February 2026, in a passage also carried in the Boston Globe’s excerpt, of “new evidence in the Epstein files released by the Department of Justice that show Church received funding from Epstein or through his associates in the years immediately following the blowup” of 2013. That is STAT’s description, read in the part of the article STAT shows without a subscription and in the Globe’s excerpt; the rest was not read. Neither text gives an amount, a date, a payer or a document, the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records, and Harvard’s report found no gift from Epstein himself after 2008. The Globe’s excerpt records no response from Professor Church on this point in particular.
 
 - [ ] Supported by the document as written.
 

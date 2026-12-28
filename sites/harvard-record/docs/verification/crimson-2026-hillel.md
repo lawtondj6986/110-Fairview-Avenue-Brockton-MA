@@ -75,7 +75,7 @@ Also rests on: crimson-2003-mogul-donor, crimson-2018-epstein-ties, crimson-2019
 
 **3. /before-2008/**
 
-> Henry Rosovsky. The May article calls him “Epstein’s oldest friend in the bunch” and quotes an e-mail about how they met, twelve years earlier: “we were introduced by a mutual friend, Mr. Leslie Wexner,” he wrote. That places the introduction in about 1991. The article says “Kosslyn and Rosovsky say Epstein has supported their research”. The gifts the sources itemise, listed in the table above, include none for his work. In June 2003 the Crimson quoted him: “I hope that he will, over time, become one of the leading supporters of science at Harvard,” he wrote. Mr Rosovsky died in 2022.
+> Henry Rosovsky. The May article calls him “Epstein’s oldest friend in the bunch” and quotes an e-mail about how they met, twelve years earlier: “we were introduced by a mutual friend, Mr. Leslie Wexner,” he wrote. That places the introduction in about 1991. The article says “Kosslyn and Rosovsky say Epstein has supported their research”. The gifts the sources itemise, listed in the table above, include none for his work. In June 2003 the Crimson quoted him: “I hope that he will, over time, become one of the leading supporters of science at Harvard,” he wrote. In December 2018 the Crimson wrote: “Rosovsky wrote in an email that the seminars took place at the offices of Harvard’s Program of Evolutionary Dynamics and that he ‘attended a couple of sessions and lost interest.’” The seminars are those which, in the same article, Professor Dershowitz said Epstein had hosted in Cambridge. Mr Rosovsky died in 2022.
 
 - [ ] Supported by the document as written.
 

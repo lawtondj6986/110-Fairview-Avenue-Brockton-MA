@@ -36,7 +36,11 @@ The site summarizes the record as follows:
 
 It also states what the record does not say:
 
-> MIT’s news release says the 2020 review concluded that he was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them, and that no senior team member violated any law or MIT policy. MIT News, which is MIT’s own news office, wrote on 10 February 2022 that “an independent review of the matter concluded that Reif was not involved in approving MIT’s decision to accept the Epstein donations.”
+> MIT’s news release says the 2020 review concluded that he was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them, and that no senior team member violated any law or MIT policy. MIT News, which is MIT’s own news office, wrote on 10 February 2022 that “an independent review of the matter concluded that Reif was not involved in approving MIT’s decision to accept the Epstein donations.” MIT’s news release of 10 January 2020 says that a statement by the Executive Committee of the MIT Corporation, released with the report, affirmed the Executive Committee’s “full confidence in [President Reif’s] leadership of MIT.”; the square brackets are MIT’s.
+
+It records this response from you:
+
+> In his letter to the MIT community of 22 August 2019 he wrote: “to Jeffrey Epstein’s victims, on behalf of the MIT administration, I offer a profound and humble apology. With hindsight, we recognize with shame and distress that we allowed MIT to contribute to the elevation of his reputation, which in turn served to distract from his horrifying acts. No apology can undo that.” In his letter of 10 January 2020 he wrote: “I profoundly regret that decisions that sustained MIT’s ties to Jeffrey Epstein occurred on my watch and created so much pain and turmoil for the people of MIT; I feel a deep responsibility to repair what has been broken.” The Tech reported on 3 October 2019 that he told a forum of students: “The past few weeks have been a time of great distress for our community. I expect that the extant situation has left you feeling sad, disappointed, hurt, and angry, including angry at me, so I want to begin by saying, with my whole heart, that I am deeply sorry for the actions I took and failed to take that have been part of bringing this trouble to all of you, the students of MIT,”.
 
 ## The individual statements and their sources
 
@@ -80,6 +84,11 @@ It also states what the record does not say:
    - It adds this caveat: His words as The Tech reports them from its own interview; no recording or transcript was read. The expected length is what he said on that date, not a record of how long the investigation took. His next sentence was: “I also feel responsible for the culture of MIT, in that I believe that the culture of MIT to some extent played a role in decision-making,”. The Tech wrote: “Goodwin Procter declined The Tech’s request for comment.”
    - Source: Goodwin Procter investigation discovers letter signed by President Reif (The Tech (MIT), 2019) https://thetech.com/2019/09/26/goodwin-procter-reif-signed-letter
 
+9. The Tech reported on 3 October 2019 that MIT’s president, L. Rafael Reif, told a forum of students: “I want to begin by saying, with my whole heart, that I am deeply sorry for the actions I took and failed to take that have been part of bringing this trouble to all of you, the students of MIT,”. MIT’s news release of 10 January 2020 says that a statement by the Executive Committee of the MIT Corporation affirmed the Executive Committee’s “full confidence in [President Reif’s] leadership of MIT.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: His own words, as The Tech quoted them from his opening remarks; the quotation begins part of the way through his sentence, and no recording or transcript was read. The square brackets are MIT’s, and the Executive Committee’s statement itself was not read. What the review found about MIT’s senior team is at M-07; his letter of 12 September 2019 is at M-17.
+   - Sources: Student forum about MIT-Epstein relations held with Reif, senior admin present (The Tech (MIT), 2019) https://thetech.com/2019/10/03/mit-epstein-student-forum; MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110
+
 These statements appear on: https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/donor-pathways/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
@@ -89,7 +98,7 @@ After the launch the same pages will be at the same paths under https://www.harv
 1. Is anything above inaccurate? If so, please tell me what is wrong and, if you can, point me to a
    public source I can check.
 2. Is anything missing that a fair account should include?
-3. Would you like a response from you to appear beside these statements? If so, please send the wording.
+3. Is the response recorded above still your position, and is it accurately stated?
 
 ## What happens to your reply
 

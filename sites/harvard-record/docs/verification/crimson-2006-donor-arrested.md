@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2006/7/31/billionaire-harvard-donor-arrested-for-soliciting/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Date taken from the web address; the page as read carries no date. Used only for the date and nature of the charge as then reported, the description of the 2003 gift, and the statement that Harvard’s president and Professor Nowak could not be reached. The rest of the article is not carried on this site.
+**Note on this source:** Date taken from the web address; the page as read carries no date. Used only for the date and nature of the charge as then reported, the description of the 2003 gift, and the statement that Harvard’s president and Professor Nowak could not be reached. The rest of the article is not carried on this site.  Also cited, from 28 December 2026, for the sentence that Alan Dershowitz could not be reached for comment; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (5)
 
 ### B-04 · Documented activity · graded A2
 
@@ -72,7 +72,20 @@ Also rests on: crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2020-r
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+### N-43 · Documented activity · graded A2
+
+> The Crimson wrote on 3 May 2023 that Alan Dershowitz was one of two professors who “have said publicly they regret their association with Epstein.”
+
+Caveat that must travel with it: The Crimson’s own sentence; it does not quote him or say when or where he said so. The other professor is not named on this site. The Crimson reported that he could not be reached for comment on 31 July 2006. What he told the Crimson in November 2025 is at N-19.
+
+Also rests on: crimson-2023-nowak-chomsky
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (6)
 
 **1. /before-2008/**
 
@@ -92,13 +105,19 @@ Also rests on: crimson-2006-keep-gift, crimson-2018-epstein-ties, crimson-2020-r
 
 - [ ] Supported by the document as written.
 
-**4. /before-2008/ (Timeline: 2006)**
+**4. /document-releases/**
+
+> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Epstein and I did not get along personally after I represented him and helped get the deal,” he said. The Crimson has reported that he was never charged with wrongdoing related to Epstein. The Crimson wrote on 3 May 2023 that he was one of two professors who “have said publicly they regret their association with Epstein.” That is the Crimson’s own sentence; it does not quote him or say when or where he said so. The Crimson reported that he could not be reached for comment on 31 July 2006.
+
+- [ ] Supported by the document as written.
+
+**5. /before-2008/ (Timeline: 2006)**
 
 > Charge and arrest in Florida. The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson reported on 31 July 2006 that he had been charged with soliciting prostitution under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and pleaded not guilty in August. Harvard’s 2020 report gives no day or month for the arrest: it says the Crimson reported the news of criminal charges on 31 July 2006. The Crimson’s 2020 account of the report refers to “his September 2006 arrest”; in the report, September 2006 is the month in which he was asked to withdraw as a Visiting Fellow.
 
 - [ ] Supported by the document as written.
 
-**5. /before-2008/ (Timeline: 12 September 2006)**
+**6. /before-2008/ (Timeline: 12 September 2006)**
 
 > Harvard says it is not considering returning the 2003 gift. The Crimson reported on 13 September 2006 that a Harvard spokesman had said the day before: “The University is not considering returning this gift.” Derek Bok, the interim president, wrote that he was unfamiliar with the details of the donation and stood by a 1979 letter on accepting controversial gifts. The Crimson had reported on 31 July that he could not be reached and on 4 August that he did not respond. A 2019 Crimson article says the University “refused to return” the gift; no request to return it is recorded in the sources read.
 

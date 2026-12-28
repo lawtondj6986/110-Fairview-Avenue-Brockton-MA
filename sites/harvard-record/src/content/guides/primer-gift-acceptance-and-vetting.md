@@ -1,5 +1,6 @@
 ---
 title: "How gift acceptance and donor vetting decisions are made, and where they break down"
+metaTitle: "How gift acceptance and donor vetting decisions are made"
 description: "How a typical research university decides whether to accept a gift, who reviews donors for legal and reputational risk, which gifts receive scrutiny and which do not, and the recurring points where review fails."
 audience: "Everyone"
 series: "Primers"

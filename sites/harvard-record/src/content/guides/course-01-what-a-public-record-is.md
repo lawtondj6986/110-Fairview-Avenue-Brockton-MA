@@ -1,5 +1,6 @@
 ---
 title: "Lesson 1: What a public record is, and the four kinds of source"
+metaTitle: "Lesson 1: What a public record is"
 description: "The first lesson of a ten-part self-study course. It defines a public record, explains what a private university does and does not have to disclose, and introduces the four source grades used across this site."
 audience: "Everyone"
 series: "Course"

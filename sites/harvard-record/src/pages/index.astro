@@ -28,12 +28,15 @@ const nGlossary = (await getCollection('glossary')).length;
 const nLaw = (await getCollection('law')).length;
 const nGuides = (await getCollection('guides')).length;
 const fmt = (n: number) => n.toLocaleString('en-US');
-// The three newest corrections, each shown by its own opening sentence. Nothing is reworded.
+// The three newest entries in the update log, each shown by its own opening sentence. Nothing is reworded.
+// The newest correction is always among them: if the three newest are all updates, it takes the third place.
 const firstSentence = (t: string) => t.match(/^.*?[a-z0-9”)]\.(?=\s+[A-Z“])/)?.[0] ?? t;
-const latest = updates
-  .map((u, i) => ({ ...u, id: updateId(u, i, updates.length) }))
-  .filter((u) => u.kind === 'Correction')
-  .slice(0, 3);
+const logEntries = updates.map((u, i) => ({ ...u, id: updateId(u, i, updates.length) }));
+const latest = logEntries.slice(0, 3);
+if (!latest.some((u) => u.kind === 'Correction')) {
+  const c = logEntries.find((u) => u.kind === 'Correction');
+  if (c) latest[2] = c;
+}
 ---
 <Base
   title="Harvard and Jeffrey Epstein: what the public record shows"
@@ -195,11 +198,11 @@ const latest = updates
     <li><strong>Nothing goes beyond the public record.</strong> Where the record is silent, the page says so. Being named here does not imply wrongdoing unless a cited record says so.</li>
   </ol>
 
-  <h2 id="latest">Latest corrections</h2>
+  <h2 id="latest">Latest corrections and updates</h2>
   <ol class="latest full">
     {latest.map((u) => (
       <li>
-        <p class="log-head"><time datetime={u.date}>{formatDate(u.date)}</time><span class="kind kind-correction">{u.kind}</span></p>
+        <p class="log-head"><time datetime={u.date}>{formatDate(u.date)}</time><span class={`kind kind-${u.kind.toLowerCase()}`}>{u.kind}</span></p>
         <p class="latest-text">{firstSentence(u.text)}</p>
         <a class="latest-more" href={`/updates/#${u.id}`}>Read the entry<span class="visually-hidden"> of {formatDate(u.date)} in the update log</span></a>
       </li>

@@ -1,5 +1,6 @@
 ---
 title: "Template: public records request to a state or municipal agency"
+metaTitle: "Template: state or municipal public records request"
 description: "A generic fill-in public records request for a state or local government body, with notes on how state laws differ and why private universities are generally not covered."
 audience: "Everyone"
 series: "Templates"

@@ -1,5 +1,6 @@
 ---
 title: "What alumni can ask for: transparency requests that tend to get answers"
+metaTitle: "What alumni can ask for: transparency requests"
 description: "Which documents and facts a university is likely to release on request, how public and private institutions differ, and how to write a request that is hard to ignore."
 audience: "Alumni"
 series: "Evaluating an institution"

@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### P-08 · Documented activity · graded A2
 
@@ -59,6 +59,19 @@ Also rests on: crimson-2019-hpt-donates
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### P-37 · Documented activity · graded A2
+
+> The Crimson reported in November 2025 that Andrew Farkas wrote, in a statement on behalf of the Hasty Pudding Institute’s graduate board, that a list of the Institute’s contributions provided “more than adequate proof of the philanthropic core of The Pudding and its perpetual focus on doing right”, and: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.”
+
+Caveat that must travel with it: The Institute’s own statement, through its chair. The Crimson reported in the same article that he declined to provide documentation or to identify the recipients. The Crimson reported on 19 April 2019 that he and other representatives of the Pudding “did not respond to multiple requests for comment.”
+
+Also rests on: crimson-2019-pudding-new
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (5)
 
 **1. /donors-and-community/**
@@ -75,7 +88,7 @@ Also rests on: crimson-2019-hpt-donates
 
 **3. /donors-and-community/**
 
-> His response. In a statement to the Crimson published on 1 February 2026, Farkas wrote that his connections to Epstein were “professional, not personal”, and of Epstein: “He has zero ties to The Pudding other than as a contributor.” He wrote: “There has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere,” and: “I regret my association with Mr. Epstein and condemn his crimes.” In November 2025 he had written, on behalf of the Institute’s graduate board: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The Crimson reported that he did not respond to its later requests for comment on the petitions and on a board member’s resignation. For its July 2026 article he gave the New York Times a statement in which, the Times wrote, he said he was proud to support Harvard and the Hasty Pudding, and added: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” The Times wrote: “Farkas has never been accused of any criminal behavior or charged with any crime.”
+> His response. In a statement to the Crimson published on 1 February 2026, Farkas wrote that his connections to Epstein were “professional, not personal”, and of Epstein: “He has zero ties to The Pudding other than as a contributor.” He wrote: “There has never been any allegations nor evidence of any wrong doing by myself, the Pudding, nor anyone else in our sphere,” and: “I regret my association with Mr. Epstein and condemn his crimes.” In November 2025 he had written, on behalf of the Institute’s graduate board: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The Crimson reported that he did not respond to its later requests for comment on the petitions and on a board member’s resignation. The Crimson reported on 19 April 2019 that he and other representatives of the Pudding “did not respond to multiple requests for comment.” For its July 2026 article he gave the New York Times a statement in which, the Times wrote, he said he was proud to support Harvard and the Hasty Pudding, and added: “Naming Farkas Hall after my late father is and always will be one of my proudest moments.” The Times wrote: “Farkas has never been accused of any criminal behavior or charged with any crime.”
 
 - [ ] Supported by the document as written.
 
@@ -87,7 +100,7 @@ Also rests on: crimson-2019-hpt-donates
 
 **5. /donors-and-community/**
 
-> Farkas told the Crimson in November 2025 that the 2018 and 2019 donations had also been redirected to charity. He declined to provide documentation or to identify the recipients, and supplied an undated list of the Institute’s charitable donations. In February 2026 the graduate board said the Institute “has donated well over the amount of the donations in question to worthy organizations” and that donations “are fungible,” so that it is “difficult if not impossible to specifically track where funds went from an individual donor.” It did not name recipients, amounts or dates.
+> Farkas told the Crimson in November 2025 that the 2018 and 2019 donations had also been redirected to charity. He declined to provide documentation or to identify the recipients, and supplied an undated list of the Institute’s charitable donations. He wrote, in a statement on behalf of the graduate board, that the list provided “more than adequate proof of the philanthropic core of The Pudding and its perpetual focus on doing right”. In February 2026 the graduate board said the Institute “has donated well over the amount of the donations in question to worthy organizations” and that donations “are fungible,” so that it is “difficult if not impossible to specifically track where funds went from an individual donor.” It did not name recipients, amounts or dates.
 
 - [ ] Supported by the document as written.
 

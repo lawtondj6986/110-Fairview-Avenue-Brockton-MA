@@ -37,7 +37,7 @@ Also rests on: harvard-2022-statement
 
 **1. /campus-safety/**
 
-> On 20 January 2022 Harvard sanctioned Professor Comaroff after reviews found that he had engaged in verbal conduct that violated the Faculty’s sexual harassment and professional conduct policies. The sanctions included unpaid administrative leave for the spring semester and limits on his teaching and advising through at least the 2022–23 academic year. He said: “I categorically deny all the accusations against me and object strongly to the University’s failure to accord me a fair process and to respect my academic judgment.”
+> On 20 January 2022 Harvard sanctioned Professor Comaroff after reviews found that he had engaged in verbal conduct that violated the Faculty’s sexual harassment and professional conduct policies. The sanctions included unpaid administrative leave for the spring semester and limits on his teaching and advising through at least the 2022–23 academic year. He said: “I categorically deny all the accusations against me and object strongly to the University’s failure to accord me a fair process and to respect my academic judgment.” The Crimson reported on 4 February 2022 that his lawyers wrote in a press release about the sanctions that “Title IX investigators found John Comaroff responsible solely for verbal sexual harassment”; that is their description, and the press release was not read.
 
 - [ ] Supported by the document as written.
 

@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> Harvard Magazine’s article of 9 May 2019 records no response from him. The Chronicle’s articles could not be opened, and any response he gave there is not recorded here.
+> Harvard Magazine’s article of 9 May 2019 records no response from him. The Chronicle’s articles could not be opened, and any response he gave there is not recorded here. The Crimson reported on 14 September 2022 that he “did not respond immediately to requests for comment”, and on 25 May 2023 that he “did not respond to multiple requests for comment.”
 
 ## The individual statements and their sources
 

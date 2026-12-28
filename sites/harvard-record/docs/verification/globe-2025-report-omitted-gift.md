@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Cited on /harvard-reviews/ for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer, and in ledger row N-16 and the index of names for Professor Elisa New’s reply to the Globe: that she did not respond to its detailed questions, her statement of regret, and her 2019 donation. The rest of its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.
+**Note on this source:** Cited on /harvard-reviews/ for its description of the 2020 report as a 27-page report completed by two Harvard attorneys and an outside lawyer, and in ledger row N-16 and the index of names for Professor Elisa New’s reply to the Globe: that she did not respond to its detailed questions, her statement of regret, and her 2019 donation. The rest of its reporting on the 2025 release is not used here; that subject is covered from other sources on /document-releases/. The article says it was updated with additional reporting on 12 December 2025.  Also cited, from 28 December 2026, for the sentence reporting what a spokesperson for Lawrence Summers said in response to the Globe’s questions about Harvard’s 2020 report; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### N-16 · Documented activity · graded A2
 
@@ -46,9 +46,28 @@ Also rests on: harvard-2020-report, globe-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### B-46 · Documented activity · graded A2
 
-**1. /harvard-reviews/**
+> The Crimson reported on 5 May 2023 that a spokesperson for Lawrence Summers said he “did not personally receive money from him”, meaning Epstein. It reported on 21 May 2023 that a spokesperson for him wrote that his involvement with the Program for Evolutionary Dynamics was entirely during his presidency and prior to Epstein’s arrest, and that Harvard’s gift procedures were followed. The Boston Globe reported on 18 November 2025 that a spokesperson for him “said he fully cooperated in an interview for the investigation, but declined to comment further.”
+
+Caveat that must travel with it: His spokespeople’s statements, as the newspapers reported them: the first two in the Crimson’s paraphrase, the third in the Globe’s. The first follows a statement the Crimson says was given to the Wall Street Journal, whose article was not read. The investigation in the third is Harvard’s 2020 review, about which the Globe had asked. The Crimson reported in December 2018 that an assistant for him declined to comment.
+
+Also rests on: crimson-2023-summers-wsj, crimson-2023-nowak, crimson-2018-epstein-ties
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
+
+**1. /before-2008/**
+
+> The response from Mr Summers’s side, as the sources give it: a spokesperson said that “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson adds that Mr Summers “has previously said that his association with Epstein was ‘a major error of judgement,’” and that his spokesperson confirmed he was interviewed for the 2020 review. In 2023 the Crimson reported a spokesperson as saying that he did not solicit donations for the University from Epstein following his conviction and that he “deeply regrets being in contact with Epstein after his conviction.” The Crimson reported in the same article that the spokesperson said he “did not personally receive money from him.” The sentence follows a statement that the Crimson says the spokesperson gave to the Wall Street Journal, whose article was not read. The Crimson reported on 21 May 2023 that a spokesperson for him wrote that his involvement with the Program for Evolutionary Dynamics was entirely during his presidency and prior to Epstein’s arrest, and that Harvard’s gift procedures were followed. The Boston Globe reported on 18 November 2025 that, in response to its questions about Harvard’s 2020 report, a spokesperson for him “said he fully cooperated in an interview for the investigation, but declined to comment further.” The Crimson reported in December 2018 that an assistant for him declined to comment. His contacts after 2008, and what followed in 2025 and 2026, are covered on the document releases page.
+
+- [ ] Supported by the document as written.
+
+**2. /harvard-reviews/**
 
 > The General Counsel wrote that she “engaged outside counsel to work with me and one of my attorneys in the Office of the General Counsel.” The Crimson and the Dean of the Faculty of Arts and Sciences identified the outside firm as Foley Hoag. The Crimson had reported the firm’s name in October 2019, after its interview with President Bacow (see above ). The report is 27 pages long and is dated May 2020. Its title page lists three authors: the General Counsel, a Harvard University attorney, and a lawyer of Foley Hoag. The Crimson reported on 30 November 2023 that the General Counsel, the first-named of the three, had announced that she “will retire at the end of February”, which was February 2024. The Boston Globe described the report in 2025 as a “27-page report, completed by two Harvard attorneys and an outside lawyer”. A footnote of the report says: “We have chosen not to identify by name any administrative personnel below the rank of vice president.”
 

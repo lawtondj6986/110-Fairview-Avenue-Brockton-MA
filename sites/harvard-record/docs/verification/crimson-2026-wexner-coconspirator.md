@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### P-03 · Documented activity · graded A2
 
@@ -33,7 +33,20 @@ Also rests on: crimson-2026-wexner-100m, crimson-2026-wexner-reacts
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (4)
+### P-36 · Documented activity · graded A2
+
+> A Harvard Kennedy School spokesperson wrote in a statement that the Crimson reported in February 2026: “We take concerns raised by members of our community very seriously,” and “Jeffrey Epstein’s crimes are reprehensible.” In March 2026, after a formal proposal to remove Leslie Wexner’s name from a building was filed, a School spokesperson said in a statement: “We take concerns raised by members of our community very seriously,”.
+
+Caveat that must travel with it: The School’s own statements, as the Crimson reported them. Each went on to refer to the University’s review. The Crimson reported on 10 February 2026 that a spokesperson for the School “did not respond to a request for comment on whether Wexner’s name would be removed from the building.”
+
+Also rests on: crimson-2026-wexner-students, crimson-2026-wexner-denaming-filed
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (5)
 
 **1. /donors-and-community/**
 
@@ -43,7 +56,7 @@ Also rests on: crimson-2026-wexner-100m, crimson-2026-wexner-reacts
 
 **2. /donors-and-community/**
 
-> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
+> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. CNN reported in the same article that a spokesperson pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”; the attorney’s sentence continues. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
 
 - [ ] Supported by the document as written.
 
@@ -54,6 +67,12 @@ Also rests on: crimson-2026-wexner-100m, crimson-2026-wexner-reacts
 - [ ] Supported by the document as written.
 
 **4. /donors-and-community/**
+
+> February 2026, student calls. Kennedy School students told the Crimson they wanted his name removed from the building. A school spokesperson said: “We take concerns raised by members of our community very seriously,” and pointed to the University’s review and to its denaming policy. The spokesperson also wrote: “Jeffrey Epstein’s crimes are reprehensible.” The Crimson had reported on 10 February 2026 that a spokesperson for the School “did not respond to a request for comment on whether Wexner’s name would be removed from the building.” These were public calls, not a formal request.
+
+- [ ] Supported by the document as written.
+
+**5. /donors-and-community/**
 
 > The Crimson’s later articles describe the same gift in different words. One says that in 1991 Epstein “orchestrated” a $2 million donation from Wexner for the building’s construction and later gave $50,000 himself. Another says Wexner funded the building’s $3.6 million construction in 1994 in a deal Epstein facilitated, and a third that Wexner “helped fund” it. The 2019 article gives the building’s cost as roughly $3.6 million and its completion as 1994, and relays a 1991 New York Times report that four men, among them Epstein and Wexner, had pledged to raise $2 million for it. Crimson articles of 2003 and 2018 had described Epstein as one of the building’s funders; they are set beside Hillel’s statement on the Before 2008 page. On who gave the money, this page reports Hillel’s statement as Hillel’s statement. We have not seen Hillel’s records.
 

@@ -22,7 +22,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Derek C. Bok | Harvard officers and staff | [draft](bok.md) | Statements verified. Ready to review and send. |
 | Gerald Chan | Donors | [draft](chan.md) | Statements verified. Ready to review and send. |
 | Noam Chomsky | People at other institutions | [draft](chomsky.md) | Statements verified. Ready to review and send. |
-| George M. Church | Current and former Harvard faculty | [draft](church.md) | Statements not yet verified. Do not send. |
+| George M. Church | Current and former Harvard faculty | [draft](church.md) | Statements verified. Ready to review and send. |
 | Bill Clinton | People at other institutions | [draft](clinton-bill.md) | Statements verified. Ready to review and send. |
 | Hillary Clinton | People at other institutions | [draft](clinton-hillary.md) | Statements verified. Ready to review and send. |
 | John Comaroff | Named only on the campus-safety page; no source connects them with Jeffrey Epstein | [draft](comaroff.md) | Statements verified. Ready to review and send. |
@@ -74,7 +74,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Southern Trust Company | Institutions | [draft](southern-trust.md) | Statements verified. Ready to review and send. |
 | Lawrence H. Summers | Current and former Harvard faculty | [draft](summers.md) | Statements verified. Ready to review and send. |
 | John Templeton Foundation | Institutions | [draft](templeton-foundation.md) | Statements verified. Ready to review and send. |
-| Joseph Thakuria | People at other institutions | [draft](thakuria.md) | Statements not yet verified. Do not send. |
+| Joseph Thakuria | People at other institutions | [draft](thakuria.md) | Statements verified. Ready to review and send. |
 | Elizabeth Warren | Named as sources or for an official role | [draft](warren.md) | Statements verified. Ready to review and send. |
 | Leslie H. Wexner | Donors | [draft](wexner.md) | Statements verified. Ready to review and send. |
 | Wexner Foundation | Institutions | [draft](wexner-foundation.md) | Statements verified. Ready to review and send. |

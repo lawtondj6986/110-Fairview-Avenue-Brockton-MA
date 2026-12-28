@@ -23,7 +23,7 @@ If any of the five fails, the sentence comes out until it passes.
 | `npm test` | Unit tests, data integrity checks and the editorial lint. No build needed. Fast. |
 | `npm run build` | Builds the static site into `dist/`. Fails on an unknown citation id or invalid frontmatter. |
 | `npm run check` | Tests, build, then checks every internal link and anchor in the built site. Run before every push. |
-| `npm run smoke` | Opens the built site in a headless browser at phone and desktop widths. Run after layout changes. |
+| `npm run smoke` | Opens the built site in a headless browser at phone and desktop widths. Run after layout changes. `node scripts/smoke.mjs --all path/to/build` tests every page of a build kept somewhere other than `dist/`. |
 | `npm run audit` | Prints verification status, coverage and the order in which to check sources. |
 | `npm run check:links` | Requests every external URL. Needs open network access. |
 | `npm run verify:build` | Regenerates the verification worksheets and the console in `docs/verification/`. |
@@ -131,6 +131,17 @@ of the pages it touches; if a pairing is wrong or could mislead, add it to the d
 A law explainer or guide may carry `published: "YYYY-MM-DD"` in its frontmatter when it went up after
 21 November 2026; the date is used in the page's structured data only. Its `checked` date is used there as the
 date last modified.
+
+## Page titles
+
+The `<title>` a search result shows is cut at about 60 characters. The layout adds the site's name to a
+page's title only where there is room: a title of its own longer than 45 characters stands alone, and a
+shorter one takes “Harvard Public Record Project” where the two fit in 60 characters and “Public Record
+Project” otherwise. The project's name still travels with every page in `og:site_name` and the structured
+data. A guide or law explainer whose title is long may carry `metaTitle` in its frontmatter (60 characters
+at most): it is used for the `<title>` element only, and the heading, the link preview and the lists keep the
+full title. A record page does the same with two props: a short `title` and the full `heading`. No two
+indexable pages may share a title; `scripts/check-dist.mjs` fails if they do.
 
 ## Updating a page's review date
 

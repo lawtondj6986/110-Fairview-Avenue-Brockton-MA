@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> Its graduate board said donations “are fungible” and that the Institute “has donated well over the amount of the donations in question to worthy organizations.” The New York Times reported in July 2026 that its governing board did not reply to requests for comment, and that a Harvard spokesperson said the University played “no role in its management or governance.” The Crimson reported in October 2019 that its spokesperson did not respond to requests for comment on whether criticism had prompted that announcement, and the Boston Globe reported in July 2019 that it did not respond to requests for comment.
+> Its graduate board said donations “are fungible” and that the Institute “has donated well over the amount of the donations in question to worthy organizations.” In November 2025 its chair wrote, in a statement on behalf of the graduate board, that a list of its contributions provided “more than adequate proof of the philanthropic core of The Pudding and its perpetual focus on doing right”, and: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.” The New York Times reported in July 2026 that its governing board did not reply to requests for comment, and that a Harvard spokesperson said the University played “no role in its management or governance.” The Crimson reported in October 2019 that its spokesperson did not respond to requests for comment on whether criticism had prompted that announcement, and the Boston Globe reported in July 2019 that it did not respond to requests for comment.
 
 ## The individual statements and their sources
 
@@ -78,6 +78,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: None.
    - Sources: Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/
+
+8. The Crimson reported in November 2025 that Andrew Farkas wrote, in a statement on behalf of the Hasty Pudding Institute’s graduate board, that a list of the Institute’s contributions provided “more than adequate proof of the philanthropic core of The Pudding and its perpetual focus on doing right”, and: “Absolutely nothing was deliberately hidden at any time ever,” and “The Pudding acted appropriately and properly at all times.”
+   - The site classes this as: documented activity.
+   - It adds this caveat: The Institute’s own statement, through its chair. The Crimson reported in the same article that he declined to provide documentation or to identify the recipients. The Crimson reported on 19 April 2019 that he and other representatives of the Pudding “did not respond to multiple requests for comment.”
+   - Sources: Epstein-Linked Charity Quietly Donated $100,000 to Hasty Pudding in 2018, 2019 (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/28/pudding-epstein-linked-donations/; Charity Linked to Sex Offender and Harvard Donor Jeffrey Epstein Gave Thousands to Hasty Pudding, Professor’s TV Show (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/4/19/epstein-donation-hasty-pudding/
 
 These statements appear on: https://harvard-public-record.vercel.app/donors-and-community/
 

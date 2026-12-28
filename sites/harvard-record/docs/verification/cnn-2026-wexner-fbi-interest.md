@@ -10,7 +10,7 @@
 **Original:** https://www.cnn.com/2026/02/18/us/les-wexner-epstein-files-ohio-invs  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Used only for CNN’s description of two 2019 FBI documents and for the statement of a spokesperson for Mr Wexner. The article also reports allegations recorded in FBI files, which Mr Wexner denies. They are not findings and are not repeated on this site.
+**Note on this source:** Used only for CNN’s description of two 2019 FBI documents and for the statement of a spokesperson for Mr Wexner. The article also reports allegations recorded in FBI files, which Mr Wexner denies. They are not findings and are not repeated on this site.  Also cited, from 28 December 2026, for the first part of a sentence by one of Mr Wexner’s attorneys, from a court document to which, CNN reported, his spokesperson pointed; the rest of that sentence is not given on this site; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### P-27 · Documented activity · graded A2
 
@@ -31,11 +31,24 @@ Caveat that must travel with it: The wording of internal government documents as
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### P-35 · Documented activity · graded A2
+
+> CNN reported on 18 February 2026 that a spokesperson for Leslie Wexner pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”. The Crimson reported on 18 June 2026 that he “said he still believed Harvard had reached the right decision in declining to remove his name.”
+
+Caveat that must travel with it: His attorney’s statement and his own, recorded as what they said. The attorney’s sentence continues; the rest is not given here, and the court document was not read. The Crimson reported in the same article of June 2026 that a Harvard spokesperson “did not respond to a request for comment on whether the University contacted Wexner, his lawyers, or the Wexner Foundation before reaching its decision.” The Crimson reported that he did not respond to its request for comment for an article of 9 February 2020. What he said of his deposition is at P-34.
+
+Also rests on: crimson-2026-wexner-reacts, crimson-2020-wexner-l-brands
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (2)
 
 **1. /donors-and-community/**
 
-> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
+> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. CNN reported in the same article that a spokesperson pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”; the attorney’s sentence continues. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
 
 - [ ] Supported by the document as written.
 

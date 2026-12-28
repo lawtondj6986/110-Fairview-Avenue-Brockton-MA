@@ -1,5 +1,6 @@
 ---
 title: "How large government document releases are made, and how to work with them"
+metaTitle: "How large government document releases are made"
 description: "How courts, agencies and legislative committees assemble, redact and publish large sets of records, and the habits that let a reader use a release without misreading it or harming people named in it."
 audience: "Researchers"
 series: "Primers"

@@ -1,5 +1,6 @@
 ---
 title: "Who governs a university: boards, president, provost, deans, faculty, and where accountability sits"
+metaTitle: "Who governs a university"
 description: "How authority is divided in a typical U.S. research university among the governing board, the president, the provost, deans, department chairs and the faculty, and which outside bodies can hold the institution to account."
 audience: "Everyone"
 series: "Primers"

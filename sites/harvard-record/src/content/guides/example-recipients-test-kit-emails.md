@@ -1,5 +1,6 @@
 ---
 title: "Removing a claim you can no longer source: the test-kit emails"
+metaTitle: "Removing a claim you can no longer source: a worked example"
 description: "How the site cut statements about named recipients of consumer DNA test kits, and a quotation, when their only source could no longer be opened, and how it restated what one readable article supports."
 audience: "Everyone"
 series: "Worked examples"

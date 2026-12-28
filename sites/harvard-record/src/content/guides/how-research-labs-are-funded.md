@@ -1,5 +1,6 @@
 ---
 title: "How research labs are funded, and why it matters for students joining one"
+metaTitle: "How research labs are funded"
 description: "The main sources of money behind a university research lab, how each one shapes a student's pay, project and freedom to publish, and the questions to ask before joining."
 audience: "Students"
 series: "Evaluating an institution"

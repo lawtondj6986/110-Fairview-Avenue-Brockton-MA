@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (4)
 
 ### S-15 · Documented activity · graded A2
 
@@ -37,7 +37,33 @@ Also rests on: crimson-2025-hupd-report
 
 > The Crimson reported, from Harvard’s annual security report, that stalking incidents logged by the police department rose from four in 2023 to 13 in 2025.
 
-Caveat that must travel with it: The Crimson’s reading of the report; no 2024 figure is given. The two Crimson articles give different 2024 figures for domestic violence, so the site prints none.
+Caveat that must travel with it: The Crimson’s reading of the report; no 2024 figure is given. The two Crimson articles give different 2024 figures for domestic violence, so the site prints neither of them. The Department of Education’s cells for stalking and for domestic violence are in S-25 and S-26.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### S-24 · Documented activity · graded A1
+
+> The Department of Education’s Campus Safety and Security data give, for Harvard University as a whole, 15 rapes on campus, none on noncampus property and 1 on public property in 2022; 16, none and 1 in 2023; and 7, none and none in 2024. Added together these are 16, 17 and 7, the figures the Crimson reported from Harvard’s annual security reports (S-15).
+
+Caveat that must travel with it: The figures Harvard submitted to the Department, as the Department publishes them. The Department states: “The crime data reported by the institutions have not been subjected to independent verification by the U.S. Department of Education. Therefore, the Department cannot vouch for the accuracy of the data reported here.” The sums are this site’s arithmetic: 15 + 0 + 1 = 16, 16 + 0 + 1 = 17 and 7 + 0 + 0 = 7. Of the on-campus figures, 13, 16 and 6 were in student housing; those are a subset and are not added. Counts of reports in Clery Act categories and locations, not counts of incidents and not findings. 2025 is not yet in the Department’s data.
+
+Also rests on: ope-2026-campus-safety-data, crimson-2025-hupd-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### S-25 · Documented activity · graded A1
+
+> The Department of Education’s data give, for stalking at Harvard University as a whole, 6 on campus, none on noncampus property and 1 on public property in 2022; 4, none and none in 2023; and 10, none and none in 2024. The 2023 cells add up to 4, the figure the Crimson reported for that year (S-16); the Crimson articles read give no figure for 2022 or 2024.
+
+Caveat that must travel with it: The figures Harvard submitted to the Department, as the Department publishes them. The Department states: “The crime data reported by the institutions have not been subjected to independent verification by the U.S. Department of Education. Therefore, the Department cannot vouch for the accuracy of the data reported here.” The sums are this site’s arithmetic: 6 + 0 + 1 = 7, 4 + 0 + 0 = 4 and 10 + 0 + 0 = 10. Of the on-campus figures, 2, none and 6 were in student housing; those are a subset and are not added. By campus, the 10 of 2024 are 9 for the Cambridge Campus and 1 for the Longwood Campus. Counts of reports, not counts of incidents and not findings; a higher count can reflect more reporting. 2025 is not yet in the Department’s data.
+
+Also rests on: ope-2026-campus-safety-data
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -66,7 +92,7 @@ Caveat that must travel with it: The Crimson’s reading of the report; no 2024 
 
 **4. /campus-safety/**
 
-> Stalking incidents Not given 4 Not given 13
+> Stalking incidents Not given by the Crimson. The Department’s data: 6 on campus, 0 noncampus, 1 on public property 4 Not given by the Crimson. The Department’s data: 10 on campus, 0 noncampus, 0 on public property 13
 
 - [ ] Supported by the document as written.
 
@@ -78,7 +104,7 @@ Caveat that must travel with it: The Crimson’s reading of the report; no 2024 
 
 **6. /campus-safety/**
 
-> The two articles also give figures for reports of domestic violence: 10 for 2023 in the 2025 article, and 10 for 2025 in the 2026 article. They give different figures for 2024, so this page prints no 2024 figure until the report’s own table can be read.
+> The two articles also give figures for reports of domestic violence: 10 for 2023 in the 2025 article, and 10 for 2025 in the 2026 article. They give different figures for 2024, and this page prints neither, because the report’s own table could not be read. The Department’s data give the cells Harvard submitted for 2024: 1 on campus, none on noncampus property and 5 on public property, which add up to 6. By campus, they are none on campus and 4 on public property for the Cambridge Campus, and 1 on campus and 1 on public property for the Longwood Campus.
 
 - [ ] Supported by the document as written.
 

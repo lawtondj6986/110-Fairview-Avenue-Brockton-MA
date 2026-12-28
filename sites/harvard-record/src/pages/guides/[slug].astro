@@ -15,7 +15,7 @@ const { Content } = await render(entry);
 // Other guides and explainers that use the same glossary terms (src/lib/related.ts).
 const related = await relatedPages(`guides/${entry.id}`);
 ---
-<Base title={entry.data.title} description={entry.data.metaDescription ?? entry.data.description} published={entry.data.published ?? '2026-11-21'} modified={entry.data.checked} eyebrow={`Guide · ${entry.data.series}`} lede={entry.data.description}>
+<Base title={entry.data.title} metaTitle={entry.data.metaTitle} description={entry.data.metaDescription ?? entry.data.description} published={entry.data.published ?? '2026-11-21'} modified={entry.data.checked} eyebrow={`Guide · ${entry.data.series}`} lede={entry.data.description}>
   <p class="small sans muted">For {entry.data.audience.toLowerCase()}. General guidance, not legal advice.</p>
   <Content />
   {related.length > 0 && (

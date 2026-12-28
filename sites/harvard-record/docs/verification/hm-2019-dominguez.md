@@ -39,7 +39,7 @@ Caveat that must travel with it: Harvard Magazine’s article of 9 May 2019 reco
 
 **2. /campus-safety/**
 
-> Harvard Magazine’s article of 9 May 2019 records no response from Professor Domínguez. The Chronicle’s articles could not be opened, and any response he gave there is not recorded here. No source read for this site reports any connection between him and Jeffrey Epstein. He is on this page because his case led Harvard to commission the external review of how it handles sexual harassment that is described next, and that review is part of the University’s campus-safety record.
+> Harvard Magazine’s article of 9 May 2019 records no response from Professor Domínguez. The Chronicle’s articles could not be opened, and any response he gave there is not recorded here. The Crimson reported on 14 September 2022 that he “did not respond immediately to requests for comment”, and on 25 May 2023 that he “did not respond to multiple requests for comment.” No source read for this site reports any connection between him and Jeffrey Epstein. He is on this page because his case led Harvard to commission the external review of how it handles sexual harassment that is described next, and that review is part of the University’s campus-safety record.
 
 - [ ] Supported by the document as written.
 

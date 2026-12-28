@@ -1,5 +1,6 @@
 ---
 title: "How to read a federal civil-rights letter of findings and resolution agreement"
+metaTitle: "How to read a federal civil-rights letter of findings"
 description: "How to read the documents a federal civil-rights office issues when it closes an investigation of a school: what was examined, what was found, what was agreed, and what none of it proves."
 audience: "Researchers"
 series: "Reading documents"

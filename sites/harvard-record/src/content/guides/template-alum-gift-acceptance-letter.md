@@ -1,5 +1,6 @@
 ---
 title: "Template: letter from an alum asking about a university's gift acceptance policy"
+metaTitle: "Template: alum letter about a gift acceptance policy"
 description: "A fill-in letter for alumni asking a university how it decides which gifts to accept, who reviews them and what it discloses, with notes on tone and what answers to expect."
 audience: "Everyone"
 series: "Templates"

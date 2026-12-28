@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### N-27 · Documented activity · graded A2
 
@@ -33,11 +33,30 @@ Also rests on: cnn-2026-leon-black-contempt, globe-2026-leon-black-contempt-ap
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### N-41 · Documented activity · graded A2
+
+> CNN reported on 3 September 2026 that Leon Black’s attorneys wrote, in a statement announcing his lawsuit: “We want to reiterate that Mr. Black had no awareness of the criminal activities that led to Epstein’s arrest in 2019.” CNN reported on 4 August 2023 that his spokesman said: “As publicly reported, Mr. Black engaged and made payments to Jeffrey Epstein for legitimate financial advisory services, which based on everything now known, he very much regrets,” and, of a settlement with the government of the U.S. Virgin Islands: “There is no suggestion in the USVI settlement that Mr. Black was aware of or participated in any misconduct.”
+
+Caveat that must travel with it: His attorneys’ and his spokesman’s statements, recorded as what they said. The attorneys’ statement continues; only its first sentence is given. Neither article mentions Harvard. The article of 2023 reports a settlement that is not otherwise set out on this site, and is cited only for the spokesman’s statement. What his representative told Harvard’s review is at D-04.
+
+Also rests on: cnn-2023-leon-black-usvi-settlement
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
 
 **1. /document-releases/**
 
 > Leon Black is a co-founder of Apollo Global Management whose gifts to Harvard are described at Donor pathways . CNN reported on 3 September 2026 that Black had sued the committee to try to block it from obtaining his non-disclosure agreements and his testimony, and that he did not appear for a deposition scheduled for that day. CNN reported that his attorneys wrote to the committee: “Congress is not entitled to subpoena documents from a private citizen on the inchoate hope that something useful might show up”, and that they argue in the lawsuit that the subpoenas are “invalid.” The committee’s chair, Representative James Comer, criticised the lawsuit.
+
+- [ ] Supported by the document as written.
+
+**2. /document-releases/**
+
+> His lawyers called the contempt action “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “feels terrible for Epstein’s victims”, “regrets ever doing business with Epstein” and “had no knowledge of any of Epstein’s” crimes. CNN reported on 3 September 2026 that his attorneys wrote, in a statement announcing his lawsuit: “We want to reiterate that Mr. Black had no awareness of the criminal activities that led to Epstein’s arrest in 2019.” CNN reported on 4 August 2023 that his spokesman said: “As publicly reported, Mr. Black engaged and made payments to Jeffrey Epstein for legitimate financial advisory services, which based on everything now known, he very much regrets,” and, of a settlement with the government of the U.S. Virgin Islands: “There is no suggestion in the USVI settlement that Mr. Black was aware of or participated in any misconduct.”
 
 - [ ] Supported by the document as written.
 

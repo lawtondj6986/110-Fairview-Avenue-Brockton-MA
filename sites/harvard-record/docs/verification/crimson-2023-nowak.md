@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### A-09 · Official finding · graded A1
 
@@ -46,33 +46,52 @@ Also rests on: crimson-2026-nowak-academy, hm-2026-nowak
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+### B-46 · Documented activity · graded A2
 
-**1. /program-for-evolutionary-dynamics/**
+> The Crimson reported on 5 May 2023 that a spokesperson for Lawrence Summers said he “did not personally receive money from him”, meaning Epstein. It reported on 21 May 2023 that a spokesperson for him wrote that his involvement with the Program for Evolutionary Dynamics was entirely during his presidency and prior to Epstein’s arrest, and that Harvard’s gift procedures were followed. The Boston Globe reported on 18 November 2025 that a spokesperson for him “said he fully cooperated in an interview for the investigation, but declined to comment further.”
 
-> March 2023 Restrictions lifted, as a department chair told the Crimson. Harvard declined to comment.
+Caveat that must travel with it: His spokespeople’s statements, as the newspapers reported them: the first two in the Crimson’s paraphrase, the third in the Globe’s. The first follows a statement the Crimson says was given to the Wall Street Journal, whose article was not read. The investigation in the third is Harvard’s 2020 review, about which the Globe had asked. The Crimson reported in December 2018 that an assistant for him declined to comment.
+
+Also rests on: crimson-2023-summers-wsj, globe-2025-report-omitted-gift, crimson-2018-epstein-ties
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (6)
+
+**1. /before-2008/**
+
+> The response from Mr Summers’s side, as the sources give it: a spokesperson said that “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson adds that Mr Summers “has previously said that his association with Epstein was ‘a major error of judgement,’” and that his spokesperson confirmed he was interviewed for the 2020 review. In 2023 the Crimson reported a spokesperson as saying that he did not solicit donations for the University from Epstein following his conviction and that he “deeply regrets being in contact with Epstein after his conviction.” The Crimson reported in the same article that the spokesperson said he “did not personally receive money from him.” The sentence follows a statement that the Crimson says the spokesperson gave to the Wall Street Journal, whose article was not read. The Crimson reported on 21 May 2023 that a spokesperson for him wrote that his involvement with the Program for Evolutionary Dynamics was entirely during his presidency and prior to Epstein’s arrest, and that Harvard’s gift procedures were followed. The Boston Globe reported on 18 November 2025 that, in response to its questions about Harvard’s 2020 report, a spokesperson for him “said he fully cooperated in an interview for the investigation, but declined to comment further.” The Crimson reported in December 2018 that an assistant for him declined to comment. His contacts after 2008, and what followed in 2025 and 2026, are covered on the document releases page.
 
 - [ ] Supported by the document as written.
 
 **2. /program-for-evolutionary-dynamics/**
 
-> Harvard made no announcement that we have found. On 3 May 2023, in its article on the meeting of March 2015 (see above ), the Crimson wrote that a Harvard spokesperson “declined to comment on Nowak’s current status or whether Gay had made a decision on restoring his privileges.” Claudine Gay was the Dean who had imposed the restrictions. On 21 May 2023 the Crimson reported that the chair of the Department of Organismic and Evolutionary Biology had confirmed that Professor Nowak’s advising and research privileges were restored in March. The account rests on the chair’s recollection: “I don’t remember the details, but essentially all sanctions have been lifted”. He said he understood Professor Nowak to be subject to “mild check-ins” and did not know who had made the decision. Two other faculty members told the Crimson they believed the sanctions had been lifted that semester. Spokespeople for the Faculty and the University declined to comment, as did Professor Nowak. In the same article a Harvard Law School professor, Lawrence Lessig, said he felt Professor Nowak had been “scapegoated” by the 2020 report.
+> March 2023 Restrictions lifted, as a department chair told the Crimson. Harvard declined to comment.
 
 - [ ] Supported by the document as written.
 
 **3. /program-for-evolutionary-dynamics/**
 
+> Harvard made no announcement that we have found. On 3 May 2023, in its article on the meeting of March 2015 (see above ), the Crimson wrote that a Harvard spokesperson “declined to comment on Nowak’s current status or whether Gay had made a decision on restoring his privileges.” Claudine Gay was the Dean who had imposed the restrictions. On 21 May 2023 the Crimson reported that the chair of the Department of Organismic and Evolutionary Biology had confirmed that Professor Nowak’s advising and research privileges were restored in March. The account rests on the chair’s recollection: “I don’t remember the details, but essentially all sanctions have been lifted”. He said he understood Professor Nowak to be subject to “mild check-ins” and did not know who had made the decision. Two other faculty members told the Crimson they believed the sanctions had been lifted that semester. Spokespeople for the Faculty and the University declined to comment, as did Professor Nowak. In the same article a Harvard Law School professor, Lawrence Lessig, said he felt Professor Nowak had been “scapegoated” by the 2020 report.
+
+- [ ] Supported by the document as written.
+
+**4. /program-for-evolutionary-dynamics/**
+
 > The sources read contain no University announcement of the 2023 decision, and do not say who made it.
 
 - [ ] Supported by the document as written.
 
-**4. /program-for-evolutionary-dynamics/ (Timeline: March 2023)**
+**5. /program-for-evolutionary-dynamics/ (Timeline: March 2023)**
 
 > Restrictions lifted, according to a department chair. In May 2023 the Crimson reported that a department chair had confirmed that Professor Nowak’s advising and research privileges were restored in March. The chair said: “I don’t remember the details, but essentially all sanctions have been lifted”. Faculty and University spokespeople and Professor Nowak declined to comment. The Crimson later reported that the underlying findings were not overturned.
 
 - [ ] Supported by the document as written.
 
-**5. /comparison/ (Institutional response; Harvard)**
+**6. /comparison/ (Institutional response; Harvard)**
 
 > Professor Nowak was placed on paid leave on 1 May 2020. Sanctions and the Program’s closure were announced in March 2021. A department chair said the sanctions were lifted in March 2023. He was placed on paid leave again in February 2026 pending a formal investigation; no outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding. He did not immediately respond to the Crimson’s request for comment on 25 February 2026; in a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. In a statement of March 2021 carried by the Boston Globe and Inside Higher Ed he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 

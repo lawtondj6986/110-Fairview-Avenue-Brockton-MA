@@ -1,5 +1,6 @@
 ---
 title: "What to look for in a graduate program's handling of adviser power"
+metaTitle: "Adviser power in a graduate program: what to look for"
 description: "Why a doctoral adviser holds unusual power over a student, the program features that reduce the risk, and questions to ask before accepting an offer."
 audience: "Prospective students"
 series: "Evaluating an institution"

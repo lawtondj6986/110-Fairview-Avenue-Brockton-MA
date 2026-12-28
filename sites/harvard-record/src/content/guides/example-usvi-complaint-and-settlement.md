@@ -1,5 +1,6 @@
 ---
 title: "Reading an allegation as an allegation: the U.S. Virgin Islands settlement release"
+metaTitle: "Reading an allegation: the U.S. Virgin Islands settlement"
 description: "How the site reports the U.S. Virgin Islands case concerning Southern Trust Company from the one document it has read, the Government's settlement release, and why nothing in it is written as a finding."
 audience: "Researchers"
 series: "Worked examples"

@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### B-08 · Documented activity · graded A2
 
@@ -57,6 +57,17 @@ Caveat that must travel with it: Article date is taken from its URL.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### G-28 · Documented activity · graded A2
+
+> George Church told STAT in August 2019: “There should have been more conversations about, should we be doing this, should we be helping this guy? There was just a lot of nerd tunnel vision.”
+
+Caveat that must travel with it: His own words, from the interview in which he apologised (B-08). STAT introduces the quotation by saying that he was expressing regret that he and other scientists were not more cautious in their dealings with Epstein.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (9)
 
 **1. /before-2008/**
@@ -79,7 +90,7 @@ Caveat that must travel with it: Article date is taken from its URL.
 
 **4. /harvard-medical-school/**
 
-> STAT reported in August 2019 that Epstein made a donation to Professor Church’s laboratory from 2005 to 2007. A correction attached to the article says the money was unrestricted funding. Professor Church told STAT that he met Epstein in 2006, confirmed that he had six phone calls and meetings with him in 2014, and said he met him “several times” in each year after that. He said: “I certainly apologize for my poor awareness and judgment.” STAT gives no amount. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.” The report does not date those gifts. Separately, it says that two of the four gifts Harvard accepted from Epstein between July 2006 and 1 July 2007 were “to support work at the Medical School totaling $586,000”, without saying whose work; it does not say how the two figures relate, and this site does not infer it.
+> STAT reported in August 2019 that Epstein made a donation to Professor Church’s laboratory from 2005 to 2007. A correction attached to the article says the money was unrestricted funding. Professor Church told STAT that he met Epstein in 2006, confirmed that he had six phone calls and meetings with him in 2014, and said he met him “several times” in each year after that. He said: “I certainly apologize for my poor awareness and judgment.” In the same interview he said: “There should have been more conversations about, should we be doing this, should we be helping this guy? There was just a lot of nerd tunnel vision.” STAT gives no amount. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.” The report does not date those gifts. Separately, it says that two of the four gifts Harvard accepted from Epstein between July 2006 and 1 July 2007 were “to support work at the Medical School totaling $586,000”, without saying whose work; it does not say how the two figures relate, and this site does not infer it.
 
 - [ ] Supported by the document as written.
 

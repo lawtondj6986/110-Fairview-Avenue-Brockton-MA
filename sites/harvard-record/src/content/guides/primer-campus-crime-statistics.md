@@ -1,5 +1,6 @@
 ---
 title: "How campus crime statistics are produced, and why they differ from surveys"
+metaTitle: "How campus crime statistics are produced and counted"
 description: "Where the crime numbers in a university's annual security report come from, what rules decide what is counted, and why anonymous surveys of students almost always show different figures."
 audience: "Prospective students"
 series: "Primers"

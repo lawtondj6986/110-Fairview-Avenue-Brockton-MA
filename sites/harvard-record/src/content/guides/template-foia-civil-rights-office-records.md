@@ -1,5 +1,6 @@
 ---
 title: "Template: FOIA request for civil-rights office records about an institution"
+metaTitle: "Template: FOIA request for civil-rights office records"
 description: "A fill-in FOIA request to a federal civil-rights office for complaint, investigation and resolution records concerning an institution, with notes on what is usually released."
 audience: "Researchers"
 series: "Templates"

@@ -1,5 +1,6 @@
 ---
 title: "How news organizations verify documents, and how to read their signals"
+metaTitle: "How news organizations verify documents: reading the signals"
 description: "What careful newsrooms do before publishing a story based on a document, and how to read the sourcing language, comment requests, corrections and update notes that tell you how far the verification went."
 audience: "Everyone"
 series: "Primers"

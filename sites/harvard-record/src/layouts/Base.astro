@@ -15,6 +15,7 @@ import { getCollection } from 'astro:content';
 
 interface Props {
   title: string;         // the <title>, link-preview title, breadcrumb and structured-data name
+  metaTitle?: string;    // a shorter text for the <title> element only, where the title is too long for a search result
   heading?: string;      // the h1, when it differs from the title (a source record's headline, a glossary term)
   crumb?: string;        // the last breadcrumb, when it differs from the title
   published?: string;    // ISO date the page was first published, when later than the first edition
@@ -31,7 +32,7 @@ interface Props {
   noindex?: boolean;      // ask search engines not to index the page (source record pages)
   tocColumns?: boolean;   // set the on-page contents in columns: for a long list of short entries, such as years
 }
-const { title, heading, crumb, published, description: rawDescription, eyebrow, lede, reviewed, modified, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
+const { title, metaTitle, heading, crumb, published, description: rawDescription, eyebrow, lede, reviewed, modified, basis, toc = true, article = true, terms = false, termExclude = [], noindex = false, tocColumns = false } = Astro.props;
 
 // Every description opens with the non-affiliation sentence, so that it travels with search results and link previews
 // and is still there when a preview is cut short.
@@ -40,8 +41,13 @@ const description = metaDescription(rawDescription);
 const path = Astro.url.pathname;
 const canonical = new URL(path, site.url).href;
 const isHome = path === '/';
-// A long page title takes the short site name, so that the whole title is more likely to fit in a search result.
-const fullTitle = `${title} | ${title.length > 40 ? site.shortName : site.name}`;
+// The <title> a search result shows is cut at about 60 characters. A title of its own that would pass 60 with the short site name (longer than about 36)
+// characters stands alone: the project's name still travels with the page in og:site_name and in the structured
+// data. A shorter one takes the full site name where the two fit in 60 characters, and the short name otherwise.
+// The overview keeps its title and the site's name whatever the length.
+const ownTitle = metaTitle ?? title;
+const suffix = `${ownTitle} | ${site.name}`.length <= 60 ? site.name : site.shortName;
+const fullTitle = !isHome && `${ownTitle} | ${site.shortName}`.length > 60 ? ownTitle : `${ownTitle} | ${isHome ? site.shortName : suffix}`;
 // Two share cards. The card that names Jeffrey Epstein goes only with the overview and the record pages whose
 // subject is Epstein and Harvard. Every other page (campus safety, the Clintons page, the glossary, the law
 // explainers, guides, tools, indexes and source records) takes the neutral card, which names no person.
@@ -121,7 +127,7 @@ const changed = reviewed ?? modified;
 const lastModified = changed && isArticle && changed < firstPublished ? firstPublished : changed;
 // A record page with a long title takes its short name from recordOrder as its last breadcrumb, so the trail
 // fits one line on a phone. The h1 below it still carries the full title.
-const shortCrumb = title.length > 60 ? recordOrder.find((n) => n.href === path)?.label : undefined;
+const shortCrumb = (heading ?? title).length > 60 ? recordOrder.find((n) => n.href === path)?.label : undefined;
 const trail = isHome || isNotFound
   ? []
   : [
@@ -168,6 +174,10 @@ const graph: Record<string, unknown>[] = [
       }]
     : []),
 ];
+// The line a printed page carries at its foot (src/styles/print.css): the non-affiliation notice and this page's
+// address, handed to the stylesheet as two custom properties because a page-margin box can only print a string.
+const cssString = (t: string) => `"${t.replace(/[\\"]/g, '\\$&')}"`;
+const printVars = `--print-notice:${cssString(`${site.name}. ${site.disclaimerShort}`)};--print-url:${cssString(isNotFound ? site.url : canonical)}`;
 const jsonld = { '@context': 'https://schema.org', '@graph': graph };
 const hasAside = Astro.slots.has('head-aside');
 
@@ -194,7 +204,7 @@ const prevPage = at > 0 ? seq[at - 1] : at === 0 ? { href: '/', label: 'Overview
 const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.length - 1 ? { href: '/chronology/', label: 'Chronology', long: 'Chronology' } : null;
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" style={printVars}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

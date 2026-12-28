@@ -1,5 +1,6 @@
 ---
 title: "How campus access works: affiliations, visiting appointments, key cards and visitor policies"
+metaTitle: "How campus access works"
 description: "How people who are not students or regular employees gain standing and physical access at a U.S. research university, who can grant affiliations, visiting titles, ID cards and building access, and why access is often harder to trace than a gift."
 audience: "Everyone"
 series: "Primers"

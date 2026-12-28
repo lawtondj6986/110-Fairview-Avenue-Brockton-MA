@@ -37,7 +37,7 @@ Also rests on: crimson-2026-dershowitz-testimony
 
 **1. /document-releases/**
 
-> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Epstein and I did not get along personally after I represented him and helped get the deal,” he said. The Crimson has reported that he was never charged with wrongdoing related to Epstein.
+> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Epstein and I did not get along personally after I represented him and helped get the deal,” he said. The Crimson has reported that he was never charged with wrongdoing related to Epstein. The Crimson wrote on 3 May 2023 that he was one of two professors who “have said publicly they regret their association with Epstein.” That is the Crimson’s own sentence; it does not quote him or say when or where he said so. The Crimson reported that he could not be reached for comment on 31 July 2006.
 
 - [ ] Supported by the document as written.
 

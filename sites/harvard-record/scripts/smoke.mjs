@@ -8,10 +8,13 @@
  *   - every citation link lands on a reference, and every reference links back
  *   - the navigation opens on a phone, the timeline filter works, glossary filter and search work
  *   - text and background keep readable contrast for body copy
- * Run after `npm run build`:  node scripts/smoke.mjs [--all]
+ * Run after `npm run build`:
+ *
+ *   node scripts/smoke.mjs [--all] [folder]     the built site to test; default dist/
  */
 import { spawn } from 'node:child_process';
 import { readFileSync, existsSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 
@@ -20,10 +23,14 @@ const { chromium } = require('playwright');
 const root = fileURLToPath(new URL('..', import.meta.url));
 const PORT = 4398;
 const base = `http://localhost:${PORT}`;
-const all = process.argv.includes('--all');
+const args = process.argv.slice(2);
+const all = args.includes('--all');
+// The built site: dist/ unless a folder is given, so that a build made outside the project can be tested.
+const folder = args.find((a) => !a.startsWith('--'));
+const dist = folder ? resolve(folder) : join(root, 'dist');
 
-if (!existsSync(root + 'dist/sitemap-0.xml')) { console.error('Build first: npm run build'); process.exit(1); }
-const urls = [...readFileSync(root + 'dist/sitemap-0.xml', 'utf8').matchAll(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/g)].map((m) => m[1]);
+if (!existsSync(join(dist, 'sitemap-0.xml'))) { console.error(folder ? `No built site at ${dist}.` : 'Build first: npm run build'); process.exit(1); }
+const urls = [...readFileSync(join(dist, 'sitemap-0.xml'), 'utf8').matchAll(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/g)].map((m) => m[1]);
 
 // The core pages always; a sample of the generated ones unless --all.
 const core = urls.filter((u) => u.split('/').filter(Boolean).length <= 1);
@@ -31,7 +38,7 @@ const generated = urls.filter((u) => !core.includes(u));
 const sample = all ? generated : ['glossary', 'law', 'guides', 'sources', 'tools'].flatMap((s) => generated.filter((u) => u.startsWith(`/${s}/`)).filter((_, i, a) => i === 0 || i === Math.floor(a.length / 2) || i === a.length - 1));
 const targets = [...core, ...sample];
 
-const server = spawn('npx', ['astro', 'preview', '--port', String(PORT)], { cwd: root, stdio: 'ignore' });
+const server = spawn('npx', ['astro', 'preview', '--port', String(PORT), ...(folder ? ['--outDir', dist] : [])], { cwd: root, stdio: 'ignore' });
 const stop = () => { try { server.kill(); } catch {} };
 process.on('exit', stop);
 for (let i = 0; i < 40; i++) {

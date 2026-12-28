@@ -1,5 +1,6 @@
 ---
 title: "How prospect research and donor ratings work, and what they do and do not mean"
+metaTitle: "Prospect research and donor ratings: how they work"
 description: "How university fundraising offices research potential donors, assign capacity and affinity ratings, and manage each prospect through planned contacts, and why a rating is an internal estimate rather than a fact about a person."
 audience: "Everyone"
 series: "Primers"

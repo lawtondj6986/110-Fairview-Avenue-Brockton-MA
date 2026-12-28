@@ -32,6 +32,8 @@ const law = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/law' }),
   schema: z.object({
     title: z.string(),
+    /** A shorter title for the page's <title> element only, when the one above is too long to be shown whole in a search result. */
+    metaTitle: z.string().max(60).optional(),
     citation: z.string(),
     short: z.string().max(280),
     jurisdiction: z.enum(['Federal', 'Massachusetts', 'Other']),
@@ -49,6 +51,8 @@ const guides = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/guides' }),
   schema: z.object({
     title: z.string(),
+    /** A shorter title for the page's <title> element only, when the one above is too long to be shown whole in a search result. */
+    metaTitle: z.string().max(60).optional(),
     description: z.string().max(280),
     /** A shorter description for search results and link previews, when the one above is too long to be shown whole. */
     metaDescription: z.string().max(247).optional(),

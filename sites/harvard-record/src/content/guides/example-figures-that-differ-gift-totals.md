@@ -1,5 +1,6 @@
 ---
 title: "Handling figures that differ: the gift totals and the introduced-donor amounts"
+metaTitle: "Handling figures that differ: gift totals and donor amounts"
 description: "How the site settled $9,179,000 against the President's $9.1 million by reading the source, why its first edition got that wrong, and why the $7.5 million and $2 million introduced-donor figures are stated separately."
 audience: "Researchers"
 series: "Worked examples"

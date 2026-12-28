@@ -1,5 +1,6 @@
 ---
 title: "Internal Revenue Code § 501(c)(3) and university tax exemption"
+metaTitle: "Section 501(c)(3) and university tax exemption"
 citation: "26 U.S.C. § 501(c)(3)"
 short: "The tax code section under which private universities are exempt from federal income tax. It limits private benefit, lobbying and political activity, but leaves most governance choices to the institution."
 jurisdiction: "Federal"

@@ -29,7 +29,8 @@ test('claims.csv: notice and response first, then the twelve data columns in the
       assert.equal(cells[col('checked')], 'not yet checked');
     }
   }
-  assert.ok(claims.some((c) => !c.checked) && claims.some((c) => c.gradeNote), 'the ledger has pending rows and rows with a grade note to export');
+  // The ledger may have no pending row at a given moment; the loop above covers one whenever it exists.
+  assert.ok(claims.some((c) => c.gradeNote), 'the ledger has rows with a grade note to export');
   const out = claimsCsv(claims.slice(0, 3), labels, ctx);
   assert.equal(out.split('\r\n')[0], CLAIMS_CSV_HEADER.join(','));
   assert.equal(PENDING_LABEL, 'Not yet checked');

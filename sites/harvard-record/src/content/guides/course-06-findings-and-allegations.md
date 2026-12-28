@@ -1,5 +1,6 @@
 ---
 title: "Lesson 6: Reading official findings and allegations without mixing them up"
+metaTitle: "Lesson 6: Reading official findings and allegations"
 description: "How to tell a finding from an allegation in court filings, agency letters, settlements and institutional reports, and how to write about the outcomes that are neither, such as settlements and dismissals."
 audience: "Everyone"
 series: "Course"

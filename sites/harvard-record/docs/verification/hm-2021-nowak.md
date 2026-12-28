@@ -33,7 +33,7 @@ Also rests on: crimson-2021-nowak
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (10)
+## Sentences on the site that cite this source (11)
 
 **1. /harvard-reviews/**
 
@@ -79,17 +79,23 @@ Also rests on: crimson-2021-nowak
 
 **8. /program-for-evolutionary-dynamics/**
 
+> One professor’s published argument. What follows is an argument, not a finding, and it is not this site’s view. In April 2021 Lawrence Lessig, a professor at Harvard Law School, published an opinion article in the Harvard Crimson about the findings. He wrote that “Nowak has not been punished for associating with Epstein”, and: “Rather, Nowak is being disciplined because of offenses that are plainly not offenses at all, or that when committed, were not viewed as anything more than simple mistakes.” Of a charge which, he wrote, the Dean’s notification to Professor Nowak made about the source of matching funds reported to the Templeton Foundation, he wrote: “The Templeton Foundation was neither confused nor misled, meaning there could be no ‘misrepresentation.’” He wrote that the Program “gave Epstein a different keycard after the Harvard access system had changed” and that “the center allowed Epstein’s biography to appear on PED’s webpage after Epstein’s publicist requested it”, and argued that neither should have been treated as an offence. He called Professor Nowak the University’s “scapegoat”. He also wrote: “It was wrong for Harvard to continue any association with Epstein after 2008.” The article rests on his reading of letters and e-mails that were not read for this site, among them the Dean’s notification, and it records no reply from Harvard. The reports of the March 2021 findings read for this site do not mention the grant; what the 2020 report concluded about the Templeton Foundation, and how it qualified that conclusion, is set out under “The grant” above. Harvard’s findings stand as the Dean announced them on 25 March 2021 and are set out above; the Crimson reported in 2026 that when the restrictions were lifted “the underlying findings were not overturned”.
+
+- [ ] Supported by the document as written.
+
+**9. /program-for-evolutionary-dynamics/**
+
 > The 2021 findings concerned professional conduct, campus access and requests for endorsements.
 
 - [ ] Supported by the document as written.
 
-**9. /program-for-evolutionary-dynamics/ (Timeline: 25 March 2021)**
+**10. /program-for-evolutionary-dynamics/ (Timeline: 25 March 2021)**
 
 > Sanctions announced; the Program is to be shut down. Dean Gay wrote that, after a Faculty review in which Professor Nowak had the opportunity to participate, his actions were found to have violated several Faculty and Harvard policies, including those on professional conduct, campus access and responding to requests for endorsements. The Program was to be shut down and his research moved into the Mathematics department. For two years he could not lead new grants or take on new advisees, after which the Dean would decide whether to restore those privileges. He kept his appointments in both departments and continued to teach. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” The Globe wrote that his lawyer “suggested Harvard unfairly blamed Nowak for the university’s ties to Epstein”.
 
 - [ ] Supported by the document as written.
 
-**10. /harvard-reviews/ (Timeline: March 2021)**
+**11. /harvard-reviews/ (Timeline: March 2021)**
 
 > Faculty of Arts and Sciences acts on the report. The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.”
 

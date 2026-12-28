@@ -16,9 +16,21 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (0)
+## Ledger claims resting on this source (1)
 
-_None. This source is used for context or corroboration only._
+### P-36 · Documented activity · graded A2
+
+> A Harvard Kennedy School spokesperson wrote in a statement that the Crimson reported in February 2026: “We take concerns raised by members of our community very seriously,” and “Jeffrey Epstein’s crimes are reprehensible.” In March 2026, after a formal proposal to remove Leslie Wexner’s name from a building was filed, a School spokesperson said in a statement: “We take concerns raised by members of our community very seriously,”.
+
+Caveat that must travel with it: The School’s own statements, as the Crimson reported them. Each went on to refer to the University’s review. The Crimson reported on 10 February 2026 that a spokesperson for the School “did not respond to a request for comment on whether Wexner’s name would be removed from the building.”
+
+Also rests on: crimson-2026-wexner-denaming-filed, crimson-2026-wexner-coconspirator
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (2)
 
 **1. /donors-and-community/**
@@ -29,7 +41,7 @@ _None. This source is used for context or corroboration only._
 
 **2. /donors-and-community/**
 
-> February 2026, student calls. Kennedy School students told the Crimson they wanted his name removed from the building. A school spokesperson said: “We take concerns raised by members of our community very seriously,” and pointed to the University’s review and to its denaming policy. These were public calls, not a formal request.
+> February 2026, student calls. Kennedy School students told the Crimson they wanted his name removed from the building. A school spokesperson said: “We take concerns raised by members of our community very seriously,” and pointed to the University’s review and to its denaming policy. The spokesperson also wrote: “Jeffrey Epstein’s crimes are reprehensible.” The Crimson had reported on 10 February 2026 that a spokesperson for the School “did not respond to a request for comment on whether Wexner’s name would be removed from the building.” These were public calls, not a formal request.
 
 - [ ] Supported by the document as written.
 

@@ -1,5 +1,6 @@
 ---
 title: "How to follow up on what a university promised after a scandal"
+metaTitle: "Following up on a university's promises after a scandal"
 description: "A method for turning an institution's public commitments into a dated list, checking each one against later evidence, and asking useful questions about the gaps."
 audience: "Alumni"
 series: "Evaluating an institution"

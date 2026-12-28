@@ -1,5 +1,6 @@
 ---
 title: "How to compare two universities' sexual misconduct data fairly"
+metaTitle: "Comparing two universities' sexual misconduct data fairly"
 description: "Why a higher number of reported incidents is not simply worse, which figures can be compared across institutions, and a checklist for making the comparison honestly."
 audience: "Prospective students"
 series: "Evaluating an institution"

@@ -10,7 +10,7 @@
 **Original:** (no link recorded)  
 **Status:** checked 2026-12-28
 
-**Note on this source:** An interview, which the magazine says “has been lightly edited for clarity”, with a former fundraiser at the MIT Media Lab. The web address is not given here because it carries her name, and this site does not name her; the article can be found by its headline and date. The date is from the page; an editor’s note says the article was updated. Cited only for her description of what the “disqualified” status in MIT’s donor database usually meant, for her statements that she believed Epstein had the status and believed she was the one who moved him out of it, and for an editor’s note giving a former development officer’s statement and the sentence that MIT had not returned requests for comment. Her statements are one former employee’s account, not findings; MIT’s FAQ of January 2020 says the Goodwin Procter review found that Epstein was never so coded. The headline is the magazine’s. What she says about other donors and other people is not used. The magazine is published by MIT.
+**Note on this source:** An interview, which the magazine says “has been lightly edited for clarity”, with a former fundraiser at the MIT Media Lab. The web address is not given here because it carries her name, and this site does not name her; the article can be found by its headline and date. The date is from the page; an editor’s note says the article was updated. Cited only for her description of what the “disqualified” status in MIT’s donor database usually meant, for her statements that she believed Epstein had the status and believed she was the one who moved him out of it, and for an editor’s note giving a former development officer’s statement and the sentence that MIT had not returned requests for comment. Her statements are one former employee’s account, not findings; MIT’s FAQ of January 2020 says the Goodwin Procter review found that Epstein was never so coded. The headline is the magazine’s. What she says about other donors and other people is not used. The magazine is published by MIT.  Also cited, from 28 December 2026, for one sentence in a question the magazine put to her: “Gates has categorically denied making any donations through Epstein.”; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### M-33 · Documented activity · graded A2
 
@@ -33,11 +33,30 @@ Also rests on: techreview-2019-09-07-ito-resigns, mit-2020-faq
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### M-35 · Documented activity · graded A2
+
+> MIT Technology Review reported on 7 September 2019 that a spokesperson for Bill Gates said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker: “A spokesperson for Gates denied that Epstein directed his donations, the article said.”
+
+Caveat that must travel with it: His spokesperson’s denial, as two outlets reported it. The New Yorker’s article was not read, so The Tech’s sentence reaches this site at second hand. MIT Technology Review also wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.” The magazine is published by MIT. What MIT’s review found about the gift is at M-08, and The Tech’s reading of emails released in 2026 is at M-06.
+
+Also rests on: techreview-2019-09-07-ito-resigns, tech-2019-ito-resigns
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
 
 **1. /comparison/**
 
 > The Tech reported on 7 September 2019, quoting an article in The New Yorker, that “Epstein was listed as ‘disqualified’ in M.I.T.’s official donor database”. MIT’s FAQ of 10 January 2020 says that, “Contrary to media reports,” the Goodwin Procter review found that neither Epstein nor his foundations were ever given that coding in MIT’s donor database. It adds that the designation “does not mean that a person or entity is prohibited from donating to the Institute; rather, the term refers to any donor who is inactive or no longer interested in giving to MIT.” The two accounts conflict. We have read neither The New Yorker’s article nor the report, and we attribute each account without choosing between them. The Tech also reported that, according to The New York Times, Mr Ito said the New Yorker article was “full of factual errors.” That statement reaches this page at third hand. MIT Technology Review, a magazine published by MIT, printed on 12 September 2019 an interview, which it says was “lightly edited for clarity”, with a former Media Lab fundraiser. She said of the “disqualified” status: “Usually, it just indicates it would be a waste of time for a development officer to pursue this relationship”, and: “From my experience, there wasn’t a ‘banned’ list.” That is one former employee’s account in an interview, not a finding. She also said she believed that Epstein had been given the status, and believed that she was the one who moved him out of it; that differs from the FAQ’s statement that the review found he was never so coded. On what the status meant, her account and the FAQ agree that it was not a ban on giving. An editor’s note in the interview says that a former development officer at MIT told the magazine that “any funds from this individual presented to the development program for gift processing would have been rejected”, and adds: “MIT has not returned requests for comment.” A note in parentheses in the magazine’s report of 7 September 2019 says that, following publication, it obtained a letter by a former MIT Provost “that confirmed Epstein was not listed as a ‘disqualified’ donor.” The note itself bears no date; the page carries an update line dated 24 February 2026 which says the story was updated “to include information about Jeffrey Epstein’s MIT donor status”. That is the magazine’s description of the letter, which was not read for this site.
+
+- [ ] Supported by the document as written.
+
+**2. /donor-pathways/**
+
+> The release says that in 2014 Epstein said he had arranged an anonymous $2 million gift to the Media Lab from Bill Gates and an anonymous $5 million gift from Mr Black. According to the release, Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” It quotes the report: “We did not find any evidence that the money donated by Gates or Black actually was Epstein’s money”. MIT Technology Review reported that the investigators repeated a denial by the Gates Foundation and were not able to reach Mr Black’s representatives. MIT Technology Review had reported on 7 September 2019 that a spokesperson for Mr Gates said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker that was not read: “A spokesperson for Gates denied that Epstein directed his donations, the article said.” MIT Technology Review wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.”
 
 - [ ] Supported by the document as written.
 

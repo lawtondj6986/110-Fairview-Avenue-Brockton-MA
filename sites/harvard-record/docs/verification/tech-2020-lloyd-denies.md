@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### M-10 · Documented activity · graded A2
 
@@ -27,6 +27,19 @@
 Caveat that must travel with it: His own statement, read through two news reports; the post itself was not read. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. Goodwin Procter said, in a statement MIT released, that while he “disagrees with the report, we are fully confident the findings in the report are consistent with the evidence and information that we collected, including from Professor Lloyd.” For the later faculty panel, see M-09.
 
 Also rests on: ihe-2020-lloyd
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### M-37 · Documented activity · graded A2
+
+> Inside Higher Ed quoted Seth Lloyd’s post of January 2020: the “accusation that I accepted money from Epstein is true and I stand by my previous apology for this lapse of judgment, which will continue to weigh on my conscience for the rest of my life.” It quoted him as writing that the Goodwin Procter report implies “that in my written apology, and in my expressions of regret I have ‘conceded’ to breaching ‘professional duties’ owed to MIT. I made no such concession.” The Tech reported that he wrote that at the time he was “unaware” of MIT’s arrangement to accept Epstein’s money anonymously.
+
+Caveat that must travel with it: His own words, as the two outlets quoted them; the post itself was not read. His dispute of the report’s finding, and the investigating lawyers’ reply, are at M-10; the faculty panel’s findings are at M-09. The Tech wrote on 15 August 2019: “Lloyd did not respond to The Tech’s request for comment.” Inside Higher Ed wrote that he “did not provide immediate comment on the findings”.
+
+Also rests on: ihe-2020-lloyd, tech-2019-epstein-donation
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -43,7 +56,7 @@ Also rests on: ihe-2020-lloyd
 
 **2. /donor-pathways/**
 
-> Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he “purposefully decided not to alert” MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was placed on paid administrative leave when the findings were published. Professor Lloyd disputed the finding. The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT knew the donor was Epstein and approved the donation with that knowledge. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” that the findings were consistent with the evidence. The post itself was not read. Before the review, The Tech had reported on 29 August 2019 that Professor Lloyd, in a public statement, described his acceptance of grants from Epstein as “professional as well as moral failings.” That statement was not read for this site, and he declined The Tech’s request for comment for the article. In the same article MIT’s Provost told The Tech, of Epstein’s gifts to MIT: “We understand these gifts were accepted utilizing MIT’s normal, internal processes of acceptance and processing of gifts, so we need to look at those processes and consider whether there are lessons to be learned.” The Provost said this in August 2019, before the review and the faculty panel reported.
+> Professor Lloyd received two gifts of $50,000 in 2012 and one of $125,000 in 2017. The review concluded that he “purposefully decided not to alert” MIT to Epstein’s criminal record when the 2012 gifts were processed. It also found that he had received a personal gift of $60,000 from Epstein in 2005 or 2006, which was not reported to MIT. He was placed on paid administrative leave when the findings were published. Professor Lloyd disputed the finding. The Tech and Inside Higher Ed reported that he wrote in a post of 16 January 2020 that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT knew the donor was Epstein and approved the donation with that knowledge. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. The investigating lawyers told The Tech they were “fully confident” that the findings were consistent with the evidence. The post itself was not read. Inside Higher Ed printed the clause about the money in full: the “accusation that I accepted money from Epstein is true and I stand by my previous apology for this lapse of judgment, which will continue to weigh on my conscience for the rest of my life.” It quoted him as writing that the report implies “that in my written apology, and in my expressions of regret I have ‘conceded’ to breaching ‘professional duties’ owed to MIT. I made no such concession.” The Tech reported that he wrote that at the time he was “unaware” of MIT’s arrangement to accept Epstein’s money anonymously. Inside Higher Ed wrote that he “did not provide immediate comment on the findings”, and The Tech had written on 15 August 2019: “Lloyd did not respond to The Tech’s request for comment.” Before the review, The Tech had reported on 29 August 2019 that Professor Lloyd, in a public statement, described his acceptance of grants from Epstein as “professional as well as moral failings.” That statement was not read for this site, and he declined The Tech’s request for comment for the article. In the same article MIT’s Provost told The Tech, of Epstein’s gifts to MIT: “We understand these gifts were accepted utilizing MIT’s normal, internal processes of acceptance and processing of gifts, so we need to look at those processes and consider whether there are lessons to be learned.” The Provost said this in August 2019, before the review and the faculty panel reported.
 
 - [ ] Supported by the document as written.
 

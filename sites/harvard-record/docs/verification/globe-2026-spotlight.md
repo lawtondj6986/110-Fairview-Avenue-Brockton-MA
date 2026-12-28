@@ -133,9 +133,9 @@ Also rests on: cnn-2026-donations
 
 ### G-21 · Documented activity · graded A2
 
-> STAT wrote in 2026, in the part of a paywalled article that could be read, that Justice Department files show George Church “received funding from Epstein or through his associates” in the years after 2013.
+> STAT wrote in February 2026, in a passage also carried in the Boston Globe’s excerpt, of “new evidence in the Epstein files released by the Department of Justice that show Church received funding from Epstein or through his associates in the years immediately following the blowup” of 2013.
 
-Caveat that must travel with it: Not yet checked: the article could be read only in part. No amount or detail was read, and the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records (G-20); Harvard’s report found no gift from Epstein himself after 2008 (F-03). CNN states he has not been accused of any wrongdoing related to Epstein. What is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN.
+Caveat that must travel with it: STAT’s description, read in the part of the article STAT shows without a subscription and in the Globe’s excerpt; the rest was not read. It is the same STAT sentence in both places, so this is one outlet, not two. Neither text gives an amount, a date, a payer or a document, and the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records (G-20); Harvard’s report found no gift from Epstein himself after 2008 (F-03). CNN states he has not been accused of any wrongdoing related to Epstein. What is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN.
 
 Also rests on: stat-2026-tissue, globe-2026-church-tissue, cnn-2026-donations
 
@@ -209,7 +209,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **9. /harvard-medical-school/**
 
-> The same article states, as far as the part of the article that could be read shows, that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. That is STAT’s description. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” CNN reported that he did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month, as set out above.
+> The same article speaks, in a passage that the Globe’s excerpt also carries, of “new evidence in the Epstein files released by the Department of Justice that show Church received funding from Epstein or through his associates in the years immediately following the blowup” of 2013. That is STAT’s description, read in the part of the article STAT shows without a subscription; the rest was not read. It is one STAT sentence in both places, so it is one outlet and not two. Neither the visible text nor the Globe’s excerpt gives an amount, a date, a payer or a document, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” CNN reported that he did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month, as set out above.
 
 - [ ] Supported by the document as written.
 
@@ -227,7 +227,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **12. /harvard-reviews/**
 
-> The Boston Globe reported in late February 2026 that Harvard “has declined to answer questions about who is conducting the review, the timeline, or whether any report will be made public.”
+> The Boston Globe reported in late February 2026 that Harvard “has declined to answer questions about who is conducting the review, the timeline, or whether any report will be made public.” CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.”
 
 - [ ] Supported by the document as written.
 

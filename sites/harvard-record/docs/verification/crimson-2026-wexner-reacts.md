@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/6/19/wexner-reacts-to-no-denaming/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Used on /before-2008/ only for Mr Wexner’s own statement about Epstein. Published 18 June 2026 according to the page’s metadata; the web address is dated 19 June 2026.
+**Note on this source:** Used on /before-2008/ only for Mr Wexner’s own statement about Epstein. Published 18 June 2026 according to the page’s metadata; the web address is dated 19 June 2026.  Also cited, from 28 December 2026, for his reaction to the decision on the building’s name, as set out on /donors-and-community/, and for the sentence that a Harvard spokesperson did not respond to a request for comment; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### P-03 · Documented activity · graded A2
 
@@ -59,6 +59,19 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### P-35 · Documented activity · graded A2
+
+> CNN reported on 18 February 2026 that a spokesperson for Leslie Wexner pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”. The Crimson reported on 18 June 2026 that he “said he still believed Harvard had reached the right decision in declining to remove his name.”
+
+Caveat that must travel with it: His attorney’s statement and his own, recorded as what they said. The attorney’s sentence continues; the rest is not given here, and the court document was not read. The Crimson reported in the same article of June 2026 that a Harvard spokesperson “did not respond to a request for comment on whether the University contacted Wexner, his lawyers, or the Wexner Foundation before reaching its decision.” The Crimson reported that he did not respond to its request for comment for an article of 9 February 2020. What he said of his deposition is at P-34.
+
+Also rests on: cnn-2026-wexner-fbi-interest, crimson-2020-wexner-l-brands
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (6)
 
 **1. /before-2008/**
@@ -69,7 +82,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **2. /donors-and-community/**
 
-> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
+> On 10 February 2026 the Crimson reported that a previously redacted internal FBI document from August 2019, included in the Justice Department release, lists Wexner as a “co-conspirator,” and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement in Epstein’s crimes. Wexner has not been charged with a crime related to Epstein and has repeatedly denied wrongdoing. CNN reported in February 2026 that a spokesperson said Wexner cooperated with law enforcement and was told in 2019 that he “was neither a co-conspirator nor target in any respect.” That is the spokesperson’s account of what Wexner was told, and CNN does not say who told him. CNN reported in the same article that a spokesperson pointed to a court document in which one of his attorneys stated: “Mr. Wexner was unaware of, and was never a participant in, any of the abhorrent behavior engaged in by Epstein against Epstein’s victims”; the attorney’s sentence continues. He told the Crimson in June 2026 that “the government knew better,” that he was “never a co-conspirator,” that he knew nothing of Epstein’s criminal activity, and that he was a “victim” of Epstein’s deception. The label is the wording of an internal government document as the Crimson reports it. It is not a charge or a finding, and this site does not adopt it.
 
 - [ ] Supported by the document as written.
 
@@ -87,7 +100,7 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 
 **5. /donors-and-community/**
 
-> Wexner’s reaction. Reached by the Crimson that day, Wexner said he was “appreciative,” that Harvard had not contacted him about the proposal, and that he had “no idea” what legal obligations the University meant. He said: “The only thing that I was guilty of is being stupid.”
+> Wexner’s reaction. Reached by the Crimson that day, Wexner said he was “appreciative,” that Harvard had not contacted him about the proposal, and that he had “no idea” what legal obligations the University meant. He said: “The only thing that I was guilty of is being stupid.” The Crimson reported that he “said he still believed Harvard had reached the right decision in declining to remove his name.” It reported: “A Harvard spokesperson did not respond to a request for comment on whether the University contacted Wexner, his lawyers, or the Wexner Foundation before reaching its decision.”
 
 - [ ] Supported by the document as written.
 

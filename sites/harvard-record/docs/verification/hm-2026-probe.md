@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (5)
+## Ledger claims resting on this source (6)
 
 ### H-15 · Documented activity · graded A2
 
@@ -77,6 +77,19 @@ Also rests on: crimson-2025-review, crimson-2026-probe
 Caveat that must travel with it: Pages and documents are different units. Earlier Justice Department postings were made on 19 and 22 December 2025 according to the Crimson.
 
 Also rests on: globe-2026-spotlight
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### H-55 · Documented activity · graded A2
+
+> CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.”
+
+Caveat that must travel with it: A statement of what CNN was not told, as of that date. It does not say that either professor is or is not within the review. For Professor Church the same report is at G-22. Harvard Magazine reported on 12 February 2026 that a University spokesperson “did not specify a timeline for the expanded probe or give details about which Harvard donors and other affiliates will be included.”
+
+Also rests on: cnn-2026-donations
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (8)
+## Ledger claims resting on this source (9)
 
 ### A-12 · Documented activity · graded A2
 
@@ -111,9 +111,9 @@ Caveat that must travel with it: CNN’s statement about the released files. eGe
 
 ### G-21 · Documented activity · graded A2
 
-> STAT wrote in 2026, in the part of a paywalled article that could be read, that Justice Department files show George Church “received funding from Epstein or through his associates” in the years after 2013.
+> STAT wrote in February 2026, in a passage also carried in the Boston Globe’s excerpt, of “new evidence in the Epstein files released by the Department of Justice that show Church received funding from Epstein or through his associates in the years immediately following the blowup” of 2013.
 
-Caveat that must travel with it: Not yet checked: the article could be read only in part. No amount or detail was read, and the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records (G-20); Harvard’s report found no gift from Epstein himself after 2008 (F-03). CNN states he has not been accused of any wrongdoing related to Epstein. What is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN.
+Caveat that must travel with it: STAT’s description, read in the part of the article STAT shows without a subscription and in the Globe’s excerpt; the rest was not read. It is the same STAT sentence in both places, so this is one outlet, not two. Neither text gives an amount, a date, a payer or a document, and the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records (G-20); Harvard’s report found no gift from Epstein himself after 2008 (F-03). CNN states he has not been accused of any wrongdoing related to Epstein. What is known of his response: the Globe’s excerpt of the article carries his response on the 2013 dispute (G-23) but stops before any detail of this funding or any reply to it; the Globe quotes his statement of regret to STAT; he did not respond to the Globe or CNN.
 
 Also rests on: stat-2026-tissue, globe-2026-church-tissue, globe-2026-spotlight
 
@@ -122,7 +122,20 @@ Also rests on: stat-2026-tissue, globe-2026-church-tissue, globe-2026-spotlight
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (14)
+### H-55 · Documented activity · graded A2
+
+> CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.”
+
+Caveat that must travel with it: A statement of what CNN was not told, as of that date. It does not say that either professor is or is not within the review. For Professor Church the same report is at G-22. Harvard Magazine reported on 12 February 2026 that a University spokesperson “did not specify a timeline for the expanded probe or give details about which Harvard donors and other affiliates will be included.”
+
+Also rests on: hm-2026-probe
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (15)
 
 **1. /before-2008/**
 
@@ -178,31 +191,37 @@ Also rests on: stat-2026-tissue, globe-2026-church-tissue, globe-2026-spotlight
 
 - [ ] Supported by the document as written.
 
-**10. /program-for-evolutionary-dynamics/**
+**10. /harvard-reviews/**
 
-> The Crimson reported, from the released records, that Professor Nowak “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties, including his private island and his ranch in Santa Fe. He did not immediately respond to the Crimson’s request for comment. CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million. The Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.
+> The Boston Globe reported in late February 2026 that Harvard “has declined to answer questions about who is conducting the review, the timeline, or whether any report will be made public.” CNN wrote on 19 February 2026: “Harvard did not respond to questions about whether the new investigation includes Nowak and Church.”
 
 - [ ] Supported by the document as written.
 
 **11. /program-for-evolutionary-dynamics/**
 
-> CNN wrote: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” It reported that Professor Nowak did not reply to its requests for comment, and that he had “expressed regret for helping develop the relationship between Harvard and Epstein”. In a statement to the Boston Globe on 25 February 2026, answering that newspaper’s questions about material in the released files, he wrote: “I had no knowledge of his crimes”. He added: “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” The Globe reported that, on his friendship with Epstein after the conviction, he said a spiritual adviser had told him he was morally obligated to forgive someone who has served a prison sentence.
+> The Crimson reported, from the released records, that Professor Nowak “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties, including his private island and his ranch in Santa Fe. He did not immediately respond to the Crimson’s request for comment. CNN reported that a will dated 8 August 2019 left Professor Nowak $5 million. The Boston Globe reported that he said the bequest came as a surprise and that he has received no payment.
 
 - [ ] Supported by the document as written.
 
 **12. /program-for-evolutionary-dynamics/**
 
+> CNN wrote: “Neither Church nor Nowak has been accused of any wrongdoing in relation to Epstein’s crimes.” It reported that Professor Nowak did not reply to its requests for comment, and that he had “expressed regret for helping develop the relationship between Harvard and Epstein”. In a statement to the Boston Globe on 25 February 2026, answering that newspaper’s questions about material in the released files, he wrote: “I had no knowledge of his crimes”. He added: “I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.” The Globe reported that, on his friendship with Epstein after the conviction, he said a spiritual adviser had told him he was morally obligated to forgive someone who has served a prison sentence.
+
+- [ ] Supported by the document as written.
+
+**13. /program-for-evolutionary-dynamics/**
+
 > Harvard Magazine states that Professor Nowak is not accused of committing any crimes; CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes.
 
 - [ ] Supported by the document as written.
 
-**13. /harvard-medical-school/ (Timeline: July 2014)**
+**14. /harvard-medical-school/ (Timeline: July 2014)**
 
 > An investment company is named. CNN reported, from released emails and public records, that Epstein and Professor Church exchanged emails about an investment company, for which Epstein picked the name “Georgarage” from three Church suggested and which his lawyer registered in Delaware. CNN found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed. Professor Church did not reply to CNN’s requests for comment. CNN states that he has not been accused of any wrongdoing in relation to Epstein’s crimes.
 
 - [ ] Supported by the document as written.
 
-**14. /harvard-medical-school/ (Timeline: February to May 2026)**
+**15. /harvard-medical-school/ (Timeline: February to May 2026)**
 
 > Document release and new reporting. CNN, STAT, the Boston Globe and the Crimson reported on documents in the Justice Department release and on Harvard’s development database. A Harvard spokesperson confirmed that its review would cover professors shown in the files to have corresponded with Epstein. The sources read report no finding by Harvard about Professor Church or the physician arising from these documents.
 

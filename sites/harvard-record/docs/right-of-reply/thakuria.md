@@ -7,7 +7,7 @@
 > says so. Send it from an address the recipient can reply to, because it asks for a reply to that address.
 
 **Role on the site:** People at other institutions  
-**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
+**Verification status of the statements below:** all sources checked  
 **Send to:** ______________________ (a direct, private address; never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
@@ -59,9 +59,9 @@ It records this response from you:
    - It adds this caveat: CNN reports that the hospital “has no record of approving” him for studies described in the emails; it does not say that approval was required. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”. CNN states that he “is not accused of any wrongdoing”.
    - Source: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard
 
-4. The physician who sent the June 2014 invoice (named at G-05) told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
+4. The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN: “Mr. Epstein was enrolled in the Personal Genome Project”, and added: “I was a physician-researcher and he [Epstein] was a research subject”. STAT wrote on 4 March 2026 that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”.
    - The site classes this as: documented activity.
-   - It adds this caveat: The first part is the physician’s account; CNN states that he is not accused of any wrongdoing. The STAT article was read only in part.
+   - It adds this caveat: The first part is the physician’s own account; CNN states that he “is not accused of any wrongdoing”. The STAT sentence was read in the part of the article STAT shows without a subscription; the rest was not read. The verb “revealed” is STAT’s. Nothing read gives the date of enrolment or a consent record.
    - Sources: Epstein paid for novel genetic testing in apparent effort to explore extending life, new emails show (CNN, 2026) https://www.cnn.com/2026/02/06/politics/jeffrey-epstein-genetic-test-joseph-thakuria-harvard; A new mystery emerges about Epstein’s involvement in Harvard genetics study (STAT, 2026) https://www.statnews.com/2026/03/04/jeffrey-epstein-new-mystery-harvard-genetics-project-george-church/
 
 5. CNN reported that in February 2014 the physician (named at G-05) sent Epstein a proposal asking him to fund a private project to sequence his patients’ genomes.

@@ -10,7 +10,7 @@
 **Original:** https://thetech.com/2019/09/07/joi-ito-resigns  
 **Status:** checked 2026-12-22
 
-**Note on this source:** MIT’s student newspaper. Used for its quotation of The New Yorker on the “disqualified” coding, which MIT’s FAQ later contradicted, and for Mr Ito’s reply as The Tech relays it from The New York Times. Neither The New Yorker’s nor The Times’s article was read.
+**Note on this source:** MIT’s student newspaper. Used for its quotation of The New Yorker on the “disqualified” coding, which MIT’s FAQ later contradicted, and for Mr Ito’s reply as The Tech relays it from The New York Times. Neither The New Yorker’s nor The Times’s article was read.  Also cited, from 28 December 2026, for its sentence, relayed from The New Yorker, that a spokesperson for Bill Gates denied that Epstein directed his donations, for the words it quotes from Mr Ito’s email to the Media Lab, and for the sentence that he did not immediately respond to its request for comment; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (4)
 
 ### M-16 · Documented activity · graded A1
 
@@ -46,11 +46,49 @@ Also rests on: mit-2020-faq
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### M-35 · Documented activity · graded A2
+
+> MIT Technology Review reported on 7 September 2019 that a spokesperson for Bill Gates said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker: “A spokesperson for Gates denied that Epstein directed his donations, the article said.”
+
+Caveat that must travel with it: His spokesperson’s denial, as two outlets reported it. The New Yorker’s article was not read, so The Tech’s sentence reaches this site at second hand. MIT Technology Review also wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.” The magazine is published by MIT. What MIT’s review found about the gift is at M-08, and The Tech’s reading of emails released in 2026 is at M-06.
+
+Also rests on: techreview-2019-09-07-ito-resigns, techreview-2019-09-12-disqualified-interview
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### M-36 · Documented activity · graded A2
+
+> MIT Technology Review quoted Joi Ito at a meeting at the Media Lab on 4 September 2019: “I’m part of the problem when I thought I was part of the solution,”. The Tech, reporting his resignation on 7 September 2019, quoted his email to the Media Lab: “I want to thank you for … allowing me begin to try to make amends,”.
+
+Caveat that must travel with it: His own words, as the two outlets quoted them. The omission in the second quotation is The Tech’s; neither the email nor a recording of the meeting was read. The Tech wrote on 21 August 2019 that he and a colleague “declined The Tech’s requests for further comment”, and on 7 September 2019 that he “did not immediately respond to The Tech’s request for comment”. MIT Technology Review wrote on 7 September 2019 that he, a development official and MIT “did not immediately respond to direct requests for comment”. His account of how the decision was made is at M-32.
+
+Also rests on: techreview-2019-09-05-media-lab-meeting, tech-2019-08-21-media-lab-departures, techreview-2019-09-07-ito-resigns
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (3)
 
 **1. /comparison/**
 
 > The Tech reported on 7 September 2019, quoting an article in The New Yorker, that “Epstein was listed as ‘disqualified’ in M.I.T.’s official donor database”. MIT’s FAQ of 10 January 2020 says that, “Contrary to media reports,” the Goodwin Procter review found that neither Epstein nor his foundations were ever given that coding in MIT’s donor database. It adds that the designation “does not mean that a person or entity is prohibited from donating to the Institute; rather, the term refers to any donor who is inactive or no longer interested in giving to MIT.” The two accounts conflict. We have read neither The New Yorker’s article nor the report, and we attribute each account without choosing between them. The Tech also reported that, according to The New York Times, Mr Ito said the New Yorker article was “full of factual errors.” That statement reaches this page at third hand. MIT Technology Review, a magazine published by MIT, printed on 12 September 2019 an interview, which it says was “lightly edited for clarity”, with a former Media Lab fundraiser. She said of the “disqualified” status: “Usually, it just indicates it would be a waste of time for a development officer to pursue this relationship”, and: “From my experience, there wasn’t a ‘banned’ list.” That is one former employee’s account in an interview, not a finding. She also said she believed that Epstein had been given the status, and believed that she was the one who moved him out of it; that differs from the FAQ’s statement that the review found he was never so coded. On what the status meant, her account and the FAQ agree that it was not a ban on giving. An editor’s note in the interview says that a former development officer at MIT told the magazine that “any funds from this individual presented to the development program for gift processing would have been rejected”, and adds: “MIT has not returned requests for comment.” A note in parentheses in the magazine’s report of 7 September 2019 says that, following publication, it obtained a letter by a former MIT Provost “that confirmed Epstein was not listed as a ‘disqualified’ donor.” The note itself bears no date; the page carries an update line dated 24 February 2026 which says the story was updated “to include information about Jeffrey Epstein’s MIT donor status”. That is the magazine’s description of the letter, which was not read for this site.
+
+- [ ] Supported by the document as written.
+
+**2. /donor-pathways/**
+
+> Mr Ito resigned as director of the Media Lab on 7 September 2019, before the review reported. MIT’s president wrote that day that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” On 15 August 2019, before he resigned, he had released an apology. The Tech reported that he wrote: “In all of my interactions with Epstein, I was never involved in, never heard him talk about, and never saw any evidence of the horrific acts that he was accused of. That said, I take full responsibility for my error in judgment.” The Tech also reported that Epstein had invested in several of Mr Ito’s technology startup investment funds “with Ito’s permission”, and wrote: “Epstein’s investments in Ito’s funds will be returned, Ito wrote.” The sources read do not say whether they were returned. MIT’s director of media relations declined to give The Tech further details of Epstein’s donation to MIT, and wrote that the MIT News Office “does not typically comment on the details of gifts or gift agreements.” The apology itself was not read. MIT Technology Review reported that at a meeting at the Media Lab on 4 September 2019 he “said he did not make the decision to accept Epstein’s funding on his own, but had asked many advisors to weigh in and had received a full due-diligence review from the university.” That is the magazine’s paraphrase of his own account, not a finding. The magazine quoted him at the same meeting: “I’m part of the problem when I thought I was part of the solution,”. The Tech, reporting his resignation on 7 September 2019, quoted his email to the Media Lab: “I want to thank you for … allowing me begin to try to make amends,”; the omission is The Tech’s. He declined The Tech’s requests for further comment for its article of 21 August 2019, and did not immediately respond to requests for comment from The Tech or from MIT Technology Review on 7 September 2019. The Crimson reported in January 2020 that he “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”; neither article says which Harvard school the appointment was in or when it ended, and neither records a comment from him. The release records that he, Professor Lloyd and MIT’s president apologised to the survivors of Epstein’s abuse and pledged to give amounts matching their Epstein funding to charities for survivors of sexual abuse. A pledge is not a gift. MIT announced on 27 January 2020 that it had selected four nonprofits to receive gifts totalling $850,000, and its review of the year, published that December, says that “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”. These are MIT’s own statements.
+
+- [ ] Supported by the document as written.
+
+**3. /donor-pathways/**
+
+> The release says that in 2014 Epstein said he had arranged an anonymous $2 million gift to the Media Lab from Bill Gates and an anonymous $5 million gift from Mr Black. According to the release, Goodwin Procter “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals.” It quotes the report: “We did not find any evidence that the money donated by Gates or Black actually was Epstein’s money”. MIT Technology Review reported that the investigators repeated a denial by the Gates Foundation and were not able to reach Mr Black’s representatives. MIT Technology Review had reported on 7 September 2019 that a spokesperson for Mr Gates said that “any claim that Epstein directed any programmatic or personal grantmaking for Bill Gates is completely false.” The Tech reported the same day, relaying an article in The New Yorker that was not read: “A spokesperson for Gates denied that Epstein directed his donations, the article said.” MIT Technology Review wrote, in a question it put in an interview printed on 12 September 2019: “Gates has categorically denied making any donations through Epstein.”
 
 - [ ] Supported by the document as written.
 

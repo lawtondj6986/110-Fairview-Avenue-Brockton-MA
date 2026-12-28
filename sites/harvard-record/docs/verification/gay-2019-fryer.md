@@ -35,7 +35,7 @@ Also rests on: hm-2019-fryer, crimson-2021-fryer
 
 **1. /campus-safety/**
 
-> On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that the Office for Dispute Resolution had “concluded that he engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment over the course of several years,” and had also documented behavior that was not sexual harassment but violated the Faculty’s professional conduct policy. Professor Fryer was placed on administrative leave for two years and his research lab was closed.
+> On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that the Office for Dispute Resolution had “concluded that he engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment over the course of several years,” and had also documented behavior that was not sexual harassment but violated the Faculty’s professional conduct policy. Professor Fryer was placed on administrative leave for two years and his research lab was closed. The Crimson wrote that day: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”.
 
 - [ ] Supported by the document as written.
 

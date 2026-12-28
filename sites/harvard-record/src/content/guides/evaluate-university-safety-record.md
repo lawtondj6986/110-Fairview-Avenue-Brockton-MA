@@ -1,5 +1,6 @@
 ---
 title: "How to evaluate a university's safety record before you apply"
+metaTitle: "Evaluating a university's safety record before you apply"
 description: "A step-by-step way to gather a university's public safety documents, read them together, and form a fair view of how the institution handles harm when it is reported."
 audience: "Prospective students"
 series: "Evaluating an institution"

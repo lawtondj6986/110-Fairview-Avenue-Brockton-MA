@@ -1,5 +1,6 @@
 ---
 title: "How faculty discipline works: complaints, conduct processes, sanctions, leave and tenure protections"
+metaTitle: "How faculty discipline works"
 description: "How a complaint about a professor is handled at a typical U.S. research university, which process applies to which kind of conduct, what sanctions are available, how tenure limits dismissal, and why outcomes are often not made public."
 audience: "Students"
 series: "Primers"

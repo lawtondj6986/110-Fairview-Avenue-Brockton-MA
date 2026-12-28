@@ -32,7 +32,7 @@ Chair of the House Oversight Committee.
 
 The site summarizes the record as follows:
 
-> He said he planned to interview Alan Dershowitz. CNN reported that he issued a 137-page report on the committee’s investigation in November 2026, and that he criticised Leon Black’s lawsuit against the committee.
+> He said he planned to interview Alan Dershowitz. CNN reported that he issued a 137-page report on the committee’s investigation in November 2026, and that he criticised Leon Black’s lawsuit against the committee. CNN quoted him on 25 February 2026, before the committee’s depositions of Bill and Hillary Clinton: “No one is accusing the Clintons of any wrongdoing,” and “We just have a lot of questions.”
 
 It also states what the record does not say:
 
@@ -60,7 +60,7 @@ It also states what the record does not say:
    - It adds this caveat: A contempt resolution concerns compliance with subpoenas; it is not a finding about his dealings with Epstein or with Harvard, and none of the three articles mentions Harvard. CNN describes a vote by the full House; the Associated Press says the action was taken without a formal vote. His lawyers called it “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “had no knowledge of any of Epstein’s heinous conduct”. As of 16 September 2026, the date of the latest of the three articles, no decision by the Department and no ruling in the lawsuit is recorded.
    - Sources: Billionaire investor Leon Black sues and declines to testify in House committee’s Epstein investigation (CNN, 2026) https://www.cnn.com/2026/09/03/politics/leon-black-lawsuit-epstein-investigation; House holds billionaire investor Leon Black in contempt over Epstein probe (CNN, 2026) https://www.cnn.com/2026/09/16/politics/leon-black-epstein-subpoenas; House holds billionaire Leon Black in contempt of Congress over Epstein investigation (The Boston Globe (Associated Press), 2026) https://www.bostonglobe.com/2026/09/16/nation/leon-black-epstein-congress/
 
-These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/
+These statements appear on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/clintons-and-harvard/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 

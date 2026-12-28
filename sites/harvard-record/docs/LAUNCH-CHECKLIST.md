@@ -1,6 +1,6 @@
 # Launch checklist
 
-State on 27 December 2026. A ticked box means the item is done and was confirmed. An unticked box means it
+State on 28 December 2026. A ticked box means the item is done and was confirmed. An unticked box means it
 is not done, or could not be confirmed; nothing here is ticked on trust. `docs/LAUNCH-RUNBOOK.md` gives the
 same open items as steps in order.
 
@@ -22,12 +22,17 @@ same open items as steps in order.
   of that advice and says nothing about what was advised. A lawyer's read is therefore not listed as an
   open item. `npm run review-pack` still builds `docs/review-pack.html`, the record pages with numbered
   paragraphs, for whenever the owner wants to send them to a lawyer.
+- **Size on 28 December 2026:** 833 pages; 267 sources, 262 with a check date; 370 ledger rows, 364 with
+  a check date; 116 statements in the reference content not yet compared with an official text. What was
+  added on 28 December, and what a second read of it took out, is in `docs/progress/2026-12-28.md`.
+  A separate pass was still adding sources and ledger rows that afternoon (270 sources and 374 rows when
+  this file was last touched); `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
 
 ## Open items
 
-Six, in the order they should be done. Each says who does it and how.
+Seven, in the order they should be done. Each says who does it and how.
 
 ### (a) DNS at the registrar
 
@@ -117,7 +122,7 @@ Six, in the order they should be done. Each says who does it and how.
 ### (e) Five sources still unread, and six ledger rows resting on them
 
 - [ ] **Read them, or leave them marked unread.** Who: the owner, or anyone who can open the documents.
-      `npm run audit` lists the five of the 243 sources that have no check date:
+      `npm run audit` lists the five of the 267 sources that have no check date:
 
       | Source id | What it is | Why it is unread | Ledger rows that wait on it |
       |---|---|---|---|
@@ -127,7 +132,7 @@ Six, in the order they should be done. Each says who does it and how.
       | `ocr-2014-agreement` | Office for Civil Rights resolution agreement, 2014 | the hosting site refused access | S-01 |
       | `hupd-asr` | Harvard police annual security report | the publisher's site refused automated access | none (cited once, on `/campus-safety/`) |
 
-      Six of the 352 ledger rows carry no check date because of them: G-01, G-02, G-12, G-16 and G-21 (on
+      Six of the 370 ledger rows carry no check date because of them: G-01, G-02, G-12, G-16 and G-21 (on
       `/harvard-medical-school/`) and S-01 (on `/campus-safety/`). How: open each document; compare every
       statement that cites it (the source's record page under `/sources/` lists them); correct what
       differs; add a `checked` date to the entry in `src/data/sources.ts` and to each row in
@@ -138,14 +143,30 @@ Six, in the order they should be done. Each says who does it and how.
 ### (f) Reference statements still unchecked
 
 - [ ] **Work through the queue, or leave it counted.** Who: the owner, or a person with access to the
-      statutes and regulations. The status page counts 375 sentences in the reference content that state a
+      statutes and regulations. The status page counts 116 sentences in the reference content that state a
       number, date, threshold, deadline, citation or absolute rule and have not been compared with an
-      official text: 187 in the glossary, 151 in the guides, and 37 in the 7 law explainers that are
-      marked “checked in part” (27 of the 34 carry a check date). How: `docs/factcheck/README.md` lists
-      them file by file, law explainers first. For each, read the official text, correct the sentence, and
-      for a law explainer add `checked: "YYYY-MM-DD"` to the file in `src/content/law/` when every
-      statement in it has been read. Every reference page says it is general explanation, and each
-      unfinished law explainer says it is checked in part, until then.
+      official text: 49 in the glossary (101 of the 398 entries carry a check date), 30 in the guides (64
+      of the 94 carry a check date) and 37 in the 7 law explainers that are marked “checked in part” (27
+      of the 34 carry a check date). The figure was 375 on 27 December. How: `docs/factcheck/README.md`
+      lists them file by file, law explainers first. For each, read the official text, correct the
+      sentence, and add `checked: "YYYY-MM-DD"` to the file in `src/content/` when every statement in it
+      has been read. Every reference page says it is general explanation, and each unfinished law
+      explainer says it is checked in part, until then.
+
+### (g) Three sentences that have not had a read of their own
+
+- [ ] **Have each compared with its source by a reader who did not write it.** Who: the maintainer
+      arranges it; the owner may do it. On 28 December a second read of that day's additions led to
+      changes, and three sentences were worded while those changes were being made. The second read did
+      not see them in their present form:
+      1. In George Church's entry in the index of names (`src/data/named.ts`, shown on `/named/#church`):
+         the sentence about an entry on a laboratory's schedule, as reported by the Boston Globe.
+      2. On `/document-releases/`: the sentence saying that Alan Dershowitz's reply about the birthday
+         album reaches the site at second hand, through CNN.
+      3. On `/faq/`: the answer about the annual security report.
+      How: open the source each cites (the source's record page under `/sources/` gives the address),
+      compare the sentence, correct what differs in the page, the ledger row and the index entry
+      together, and log any change in `src/data/updates.ts`.
 
 ### Before every push (the maintainer)
 
@@ -178,7 +199,15 @@ can require a login for production. That is the owner's decision.
       `scripts/check-dist.mjs` fails the build check if a page carries the wrong card.
 - [x] The evidence-state tool uses the third state's current name and definition, “Official finding”
       (27 December 2026).
-- [x] `npm run check` passes (27 December 2026), including: no withheld headline word in any address, id
+- [x] Page titles shortened (28 December 2026, approved by the owner): a page whose own title is longer
+      than 45 characters carries no site-name suffix in its `<title>`; the project's name stays in
+      `og:site_name` and in the structured data. 142 of 833 titles are over 60 characters, down from 609;
+      63 of the 142 are source record pages, which are not indexed. `docs/progress/2026-12-28.md` lists
+      what remains.
+- [x] Every printed sheet carries the non-affiliation notice and the page's address at its foot, in a
+      browser that prints page-margin boxes (28 December 2026; confirmed in PDFs made with Chromium).
+- [x] The tests and `scripts/check-dist.mjs` pass on a build of 28 December 2026 (the build was made
+      outside the project folder; `npm run check` does the same in `dist/`), including: no withheld headline word in any address, id
       or download (`scripts/withheld-terms.txt`, extended on 27 December); no source headline in the
       title or description of a source record page; no two indexable pages with one title; a date on
       every sitemap entry; no mention of a ledger row that does not exist; the right share card on every
@@ -191,15 +220,17 @@ confirmed.
 
 ### 1. Verification
 
-- [ ] `npm run audit -- --strict` exits cleanly: no source or claim is pending, none is unused. (On 27
-      December 2026: 5 of 243 sources and 6 of 352 claims pending. Item (e).)
-- [ ] `docs/factcheck/README.md` worked through for the reference content. (375 statements queued; 27 of
+- [ ] `npm run audit -- --strict` exits cleanly: no source or claim is pending, none is unused. (On 28
+      December 2026: 5 of 267 sources and 6 of 370 claims pending. Item (e).)
+- [ ] `docs/factcheck/README.md` worked through for the reference content. (116 statements queued; 27 of
       34 law explainers carry a check date. Item (f).)
 - [ ] Every figure on the home page and in the “figures” strips has been read from the primary document
       by a person. (Harvard's 2020 report was read in full on 22 December 2026 in the copy the Boston
       Globe posted on DocumentCloud, with the help of AI research tools. Harvard's own address for it
       refuses automated access; a person can open it in a browser and compare.)
 - [ ] `npm run check:links` has been run from a machine with open network access.
+- [ ] The three sentences in item (g) have been read against their sources by someone who did not write
+      them.
 
 ### 2. People
 
@@ -242,7 +273,8 @@ asked for:
       `vercel.json` are confirmed on the live host. (Item (c).)
 - [ ] The certificate for both names is valid. (Item (c), rows 12 and 13.)
 - [ ] The site has been read on a real phone, and navigated with the keyboard only and with a screen
-      reader on at least two pages. (Automated checks only so far: see `docs/progress/2026-12-27.md`.)
+      reader on at least two pages. (Automated checks only so far, among them a scripted keyboard walk of four pages on 28 December: see
+      `docs/progress/2026-12-28.md`.)
 - [ ] The update feed validates in a feed validator.
 
 ### 6. Afterwards

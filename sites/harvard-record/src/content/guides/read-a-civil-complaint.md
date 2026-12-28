@@ -1,5 +1,6 @@
 ---
 title: "How to read a civil complaint (and why an allegation is not a finding)"
+metaTitle: "How to read a civil complaint"
 description: "How a civil complaint is organized, what its formal language means, where it sits in the life of a lawsuit, and how to describe its contents accurately."
 audience: "Everyone"
 series: "Reading documents"

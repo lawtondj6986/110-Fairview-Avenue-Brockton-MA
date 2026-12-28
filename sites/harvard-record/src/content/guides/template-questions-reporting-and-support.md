@@ -1,5 +1,6 @@
 ---
 title: "Template: questions for an admissions or student-affairs office about reporting and support"
+metaTitle: "Template: questions about reporting and support"
 description: "A fill-in message and question list for asking a college how it handles reports of harassment or misconduct and what support it offers, with notes on reading the answers."
 audience: "Everyone"
 series: "Templates"

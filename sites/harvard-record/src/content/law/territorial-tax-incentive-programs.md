@@ -1,5 +1,6 @@
 ---
 title: "U.S. territorial economic development tax incentives (general overview)"
+metaTitle: "U.S. territorial economic development tax incentives"
 citation: "26 U.S.C. §§ 932, 933, 934 and 937; territorial statutes"
 short: "Some U.S. territories offer large tax reductions to businesses and individuals who relocate there. Federal law permits this for genuine residents with genuine local income, under strict tests."
 jurisdiction: "Other"

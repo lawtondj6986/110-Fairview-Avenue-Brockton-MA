@@ -68,9 +68,9 @@ Also rests on: sfgate-2026-kits
 
 ### G-12 · Documented activity · graded A2
 
-> The physician who sent the June 2014 invoice (named at G-05) told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, and STAT reported that the released documents showed he had been a participant.
+> The physician who sent the June 2014 invoice (named at G-05) said in a statement to CNN: “Mr. Epstein was enrolled in the Personal Genome Project”, and added: “I was a physician-researcher and he [Epstein] was a research subject”. STAT wrote on 4 March 2026 that some of the documents in the Justice Department release “revealed that Epstein had been a participant in the PGP”.
 
-Caveat that must travel with it: The first part is the physician’s account; CNN states that he is not accused of any wrongdoing. The STAT article was read only in part.
+Caveat that must travel with it: The first part is the physician’s own account; CNN states that he “is not accused of any wrongdoing”. The STAT sentence was read in the part of the article STAT shows without a subscription; the rest was not read. The verb “revealed” is STAT’s. Nothing read gives the date of enrolment or a consent record.
 
 Also rests on: stat-2026-mystery
 
@@ -147,7 +147,7 @@ Also rests on: sfgate-2026-kits
 
 **4. /dna-genetics/**
 
-> Enrolment in the Personal Genome Project By summer 2013 The physician told CNN that Epstein was enrolled as a research subject. STAT reported a dispute over his sample among the project’s staff in summer 2013.
+> Enrolment in the Personal Genome Project By summer 2013 The physician said in a statement to CNN that Epstein “was enrolled in the Personal Genome Project”, and added that Epstein “was a research subject”. STAT wrote that some of the released documents “revealed that Epstein had been a participant in the PGP”, its abbreviation for the project, and reported a dispute over his sample among the project’s staff in the summer of 2013. The STAT sentences were read in the part of each article STAT shows without a subscription; the rest was not read.
 
 - [ ] Supported by the document as written.
 
@@ -159,7 +159,7 @@ Also rests on: sfgate-2026-kits
 
 **6. /dna-genetics/**
 
-> The physician told CNN that Epstein was enrolled in the Personal Genome Project as a research subject, that a $2,000 cheque was provided to cover DNA sequencing, and that early discussions about Epstein funding research “never materialized”. He said he regrets not having known more at the time about Epstein’s background and the extent of his crimes. CNN states that he “is not accused of any wrongdoing”, that Professor George Church has not been accused of any wrongdoing related to Epstein, and that Professor Church did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month. The Harvard Medical School page sets out the full invoice, the 2013 dispute over the sample and the statements of those involved.
+> The physician said in a statement to CNN that Epstein “was enrolled in the Personal Genome Project”, and added: “I was a physician-researcher and he [Epstein] was a research subject”. He said that a $2,000 cheque was provided to cover DNA sequencing, and that early discussions about Epstein funding research “never materialized”. He said he regrets not having known more at the time about Epstein’s background and the extent of his crimes. CNN states that he “is not accused of any wrongdoing”, that Professor George Church has not been accused of any wrongdoing related to Epstein, and that Professor Church did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month. The Harvard Medical School page sets out the full invoice, the 2013 dispute over the sample and the statements of those involved.
 
 - [ ] Supported by the document as written.
 
@@ -177,7 +177,7 @@ Also rests on: sfgate-2026-kits
 
 **9. /harvard-medical-school/**
 
-> The same article states, as far as the part of the article that could be read shows, that Justice Department files “show Church received funding from Epstein or through his associates in the years immediately following”. That is STAT’s description. Neither the visible text nor the Globe’s excerpt gives amounts, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” CNN reported that he did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month, as set out above.
+> The same article speaks, in a passage that the Globe’s excerpt also carries, of “new evidence in the Epstein files released by the Department of Justice that show Church received funding from Epstein or through his associates in the years immediately following the blowup” of 2013. That is STAT’s description, read in the part of the article STAT shows without a subscription; the rest was not read. It is one STAT sentence in both places, so it is one outlet and not two. Neither the visible text nor the Globe’s excerpt gives an amount, a date, a payer or a document, and the excerpt records no response from Professor Church on this point in particular. What we can set beside it is this. Harvard’s 2020 report recorded $2 million from donors Epstein had introduced and says the donors denied that Epstein directed their donations. The Globe reported that Professor Church did not respond to its questions, and that he had told STAT in an interview that he regretted not treating Epstein’s 2008 admissions with sufficient gravity: “I felt he had served his time, and that was bad judgment.” CNN reported that he did not return its request for comment for its article of 6 February 2026; he spoke to STAT later that month, as set out above.
 
 - [ ] Supported by the document as written.
 
@@ -291,7 +291,7 @@ Also rests on: sfgate-2026-kits
 
 **28. /comparison/ (DNA activity; Harvard Medical School and the Personal Genome Project)**
 
-> STAT reported that cell lines containing his DNA were created in 2013 as part of the Personal Genome Project. CNN reported a June 2014 invoice that included $2,000 for exome and fibroblast sequencing, paid by cheque, and further proposals for which CNN found no record of payment.
+> STAT wrote that some of the documents in the Justice Department release “revealed” that, as part of the Personal Genome Project, “cell lines containing Epstein’s DNA had been created in 2013”; that was read in the part of the article STAT shows without a subscription, and the rest was not read. CNN reported a June 2014 invoice that included $2,000 for exome and fibroblast sequencing, paid by cheque, and further proposals for which CNN found no record of payment.
 
 - [ ] Supported by the document as written.
 

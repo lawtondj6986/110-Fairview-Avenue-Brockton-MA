@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/metro/2019/07/11/how-jeffrey-epstein-made-himself-into-harvard-man/m672RjwFJFwWOVzF9WRNjO/story.html  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Cited only for Alan Dershowitz’s statements about seminars and about his professional relationship with Epstein, for Elisa New’s statement to WBUR as the Globe relays it, and for the Hasty Pudding Institute’s non-response. Nothing else in the article about any person is used. The page metadata gives 12 July 2019 00:42 UTC, which is the evening of 11 July in Boston; the web address carries 11 July.
+**Note on this source:** Cited only for Alan Dershowitz’s statements about seminars and about his professional relationship with Epstein, for Elisa New’s statement to WBUR as the Globe relays it, and for the Hasty Pudding Institute’s non-response. Nothing else in the article about any person is used. The page metadata gives 12 July 2019 00:42 UTC, which is the evening of 11 July in Boston; the web address carries 11 July.  Also cited, from 28 December 2026, for the sentence that Hillel did not respond to repeated requests for comment; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -54,7 +54,7 @@ Also rests on: crimson-2019-pudding-new
 
 **2. /donors-and-community/**
 
-> The Crimson’s article of April 2019 also reported that Gratitude America gave $110,000 in 2016 to Verse Video Education, the nonprofit that funds “Poetry in America”, a television and digital project led by Elisa New, a Harvard professor of English. It wrote that she “declined to comment on the donation.” Second-hand, as relayed by the Boston Globe in July 2019: she told the radio station WBUR that she was “profoundly troubled” by the latest allegations against Epstein, and that the funds had already been spent. The Globe added that the Hasty Pudding Institute did not respond to its requests for comment. We have not read WBUR’s report. Her later statements, and what the 2025 release showed, are on the document releases page.
+> The Crimson’s article of April 2019 also reported that Gratitude America gave $110,000 in 2016 to Verse Video Education, the nonprofit that funds “Poetry in America”, a television and digital project led by Elisa New, a Harvard professor of English. It wrote that she “declined to comment on the donation.” Second-hand, as relayed by the Boston Globe in July 2019: she told the radio station WBUR that she was “profoundly troubled” by the latest allegations against Epstein, and that the funds had already been spent. The Globe added that the Hasty Pudding Institute did not respond to its requests for comment. In the same article the Globe wrote: “Hillel did not respond to repeated requests for comment.” We have not read WBUR’s report. Her later statements, and what the 2025 release showed, are on the document releases page.
 
 - [ ] Supported by the document as written.
 

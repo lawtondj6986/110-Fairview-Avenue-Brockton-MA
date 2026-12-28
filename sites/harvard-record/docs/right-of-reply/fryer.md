@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> In 2021 he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply”.
+> In 2021 he wrote: “I apologize for the insensitive and inappropriate comments that led to my suspension, which I regret deeply”. The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”, and: “He did not respond to a request for comment on EdLabs’s closure or his current employment.”
 
 ## The individual statements and their sources
 
@@ -53,6 +53,11 @@ It records this response from you:
    - The site classes this as: documented activity.
    - It adds this caveat: As the Crimson reported. No source read reports any connection between him and Jeffrey Epstein.
    - Source: Harvard Restores Prof. Fryer’s Teaching, Research Roles After Two-Year Sexual Harassment Suspension (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/7/7/fryer-returns-from-suspension/
+
+3. The Crimson wrote on 10 July 2019: “Fryer, who did not respond to multiple requests for comment for this story, has repeatedly denied the allegations.” On 5 October 2019 it wrote again that he “has repeatedly denied the allegations”.
+   - The site classes this as: documented activity.
+   - It adds this caveat: The Crimson’s own sentences in two news reports; neither quotes a denial or says when or where it was made. The second sentence goes on to give the Crimson’s own label for the allegations, which is not repeated here, and is followed by: “He did not respond to a request for comment on EdLabs’s closure or his current employment.” Harvard’s finding is at S-09, with his apology of 2021 in its caveat. No source read reports any connection between him and Jeffrey Epstein.
+   - Sources: Harvard Places Fryer on Administrative Leave, Levies Sanctions (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/7/10/fryer-administrative-leave/; Harvard Closes Fryer’s Research Lab As Sanctions Take Effect (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/5/fryer-edlabs-closes/
 
 These statements appear on: https://harvard-public-record.vercel.app/campus-safety/
 

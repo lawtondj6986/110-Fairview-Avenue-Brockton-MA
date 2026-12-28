@@ -40,7 +40,7 @@ It also states what the record does not say:
 
 It records this response from you:
 
-> The Crimson recorded in August 2013: “Clinton spokespeople did not respond to a request for comment for this article.” In the same article it relayed a report by Politico, which was not read, that a Clinton spokesperson said of approaches by universities: “A number of academic institutions have reached out with ideas. We’re following up with each to discuss them”. The Boston Globe recorded in October 2015: “Hillary Clinton’s presidential campaign also declined to comment.” The sources read record no other comment from her on the matters set out on this site.
+> The Crimson recorded in August 2013: “Clinton spokespeople did not respond to a request for comment for this article.” In the same article it relayed a report by Politico, which was not read, that a Clinton spokesperson said of approaches by universities: “A number of academic institutions have reached out with ideas. We’re following up with each to discuss them”. The Boston Globe recorded in October 2015: “Hillary Clinton’s presidential campaign also declined to comment.” The Associated Press, as carried by the Boston Globe, reported that she told members of Congress on 26 February 2026 that she had no knowledge of Jeffrey Epstein’s or Ghislaine Maxwell’s crimes, and quoted an opening statement that she shared on social media: “I had no idea about their criminal activities. I do not recall ever encountering Mr. Epstein,”. CNN wrote on 25 February 2026: “Hillary Clinton has said she never met Epstein.” The sources read record no other comment from her on the matters set out on this site.
 
 ## The individual statements and their sources
 

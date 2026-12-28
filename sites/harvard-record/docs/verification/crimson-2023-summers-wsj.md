@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### N-16 · Documented activity · graded A2
 
@@ -27,6 +27,19 @@
 Caveat that must travel with it: Second-hand as to her statement to the Globe about the bar on gifts: it is relayed by the Crimson, and the Globe article in which it appeared was not read. The 2023 statement was made to the Wall Street Journal by a spokesperson for Lawrence Summers and is given here as the Crimson relayed it; the Journal’s article was not read. That she did not respond to the Crimson is the Crimson’s own report. A Boston Globe article of 18 November 2025, which was read, reported that she did not respond to its detailed questions, and that she said she regretted accepting a gift directly from Epstein and was “deeply sorry for maintaining contact with him.”; it reported that she said she made a personal donation in 2019, exceeding the amount Epstein gave her, to an organization that fights sex trafficking.
 
 Also rests on: crimson-2025-poetry, globe-2025-report-omitted-gift
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### B-46 · Documented activity · graded A2
+
+> The Crimson reported on 5 May 2023 that a spokesperson for Lawrence Summers said he “did not personally receive money from him”, meaning Epstein. It reported on 21 May 2023 that a spokesperson for him wrote that his involvement with the Program for Evolutionary Dynamics was entirely during his presidency and prior to Epstein’s arrest, and that Harvard’s gift procedures were followed. The Boston Globe reported on 18 November 2025 that a spokesperson for him “said he fully cooperated in an interview for the investigation, but declined to comment further.”
+
+Caveat that must travel with it: His spokespeople’s statements, as the newspapers reported them: the first two in the Crimson’s paraphrase, the third in the Globe’s. The first follows a statement the Crimson says was given to the Wall Street Journal, whose article was not read. The investigation in the third is Harvard’s 2020 review, about which the Globe had asked. The Crimson reported in December 2018 that an assistant for him declined to comment.
+
+Also rests on: crimson-2023-nowak, globe-2025-report-omitted-gift, crimson-2018-epstein-ties
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -55,7 +68,7 @@ Also rests on: crimson-2025-poetry, globe-2025-report-omitted-gift
 
 **4. /before-2008/**
 
-> The response from Mr Summers’s side, as the sources give it: a spokesperson said that “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson adds that Mr Summers “has previously said that his association with Epstein was ‘a major error of judgement,’” and that his spokesperson confirmed he was interviewed for the 2020 review. In 2023 the Crimson reported a spokesperson as saying that he did not solicit donations for the University from Epstein following his conviction and that he “deeply regrets being in contact with Epstein after his conviction.” His contacts after 2008, and what followed in 2025 and 2026, are covered on the document releases page.
+> The response from Mr Summers’s side, as the sources give it: a spokesperson said that “all fundraising by Larry Summers involving Epstein took place during Summers’ presidency, which ended prior to Epstein’s 2006 arrest.” The Crimson adds that Mr Summers “has previously said that his association with Epstein was ‘a major error of judgement,’” and that his spokesperson confirmed he was interviewed for the 2020 review. In 2023 the Crimson reported a spokesperson as saying that he did not solicit donations for the University from Epstein following his conviction and that he “deeply regrets being in contact with Epstein after his conviction.” The Crimson reported in the same article that the spokesperson said he “did not personally receive money from him.” The sentence follows a statement that the Crimson says the spokesperson gave to the Wall Street Journal, whose article was not read. The Crimson reported on 21 May 2023 that a spokesperson for him wrote that his involvement with the Program for Evolutionary Dynamics was entirely during his presidency and prior to Epstein’s arrest, and that Harvard’s gift procedures were followed. The Boston Globe reported on 18 November 2025 that, in response to its questions about Harvard’s 2020 report, a spokesperson for him “said he fully cooperated in an interview for the investigation, but declined to comment further.” The Crimson reported in December 2018 that an assistant for him declined to comment. His contacts after 2008, and what followed in 2025 and 2026, are covered on the document releases page.
 
 - [ ] Supported by the document as written.
 
