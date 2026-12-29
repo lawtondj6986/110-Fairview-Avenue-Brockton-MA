@@ -55,9 +55,8 @@ Trademark law does not forbid every mention of a name. In Prestonettes the Supre
 when a mark is used in a way that does not deceive the public, it saw "no such sanctity in the word
 as to prevent its being used to tell the truth."
 
-Its dilution provision excludes any fair use of a famous mark, other than as a designation of source
-for the user's own goods or services, including use in connection with criticizing or commenting upon
-the famous mark's owner or the owner's goods or services (15 U.S.C. § 1125(c)(3)(A)(ii)). False statements that harm a reputation are the
+Its dilution provision excludes fair use of a famous mark, other than as a designation of source,
+including use in criticizing or commenting upon the mark's owner (15 U.S.C. § 1125(c)(3)(A)(ii)). False statements that harm a reputation are the
 subject of defamation law, but the Lanham Act does reach misrepresentation of another person's
 goods, services or commercial activities in commercial advertising or promotion (15 U.S.C. §
 1125(a)(1)(B)).
