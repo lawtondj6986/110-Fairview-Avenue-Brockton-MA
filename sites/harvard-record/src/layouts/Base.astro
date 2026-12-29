@@ -299,7 +299,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
               {reviewed && <li><b>Last reviewed</b> <time datetime={reviewed}>{fmt(reviewed)}</time></li>}
               {partUpdated && <li>Some passages were updated on <time datetime={partUpdated}>{fmt(partUpdated)}</time></li>}
               {basis && <li><b>Rests mainly on</b> {basis}</li>}
-              <li><a href="/about/#corrections">Report an error</a></li>
+              <li><a href="/about/#corrections">{site.correctionsEmail ? 'Report an error' : 'Corrections policy'}</a></li>
             </ul>
           )}
           {!hasAside && <p class="print-only print-url">Printed from {canonical}</p>}
@@ -318,7 +318,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
                   {reviewed && <li><b>Last reviewed</b> <time datetime={reviewed}>{fmt(reviewed)}</time></li>}
                   {partUpdated && <li>Some passages were updated on <time datetime={partUpdated}>{fmt(partUpdated)}</time></li>}
                   {basis && <li><b>Rests mainly on</b> {basis}</li>}
-                  <li><a href="/about/#corrections">Report an error</a></li>
+                  <li><a href="/about/#corrections">{site.correctionsEmail ? 'Report an error' : 'Corrections policy'}</a></li>
                 </ul>
               )}
               <p class="print-only print-url">Printed from {canonical}</p>
@@ -358,7 +358,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
                           <a class={`grade grade-${s.grade}`} href={`/methodology/#grade-${s.grade.toLowerCase()}`} title={`${s.grade}: ${grades[s.grade].label}`}>{s.grade}</a>{' '}
                           {s.url ? <a class="src-title" href={s.url} rel="noopener external">{s.title}</a> : <span class="src-title">{s.title}</span>}
                           <span class="back" aria-label="Back to text">
-                            {Array.from({ length: uses[id] }, (_, k) => <a href={`#cite-${i + 1}-${k + 1}`} aria-label={`Back to citation ${k + 1}`}>↑{uses[id] > 1 ? letters(k) : ''}</a>)}
+                            {Array.from({ length: uses[id] }, (_, k) => <a href={`#cite-${i + 1}-${k + 1}`} aria-label={`Back to citation ${uses[id] > 1 ? letters(k) : k + 1}`}>↑{uses[id] > 1 ? letters(k) : ''}</a>)}
                           </span>
                           <span class="src-meta">
                             {[s.author, s.publisher, fmt(s.date)].filter(Boolean).join(' · ')}

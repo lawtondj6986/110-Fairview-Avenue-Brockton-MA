@@ -16,7 +16,6 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const dist = join(root, 'dist');
-if (!existsSync(dist)) { console.error('Build first: npm run build'); process.exit(1); }
 
 const { sources } = await import('../src/data/sources.ts');
 const { claims } = await import('../src/data/claims.ts');
@@ -84,12 +83,13 @@ export function prepare(fragment, code) {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
+  if (!existsSync(dist)) { console.error('Build first: npm run build'); process.exit(1); }
   const css = readFileSync(join(root, 'src', 'styles', 'global.css'), 'utf8')
     .replace(/@media \(prefers-color-scheme: dark\) \{\s*:root \{[\s\S]*?\}\s*\}/g, ''); // always print on white
   const srcTotal = Object.keys(sources).length;
   const srcChecked = Object.values(sources).filter((s) => s.checked).length;
   const clChecked = claims.filter((c) => c.checked).length;
-  const built = new Date().toISOString().slice(0, 10);
+  const built = (await import('../src/lib/export.ts')).buildDate(); // the publisher's date (US Eastern), as in the downloads
 
   const sections = PAGES.map(([code, path]) => {
     const file = join(dist, path, 'index.html');

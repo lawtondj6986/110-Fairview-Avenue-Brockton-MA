@@ -138,7 +138,7 @@ render();
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const model = buildModel();
-  const generated = new Date().toISOString().slice(0, 10);
+  const generated = (await import('../src/lib/export.ts')).buildDate(); // the publisher's date (US Eastern), as in the downloads
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Verification console</title><style>${CSS}</style></head>

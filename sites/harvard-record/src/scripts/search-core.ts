@@ -53,8 +53,9 @@ export const KIND_ORDER: Kind[] = ['n', 'p', 'c', 's', 'g', 'l', 'h', 'q'];
 /** Words that stand before a name. Typed with another word they are not required to appear in an entry. */
 export const HONORIFICS = new Set(['prof', 'professor', 'dr', 'mr', 'mrs', 'ms', 'miss', 'president', 'dean', 'provost', 'sen', 'senator', 'rep', 'representative', 'judge', 'sir', 'lord']);
 
-/** May a term count where it stands in a folded text? One of three letters or fewer only at the start of a word, and "us" ("U.S.") only as a whole word, not in "used". */
+/** May a term count where it stands in a folded text? One of three letters or fewer only at the start of a word, and "us" ("U.S.") only as a whole word, not in "used". A number counts only where no digit stands before or after it. */
 const stands = (text: string, at: number, term: string): boolean =>
+  /^\$?\d+$/.test(term) ? !/\d/.test(text[at - 1] ?? '') && !/\d/.test(text[at + term.length] ?? '') :
   term.length > 3 || ((at === 0 || !/[a-z0-9]/.test(text[at - 1])) && (term !== 'us' || !/[a-z0-9]/.test(text[at + 2] ?? '')));
 
 /** Does a folded text contain the term? */
@@ -233,6 +234,8 @@ export function search(ix: Index, query: string): Result {
   const name = new Uint8Array(n);      // a distinctive word of a named-index entry's name was typed
   const titleWords = new Uint8Array(n); // how many typed words, required or not, are whole words of its title
   const required = terms.filter((t) => !t.optional).length;
+  let absent = false; // a required word is in no entry at all
+  const last = new Uint8Array(n);      // a required word is the last word of a named-index entry's name: a surname, or the end of a body's name
   for (const term of terms) {
     const best = new Float32Array(n);
     const inTitle = new Uint8Array(n);
@@ -246,15 +249,16 @@ export function search(ix: Index, query: string): Result {
         let s = 0;
         if (d.ft === form) s += 12;
         else if (d.tw.includes(form)) { s += 9; inTitle[i] = 1; }
-        else if (form !== 'us' && d.tw.some((w) => w.startsWith(form))) s += 7;
+        else if (form !== 'us' && !/^\$?\d+$/.test(form) && d.tw.some((w) => w.startsWith(form))) s += 7;
         else if (hasTerm(d.ft, form)) s += 5;
         if (d.ft === form) inTitle[i] = 1;
         // The summary and the full text count where the title does not have the word: an entry whose title is
         // the word is not ranked below another for defining it without repeating it.
-        if (!s) { if (hasTerm(d.fd, form)) s += 2; if (text[i]) s += 1; }
+        if (!s) { if (d.k === 'n') s = hasTerm(d.fd, form) || text[i] ? 1 : 0; else { if (hasTerm(d.fd, form)) s += 2; if (text[i]) s += 1; } }
         // A word of a name in the named index: the entry counts for more, and a person (whose surname ends the
         // name) comes before a body that carries the same name.
         if (s && d.k === 'n' && inTitle[i]) s += d.tw[d.tw.length - 1] === form ? 8 : 6;
+        if (s && d.k === 'n' && !term.optional && d.tw[d.tw.length - 1] === form) last[i] = 1;
         if (s * scale > best[i]) best[i] = s * scale;
       }
     });
@@ -263,6 +267,7 @@ export function search(ix: Index, query: string): Result {
     // A word that a large part of the site carries ("Harvard", "Epstein") does not by itself make a search a
     // search for a name; a word that few entries carry ("Wexner", "Church") does.
     const distinctive = found <= n * 0.15;
+    if (!found && !term.optional) absent = true;
     for (let i = 0; i < n; i++) {
       if (!best[i]) continue;
       score[i] += best[i] * term.weight;
@@ -280,7 +285,7 @@ export function search(ix: Index, query: string): Result {
   for (let i = 0; i < n; i++) if (matched[i] > top) top = matched[i];
   // "Most of the words" needs one of them whole: "roberts" inside "Robertson" is not an answer.
   const whole = terms.some((t) => !t.optional && t.forms.some((f) => ix.lexicon.has(f) || ix.vocab.includes(f)));
-  const relaxed = whole && required > 1 && top < required && top >= Math.ceil(required / 2);
+  const relaxed = whole && (required > 2 || !absent) && required > 1 && top < required && top >= Math.ceil(required / 2);
   if (relaxed) need = top;
 
   // ---- Bonuses: the typed words as a phrase, every word in the title, and the ledger row asked for by reference.
@@ -290,9 +295,12 @@ export function search(ix: Index, query: string): Result {
   for (let i = 0; i < n; i++) {
     if (i !== rowDoc && (matched[i] < need || !matched[i])) continue;
     const d = ix.docs[i];
+    // With only most of the words, a person or body is listed for the last word of the name and not for a first name
+    // shared with someone the site does not carry (“Prince Andrew” is not an answer to be given as “Andrew Farkas”).
+    if (relaxed && d.k === 'n' && !last[i] && i !== rowDoc) continue;
     let s = score[i];
     if (d.ft === q) s += 20; else if (d.k !== 'n' && d.ft.startsWith(q) && !/[a-z0-9]/.test(d.ft[q.length] ?? '')) s += 4;
-    if (phrase) { if (d.ft.includes(phrase)) s += 15; else if (d.fd.includes(phrase)) s += 10; }
+    if (phrase) { if (d.ft.includes(phrase)) s += 15; else if (d.k !== 'n' && d.fd.includes(phrase)) s += 10; }
     if (required > 1 && titled[i] === required) s += 6;
     // The share of the title that was typed: "Clery Act" is a closer answer to "clery act" than a long sentence that contains it.
     // Of two titles that carry the words equally, the shorter is very slightly ahead.

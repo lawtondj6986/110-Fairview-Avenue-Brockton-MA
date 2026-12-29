@@ -176,7 +176,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     <li><h3>Read again in a separate pass</h3><p>The comparisons were made with {aiDisclosureApproved ? <a href="/transparency/#ai">AI tools</a> : 'the help of AI research tools'}, in separate passes, so that the pass that checks a statement is not the pass that wrote it. The second comparisons that were counted led to {research.pairsChanged} changes. {aiDisclosureApproved && 'No person is known to have made any of these comparisons. '}The publisher is responsible for the result and for every correction.</p></li>
     <li><h3>Gaps are labelled</h3><p>Sources that could not be opened are listed on the <a href="/status/">status page</a>. A ledger row added or reworded since its sources were checked is shown as not yet checked until it has been compared.</p></li>
   </ol>
-  <p class="sans small"><a href="/transparency/">How solid is this record?</a> · <a href="/methodology/">Full methodology</a> · <a href="/ledger/">Claim ledger</a> · <a href="/named/">Fairness index</a> · <a href="/responses/">Who has responded</a> · <a href="/updates/">Corrections and update log</a></p>
+  <p class="sans small"><a href="/transparency/">How solid is this record?</a> · <a href="/methodology/">Full methodology</a> · <a href="/ledger/">Claim ledger</a> · <a href="/named/">People and bodies named</a> · <a href="/responses/">Who has responded</a> · <a href="/updates/">Corrections and update log</a></p>
 
   <section class="research full" aria-labelledby="research-h">
     <h2 id="research-h">The research behind this site</h2>
@@ -189,7 +189,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
       <li><a href="/status/"><span class="num">{fmt(nSourcesChecked)}</span><span class="lbl">sources that carry a check date: statements citing them were compared with the text that was read{nClaimsPending > 0 && ', except in the ledger rows still marked not yet checked'}</span></a></li>
       <li><a href="/methodology/#checks"><span class="num">{fmt(research.pairsChecked)}</span><span class="lbl">statement-and-source pairs compared with the source text a second time, some of them quotations matched by program; {research.pairsChanged} changes followed</span></a></li>
       <li><a href="/ledger/"><span class="num">{fmt(nClaims)}</span><span class="lbl">claims in the public ledger, each with its evidence state and grade, and a caveat where one applies; {nClaimsChecked} carry a check date</span></a></li>
-      <li><a href="/named/"><span class="num">{fmt(nNamed)}</span><span class="lbl">people and bodies in the fairness index, each with what the record says, what it does not, and their response</span></a></li>
+      <li><a href="/named/"><span class="num">{fmt(nNamed)}</span><span class="lbl">people and bodies in the index of names, each with what the record says, what it does not, and their response where one was found</span></a></li>
       <li><a href="/reference/"><span class="num">{fmt(nGlossary + nLaw + nGuides)}</span><span class="lbl">reference entries ({nGlossary} glossary terms, {nLaw} law explainers, {nGuides} guides and templates): general explanations, with statements still to be checked against an official text</span></a></li>
     </ul>
   </section>
@@ -215,7 +215,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
       </li>
     ))}
   </ol>
-  <p class="sans small"><a href="/updates/">All corrections and updates</a> · <a href="/updates.xml">RSS feed</a> · <a href="/about/#corrections">Report an error</a></p>
+  <p class="sans small"><a href="/updates/">All corrections and updates</a> · <a href="/updates.xml">RSS feed</a> · <a href="/about/#corrections">{site.correctionsEmail ? 'Report an error' : 'Corrections policy'}</a></p>
 
   <h2 id="status">Status of this edition</h2>
   <p>

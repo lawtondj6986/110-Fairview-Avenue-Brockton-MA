@@ -19,8 +19,9 @@ export const NOT_CHECKED = 'not yet checked';
  */
 export const downloadNotice = (rowsAre: string, built: string): string => `${exportNotice} ${rowsAre} File built ${built}.`;
 
-/** Today's date (UTC) as YYYY-MM-DD: the build date printed in the downloads. */
-export const buildDate = (now: Date = new Date()): string => now.toISOString().slice(0, 10);
+/** Today's date where the publisher is (US Eastern) as YYYY-MM-DD: the build date printed in the downloads. */
+export const buildDate = (now: Date = new Date()): string =>
+  new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
 
 export interface NamedRef { sort: string; claims: string[] }
 

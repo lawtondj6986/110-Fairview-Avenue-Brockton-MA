@@ -38,7 +38,7 @@ Your entry in the site’s index of people and bodies, https://harvard-public-re
 
 It also states what the record does not say:
 
-> No outcome is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
+> No outcome of the formal investigation concerning Professor Nowak is reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
 
 Under the heading “Response” it prints this:
 

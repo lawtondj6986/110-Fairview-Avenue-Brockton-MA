@@ -38,7 +38,7 @@ Your entry in the site’s index of people and bodies, https://harvard-public-re
 
 It also states what the record does not say:
 
-> That decision is not reported as related to Epstein.
+> Its decision of October 2023 to end its relationship with Harvard is not reported as related to Epstein.
 
 Under the heading “Response” it prints this:
 

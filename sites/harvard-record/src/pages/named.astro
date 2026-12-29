@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Callout from '../components/Callout.astro';
 import '../styles/index-pages.css';
 import { named, roleLabels, type Named } from '../data/named';
+import { site } from '../config';
 import { pageTitles } from '../lib/usage';
 import { anchor } from '../lib/text';
 import { responseSearchedLine } from '../lib/named-response';
@@ -32,7 +33,7 @@ const shown = roles.filter((r) => sorted.some((n) => n.role === r));
       gives the date on which the pages read for this site were searched for one. An entry for someone named only as a
       source or for an official role carries no such line. The replies are listed side by side under
       <a href="/responses/">Who has responded</a>.
-      To request a correction or add a response, see the <a href="/about/#corrections">corrections policy</a>. Requests are read by the publisher.
+      To request a correction or add a response, see the <a href="/about/#corrections">corrections policy</a>. {site.correctionsEmail ? 'Requests are read by the publisher.' : 'This site has no contact address yet; one will be published there.'}
     </p>
     <p>
       The index lists people, and organisations whose own conduct the site describes. A body named only in passing,

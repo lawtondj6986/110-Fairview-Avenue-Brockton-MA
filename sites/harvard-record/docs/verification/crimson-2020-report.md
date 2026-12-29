@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (28)
+## Ledger claims resting on this source (29)
 
 ### B-02 · Official finding · graded A1
 
@@ -167,7 +167,7 @@ Also rests on: harvard-2020-report, hm-2020-report
 
 > Harvard’s 2020 report found that in 2013 Epstein’s publicist asked the Program to post on its Harvard website links to his foundations’ websites, and in 2014 asked Professor Nowak to feature Epstein in a full page on that website; “Professor Nowak approved each of these requests.” It says the Program removed the page “after PED and Harvard received complaints in 2014 from a sexual assault survivor’s group”, and dates those contacts to October 2014.
 
-Caveat that must travel with it: The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). Report, pp. 4 and 21 to 23.
+Caveat that must travel with it: The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). Professor Nowak did not respond to the Crimson’s request for comment on the day of the report; the Faculty’s 2021 finding is R-03 and his statement of 26 March 2021 is R-13. Report, pp. 4 and 21 to 23.
 
 Also rests on: harvard-2020-report, hm-2020-report, globe-2020-seven-things
 
@@ -365,6 +365,19 @@ Also rests on: harvard-2020-report, globe-2020-seven-things, bacow-2020
 Caveat that must travel with it: The report adds that it does not think it practical for the Committee “to try to develop a complex set of rules intended to be applicable in all circumstances”. Report, pp. 24 to 25.
 
 Also rests on: harvard-2020-report, globe-2020-seven-things, crimson-2020-05-13-hks-fellows
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### A-18 · Official finding · graded A1
+
+> Harvard’s 2020 report says: “Professor Nowak took no steps to conceal Epstein’s visits to PED. Epstein’s visits after his conviction were known to at least a dozen Harvard faculty members.” Its recommendations say that “many Harvard faculty and administrators knew of his visits”, and that Professor Nowak “was aware of Epstein’s status as a registered sex offender.”
+
+Caveat that must travel with it: The report names none of the faculty members or administrators who knew of the visits. It says that Epstein had no Harvard affiliation after he withdrew from his Visiting Fellow appointment in 2006. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report; the Faculty’s 2021 finding is R-03 and his statement of 26 March 2021 is R-13. Report, pp. 19 and 26.
+
+Also rests on: harvard-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

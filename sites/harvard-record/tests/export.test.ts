@@ -50,6 +50,7 @@ test('downloads: the notice states non-affiliation, what a row is, and the date 
     assert.doesNotMatch(n, /[\r\n]/, 'one line, so that it sits in one CSV cell without quoting surprises');
   }
   assert.equal(buildDate(new Date('2026-12-28T23:59:59Z')), '2026-12-28');
+  assert.equal(buildDate(new Date('2026-12-29T01:15:00Z')), '2026-12-28');
   assert.match(buildDate(), /^\d{4}-\d{2}-\d{2}$/);
 });
 

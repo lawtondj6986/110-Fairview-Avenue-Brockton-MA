@@ -58,6 +58,7 @@ function pages() {
 
 export const GET: APIRoute = async () => {
   const [glossary, law, guides] = await Promise.all([getCollection('glossary'), getCollection('law'), getCollection('guides')]);
+  for (const list of [glossary, law, guides]) list.sort((a, b) => (a.id < b.id ? -1 : 1)); // the collections come in whatever order Astro's cache holds them
   const md = (s?: string) => (s ?? '').replace(/\]\([^)]*\)/g, '] ').replace(/<[^>]+>/g, ' ');
   const sourceEntry = (id: string, s: (typeof sources)[string]) => {
     const h = headlineOf(s.title);
@@ -71,7 +72,7 @@ export const GET: APIRoute = async () => {
     return { t: n.name, u: `/named/#${anchor(n.sort)}`, k: 'n', d, x: `${n.why} ${n.recordSays} ${n.recordMore ?? ''} ${n.response ?? ''} ${n.recordDoesNotSay} ${n.claims.join(' ')}` };
   };
   const entries: { t: string; u: string; k: string; d: string; x: string }[] = [
-    ...named.map(namedEntry),
+    ...[...named.filter((n) => n.role !== 'campus'), ...named.filter((n) => n.role === 'campus')].map(namedEntry), // the campus-safety entries last: equal results keep this order
     ...pages().map((p) => ({ ...p, k: 'p' })),
     ...claims.map((c) => ({ t: `${c.id}: ${c.claim}`, u: `/ledger/#${c.id}`, k: 'c', d: c.caveat ?? '', x: `${c.topic} ${c.sources.map((id) => sources[id]?.publisher ?? '').join(' ')}` })),
     ...Object.entries(sources).map(([id, s]) => sourceEntry(id, s)),

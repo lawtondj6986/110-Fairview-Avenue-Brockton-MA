@@ -36,7 +36,7 @@ if (results.format !== 'hprp-verification-1') {
   console.error('This file was not exported by the verification console.');
   process.exit(2);
 }
-const date = (results.exportedAt ?? new Date().toISOString()).slice(0, 10);
+const date = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(results.exportedAt ?? Date.now()));
 
 const { sources } = await import('../src/data/sources.ts');
 const { claims } = await import('../src/data/claims.ts');

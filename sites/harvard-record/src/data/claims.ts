@@ -213,7 +213,7 @@ export const claims: Claim[] = [
     id: 'A-04', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
     claim: 'Harvard’s 2020 report found that in 2013 Epstein’s publicist asked the Program to post on its Harvard website links to his foundations’ websites, and in 2014 asked Professor Nowak to feature Epstein in a full page on that website; “Professor Nowak approved each of these requests.” It says the Program removed the page “after PED and Harvard received complaints in 2014 from a sexual assault survivor’s group”, and dates those contacts to October 2014.',
     state: 'verified', grade: 'A1', sources: ['harvard-2020-report', 'crimson-2020-report', 'hm-2020-report', 'globe-2020-seven-things'],
-    caveat: 'The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). Report, pp. 4 and 21 to 23.',
+    caveat: 'The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). Professor Nowak did not respond to the Crimson’s request for comment on the day of the report; the Faculty’s 2021 finding is R-03 and his statement of 26 March 2021 is R-13. Report, pp. 4 and 21 to 23.',
     history: 'Corrected on 22 December 2026: this row credited each of these points to a newspaper’s account of the report.',
     checked: '2026-12-22',
   },
@@ -569,9 +569,10 @@ export const claims: Claim[] = [
   },
   {
     id: 'P-03', page: '/donors-and-community/', topic: 'Institutional response',
-    claim: 'The Crimson reported on 10 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.',
+    claim: 'The Crimson reported on 10 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement; he has not been charged and denies wrongdoing.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-wexner-coconspirator', 'crimson-2026-wexner-100m', 'crimson-2026-wexner-reacts', 'crimson-2026-probe', 'crimson-2026-wexner-students'],
-    caveat: 'He denies wrongdoing and has not been charged, and a second FBI email of the same day cited “limited evidence”; the label is wording in an internal government document as reported by the Crimson, not a charge or a finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document.',
+    caveat: 'He denies wrongdoing and has not been charged, and a second FBI email of the same day concluded there was “limited evidence” regarding his involvement; the label is wording in an internal government document as reported by the Crimson, not a charge or a finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document.',
+    history: 'Reworded on 28 December 2026 to give the Crimson’s wording of the second email.',
     checked: '2026-12-28',
   },
   {
@@ -2100,8 +2101,8 @@ export const claims: Claim[] = [
   {
     id: 'A-18', page: '/program-for-evolutionary-dynamics/', topic: 'Access',
     claim: 'Harvard’s 2020 report says: “Professor Nowak took no steps to conceal Epstein’s visits to PED. Epstein’s visits after his conviction were known to at least a dozen Harvard faculty members.” Its recommendations say that “many Harvard faculty and administrators knew of his visits”, and that Professor Nowak “was aware of Epstein’s status as a registered sex offender.”',
-    state: 'verified', grade: 'A1', sources: ['harvard-2020-report'],
-    caveat: 'The report names none of the faculty members or administrators who knew of the visits. It says that Epstein had no Harvard affiliation after he withdrew from his Visiting Fellow appointment in 2006. Report, pp. 19 and 26.',
+    state: 'verified', grade: 'A1', sources: ['harvard-2020-report', 'crimson-2020-report'],
+    caveat: 'The report names none of the faculty members or administrators who knew of the visits. It says that Epstein had no Harvard affiliation after he withdrew from his Visiting Fellow appointment in 2006. Professor Nowak did not respond to the Crimson’s request for comment on the day of the report; the Faculty’s 2021 finding is R-03 and his statement of 26 March 2021 is R-13. Report, pp. 19 and 26.',
     checked: '2026-12-22',
   },
   {

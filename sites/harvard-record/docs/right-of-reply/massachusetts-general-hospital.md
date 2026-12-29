@@ -38,7 +38,7 @@ Your entry in the site’s index of people and bodies, https://harvard-public-re
 
 It also states what the record does not say:
 
-> CNN does not say that approval was required. No finding by the hospital is reported. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”, and CNN states that he “is not accused of any wrongdoing”.
+> CNN does not say that the hospital’s approval was required for the studies described in the emails. No finding by the hospital is reported. He told CNN: “I was a physician-researcher and he [Epstein] was a research subject”, and CNN states that he “is not accused of any wrongdoing”.
 
 ## The individual statements and their sources
 

@@ -23,7 +23,7 @@ same open items as steps in order.
   open item. `npm run review-pack` still builds `docs/review-pack.html`, the record pages with numbered
   paragraphs, for whenever the owner wants to send them to a lawyer.
 - **Size on the evening of 28 December 2026:** 891 pages; 322 sources, 319 with a check date; 419 ledger
-  rows, all with a check date; 270 automated tests. `npm run audit` gives the current count.
+  rows, all with a check date; 274 automated tests. `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
 
@@ -240,9 +240,9 @@ can require a login for production. That is the owner's decision.
       (27 December 2026).
 - [x] Page titles shortened (28 December 2026, approved by the owner): a page whose own title is longer
       than 45 characters carries no site-name suffix in its `<title>`; the project's name stays in
-      `og:site_name` and in the structured data. 142 of 833 titles are over 60 characters, down from 609;
-      63 of the 142 are source record pages, which are not indexed. `docs/progress/2026-12-28.md` lists
-      what remains.
+      `og:site_name` and in the structured data. 50 of 891 titles are over 60 characters, down from 609;
+      48 of the 50 are source record pages, which are not indexed. The other two are the overview (81
+      characters, kept by decision) and one glossary entry (67).
 - [x] Every printed sheet carries the non-affiliation notice and the page's address at its foot, in a
       browser that prints page-margin boxes (28 December 2026; confirmed in PDFs made with Chromium).
 - [x] The tests and `scripts/check-dist.mjs` pass on a build of 28 December 2026 (the build was made

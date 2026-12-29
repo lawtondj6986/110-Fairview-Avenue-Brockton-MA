@@ -351,3 +351,28 @@ test('search: a page is found by the words of its own address, as /transparency/
   const own = prepare(buildIndex([E('How solid is this record?', '/transparency/', 'p', 'Counts of what the record rests on.', 'transparency'), ...small]));
   assert.equal(shown(search(own, 'transparency'))[0].d.u, '/transparency/');
 });
+
+test('search: a named entry that only repeats the typed name in its summary does not outrank the others', () => {
+  const je = search(site, 'Jeffrey Epstein').hits.filter((h) => h.d.k === 'n');
+  assert.equal(je[0].d.t, 'Jeffrey Epstein');
+  assert.equal(new Set(je.slice(1).map((h) => h.s)).size, 1);
+});
+
+test('search: a two-word name whose other word is nowhere on the site finds nothing, not everyone with the first name', () => {
+  for (const q of ['Larry Nassar', 'Bill Richardson', 'George Mitchell']) assert.equal(search(site, q).hits.length, 0, q);
+  assert.equal(shown(search(site, 'Joe Thakuria')).filter((h) => h.d.k === 'n')[0].d.t, 'Joseph Thakuria');
+});
+
+test('search: a sum is not found inside a longer number', () => {
+  assert.equal(search(site, '500k').hits.length, search(site, '$500,000').hits.length);
+  for (const h of search(site, '$50,000').hits) assert.ok(!/\$500,000/.test(h.d.t) || /\$50,000/.test(`${h.d.t} ${h.d.d}`), h.d.u);
+});
+
+test('search: with only most of the words found, nobody is listed for a shared first name', () => {
+  for (const q of ['Prince Andrew', 'Michael Jackson', 'Stephen Hawking']) {
+    const r = search(site, q);
+    if (r.relaxed) assert.deepEqual(r.hits.filter((h) => h.d.k === 'n').map((h) => h.d.t), [], q);
+  }
+  assert.ok(search(site, 'Prince Andrew').relaxed);
+  assert.equal(shown(search(site, 'Larry Summers')).filter((h) => h.d.k === 'n')[0].d.t, 'Lawrence H. Summers');
+});

@@ -33,9 +33,9 @@ Also rests on: crimson-2020-wexner-l-brands
 
 ### P-03 · Documented activity · graded A2
 
-> The Crimson reported on 10 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day cited “limited evidence” of his involvement; he has not been charged and denies wrongdoing.
+> The Crimson reported on 10 February 2026 that an internal FBI document from August 2019 lists Leslie Wexner as a “co-conspirator” of Epstein, and that another internal FBI email of the same day concluded there was “limited evidence” regarding his involvement; he has not been charged and denies wrongdoing.
 
-Caveat that must travel with it: He denies wrongdoing and has not been charged, and a second FBI email of the same day cited “limited evidence”; the label is wording in an internal government document as reported by the Crimson, not a charge or a finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document.
+Caveat that must travel with it: He denies wrongdoing and has not been charged, and a second FBI email of the same day concluded there was “limited evidence” regarding his involvement; the label is wording in an internal government document as reported by the Crimson, not a charge or a finding. Crimson articles date and describe the document differently (August 2019; April 2019; “potential co-conspirator”; two lists). The site has not seen the document.
 
 Also rests on: crimson-2026-wexner-coconspirator, crimson-2026-wexner-reacts, crimson-2026-probe, crimson-2026-wexner-students
 

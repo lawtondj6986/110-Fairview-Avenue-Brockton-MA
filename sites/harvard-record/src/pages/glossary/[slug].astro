@@ -4,7 +4,7 @@ import { getCollection, render } from 'astro:content';
 import { site } from '../../config';
 import { pagesUsing } from '../../lib/reference';
 export async function getStaticPaths() {
-  const all = await getCollection('glossary');
+  const all = (await getCollection('glossary')).sort((a, b) => (a.id < b.id ? -1 : 1));
   return all.map((entry) => ({ params: { slug: entry.id }, props: { entry, all } }));
 }
 const { entry, all } = Astro.props;

@@ -166,7 +166,7 @@ export const faq: { section: string; items: Faq[] }[] = [
       },
       {
         q: 'I am named on the site. Can I respond?',
-        a: `<p>Yes. A response can be added beside the passage it answers, and requests from people named on the site are handled first. ${site.correctionsEmail ? 'The address to write to is on the <a href="/about/#corrections">About page</a>.' : 'The address to write to will be published on the <a href="/about/#corrections">About page</a>; it is not there yet.'} Material that cannot be supported by any public source is removed. A ledger row found to rest only on a second-hand account is graded B2 and labelled second-hand in the sentence (${b2Rows} ${b2Rows === 1 ? 'row is' : 'rows are'} at present).</p>`,
+        a: `<p>${site.correctionsEmail ? 'Yes. A response can be added beside the passage it answers, and requests from people named on the site are handled first. The address to write to is on the <a href="/about/#corrections">About page</a>.' : 'Not directly yet: this site has no contact address. One will be published on the <a href="/about/#corrections">About page</a>. Once it is, a response can be added beside the passage it answers, and requests from people named on the site will be handled first.'} The entry for each name is under <a href="/named/">People and bodies named</a>, and the published replies found so far are listed under <a href="/responses/">Who has responded</a>. Material that cannot be supported by any public source is removed. A ledger row found to rest only on a second-hand account is graded B2 and labelled second-hand in the sentence (${b2Rows} ${b2Rows === 1 ? 'row is' : 'rows are'} so graded at present).</p>`,
       },
       {
         q: 'How often is the site updated?',

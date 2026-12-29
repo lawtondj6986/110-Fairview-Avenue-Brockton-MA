@@ -384,7 +384,10 @@ table.num thead th[rowspan] { position: sticky; left: 0; }
   table.num thead tr + tr th { font-size: 0.72rem; }
   table.num :is(thead, tbody) th:first-child { width: 3.2rem; }
   table.num-2 { min-width: 35rem; }
+  table.num:not(.num-2) thead th { letter-spacing: 0; text-transform: none; overflow-wrap: normal; } /* headings break between words, never inside one */
 }
+@media (max-width: 29.99rem) { table.num:not(.num-2) { table-layout: auto; } } /* on a phone each column is as wide as its longest heading word */
+@media (max-width: 21.99rem) { table.num:not(.num-2) :is(th, td) { padding-inline: 0.3rem; } }
 @media (min-width: 48rem) {
   table.num-2 :is(th, td) { padding-inline: 0.45rem; } /* so that “Fondling” stays on one line */
 }
@@ -499,6 +502,7 @@ ul.state-list > li > .state:first-child { display: flex; margin-bottom: 0.15rem;
   width: 100%; max-width: 28rem; font: inherit; font-family: var(--sans); font-size: 1rem;
   padding: 0.6rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); color: var(--ink);
 }
+.filter-input::placeholder { color: var(--muted); opacity: 1; }
 dl.terms { margin: 1rem 0 2rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0 2rem; }
 dl.terms > div { padding: 0.7rem 0; border-bottom: 1px solid var(--rule); }
 dl.terms dt { font-weight: 600; }

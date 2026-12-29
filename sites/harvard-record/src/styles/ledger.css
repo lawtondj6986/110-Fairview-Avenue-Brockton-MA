@@ -58,7 +58,7 @@ table.lx tr:target > th { box-shadow: inset 3px 0 0 var(--accent); }
   table.lx td.lg-chk::before { content: 'Checked'; }
   table.lx td.lg-src::before, table.lx .lg-one { flex-basis: 100%; }
   table.lx .lg-src a { display: inline-block; }
-  table.lx tr:target { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
+  table.lx tr:target { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); background: var(--tint); }
   table.lx tr:target > th { box-shadow: none; }
 }
 /* Print: a compact list, not cards. Each row is one line of reference, state, grade, sources and check date,
@@ -105,6 +105,6 @@ table.lx tr:target > th { box-shadow: inset 3px 0 0 var(--accent); }
   table.lx tr > :is(th, td):not(.lg-main) { break-after: avoid; }
   /* The first row of a topic is not split, so the topic's heading is not left alone at the foot of a sheet. */
   .lx-topic tbody tr:first-child { break-inside: avoid; }
-  table.lx tr:target { box-shadow: none; }
+  table.lx tr:target { box-shadow: none; background: none; }
   table.lx tr:target > * { background: none; }
 }

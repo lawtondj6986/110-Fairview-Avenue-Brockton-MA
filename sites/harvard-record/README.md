@@ -41,7 +41,6 @@ The site was populated from the research baseline, then corrected where public s
 | Thakuria placed at Harvard Medical School | He was a Massachusetts General Hospital physician, not a Harvard employee. |
 | Nowak "went on leave in 2021" | Leave began May 2020; sanctions, and the announcement that the Program would close, March 2021; lifted 2023; second leave February 2026. |
 | Reviews "found no research misconduct" | No such finding located either way. Removed. |
-| Repository produced "215–229 children" | About 215 (Plotz). |
 | Bulk kit order "canceled" | Cancelled by the company; correspondence says kits were flown out anyway. |
 
 ## How it is organised

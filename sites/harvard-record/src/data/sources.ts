@@ -901,7 +901,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/2/11/wexner-epstein-co-conspirator/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Reports the contents of internal FBI documents. The description of Mr Wexner in those documents is not a charge or a finding; the article records that another FBI email cited “limited evidence”. The article also relays allegations from court filings that this site does not repeat. Published 10 February 2026 according to the page’s metadata; the web address is dated 11 February 2026.',
+    note: 'Reports internal FBI documents whose description of Mr Wexner is not a charge or a finding; the article records that he has long maintained he was an unknowing victim of Epstein’s manipulation, and that another internal FBI email concluded there was “limited evidence” regarding his involvement. The article also relays allegations from court filings that this site does not repeat. Published 10 February 2026 according to the page’s metadata; the web address is dated 11 February 2026.',
     checked: '2026-12-18',
   },
   'crimson-2026-wexner-denaming-filed': {
@@ -2648,7 +2648,7 @@ export const sources: Record<string, Source> = {
     checked: '2026-12-23',
   },
   'hm-2020-giving-guidelines': {
-    title: 'Professor arrested, giving guidelines, and a grad-student union update',
+    title: '[News Briefs of 7 February 2020, from the March–April 2020 issue, cited only for the item headed “Giving Guidelines”; headline not reproduced because its first words concern a matter this site does not use]',
     publisher: 'Harvard Magazine',
     author: 'John S. Rosenberg',
     date: '2020-02-07',

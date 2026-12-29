@@ -11,7 +11,7 @@ Sources whose claims name people are marked and should be done first within each
 |---|---|---|---|---|---|---|
 | 1 | [harvard-2020-report](harvard-2020-report.md) | A1 | 96 | 200 | yes | checked 2026-12-22 |
 | 2 | [bacow-2020](bacow-2020.md) | A1 | 47 | 102 | yes | checked 2026-12-18 |
-| 3 | [crimson-2020-report](crimson-2020-report.md) | A2 | 28 | 21 | yes | checked 2026-12-22 |
+| 3 | [crimson-2020-report](crimson-2020-report.md) | A2 | 29 | 21 | yes | checked 2026-12-22 |
 | 4 | [crimson-2026-hms-rating](crimson-2026-hms-rating.md) | A2 | 15 | 36 | yes | checked 2026-12-18 |
 | 5 | [doj-2025-maxwell-interview-day1](doj-2025-maxwell-interview-day1.md) | A1 | 14 | 35 | yes | checked 2026-12-22 |
 | 6 | [mit-2020-report](mit-2020-report.md) | A1 | 15 | 30 | yes | checked 2026-12-18 |

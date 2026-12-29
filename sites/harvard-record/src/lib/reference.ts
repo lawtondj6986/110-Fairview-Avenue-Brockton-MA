@@ -25,7 +25,7 @@ export function referenceLinks(): Promise<{ rel: Related; pages: Map<string, Ref
       pages.set(key, { key, href: `/guides/${e.id}/`, title: e.data.title, short: e.data.description, kind: 'Guide' });
       docs.push({ key, text: `${e.data.title}. ${e.data.description} ${e.body ?? ''}` });
     }
-    const terms = glossary.map((e) => ({ id: e.id, term: e.data.term, short: e.data.short, aliases: e.data.aliases }));
+    const terms = glossary.map((e) => ({ id: e.id, term: e.data.term, short: e.data.short, aliases: e.data.aliases })).sort((a, b) => (a.id < b.id ? -1 : 1));
     return { rel: relate(docs, terms, { deny: relatedDeny, allow: relatedAllow }), pages };
   })();
   return cache;
