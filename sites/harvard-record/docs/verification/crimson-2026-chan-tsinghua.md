@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/1/31/epstein-chan-proposed-tsinghua-campus/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Published 30 January 2026 according to the page’s metadata; the web address is dated 31 January 2026.
+**Note on this source:** Published 30 January 2026 according to the page’s metadata; the web address is dated 31 January 2026. Reports emails released by the Justice Department on 30 January 2026; “coordinated” is the Crimson’s word. The article records that Mr Chan did not immediately respond to a request for comment that afternoon.
 
 ## Before you start
 

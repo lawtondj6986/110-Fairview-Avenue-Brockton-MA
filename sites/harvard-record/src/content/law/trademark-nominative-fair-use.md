@@ -55,8 +55,9 @@ Trademark law does not forbid every mention of a name. In Prestonettes the Supre
 when a mark is used in a way that does not deceive the public, it saw "no such sanctity in the word
 as to prevent its being used to tell the truth."
 
-It does not bar commentary or criticism that incidentally involves a mark, so long as the mark is
-not being used in the way a trademark normally is. False statements that harm a reputation are the
+Its dilution provision excludes any fair use of a famous mark, other than as a designation of source
+for the user's own goods or services, including use in connection with criticizing or commenting upon
+the famous mark's owner or the owner's goods or services (15 U.S.C. § 1125(c)(3)(A)(ii)). False statements that harm a reputation are the
 subject of defamation law, but the Lanham Act does reach misrepresentation of another person's
 goods, services or commercial activities in commercial advertising or promotion (15 U.S.C. §
 1125(a)(1)(B)).
@@ -83,7 +84,7 @@ The Patent and Trademark Office examines applications and registers marks. The s
 import of goods that copy or simulate a registered mark or the name of a domestic manufacturer or
 trader (15 U.S.C. § 1124). A party can oppose another's registration before the Office's Trademark
 Trial and Appeal Board. Claims of infringement are brought as civil actions. A cease and desist letter is
-often sent to stop an alleged infringement. It has no legal effect of its own. Remedies in a civil
+often sent to stop an alleged infringement. Remedies in a civil
 suit include injunctions (15 U.S.C. § 1116) and, under § 1117, the defendant's profits, damages and,
 in exceptional cases, attorney's fees. How nominative fair use fits into a case, and who bears the
 burden of proof, are questions for the law of the relevant circuit.

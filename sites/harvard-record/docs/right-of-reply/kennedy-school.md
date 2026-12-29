@@ -60,7 +60,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 3. (Row P-07) On 9 November 2026 the Kennedy School’s dean announced a working group to propose ways to contextualise Wexner’s relationship with the school and his past ties to Epstein; the name remained on the building.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: A working group proposes options; no decision on them is recorded. The request for an endowed chair had not been addressed.
+   - It adds this caveat: A working group proposes options; no decision on them is recorded. The request for an endowed chair had not been addressed. The Crimson wrote in the same article: “Wexner has repeatedly denied he was implicated in Epstein’s criminal behavior, calling himself a ‘victim’ of Epstein’s deception.”
    - Source: Weinstein Forms Harvard Kennedy School Working Group to ‘Contextualize’ Wexner-Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/11/16/weinstein-forms-working-group-wexner/
 
 4. (Row P-20) In March 2020 the Crimson reported that Wexner’s name no longer appeared on the advisory council of the Kennedy School’s Center for Public Leadership; a Center spokesperson said members “often rotate out after a period of time.”

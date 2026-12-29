@@ -22,7 +22,7 @@
 
 > On 9 November 2026 the Kennedy School’s dean announced a working group to propose ways to contextualise Wexner’s relationship with the school and his past ties to Epstein; the name remained on the building.
 
-Caveat that must travel with it: A working group proposes options; no decision on them is recorded. The request for an endowed chair had not been addressed.
+Caveat that must travel with it: A working group proposes options; no decision on them is recorded. The request for an endowed chair had not been addressed. The Crimson wrote in the same article: “Wexner has repeatedly denied he was implicated in Epstein’s criminal behavior, calling himself a ‘victim’ of Epstein’s deception.”
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

@@ -14,8 +14,8 @@ Universities can lose both. When a president, dean or development officer leaves
 donor or an arrangement may leave too. Records may be scattered among schools, departments and
 individual offices. Email may be deleted under retention schedules, databases replaced, and websites
 overwritten without archiving. Decisions made in conversation may leave no record at all. Federal
-agencies, for example, are told to document decisions and commitments reached orally (36 C.F.R. §
-1222.22).
+agencies, for example, are told to document substantive decisions and commitments reached orally
+(36 C.F.R. § 1222.22).
 
 The concept matters in two ways when reading the record. First, a gap in what an institution knows
 today is not proof that no one knew at the time. Knowledge may have left with the people who held

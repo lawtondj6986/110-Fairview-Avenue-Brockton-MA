@@ -38,7 +38,7 @@ Your entry in the site’s index of people and bodies, https://harvard-public-re
 
 It also states what the record does not say:
 
-> CNN found no evidence Epstein invested.
+> CNN wrote: “There is no evidence in the newly released files that Epstein ultimately invested in any of those three companies.”
 
 Under the heading “Response” it prints this:
 

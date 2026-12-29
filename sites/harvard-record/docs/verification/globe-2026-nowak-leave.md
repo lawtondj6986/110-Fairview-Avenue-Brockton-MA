@@ -24,7 +24,7 @@
 
 > The Boston Globe reported on 25 February 2026 that a Harvard spokesperson said the investigation of Professor Martin Nowak “would follow established procedures for misconduct investigations, which allow professors to make a formal response to allegations.”
 
-Caveat that must travel with it: The quoted words are the Globe’s report of what the spokesperson said, not a quotation of the spokesperson, who is not named on this site. An investigation is not a finding; no outcome appears in the sources searched to 27 December 2026 (R-06). The article says he “did not immediately return a request for comment on Wednesday”; the statement he gave the Globe that day, printed in another Globe article, is at R-10.
+Caveat that must travel with it: The quoted words are the Globe’s report of what the spokesperson said, not a quotation of the spokesperson, who is not named on this site. An investigation is not a finding; no outcome appears in the sources searched to 27 December 2026 (R-06). The article says he “did not immediately return a request for comment on Wednesday”; in a statement to the Globe that day, printed in another Globe article, he wrote: “I had no knowledge of his crimes” (R-10). Harvard Magazine reported that he “is not accused of committing any crimes” (R-06).
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

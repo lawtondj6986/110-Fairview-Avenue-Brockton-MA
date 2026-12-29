@@ -33,7 +33,7 @@ Also rests on: crimson-2025-summers-emails, hm-2025-summers, hm-2026-summers
 
 > CNN and the Crimson reported that on 17 November 2025 Senator Elizabeth Warren urged Harvard to cut ties with Lawrence Summers; as the Crimson reported her statement, she said his continued relationship with Epstein showed “monumentally bad judgement” and that he “cannot be trusted to advise our nation’s politicians, policymakers, and institutions — or teach a generation of students at Harvard or anywhere else”.
 
-Caveat that must travel with it: A senator’s opinion, not a finding. The statement was made to CNN, which prints “judgment”. The Crimson wrote that “Spokespeople for Harvard and Summers did not immediately respond to a request for comment on Warren’s remarks”; Mr Summers’s statement of the same evening is at N-05.
+Caveat that must travel with it: A senator’s opinion, not a finding. The statement was made to CNN, which prints “judgment”. The Crimson wrote that “Spokespeople for Harvard and Summers did not immediately respond to a request for comment on Warren’s remarks”; the same article adds that he had told the Crimson the week before that he had “great regrets” and described his association with Epstein as “a major error of judgement.” CNN reported that he said that evening: “I am deeply ashamed of my actions and recognize the pain they have caused. I take full responsibility for my misguided decision to continue communicating with Mr. Epstein” (N-05).
 
 Also rests on: crimson-2025-warren-summers, crimson-2025-summers-steps-back
 

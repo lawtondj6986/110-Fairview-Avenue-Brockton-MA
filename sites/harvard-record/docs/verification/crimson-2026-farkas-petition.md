@@ -10,6 +10,8 @@
 **Original:** https://www.thecrimson.com/article/2026/2/18/hasty-pudding-farkas-petition/  
 **Status:** checked 2026-12-18
 
+**Note on this source:** Reports petitions by undergraduate members of Hasty Pudding Theatricals, by alumni and by affiliates of a Harvard department. They are requests and views, not findings. The article records: “Farkas did not respond to repeated requests for comment.” Earlier statements by Mr Farkas and by a spokesperson for him are cited from crimson-2026-pudding and globe-2025-hasty-pudding.
+
 ## Before you start
 
 - [ ] The link opens the publisher's own copy of the document.

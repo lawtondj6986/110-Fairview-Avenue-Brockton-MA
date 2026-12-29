@@ -215,6 +215,13 @@ can require a login for production. That is the owner's decision.
 
 - [x] The three sentences that had not had a read of their own were read by a reader who did not write
       them (28 December 2026). One was wrong and is corrected in the update log; two were narrowed.
+- [x] Replies and wording in rows, entries and source notes that are read alone (28 December 2026). A
+      separate pass compared each sentence added or changed with the saved text of its source; the update
+      log's newest entry lists them. The check dates of the rows were not moved, and no count changed.
+      Three small things were changed by that pass: row P-09 keeps the New York Times's sentence that
+      row P-25 carries beside the Crimson's; "a list of prominent figures" now stands on the page on the
+      document releases and in one index entry as it does in row N-13; and one example guide no longer
+      says on which day a request for comment went unanswered, since its source does not.
 - [x] `scripts/smoke.mjs` tests the build it is given (28 December 2026). Until then it left its preview
       server running, and a later run could read an older build. Its results from earlier that day are not
       evidence; the pages were tested again after the repair.

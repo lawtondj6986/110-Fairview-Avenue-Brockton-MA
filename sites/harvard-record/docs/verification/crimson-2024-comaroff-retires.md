@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Published 1 August 2024 according to the page’s metadata; the web address is dated 2 August 2024.
+**Note on this source:** Published 1 August 2024 according to the page’s metadata; the web address is dated 2 August 2024. The wording of the headline, “Embattled” included, is the Crimson’s. The article reports that Professor Comaroff wrote on his website that the allegations against him and their aftermath had “no bearing on my decision to retire”, and that a lawyer for him wrote that the “understanding is that his emeritus status has not been determined”.
 
 ## Before you start
 

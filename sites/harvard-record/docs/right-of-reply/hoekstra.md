@@ -55,7 +55,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 2. (Row R-12) The Crimson’s report of 25 February 2026 says that “Harvard placed” Professor Nowak on leave and that a panel of the Faculty Conduct Committee reviewed the new material and recommended a formal inquiry; a Crimson article of 17 April 2026 says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: The two articles describe the Committee’s part differently and the difference is not resolved. The later article is a passing description in a report on another subject. An open investigation is not a finding (R-06).
+   - It adds this caveat: The two articles describe the Committee’s part differently and the difference is not resolved. The later article is a passing description in a report on another subject. An open investigation is not a finding (R-06). In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes” (R-10). Harvard Magazine reported that he “is not accused of committing any crimes” (R-06).
    - Sources: Harvard Places Math Professor Martin Nowak on Paid Administrative Leave Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/25/nowak-leave-epstein/; Faculty Group Pushes Top Administrators To Reform Faculty Investigations (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/4/17/cafh-faculty-investigations/
 
 The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/

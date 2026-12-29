@@ -33,8 +33,9 @@ Researchers mostly use sources that are lawful to consult. Common categories inc
 
 - The institution's own records: giving history, event attendance, alumni records, volunteer roles
   and contact reports written by staff.
-- Public records: real estate holdings, corporate filings, securities filings that disclose holdings
-  of company insiders, court records, and political contribution records where they are public.
+- Public records: real estate, corporate filings, securities filings disclosing insiders' holdings,
+  court records, and political contribution records (federal ones cannot be used to solicit
+  contributions).
 - Philanthropic records: foundation tax returns (see the [Form 990 page](/law/form-990/)), donor
   lists published by other charities, and news of gifts elsewhere.
 - News and biographical sources: articles, company biographies, obituaries and professional

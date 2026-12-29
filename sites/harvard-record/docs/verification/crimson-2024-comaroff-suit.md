@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2024/8/15/harvard-settles-comaroff-lawsuit  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Published 14 August 2024 according to the page’s metadata; the web address is dated 15 August 2024.
+**Note on this source:** Published 14 August 2024 according to the page’s metadata; the web address is dated 15 August 2024. The lawsuit was against Harvard; the article says Professor Comaroff “was not a party to the case” and that he and his attorneys “have repeatedly denied the allegations against him”. An attorney for him declined to comment.
 
 ## Before you start
 

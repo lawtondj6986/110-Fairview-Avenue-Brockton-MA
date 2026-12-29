@@ -42,7 +42,7 @@ It also states what the record does not say:
 
 Under the heading “Response” it prints this:
 
-> A second MIT Buddhist chaplain, in a statement to The Tech, denied that the first “solicited any funding from Epstein”, and said the institute returned the $50,000 in 2019 “in its entirety” after learning that Education Advance’s funds came from Epstein. The Tech wrote that the denial of solicitation is contradicted by emails in the Epstein Library. The institute’s founder had not responded to The Tech’s request for comment when it published.
+> A second MIT Buddhist chaplain, in a statement to The Tech, denied that the first “solicited any funding from Epstein”, and said the institute returned the $50,000 in 2019 “in its entirety” after learning that Education Advance’s funds came from Epstein. The Tech wrote that the denial of solicitation is contradicted by emails in the Epstein Library that, it wrote, show communication between the first chaplain and Epstein in 2016 and 2017. The institute’s founder had not responded to The Tech’s request for comment when it published.
 
 ## The individual statements and their sources
 
@@ -50,7 +50,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 1. (Row M-12) The Tech reported that in 2017 Education Advance, which it describes as a nonprofit funded primarily by Epstein, donated $50,000 to the Prajnopaya Institute, a Buddhist nonprofit founded by MIT’s Buddhist chaplain whose 2017 tax form gave MIT’s address, and that the 2020 Goodwin Procter report does not mention the donation.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: One outlet. The responses The Tech records: an MIT spokesperson said the institute is not an “MIT entity” and that the chaplain is not an MIT employee; a second chaplain denied that he solicited funding from Epstein and said the $50,000 was returned in 2019 “in its entirety”. The Tech wrote that the denial is contradicted by emails in the Epstein Library. The chaplain had not responded to The Tech at publication. The article also reports that the Media Lab’s then director corresponded with Epstein about donations to the institute; it records no response from him and does not say whether he was asked. Not a gift to MIT on MIT’s account.
+   - It adds this caveat: One outlet. The responses The Tech records: an MIT spokesperson said the institute is not an “MIT entity” and that the chaplain is not an MIT employee; a second chaplain denied that the first “solicited any funding from Epstein” and said the $50,000 was returned in 2019 “in its entirety”. The Tech wrote that the denial is contradicted by emails in the Epstein Library that, it wrote, show communication between the chaplain and Epstein in 2016 and 2017. The chaplain had not responded to The Tech at publication. The article also reports that the Media Lab’s then director corresponded with Epstein about donations to the institute; it records no response from him and does not say whether he was asked. Not a gift to MIT on MIT’s account.
    - Source: [Article of 19 February 2026 about MIT’s Buddhist chaplain and a 2017 donation; headline not reproduced because it names him] (The Tech (MIT), 2026)
 
 The matters above are set out on: https://harvard-public-record.vercel.app/comparison/

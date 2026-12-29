@@ -22,9 +22,9 @@
 
 > The Crimson reported, from Justice Department records, that Farkas and Epstein exchanged nearly 2,000 emails over more than a decade, had a business partnership in a Virgin Islands marina and visited each other’s properties; Farkas said his connections to Epstein were “professional, not personal” and that there has never been any allegation or evidence of wrongdoing by him.
 
-Caveat that must travel with it: Newspaper reporting of released records. Other Crimson articles say “thousands” of emails. The Crimson reported on 11 February 2026 that in a 2018 exchange he told Epstein he considered himself to be “amongst your best friends”; his statement quoted here was published on 1 February 2026, before that article. He is not accused of a crime. He also wrote: “I regret my association with Mr. Epstein and condemn his crimes.”
+Caveat that must travel with it: Newspaper reporting of released records. Other Crimson articles say “thousands” of emails. The Crimson reported on 11 February 2026 that in a 2018 exchange he told Epstein he considered himself to be “amongst your best friends”; his statement quoted here was published on 1 February 2026, before that article. The New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime” (P-25). The Crimson wrote on 11 September 2026: “Farkas has not been accused of participating in Epstein’s crimes.” He also wrote: “I regret my association with Mr. Epstein and condemn his crimes.”
 
-Also rests on: crimson-2026-pudding
+Also rests on: crimson-2026-pudding, crimson-2026-endowment-investments
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

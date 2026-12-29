@@ -10,6 +10,8 @@
 **Original:** https://www.thecrimson.com/article/2026/2/1/lisa-randall-epstein-ties/  
 **Status:** checked 2026-12-18
 
+**Note on this source:** Reports documents released by the Justice Department on 30 January 2026. Carries a statement Professor Randall gave the Crimson on 31 January 2026, in which she wrote: “I am appalled by the full extent of allegations against him and deeply regret maintaining contact.”
+
 ## Before you start
 
 - [ ] The link opens the publisher's own copy of the document.

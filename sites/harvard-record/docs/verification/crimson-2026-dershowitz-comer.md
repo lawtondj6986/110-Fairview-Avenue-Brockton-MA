@@ -18,7 +18,20 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (3)
+
+### N-19 · Documented activity · graded A2
+
+> The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.
+
+Caveat that must travel with it: He appears on the page only in his capacity as Epstein’s former lawyer. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any finding by Harvard concerning him. An open review is not a finding.
+
+Also rests on: crimson-2025-dershowitz-emails
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### N-20 · Documented activity · graded A2
 
@@ -27,6 +40,19 @@
 Caveat that must travel with it: A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page and the committee’s letter of 21 July were not read. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of these four articles reports that an interview has taken place; the latest of them is dated 1 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.
 
 Also rests on: crimson-2026-dershowitz-testimony, guardian-2026-09-01-dershowitz-committee, abc-2026-07-21-dershowitz-committee, cnn-2026-comer-oversight-epstein-report, cnn-2026-doj-oversight-records-deadline
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### N-45 · Documented activity · graded A2
+
+> The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that Alan Dershowitz was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.”
+
+Caveat that must travel with it: His own view, given in 2026 and recorded as what he said. The article was read as carried by AOL; the Post’s own page was not read and the recording was not checked. It was given after the Crimson’s sentence of 2023, which is at N-43. The Crimson has reported that he was never charged with wrongdoing related to Epstein.
+
+Also rests on: nypost-2026-05-06-dershowitz-podcast
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

@@ -10,9 +10,8 @@ order: 20
 
 This worked example applies the guide on [grading a source](/guides/method-grading-a-source/) to the
 timeline on the [Program for Evolutionary Dynamics page](/program-for-evolutionary-dynamics/). It
-adds no facts. Each statement restates a row in the [claim ledger](/ledger/), with its caveat. The
-aim is to show why rows about one report carry different grades, and what a grade does and does not
-say.
+adds no facts. Each statement restates a row in the [claim ledger](/ledger/), with its caveat. It
+shows why rows about one report carry different grades.
 
 ## Step 1: say which documents were actually read
 
@@ -27,8 +26,7 @@ three documents that had been read.
 - The Harvard Crimson's account of the report, dated 1 May 2020.
 
 On 22 December 2026 the report itself was read in full; its entry in the [source register](/sources/)
-says how. A grade attaches to the document read, not
-to the document one wishes one had read. That rule explains every grade below.
+says how. A grade attaches to the document read.
 
 ## Step 2: grade what the report and the cover letter say
 
@@ -47,8 +45,8 @@ and its caveat keeps the limits: the figure is an estimate, the report says the 
 permit it to determine precisely how many times he visited, and it could not identify visits
 between 2003 and 2009.
 
-An A1 grade does not strip a row of its limits. The grade describes the kind of document. The caveat
-describes how far the document reaches.
+An A1 grade does not strip a row of its limits. The grade describes the kind of document, the caveat
+how far it reaches.
 
 ## Step 3: regrade what used to rest on reporting
 
@@ -57,9 +55,10 @@ reporting, those rows were A2 even though the underlying document is official.
 
 Ledger A-02 records that, before 2017, Martin Nowak, the Program's director, had authorized the
 Program to give Epstein and his assistants proximity cards, and that it also gave them the keypad
-code; they also had a key to an individual office [@harvard-2020-report]. The row was A2 when it rested
-on Harvard Magazine's quotation. It is now A1. The caveat says the report framed this as
-an apparent circumvention of access rules for the Faculty to assess.
+code; they also had a key to an individual office [@harvard-2020-report]. The row, once A2 on
+Harvard Magazine's quotation, is now A1. The caveat says the report framed this as
+an apparent circumvention of access rules for the Faculty to assess. Professor Nowak did not respond
+to the Crimson's request for comment [@crimson-2020-report].
 
 Ledger A-03 records that the Program informally described one office as "Jeffrey's Office"
 [@harvard-2020-report]. The row is now A1 and still holds two accounts that must travel together.
@@ -78,8 +77,9 @@ two-year restrictions on his research and advising, and said the Program would b
 [@hm-2021-nowak] [@crimson-2021-nowak]. The site read two news accounts and not the
 announcement, so the row is A2 and its state is documented activity. The caveat adds that he had the opportunity to participate in the review, kept his
 appointments, continued to teach, and did not respond to the Crimson's request for comment. It also
-records that he made a statement the next day, which the Boston Globe and Inside Higher Ed carried
-(Ledger R-13) [@globe-2021-nowak-sanctions] [@ihe-2021-nowak-punished], and that the Globe reported
+records that the next day he said, in the wording Inside Higher Ed printed, "I regret the connection I
+was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused" (Ledger
+R-13) [@globe-2021-nowak-sanctions] [@ihe-2021-nowak-punished], and that the Boston Globe reported
 a statement from his lawyer (Ledger R-14).
 
 Ledger R-04 shows why the distinction matters. The Crimson reported in May 2023 that a department

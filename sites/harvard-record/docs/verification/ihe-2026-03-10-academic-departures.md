@@ -24,7 +24,7 @@
 
 > Inside Higher Ed reported on 10 March 2026, in its account of Professor Martin Nowak’s leave: “The university will arrange for another professor to teach his one spring-term class on evolutionary dynamics.”
 
-Caveat that must travel with it: A statement of what was to be arranged, as of 10 March 2026; the sources read do not say who taught the class. The article attributes its account of the leave to the Crimson, records no comment from him and does not say whether he was asked. The leave is pending an investigation, and an investigation is not a finding (R-06). His statement to the Boston Globe of 25 February 2026 is at R-10.
+Caveat that must travel with it: A statement of what was to be arranged, as of 10 March 2026; the sources read do not say who taught the class. The article attributes its account of the leave to the Crimson, records no comment from him and does not say whether he was asked. The leave is pending an investigation, and an investigation is not a finding (R-06). In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes” (R-10). Harvard Magazine reported that he “is not accused of committing any crimes” (R-06).
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

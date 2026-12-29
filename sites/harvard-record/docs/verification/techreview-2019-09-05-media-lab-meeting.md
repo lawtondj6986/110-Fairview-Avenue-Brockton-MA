@@ -24,7 +24,7 @@
 
 > MIT Technology Review reported that at a meeting at the Media Lab on 4 September 2019 Joi Ito “said he did not make the decision to accept Epstein’s funding on his own, but had asked many advisors to weigh in and had received a full due-diligence review from the university.”
 
-Caveat that must travel with it: His own account, in the magazine’s paraphrase, from a journalist who attended the meeting; it is not a finding that a review took place, and the article does not say what the review consisted of or who the advisors were. The article adds: “Many more of his advisors, he said, encouraged him to proceed than cautioned against it.” The magazine is published by MIT, and the article says he was then on its board. The article’s main subject is a person this site does not name; nothing it says about him is used.
+Caveat that must travel with it: His own account, in the magazine’s paraphrase, from a journalist who attended the meeting; it is not a finding that a review took place, and the article does not say what the review consisted of or who the advisors were. What MIT’s news release says the 2020 review found about the three vice presidents who learned of the Media Lab gifts in 2013 and approved later ones is at M-03. The article adds: “Many more of his advisors, he said, encouraged him to proceed than cautioned against it.” The magazine is published by MIT, and the article says he was then on its board. The article’s main subject is a person this site does not name; nothing it says about him is used.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

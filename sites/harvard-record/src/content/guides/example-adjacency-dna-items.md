@@ -9,12 +9,12 @@ order: 50
 This worked example applies the guide on [avoiding false
 patterns](/guides/method-avoiding-false-patterns/) to the [DNA and genetics record](/dna-genetics/).
 It adds no facts. Each statement restates a row in the [claim ledger](/ledger/), with its caveat.
-The question is simple: several DNA-related items appear in the record, and the site does not
+Several DNA-related items appear in the record, and the site does not
 present them as one undertaking. This example shows why.
 
 ## Step 1: list the items, one row each
 
-Laid out by date, the items in the current ledger are these.
+By date, the items in the current ledger are these.
 
 - 2006, the year of a related email; the budget itself is undated. At second hand, the Crimson,
   relaying Bloomberg News, reported that an itemized budget found in Epstein's email showed plans to
@@ -26,12 +26,12 @@ Laid out by date, the items in the current ledger are these.
   as a research subject, and STAT reported that released documents showed he had been a participant
   (Ledger G-12) [@cnn-2026-thakuria] [@stat-2026-mystery]. Documented activity.
 - Summer 2013. STAT reported that the project's director of research headed for the exit on learning
-  that a sample being pushed for priority was his, "setting off a crisis in Church's lab", and that
+  that a sample being pushed for priority was Epstein's, "setting off a crisis in Church's lab", and that
   internal pushback stopped any special treatment (Ledger G-01) [@stat-2026-tissue]. Documented
   activity. The article was read only in part, and that part does not name who asked for priority. In an excerpt published by the Boston Globe, Professor Church
   verified the details of the incident and clarified that he had not personally pushed for special
   treatment (Ledger G-23) [@globe-2026-church-tissue].
-- 2013. STAT reported that cell lines containing his DNA were created as part of the same study
+- 2013. STAT reported that cell lines containing Epstein's DNA were created as part of the same study
   (Ledger G-02) [@stat-2026-mystery]. Documented activity, from one outlet, read only in part.
 - June 2014. An invoice from the physician included an initial $2,000 for exome and fibroblast
   sequencing, and Epstein's staff sent a $2,000 check the same day ([Ledger G-03](/ledger/#G-03))
@@ -47,18 +47,19 @@ Laid out by date, the items in the current ledger are these.
   gifts for co-workers.
 - November 2022. The Government of the Virgin Islands, announcing a settlement, said it had alleged
   that Southern Trust Company made fraudulent misrepresentations about its qualifications for tax
-  benefits (Ledger V-03) [@usvi-2022-settlement]. Stated intent. The release reports no court ruling.
+  benefits (Ledger V-03) [@usvi-2022-settlement]. Stated intent. The release reports no court ruling, no
+  admission of liability and no statement from the defendants (Ledger V-04).
 
 ## Step 2: ask what the items share
 
-Set side by side, the items share one person, and all but the last concern DNA, broadly. The last
+The items share one person, and all but the last concern DNA, broadly. The last
 concerns a company's tax benefits, and the release cited does not mention DNA. That is all the list
-itself shows.
+shows.
 
 They do not share a date: counting from the 2006 email, they spread over about sixteen years. They
 do not share actors. The kits were ordered by an office assistant. The sequencing involved a hospital physician. The sample dispute
 involved a university laboratory. The allegation was made by a government about a company's tax
-benefits. They do not share an evidence state either. Some are documented activity and some are stated
+benefits. They do not share an evidence state. Some are documented activity and some are stated
 intent.
 
 ## Step 3: look for a source that joins them
@@ -83,7 +84,7 @@ side by side are not presented as joined unless a source joins them.
 
 ## Step 4: check the strongest-sounding items
 
-Two items are the most likely to be read as a frame for the others.
+Two items are most likely to be read as a frame for the others.
 
 The first is the company. The current row, V-03, concerns qualifications for tax benefits. Nothing
 in it describes genetic work. The first edition carried more detail about how the company described

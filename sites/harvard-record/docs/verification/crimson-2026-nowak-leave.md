@@ -63,7 +63,7 @@ Also rests on: hm-2026-nowak, globe-2026-spotlight, raskin-2026
 
 > The Crimson’s report of 25 February 2026 says that “Harvard placed” Professor Nowak on leave and that a panel of the Faculty Conduct Committee reviewed the new material and recommended a formal inquiry; a Crimson article of 17 April 2026 says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”.
 
-Caveat that must travel with it: The two articles describe the Committee’s part differently and the difference is not resolved. The later article is a passing description in a report on another subject. An open investigation is not a finding (R-06).
+Caveat that must travel with it: The two articles describe the Committee’s part differently and the difference is not resolved. The later article is a passing description in a report on another subject. An open investigation is not a finding (R-06). In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes” (R-10). Harvard Magazine reported that he “is not accused of committing any crimes” (R-06).
 
 Also rests on: crimson-2026-cafh-investigations
 

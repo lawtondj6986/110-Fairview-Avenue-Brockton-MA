@@ -10,7 +10,7 @@
 **Original:** https://www.aol.com/articles/house-votes-hold-epstein-associate-184159000.html  
 **Status:** checked 2026-12-28
 
-**Note on this source:** An NBC News report, as carried by AOL, which labels the provider “NBC Universal”; the address is AOL’s. The date is the date AOL posted it; NBC News’s own page was not read. The wording of the headline is NBC News’s. Cited only for how it describes the action of the House and the committee’s vote. The article does not mention Harvard or MIT.
+**Note on this source:** An NBC News report, as carried by AOL, which labels the provider “NBC Universal”; the address is AOL’s. The date is the date AOL posted it; NBC News’s own page was not read. The wording of the headline is NBC News’s. Cited only for how it describes the action of the House and the committee’s vote. The article itself says of Mr Black: “He hasn’t been accused of wrongdoing by law enforcement, and he has denied any involvement in or awareness of Epstein’s illegal activity.” It also carries a statement by his attorneys about the House’s action. A contempt resolution concerns compliance with subpoenas and is not a finding about anything else. The article does not mention Harvard or MIT.
 
 ## Before you start
 

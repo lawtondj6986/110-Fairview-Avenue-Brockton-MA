@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2022/1/21/comaroff-unpaid-leave  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Published 20 January 2022 according to the page’s metadata; the web address is dated 21 January 2022.
+**Note on this source:** Published 20 January 2022 according to the page’s metadata; the web address is dated 21 January 2022. Carries Professor Comaroff’s statement of the same day: “I categorically deny all the accusations against me and object strongly to the University’s failure to accord me a fair process and to respect my academic judgment.”
 
 ## Before you start
 

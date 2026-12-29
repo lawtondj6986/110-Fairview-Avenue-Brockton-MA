@@ -26,6 +26,8 @@
 
 Caveat that must travel with it: His own view, given in 2026 and recorded as what he said. The article was read as carried by AOL; the Post’s own page was not read and the recording was not checked. It was given after the Crimson’s sentence of 2023, which is at N-43. The Crimson has reported that he was never charged with wrongdoing related to Epstein.
 
+Also rests on: crimson-2026-dershowitz-comer
+
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.

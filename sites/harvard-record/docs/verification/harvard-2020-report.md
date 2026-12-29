@@ -206,7 +206,7 @@ Also rests on: crimson-2020-report, bacow-2020
 
 > Harvard’s 2020 report says: “HMS and FAS development staff knew that Epstein played a role in arranging the donations to Professor Nowak and Professor Church; indeed, they encouraged his doing so.” The cover letter says that development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.
 
-Caveat that must travel with it: Both donors said the money was their own, and the report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.” None of the development staff concerned is named. The report says Epstein’s accountant and other staff “played a role in facilitating the Black donations”. Report, pp. 3 and 15.
+Caveat that must travel with it: The report prints the statement of Leon Black’s representative that “None of the funds were provided by Mr. Epstein” (D-04) and says a representative of the Falconwood Foundation confirmed that its gift “was its own money, not that of Epstein”. The report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.” None of the development staff concerned is named. The report says Epstein’s accountant and other staff “played a role in facilitating the Black donations”. Report, pp. 3 and 14 to 15.
 
 Also rests on: bacow-2020, hm-2020-report
 
@@ -245,7 +245,7 @@ Also rests on: crimson-2020-nowak-leave
 
 > Harvard’s 2020 report found that between 2010 and 2015 donors whom Epstein introduced provided $2 million to support Professor George Church’s work. It says: “Our review did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors. The donors denied that Epstein directed their donations to Harvard.”
 
-Caveat that must travel with it: The report’s own sentences are those quoted. The report refers to “Black’s $2 million gift to Church” (p. 15, footnote 10) and says that Epstein’s accountant, “rather than the Blacks or the Black foundation, notified HMS development staff about Black’s intended gift to support Professor Church’s work” (p. 15). It does not give the date of the gift. It quotes an email of 17 December 2014 from a Medical School development staff member about “this gift”, without saying in terms which gift, and says a database flag dated 30 June 2015 came “months after Black’s $2 million gift to Church”. The cover letter does not name the faculty member. Report, p. 3.
+Caveat that must travel with it: The report’s own sentences are those quoted. The report refers to “Black’s $2 million gift to Church” (p. 15, footnote 10), meaning Leon Black, whose representative’s statement that “None of the funds were provided by Mr. Epstein” is at D-04, and says that Epstein’s accountant, “rather than the Blacks or the Black foundation, notified HMS development staff about Black’s intended gift to support Professor Church’s work” (p. 15). It does not give the date of the gift. It quotes an email of 17 December 2014 from a Medical School development staff member about “this gift”, without saying in terms which gift, and says a database flag dated 30 June 2015 came “months after Black’s $2 million gift to Church”. The cover letter does not name the faculty member. Report, p. 3.
 
 Also rests on: crimson-2020-report, bacow-2020
 
@@ -427,7 +427,7 @@ Also rests on: bacow-2020, crimson-2020-report
 
 > Harvard’s 2020 report says: “No formal record was made of President Faust’s decision”, and “we have seen no documents indicating that Harvard formally informed either Epstein or the faculty members whose work Epstein had supported of President Faust’s decision.” It says that afterwards “the development office sent mixed signals on the subject.”
 
-Caveat that must travel with it: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that she was opposed to taking Epstein’s money. Report, pp. 10 to 11 and 13.
+Caveat that must travel with it: The report also says: “President Faust’s decision was unequivocal”, and that the decision “became known to some faculty members and administrators.” As an example it quotes an email of November 2008 in which Dr Kosslyn, then Divisional Dean for Social Sciences, wrote that President Faust was opposed to taking Epstein’s money. Report, pp. 10 to 11 and 13.
 
 Also rests on: hm-2026-nowak
 

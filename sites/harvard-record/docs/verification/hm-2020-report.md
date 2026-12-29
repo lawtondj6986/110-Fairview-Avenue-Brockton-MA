@@ -50,7 +50,7 @@ Also rests on: harvard-2020-report, bacow-2020
 
 > Harvard’s 2020 report says: “HMS and FAS development staff knew that Epstein played a role in arranging the donations to Professor Nowak and Professor Church; indeed, they encouraged his doing so.” The cover letter says that development officers knew of his continued involvement in encouraging others to donate and did not take steps to discourage it, and that no Harvard policy was violated because none existed.
 
-Caveat that must travel with it: Both donors said the money was their own, and the report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.” None of the development staff concerned is named. The report says Epstein’s accountant and other staff “played a role in facilitating the Black donations”. Report, pp. 3 and 15.
+Caveat that must travel with it: The report prints the statement of Leon Black’s representative that “None of the funds were provided by Mr. Epstein” (D-04) and says a representative of the Falconwood Foundation confirmed that its gift “was its own money, not that of Epstein”. The report says its review “did not reveal anything to establish that the money these donors provided came from Epstein rather than from these donors.” None of the development staff concerned is named. The report says Epstein’s accountant and other staff “played a role in facilitating the Black donations”. Report, pp. 3 and 14 to 15.
 
 Also rests on: harvard-2020-report, bacow-2020
 

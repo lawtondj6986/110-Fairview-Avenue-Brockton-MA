@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### M-10 · Documented activity · graded A2
 
@@ -27,6 +27,19 @@
 Caveat that must travel with it: His own statement, read through two news reports; the post itself was not read. He also wrote that the accusation that he accepted money from Epstein was true and that he stood by his apology. Goodwin Procter said, in a statement MIT released, that while he “disagrees with the report, we are fully confident the findings in the report are consistent with the evidence and information that we collected, including from Professor Lloyd.” For the later faculty panel, see M-09.
 
 Also rests on: ihe-2020-lloyd
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### M-18 · Documented activity · graded A2
+
+> After the 2020 report, Professor Seth Lloyd was placed on leave on 10 January 2020 and, The Tech reported, the head of the physics department suspended his secondary appointment in physics, as announced in an email of 4 February 2020; The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
+
+Caveat that must travel with it: The 2026 article dates the leave to “Fall 2019”; MIT’s letter and news release and The Tech’s 2020 report give 10 January 2020. The sources read do not say whether the physics appointment was restored or whether the five years of restrictions imposed in December 2020 (M-05) have ended. The Tech’s sentence goes on to say that he has continued to teach “after receiving ‘training on professional conduct.’” The Provost’s decision of December 2020 had said he would be expected to undergo such training before resuming certain activities, including teaching (M-05). The 2026 article records no comment from him. Nothing else in that article is used. He disputed the report’s finding about him: The Tech reported that he wrote, in a post of 16 January 2020, that the accusation that he hid Epstein’s identity from MIT is “completely false” and that “MIT knew that the donor was Epstein and fully approved the donation with this knowledge” (M-10).
+
+Also rests on: mit-2020-reif-letter-0110, mit-2020-report, tech-2020-lloyd-physics, tech-2026-02-10-lloyd-teaching
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

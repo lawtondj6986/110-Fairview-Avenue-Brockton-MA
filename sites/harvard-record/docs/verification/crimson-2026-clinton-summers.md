@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/3/3/clinton-summers-epstein-deposition/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Published 2 March 2026 according to the page’s metadata; the web address is dated 3 March 2026.
+**Note on this source:** Published 2 March 2026 according to the page’s metadata; the web address is dated 3 March 2026. Reports Mr Clinton’s own account, from a recording of his deposition before the House Oversight Committee released on 2 March 2026; it is his testimony, not a finding. The article records: “Summers did not immediately respond to a request for comment.”
 
 ## Before you start
 

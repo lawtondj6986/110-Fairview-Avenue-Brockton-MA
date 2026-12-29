@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Published 11 December 2025 according to the page’s metadata; the web address is dated 12 December 2025.
+**Note on this source:** Published 11 December 2025 according to the page’s metadata; the web address is dated 12 December 2025. The article reports that a spokesperson for Professor New disputed the account given by the Boston station GBH, writing that she decided in 2022 to sever ties with GBH and to move the show to Arizona PBS of her own volition. It says she did not respond to the Crimson’s requests for comment for the article.
 
 ## Before you start
 

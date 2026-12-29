@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/9/11/harvard-endowment-investments/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Date taken from the web address. Used only for one holding the article reports from Harvard’s tax filings. The article does not say that the investment is connected to Epstein. We have not read the filings.
+**Note on this source:** Date taken from the web address. Used only for one holding the article reports from Harvard’s tax filings and for its sentence that Mr Farkas has not been accused of participating in Epstein’s crimes. The article does not say that the investment is connected to Epstein. We have not read the filings.
 
 ## Before you start
 
@@ -18,7 +18,20 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
+
+### P-09 · Documented activity · graded A2
+
+> The Crimson reported, from Justice Department records, that Farkas and Epstein exchanged nearly 2,000 emails over more than a decade, had a business partnership in a Virgin Islands marina and visited each other’s properties; Farkas said his connections to Epstein were “professional, not personal” and that there has never been any allegation or evidence of wrongdoing by him.
+
+Caveat that must travel with it: Newspaper reporting of released records. Other Crimson articles say “thousands” of emails. The Crimson reported on 11 February 2026 that in a 2018 exchange he told Epstein he considered himself to be “amongst your best friends”; his statement quoted here was published on 1 February 2026, before that article. The New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime” (P-25). The Crimson wrote on 11 September 2026: “Farkas has not been accused of participating in Epstein’s crimes.” He also wrote: “I regret my association with Mr. Epstein and condemn his crimes.”
+
+Also rests on: crimson-2026-hpt-resignation, crimson-2026-pudding
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### P-29 · Documented activity · graded A2
 

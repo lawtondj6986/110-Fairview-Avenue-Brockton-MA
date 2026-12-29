@@ -264,7 +264,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/12/12/poetry-show-pulled/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 11 December 2025 according to the page’s metadata; the web address is dated 12 December 2025.',
+    note: 'Published 11 December 2025 according to the page’s metadata; the web address is dated 12 December 2025. The article reports that a spokesperson for Professor New disputed the account given by the Boston station GBH, writing that she decided in 2022 to sever ties with GBH and to move the show to Arizona PBS of her own volition. It says she did not respond to the Crimson’s requests for comment for the article.',
     checked: '2026-12-18',
   },
   'harvard-2019-bacow': {
@@ -394,6 +394,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/12/22/summers-epstein-will/',
     grade: 'A2',
     topic: 'Harvard',
+    note: 'Reports a will signed in November 2014 that, the Crimson says, appeared briefly on the Justice Department’s website. Carries the statement of a spokesperson for Mr Summers, who wrote that Mr Summers “had absolutely no knowledge that he was included in an early version of Epstein’s will and had no involvement in his financial matters or the administration of his estate.” The article says court filings indicate that he was later removed from Epstein’s estate planning documents.',
     checked: '2026-12-18',
   },
   'crimson-2025-trump-doj': {
@@ -466,7 +467,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/3/3/clinton-summers-epstein-deposition/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 2 March 2026 according to the page’s metadata; the web address is dated 3 March 2026.',
+    note: 'Published 2 March 2026 according to the page’s metadata; the web address is dated 3 March 2026. Reports Mr Clinton’s own account, from a recording of his deposition before the House Oversight Committee released on 2 March 2026; it is his testimony, not a finding. The article records: “Summers did not immediately respond to a request for comment.”',
     checked: '2026-12-18',
   },
   'crimson-2026-randall': {
@@ -477,6 +478,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/2/1/lisa-randall-epstein-ties/',
     grade: 'A2',
     topic: 'Harvard',
+    note: 'Reports documents released by the Justice Department on 30 January 2026. Carries a statement Professor Randall gave the Crimson on 31 January 2026, in which she wrote: “I am appalled by the full extent of allegations against him and deeply regret maintaining contact.”',
     checked: '2026-12-18',
   },
   'crimson-2026-dershowitz-comer': {
@@ -849,7 +851,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/1/31/epstein-chan-proposed-tsinghua-campus/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Published 30 January 2026 according to the page’s metadata; the web address is dated 31 January 2026.',
+    note: 'Published 30 January 2026 according to the page’s metadata; the web address is dated 31 January 2026. Reports emails released by the Justice Department on 30 January 2026; “coordinated” is the Crimson’s word. The article records that Mr Chan did not immediately respond to a request for comment that afternoon.',
     checked: '2026-12-18',
   },
   'crimson-2026-farkas-petition': {
@@ -860,6 +862,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/2/18/hasty-pudding-farkas-petition/',
     grade: 'A2',
     topic: 'Donors',
+    note: 'Reports petitions by undergraduate members of Hasty Pudding Theatricals, by alumni and by affiliates of a Harvard department. They are requests and views, not findings. The article records: “Farkas did not respond to repeated requests for comment.” Earlier statements by Mr Farkas and by a spokesperson for him are cited from crimson-2026-pudding and globe-2025-hasty-pudding.',
     checked: '2026-12-18',
   },
   'crimson-2026-hpt-resignation': {
@@ -1173,7 +1176,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2022/1/21/comaroff-unpaid-leave',
     grade: 'A2',
     topic: 'Campus safety',
-    note: 'Published 20 January 2022 according to the page’s metadata; the web address is dated 21 January 2022.',
+    note: 'Published 20 January 2022 according to the page’s metadata; the web address is dated 21 January 2022. Carries Professor Comaroff’s statement of the same day: “I categorically deny all the accusations against me and object strongly to the University’s failure to accord me a fair process and to respect my academic judgment.”',
     checked: '2026-12-18',
   },
   'crimson-2024-comaroff-suit': {
@@ -1184,7 +1187,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2024/8/15/harvard-settles-comaroff-lawsuit',
     grade: 'A2',
     topic: 'Campus safety',
-    note: 'Published 14 August 2024 according to the page’s metadata; the web address is dated 15 August 2024.',
+    note: 'Published 14 August 2024 according to the page’s metadata; the web address is dated 15 August 2024. The lawsuit was against Harvard; the article says Professor Comaroff “was not a party to the case” and that he and his attorneys “have repeatedly denied the allegations against him”. An attorney for him declined to comment.',
     checked: '2026-12-18',
   },
   'crimson-2024-comaroff-retires': {
@@ -1195,7 +1198,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2024/8/2/john-comaroff-retires-without-emeritus-status',
     grade: 'A2',
     topic: 'Campus safety',
-    note: 'Published 1 August 2024 according to the page’s metadata; the web address is dated 2 August 2024.',
+    note: 'Published 1 August 2024 according to the page’s metadata; the web address is dated 2 August 2024. The wording of the headline, “Embattled” included, is the Crimson’s. The article reports that Professor Comaroff wrote on his website that the allegations against him and their aftermath had “no bearing on my decision to retire”, and that a lawyer for him wrote that the “understanding is that his emeritus status has not been determined”.',
     checked: '2026-12-18',
   },
   'gay-2019-fryer': {
@@ -1325,7 +1328,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.insidehighered.com/news/quick-takes/2026/08/27/wexner-steps-down-ohio-state-medical-center-board-chair',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Relays a report by The Lantern, Ohio State’s student newspaper, and carries a university spokesperson’s emailed statement to Inside Higher Ed.',
+    note: 'Relays a report by The Lantern, Ohio State’s student newspaper, and carries a university spokesperson’s emailed statement to Inside Higher Ed. The lawsuits of the headline are mentioned in one clause of the article. What a lawsuit alleges is not a finding, and this site does not repeat it. The article carries no response from Mr Wexner. The university spokesperson’s statement says that “new board chairs always refresh the committee structure and appointments.”',
     checked: '2026-12-22',
   },
   'ihe-2026-osu-keeps-wexner': {
@@ -1579,11 +1582,12 @@ export const sources: Record<string, Source> = {
   'newsweek-2026-12-15-oversight-plan': {
     title: 'Trump faces Epstein bill signature deadline as Democrats share inquiry plan',
     publisher: 'Newsweek',
+    author: 'Andrew Stanton',
     date: '2026-12-15',
     url: 'https://www.aol.com/articles/trump-faces-epstein-bill-signature-235032000.html',
     grade: 'A2',
     topic: 'Law and background',
-    note: 'A Newsweek report, as carried by AOL, whose page gives a newsweek.com address as the original; the address cited here is AOL’s. The date is the date AOL posted it; Newsweek’s own page was not read, and the saved text shows no byline. Cited only for the release of a report by the ranking Democrat on the House Oversight Committee and three words it quotes from that report, which was not read. Nothing it says the report plans to examine about any person is used. The article does not mention Harvard.',
+    note: 'A Newsweek report, as carried by AOL, whose page gives a newsweek.com address as the original; the address cited here is AOL’s. The date is the date AOL posted it; Newsweek’s own page was not read; the reporter’s name is as AOL’s page prints it. Cited only for the release of a report by the ranking Democrat on the House Oversight Committee and three words it quotes from that report, which was not read. Nothing it says the report plans to examine about any person is used. The article does not mention Harvard.',
     checked: '2026-12-28',
     copyOn: 'AOL',
   },
@@ -1816,7 +1820,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/9/11/harvard-endowment-investments/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Date taken from the web address. Used only for one holding the article reports from Harvard’s tax filings. The article does not say that the investment is connected to Epstein. We have not read the filings.',
+    note: 'Date taken from the web address. Used only for one holding the article reports from Harvard’s tax filings and for its sentence that Mr Farkas has not been accused of participating in Epstein’s crimes. The article does not say that the investment is connected to Epstein. We have not read the filings.',
     checked: '2026-12-22',
   },
 
@@ -3506,7 +3510,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.aol.com/articles/house-votes-hold-epstein-associate-184159000.html',
     grade: 'A2',
     topic: 'Donors',
-    note: 'An NBC News report, as carried by AOL, which labels the provider “NBC Universal”; the address is AOL’s. The date is the date AOL posted it; NBC News’s own page was not read. The wording of the headline is NBC News’s. Cited only for how it describes the action of the House and the committee’s vote. The article does not mention Harvard or MIT.',
+    note: 'An NBC News report, as carried by AOL, which labels the provider “NBC Universal”; the address is AOL’s. The date is the date AOL posted it; NBC News’s own page was not read. The wording of the headline is NBC News’s. Cited only for how it describes the action of the House and the committee’s vote. The article itself says of Mr Black: “He hasn’t been accused of wrongdoing by law enforcement, and he has denied any involvement in or awareness of Epstein’s illegal activity.” It also carries a statement by his attorneys about the House’s action. A contempt resolution concerns compliance with subpoenas and is not a finding about anything else. The article does not mention Harvard or MIT.',
     checked: '2026-12-28',
     copyOn: 'AOL',
   },

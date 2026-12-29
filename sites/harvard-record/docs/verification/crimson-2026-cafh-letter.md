@@ -48,7 +48,7 @@ Caveat that must travel with it: The letter states that it represents the writer
 
 **1. /donors-and-community/**
 
-> On 30 July 2026 the Crimson published a reply from five professors, the co-presidents of the Council on Academic Freedom at Harvard, writing in their own names. They called the proposal to impose consequences on those who “took substantial steps to legitimize” Epstein “deeply misguided” and a threat to faculty members’ freedom of speech and association. They wrote that, to their knowledge, there is no constraint on “legally defending, corresponding with, or soliciting funds for non-Harvard projects from a convicted sex offender,” that Harvard should not adopt one, and that a person can be sanctioned for breaking an actual Harvard rule, such as the ban on gifts from Epstein to the University.
+> On 30 July 2026 the Crimson published a reply from five professors, each a co-president of the Council on Academic Freedom at Harvard, writing in their own names. They called the proposal to impose consequences on those who “took substantial steps to legitimize” Epstein “deeply misguided” and a threat to faculty members’ freedom of speech and association. They wrote that, to their knowledge, there is no constraint on “legally defending, corresponding with, or soliciting funds for non-Harvard projects from a convicted sex offender,” that Harvard should not adopt one, and that a person can be sanctioned for breaking an actual Harvard rule, such as the ban on gifts from Epstein to the University.
 
 - [ ] Supported by the document as written.
 

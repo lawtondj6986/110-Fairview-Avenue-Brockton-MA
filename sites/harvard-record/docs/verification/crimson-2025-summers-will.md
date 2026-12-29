@@ -10,6 +10,8 @@
 **Original:** https://www.thecrimson.com/article/2025/12/22/summers-epstein-will/  
 **Status:** checked 2026-12-18
 
+**Note on this source:** Reports a will signed in November 2014 that, the Crimson says, appeared briefly on the Justice Department’s website. Carries the statement of a spokesperson for Mr Summers, who wrote that Mr Summers “had absolutely no knowledge that he was included in an early version of Epstein’s will and had no involvement in his financial matters or the administration of his estate.” The article says court filings indicate that he was later removed from Epstein’s estate planning documents.
+
 ## Before you start
 
 - [ ] The link opens the publisher's own copy of the document.

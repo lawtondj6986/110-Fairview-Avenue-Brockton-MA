@@ -22,7 +22,7 @@
 
 > Inside Higher Ed reported that a search for Martin Nowak returns more than 4,000 documents in the Justice Department database; Harvard Magazine reported that his name appears more than 8,000 times in the released files.
 
-Caveat that must travel with it: Two outlets, two units (documents; appearances). Neither count says how many distinct messages there are, and the counts themselves say nothing about content. Professor Nowak did not respond to Inside Higher Ed’s request for comment.
+Caveat that must travel with it: Two outlets, two units (documents; appearances). Neither count says how many distinct messages there are, and the counts themselves say nothing about content. Professor Nowak did not respond to Inside Higher Ed’s request for comment. Harvard Magazine wrote that he “is not accused of committing any crimes”. Inside Higher Ed wrote of the people in its article: “None of the higher education figures included here have been implicated in any of Epstein’s criminal activities”.
 
 Also rests on: hm-2026-nowak
 

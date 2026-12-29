@@ -48,7 +48,7 @@ Caveat that must travel with it: Demands by the rally’s organisers, not findin
 
 > A Crimson article of 9 October 2026 described Professor Nowak’s paid administrative leave as “pending an investigation into his Epstein ties” and reported no outcome.
 
-Caveat that must travel with it: A passing description in an article on another subject. An open investigation is not a finding. The article records no comment from him; his statement to the Boston Globe of February 2026 is at H-18.
+Caveat that must travel with it: A passing description in an article on another subject. An open investigation is not a finding. The article records no comment from him. In a statement to the Boston Globe on 25 February 2026 he wrote: “I had no knowledge of his crimes” (H-18). Harvard Magazine reported that he “is not accused of committing any crimes” (R-06).
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

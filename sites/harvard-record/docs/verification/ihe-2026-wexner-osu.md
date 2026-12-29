@@ -10,7 +10,7 @@
 **Original:** https://www.insidehighered.com/news/quick-takes/2026/08/27/wexner-steps-down-ohio-state-medical-center-board-chair  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Relays a report by The Lantern, Ohio State’s student newspaper, and carries a university spokesperson’s emailed statement to Inside Higher Ed.
+**Note on this source:** Relays a report by The Lantern, Ohio State’s student newspaper, and carries a university spokesperson’s emailed statement to Inside Higher Ed. The lawsuits of the headline are mentioned in one clause of the article. What a lawsuit alleges is not a finding, and this site does not repeat it. The article carries no response from Mr Wexner. The university spokesperson’s statement says that “new board chairs always refresh the committee structure and appointments.”
 
 ## Before you start
 

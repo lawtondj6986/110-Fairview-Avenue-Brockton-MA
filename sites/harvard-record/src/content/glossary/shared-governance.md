@@ -19,8 +19,8 @@ central administration made the final decision and followed most of those recomm
 take part through meetings, committees and senates.
 
 Shared governance rests on tradition and on each institution's rules. The Supreme Court said in 1984
-that it had never recognized a constitutional right of faculty to take part in academic
-policymaking. At a public university, state rules may assign the faculty a role. Under the rules of
+that it had never recognized a constitutional right of faculty to take part in policymaking in
+academic institutions. At a public university, state rules may assign the faculty a role. Under the rules of
 one public university in Ohio, for example, the university senate sets educational and academic
 policies by delegation from the faculty, subject to the authority of the board of trustees (Ohio
 Admin. Code 3335-5-41). Whether faculty have a say in fundraising or gift acceptance depends on the
