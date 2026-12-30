@@ -26,6 +26,7 @@ If any of the five fails, the sentence comes out until it passes.
 | `npm run smoke` | Opens the built site in a headless browser at phone and desktop widths. Run after layout changes. `node scripts/smoke.mjs --all path/to/build` tests every page of a build kept somewhere other than `dist/`. |
 | `npm run audit` | Prints verification status, coverage and the order in which to check sources. |
 | `npm run check:links` | Requests every external URL. Needs open network access. |
+| `npm run watch:harvard` | Requests each address in `src/data/harvard-pages.ts` once and reports how the answer compares with the last reading recorded. Never edits the data file. See “The page watch”. |
 | `npm run verify:build` | Regenerates the verification worksheets and the console in `docs/verification/`. |
 | `npm run verify:apply -- file.json` | Applies results exported from the console (dry run unless `--write`). |
 | `npm run review-pack` | Builds `docs/review-pack.html`: every claim-bearing page in one printable file with numbered paragraphs, for a lawyer or editor. |
@@ -190,7 +191,8 @@ returned to one request on a date. It is a record of an answer, never of a reaso
 
 1. Take the addresses from the file (every source in the register whose address is on a `harvard.edu` host must
    be in it; `tests/harvard-pages.test.ts` fails otherwise).
-2. Request each once (if several passes run, say on the page and in the archive that some addresses were
+2. (`npm run watch:harvard` does steps 1 to 4, with a longer pause and a user agent that names the project: see
+   “The page watch” below. By hand:) Request each once (if several passes run, say on the page and in the archive that some addresses were
    requested more than once) as an ordinary public page: `curl -sS -D headers -o body URL`, with curl's own user agent,
    no login, at most one request a second for each host. For a redirect (301 or 302), request the address it
    names once and save that. Note the time of each request in UTC.
@@ -215,6 +217,104 @@ returned to one request on a date. It is a record of an answer, never of a reaso
    `unreadable`, and every "could not be opened" that speaks of it (rows S-01, S-15 and S-34, the page on campus
    safety) is changed to what is then true.
 8. Add an entry to the update log. Say what was requested, what came back, and nothing about why.
+
+### The page watch
+
+`npm run watch:harvard` does steps 1 to 4 above by script (`scripts/harvard-pages-watch.mjs`; it needs `curl`).
+It reads the addresses from `src/data/harvard-pages.ts`, requests each once, saves the bytes outside the
+repository, and prints a plain report that it also writes beside the saved copies. Steps 5 to 8 stay with the
+maintainer: the script never edits the data file, the page or the update log.
+
+**When to run it.** Before an edition that changes a page citing a Harvard address; after a correction request
+that concerns one; otherwise about once a month. Not more than once a day: every run asks Harvard's servers for
+each address again. Try it first with `--dry-run`, which makes no request and writes nothing.
+
+```
+npm run watch:harvard -- --dry-run
+npm run watch:harvard -- --previous /path/to/the/last/run
+npm run watch:harvard -- --host www.harvard.edu --limit 3
+npm run watch:harvard -- --previous /path/to/the/last/run --write-archive
+```
+
+| Option | Effect |
+|---|---|
+| `--dry-run` | Lists what would be requested. No request, nothing written. |
+| `--limit N`, `--host HOST` | Only the first N addresses; only those on a host. In the order of the data file. |
+| `--out DIR` | Where the bytes, `report.txt` and `run.json` go. Default: a new folder in the system's temporary folder. A folder anywhere inside the repository (the whole of it, not only this site's folder; a link that leads into it too) is refused, since saved pages are not kept there. A folder that already holds files is refused, and so is the `--previous` folder or one inside it: every run gets a new folder, so that an earlier run's saved copies are never overwritten. Keep the folder: it is the `--previous` of the next run. |
+| `--previous DIR` | A folder of earlier saved copies. The copy is found by the SHA-256 recorded for the address, whatever the file is called. Where the visible text differs, the report carries a unified diff of it; where the text hash is the same, it lists any footer lines that were left out as stamps. The folder is read before any request is made; an entry in it that cannot be read is passed over and counted in the report. |
+| `--pause SECONDS` | Pause between two requests to one host. Never less than 2. |
+| `--write-archive` | Adds the run to `docs/archive/harvard-pages-<date>.json`, the date being the publisher's (US Eastern at the start of the run, or the one given with `--date`). A file already kept for that date is kept whole: the run goes in as a further part, and a sentence is added to its `about` and its `method`. The file is read before any request is made, and the run stops there if it cannot be read. |
+| `--date YYYY-MM-DD` | States the publisher's date where it is not the US Eastern date at the start: a run shortly after midnight that belongs to the edition of the day before. Only that date or the day before it is taken. It is used in the report, in `run.json` and for the name of the kept record. |
+
+**How it asks.** The rules are in `scripts/lib/harvard-watch.mjs` and `tests/harvard-watch.test.mjs` holds the
+script to them:
+
+- A plain request for a public page, with a user agent that names this project and its address. It does not
+  present itself as a browser, sends no cookie, adds no header beyond the ones curl sends by itself (`Host`,
+  `Accept: */*`) and the user agent, and uses no login. curl is started with `-q`, so a `.curlrc` on the
+  machine is not read.
+- Each address once in a run. At least 2 seconds between two requests to one host. Two spellings of one
+  address (a fragment, capitals in the host) are one address.
+- An address whose last recorded answer is a refusal is not requested at all; the report lists it as not
+  requested. The same holds where a redirect names such an address. No option changes this. Asking a refused
+  address again on a later date is a decision for the publisher, not a default of the script.
+- An answer that does not arrive whole (the connection closed, or the 60 seconds ran out, in the middle) is
+  not a copy: nothing of it is saved, hashed or compared, the address is reported as not reached, and it is
+  not asked again in the run.
+- A redirect on a Harvard host is followed by one request for the address it names (at most two in a row). A
+  redirect to a sign-in address, or to a host that is not Harvard's, is recorded and not followed.
+- A 401, 403, 407 or 429 is recorded as refused and is not asked again in the run, in any form. If the
+  network the script runs on refuses a host, the address is recorded as not reached and no other address on that
+  host is sent. Do not run it again with other settings to get past either.
+- It requests only the addresses in the data file. It does not build or try addresses.
+
+**Two hashes.** `sha256` is of the bytes. `textSha256`, an optional field of a reading, is of the visible text:
+the body only, with scripts, styles, comments and tags taken out, and whitespace collapsed (a line break inside a
+paragraph of the source is a space, so re-wrapped markup has the same text). In a `<footer>`, a line that is
+nothing but a machine's stamp (“Version 6.4.2”, “Build 20261229”, “Week 53”) is left out; anywhere else such a
+line is text, and so is “Version 2” or “Release 2020” wherever it stands. When the bytes differ and the text
+hash is the same, the report lists the lines that were left out. The bytes are read in the character set they
+declare (a byte order mark, the Content-Type, a `<meta>`; UTF-8 otherwise); bytes that are not valid in it, or
+a body that arrives with a content encoding, give no text hash and the outcome `not compared`. Harvard's pages name a statistics script by the week, so the
+bytes differ from week to week when no word has; the text hash is what tells the two apart. It is working data
+and is printed nowhere on the site. The saved `.txt` beside each copy is the text that was hashed.
+
+**What the report says.** One line for each address, with one of:
+
+| Outcome | Meaning | What to do |
+|---|---|---|
+| `unchanged` | Same status, same redirect target, and the same bytes or the same visible text. | Nothing has to change. A new reading may be added. |
+| `text differs` | The visible text has another hash than the one recorded. | Read the diff. Record what differs (below). If the words the site cites differ, follow step 7. |
+| `redirect target differs` | The address redirects to another address than the one recorded. | Record the address it led to, and the date. |
+| `status differs` | The chain of HTTP statuses is not the one recorded. | Record the status returned, and the date. For a 404 or 410, step 3 says when to look for an archived copy. |
+| `refused` | The host answered 401, 403, 407 or 429, or the redirect named a sign-in address. | Record the refusal. Stop there. |
+| `not requested` | The last recorded answer for the address is a refusal, so no request was made. | Nothing. The recorded refusal stands, with its date. |
+| `not reached` | No answer came from Harvard's server, or none that arrived whole: the network the script ran on refused the host, the request failed, or the transfer was cut off. | Record nothing about the page. If the host is new to the list, add it to `hostsNotReached`. |
+| `not compared` | The bytes differ and there is no text hash to compare: none is recorded for the last reading, or the copy of this run is not a page whose text could be read (the finding says which). | Compare the words yourself with `--previous`, then record a reading with a `textSha256`. |
+
+**A refusal is not an absence, and neither is an unreached host.** “Refused” means that a server answered this
+script's request with an error page on that date. “Not reached” means that the request never arrived. Neither
+shows that a page does not exist, that it has moved, or that a person with a browser cannot open it, and
+neither may be written up as if it did. The source keeps the state it had; the note gives the date and the
+answer.
+
+**Recording a difference on the page.** The report is a working paper. What goes on the site is a new line at
+the head of `readings` (with `sha256`, `bytes` and `textSha256` from the report) and a `note`, written by hand:
+
+- Say what was compared with what, on which dates, and what differs: “The copy of 5 January 2027 has a
+  paragraph that the copy of 29 December 2026 does not have; it begins ‘…’.” “The menu at the head of the page
+  lists other items.” “The address redirects to … ; on 29 December 2026 it redirected to … .”
+- Quote the words that differ, or count them. Do not characterise them.
+- Give no reason, and no word that implies one. The test rejects “removed”, “deleted”, “taken down”, “hidden”,
+  “still up”, “no longer”, “now”, “because” and their like in the data and on the page. “Differs”, “does not
+  have”, “has”, “lists”, “returned” and a date say everything the record can support.
+- A difference outside the words the site cites (a menu, a footer, a list of related links) is recorded as
+  that, and the note says that the cited words are the same.
+- Where nothing differs, the note says which copies were compared: “Words on the page the same as in the copy
+  saved on …”.
+
+Then steps 6 to 8: `harvardPagesRead`, the kept record (`--write-archive`), any source note, the update log.
+`npm test` checks the result.
 
 ## Handling a correction request
 

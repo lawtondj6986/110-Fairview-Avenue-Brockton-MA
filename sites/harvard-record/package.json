@@ -12,6 +12,7 @@
     "audit": "node scripts/audit.mjs",
     "check": "npm run test && npm run build && node scripts/check-dist.mjs",
     "check:links": "node scripts/check-links.mjs",
+    "watch:harvard": "node scripts/harvard-pages-watch.mjs",
     "smoke": "node scripts/smoke.mjs",
     "progress": "node scripts/progress.mjs",
     "factcheck": "node scripts/factcheck.mjs",

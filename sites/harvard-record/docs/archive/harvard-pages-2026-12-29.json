@@ -1,7 +1,7 @@
 {
- "about": "Record of the requests made on the publisher’s date 29 December 2026 (03:13 to 03:30 UTC on 30 December 2026): addresses, times, answers and SHA-256 hashes of the bytes saved. The saved pages themselves are not kept in the repository. Paths under “scratchpad/” name working files that are not kept. An entry records what an address returned to a plain automated request on that date; it is not a statement about why. “network blocked” means the request did not leave the network the checks ran on, so the host gave no answer. src/data/harvard-pages.ts is the part of this record that the site prints.",
+ "about": "Record of the requests made on the publisher’s date 29 December 2026 (03:13 to 05:06 UTC on 30 December 2026): addresses, times, answers and SHA-256 hashes of the bytes saved. The saved pages themselves are not kept in the repository. Paths under “scratchpad/” and names under “out/” name working files that are not kept. An entry records what an address returned to a plain automated request on that date; it is not a statement about why. “network blocked” means the request did not leave the network the checks ran on, so the host gave no answer. src/data/harvard-pages.ts is the part of this record that the site prints.",
  "publisher_date": "2026-12-29",
- "method": "curl with its default user agent, without a login. Five passes ran side by side, each making one request for an address and at most one request a second to a host; an address that more than one pass sought was therefore requested more than once (up to four times), among them two that refused (the report’s address on ogc.harvard.edu and the annual security report’s address on www.hupd.harvard.edu, twice each). A further pass (“second_requests”) requested the redirecting addresses once more to record the redirect. A refused address was not requested in another form; no mirror or cache was sought.",
+ "method": "curl with its default user agent, without a login. Five passes ran side by side, each making one request for an address and at most one request a second to a host; an address that more than one pass sought was therefore requested more than once (up to four times), among them two that refused (the report’s address on ogc.harvard.edu and the annual security report’s address on www.hupd.harvard.edu, twice each). A further pass (“second_requests”) requested the redirecting addresses once more to record the redirect. A refused address was not requested in another form; no mirror or cache was sought. A further run started 2026-12-30T05:05:10Z with scripts/harvard-pages-watch.mjs (part “watch_20261230T050510Z”): three addresses on www.harvard.edu and the three addresses their redirects name, six requests, each once, at least 2 seconds apart, without a login, user agent “HarvardPublicRecordProject-PageWatch/1.0 (+https://www.harvarduniversityalumni.com/harvard-pages/; independent reference site, not affiliated with Harvard University; one request per address)”; these addresses had been requested earlier the same day.",
  "parts": {
   "cited": [
    {
@@ -4735,6 +4735,62 @@
     "bytes": 131734,
     "redirect_to": "",
     "sha256": "8e5c4a36a188a756092223946cf1746a7ae7f2f829e8fc7463077de2c82425a2"
+   }
+  ],
+  "watch_20261230T050510Z": [
+   {
+    "id": "bacow-2020",
+    "url": "https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard",
+    "saved_to": "out/01-www.harvard.edu_president_news_2020_report-regarding-jeffrey-epstein-s-connections-to-harvard.html",
+    "read_at_utc": "2026-12-30T05:05:10Z",
+    "http": "301 then 200",
+    "method": "scripts/harvard-pages-watch.mjs, one request for each address, user agent naming this site",
+    "final_url": "https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/",
+    "final_read_at_utc": "2026-12-30T05:05:13Z",
+    "status": "redirected",
+    "sha256": "aa4563f84dd4e156c0884b5a8164e6ea2e8f9372911825a2f8e652e446d63c39",
+    "text_sha256": "098cdebe515b921e1af259b124eaa6ed1dedaf32def9e883dcc32ad6b3eff332",
+    "bytes": 49107,
+    "compared_with": "the reading of 2026-12-29 in src/data/harvard-pages.ts",
+    "earlier_sha256": "aa4563f84dd4e156c0884b5a8164e6ea2e8f9372911825a2f8e652e446d63c39",
+    "bytes_identical": true,
+    "difference": "unchanged"
+   },
+   {
+    "id": "harvard-2019-bacow",
+    "url": "https://www.harvard.edu/president/news/2019/a-message-to-the-community-regarding-jeffrey-epstein/",
+    "saved_to": "out/02-www.harvard.edu_president_news_2019_a-message-to-the-community-regarding-jeffrey-epstein.html",
+    "read_at_utc": "2026-12-30T05:05:15Z",
+    "http": "301 then 200",
+    "method": "scripts/harvard-pages-watch.mjs, one request for each address, user agent naming this site",
+    "final_url": "https://www.harvard.edu/president/news-and-statements-by-president-bacow/2019/a-message-to-the-community-regarding-jeffrey-epstein/",
+    "final_read_at_utc": "2026-12-30T05:05:17Z",
+    "status": "redirected",
+    "sha256": "fa8d942d64a0cb11edd2d1cc76a3c66a92e759a6eb522153d1da963ca3b3915a",
+    "text_sha256": "01025b8ee30c94273798370e004f0fe3fa73f7d26b4851e1cb31dc498c8aac70",
+    "bytes": 39215,
+    "compared_with": "the reading of 2026-12-29 in src/data/harvard-pages.ts",
+    "earlier_sha256": "fa8d942d64a0cb11edd2d1cc76a3c66a92e759a6eb522153d1da963ca3b3915a",
+    "bytes_identical": true,
+    "difference": "unchanged"
+   },
+   {
+    "id": "erc-2021",
+    "url": "https://www.harvard.edu/president/news/2021/report-of-the-external-review-committee-to-review-sexual-harassment/",
+    "saved_to": "out/03-www.harvard.edu_president_news_2021_report-of-the-external-review-committee-to-review-sexual-harassment.html",
+    "read_at_utc": "2026-12-30T05:05:20Z",
+    "http": "301 then 200",
+    "method": "scripts/harvard-pages-watch.mjs, one request for each address, user agent naming this site",
+    "final_url": "https://www.harvard.edu/president/news-and-statements-by-president-bacow/2021/report-of-the-external-review-committee-to-review-sexual-harassment/",
+    "final_read_at_utc": "2026-12-30T05:05:22Z",
+    "status": "redirected",
+    "sha256": "ca6f8f482746a04ddacb34d7ccd98ec8e92f088d24a2b01b285de31192d767de",
+    "text_sha256": "a557e79db281aa594845fc76fd64a84c5cafa50e5b5c846e4b32f9b22edbe96d",
+    "bytes": 40338,
+    "compared_with": "the reading of 2026-12-29 in src/data/harvard-pages.ts",
+    "earlier_sha256": "ca6f8f482746a04ddacb34d7ccd98ec8e92f088d24a2b01b285de31192d767de",
+    "bytes_identical": true,
+    "difference": "unchanged"
    }
   ]
  },
