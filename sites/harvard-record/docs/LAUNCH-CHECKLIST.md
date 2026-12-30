@@ -39,16 +39,17 @@ day, and the commands the maintainer runs once the owner says “done”.
   again after that pass and has had no separate read. `npm run audit` gives the current count.
 - **Size on the morning of 30 December 2026:** 899 pages; 328 sources, 325 with a check date (three are unread);
   438 ledger rows, all with a check date; 337 automated tests.
-- **Size after the reading of Harvard's own pages on 30 December 2026:** 910 pages; 339 sources, 335 with a
-  check date, one (the Gift Policy Guide) read on 30 December and pending check, three unread; 449 ledger rows,
-  440 with a check date and nine pending check (H-59 to H-61, H-11, H-36, H-38, H-51 and P-17, each of which
-  rests in part on the Gift Policy Guide, and S-04, reworded in the separate pass); 338 automated tests.
-  A separate pass on 30 December compared 13 rows and 10 sources with the saved texts and they carry that
-  date. **Owner's decision, open:** the guide's page on `alumni.harvard.edu` refused the request (403) and the
-  guide's PDF, at another address on the same host that Harvard Magazine prints, was requested 68 seconds later
-  and returned. If that is not allowed by the rule that a refusal is not worked round, the source
-  `harvard-2020-gift-policy-guide`, rows H-59 to H-61 and the guide-based passages in H-11, H-36, H-38, H-51,
-  P-17 and on `/harvard-reviews/` come out; if it is allowed, those rows and the source can be dated.
+- **Size after the reading of Harvard's own pages on 30 December 2026:** 910 pages; 339 sources, 336 with a
+  check date and three unread; 449 ledger rows, 448 with a check date and one pending check (S-04, reworded
+  in the separate pass); 338 automated tests.
+  A separate pass on 30 December compared 21 rows and 11 sources with the saved texts and they carry that
+  date. **Owner's decision, made 30 December 2026: the Gift Policy Guide is kept.** The guide's page on
+  `alumni.harvard.edu` refused the request (403) and the guide's PDF, at another address on the same host that
+  Harvard Magazine prints, was requested 68 seconds later and returned. The source
+  `harvard-2020-gift-policy-guide` and rows H-59 to H-61, H-11, H-36, H-38, H-51 and P-17, each of which rests
+  in part on the guide, carry the check date of 30 December 2026; the separate pass found that every
+  quotation from the guide matches the saved PDF. The update log's entry of 30 December says how the PDF was
+  obtained.
   `npm run audit` gives the current count.
 - **Changes of 30 December 2026, before the DNS change** (none adds a statement about the subject): the section
   list reopens when a narrow window is widened; the search page speaks its count once, after typing pauses, and is

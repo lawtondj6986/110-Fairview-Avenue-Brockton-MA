@@ -5,7 +5,7 @@
 One sheet per source, ordered by how much of the site rests on it. Work from the top.
 Sources whose claims name people are marked and should be done first within each band.
 
-**Progress:** 335 of 339 sources checked.
+**Progress:** 336 of 339 sources checked.
 
 | # | Source | Grade | Ledger claims | Citing sentences | Names people | Status |
 |---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Sources whose claims name people are marked and should be done first within each
 | 20 | [crimson-2006-keep-gift](crimson-2006-keep-gift.md) | A2 | 6 | 11 | yes | checked 2026-12-22 |
 | 21 | [crimson-2026-house-testimony](crimson-2026-house-testimony.md) | A2 | 6 | 10 | yes | checked 2026-12-18 |
 | 22 | [globe-2020-report](globe-2020-report.md) | A2 | 8 | 4 | yes | checked 2026-12-22 |
-| 23 | [harvard-2020-gift-policy-guide](harvard-2020-gift-policy-guide.md) | A1 | 7 | 7 | yes | pending |
+| 23 | [harvard-2020-gift-policy-guide](harvard-2020-gift-policy-guide.md) | A1 | 7 | 7 | yes | checked 2026-12-30 |
 | 24 | [globe-2026-church-tissue](globe-2026-church-tissue.md) | A2 | 4 | 15 | yes | checked 2026-12-22 |
 | 25 | [globe-2020-seven-things](globe-2020-seven-things.md) | A2 | 9 | 0 | yes | checked 2026-12-22 |
 | 26 | [harvard-2019-bacow](harvard-2019-bacow.md) | A1 | 4 | 14 | yes | checked 2026-12-18 |

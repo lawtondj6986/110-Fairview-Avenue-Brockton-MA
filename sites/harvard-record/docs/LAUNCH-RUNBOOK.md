@@ -276,13 +276,13 @@ the checking network did not reach, for anyone who wants to save those pages fro
 Ledger row P-44, reworded on 29 December 2026, was compared again that day in a pass that did not write it
 and carries that date.
 
-Nine ledger rows and one source carry no check date after the reading of Harvard's own pages on 30 December
-2026. Row S-04 was reworded in the separate pass of that day; compare it with the Harvard Gazette's article of
-18 April 2019 (`gazette-2019-survey-launch`) in a pass that did not write it, then add the date. Rows H-59 to
-H-61, H-11, H-36, H-38, H-51 and P-17 and the source `harvard-2020-gift-policy-guide` wait on the owner's
-decision set out in the checklist under “Size after the reading of Harvard's own pages”: the guide's page
-refused the request and the PDF was read at another address on the same host. The separate pass found that
-every quotation from the guide matches the saved PDF; only the dates are held back.
+One ledger row carries no check date after the reading of Harvard's own pages on 30 December 2026. Row S-04
+was reworded in the separate pass of that day; compare it with the Harvard Gazette's article of 18 April 2019
+(`gazette-2019-survey-launch`) in a pass that did not write it, then add the date. The owner decided on 30
+December 2026 to keep the material from Harvard's Gift Policy Guide: the guide's page refused the request and
+the PDF was read at another address on the same host that Harvard Magazine prints. The separate pass found
+that every quotation from the guide matches the saved PDF, and rows H-59 to H-61, H-11, H-36, H-38, H-51 and
+P-17 and the source `harvard-2020-gift-policy-guide` carry the check date of 30 December 2026.
 
 ### 6. Reference statements still unchecked
 

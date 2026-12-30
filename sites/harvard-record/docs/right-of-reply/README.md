@@ -17,7 +17,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 |---|---|---|---|
 | 23andMe | Institutions | [draft](23andme.md) | Statements verified. Ready to review and send. |
 | Androcyte | Institutions | [draft](androcyte.md) | Statements verified. Ready to review and send. |
-| Lawrence S. Bacow | Harvard officers and staff | [draft](bacow.md) | Statements not yet verified. Do not send. |
+| Lawrence S. Bacow | Harvard officers and staff | [draft](bacow.md) | Statements verified. Ready to review and send. |
 | Leon Black | Donors | [draft](black.md) | Statements verified. Ready to review and send. |
 | Todd Blanche | Named as sources or for an official role | [draft](blanche.md) | Statements verified. Ready to review and send. |
 | Derek C. Bok | Harvard officers and staff | [draft](bok.md) | Statements verified. Ready to review and send. |
@@ -39,7 +39,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Drew G. Faust | Harvard officers and staff | [draft](faust.md) | Statements verified. Ready to review and send. |
 | Foley Hoag | Institutions | [draft](foley-hoag.md) | Statements verified. Ready to review and send. |
 | Roland Fryer | Named only on the campus-safety page; no source connects them with Jeffrey Epstein | [draft](fryer.md) | Statements verified. Ready to review and send. |
-| Alan M. Garber | Harvard officers and staff | [draft](garber.md) | Statements not yet verified. Do not send. |
+| Alan M. Garber | Harvard officers and staff | [draft](garber.md) | Statements verified. Ready to review and send. |
 | Robert Garcia | Named as sources or for an official role | [draft](garcia.md) | Statements verified. Ready to review and send. |
 | Howard Gardner | Current and former Harvard faculty | [draft](gardner.md) | Statements verified. Ready to review and send. |
 | Bill Gates | Donors | [draft](gates.md) | Statements verified. Ready to review and send. |
@@ -56,7 +56,7 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Harvard Kennedy School | Institutions | [draft](kennedy-school.md) | Statements verified. Ready to review and send. |
 | Sally Kornbluth | Named as sources or for an official role | [draft](kornbluth.md) | Statements verified. Ready to review and send. |
 | Stephen M. Kosslyn | Current and former Harvard faculty | [draft](kosslyn.md) | Statements verified. Ready to review and send. |
-| Brian K. Lee | Harvard officers and staff | [draft](lee.md) | Statements not yet verified. Do not send. |
+| Brian K. Lee | Harvard officers and staff | [draft](lee.md) | Statements verified. Ready to review and send. |
 | Lawrence Lessig | Named as sources or for an official role | [draft](lessig.md) | Statements verified. Ready to review and send. |
 | Seth Lloyd | People at other institutions | [draft](lloyd.md) | Statements verified. Ready to review and send. |
 | Diane E. Lopez | Harvard officers and staff | [draft](lopez.md) | Statements verified. Ready to review and send. |

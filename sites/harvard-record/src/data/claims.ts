@@ -455,6 +455,7 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['crimson-2020-gift-guide', 'crimson-2020-gift-letter', 'crimson-2021-faculty-meeting', 'harvard-2020-gift-policy-guide', 'gazette-2020-gift-policy'],
     caveat: 'Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. The copy of the guide read on 30 December 2026 is dated “May 2020” on its cover; it does not give a day or say when it was first made public. The Harvard Gazette’s interview with the Provost and the Vice President, dated 30 June 2020, speaks of a guide “shared today”.',
     history: 'Corrected on 22 December 2026: the page said the difference between the first two was unresolved; it now gives the third account. On 30 December 2026 the guide and the Harvard Gazette’s interview were read: the caveat said that a dated copy of the guide was not seen.',
+    checked: '2026-12-30',
   },
   {
     id: 'H-12', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -689,6 +690,7 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['crimson-2020-gift-guide', 'crimson-2020-gift-letter', 'crimson-2021-faculty-meeting', 'harvard-2020-gift-policy-guide', 'gazette-2020-gift-policy'],
     caveat: 'Quoted from the Crimson’s report of the guide; the same sentences are in the copy of the guide read on 30 December 2026 (p. 5), which says that the University may do so “with approval of the Corporation” (H-61). Three Crimson articles date its release: 30 June 2020, late May 2020 and, in a report of May 2021, May 2020. The copy read is dated “May 2020” on its cover. The Harvard Gazette’s interview with the Provost and the Vice President, dated 30 June 2020, speaks of a guide “shared today”.',
     history: 'On 30 December 2026 the guide was read: the caveat said the wording was quoted from the Crimson’s reports and not from the guide itself.',
+    checked: '2026-12-30',
   },
   {
     id: 'P-18', page: '/donors-and-community/', topic: 'Institutional response',
@@ -1958,6 +1960,7 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['crimson-2021-faculty-meeting', 'hm-2021-05-04-fas-meeting', 'bacow-2020', 'harvard-2020-report'],
     caveat: 'This is President Bacow’s description as the Crimson reported it, and Harvard Magazine’s summary of what he, the Provost and the Dean presented; the gift policy guide was read on 30 December 2026 (H-59, H-60); no other written policy was read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).',
     history: 'Corrected on 22 December 2026: the page said no source describing how the 2020 recommendation on communicating gift decisions was carried out had been found. Harvard Magazine’s sentence on the meeting was added on 29 December 2026. On 30 December 2026 the caveat, which said the written policies were not read, was changed to say that the gift policy guide was read that day.',
+    checked: '2026-12-30',
   },
   {
     id: 'H-37', page: '/harvard-reviews/', topic: 'Harvard reviews',
@@ -1973,6 +1976,7 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['hm-2020-news-briefs-so20', 'harvard-2020-gift-policy-guide', 'gazette-2020-gift-policy'],
     caveat: 'Quoted by Harvard Magazine from the guide and from a Harvard Gazette interview. Both were read on 30 December 2026. The two sentences quoted from the guide are in the copy read (p. 4), which also says: “All large corporate gifts and all corporate naming recognition must be reviewed by the Gift Policy Committee” (p. 3). The Gazette interview, dated 30 June 2020, carries the sentence quoted from Vice President Lee, beginning “For example, gifts will not be solicited”.',
     history: 'Corrected on 30 December 2026 after the guide was read: the row did not say that the review requirement concerns corporate gifts.',
+    checked: '2026-12-30',
   },
   {
     id: 'P-30', page: '/donors-and-community/', topic: 'Institutional response',
@@ -2583,6 +2587,7 @@ export const claims: Claim[] = [
     state: 'intent', grade: 'A2', sources: ['hm-2020-giving-guidelines', 'harvard-2020-gift-policy-guide'],
     caveat: 'The magazine’s account of what he said, not direct quotation of him, and a statement of what a review was intended to produce. For the gift policy guide that the Crimson reported Harvard released in 2020, and for Harvard Magazine’s description of it, see H-11 and H-38. The guide, in the copy read on 30 December 2026, says: “Harvard will not accept a gift anonymously that it would not accept publicly.” (p. 4). This row does not say that the guide is the written policy he described.',
     history: 'On 30 December 2026 the guide was read: the caveat said this site had not compared the guide with what the President described.',
+    checked: '2026-12-30',
   },
   {
     id: 'H-52', page: '/harvard-reviews/', topic: 'Harvard reviews',
@@ -3207,18 +3212,21 @@ export const claims: Claim[] = [
     claim: 'Harvard’s Gift Policy Guide, dated May 2020, says that development staff, faculty and administrators are responsible for knowing and adhering to restrictions on accepting gifts, and that these include policies on “gifts that would pose substantial risks to the University, whether due to the source or purpose of the funds.” It says: “The University will decline to pursue or accept donations that are inconsistent with the considerations outlined in this guide.”',
     state: 'activity', grade: 'A1', sources: ['harvard-2020-gift-policy-guide'],
     caveat: 'What six pages say, read on 30 December 2026 in the copy Harvard’s alumni site returned that day. The four considerations the guide names are academic freedom, institutional values, conflicts of interest, and alignment and autonomy. The guide does not mention Epstein or the 2020 report, and this row does not say whether it carries out any recommendation of that report; the recommendation is at H-35. Harvard’s other gift policy pages were not read. Guide, pp. 2 to 3.',
+    checked: '2026-12-30',
   },
   {
     id: 'H-60', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'Harvard’s Gift Policy Guide, dated May 2020, says that the Gift Policy Committee “is charged with advising the provost on the development and oversight of Harvard’s policies related to the solicitation, acceptance, and administration of charitable gifts”, that it “is chaired by the provost and includes the vice president for Alumni Affairs and Development, the vice president and general counsel, the vice president and secretary to the Corporation, and other senior University administrators and faculty members”, and that it is responsible for “reviewing unusual or complex issues pertaining to certain gifts, considering the application of gift policies to particular cases brought to the Committee, including exception requests, and performing other functions as requested by the Corporation, president, or provost”.',
     state: 'activity', grade: 'A1', sources: ['harvard-2020-gift-policy-guide'],
     caveat: 'The guide gives offices, not names, and does not say who the other administrators and faculty members are. It says that the Harvard Corporation “has ultimate authority over the acceptance of gifts they delegate to the president and provost”. Its sentence on large corporate gifts and corporate naming recognition is at H-38. This row says only what six pages say; Harvard’s other gift policy pages were not read. Guide, p. 6.',
+    checked: '2026-12-30',
   },
   {
     id: 'H-61', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'Harvard’s Gift Policy Guide, dated May 2020, says that namings, “like the act of accepting gifts, should not be understood as a judgment of the donor’s character or conduct.” It says that the University, “with approval of the Corporation”, may revoke naming recognition when the gift commitment has not been fulfilled, “or where the donor’s actions are so outside the bounds of acceptable conduct, as judged by reference to prevailing societal norms, that continued use of the name is damaging to the interests of the University”, and adds: “Prevailing societal norms ordinarily will be assessed at the time of the gift, not later.”',
     state: 'activity', grade: 'A1', sources: ['harvard-2020-gift-policy-guide', 'crimson-2020-gift-guide'],
     caveat: 'A general rule in the guide. It names no donor and no building, and this row says nothing about how it has been applied. The revocation sentence is also quoted on /donors-and-community/ from the Crimson (crimson-2020-gift-guide). Guide, p. 5.',
+    checked: '2026-12-30',
   },
   {
     id: 'H-62', page: '/harvard-reviews/', topic: 'Harvard reviews',

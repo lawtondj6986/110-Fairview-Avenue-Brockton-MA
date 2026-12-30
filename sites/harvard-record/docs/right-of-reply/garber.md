@@ -7,7 +7,7 @@
 > says so. Send it from an address the recipient can reply to, because it asks for a reply to that address.
 
 **Role on the site:** Harvard officers and staff  
-**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
+**Verification status of the statements below:** all sources checked  
 **Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 

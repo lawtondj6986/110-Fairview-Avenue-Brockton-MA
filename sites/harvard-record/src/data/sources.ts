@@ -2228,8 +2228,8 @@ export const sources: Record<string, Source> = {
     url: 'https://alumni.harvard.edu/sites/default/files/page/files/Gift_Policy_Guide_Overview.pdf',
     grade: 'A1',
     topic: 'Harvard',
-    note: 'Six pages. The cover is dated May 2020 and the file’s own metadata gives 14 May 2020; it names no author and no person. Read in full on 30 December 2026 in the copy that address returned that day (77,369 bytes). The address is the one Harvard Magazine’s brief of August 2020 links to; the file name calls it an overview. The guide’s page on the same host and the address of another Harvard gift policy page each refused an automated request the same day and were not read, so nothing here describes any policy text other than these six pages. The guide does not mention Epstein or the 2020 report. Read for this site on 30 December 2026; the statements that rest on it await a separate pass.',
-    opened: '2026-12-30',
+    note: 'Six pages. The cover is dated May 2020 and the file’s own metadata gives 14 May 2020; it names no author and no person. Read in full on 30 December 2026 in the copy that address returned that day (77,369 bytes). The address is the one Harvard Magazine’s brief of August 2020 links to; the file name calls it an overview. The guide’s page on the same host and the address of another Harvard gift policy page each refused an automated request the same day and were not read, so nothing here describes any policy text other than these six pages. The guide does not mention Epstein or the 2020 report. Read for this site on 30 December 2026 and compared with the saved PDF in a separate pass the same day.',
+    checked: '2026-12-30',
   },
   'gazette-2020-gift-policy': {
     title: 'The changing ecosystem of philanthropy',
