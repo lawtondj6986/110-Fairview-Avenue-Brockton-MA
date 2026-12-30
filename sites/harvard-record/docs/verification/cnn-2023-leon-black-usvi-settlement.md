@@ -10,7 +10,7 @@
 **Original:** https://www.cnn.com/2023/08/04/business/leon-black-settles-virgin-islands-jeffrey-epstein-claims  
 **Status:** checked 2026-12-28
 
-**Note on this source:** Read in a saved copy on 28 December 2026; the page prints “PUBLISHED Aug 4, 2023”. Does not mention Harvard. Cited only for the statement of Mr Black’s spokesman. The settlement the article reports is not otherwise set out on this site, and the allegations in lawsuits that the article mentions, which it says he has denied, are not repeated here.
+**Note on this source:** Read in a saved copy on 28 December 2026; the page prints “PUBLISHED Aug 4, 2023”. Does not mention Harvard. Cited only for the statement of Mr Black’s spokesman. Nothing else in it is used.
 
 ## Before you start
 
@@ -37,7 +37,7 @@ Also rests on: cnn-2026-leon-black-lawsuit
 
 **1. /document-releases/**
 
-> His lawyers called the contempt action “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “feels terrible for Epstein’s victims”, “regrets ever doing business with Epstein” and “had no knowledge of any of Epstein’s heinous conduct”. CNN reported that they also said he had provided the committee “with the only confidentiality agreement that Jeffrey Epstein knew about”. CNN reported on 3 September 2026 that his attorneys wrote, in a statement announcing his lawsuit: “We want to reiterate that Mr. Black had no awareness of the criminal activities that led to Epstein’s arrest in 2019.” CNN reported on 4 August 2023 that his spokesman said: “As publicly reported, Mr. Black engaged and made payments to Jeffrey Epstein for legitimate financial advisory services, which based on everything now known, he very much regrets,” and, of a settlement with the government of the U.S. Virgin Islands: “There is no suggestion in the USVI settlement that Mr. Black was aware of or participated in any misconduct.”
+> CBS News also reported that an attorney for him wrote to a senator in April 2026 that the documents released that year under the Epstein Files Transparency Act “do not contain any credible evidence that Mr. Black was aware of, or involved with, Mr. Epstein’s then-ongoing criminal activities”, and that another of his attorneys had told CBS News the previous December that an internal investigation at Apollo “concluded that Mr. Black paid Epstein for estate planning and tax advice, no more, no less.” CBS News wrote that the investigation was conducted by a law firm and that the investigators wrote “that Black genuinely believed that Epstein was extremely smart, capable, and saved him substantial amounts of money.” The letter and the investigation’s report were not read. CNN reported on 4 August 2023 that his spokesman said: “As publicly reported, Mr. Black engaged and made payments to Jeffrey Epstein for legitimate financial advisory services, which based on everything now known, he very much regrets,” and, of a settlement with the government of the U.S. Virgin Islands: “There is no suggestion in the USVI settlement that Mr. Black was aware of or participated in any misconduct.” Neither article of 26 June 2026 mentions his gifts to Harvard or MIT.
 
 - [ ] Supported by the document as written.
 

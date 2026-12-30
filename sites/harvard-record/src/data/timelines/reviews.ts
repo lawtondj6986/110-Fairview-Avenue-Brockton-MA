@@ -47,14 +47,14 @@ export const reviews: TimelineEvent[] = [
   {
     date: 'Mid-2020', iso: '2020-06-30',
     title: 'Gift policy guide released',
-    body: 'Harvard released a gift policy guide. The Crimson reported the release on 30 June 2020, the day it says the guide was released; a later Crimson article dates the guide to late May, and a third, of May 2021, to May 2020.',
+    body: 'Harvard released a gift policy guide. The copy read for this site is dated “May 2020” on its cover and gives no day. The Crimson reported a release on 30 June 2020, and in a Harvard Gazette interview printed under that date the Provost speaks of “this gift policy guide that we’ve shared today”. Two later Crimson articles give May 2020.',
     kind: 'response', state: 'activity',
-    cites: [{ id: 'crimson-2020-gift-guide' }, { id: 'crimson-2020-gift-letter' }, { id: 'crimson-2021-faculty-meeting' }],
+    cites: [{ id: 'crimson-2020-gift-guide' }, { id: 'harvard-2020-gift-policy-guide' }, { id: 'gazette-2020-gift-policy' }, { id: 'crimson-2020-gift-letter' }, { id: 'crimson-2021-faculty-meeting' }],
   },
   {
     date: '13 July 2020', iso: '2020-07-13',
     title: 'Student groups ask for more transparency',
-    body: 'Seven student groups wrote to administrators criticizing the guide and asking for student representation on the Gift Policy Committee. The Provost and the Vice President for Alumni Affairs and Development replied on 7 August that the committee’s membership must remain confidential.',
+    body: 'Seven student groups wrote to administrators that there was “a stunning lack of transparency, accountability, and inclusion in Harvard’s gift policies” and asked for student representation on the Gift Policy Committee. The Provost and the Vice President for Alumni Affairs and Development replied on 7 August that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process”.',
     kind: 'record',
     cites: [{ id: 'crimson-2020-gift-letter' }],
   },

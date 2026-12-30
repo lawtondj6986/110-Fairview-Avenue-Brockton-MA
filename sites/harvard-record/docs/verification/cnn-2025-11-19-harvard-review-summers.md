@@ -46,7 +46,7 @@ Also rests on: crimson-2025-summers-steps-back, hm-2025-summers
 
 **1. /document-releases/**
 
-> Lawrence H. Summers was president of Harvard from 2001 to 2006. When the documents were released he was the Charles W. Eliot University Professor and had directed the Mossavar-Rahmani Center for Business and Government at the Harvard Kennedy School since 2011. He appears on this page because the November 2025 release contained his correspondence with Epstein, and because Harvard’s 2025 review was announced in response to it.
+> Lawrence H. Summers was president of Harvard from 2001 to 2006. When the documents were released he was the Charles W. Eliot University Professor and had directed the Mossavar-Rahmani Center for Business and Government at the Harvard Kennedy School since 2011. He appears on this page because the November 2025 release contained his correspondence with Epstein, and because the Crimson reported that Harvard’s review, confirmed on 18 November 2025, would cover his connections with Epstein.
 
 - [ ] Supported by the document as written.
 

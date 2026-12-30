@@ -34,7 +34,7 @@ Caveat that must travel with it: Harvard’s own description of the survey, on a
 
 **1. /campus-safety/**
 
-> Student surveys. Harvard took part in national surveys in 2015 and 2019, and in 2024 in a survey taken with nine other universities. Harvard’s page for the 2024 survey says it asks “all Harvard degree students”, that the survey “will run from April 2 to May 2”, that the research firm Westat “will administer this Survey”, and that it “fulfills Harvard’s state requirements” under a Massachusetts law of 2021 requiring climate surveys. It says that information given in the survey “will not constitute a disclosure, report, or formal complaint to the University.”
+> Harvard’s page for the 2024 survey, whose questions and answers are written in the future tense, says that it asks “all Harvard degree students”, that the survey “will run from April 2 to May 2”, that the research firm Westat “will administer this Survey”, and that it “fulfills Harvard’s state requirements” under a Massachusetts law of 2021 requiring climate surveys. It says that information given in the survey “will not constitute a disclosure, report, or formal complaint to the University.”
 
 - [ ] Supported by the document as written.
 

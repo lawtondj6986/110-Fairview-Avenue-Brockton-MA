@@ -78,7 +78,7 @@ Caveat that must travel with it: The report, p. 9. Students’ expectations, not
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
 **1. /campus-safety/**
 
@@ -88,7 +88,13 @@ Caveat that must travel with it: The report, p. 9. Students’ expectations, not
 
 **2. /campus-safety/**
 
-> The survey report gives weighted estimates for seniors. Its Table 4.8, for 596 female seniors, gives 29.2 percent for completed contact involving physical force or incapacitation together with attempted penetration by physical force, and 14.9 percent for penetration counted the same way; counting completed acts only, 27.3 percent and 12.1 percent; counting coercion and the absence of affirmative consent as well, 39.8 percent. The statement’s figures are shares of the women who responded. This site has not established whether the two sets of figures describe the same group and the same measure. The report gives 42.3 percent of female undergraduates, and 60.1 percent of all students, as thinking it very or extremely likely that campus officials would take a report seriously. The wording of this question was not compared with the questions in the 2019 and 2024 surveys, and the figure is not offered as part of a trend.
+> The survey report gives weighted estimates for seniors. Its Table 4.8, for 596 female seniors, gives 29.2 percent for completed contact involving physical force or incapacitation together with attempted penetration by physical force, and 14.9 percent for penetration counted the same way; counting completed acts only, 27.3 percent and 12.1 percent; counting coercion and the absence of affirmative consent as well, 39.8 percent. The figures in the President’s statement are shares of the women who responded. This site has not established whether the report’s figures and the statement’s describe the same group and the same measure.
+
+- [ ] Supported by the document as written.
+
+**3. /campus-safety/**
+
+> The report gives 42.3 percent of female undergraduates, and 60.1 percent of all students, as thinking it very or extremely likely that campus officials would take a report seriously. The wording of this question was not compared with the questions in the 2019 and 2024 surveys, and the figure is not offered as part of a trend.
 
 - [ ] Supported by the document as written.
 

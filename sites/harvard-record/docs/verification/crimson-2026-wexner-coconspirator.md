@@ -68,7 +68,7 @@ Also rests on: crimson-2026-wexner-students, crimson-2026-wexner-denaming-filed
 
 **4. /donors-and-community/**
 
-> February 2026, student calls. Kennedy School students told the Crimson they wanted his name removed from the building. A school spokesperson said: “We take concerns raised by members of our community very seriously,” and pointed to the University’s review and to its denaming policy. The spokesperson also wrote: “Jeffrey Epstein’s crimes are reprehensible.” The Crimson had reported on 10 February 2026 that a spokesperson for the School “did not respond to a request for comment on whether Wexner’s name would be removed from the building.” These were public calls, not a formal request.
+> February 2026, student calls. On 10 February 2026 the Crimson reported that a spokesperson for the School “did not respond to a request for comment on whether Wexner’s name would be removed from the building.” Later that month Kennedy School students told the Crimson they wanted his name removed from the building. A school spokesperson said: “We take concerns raised by members of our community very seriously,” and pointed to the University’s review and to its denaming policy. The spokesperson also wrote: “Jeffrey Epstein’s crimes are reprehensible.” These were public calls, not a formal request.
 
 - [ ] Supported by the document as written.
 

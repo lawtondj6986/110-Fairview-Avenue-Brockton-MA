@@ -44,7 +44,7 @@ Also rests on: crimson-2026-nowak-leave
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /harvard-reviews/**
 
@@ -52,13 +52,19 @@ Also rests on: crimson-2026-nowak-leave
 
 - [ ] Supported by the document as written.
 
-**2. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
+**2. /program-for-evolutionary-dynamics/**
+
+> The Crimson’s report of 25 February 2026 says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Inside Higher Ed reported on 10 March 2026 that the University “will arrange for another professor to teach his one spring-term class on evolutionary dynamics.”
+
+- [ ] Supported by the document as written.
+
+**3. /program-for-evolutionary-dynamics/ (Timeline: 25 February 2026)**
 
 > Nowak placed on paid leave a second time. Dean Hopi Hoekstra wrote that the Faculty of Arts and Sciences would conduct a formal investigation into whether Professor Nowak violated Faculty or University policies or “standards of professional conduct”, after a panel of the Faculty Conduct Committee reviewed new information from the Justice Department documents and recommended one. The Crimson’s report of that day says that “Harvard placed” him on leave and does not say which office took that step; it attributes to the Committee’s panel the review of the material and the recommendation. It reported that such investigations involve notice of allegations, opportunities for response and a final determination by the Committee. A later Crimson article, of 17 April 2026, says he “was placed on paid administrative leave by the Faculty of Arts and Sciences’ Faculty Conduct Committee pending a formal investigation”, and describes the Committee as “a two-year pilot committee that reviews professional conduct concerns that do not fall under Non-Discrimination and Anti-Bullying procedures”. The two articles describe the Committee’s part differently, and we have not resolved the difference. Harvard Magazine reported that the Faculty had not disclosed its reasons and that he is not accused of committing any crimes. He did not immediately respond to the Crimson’s request for comment. In a statement to the Boston Globe the same day he wrote: “I had no knowledge of his crimes”. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding.
 
 - [ ] Supported by the document as written.
 
-**3. /harvard-reviews/ (Timeline: 17 April 2026)**
+**4. /harvard-reviews/ (Timeline: 17 April 2026)**
 
 > Faculty working group on how professors are investigated. The Crimson reported that a working group within the Council on Academic Freedom at Harvard was pressing senior administrators to change how the University investigates professors, after investigations that included “inquiries tied to faculty connections with” Epstein. A co-president said: “It is not a formal Harvard process.” A Harvard spokesperson did not respond to the Crimson’s request for comment.
 

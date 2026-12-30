@@ -33,17 +33,11 @@ Also rests on: cnn-2026-doj-oversight-records-deadline, nbc-2026-epstein-law-doj
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (1)
 
 **1. /document-releases/**
 
 > CNN reported on 25 December 2026 that the Department declined to deliver, by 24 December, records about Epstein that Representative Robert Garcia, the incoming chair of the House Oversight Committee, had requested. It reported that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them, and said the files had been available to members for months in a reading room at the Department. The article reports no new public release of documents and does not mention Harvard. NBC News, in an article carried by AOL on 25 December 2026, reported that the Associate Attorney General wrote in a letter to Garcia that the Department had “not refused to comply with its legal obligations to produce the Epstein files.” The same article quotes a statement by Garcia: “This Christmas, Trump’s Department of Justice has signaled a clear intent to double down on its illegal White House cover-up”. The Guardian, in an article carried by AOL on 26 December 2026, wrote that “No new files have been uploaded to the Justice Department’s Epstein library since the new law was passed earlier this month”. The letters were not read. Neither article mentions Harvard.
-
-- [ ] Supported by the document as written.
-
-**2. /harvard-reviews/**
-
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” That is the most recent news report of its status that we found. The latest article we read is dated 28 December 2026; it does not mention Harvard and is not cited. Of the articles cited on this site, the latest that concerns Epstein is a Guardian report, carried by AOL on 26 December 2026, which does not mention Harvard. The latest cited that reports on a matter at Harvard concerning Epstein is the Crimson’s article of 16 November 2026. A Reuters factbox, carried by AOL on 17 December 2026, mentions Harvard only in what it says of Lawrence Summers: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.” No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 15 July 2026).
 
 - [ ] Supported by the document as written.
 

@@ -37,7 +37,7 @@ Also rests on: cnn-2026-leon-black-lawsuit, cnn-2026-leon-black-contempt, globe-
 
 **1. /document-releases/**
 
-> The sources read record no decision by the Department and no ruling in the lawsuit (latest report: 5 November 2026). NBC News, in an article carried by AOL on that date, wrote of the lawsuit against the committee: “The case is still being litigated.” It also wrote: “No charges have been filed against Black.” Of an independent review that it says Apollo conducted, it wrote: “The review found that Black, who has denied wrongdoing tied to Epstein, wasn’t involved in Epstein’s criminal activities.” Contempt of Congress here concerns non-compliance with a subpoena; it is not a finding about his dealings with Epstein.
+> The sources read record no decision by the Department and no ruling in the lawsuit (latest report: 5 November 2026). NBC News, in an article carried by AOL on that date, wrote of the lawsuit against the committee: “The case is still being litigated.” It also wrote: “No charges have been filed against Black.” Of what it calls an independent review conducted by Apollo, it wrote: “The review found that Black, who has denied wrongdoing tied to Epstein, wasn’t involved in Epstein’s criminal activities.” Contempt of Congress here concerns non-compliance with a subpoena; it is not a finding about his dealings with Epstein.
 
 - [ ] Supported by the document as written.
 

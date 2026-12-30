@@ -44,7 +44,7 @@ Also rests on: crimson-2026-wexner-100m, crimson-2026-wexner-reacts
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (8)
+## Sentences on the site that cite this source (7)
 
 **1. /donors-and-community/**
 
@@ -60,13 +60,13 @@ Also rests on: crimson-2026-wexner-100m, crimson-2026-wexner-reacts
 
 **3. /donors-and-community/**
 
-> 17 June 2026, a decision. The Kennedy School’s dean told the school by email that Harvard’s Office of the President had informed the school and the proposal’s submitters that “the University’s legal obligations prohibit such a denaming.” The proposal was turned down at the first stage of the process, a review by the Office of the President and Provost, and so was not examined by a school committee. The submitters said they were given no explanation of the legal obligations. In July 2026 the Crimson reported that Harvard had still not identified them. The Kennedy School published the dean’s message on its own website on 18 June 2026. In it he writes that “the Office of the President has informed me and those who submitted the request that the University’s legal obligations prohibit such a denaming.” The published message does not say what the obligations are. What Harvard’s own description of its process says about explanations is quoted under Policy .
+> 17 June 2026, a decision. The Kennedy School’s dean told the school by email, which the School published on its own website on 18 June 2026, that “the Office of the President has informed me and those who submitted the request that the University’s legal obligations prohibit such a denaming.” The published message does not say what the obligations are. The proposal was turned down at the first stage of the process, a review by the Office of the President and Provost, and so was not examined by a school committee. The submitters said they were given no explanation of the legal obligations. One of them, a professor, told the Crimson: “The contact I received from the President’s office didn’t explain the reasoning, it just said that it had been determined that they can’t legally dename the building”. A student who backed the proposal said that the message was a four-sentence e-mail. The sources read record no answer from Harvard to those statements. In July 2026 the Crimson reported that Harvard had still not identified the obligations. Harvard’s general description of its denaming process is under Policy .
 
 - [ ] Supported by the document as written.
 
 **4. /donors-and-community/**
 
-> June 2026, steps the dean announced. In the same email the dean said Harvard’s policy left room for “some form of contextualization of Wexner’s past association with Jeffrey Epstein.” He announced an annual lecture, a visiting leader in residence, two research seminars and listening sessions. The email did not mention the proposed chair. The text the School published adds detail. Its sentence on contextualization reads: “Additionally, it was communicated that Harvard’s policy leaves room for HKS to consider whether some form of contextualization of Wexner’s past association with Jeffrey Epstein would be appropriate.” The dean writes that “beginning in the fall I will initiate a process to explore potential ways to contextualize this part of our history.” The lecture “will be named for a prominent champion of women’s rights, to be determined in consultation with faculty, staff, and students”, and the first listening session was set for 9 July. He also writes that “it is critical that we engage in meaningful conversations about the broader issues raised by the Epstein case, including sexual violence, human trafficking, and the circumstances that contributed to a lack of accountability for these crimes”, and: “I know this news will be disappointing for those who wish to rename the building.”
+> June 2026, steps the dean announced. In the same message the dean wrote: “Additionally, it was communicated that Harvard’s policy leaves room for HKS to consider whether some form of contextualization of Wexner’s past association with Jeffrey Epstein would be appropriate.” He wrote that “beginning in the fall I will initiate a process to explore potential ways to contextualize this part of our history.” He announced an annual lecture, a visiting leader in residence, two research seminars and listening sessions. The email did not mention the proposed chair. The lecture “will be named for a prominent champion of women’s rights, to be determined in consultation with faculty, staff, and students”, and the first listening session was set for 9 July. He also writes that “it is critical that we engage in meaningful conversations about the broader issues raised by the Epstein case, including sexual violence, human trafficking, and the circumstances that contributed to a lack of accountability for these crimes”, and: “I know this news will be disappointing for those who wish to rename the building.”
 
 - [ ] Supported by the document as written.
 
@@ -76,19 +76,13 @@ Also rests on: crimson-2026-wexner-100m, crimson-2026-wexner-reacts
 
 - [ ] Supported by the document as written.
 
-**6. /donors-and-community/**
-
-> The process in Harvard’s own words. Harvard’s web page on denaming proposals, which says it was last updated on 27 August 2025, lists among the points the initial review considers: “Whether there is a gift or other legal agreement that bears upon the ability to dename.” It says a submission does not go forward to full review if, among other reasons, it “is contrary to legal obligations”. It also says: “In cases where requests do not move forward to full review, the Office of the President and Provost will provide an explanation to the party or parties making the request.” The page also says that for requests that advance to a full review, a committee appointed by the dean’s office “will provide a final recommendation that the Dean either”: “Take no action”, “Dename”, or “Keep the name but contextualize it.” The Crimson reported that the Wexner proposal was turned down at the first stage and was not examined by a school committee. The page describes the process in general. The date it prints is before the Wexner proposal was filed, and it does not mention the proposal. The page’s metadata gives a modification time of 8 October 2026 and does not say what was modified. The submitters’ statement that they were given no explanation of the legal obligations is reported above . One of them, a professor, told the Crimson: “The contact I received from the President’s office didn’t explain the reasoning, it just said that it had been determined that they can’t legally dename the building”. A student who backed the proposal said that the message was a four-sentence e-mail. The sources read record no answer from Harvard to those statements.
-
-- [ ] Supported by the document as written.
-
-**7. /ghislaine-maxwell/**
+**6. /ghislaine-maxwell/**
 
 > Mr Wexner’s response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. He has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception.
 
 - [ ] Supported by the document as written.
 
-**8. /ghislaine-maxwell/**
+**7. /ghislaine-maxwell/**
 
 > His response. No response by Mr Wexner to this interview is recorded in the sources read. The Crimson’s article on the interview records none and does not say whether he was asked. His statements on other occasions are already on this site: he has said he ended the relationship in 2007 after learning of allegations against Epstein and discovering that Epstein had misappropriated funds from him, and he told the Crimson in June 2026 that he knew nothing of Epstein’s criminal activity and was a “victim” of Epstein’s deception. They are set out at Donors and community . Harvard’s 2020 report does not mention him.
 

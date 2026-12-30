@@ -85,7 +85,7 @@ Also rests on: crimson-2023-nowak-chomsky
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (6)
+## Sentences on the site that cite this source (5)
 
 **1. /before-2008/**
 
@@ -105,19 +105,13 @@ Also rests on: crimson-2023-nowak-chomsky
 
 - [ ] Supported by the document as written.
 
-**4. /document-releases/**
-
-> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Jeffrey Epstein despised me after I had made the deal,” he said. “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. The Crimson wrote on 3 May 2023 that he was one of two professors who “have said publicly they regret their association with Epstein.” That is the Crimson’s own sentence; it does not quote him or say when or where he said so. The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that he was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.” That is his own view, given after the Crimson’s sentence of 2023; the recording was not checked. In an earlier article, of 31 July 2006, about the charge then brought against Epstein in Florida, the Crimson reported that Dershowitz, who had been hired to defend Epstein, could not be reached for comment.
-
-- [ ] Supported by the document as written.
-
-**5. /before-2008/ (Timeline: 2006)**
+**4. /before-2008/ (Timeline: 2006)**
 
 > Charge and arrest in Florida. The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson reported on 31 July 2006 that he had been charged with soliciting prostitution under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and pleaded not guilty in August. Harvard’s 2020 report gives no day or month for the arrest: it says the Crimson reported the news of criminal charges on 31 July 2006. The Crimson’s 2020 account of the report refers to “his September 2006 arrest”; in the report, September 2006 is the month in which he was asked to withdraw as a Visiting Fellow.
 
 - [ ] Supported by the document as written.
 
-**6. /before-2008/ (Timeline: 12 September 2006)**
+**5. /before-2008/ (Timeline: 12 September 2006)**
 
 > Harvard says it is not considering returning the 2003 gift. The Crimson reported on 13 September 2006 that a Harvard spokesman had said the day before: “The University is not considering returning this gift.” Derek Bok, the interim president, wrote that he was unfamiliar with the details of the donation and stood by a 1979 letter on accepting controversial gifts. The Crimson had reported on 31 July that he could not be reached and on 4 August that he did not respond. A 2019 Crimson article says the University “refused to return” the gift; no request to return it is recorded in the sources read.
 

@@ -1312,6 +1312,7 @@ export const claims: Claim[] = [
     state: 'activity', grade: 'A2', sources: ['crimson-2019-aau', 'gazette-2019-survey-launch'],
     caveat: 'Overall response rate 36.1 percent, as the Crimson reported. The Harvard Gazette wrote on 18 April 2019 that the survey was launched at Harvard on 2 April and “remains open through April 30”, and that similar surveys were being administered at 32 additional institutions. The survey report itself was not read.',
     history: 'The Harvard Gazette’s dates for the survey were added on 30 December 2026.',
+    checked: '2026-12-30',
   },
   {
     id: 'S-05', page: '/campus-safety/', topic: 'Campus safety',

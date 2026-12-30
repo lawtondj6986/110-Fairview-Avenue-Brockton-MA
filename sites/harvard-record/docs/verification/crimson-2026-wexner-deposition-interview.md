@@ -46,7 +46,7 @@ Also rests on: crimson-2026-wexner-100m
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (5)
 
 **1. /document-releases/**
 
@@ -62,7 +62,19 @@ Also rests on: crimson-2026-wexner-100m
 
 **3. /donors-and-community/**
 
-> Wexner gave his own account of the deposition in an interview with the Crimson on 17 June 2026, published on 19 June. The Crimson describes it as “a nearly six-hour deposition”. “I didn’t know anything, I wasn’t guilty,” he said. “I was very happy to give the statement and the deposition to end it all.” He called the deposition “silly” and “a nothing burger”. He said few of the questions were asked by members of Congress, and added: “It was a photo op.” He also said: “There was no question that I was afraid they were going to ask, because there was no question that I could be afraid of, because I didn’t do anything wrong,”. The Crimson wrote that he “has long denied he knew anything about Epstein’s criminal behavior” and that in the interview he “repeated those claims and said Epstein had deceived him”. The Crimson reported that Democratic lawmakers who attended said afterwards that they doubted his account. Wexner has repeatedly denied wrongdoing and has not been charged with a crime related to Epstein. Wexner said that one member of Congress, whom he did not name, left the room about ten minutes into the questioning and did not return. After publication the Crimson added a statement from a spokesperson for a member of Congress who attended, who said the congresswoman “was in the deposition for hours — the entire morning and most of the afternoon, at least.” The two accounts differ, and this page does not choose between them.
+> Wexner gave a deposition to the House Oversight Committee in February 2026. The Crimson reports that he testified he had been “duped” by Epstein, and that Democratic lawmakers who attended said afterwards that they doubted his account. Wexner has repeatedly denied wrongdoing and has not been charged with a crime related to Epstein.
+
+- [ ] Supported by the document as written.
+
+**4. /donors-and-community/**
+
+> Wexner gave his own account of the deposition in an interview with the Crimson on 17 June 2026, published on 19 June. The Crimson describes it as “a nearly six-hour deposition”. “I didn’t know anything, I wasn’t guilty,” he said. “I was very happy to give the statement and the deposition to end it all.” He called the deposition “silly” and “a nothing burger”. He said few of the questions were asked by members of Congress, and added: “It was a photo op.” He also said: “There was no question that I was afraid they were going to ask, because there was no question that I could be afraid of, because I didn’t do anything wrong”. The Crimson wrote that he “has long denied he knew anything about Epstein’s criminal behavior” and that in the interview he “repeated those claims and said Epstein had deceived him”.
+
+- [ ] Supported by the document as written.
+
+**5. /donors-and-community/**
+
+> Wexner said that one member of Congress, whom he did not name, left the room about ten minutes into the questioning and did not return. After publication the Crimson added a statement from a spokesperson for a member of Congress who attended, who said the congresswoman “was in the deposition for hours — the entire morning and most of the afternoon, at least.” The two accounts differ, and this page does not choose between them.
 
 - [ ] Supported by the document as written.
 

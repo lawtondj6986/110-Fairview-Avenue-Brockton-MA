@@ -37,7 +37,7 @@ Also rests on: crimson-2026-house-testimony
 
 **1. /document-releases/**
 
-> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and a list of prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources searched to 27 December 2026 record no outcome of that inquiry (latest report: 11 June 2026); the Justice Department’s own site could not be searched. A request to investigate is not a finding. The same article notes that Summers had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents.
+> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and a list of prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies, and that he had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents. A request to investigate is not a finding. The sources searched to 27 December 2026 record no outcome of that inquiry (latest report: 11 June 2026); the Justice Department’s own site could not be searched.
 
 - [ ] Supported by the document as written.
 

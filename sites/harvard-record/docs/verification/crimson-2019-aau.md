@@ -35,7 +35,7 @@ Also rests on: gazette-2019-survey-launch
 
 **1. /campus-safety/**
 
-> 2019 (Association of American Universities) 36.1 percent, as the Crimson reported. The Harvard Gazette wrote on 18 April 2019 that the survey was launched at Harvard on 2 April and “remains open through April 30”. Roughly 33 percent of all undergraduate women surveyed reported some form of nonconsensual sexual contact.
+> 2019 (Association of American Universities) 36.1 percent, as the Crimson reported. Roughly 33 percent of all undergraduate women surveyed reported some form of nonconsensual sexual contact.
 
 - [ ] Supported by the document as written.
 

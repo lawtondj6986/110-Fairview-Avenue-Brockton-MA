@@ -37,7 +37,7 @@ Also rests on: crimson-2014-ocr, ihe-2014-hls-title-ix-agreement, hm-2015-brevia
 
 **1. /campus-safety/**
 
-> The Crimson reported that the Office found that procedures the Law School adopted in September 2014 had already addressed many of the problems, and that the Office nonetheless identified “deficiencies” in both the Law School’s interim procedures and the University-wide policy. The Law School’s dean wrote that she was confident its most recently adopted procedures “comply with Title IX,” and the University said it “could and should do more.” The findings letter and the agreement are public documents. The site that hosts them refused access, and neither was read. They are listed so that a reader can find them; nothing on this page is taken from them.
+> The Crimson reported that the Office found that procedures the Law School adopted in September 2014 had already addressed many of the problems, and that the Office nonetheless identified “deficiencies” in both the Law School’s interim procedures and the University-wide policy. The Law School’s dean wrote that she was confident its most recently adopted procedures “comply with Title IX”, and the University said it “could and should do more”. The findings letter and the agreement are public documents. The site that hosts them refused access, and neither was read. They are listed so that a reader can find them; nothing on this page is taken from them.
 
 - [ ] Supported by the document as written.
 

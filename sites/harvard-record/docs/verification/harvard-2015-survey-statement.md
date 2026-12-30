@@ -10,7 +10,7 @@
 **Original:** https://www.harvard.edu/president/news-faust/2015/statement-on-the-results-of-the-sexual-conduct-survey  
 **Status:** checked 2026-12-29
 
-**Note on this source:** The President’s statement on the survey results, dated 21 September 2015 on the page and signed “Drew Faust”. It gives 31 percent where Harvard Magazine (hm-2015-aau) gives 31.2 percent for the same group. The survey report is a separate source (harvard-2015-aau-report). It does not mention Jeffrey Epstein.
+**Note on this source:** The President’s statement on the survey results, dated 21 September 2015 on the page and signed “Drew Faust”. It gives 31 percent where Harvard Magazine gives 31.2 percent for the same group. The survey report is a separate source. It does not mention Jeffrey Epstein.
 
 ## Before you start
 

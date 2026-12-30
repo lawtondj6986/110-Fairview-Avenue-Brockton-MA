@@ -65,7 +65,7 @@ Also rests on: doj-fbi-2025-07-memorandum
 
 **2. /document-releases/**
 
-> Harvard Magazine summarised the subjects as ranging “from politics to fundraising for Summers’s wife’s poetry program” to a personal subject, which this page does not repeat. This page does not reproduce the personal messages, and it does not identify anyone else referred to in them. The Crimson, in an article of 16 November 2025 about those messages, wrote: “A spokesperson for Summers said that the woman described in the exchanges was never Summers’ student, but declined to comment further for this article.” Harvard Magazine reported that in the days after his apology there were calls for his resignation, “along with commentary noting that his emails did not suggest the commission of a crime.”
+> Harvard Magazine summarised the subjects as ranging “from politics to fundraising for Summers’s wife’s poetry program” to a personal subject, which this page does not repeat. This page does not reproduce the personal messages, and it does not identify anyone else referred to in them. The Crimson, in an article of 16 November 2025 about those messages, wrote: “A spokesperson for Summers said that the woman described in the exchanges was never Summers’ student, but declined to comment further for this article.” Harvard Magazine reported that in the days after his statement of 17 November there were calls for his resignation, “along with commentary noting that his emails did not suggest the commission of a crime.”
 
 - [ ] Supported by the document as written.
 

@@ -36,7 +36,7 @@ Also rests on: crimson-2014-ocr, hm-2015-brevia-ma15, ocr-2014-letter, ocr-2014-
 
 **1. /campus-safety/**
 
-> The Crimson and Inside Higher Ed reported that the federal Office for Civil Rights announced on 30 December 2014 that it had found Harvard Law School in violation of Title IX and had entered a resolution agreement with Harvard. Neither the findings letter nor the agreement was read for this site.
+> The Crimson and Inside Higher Ed reported that the federal Office for Civil Rights announced on 30 December 2014 that it had found Harvard Law School in violation of Title IX and had entered a resolution agreement with Harvard. The Crimson reported that the Law School’s dean wrote that she was confident its most recently adopted procedures “comply with Title IX”, and that the University said it “could and should do more”. Neither the findings letter nor the agreement was read for this site.
 
 - [ ] Supported by the document as written.
 

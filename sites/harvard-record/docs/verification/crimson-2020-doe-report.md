@@ -58,7 +58,7 @@ Caveat that must travel with it: The position in October 2020. Later Crimson art
 
 **3. /harvard-reviews/**
 
-> Harvard’s reply. In an interview that the Crimson reported on 2 March 2020, President Bacow said that Harvard had appropriately disclosed its foreign gifts, contracts and grants “in a timely way” and in compliance with the law, and that the University was working on a response to the Department’s inquiry. In October 2020 the Crimson reported that a University spokesperson wrote in an email that Harvard had complied with the investigation. “Harvard has filed Section 117 reports for decades and will continue to do so. In line with the Feb. 11 request from DOE, the University has submitted updated Section 117 reports for the period 2014 to 2018, as well as its regular filings for 2019 and 2020, to date,” he wrote. The article records no reply from Harvard to the passages about Epstein in particular.
+> Harvard’s reply to the report. In October 2020 the Crimson reported that a University spokesperson wrote in an email that Harvard had complied with the investigation. “Harvard has filed Section 117 reports for decades and will continue to do so. In line with the Feb. 11 request from DOE, the University has submitted updated Section 117 reports for the period 2014 to 2018, as well as its regular filings for 2019 and 2020, to date,” he wrote. The article records no reply from Harvard to the passages about Epstein in particular.
 
 - [ ] Supported by the document as written.
 

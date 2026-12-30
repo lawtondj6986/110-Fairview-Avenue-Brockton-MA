@@ -319,7 +319,7 @@ Also rests on: harvard-2020-report, globe-2020-report
 
 **20. /harvard-reviews/**
 
-> On 1 May 2026 the Crimson published an investigation carried out with the podcast Pablo Torre Finds Out. It is based on the reporters’ review of Harvard’s internal development database. Everything in this section is that reporting. It is not a finding by Harvard.
+> On 1 May 2026 the Crimson published an investigation carried out with the podcast Pablo Torre Finds Out. It is based on the reporters’ review of Harvard’s internal development database. What follows, down to the item on Harvard Magazine, is that reporting, except where this page says it is quoting the 2020 report. It is not a finding by Harvard.
 
 - [ ] Supported by the document as written.
 

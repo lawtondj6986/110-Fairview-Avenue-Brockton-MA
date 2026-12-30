@@ -69,7 +69,7 @@ Caveat that must travel with it: The figures Harvard submitted to the Department
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (10)
+## Sentences on the site that cite this source (9)
 
 **1. /campus-safety/**
 
@@ -79,7 +79,7 @@ Caveat that must travel with it: The figures Harvard submitted to the Department
 
 **2. /campus-safety/**
 
-> There is a second source, and it is a primary one. The Department of Education publishes the statistics that institutions submit to it under the Clery Act. Its data for Harvard were read on 28 December 2026 and are set beside the Crimson’s figures in the table. They are the figures Harvard reported to the Department. The Department says of all such figures: “The crime data reported by the institutions have not been subjected to independent verification by the U.S. Department of Education. Therefore, the Department cannot vouch for the accuracy of the data reported here.” The Department’s data stop at calendar year 2024. 2025 is not yet in them.
+> There is a second source, and it is a primary one. The Department of Education publishes the statistics that institutions submit to it under the Clery Act. Its data for Harvard are set beside the Crimson’s figures in the table. They are the figures Harvard reported to the Department. The Department says of all such figures: “The crime data reported by the institutions have not been subjected to independent verification by the U.S. Department of Education. Therefore, the Department cannot vouch for the accuracy of the data reported here.” The Department’s data stop at calendar year 2024. 2025 is not yet in them.
 
 - [ ] Supported by the document as written.
 
@@ -91,41 +91,35 @@ Caveat that must travel with it: The figures Harvard submitted to the Department
 
 **4. /campus-safety/**
 
-> Stalking incidents Not given by the Crimson. The Department’s data: 6 on campus, 0 noncampus, 1 on public property 4 Not given by the Crimson. The Department’s data: 10 on campus, 0 noncampus, 0 on public property 13
+> Stalking, in the Department of Education’s data 6 + 0 + 1 = 7 4 + 0 + 0 = 4 10 + 0 + 0 = 10 Not yet in the data
 
 - [ ] Supported by the document as written.
 
 **5. /campus-safety/**
 
-> Stalking, in the Department of Education’s data 6 + 0 + 1 = 7 4 + 0 + 0 = 4 10 + 0 + 0 = 10 Not yet in the data
+> Domestic violence, in the Department of Education’s data 0 + 0 + 5 = 5 2 + 0 + 8 = 10 1 + 0 + 5 = 6 Not yet in the data
 
 - [ ] Supported by the document as written.
 
 **6. /campus-safety/**
 
-> Domestic violence, in the Department of Education’s data 0 + 0 + 5 = 5 2 + 0 + 8 = 10 1 + 0 + 5 = 6 Not yet in the data
+> The two articles also give figures for reports of domestic violence: 10 for 2023 in the 2025 article, and 10 for 2025 in the 2026 article. They give different figures for 2024, and this page prints neither, because the report’s own table could not be read. The Department’s data give the cells Harvard submitted for 2024: 1 on campus, none on noncampus property and 5 on public property, which add up to 6. By campus, they are none on campus and 4 on public property for the Cambridge Campus, and 1 on campus and 1 on public property for the Longwood Campus.
 
 - [ ] Supported by the document as written.
 
 **7. /campus-safety/**
 
-> For the figures this page prints from both sources, the numbers are the same. For rape, the Department’s cells add up to 16 for 2022, 17 for 2023 and 7 for 2024, which are the Crimson’s figures. For stalking in 2023 they add up to 4, and for domestic violence in 2023 to 10, which are again the Crimson’s figures. Each sum is this site’s arithmetic: the on-campus, noncampus and public-property cells added together. The Department’s record gives each location separately. Of the rapes on campus, its data place 13, 16 and 6 in student housing in the three years; those are a subset of the on-campus figure and are not added again. The Department’s data also give what the articles read do not: the stalking cells for 2022 and 2024, and the domestic-violence cells for 2024.
+> For the figures this page prints from both sources, the numbers are the same. For rape, the Department’s cells add up to 16 for 2022, 17 for 2023 and 7 for 2024, which are the Crimson’s figures. For stalking in 2023 they add up to 4, and for domestic violence in 2023 to 10, which are again the Crimson’s figures. Each sum is this site’s arithmetic: the on-campus, noncampus and public-property cells added together. The Department’s record gives each location separately. Of the rapes on campus, its data place 13, 16 and 6 in student housing in the three years; those are a subset of the on-campus figure and are not added again. The Department’s data also give the stalking cells for 2022 and 2024, which the articles read do not give, and the domestic-violence cells for 2024, for which the two articles give different figures.
 
 - [ ] Supported by the document as written.
 
 **8. /campus-safety/**
 
-> The two articles also give figures for reports of domestic violence: 10 for 2023 in the 2025 article, and 10 for 2025 in the 2026 article. They give different figures for 2024, and this page prints neither, because the report’s own table could not be read. The Department’s data give the cells Harvard submitted for 2024: 1 on campus, none on noncampus property and 5 on public property, which add up to 6. By campus, they are none on campus and 4 on public property for the Cambridge Campus, and 1 on campus and 1 on public property for the Longwood Campus.
-
-- [ ] Supported by the document as written.
-
-**9. /campus-safety/**
-
 > The Department’s data files go back further than the articles read for this page. The next table gives, for Harvard’s Cambridge Campus, the cells in those files for calendar years 2005 to 2024.
 
 - [ ] Supported by the document as written.
 
-**10. /campus-safety/**
+**9. /campus-safety/**
 
 > The categories changed in 2014, so the two periods are not like for like. The Department’s note reads: “Prior to the 2015 collection, Rape and Fondling statistics were combined under Sex offenses – Forcible”. In the files the combined category ends with calendar year 2013, and the separate counts of rape and fondling begin with 2014. These are counts of reports. They are not counts of incidents, and they are not findings. The Department has not verified them. A higher count can reflect more reporting. 2025 is not yet in the Department’s data. The student-housing figures are a subset of the on-campus figures. Harvard’s Longwood Campus in Boston has its own rows in the files, which are not in this table. They are not zero in every year: for example, 13 forcible sex offences on public property in 2007, and 1 rape on campus in 2014 and 1 in 2016.
 

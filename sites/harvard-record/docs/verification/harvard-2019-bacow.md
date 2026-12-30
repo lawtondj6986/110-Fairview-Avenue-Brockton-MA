@@ -68,7 +68,7 @@ Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (14)
+## Sentences on the site that cite this source (15)
 
 **1. /before-2008/**
 
@@ -126,29 +126,35 @@ Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
 **10. /harvard-reviews/**
 
+> The President wrote that the report “describes principled decision-making but also reveals institutional and individual shortcomings that must be addressed.” A separate review had found $200,937 of Epstein’s gifts unspent, and that sum was divided equally between My Life My Choice and Girls Educational Mentoring Services. The figure is in the President’s letter of May 2020; the report does not mention it. His message of 12 September 2019 had given an unspent balance of $186,000, in one current-use fund and one small endowment in the Faculty of Arts and Sciences. This page gives each figure as its source states it.
+
+- [ ] Supported by the document as written.
+
+**11. /harvard-reviews/**
+
 > What prompted it In the President’s words, “the revelations regarding Jeffrey Epstein.” He asked for the review about two weeks before his message of 12 September 2019. A House committee’s release of Epstein emails in November 2025. Widened after the Department of Justice release of 30 January 2026.
 
 - [ ] Supported by the document as written.
 
-**11. /program-for-evolutionary-dynamics/ (Timeline: 12 September 2019)**
+**12. /program-for-evolutionary-dynamics/ (Timeline: 12 September 2019)**
 
 > Harvard’s President asks for a review. President Lawrence Bacow issued a message to the Harvard community about Epstein’s relationship with the University. He wrote that he had asked two weeks earlier for a review of Epstein’s donations, that it was continuing, and that Harvard was seeking to learn more about Epstein’s appointment as a Visiting Fellow. The General Counsel’s letter of May 2020 describes the message as asking for a further review of the donations and a review of the circumstances of that appointment. The President’s own letter of May 2020 says he requested the full review “in September following a partial review of his donations to Harvard”.
 
 - [ ] Supported by the document as written.
 
-**12. /harvard-reviews/ (Timeline: 12 September 2019)**
+**13. /harvard-reviews/ (Timeline: 12 September 2019)**
 
 > The President announces a review of Epstein’s donations. President Lawrence Bacow wrote that he had asked for the review two weeks earlier and that it was continuing. He reported a $6.5 million gift in 2003, other gifts of approximately $2.4 million, no gift found after the June 2008 guilty plea, and an unspent balance of $186,000 that Harvard would redirect to organizations supporting victims.
 
 - [ ] Supported by the document as written.
 
-**13. /before-2008/ (Timeline: 2007 to 2008)**
+**14. /before-2008/ (Timeline: 2007 to 2008)**
 
 > Guilty plea of 30 June 2008; President Faust decides Harvard should take no more gifts. The report says Epstein “pleaded guilty to charges involving solicitation of minors for prostitution”, and dates the plea to 30 June 2008. It says that after taking office on 1 July 2007, and no later than November 2008, President Drew Faust learned that he planned another donation and concluded that Harvard should no longer accept gifts from him; it could not determine whether that was before or after the plea. The General Counsel’s letter dates the decision to 2008, “shortly after taking office as President”. President Lawrence Bacow wrote in September 2019 that Harvard “specifically rejected a gift from Epstein following his conviction in 2008.” The report found that no gifts were accepted after the conviction.
 
 - [ ] Supported by the document as written.
 
-**14. /comparison/ (What was done with the money; Harvard)**
+**15. /comparison/ (What was done with the money; Harvard)**
 
 > In September 2006 a Harvard spokesman said: “The University is not considering returning this gift.” The President wrote in September 2019 that most of Epstein’s gifts were for current use and nearly all had been spent. A review found $200,937 unspent, and on 1 May 2020 the President wrote that it had been divided equally between two organisations that support victims of human trafficking and sexual assault. The figures are for Harvard as a whole, not for the Program alone.
 

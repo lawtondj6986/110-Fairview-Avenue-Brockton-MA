@@ -36,7 +36,7 @@ Also rests on: crimson-2019-aau
 
 **1. /campus-safety/**
 
-> 2019 (Association of American Universities) 36.1 percent, as the Crimson reported. The Harvard Gazette wrote on 18 April 2019 that the survey was launched at Harvard on 2 April and “remains open through April 30”. Roughly 33 percent of all undergraduate women surveyed reported some form of nonconsensual sexual contact.
+> The Harvard Gazette wrote on 18 April 2019 that the survey was launched at Harvard on 2 April and “remains open through April 30”. Releasing the 2019 results, Harvard’s then president wrote that “the prevalence of sexual assault at Harvard, and among the 21 institutions that also participated in 2015, persists at the same level. This is profoundly disturbing. We must do better.” He wrote that, according to the survey, “more than 80 percent of incidents of sexual assault involved alcohol, and more than 75 percent of the incidents involved an offender who was a fellow student”, and that two thirds of incidents of sexual assault experienced by undergraduates took place in on-campus housing.
 
 - [ ] Supported by the document as written.
 

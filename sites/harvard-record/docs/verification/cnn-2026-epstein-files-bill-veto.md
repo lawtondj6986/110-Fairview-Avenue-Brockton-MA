@@ -37,13 +37,13 @@ Also rests on: cnn-2026-second-epstein-law-analysis
 
 **1. /document-releases/**
 
-> The sources checked do not include the text of the law enacted in December 2026. CNN gives its name as the Epstein Files Transparency Act II and reported, in an article it labels analysis, that under it members of Congress must be given access to the unredacted files within seven days of a request, and that the Justice Department has 30 days to release documents that members say were unnecessarily redacted or withheld, or to justify withholding them. That is CNN’s description, not the law’s text. It gives no date for a general public release. Neither CNN article mentions Harvard.
+> CNN gives the name of the law enacted in December 2026 as the Epstein Files Transparency Act II. In an article it labels analysis, CNN reported that under the law members of Congress must be given access to the unredacted files within seven days of a request, and that the Justice Department has 30 days to release documents that members say were unnecessarily redacted or withheld, or to justify withholding them. That is CNN’s description, not the text of the law, which this site has not read.
 
 - [ ] Supported by the document as written.
 
 **2. /document-releases/**
 
-> CNN gives the name of the law enacted in December 2026 as the Epstein Files Transparency Act II. In an article it labels analysis, CNN reported that under the law members of Congress must be given access to the unredacted files within seven days of a request, and that the Justice Department has 30 days to release documents that members say were unnecessarily redacted or withheld, or to justify withholding them. That is CNN’s description, not the text of the law, which this site has not read.
+> The sources checked do not include the text of the law enacted in December 2026, and they report no public release of documents under it. What news outlets reported about the law is set out above , as those outlets’ descriptions and not the law’s text; none of the articles cited there mentions Harvard.
 
 - [ ] Supported by the document as written.
 

@@ -65,7 +65,7 @@ export const toCsv = (header: string[], rows: unknown[][]): string =>
  *   response    for a row about a person or body in the named index, the address of that entry on /named/,
  *               where the response is printed; several addresses are separated by a space; empty otherwise
  *   state       the evidence state recorded for the row (intent, activity, verified, none)
- *   checked     the date the row was last compared with every source it cites, or "not yet checked"
+ *   checked     the date the row was last compared with every source it cites that was read for this site, or "not yet checked"
  *               (this column read "pending" before 28 December 2026)
  *   gradeNote   a word the site prints after the grade, such as "transcript"; empty for most rows
  *   pending     "true" where the row has no check date, otherwise "false"

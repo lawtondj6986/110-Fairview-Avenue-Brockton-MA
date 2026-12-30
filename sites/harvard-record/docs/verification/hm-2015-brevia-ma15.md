@@ -42,7 +42,7 @@ Also rests on: crimson-2014-ocr, ihe-2014-hls-title-ix-agreement, ocr-2014-lette
 
 **2. /campus-safety/**
 
-> The reports differ on the date of the agreement. The Crimson says the agreement “was reached Dec. 23” and was announced on 30 December. Harvard Magazine says the Office and the Law School “entered into a resolution agreement” “On December 30”. We could not read the agreement, and we do not resolve the difference.
+> The reports differ on the date of the agreement. The Crimson says the agreement “was reached Dec. 23” and was announced on 30 December. Harvard Magazine says the Office and the Law School “entered into a resolution agreement” “On December 30”. This page does not resolve the difference.
 
 - [ ] Supported by the document as written.
 

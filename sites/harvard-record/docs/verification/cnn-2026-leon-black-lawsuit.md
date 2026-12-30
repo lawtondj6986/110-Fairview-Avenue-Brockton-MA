@@ -46,17 +46,11 @@ Also rests on: cnn-2023-leon-black-usvi-settlement
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (1)
 
 **1. /document-releases/**
 
-> CNN reported on 3 September 2026 that Black had sued the committee to try to block it from obtaining his non-disclosure agreements and his testimony, and that he did not appear for a deposition scheduled for that day. CNN reported that his attorneys wrote to the committee: “Congress is not entitled to subpoena documents from a private citizen on the inchoate hope that something useful might show up”, and that they argue in the lawsuit that the subpoenas are “invalid.” The committee’s chair, Representative James Comer, criticised the lawsuit.
-
-- [ ] Supported by the document as written.
-
-**2. /document-releases/**
-
-> His lawyers called the contempt action “an outrageous action that ignores the facts and the truth about Mr. Black” and said he “feels terrible for Epstein’s victims”, “regrets ever doing business with Epstein” and “had no knowledge of any of Epstein’s heinous conduct”. CNN reported that they also said he had provided the committee “with the only confidentiality agreement that Jeffrey Epstein knew about”. CNN reported on 3 September 2026 that his attorneys wrote, in a statement announcing his lawsuit: “We want to reiterate that Mr. Black had no awareness of the criminal activities that led to Epstein’s arrest in 2019.” CNN reported on 4 August 2023 that his spokesman said: “As publicly reported, Mr. Black engaged and made payments to Jeffrey Epstein for legitimate financial advisory services, which based on everything now known, he very much regrets,” and, of a settlement with the government of the U.S. Virgin Islands: “There is no suggestion in the USVI settlement that Mr. Black was aware of or participated in any misconduct.”
+> CNN reported on 3 September 2026 that Black had sued the committee to try to block it from obtaining his non-disclosure agreements and his testimony, and that he did not appear for a deposition scheduled for that day. CNN reported that his attorneys wrote to the committee: “Congress is not entitled to subpoena documents from a private citizen on the inchoate hope that something useful might show up”, and that they argue in the lawsuit that the subpoenas are “invalid.” The committee’s chair, Representative James Comer, criticised the lawsuit. CNN reported that his attorneys wrote, in a statement announcing the lawsuit: “We want to reiterate that Mr. Black had no awareness of the criminal activities that led to Epstein’s arrest in 2019.”
 
 - [ ] Supported by the document as written.
 

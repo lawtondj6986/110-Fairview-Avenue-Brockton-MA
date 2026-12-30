@@ -114,7 +114,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **3. /document-releases/**
 
-> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and a list of prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies. The sources searched to 27 December 2026 record no outcome of that inquiry (latest report: 11 June 2026); the Justice Department’s own site could not be searched. A request to investigate is not a finding. The same article notes that Summers had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents.
+> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and a list of prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies, and that he had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents. A request to investigate is not a finding. The sources searched to 27 December 2026 record no outcome of that inquiry (latest report: 11 June 2026); the Justice Department’s own site could not be searched.
 
 - [ ] Supported by the document as written.
 
@@ -144,7 +144,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 **8. /harvard-reviews/**
 
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” That is the most recent news report of its status that we found. The latest article we read is dated 28 December 2026; it does not mention Harvard and is not cited. Of the articles cited on this site, the latest that concerns Epstein is a Guardian report, carried by AOL on 26 December 2026, which does not mention Harvard. The latest cited that reports on a matter at Harvard concerning Epstein is the Crimson’s article of 16 November 2026. A Reuters factbox, carried by AOL on 17 December 2026, mentions Harvard only in what it says of Lawrence Summers: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.” No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 15 July 2026).
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” That is the most recent news report of its status that we found. No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 15 July 2026).
 
 - [ ] Supported by the document as written.
 

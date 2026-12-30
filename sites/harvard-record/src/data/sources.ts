@@ -489,7 +489,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Cited only for the committee’s request, Mr Dershowitz’s response, and the Crimson’s statement that he was never charged with wrongdoing related to Epstein. The article also repeats a withdrawn allegation that this site does not report. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.',
+    note: 'Cited only for the committee’s request, Mr Dershowitz’s response, and the Crimson’s statement that he was never charged with wrongdoing related to Epstein. Nothing else in it is used. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.',
     checked: '2026-12-18',
   },
   'hm-2025-summers': {
@@ -1374,7 +1374,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/10/3/crime-clery-report-2024/',
     grade: 'A2',
     topic: 'Campus safety',
-    note: 'The Crimson’s reading of the annual security report for calendar year 2024. Its 2024 domestic-violence figure differs from the one in crimson-2026-hupd-report; the site prints neither.',
+    note: 'The Crimson’s reading of the annual security report for calendar year 2024. Its 2024 domestic-violence figure differs from the one in the Crimson’s article of 2 October 2026; the site prints neither.',
     checked: '2026-12-22',
   },
   'crimson-2026-hupd-report': {
@@ -3325,7 +3325,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.cnn.com/2023/08/04/business/leon-black-settles-virgin-islands-jeffrey-epstein-claims',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Read in a saved copy on 28 December 2026; the page prints “PUBLISHED Aug 4, 2023”. Does not mention Harvard. Cited only for the statement of Mr Black’s spokesman. The settlement the article reports is not otherwise set out on this site, and the allegations in lawsuits that the article mentions, which it says he has denied, are not repeated here.',
+    note: 'Read in a saved copy on 28 December 2026; the page prints “PUBLISHED Aug 4, 2023”. Does not mention Harvard. Cited only for the statement of Mr Black’s spokesman. Nothing else in it is used.',
     checked: '2026-12-28',
   },
   'tech-2019-08-21-media-lab-departures': {
@@ -3519,7 +3519,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.aol.com/articles/billionaire-leon-black-expected-testify-100010000.html',
     grade: 'A2',
     topic: 'Donors',
-    note: 'A CBS News report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it, and the page shows an update the same day; CBS News’s own page was not read. Cited for Mr Black’s words in his opening statement to the committee, as it quotes them, for what it says he said about when and why he began paying Epstein, and, from 29 December 2026, for what it reports two of his attorneys said and for its sentence on who conducted an internal investigation at Apollo and what the investigators wrote of his belief. The statement itself, the attorney’s letter and the investigation’s report were not read. The article’s passage on personal matters is not used. The article does not mention his gifts to Harvard or MIT; its one mention of Harvard is in another person’s title. Nothing else in it is used. The uses added on 29 December 2026 were compared with the saved text, in a separate pass, on that date.',
+    note: 'A CBS News report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it, and the page shows an update the same day; CBS News’s own page was not read. Cited for Mr Black’s words in his opening statement to the committee, as it quotes them, for what it says he said about when and why he began paying Epstein, and, from 29 December 2026, for what it reports two of his attorneys said and for its sentence on who conducted an internal investigation at Apollo and what the investigators wrote of his belief. The statement itself, the attorney’s letter and the investigation’s report were not read. The article does not mention his gifts to Harvard or MIT; its one mention of Harvard is in another person’s title. Nothing else in it is used. The uses added on 29 December 2026 were compared with the saved text, in a separate pass, on that date.',
     checked: '2026-12-28',
     copyOn: 'AOL',
   },
@@ -3632,7 +3632,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvard.edu/president/news-faust/2015/statement-on-the-results-of-the-sexual-conduct-survey',
     grade: 'A1',
     topic: 'Campus safety',
-    note: 'The President’s statement on the survey results, dated 21 September 2015 on the page and signed “Drew Faust”. It gives 31 percent where Harvard Magazine (hm-2015-aau) gives 31.2 percent for the same group. The survey report is a separate source (harvard-2015-aau-report). It does not mention Jeffrey Epstein.',
+    note: 'The President’s statement on the survey results, dated 21 September 2015 on the page and signed “Drew Faust”. It gives 31 percent where Harvard Magazine gives 31.2 percent for the same group. The survey report is a separate source. It does not mention Jeffrey Epstein.',
     checked: '2026-12-29',
   },
   'harvard-2015-aau-report': {
