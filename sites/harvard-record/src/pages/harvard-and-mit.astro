@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+import Cite from '../components/Cite.astro';
+import Callout from '../components/Callout.astro';
+import { bothItems, bothNotFound } from '../data/harvard-and-mit';
+
+const groups = [
+  { id: 'people', title: 'People a source names with both', intro: 'Two matters in which one source names a person and both institutions. One of the two was already in the ledger.' },
+  { id: 'money', title: 'Statements about money that name both', intro: 'Three statements. None of them reports a gift that went to both institutions, and none reports another donor giving to both.' },
+  { id: 'timing', title: 'What sources say about the two reviews and responses', intro: 'Five items, from six news reports, that mention what was happening at one institution while reporting on the other. Most are statements of timing and sequence; one (J-06) also gives a magazine’s one-line summary of MIT’s report. None compares how the reviews were done, who was disciplined, the sums given away or the policies changed.' },
+  { id: 'general', title: 'General statements that name both', intro: 'Statements that name both institutions without naming a person or an event at either.' },
+] as const;
+---
+<Base
+  terms
+  termExclude={["attorney-general", "declined-to-comment"]}
+  title="Harvard and MIT in one source"
+  heading="Harvard and MIT named in the same source: what each source says, and what none says"
+  description="The matters in which a single source names both Harvard and MIT in connection with Jeffrey Epstein, each with the source’s exact words, the responses recorded and its limits. Then the kinds of statement for which no source was found."
+  eyebrow="Harvard and MIT"
+  lede="This page lists the matters in which one source, by itself, names both Harvard and MIT in connection with Jeffrey Epstein. It gives each source’s exact words, the responses recorded, and what the source does not say. It then lists what no source read for this site says."
+  reviewed="2026-12-29"
+  published="2026-12-29"
+  basis="Harvard’s 2020 report, read in full; reporting by the Harvard Crimson, Harvard Magazine, the Boston Globe, CNN and The Tech; two letters from a member of Congress; the Justice Department’s transcript of an interview. MIT’s 2020 report itself was not read"
+>
+  <Callout title="What this page is, and what it is not" plain>
+    <p>
+      Every item here rests on a single source that names both institutions in the same matter, and its words are
+      printed. The page does not place a statement about Harvard from one source beside a statement about MIT from
+      another: the <a href="/comparison/">comparison page</a> sets the two records side by side and says where each
+      cell comes from, and that is a comparison of records, not a statement that they belong together.
+    </p>
+    <p>
+      Nothing on this page says that the two institutions acted together, or that a person named with one had
+      dealings with the other, beyond what the quoted source itself states. Appearing on this page is not a finding
+      of wrongdoing. A row written for this page that has not yet had a second, separate read is marked pending
+      check in the ledger.
+    </p>
+  </Callout>
+
+  <h2 id="summary">Summary</h2>
+  <ul>
+    <li>Harvard’s 2020 report mentions MIT in one place: a footnote about one researcher, which cites MIT’s 2020 report.<Cite id="harvard-2020-report" loc="p. 20, footnote 14" /></li>
+    <li>The other statements found are news reports that mention one institution while reporting on the other, two sentences of background, a list in two congressional letters, Epstein’s own words of 2008 as a newspaper reports them, and two questions put in an interview.</li>
+    <li>We found no source that says the two institutions coordinated, consulted each other or shared information about Epstein. The full list of what was not found is <a href="#not-found">below</a>.</li>
+  </ul>
+
+  {groups.map((g) => (
+    <>
+      <h2 id={g.id}>{g.title}</h2>
+      <p>{g.intro}</p>
+      {bothItems.filter((i) => i.group === g.id).map((i) => (
+        <section id={i.row} class="both-item">
+          <h3>{i.heading}</h3>
+          <p><Fragment set:html={i.statement} />{i.cites.map((c) => <Cite id={c.id} loc={c.loc} />)}</p>
+          <p>The source’s words:</p>
+          {i.passage.map((q) => <blockquote><p>{q}</p></blockquote>)}
+          <p>Responses. <Fragment set:html={i.responses} /></p>
+          <p>Limit of the source. <Fragment set:html={i.limit} /></p>
+          <p>Ledger row <a class="row-id" href={`/ledger/#${i.row}`}>{i.row}</a></p>
+        </section>
+      ))}
+    </>
+  ))}
+
+  <h2 id="not-found">What no source read says</h2>
+  <p>
+    Each line is limited to the sources read for this site. A line that says nothing was found does not say that the
+    thing did not happen.
+  </p>
+  <ul>
+    {bothNotFound.map((t) => <li>{t}</li>)}
+  </ul>
+
+  <h2 id="limits">Sources not read</h2>
+  <p>
+    MIT’s 2020 report by the law firm Goodwin Procter was not read for this site: the address that Harvard’s footnote
+    gives for it could not be opened. What this site says about it comes from MIT’s news release and FAQ, and from
+    the newspapers and the footnote that quote or cite it.<Cite id="mit-2020-report" /><Cite id="mit-2020-faq" />
+    Also not read: the tax filings of Epstein’s foundations; later news reports about the researcher of the footnote; the emails and other
+    documents that the newspapers cited here describe; and a number of news pages that refused to open. A statement
+    on this page that something was not found is to be read with that list in mind.
+  </p>
+</Base>

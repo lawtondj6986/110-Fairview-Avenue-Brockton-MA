@@ -4,6 +4,7 @@
  */
 import { ped, hms, reviews, before2008 } from '../data/timelines';
 import { comparison } from '../data/comparison';
+import { bothItems } from '../data/harvard-and-mit';
 
 const pageFiles = import.meta.glob('../pages/*.astro', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
@@ -15,6 +16,7 @@ const titles: Record<string, string> = {
   '/dna-genetics/': 'The DNA and genetics record',
   '/campus-safety/': 'Campus safety and sexual misconduct',
   '/comparison/': 'Cross-institutional comparison',
+  '/harvard-and-mit/': 'Harvard and MIT named in the same source',
   '/harvard-reviews/': 'Harvard’s reviews of its Epstein connections',
   '/before-2008/': 'Before the conviction: 1992 to 2008',
   '/document-releases/': 'The 2025–26 document releases',
@@ -42,6 +44,8 @@ export function buildUsage(): Record<string, Usage[]> {
   reviews.forEach((e) => e.cites.forEach((c) => add(c.id, '/harvard-reviews/')));
   before2008.forEach((e) => e.cites.forEach((c) => add(c.id, '/before-2008/')));
   comparison.rows.forEach((r) => r.cells.forEach((c) => c.cites.forEach((id) => add(id, '/comparison/'))));
+  // The citations of this page are in its data file, not in the page's text, so they are counted here.
+  bothItems.forEach((i) => i.cites.forEach((c) => add(c.id, '/harvard-and-mit/')));
 
   return Object.fromEntries(
     Object.entries(out).map(([id, pages]) => [

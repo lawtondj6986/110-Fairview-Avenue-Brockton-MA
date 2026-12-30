@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/metro/2019/09/12/harvard-says-received-million-from-epstein/aPYi4VffmSqnXRSWO2jKtI/story.html  
 **Status:** checked 2026-12-28
 
-**Note on this source:** Date taken from the web address; the article reports the President’s message of Thursday 12 September 2019. Cited for three things only. First, the Globe’s report that “a number of scholarly papers published between 2006 and 2008” carry an acknowledgment that the Program for Evolutionary Dynamics “is sponsored by Jeffrey Epstein”; the Globe does not list the papers, and they were not read. Second, its report that a Harvard website giving the schedule of Professor George Church’s laboratory “lists a meeting with Epstein in Nowak’s office”, in a sentence whose only date is “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who else was to attend it or on what date; the website was not seen. Third, its sentences that Professor Church “has apologized for his ties to Epstein” and that Professor Nowak did not respond to requests for comment. What the article reports from emails released by a former employee of the MIT Media Lab, and about a researcher this site does not name, is not used.
+**Note on this source:** Date taken from the web address; the article reports the President’s message of Thursday 12 September 2019. Cited for four things only. First, the Globe’s report that “a number of scholarly papers published between 2006 and 2008” carry an acknowledgment that the Program for Evolutionary Dynamics “is sponsored by Jeffrey Epstein”; the Globe does not list the papers, and they were not read. Second, its report that a Harvard website giving the schedule of Professor George Church’s laboratory “lists a meeting with Epstein in Nowak’s office”, in a sentence whose only date is “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who else was to attend it or on what date; the website was not seen. Third, its sentences that Professor Church “has apologized for his ties to Epstein” and that Professor Nowak did not respond to requests for comment. Fourth, from 29 December 2026, on /harvard-and-mit/ (J-03), its two sentences that “revelations this past week at MIT have raised new questions about his involvement at Harvard” and that at MIT Epstein “talked to other wealthy people about donating to that university’s Media Lab”; these are the Globe’s own sentences and name no donor. The same use takes the article’s sentence that Harvard’s President announced that the University would expand its review. The words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date. What the article reports from emails released by a former employee of the MIT Media Lab, and about a researcher this site does not name, is not used.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### F-14 · Documented activity · graded A2
 
@@ -42,7 +42,18 @@ Caveat that must travel with it: An entry on a schedule, as the Globe described 
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### J-03 · Stated intent · graded A2
+
+> The Boston Globe wrote on 12 September 2019, in its article on the Harvard President’s message: “But revelations this past week at MIT have raised new questions about his involvement at Harvard. At MIT, Epstein not only gave money himself but also talked to other wealthy people about donating to that university’s Media Lab.”
+
+Caveat that must travel with it: The Globe’s own sentences, written before either institution’s review was finished; not a finding. They name no donor, report no gift to Harvard, and do not say that any donor gave to both institutions. The second sentence is about MIT: MIT’s news release of January 2020 says its review “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals” (M-08). About Harvard, the same article reports that its President announced that “the university would expand an ongoing probe of its Epstein ties to determine whether aside from giving money directly to Harvard, Epstein also served as a conduit for other donors.”
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (3)
 
 **1. /harvard-medical-school/**
 
@@ -53,6 +64,12 @@ Caveat that must travel with it: An entry on a schedule, as the Globe described 
 **2. /program-for-evolutionary-dynamics/**
 
 > The Program for Evolutionary Dynamics was a program within Harvard’s Faculty of Arts and Sciences, directed by Professor Martin Nowak, a professor of mathematics and of biology. The General Counsel’s cover letter says Epstein “initially funded the program in 2003 with a gift of $6.5 million”. The report says the gift “enabled Harvard and Professor Nowak to create and pay for a separate research facility for PED in a Harvard Square office building leased from a private owner”, and places the offices “in a private office building located at One Brattle Square”, where the Harvard Kennedy School leases the space and subleases offices on the sixth floor to the Program. The Boston Globe reported on 12 September 2019 that “a number of scholarly papers published between 2006 and 2008” contain, in their acknowledgments, the sentence: “The Program for Evolutionary Dynamics (PED) at Harvard University is sponsored by Jeffrey Epstein.” The Globe does not list the papers, and they were not read for this page; it wrote that Professor Nowak did not respond to requests for comment for that article.
+
+- [ ] Supported by the document as written.
+
+**3. /harvard-and-mit/ (J-03)**
+
+> In its article of 12 September 2019 on the Harvard President’s message, the Boston Globe wrote that revelations at MIT that week had raised new questions about Epstein’s involvement at Harvard, and that at MIT Epstein had talked to other wealthy people about giving to the Media Lab. The source’s words: “But revelations this past week at MIT have raised new questions about his involvement at Harvard. At MIT, Epstein not only gave money himself but also talked to other wealthy people about donating to that university’s Media Lab.”
 
 - [ ] Supported by the document as written.
 

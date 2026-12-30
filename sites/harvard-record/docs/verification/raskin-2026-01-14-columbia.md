@@ -10,7 +10,7 @@
 **Original:** https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-01-14-raskin-to-shipman-columbia-re-epstein_0.pdf  
 **Status:** checked 2026-12-28
 
-**Note on this source:** A request from the committee’s ranking minority member, signed by him alone and addressed to another university. The title given here is a description; the addressee is not named in it because she appears only as the person written to, though the web address carries her surname. A primary record of what its author asserts and requests; its assertions are not findings. Cited only for the same sentence as the letter of the same date to New York University, which names Harvard in a list of colleges to which, the letter says, Epstein donated. Harvard is named once, in that list, and the letter makes no specific allegation about it. The letter’s account of what survivors told the committee’s minority staff rests on information that cannot be checked and is not used.
+**Note on this source:** A request from the committee’s ranking minority member, signed by him alone and addressed to another university. The title given here is a description; the addressee is not named in it because she appears only as the person written to, though the web address carries her surname. A primary record of what its author asserts and requests; its assertions are not findings. Cited only for the same sentence as the letter of the same date to New York University, which names Harvard, and next to it MIT, in a list of colleges to which, the letter says, Epstein donated. Harvard is named once, in that list, and the letter makes no specific allegation about it. The letter’s account of what survivors told the committee’s minority staff rests on information that cannot be checked and is not used.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### H-53 · Stated intent · graded A1
 
@@ -33,11 +33,30 @@ Also rests on: raskin-2026-01-14-nyu
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### J-09 · Stated intent · graded A1
+
+> The list of colleges in Representative Jamie Raskin’s letters of 14 January 2026 to New York University and Columbia University begins: “dozens of colleges such as Harvard University, Massachusetts Institute of Technology (MIT)”.
+
+Caveat that must travel with it: An assertion in a minority member’s letters to other universities, not a finding of the committee. Each institution is named once in each letter, in that list, with no figure, no date and no allegation specific to either; the list continues with other colleges. The sentence is the one quoted at H-53. His letter of 17 June 2026 to Harvard (H-20) does not name MIT. No response by Harvard or MIT to the January letters was found in the sources read.
+
+Also rests on: raskin-2026-01-14-nyu
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
 
 **1. /harvard-reviews/**
 
 > Mr. Raskin’s letters of 14 January 2026 to the heads of New York University and Columbia University each say that Epstein “donated millions of dollars to dozens of colleges such as Harvard University” and others; that is an assertion in a minority member’s letters to other universities, not a finding of the committee, and Harvard is named once in each letter, in that list, with no specific allegation made about it. The letters give no figure and no dates for Harvard. Harvard’s 2020 report found that Epstein gave $9,179,000 between 1998 and 2007 and that the University accepted no gift from him after his conviction in 2008.
+
+- [ ] Supported by the document as written.
+
+**2. /harvard-and-mit/ (J-09)**
+
+> Letters of 14 January 2026 from Representative Jamie Raskin, the ranking Democrat on the House Judiciary Committee, to the heads of New York University and Columbia University each assert that Epstein donated millions of dollars to dozens of colleges, and name Harvard and MIT first in the list. The source’s words: “dozens of colleges such as Harvard University, Massachusetts Institute of Technology (MIT)”
 
 - [ ] Supported by the document as written.
 

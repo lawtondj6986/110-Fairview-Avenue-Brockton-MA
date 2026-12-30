@@ -213,7 +213,7 @@ Also rests on: mit-2020-faq, harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (30)
+## Sentences on the site that cite this source (31)
 
 **1. /comparison/**
 
@@ -329,67 +329,73 @@ Also rests on: mit-2020-faq, harvard-2020-report
 
 - [ ] Supported by the document as written.
 
-**20. /**
+**20. /harvard-and-mit/**
 
-> MIT’s news release on its 2020 review says the review found ten gifts from Epstein totalling $850,000, nine of them after the 2008 conviction; the report itself was not read for this site.
+> MIT’s 2020 report by the law firm Goodwin Procter was not read for this site: the address that Harvard’s footnote gives for it could not be opened. What this site says about it comes from MIT’s news release and FAQ, and from the newspapers and the footnote that quote or cite it. Also not read: the tax filings of Epstein’s foundations; later news reports about the researcher of the footnote; the emails and other documents that the newspapers cited here describe; and a number of news pages that refused to open. A statement on this page that something was not found is to be read with that list in mind.
 
 - [ ] Supported by the document as written.
 
 **21. /**
 
+> MIT’s news release on its 2020 review says the review found ten gifts from Epstein totalling $850,000, nine of them after the 2008 conviction; the report itself was not read for this site.
+
+- [ ] Supported by the document as written.
+
+**22. /**
+
 > Harvard’s report found that the University accepted none of Epstein’s own money after his 2008 conviction. The gifts recorded after that date came from other donors he had introduced, who told the review that the decisions and the money were their own. MIT’s news release says the review found that MIT accepted nine gifts from him after the conviction. Caveats are on the donor pathways page.
 
 - [ ] Supported by the document as written.
 
-**22. /comparison/ (Epstein’s gifts before the 2008 conviction; MIT)**
+**23. /comparison/ (Epstein’s gifts before the 2008 conviction; MIT)**
 
 > One gift of $100,000 in 2002, the earliest of ten gifts totalling $850,000.
 
 - [ ] Supported by the document as written.
 
-**23. /comparison/ (Epstein’s own money after the conviction; MIT)**
+**24. /comparison/ (Epstein’s own money after the conviction; MIT)**
 
 > Nine gifts, including $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work. The Media Lab turned down a further $25,000 in February 2019. MIT’s news release says MIT then had no policy on controversial gifts. It quotes the report as saying that three vice presidents, “acting in good faith”, decided to accept the Media Lab gifts “while trying to protect the Institute to the extent possible by insisting that such donations remain relatively small and unpublicized, so that they could not be used by Epstein to launder or ‘whitewash’ his reputation or to gain influence at MIT.” The Media Lab’s director and Professor Lloyd both apologised; Professor Lloyd disputed the review’s finding about him (see the row “Institutional finding”).
 
 - [ ] Supported by the document as written.
 
-**24. /comparison/ (Gifts from other donors; MIT)**
+**25. /comparison/ (Gifts from other donors; MIT)**
 
 > MIT’s news release says Epstein said in 2014 that he had arranged gifts of $2 million and $5 million. The release says the 2020 review “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals”, and quotes the report as finding no evidence that the money was his. In 2026 The Tech reported released emails that, in its words, “appeared to confirm” his involvement in arranging one gift and “appear to contradict” a denial about the other. That is The Tech’s reading; the emails were not read for this site. The Tech’s article of 19 February 2026 records no new comment from either donor.
 
 - [ ] Supported by the document as written.
 
-**25. /comparison/ (Access; MIT)**
+**26. /comparison/ (Access; MIT)**
 
 > Nine campus visits between 2013 and 2017, driven by the Media Lab’s director or by Professor Lloyd and unknown to MIT’s senior leadership, by MIT’s news release. Both apologised; Professor Lloyd disputed the review’s finding about him (see the row “Institutional finding”).
 
 - [ ] Supported by the document as written.
 
-**26. /comparison/ (Who inside the institution knew; MIT)**
+**27. /comparison/ (Who inside the institution knew; MIT)**
 
 > Three vice presidents knew of his gifts to the Media Lab and of his conviction from 2013. MIT’s president wrote on 10 January 2020 that “other individuals in the Media Lab and central administration warned academic and administrative leaders that taking Epstein’s donations was misguided – yet their warnings were disregarded.” Of the senior administrators he wrote in the same letter: “I am certain that they were acting in good faith”, and of all the individuals concerned: “They have all expressed deep regret for these decisions.” MIT’s news release says the review concluded that MIT’s president was not aware that the Institute was accepting donations from a convicted sex offender and had no role in approving them. The president, L. Rafael Reif, had written on 12 September 2019 that investigators had found a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd: “I apparently signed this letter on August 16, 2012, about six weeks into my presidency. Although I do not recall it, it does bear my signature.” He also wrote that “Epstein gifts were discussed at at least one of MIT’s regular senior team meetings, and I was present”, that “we could and should have asked more questions about Jeffrey Epstein”, and: “I take responsibility for those errors.” MIT’s news release of January 2020 says there is “some evidence that Epstein may have come up as a brief topic of discussion at two 2015 meetings of MIT’s senior team”, and quotes the report: “Numerous members of the Senior Team who were not part of the decision-making group on the acceptance of Epstein donations told us that, while they do not recall whether a discussion of Epstein occurred, they are confident that, if there had been a discussion of donations from a convicted ‘sex-offender’ or ‘pedophile,’ they would have remembered it.” His letter does not date the meeting it mentions. The release also quotes the report on the 2012 letter: “There is no evidence that President Reif, or anyone else involved in sending the Presidential Acknowledgement letter in 2012, had any knowledge that Epstein had a criminal record or was controversial in any way”. In remarks prepared for the faculty meeting of 18 September 2019 he said of the 2012 letter: “I did not recognize the name, and I sign many standard thank-you letters every week.” Of the last of his letters to the community he said that readers had understood him “to be trying to distance myself from responsibility for the events and decisions involved”, and: “I especially regret that, since it is the opposite of what I intended.” MIT News, which is MIT’s own news office, wrote on 10 February 2022 that “an independent review of the matter concluded that Reif was not involved in approving MIT’s decision to accept the Epstein donations.”
 
 - [ ] Supported by the document as written.
 
-**27. /comparison/ (How the 2020 review was carried out; MIT)**
+**28. /comparison/ (How the 2020 review was carried out; MIT)**
 
 > By the law firm Goodwin Procter, retained by MIT’s general counsel. The firm reported to the president and to the Executive Committee of the MIT Corporation. MIT’s news release says the 61-page report “draws upon 73 interviews with 59 individuals, as well as a review of more than 610,000 emails and documents”. MIT’s FAQ says the firm “has worked with the Institute in the past”, that the Executive Committee also engaged a second firm, Paul Weiss, with “no prior relationship with MIT”, and that the president recused himself from the committee’s oversight of the fact-finding. Harvard’s report counts pages and MIT’s release counts emails and documents, so the two figures are not like for like.
 
 - [ ] Supported by the document as written.
 
-**28. /comparison/ (Institutional finding; MIT)**
+**29. /comparison/ (Institutional finding; MIT)**
 
 > No senior team member violated any law or MIT policy or acted for personal gain; certain members made “significant mistakes of judgment”. These are the report’s words as MIT’s news release quotes them. The release says the report concluded that Professor Lloyd “purposefully failed to inform MIT” that Epstein, a convicted sex offender, was the source of the 2012 gifts. Professor Lloyd disputed that in January 2020: The Tech and Inside Higher Ed reported that he wrote that the accusation that he hid Epstein’s identity from MIT was “completely false”, and that MIT “knew that the donor was Epstein and fully approved the donation with this knowledge”. The lawyers who led the investigation replied that they were “fully confident the findings in the Report are consistent with the evidence and information that we collected”. In December 2020 a majority of a faculty panel found that he violated two policies over the 2012 gifts by failing to tell MIT that Epstein was a convicted sex offender; a minority could not conclude either way. The panel did not find that he tried to circumvent MIT’s vetting or sought to conceal the donor’s name.
 
 - [ ] Supported by the document as written.
 
-**29. /comparison/ (Institutional response; MIT)**
+**30. /comparison/ (Institutional response; MIT)**
 
 > Joi Ito, the Media Lab’s director, resigned on 7 September 2019 “as Director of the Media Lab and as a professor and employee of the Institute”, in President Reif’s words. The Tech reported on 26 September 2019 that President Reif said in an interview that the investigation MIT had commissioned from the law firm Goodwin Procter was expected to take about six weeks; The Tech wrote in the same article that the firm declined its request for comment. In the same interview President Reif said: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.” President Reif wrote on 10 January 2020 that he had placed a senior faculty member, whom his letter does not name, on leave; MIT’s news release of that day names Professor Lloyd and calls it paid administrative leave. The Tech reported on 13 February 2020 that the head of the physics department had suspended Professor Lloyd’s secondary appointment in physics until a final decision, quoting an email of 4 February; the sources read do not say whether it was restored. In December 2020 he was given five years of restrictions and required to take professional-conduct training before resuming teaching. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022”; the same article dates his leave to “Fall 2019”, where MIT’s documents give 10 January 2020. That article records no comment from him. Mr Ito and Professor Lloyd both apologised to survivors. As of 11 February 2026, MIT’s president, Sally Kornbluth, told The Tech that the administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”; she said it was “premature to say how we’re going to proceed”. The sources read report no later decision by MIT on a new review.
 
 - [ ] Supported by the document as written.
 
-**30. /comparison/ (What this column rests on; MIT)**
+**31. /comparison/ (What this column rests on; MIT)**
 
 > Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters and remarks of 2019 and 2020 and MIT’s announcements, as published by MIT News; the Provost’s letter of December 2020; letters of 2020, 2021 and 2022 on gift acceptance, on MIT’s organization chart site; and the 2022 report of MIT’s working group on campus visitors. Professor Lloyd’s reply is read through The Tech and Inside Higher Ed; his own January 2020 post was not read. President Kornbluth’s 2026 remarks are read through The Tech.
 

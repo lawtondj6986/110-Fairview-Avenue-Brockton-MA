@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2025/9/10/epstein-birthday-album/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Date taken from the web address; the article says the album was released “on Monday”. Used only for the fact of the release, for the Crimson’s statement about which faculty members were listed as contributors, and for the responses it records. This site does not describe the content of any entry in the album.
+**Note on this source:** Date taken from the web address; the article says the album was released “on Monday”. Used only for the fact of the release, for the Crimson’s statement about which faculty members were listed as contributors, and for the responses it records. This site does not describe the content of any entry in the album. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-11) for one sentence of background that names Harvard and MIT together. Only the second half of that sentence is quoted; that use was compared with the text read, in a separate pass, on 29 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### N-23 · Documented activity · graded A2
 
@@ -31,7 +31,20 @@ Caveat that must travel with it: The headline says the notes were “Apparently 
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### J-11 · Stated intent · graded A2
+
+> Harvard Magazine wrote on 27 February 2026, of the years in which Epstein visited the Program’s offices: “During that time, he cultivated friendships and attended dinners with Harvard and MIT professors and others.” The Crimson wrote on 10 September 2025 that Epstein “frequently associated with Harvard and MIT scientists and made major donations to their programs.”
+
+Caveat that must travel with it: Each is one sentence of background in an article about something else. Neither names a person, a dinner, a date or a gift, and neither gives its basis. The Crimson’s words are the second half of a longer sentence. Neither says anything about a relation between the two institutions.
+
+Also rests on: hm-2026-nowak
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (3)
 
 **1. /document-releases/**
 
@@ -42,6 +55,12 @@ Caveat that must travel with it: The headline says the notes were “Apparently 
 **2. /ghislaine-maxwell/**
 
 > The album was released by a House committee in September 2025. What this site says about that release, and about which faculty members the Crimson reported as listed, is at document releases . Contributing to a birthday album is not evidence of wrongdoing, and this site does not describe any entry.
+
+- [ ] Supported by the document as written.
+
+**3. /harvard-and-mit/ (J-11)**
+
+> Harvard Magazine wrote on 27 February 2026, of the years in which Epstein visited the Program’s offices, that he attended dinners with professors of both institutions. The Crimson wrote on 10 September 2025, in the words quoted below, of his dealings with scientists of both and his gifts to their programs. The source’s words: “During that time, he cultivated friendships and attended dinners with Harvard and MIT professors and others.” “frequently associated with Harvard and MIT scientists and made major donations to their programs.”
 
 - [ ] Supported by the document as written.
 

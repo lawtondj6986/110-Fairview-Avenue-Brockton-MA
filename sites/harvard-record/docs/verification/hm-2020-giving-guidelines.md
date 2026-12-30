@@ -10,7 +10,7 @@
 **Original:** https://www.harvardmagazine.com/2020/02/news-briefs-professor-arrested-grad-student-union  
 **Status:** checked 2026-12-23
 
-**Note on this source:** News Briefs for the March–April 2020 issue, posted on 7 February 2020 according to the page’s metadata and its printed date. The page carries three items; the one cited is headed “Giving Guidelines” and is signed by John S. Rosenberg, who also signed the first, and the third is signed by another writer. It reports a conversation with President Bacow in December 2019. The statements cited are the magazine’s account of what he said, not direct quotations of him. The other items on the page concern other matters and are not used.
+**Note on this source:** News Briefs for the March–April 2020 issue, posted on 7 February 2020 according to the page’s metadata and its printed date. The page carries three items; the one cited is headed “Giving Guidelines” and is signed by John S. Rosenberg, who also signed the first, and the third is signed by another writer. It reports a conversation with President Bacow in December 2019. The statements cited are the magazine’s account of what he said, not direct quotations of him. The other items on the page concern other matters and are not used. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-06) for the item’s sentences on peer institutions and on MIT’s report; the vice president it names is described there by his office; that use was compared with the text read, in a separate pass, on 29 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### H-51 · Stated intent · graded A2
 
@@ -31,11 +31,28 @@ Caveat that must travel with it: The magazine’s account of what he said, not d
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### J-06 · Documented activity · graded A2
+
+> Harvard Magazine wrote, in a brief on Harvard’s review of its gift policy posted on 7 February 2020, that “Comparable concerns have arisen at peer institutions, where such conversations are also under way”, that Harvard’s vice president for alumni affairs and development “is consulting with his counterparts elsewhere”, and: “The MIT report, released in January, documented policy loopholes, efforts to conceal the source of gifts, and errors of execution in accepting the monies.”
+
+Caveat that must travel with it: The magazine’s words. The words “his counterparts elsewhere” name no institution: the brief does not say that Harvard consulted MIT. The same sentence of the brief names an outside investigation at another university on a matter that does not concern Epstein. The last sentence quoted is the magazine’s one-line summary of MIT’s report, which was not read for this site; MIT’s news release says its review found that no member of the senior team violated any law or breached any MIT policy (M-07). The rest of the brief is at H-51.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
 
 **1. /harvard-reviews/**
 
 > December: the President on the gift policy review. Harvard Magazine reported, in a brief posted on 7 February 2020 for its issue of March and April 2020, that the University “is conducting a broad review of its gifts policy”, and described what President Bacow had said about it in a conversation in December 2019. The magazine wrote that the result “is intended by the end of the academic year to be a written policy for the entire community, made public”, and added of the policy then in force: “as the current gift policy is not”. It reported him as saying that “Harvard does not accept anonymously any gift that it would be embarrassed to accept publicly”, and that he expected that to be spelled out. These are the magazine’s words for what he said, not direct quotations of him. What the Crimson and Harvard Magazine later reported about a gift policy guide released in 2020 is set out below . This site has not compared that guide with what the President described.
+
+- [ ] Supported by the document as written.
+
+**2. /harvard-and-mit/ (J-06)**
+
+> In a brief on Harvard’s review of its gift policy, posted on 7 February 2020, Harvard Magazine wrote that Harvard’s vice president for alumni affairs and development “is consulting with his counterparts elsewhere”, and gave MIT’s report as one of two recent outside investigations at other universities. The source’s words: “Comparable concerns have arisen at peer institutions, where such conversations are also under way” “on the handling of gifts from Epstein, after his conviction as a sex offender, principally to MIT’s Media Lab.” “The MIT report, released in January, documented policy loopholes, efforts to conceal the source of gifts, and errors of execution in accepting the monies.”
 
 - [ ] Supported by the document as written.
 

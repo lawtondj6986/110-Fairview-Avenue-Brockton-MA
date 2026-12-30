@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019.
+**Note on this source:** Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for its paragraph on MIT; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (5)
+## Ledger claims resting on this source (6)
 
 ### B-22 · Documented activity · graded A2
 
@@ -83,7 +83,20 @@ Also rests on: crimson-2003-mogul-donor, crimson-2018-epstein-ties, crimson-2019
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+### J-04 · Documented activity · graded A2
+
+> Two Crimson articles on Harvard’s review of Epstein’s gifts each carry a paragraph on MIT. The article of 12 September 2019 says: “Just up the river from Harvard, MIT has also been grappling with their ties to Epstein.” The article of 20 September 2019 says: “MIT has also faced criticism over their connections to Epstein.”
+
+Caveat that must travel with it: Statements of what was happening at each institution in the same weeks. Both paragraphs go on to report the letter of MIT’s president about a 2012 letter of thanks to Epstein and the resignation of the Media Lab’s director; his words about the 2012 letter are at M-17 and M-26, and his letter on the resignation is at M-16. “Grappling” and “faced criticism” are the Crimson’s words. Neither article says that the two institutions were in contact.
+
+Also rests on: crimson-2019-ogc-review
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (8)
 
 **1. /before-2008/**
 
@@ -124,6 +137,12 @@ Also rests on: crimson-2003-mogul-donor, crimson-2018-epstein-ties, crimson-2019
 **7. /before-2008/ (Timeline: 12 September 2006)**
 
 > Harvard says it is not considering returning the 2003 gift. The Crimson reported on 13 September 2006 that a Harvard spokesman had said the day before: “The University is not considering returning this gift.” Derek Bok, the interim president, wrote that he was unfamiliar with the details of the donation and stood by a 1979 letter on accepting controversial gifts. The Crimson had reported on 31 July that he could not be reached and on 4 August that he did not respond. A 2019 Crimson article says the University “refused to return” the gift; no request to return it is recorded in the sources read.
+
+- [ ] Supported by the document as written.
+
+**8. /harvard-and-mit/ (J-04)**
+
+> Two Crimson articles on Harvard’s review, of 12 and 20 September 2019, each carry a paragraph on MIT (the last paragraph of the second article): its president’s letter about a 2012 letter of thanks to Epstein, and the resignation of the Media Lab’s director. The source’s words: “Just up the river from Harvard, MIT has also been grappling with their ties to Epstein.” “MIT has also faced criticism over their connections to Epstein.”
 
 - [ ] Supported by the document as written.
 

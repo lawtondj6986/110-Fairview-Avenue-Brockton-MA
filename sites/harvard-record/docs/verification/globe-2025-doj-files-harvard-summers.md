@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/2025/12/23/metro/doj-files-further-tie-jeffrey-epstein-harvard-university-former-president-larry-summers/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Date taken from the web address. Used for one statement, drawn from Justice Department documents, that Epstein named an alternate executor two years before 2014, and for the reply of Mr Summers’s spokesperson.
+**Note on this source:** Date taken from the web address. Used for two statements. First, one drawn from Justice Department documents, that Epstein named an alternate executor two years before 2014, with the reply of Mr Summers’s spokesperson. Second, from 29 December 2026, on /harvard-and-mit/ (J-10), Epstein’s own words of 2008 about what his foundation had supported, as the Globe quotes them; that use was compared with the text read, in a separate pass, on 29 December 2026. The page’s title element reads “New DOJ files further tie Epstein to Harvard, Larry Summers”; the headline printed on the page is the one given here.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### P-24 · Documented activity · graded A2
 
@@ -31,11 +31,28 @@ Caveat that must travel with it: An act by Epstein. The article records no comme
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+### J-10 · Stated intent · graded A2
+
+> The Boston Globe reported on 23 December 2025, from Justice Department files, that “While negotiating his plea deal in Florida in 2008, Epstein mentioned funding grants at Harvard”, and quoted him as saying of what his Florida Science Foundation had supported: “There is a full program of Evolutionary Dynamics, Neuro Science Institute of California, the Physics Institute, MIT,”.
+
+Caveat that must travel with it: Epstein’s own statement about his own giving, made while negotiating a plea, as the Globe reports it from a document not read for this site. The Globe does not test it. It gives no amounts and is not a record of any gift. The passage records no comment by Harvard or MIT on it. What each institution’s own documents record of his gifts is on the comparison page.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
 
 **1. /donors-and-community/**
 
 > The Boston Globe reported on 23 December 2025, from the Justice Department files, that Epstein “had named Andrew Farkas, a Harvard graduate and chair of the Hasty Pudding Institute, as an alternate executor” of his will, two years before he named Lawrence Summers in 2014. The Globe carried the reply of a spokesperson for Summers: “Mr. Summers had absolutely no knowledge that he was included in an early version of Epstein’s will and had no involvement in his financial matters or the administration of his estate.” The Globe attributes the 2014 naming to an email written by a Manhattan prosecutor. The Globe’s article records no comment from Farkas on the point. It does not say that he knew of it or that he ever acted as executor. Naming an executor is an act of the person who makes the will. The article is dated 23 December 2025, and the sources checked record no later comment from him on the point.
+
+- [ ] Supported by the document as written.
+
+**2. /harvard-and-mit/ (J-10)**
+
+> The Boston Globe reported on 23 December 2025, from Justice Department files, that while negotiating his plea agreement in Florida in 2008 Epstein mentioned funding grants at Harvard and listed what he said his Florida Science Foundation had supported. The source’s words: “While negotiating his plea deal in Florida in 2008, Epstein mentioned funding grants at Harvard.” ““There is a full program of Evolutionary Dynamics, Neuro Science Institute of California, the Physics Institute, MIT,” Epstein said.”
 
 - [ ] Supported by the document as written.
 

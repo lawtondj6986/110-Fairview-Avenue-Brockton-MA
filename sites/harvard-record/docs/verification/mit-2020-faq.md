@@ -98,7 +98,7 @@ Also rests on: mit-2020-report, harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+## Sentences on the site that cite this source (8)
 
 **1. /comparison/**
 
@@ -124,19 +124,25 @@ Also rests on: mit-2020-report, harvard-2020-report
 
 - [ ] Supported by the document as written.
 
-**5. /comparison/ (How the 2020 review was carried out; MIT)**
+**5. /harvard-and-mit/**
+
+> MIT’s 2020 report by the law firm Goodwin Procter was not read for this site: the address that Harvard’s footnote gives for it could not be opened. What this site says about it comes from MIT’s news release and FAQ, and from the newspapers and the footnote that quote or cite it. Also not read: the tax filings of Epstein’s foundations; later news reports about the researcher of the footnote; the emails and other documents that the newspapers cited here describe; and a number of news pages that refused to open. A statement on this page that something was not found is to be read with that list in mind.
+
+- [ ] Supported by the document as written.
+
+**6. /comparison/ (How the 2020 review was carried out; MIT)**
 
 > By the law firm Goodwin Procter, retained by MIT’s general counsel. The firm reported to the president and to the Executive Committee of the MIT Corporation. MIT’s news release says the 61-page report “draws upon 73 interviews with 59 individuals, as well as a review of more than 610,000 emails and documents”. MIT’s FAQ says the firm “has worked with the Institute in the past”, that the Executive Committee also engaged a second firm, Paul Weiss, with “no prior relationship with MIT”, and that the president recused himself from the committee’s oversight of the fact-finding. Harvard’s report counts pages and MIT’s release counts emails and documents, so the two figures are not like for like.
 
 - [ ] Supported by the document as written.
 
-**6. /comparison/ (What was done with the money; MIT)**
+**7. /comparison/ (What was done with the money; MIT)**
 
 > President Reif wrote on 22 August 2019: “we will commit an amount equal to the funds MIT received from any Epstein foundation to an appropriate charity that benefits his victims or other victims of sexual abuse.” He then put the total at approximately $800,000; the review found $850,000. On 27 January 2020 MIT announced that it had selected four nonprofits “to receive gifts totaling $850,000”. MIT’s review of the year, published on 22 December 2020, says: “MIT subsequently made donations totaling $850,000 to nonprofits supporting survivors of sexual abuse”.
 
 - [ ] Supported by the document as written.
 
-**7. /comparison/ (What this column rests on; MIT)**
+**8. /comparison/ (What this column rests on; MIT)**
 
 > Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters and remarks of 2019 and 2020 and MIT’s announcements, as published by MIT News; the Provost’s letter of December 2020; letters of 2020, 2021 and 2022 on gift acceptance, on MIT’s organization chart site; and the 2022 report of MIT’s working group on campus visitors. Professor Lloyd’s reply is read through The Tech and Inside Higher Ed; his own January 2020 post was not read. President Kornbluth’s 2026 remarks are read through The Tech.
 

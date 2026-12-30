@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was read on 22 December 2026, and the passages are now cited to it; the Globe’s version of the footnote and of the application has a comma that the report’s does not, and omits the footnote’s last sentence.
+**Note on this source:** Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was read on 22 December 2026, and the passages are now cited to it; the Globe’s version of the footnote and of the application has a comma that the report’s does not, and omits the footnote’s last sentence. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-07) for one sentence giving the date of Harvard’s report in relation to MIT’s; that use was compared with the text read, in a separate pass, on 29 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (6)
+## Ledger claims resting on this source (7)
 
 ### B-36 · Documented activity · graded A1
 
@@ -98,7 +98,18 @@ Also rests on: harvard-2020-report, globe-2025-report-omitted-gift
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+### J-07 · Documented activity · graded A2
+
+> The Boston Globe wrote on 1 May 2020, in its report on Harvard’s report: “Harvard’s review of its Epstein’s ties comes four months after MIT released its investigation of the financier’s ties to that institution.”
+
+Caveat that must travel with it: A statement of sequence; the wording, including “its Epstein’s ties”, is the Globe’s. MIT’s news release is dated 10 January 2020 and Harvard released its report on 1 May 2020. The Globe goes on to summarise MIT’s findings in its own words and figures, which this site does not use; MIT’s figures are taken from MIT’s documents. The Globe does not compare how the two reviews were done or what they concluded.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (4)
 
 **1. /before-2008/**
 
@@ -115,6 +126,12 @@ Also rests on: harvard-2020-report, globe-2025-report-omitted-gift
 **3. /program-for-evolutionary-dynamics/**
 
 > The same day Dean Claudine Gay wrote that the actions of Professor Nowak “as described in the report warrant review to determine whether FAS policies and standards of professional conduct were violated”, and that he had been placed on paid administrative leave. She wrote that she had “assured him that he will be afforded appropriate participation in the FAS process”. The leave was pending that review. It was not a finding. The Crimson reported that Professor Nowak did not respond to a request for comment. The Boston Globe reported the same of its own requests.
+
+- [ ] Supported by the document as written.
+
+**4. /harvard-and-mit/ (J-07)**
+
+> The Boston Globe’s report of 1 May 2020 on Harvard’s report gave its date in relation to MIT’s. The source’s words: “Harvard’s review of its Epstein’s ties comes four months after MIT released its investigation of the financier’s ties to that institution.”
 
 - [ ] Supported by the document as written.
 

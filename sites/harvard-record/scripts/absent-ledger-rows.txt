@@ -18,3 +18,8 @@ M-34
 # Retired on 28 December 2026: the sentence the row recorded (an officer's announced retirement) was removed from
 # /harvard-reviews/ after the fairness read of the same day, so the row no longer had a sentence on the site.
 H-49
+
+# Assigned on 29 December 2026 in a draft for /harvard-and-mit/ and dropped before anything was published: the row
+# would have used what a newspaper reported from emails released by a former Media Lab employee, which the note on
+# the source excludes. No page names it; it is listed so that the number is not used again.
+J-02

@@ -37,6 +37,7 @@ export const PAGES = [
   ['CLIN', '/clintons-and-harvard/'],
   ['CHRON', '/chronology/'],
   ['COMP', '/comparison/'],
+  ['BOTH', '/harvard-and-mit/'],
   ['NAMED', '/named/'],
   ['RESP', '/responses/'],
   ['OPEN', '/open-questions/'],

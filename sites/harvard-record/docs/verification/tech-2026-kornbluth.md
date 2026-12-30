@@ -10,7 +10,7 @@
 **Original:** https://thetech.com/2026/02/19/kornbluth-interview-02-11-26  
 **Status:** checked 2026-12-22
 
-**Note on this source:** An interview with MIT’s president held on 11 February 2026. Statements from it describe MIT’s position on that date only.
+**Note on this source:** An interview with MIT’s president held on 11 February 2026. Statements from it describe MIT’s position on that date only. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-08) for three sentences in the newspaper’s own voice; the continuation of the sentence about Harvard, which concerns a named person and another university and was the subject of the article’s correction of 19 February 2026, is not used; that use was compared with the text read, in a separate pass, on 29 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### M-11 · Documented activity · graded A2
 
@@ -44,7 +44,18 @@ Also rests on: mit-2022-reif-gift-acceptance, mit-2022-year-review, mit-2022-rei
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (4)
+### J-08 · Documented activity · graded A2
+
+> The Tech wrote on 19 February 2026, in its report of an interview with MIT’s president: “Meanwhile, the ramifications of the new trove of files are already being felt at peer institutions.” Its next sentence begins: “Down Massachusetts Avenue, Harvard has recently expanded its Epstein probe”.
+
+Caveat that must travel with it: The newspaper’s own sentences, not President Kornbluth’s. The article reports her as calling MIT’s 2020 report “thorough”; that word was about MIT’s report only, and she is not reported as saying anything about Harvard. Her statements are at M-11. The sentence about Harvard continues with matters concerning a named person and another university, which are not used; The Tech corrected part of that continuation on 19 February 2026. What Harvard said on 11 February 2026 about widening its review is at P-01.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (5)
 
 **1. /comparison/**
 
@@ -67,6 +78,12 @@ Also rests on: mit-2022-reif-gift-acceptance, mit-2022-year-review, mit-2022-rei
 **4. /comparison/ (What this column rests on; MIT)**
 
 > Goodwin Procter’s 2020 report, read through MIT’s news release and FAQ; President Reif’s letters and remarks of 2019 and 2020 and MIT’s announcements, as published by MIT News; the Provost’s letter of December 2020; letters of 2020, 2021 and 2022 on gift acceptance, on MIT’s organization chart site; and the 2022 report of MIT’s working group on campus visitors. Professor Lloyd’s reply is read through The Tech and Inside Higher Ed; his own January 2020 post was not read. President Kornbluth’s 2026 remarks are read through The Tech.
+
+- [ ] Supported by the document as written.
+
+**5. /harvard-and-mit/ (J-08)**
+
+> The Tech’s report of its interview with MIT’s president, Sally Kornbluth, said in the newspaper’s own words that the files released in 2026 were being felt at other universities, and named Harvard’s widened review. The source’s words: “the law firm Goodwin Procter was hired to investigate the ties between the convicted sex offender and MIT, culminating in a 61-page report.” “Meanwhile, the ramifications of the new trove of files are already being felt at peer institutions.” “Down Massachusetts Avenue, Harvard has recently expanded its Epstein probe”
 
 - [ ] Supported by the document as written.
 

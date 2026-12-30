@@ -90,7 +90,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Cited on /program-for-evolutionary-dynamics/ and /harvard-reviews/ for its count of how often Professor Nowak’s name appears in the released files, its account of the 2013 request to the Dean, its statement that the sanctions were lifted in 2023, and its statements that the reasons for the second leave were not disclosed and that he is not accused of committing any crimes. Also cited in the ledger, including beside the 2020 report, from which it quotes. Contains an internal error on the date of the first leave; not used for that.',
+    note: 'Cited on /program-for-evolutionary-dynamics/ and /harvard-reviews/ for its count of how often Professor Nowak’s name appears in the released files, its account of the 2013 request to the Dean, its statement that the sanctions were lifted in 2023, and its statements that the reasons for the second leave were not disclosed and that he is not accused of committing any crimes. Also cited in the ledger, including beside the 2020 report, from which it quotes. Contains an internal error on the date of the first leave; not used for that. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-11) for one sentence of background that names Harvard and MIT together; that use was compared with the text read, in a separate pass, on 29 December 2026.',
     checked: '2026-12-18',
   },
   'crimson-2026-nowak-academy': {
@@ -286,7 +286,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019.',
+    note: 'Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for its paragraph on MIT; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date.',
     checked: '2026-12-18',
   },
   'hm-2026-summers': {
@@ -603,6 +603,17 @@ export const sources: Record<string, Source> = {
     topic: 'Donors',
     note: 'Page title: “Exclusive: Harvard cut off Epstein donations, but emails reveal his influence continued years later”.',
     checked: '2026-12-22',
+  },
+  'cnn-2019-harvard-rejected-donations': {
+    title: 'Harvard says it rejected Epstein donations after financier’s guilty plea',
+    publisher: 'CNN',
+    author: 'Rob Frehse',
+    date: '2019-09-13',
+    url: 'https://www.cnn.com/2019/09/13/us/harvard-rejected-epstein-donations',
+    grade: 'A2',
+    topic: 'Harvard',
+    note: 'CNN’s report of the Harvard President’s message of 12 September 2019. The page gives its time of publication as 13 September 2019, 12:40 AM ET. Cited on /harvard-and-mit/ (J-05) for one sentence only: that the message “comes amid an ongoing investigation at MIT, by an outside law firm hired by the university, related to Epstein donations.” Nothing else in the article is used; the President’s message is cited in its own text (harvard-2019-bacow). Read in a copy of CNN’s own page saved on 28 December 2026, which carries this address as its own. One request to the address on 29 December 2026 was answered with HTTP 451 and was not repeated. The sentence was compared with that copy, in a separate pass, on 29 December 2026.',
+    checked: '2026-12-29',
   },
   'crimson-2019-gift-review': {
     title: 'Bacow Says Harvard Conducting \'More Substantial Review\' of Gift Policies',
@@ -1309,7 +1320,7 @@ export const sources: Record<string, Source> = {
     url: 'https://thetech.com/2026/02/19/kornbluth-interview-02-11-26',
     grade: 'A2',
     topic: 'MIT',
-    note: 'An interview with MIT’s president held on 11 February 2026. Statements from it describe MIT’s position on that date only.',
+    note: 'An interview with MIT’s president held on 11 February 2026. Statements from it describe MIT’s position on that date only. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-08) for three sentences in the newspaper’s own voice; the continuation of the sentence about Harvard, which concerns a named person and another university and was the subject of the article’s correction of 19 February 2026, is not used; that use was compared with the text read, in a separate pass, on 29 December 2026.',
     checked: '2026-12-22',
   },
   'tech-2026-02-19-chaplain-donation': {
@@ -1452,7 +1463,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2025/9/10/epstein-birthday-album/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Date taken from the web address; the article says the album was released “on Monday”. Used only for the fact of the release, for the Crimson’s statement about which faculty members were listed as contributors, and for the responses it records. This site does not describe the content of any entry in the album.',
+    note: 'Date taken from the web address; the article says the album was released “on Monday”. Used only for the fact of the release, for the Crimson’s statement about which faculty members were listed as contributors, and for the responses it records. This site does not describe the content of any entry in the album. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-11) for one sentence of background that names Harvard and MIT together. Only the second half of that sentence is quoted; that use was compared with the text read, in a separate pass, on 29 December 2026.',
     checked: '2026-12-22',
   },
   'doj-2026-3-5-million-pages-release': {
@@ -1670,7 +1681,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2025/12/23/metro/doj-files-further-tie-jeffrey-epstein-harvard-university-former-president-larry-summers/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Date taken from the web address. Used for one statement, drawn from Justice Department documents, that Epstein named an alternate executor two years before 2014, and for the reply of Mr Summers’s spokesperson.',
+    note: 'Date taken from the web address. Used for two statements. First, one drawn from Justice Department documents, that Epstein named an alternate executor two years before 2014, with the reply of Mr Summers’s spokesperson. Second, from 29 December 2026, on /harvard-and-mit/ (J-10), Epstein’s own words of 2008 about what his foundation had supported, as the Globe quotes them; that use was compared with the text read, in a separate pass, on 29 December 2026. The page’s title element reads “New DOJ files further tie Epstein to Harvard, Larry Summers”; the headline printed on the page is the one given here.',
     checked: '2026-12-22',
   },
   'hks-2026-wexner-building-denaming-update': {
@@ -2065,7 +2076,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was read on 22 December 2026, and the passages are now cited to it; the Globe’s version of the footnote and of the application has a comma that the report’s does not, and omits the footnote’s last sentence.',
+    note: 'Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was read on 22 December 2026, and the passages are now cited to it; the Globe’s version of the footnote and of the application has a comma that the report’s does not, and omits the footnote’s last sentence. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-07) for one sentence giving the date of Harvard’s report in relation to MIT’s; that use was compared with the text read, in a separate pass, on 29 December 2026.',
     checked: '2026-12-22',
   },
   'globe-2020-seven-things': {
@@ -2120,7 +2131,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2019/9/21/ogc-conducting-epstein-review/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Reports the General Counsel’s e-mail of Friday 20 September 2019. Date from the page metadata (20 September 2019, 22:08 UTC); the web address carries 21 September.',
+    note: 'Reports the General Counsel’s e-mail of Friday 20 September 2019. Date from the page metadata (20 September 2019, 22:08 UTC); the web address carries 21 September. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for the paragraph on MIT with which the article ends; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date.',
     checked: '2026-12-22',
   },
   'crimson-2019-bacow-external-review': {
@@ -2661,7 +2672,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.harvardmagazine.com/2020/02/news-briefs-professor-arrested-grad-student-union',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'News Briefs for the March–April 2020 issue, posted on 7 February 2020 according to the page’s metadata and its printed date. The page carries three items; the one cited is headed “Giving Guidelines” and is signed by John S. Rosenberg, who also signed the first, and the third is signed by another writer. It reports a conversation with President Bacow in December 2019. The statements cited are the magazine’s account of what he said, not direct quotations of him. The other items on the page concern other matters and are not used.',
+    note: 'News Briefs for the March–April 2020 issue, posted on 7 February 2020 according to the page’s metadata and its printed date. The page carries three items; the one cited is headed “Giving Guidelines” and is signed by John S. Rosenberg, who also signed the first, and the third is signed by another writer. It reports a conversation with President Bacow in December 2019. The statements cited are the magazine’s account of what he said, not direct quotations of him. The other items on the page concern other matters and are not used. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-06) for the item’s sentences on peer institutions and on MIT’s report; the vice president it names is described there by his office; that use was compared with the text read, in a separate pass, on 29 December 2026.',
     checked: '2026-12-23',
   },
   // ------------------------------------------------------------------ The Clintons and Harvard (added 23 December 2026; each compared in full with its saved text in a second, separate read that day)
@@ -3020,7 +3031,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/metro/2019/09/12/harvard-says-received-million-from-epstein/aPYi4VffmSqnXRSWO2jKtI/story.html',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Date taken from the web address; the article reports the President’s message of Thursday 12 September 2019. Cited for three things only. First, the Globe’s report that “a number of scholarly papers published between 2006 and 2008” carry an acknowledgment that the Program for Evolutionary Dynamics “is sponsored by Jeffrey Epstein”; the Globe does not list the papers, and they were not read. Second, its report that a Harvard website giving the schedule of Professor George Church’s laboratory “lists a meeting with Epstein in Nowak’s office”, in a sentence whose only date is “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who else was to attend it or on what date; the website was not seen. Third, its sentences that Professor Church “has apologized for his ties to Epstein” and that Professor Nowak did not respond to requests for comment. What the article reports from emails released by a former employee of the MIT Media Lab, and about a researcher this site does not name, is not used.',
+    note: 'Date taken from the web address; the article reports the President’s message of Thursday 12 September 2019. Cited for four things only. First, the Globe’s report that “a number of scholarly papers published between 2006 and 2008” carry an acknowledgment that the Program for Evolutionary Dynamics “is sponsored by Jeffrey Epstein”; the Globe does not list the papers, and they were not read. Second, its report that a Harvard website giving the schedule of Professor George Church’s laboratory “lists a meeting with Epstein in Nowak’s office”, in a sentence whose only date is “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who else was to attend it or on what date; the website was not seen. Third, its sentences that Professor Church “has apologized for his ties to Epstein” and that Professor Nowak did not respond to requests for comment. Fourth, from 29 December 2026, on /harvard-and-mit/ (J-03), its two sentences that “revelations this past week at MIT have raised new questions about his involvement at Harvard” and that at MIT Epstein “talked to other wealthy people about donating to that university’s Media Lab”; these are the Globe’s own sentences and name no donor. The same use takes the article’s sentence that Harvard’s President announced that the University would expand its review. The words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date. What the article reports from emails released by a former employee of the MIT Media Lab, and about a researcher this site does not name, is not used.',
     checked: '2026-12-28',
   },
   'globe-2026-02-04-randall': {
@@ -3198,7 +3209,7 @@ export const sources: Record<string, Source> = {
     url: 'https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-01-14-raskin-to-mills-nyu-re-epstein.pdf',
     grade: 'A1',
     topic: 'Law and background',
-    note: 'A request from the committee’s ranking minority member, signed by him alone and addressed to another university. The title given here is a description; the addressee is not named in it because she appears only as the person written to, though the web address carries her surname. A primary record of what its author asserts and requests; its assertions are not findings. Cited only for one sentence that names Harvard in a list of colleges to which, the letter says, Epstein donated. Harvard is named once, in that list, and the letter makes no specific allegation about it. The letter’s account of what survivors told the committee’s minority staff rests on information that cannot be checked and is not used.',
+    note: 'A request from the committee’s ranking minority member, signed by him alone and addressed to another university. The title given here is a description; the addressee is not named in it because she appears only as the person written to, though the web address carries her surname. A primary record of what its author asserts and requests; its assertions are not findings. Cited only for one sentence that names Harvard, and next to it MIT, in a list of colleges to which, the letter says, Epstein donated. Harvard is named once, in that list, and the letter makes no specific allegation about it. The letter’s account of what survivors told the committee’s minority staff rests on information that cannot be checked and is not used.',
     checked: '2026-12-28',
   },
   'raskin-2026-01-14-columbia': {
@@ -3209,7 +3220,7 @@ export const sources: Record<string, Source> = {
     url: 'https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-01-14-raskin-to-shipman-columbia-re-epstein_0.pdf',
     grade: 'A1',
     topic: 'Law and background',
-    note: 'A request from the committee’s ranking minority member, signed by him alone and addressed to another university. The title given here is a description; the addressee is not named in it because she appears only as the person written to, though the web address carries her surname. A primary record of what its author asserts and requests; its assertions are not findings. Cited only for the same sentence as the letter of the same date to New York University, which names Harvard in a list of colleges to which, the letter says, Epstein donated. Harvard is named once, in that list, and the letter makes no specific allegation about it. The letter’s account of what survivors told the committee’s minority staff rests on information that cannot be checked and is not used.',
+    note: 'A request from the committee’s ranking minority member, signed by him alone and addressed to another university. The title given here is a description; the addressee is not named in it because she appears only as the person written to, though the web address carries her surname. A primary record of what its author asserts and requests; its assertions are not findings. Cited only for the same sentence as the letter of the same date to New York University, which names Harvard, and next to it MIT, in a list of colleges to which, the letter says, Epstein donated. Harvard is named once, in that list, and the letter makes no specific allegation about it. The letter’s account of what survivors told the committee’s minority staff rests on information that cannot be checked and is not used.',
     checked: '2026-12-28',
   },
   // ------------------------------------------------------------------ Added 28 December 2026: the Department of Education’s campus crime data; two reports of the 2014 Title IX agreement (not yet compared with their sources in a second, separate pass)

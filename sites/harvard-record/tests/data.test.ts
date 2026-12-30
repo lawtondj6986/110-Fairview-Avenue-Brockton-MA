@@ -328,7 +328,7 @@ test('record order: every record page once, the header pages among them, each wi
   assert.equal(new Set(hrefs).size, hrefs.length);
   const util = ['/', '/reference/', '/methodology/', '/about/'];
   for (const n of nav) if (!util.includes(n.href)) assert.ok(hrefs.includes(n.href), `${n.href} is in the header and not in recordOrder`);
-  for (const h of ['/before-2008/', '/donors-and-community/', '/ghislaine-maxwell/', '/clintons-and-harvard/']) assert.ok(hrefs.includes(h), `${h} missing`);
+  for (const h of ['/before-2008/', '/donors-and-community/', '/ghislaine-maxwell/', '/clintons-and-harvard/', '/harvard-and-mit/']) assert.ok(hrefs.includes(h), `${h} missing`);
   const files = readdirSync(new URL('../src/pages/', import.meta.url));
   for (const n of recordOrder) { assert.ok(files.includes(`${n.href.replace(/\//g, '')}.astro`), `no page for ${n.href}`); assert.ok(n.long && n.label); }
 });
@@ -380,4 +380,96 @@ test('the Clintons page: its ledger rows are checked against checked sources, no
   const n14 = claims.find((c) => c.id === 'N-14')!;
   assert.match(n14.claim, /^The Crimson reported on 2 March 2026 that former President Bill Clinton testified/);
   assert.match(n14.caveat ?? '', /I never saw anything that I knew was illegal/);
+});
+
+// ------------------------------------------------------------------ Harvard and MIT named by one source
+import { bothItems, bothNotFound } from '../src/data/harvard-and-mit.ts';
+
+const HARVARD = /\bHarvard\b/;
+const MIT = /\bMIT\b|Massachusetts Institute of Technology/;
+// Words the site may not use in its own voice about the two institutions. They may stand inside a source's
+// quoted words, which is why quotations are removed before the search.
+const BANNED = /\b(network\w*|web|nexus|pipeline|ties between|linked|tied to|connected|associated with|pattern|coordinat\w+ with)\b/i;
+const unquote = (s: string) => s.replace(/“[^”]*”/g, ' ');
+
+test('Harvard and MIT: every item quotes a source that itself names both institutions', () => {
+  const rowIds = new Set(claims.map((c) => c.id));
+  for (const i of bothItems) {
+    const words = i.passage.join(' ');
+    assert.ok(i.passage.length > 0 && i.passage.every((p) => p.length >= 20), `${i.row}: no passage`);
+    assert.ok(i.context === 'Harvard' || HARVARD.test(words), `${i.row}: the passage does not name Harvard`);
+    assert.ok(i.context === 'MIT' || MIT.test(words), `${i.row}: the passage does not name MIT`);
+    assert.ok(i.context !== 'Harvard' || MIT.test(words), `${i.row}: a Harvard document must name MIT in the words quoted`);
+    assert.ok(i.context !== 'MIT' || HARVARD.test(words), `${i.row}: an MIT document must name Harvard in the words quoted`);
+    assert.ok(rowIds.has(i.row), `${i.row}: no such ledger row`);
+    const row = claims.find((c) => c.id === i.row)!;
+    for (const c of i.cites) {
+      assert.ok(sources[c.id], `${i.row}: unknown source ${c.id}`);
+      assert.ok(row.sources.includes(c.id), `${i.row}: cites ${c.id}, which its ledger row does not`);
+    }
+    assert.ok(i.responses.length > 20 && i.limit.length > 20, `${i.row}: response and limit are both required`);
+  }
+  assert.equal(new Set(bothItems.map((i) => i.row)).size, bothItems.length, 'one item for each row');
+});
+
+test('Harvard and MIT: one source per connection, never two sources joined', () => {
+  // An item may cite two sources only where no item needs one source for Harvard and another for MIT: at least
+  // one unbroken quotation, from one source, must name both institutions by itself.
+  for (const i of bothItems) {
+    if (i.cites.length < 2 || i.context) continue;
+    const both = i.passage.filter((p) => HARVARD.test(p) && MIT.test(p));
+    assert.ok(both.length >= 1, `${i.row}: no single passage names both institutions`);
+  }
+});
+
+test('Harvard and MIT: the J rows state their limits, and none is an official finding about a relation', () => {
+  const rows = claims.filter((c) => c.page === '/harvard-and-mit/');
+  assert.ok(rows.length >= 10);
+  for (const c of rows) {
+    assert.match(c.id, /^J-\d{2}$/, c.id);
+    assert.equal(c.topic, 'MIT', c.id);
+    assert.notEqual(c.state, 'verified', `${c.id}: no row on this page is an official finding`);
+    assert.ok(c.caveat && c.caveat.length > 60, `${c.id}: every row on this page states its limits`);
+    assert.ok(!BANNED.test(unquote(c.claim)) && !BANNED.test(unquote(c.caveat ?? '')), `${c.id}: a banned word outside quotation marks`);
+    assert.ok(bothItems.some((i) => i.row === c.id), `${c.id}: a J row with no item on the page`);
+  }
+  // The number J-02 was dropped before anything was published and is not used again (scripts/absent-ledger-rows.txt).
+  assert.ok(!claims.some((c) => c.id === 'J-02'));
+});
+
+test('Harvard and MIT: the page’s own words use none of the banned words, and its absences are worded as searches', () => {
+  const page = readFileSync(new URL('../src/pages/harvard-and-mit.astro', import.meta.url), 'utf8');
+  const own = unquote(page.replace(/^---[\s\S]*?---/, '').replace(/<[^>]+>/g, ' ').replace(/\{[^}]*\}/g, ' '));
+  assert.ok(!BANNED.test(own), `the page: ${own.match(BANNED)?.[0]}`);
+  // The headings and introductions of the groups are in the page's frontmatter.
+  const front = unquote((page.match(/^---[\s\S]*?---/)?.[0] ?? '').replace(/^import .*$/gm, ' '));
+  assert.ok(!BANNED.test(front), `the page’s group headings: ${front.match(BANNED)?.[0]}`);
+  for (const i of bothItems) for (const f of [i.heading, i.statement, i.responses, i.limit]) {
+    assert.ok(!BANNED.test(unquote(f)), `${i.row}: “${unquote(f).match(BANNED)?.[0]}” outside quotation marks`);
+  }
+  assert.ok(bothNotFound.length >= 10);
+  for (const t of bothNotFound) {
+    assert.match(t, /^We found no /, t.slice(0, 40));
+    assert.ok(!/\bthere (is|was|were|are) no\b/i.test(t), t.slice(0, 40));
+    assert.ok(!BANNED.test(unquote(t)), t.slice(0, 40));
+  }
+  assert.ok(page.indexOf('id="not-found"') > 0 && page.indexOf('id="limits"') > page.indexOf('id="not-found"'));
+  assert.match(page, /MIT’s 2020 report by the law firm Goodwin Procter was not read for this site/);
+  assert.match(page, /Appearing on this page is not a finding\s+of wrongdoing\./);
+});
+
+test('Harvard and MIT: people and matters left off the page stay off it', () => {
+  const text = readFileSync(new URL('../src/pages/harvard-and-mit.astro', import.meta.url), 'utf8')
+    + JSON.stringify(bothItems) + JSON.stringify(bothNotFound)
+    + JSON.stringify(claims.filter((c) => c.page === '/harvard-and-mit/'));
+  // Names this site prints nowhere are held as hexadecimal, so that this file does not print them either. The
+  // first two are the surname and the given name that Harvard's report prints in footnote 14.
+  const held = ['42616368', '4a6f73636861', '4c616e646572', '42726f616420496e73746974757465', '426f7964656e', '4765727368656e66656c64', '47656c65726e746572', '4d696e736b79', '4461696c792043616c6c6572']
+    .map((h) => Buffer.from(h, 'hex').toString('utf8'));
+  for (const w of [...held, 'Farkas', 'Hasty Pudding', 'Gratitude America', 'Leon Black', 'New Mexico']) {
+    assert.ok(!text.includes(w), `a name or matter that was left off the page about Harvard and MIT appears on it (${w.length} letters, beginning “${w.slice(0, 2)}”)`);
+  }
+  // The researcher of footnote 14 is named nowhere in the site's data.
+  const all = [JSON.stringify(claims), JSON.stringify(sources), JSON.stringify(named), JSON.stringify(updates)].join(' ');
+  for (const w of held.slice(0, 2)) assert.ok(!new RegExp(`\\b${w}\\b`).test(all), 'the researcher of footnote 14 is named in the data');
 });

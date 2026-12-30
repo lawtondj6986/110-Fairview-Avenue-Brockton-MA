@@ -178,7 +178,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The Crimson’s reading of the logs, which were not read for this site. The spokesperson’s statement, as the Crimson quotes it, does not mention Maxwell. A listing on a flight is not evidence of wrongdoing. Mr Summers’s flights are at B-16; what Maxwell said about flights in the 2025 interview is at X-12.
    - Source: Summers Visited Epstein’s Island During 2005 Honeymoon (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/21/summers-honeymoon-epstein-island/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/ghislaine-maxwell/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/harvard-reviews/
+The matters above are set out on: https://harvard-public-record.vercel.app/ghislaine-maxwell/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/harvard-and-mit/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 

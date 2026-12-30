@@ -2466,48 +2466,6 @@
     "status": "network blocked"
    },
    {
-    "id": "hms-church",
-    "url": "https://hms.harvard.edu/faculty-staff/george-church",
-    "read_at_utc": "2026-12-30T03:20:00Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "Harvard Medical School faculty page, George Church",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
-    "id": "wyss-church",
-    "url": "https://wyss.harvard.edu/team/core-faculty/george-church/",
-    "read_at_utc": "2026-12-30T03:20:00Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "Wyss Institute core faculty page, George Church",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
-    "id": "hls-dershowitz",
-    "url": "https://hls.harvard.edu/faculty/alan-m-dershowitz/",
-    "read_at_utc": "2026-12-30T03:20:00Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "Harvard Law School faculty page, Alan M. Dershowitz",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
     "id": "hks-wexner-denaming-update",
     "url": "https://www.hks.harvard.edu/announcements/wexner-building-denaming-update",
     "read_at_utc": "2026-12-30T03:20:00Z",
@@ -2788,20 +2746,6 @@
     "status": "read"
    },
    {
-    "id": "hks-cpl-people",
-    "url": "https://www.hks.harvard.edu/centers/cpl/people/search",
-    "read_at_utc": "2026-12-30T03:21:47Z",
-    "http": "200",
-    "title": "Our Community | Harvard Kennedy School",
-    "saved_to": "scratchpad/r60/schools/hks-cpl-people.raw",
-    "sha256": "fd37276538c1bd895d67fcecd4b05386d35bb3dd1be20bf46388541fa4175a56",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "no earlier copy",
-    "archive_copy": "",
-    "status": "read"
-   },
-   {
     "id": "hks-mrcbg",
     "url": "https://www.hks.harvard.edu/centers/mrcbg",
     "read_at_utc": "2026-12-30T03:21:52Z",
@@ -2842,34 +2786,6 @@
     "difference": "no earlier copy",
     "archive_copy": "",
     "status": "read"
-   },
-   {
-    "id": "hks-faculty-summers",
-    "url": "https://www.hks.harvard.edu/faculty/lawrence-h-summers",
-    "read_at_utc": "2026-12-30T03:21:59Z",
-    "http": "403",
-    "title": "Access denied | Harvard Kennedy School",
-    "saved_to": "scratchpad/r60/schools/hks-faculty-summers.raw",
-    "sha256": "68d5358472644f67d4316f32aebb105cd7611937de4c950978071fb53119af9c",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read: the page served says “Access denied. You are not authorized to access this page.”",
-    "archive_copy": "",
-    "status": "refused"
-   },
-   {
-    "id": "hks-faculty-gergen",
-    "url": "https://www.hks.harvard.edu/faculty/david-gergen",
-    "read_at_utc": "2026-12-30T03:22:01Z",
-    "http": "403",
-    "title": "Access denied | Harvard Kennedy School",
-    "saved_to": "scratchpad/r60/schools/hks-faculty-gergen.raw",
-    "sha256": "88ff74ce3e00fb90438458142eb7e4c6696151b8cbbc0dc152d42c693699006b",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read: the page served says “Access denied. You are not authorized to access this page.”",
-    "archive_copy": "",
-    "status": "refused"
    },
    {
     "id": "hks-sitemap",
@@ -3208,109 +3124,11 @@
     "status": "network blocked"
    },
    {
-    "id": "oeb-nowak",
-    "url": "https://www.oeb.harvard.edu/people/martin-nowak",
-    "read_at_utc": "2026-12-30T03:23:56Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "Organismic and Evolutionary Biology directory page, Martin Nowak",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
-    "id": "gse-gardner",
-    "url": "https://www.gse.harvard.edu/directory/faculty/howard-gardner",
-    "read_at_utc": "2026-12-30T03:23:56Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "Graduate School of Education directory page, Howard Gardner",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
-    "id": "genetics-church",
-    "url": "https://genetics.hms.harvard.edu/faculty-staff/george-church",
-    "read_at_utc": "2026-12-30T03:23:56Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "HMS Department of Genetics faculty page, George Church",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
-    "id": "physics-randall",
-    "url": "https://www.physics.harvard.edu/people/facpages/randall",
-    "read_at_utc": "2026-12-30T03:23:56Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "Department of Physics faculty page, Lisa Randall",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
-    "id": "arep-church",
-    "url": "https://arep.med.harvard.edu/gmc/",
-    "read_at_utc": "2026-12-30T03:23:56Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "George Church laboratory site (Harvard Medical School)",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
     "id": "pgp-home",
     "url": "https://pgp.med.harvard.edu/",
     "read_at_utc": "2026-12-30T03:23:56Z",
     "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
     "title": "Personal Genome Project (Harvard Medical School)",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
-    "id": "math-nowak",
-    "url": "https://www.math.harvard.edu/people/nowak-martin/",
-    "read_at_utc": "2026-12-30T03:23:56Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "Department of Mathematics directory page, Martin Nowak",
-    "saved_to": "",
-    "sha256": "",
-    "on_site_as": "",
-    "compared_with": "",
-    "difference": "not read",
-    "archive_copy": "not sought (a refusal, not a 404)",
-    "status": "network blocked"
-   },
-   {
-    "id": "english-new",
-    "url": "https://english.fas.harvard.edu/people/elisa-new",
-    "read_at_utc": "2026-12-30T03:23:56Z",
-    "http": "none (the session’s network proxy refused the connection: CONNECT 403)",
-    "title": "Department of English directory page, Elisa New",
     "saved_to": "",
     "sha256": "",
     "on_site_as": "",
@@ -4919,5 +4737,6 @@
     "sha256": "8e5c4a36a188a756092223946cf1746a7ae7f2f829e8fc7463077de2c82425a2"
    }
   ]
- }
+ },
+ "trimmed": "Addresses of individual people's directory pages were removed from this file on 29 December 2026; none had been read."
 }

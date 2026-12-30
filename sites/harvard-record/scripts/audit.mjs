@@ -18,6 +18,7 @@ const { sources } = await import('../src/data/sources.ts');
 const { claims } = await import('../src/data/claims.ts');
 const { ped, hms, reviews, before2008 } = await import('../src/data/timelines.ts');
 const { comparison } = await import('../src/data/comparison.ts');
+const { bothItems } = await import('../src/data/harvard-and-mit.ts');
 
 // ---- Where each source is cited
 const cited = {};
@@ -36,6 +37,7 @@ hms.forEach((e) => e.cites.forEach((c) => bump(c.id, 'timeline:hms')));
 reviews.forEach((e) => e.cites.forEach((c) => bump(c.id, 'timeline:reviews')));
 before2008.forEach((e) => e.cites.forEach((c) => bump(c.id, 'timeline:before2008')));
 comparison.rows.forEach((r) => r.cells.forEach((c) => c.cites.forEach((id) => bump(id, 'comparison'))));
+bothItems.forEach((i) => i.cites.forEach((c) => bump(c.id, 'harvard-and-mit')));
 
 const ids = Object.keys(sources);
 const pendingSources = ids.filter((id) => !sources[id].checked);

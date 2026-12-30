@@ -10,7 +10,7 @@
 **Original:** https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Cited on /program-for-evolutionary-dynamics/ and /harvard-reviews/ for its count of how often Professor Nowak’s name appears in the released files, its account of the 2013 request to the Dean, its statement that the sanctions were lifted in 2023, and its statements that the reasons for the second leave were not disclosed and that he is not accused of committing any crimes. Also cited in the ledger, including beside the 2020 report, from which it quotes. Contains an internal error on the date of the first leave; not used for that.
+**Note on this source:** Cited on /program-for-evolutionary-dynamics/ and /harvard-reviews/ for its count of how often Professor Nowak’s name appears in the released files, its account of the 2013 request to the Dean, its statement that the sanctions were lifted in 2023, and its statements that the reasons for the second leave were not disclosed and that he is not accused of committing any crimes. Also cited in the ledger, including beside the 2020 report, from which it quotes. Contains an internal error on the date of the first leave; not used for that. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-11) for one sentence of background that names Harvard and MIT together; that use was compared with the text read, in a separate pass, on 29 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (6)
+## Ledger claims resting on this source (7)
 
 ### F-03 · Official finding · graded A1
 
@@ -98,7 +98,20 @@ Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight, raskin-2026
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (11)
+### J-11 · Stated intent · graded A2
+
+> Harvard Magazine wrote on 27 February 2026, of the years in which Epstein visited the Program’s offices: “During that time, he cultivated friendships and attended dinners with Harvard and MIT professors and others.” The Crimson wrote on 10 September 2025 that Epstein “frequently associated with Harvard and MIT scientists and made major donations to their programs.”
+
+Caveat that must travel with it: Each is one sentence of background in an article about something else. Neither names a person, a dinner, a date or a gift, and neither gives its basis. The Crimson’s words are the second half of a longer sentence. Neither says anything about a relation between the two institutions.
+
+Also rests on: crimson-2025-epstein-birthday-album
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (12)
 
 **1. /harvard-reviews/**
 
@@ -163,6 +176,12 @@ Also rests on: crimson-2026-nowak-leave, globe-2026-spotlight, raskin-2026
 **11. /harvard-reviews/ (Timeline: March 2021)**
 
 > Faculty of Arts and Sciences acts on the report. The Dean announced that Professor Martin Nowak had been found to have violated several Faculty and Harvard policies, imposed two-year limits on his research and advising, and said the Program for Evolutionary Dynamics would close. He did not respond to the Crimson’s request for comment. In a statement the next day, carried by the Boston Globe and Inside Higher Ed, he said: “I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” Harvard Magazine reported in February 2026 that the Faculty lifted the limits on his research and advising in 2023.
+
+- [ ] Supported by the document as written.
+
+**12. /harvard-and-mit/ (J-11)**
+
+> Harvard Magazine wrote on 27 February 2026, of the years in which Epstein visited the Program’s offices, that he attended dinners with professors of both institutions. The Crimson wrote on 10 September 2025, in the words quoted below, of his dealings with scientists of both and his gifts to their programs. The source’s words: “During that time, he cultivated friendships and attended dinners with Harvard and MIT professors and others.” “frequently associated with Harvard and MIT scientists and made major donations to their programs.”
 
 - [ ] Supported by the document as written.
 

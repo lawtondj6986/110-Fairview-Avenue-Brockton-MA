@@ -92,7 +92,12 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: As the Crimson reports it; the interview itself was not read. Said before Epstein’s arrest in July 2019 and before the President’s message of 12 September 2019. The Crimson also reported that the Senior Fellow of the Harvard Corporation “declined to comment on Epstein’s donation, a gift about which Bacow has also refused to answer questions.”; he is referred to on this site by his role.
    - Source: The Ethics of Harvard Fundraising (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/5/28/donation-guidelines/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/
+10. (Row J-05) CNN reported on 13 September 2019 that the message of Harvard’s President about Epstein’s gifts “comes amid an ongoing investigation at MIT, by an outside law firm hired by the university, related to Epstein donations.”
+   - The site classes this as: “Documented activity”.
+   - It adds this caveat: A statement of timing. The clause about an outside law firm describes MIT’s investigation; CNN does not compare it with Harvard’s review. How each was carried out is on the comparison page, from each institution’s own documents.
+   - Source: Harvard says it rejected Epstein donations after financier’s guilty plea (CNN, 2019) https://www.cnn.com/2019/09/13/us/harvard-rejected-epstein-donations
+
+The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/harvard-and-mit/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 

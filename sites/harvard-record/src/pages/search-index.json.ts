@@ -9,6 +9,7 @@ import { formatDate } from '../lib/citations';
 import { anchor, firstSentence, headlineOf, sentences } from '../lib/text';
 import { nav } from '../config';
 import { buildIndex } from '../scripts/search-core';
+import { pageDataText } from '../lib/page-data-text';
 
 /**
  * Compact search index, read only by /search/ in the reader's own browser.
@@ -47,8 +48,9 @@ function pages() {
     if (!t) continue;
     let body = base.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ');
     for (let i = 0; i < 4; i++) body = body.replace(/\{[^{}]*\}/g, ' ');
+    // A page whose items are printed from a data file has their words added (src/lib/page-data-text.ts).
     // The words of the page's own address are searched too: /transparency/ does not use its name in its title or text.
-    out.push({ t, u, d: attr('description'), x: `${longNames.get(u) ?? ''} ${name.replace(/[-/]/g, ' ')} ${body}` });
+    out.push({ t, u, d: attr('description'), x: `${longNames.get(u) ?? ''} ${name.replace(/[-/]/g, ' ')} ${body} ${pageDataText[u] ?? ''}` });
   }
   // The pages in the site's navigation come first, in its order.
   const order = nav.map((n) => n.href);

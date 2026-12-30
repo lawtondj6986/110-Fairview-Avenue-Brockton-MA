@@ -38,7 +38,7 @@ Your entry in the site’s index of people and bodies, https://harvard-public-re
 
 It also states what the record does not say:
 
-> Named for an official role only. No finding or allegation on this site concerns this person. Her statement describes one date; no later decision is reported in the sources read.
+> Named for an official role only. No finding or allegation on this site concerns this person. Her statement describes one date; no later decision is reported in the sources read. The Tech’s sentences about Harvard in the same article are the newspaper’s, not hers (J-08).
 
 ## The individual statements and their sources
 
@@ -49,7 +49,12 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: A statement of the position as of 11 February 2026. She said it was “premature to say how we’re going to proceed” and declined to comment on individual cases. The sources read report no later decision by MIT.
    - Source: MIT to “monitor” the release of Epstein files before probe decision, President Kornbluth says (The Tech (MIT), 2026) https://thetech.com/2026/02/19/kornbluth-interview-02-11-26
 
-The matters above are set out on: https://harvard-public-record.vercel.app/comparison/
+2. (Row J-08) The Tech wrote on 19 February 2026, in its report of an interview with MIT’s president: “Meanwhile, the ramifications of the new trove of files are already being felt at peer institutions.” Its next sentence begins: “Down Massachusetts Avenue, Harvard has recently expanded its Epstein probe”.
+   - The site classes this as: “Documented activity”.
+   - It adds this caveat: The newspaper’s own sentences, not President Kornbluth’s. The article reports her as calling MIT’s 2020 report “thorough”; that word was about MIT’s report only, and she is not reported as saying anything about Harvard. Her statements are at M-11. The sentence about Harvard continues with matters concerning a named person and another university, which are not used; The Tech corrected part of that continuation on 19 February 2026. What Harvard said on 11 February 2026 about widening its review is at P-01.
+   - Source: MIT to “monitor” the release of Epstein files before probe decision, President Kornbluth says (The Tech (MIT), 2026) https://thetech.com/2026/02/19/kornbluth-interview-02-11-26
+
+The matters above are set out on: https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/harvard-and-mit/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
 

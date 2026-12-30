@@ -197,7 +197,7 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day1
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (22)
+## Sentences on the site that cite this source (23)
 
 **1. /ghislaine-maxwell/**
 
@@ -328,6 +328,12 @@ Also rests on: harvard-2020-report, doj-2025-maxwell-interview-day1
 **22. /ghislaine-maxwell/**
 
 > That she said the things quoted on this page The transcript records that the words were said, not that they are true. The grade is for the transcript as a document, not for what she says in it.
+
+- [ ] Supported by the document as written.
+
+**23. /harvard-and-mit/ (X-11)**
+
+> In the Justice Department’s published transcript of its interview of Ghislaine Maxwell on 25 July 2025, the Deputy Attorney General asked her twice, in different words, about Epstein and the two institutions together. The source’s words: “what’s the reason behind him having -- developing those ties with Harvard, with MIT” “he had the relationship or wanted to have the relationships that he had with Harvard and with -- and with MIT?”
 
 - [ ] Supported by the document as written.
 

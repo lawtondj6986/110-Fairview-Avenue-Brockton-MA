@@ -1,6 +1,6 @@
 /**
  * Finds every statement on the site that cites each source: sentences in page
- * files, timeline events and comparison cells. Shared by the worksheet
+ * files, timeline events, comparison cells and the items of /harvard-and-mit/. Shared by the worksheet
  * generator and the verification console.
  */
 import { readFileSync, readdirSync } from 'node:fs';
@@ -30,7 +30,7 @@ export function usesInPage(body, page) {
 }
 
 /** Returns { sourceId: [{ where, text }] } for the whole site. */
-export function collectUses(root, { ped, hms, comparison, reviews = [], before2008 = [] }) {
+export function collectUses(root, { ped, hms, comparison, reviews = [], before2008 = [], bothItems = [] }) {
   const uses = {};
   const push = (id, where, text) => {
     uses[id] ??= [];
@@ -48,6 +48,8 @@ export function collectUses(root, { ped, hms, comparison, reviews = [], before20
   for (const row of comparison.rows) {
     row.cells.forEach((cell, i) => cell.cites.forEach((id) => push(id, `/comparison/ (${row.element}; ${comparison.columns[i].split(':')[0]})`, stripMarkup(cell.text))));
   }
+  // /harvard-and-mit/ prints its items from a data file: the statement and the source's words, under each source cited.
+  for (const i of bothItems) for (const c of i.cites) push(c.id, `/harvard-and-mit/ (${i.row})`, `${stripMarkup(i.statement)} The source’s words: ${i.passage.map((q) => `“${q}”`).join(' ')}`);
   return uses;
 }
 

@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2019/9/21/ogc-conducting-epstein-review/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Reports the General Counsel’s e-mail of Friday 20 September 2019. Date from the page metadata (20 September 2019, 22:08 UTC); the web address carries 21 September.
+**Note on this source:** Reports the General Counsel’s e-mail of Friday 20 September 2019. Date from the page metadata (20 September 2019, 22:08 UTC); the web address carries 21 September. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for the paragraph on MIT with which the article ends; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### H-30 · Documented activity · graded A2
 
@@ -33,7 +33,20 @@ Also rests on: hm-2019-news-briefs-nd19, crimson-2019-gift-review
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### J-04 · Documented activity · graded A2
+
+> Two Crimson articles on Harvard’s review of Epstein’s gifts each carry a paragraph on MIT. The article of 12 September 2019 says: “Just up the river from Harvard, MIT has also been grappling with their ties to Epstein.” The article of 20 September 2019 says: “MIT has also faced criticism over their connections to Epstein.”
+
+Caveat that must travel with it: Statements of what was happening at each institution in the same weeks. Both paragraphs go on to report the letter of MIT’s president about a 2012 letter of thanks to Epstein and the resignation of the Media Lab’s director; his words about the 2012 letter are at M-17 and M-26, and his letter on the resignation is at M-16. “Grappling” and “faced criticism” are the Crimson’s words. Neither article says that the two institutions were in contact.
+
+Also rests on: crimson-2019-bacow-announce
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (3)
 
 **1. /harvard-reviews/**
 
@@ -44,6 +57,12 @@ Also rests on: hm-2019-news-briefs-nd19, crimson-2019-gift-review
 **2. /harvard-reviews/ (Timeline: 20 September 2019)**
 
 > The General Counsel’s office is to conduct the review. Harvard’s General Counsel, Diane Lopez, e-mailed Harvard affiliates that her office would conduct the review. People with information could e-mail the office or use the University’s anonymous reporting hotline.
+
+- [ ] Supported by the document as written.
+
+**3. /harvard-and-mit/ (J-04)**
+
+> Two Crimson articles on Harvard’s review, of 12 and 20 September 2019, each carry a paragraph on MIT (the last paragraph of the second article): its president’s letter about a 2012 letter of thanks to Epstein, and the resignation of the Media Lab’s director. The source’s words: “Just up the river from Harvard, MIT has also been grappling with their ties to Epstein.” “MIT has also faced criticism over their connections to Epstein.”
 
 - [ ] Supported by the document as written.
 

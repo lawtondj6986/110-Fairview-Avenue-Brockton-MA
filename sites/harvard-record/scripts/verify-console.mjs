@@ -26,9 +26,10 @@ const { sources } = await import('../src/data/sources.ts');
 const { claims } = await import('../src/data/claims.ts');
 const { ped, hms, reviews, before2008 } = await import('../src/data/timelines.ts');
 const { comparison } = await import('../src/data/comparison.ts');
+const { bothItems } = await import('../src/data/harvard-and-mit.ts');
 const { named } = await import('../src/data/named.ts');
 
-const uses = collectUses(root, { ped, hms, comparison, reviews, before2008 });
+const uses = collectUses(root, { ped, hms, comparison, reviews, before2008, bothItems });
 const stateLabel = { intent: 'Stated intent', activity: 'Documented activity', verified: 'Official finding', none: 'Nothing on record' };
 const peopleNames = named.filter((n) => n.role !== 'institution').flatMap((n) => n.name.split(' and ')).map((n) => n.trim().split(' ').pop());
 

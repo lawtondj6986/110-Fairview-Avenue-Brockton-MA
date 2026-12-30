@@ -376,3 +376,21 @@ test('search: with only most of the words found, nobody is listed for a shared f
   assert.ok(search(site, 'Prince Andrew').relaxed);
   assert.equal(shown(search(site, 'Larry Summers')).filter((h) => h.d.k === 'n')[0].d.t, 'Lawrence H. Summers');
 });
+
+// ------------------------------------------------------------------ pages printed from a data file
+import { pageDataText } from '../src/lib/page-data-text.ts';
+
+test('search: a page printed from a data file is found by the words of its items', () => {
+  const index = readFileSync(new URL('../src/pages/search-index.json.ts', import.meta.url), 'utf8');
+  assert.match(index, /\$\{pageDataText\[u\] \?\? ''\}/, 'the index does not add the words held in data files');
+  const x = pageDataText['/harvard-and-mit/'];
+  for (const w of ['Media Lab', 'Chomsky', 'Raskin', 'Ito', 'CNN', 'Kornbluth', 'J-01', 'X-11']) {
+    if (w === 'Chomsky') { assert.ok(!x.includes(w), 'a name left off the page is in its search text'); continue; }
+    assert.ok(x.includes(w), `the page about Harvard and MIT is not found by “${w}”`);
+  }
+  assert.ok(!/<[^>]+>/.test(x), 'tags in the search text');
+  // The same words through the real ranking: the page is listed for “media lab”.
+  const E2 = (t: string, u: string, k: string, d = '', xx = ''): Entry => ({ t, u, k, d, x: xx });
+  const ix2 = prepare(buildIndex([...small, E2('Harvard and MIT in one source', '/harvard-and-mit/', 'p', 'The matters in which a single source names both.', x)]));
+  assert.ok(shown(search(ix2, 'media lab')).some((h) => h.d.u === '/harvard-and-mit/'));
+});

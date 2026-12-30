@@ -19,8 +19,9 @@ const { sources } = await import('../src/data/sources.ts');
 const { claims } = await import('../src/data/claims.ts');
 const { ped, hms, reviews, before2008 } = await import('../src/data/timelines.ts');
 const { comparison } = await import('../src/data/comparison.ts');
+const { bothItems } = await import('../src/data/harvard-and-mit.ts');
 
-const uses = collectUses(root, { ped, hms, comparison, reviews, before2008 });
+const uses = collectUses(root, { ped, hms, comparison, reviews, before2008, bothItems });
 
 if (existsSync(outDir)) rmSync(outDir, { recursive: true });
 mkdirSync(outDir, { recursive: true });
