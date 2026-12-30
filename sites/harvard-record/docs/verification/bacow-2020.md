@@ -10,7 +10,7 @@
 **Original:** https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard  
 **Status:** checked 2026-12-18
 
-**Note on this source:** The President’s message of 1 May 2020. It reproduces in full the General Counsel’s cover letter, which summarises the report. The report itself is a separate entry (harvard-2020-report). Cited for the letters’ own wording and for the $200,937, which the report does not mention.
+**Note on this source:** The President’s message of 1 May 2020. It reproduces in full the General Counsel’s cover letter, which summarises the report. The report itself is a separate entry (harvard-2020-report). Cited for the letters’ own wording and for the $200,937, which the report does not mention. On 29 December 2026 this address returned a redirect (HTTP 301) to https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/, which returned the page; its words were the same as in the copy read on 22 December 2026, which already gave that address as its canonical link.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (47)
+## Ledger claims resting on this source (49)
 
 ### B-01 · Official finding · graded A1
 
@@ -621,6 +621,28 @@ Also rests on: harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### D-17 · Documented activity · graded A1
+
+> The General Counsel’s cover letter of 1 May 2020, which names neither of the two donors, describes the one whose gift transactions “Epstein or his associates helped to facilitate” as “an alumnus with a history of giving generously to Harvard”.
+
+Caveat that must travel with it: The letter’s description, not a name: the letter names neither donor. In the same sentence it says that this donor and the other agreed to cooperate with the review and told it that their donations were based on their independent decisions and made with their own money, and it adds: “Our review did not reveal information that would establish anything to the contrary.” What the report says of the two donors is at D-03.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### H-58 · Documented activity · graded A1
+
+> In his message of 1 May 2020 Harvard’s president wrote that he had asked Dean Claudine Gay “to respond to those aspects of the report that relate directly to the Faculty of Arts and Sciences.”
+
+Caveat that must travel with it: The President’s own statement of what he asked. The message does not say what the response was to be. What Dean Gay wrote and did that day is at R-02.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ## Sentences on the site that cite this source (102)
 
 **1. /before-2008/**
@@ -763,7 +785,7 @@ Also rests on: harvard-2020-report
 
 **24. /donor-pathways/**
 
-> On how the gifts were made, the report says that, in addition to the introductions, “Epstein’s accountant and other staff also played a role in facilitating the Black donations”, acting as an intermediary between the two professors and the donor. Epstein’s staff, at Professor Nowak’s direction, took steps to ensure that the letters accompanying the gifts earmarked them for his research and permitted their use to pay rent on his program’s offices, and Epstein’s accountant notified Medical School development staff of the intended gift for Professor Church’s work. The cover letter records the donors’ account: both agreed to cooperate with the review and “told us their donations were based on their independent decisions to support the research and that the gifts were made with their own money.” It adds: “Our review did not reveal information that would establish anything to the contrary.”
+> On how the gifts were made, the report says that, in addition to the introductions, “Epstein’s accountant and other staff also played a role in facilitating the Black donations”, acting as an intermediary between the two professors and the donor. Epstein’s staff, at Professor Nowak’s direction, took steps to ensure that the letters accompanying the gifts earmarked them for his research and permitted their use to pay rent on his program’s offices, and Epstein’s accountant notified Medical School development staff of the intended gift for Professor Church’s work. The cover letter records the donors’ account: both agreed to cooperate with the review and “told us their donations were based on their independent decisions to support the research and that the gifts were made with their own money.” It adds: “Our review did not reveal information that would establish anything to the contrary.” The letter, which names neither donor, describes the one whose gift transactions Epstein or his associates helped to facilitate as “an alumnus with a history of giving generously to Harvard”.
 
 - [ ] Supported by the document as written.
 
@@ -901,7 +923,7 @@ Also rests on: harvard-2020-report
 
 **47. /harvard-reviews/**
 
-> President Bacow wrote that he had told his senior team to begin implementing the recommendations “as soon as possible.” Provost Alan Garber, as chair of the Gift Policy Committee, was to lead work on the review of potential gifts, and Vice President Brian Lee was to carry it into development practice. A separate review had found $200,937 of Epstein’s gifts unspent, and that sum was divided equally between My Life My Choice and Girls Educational Mentoring Services. The figure is in the President’s letter; the report does not mention it. The President wrote that the report “describes principled decision-making but also reveals institutional and individual shortcomings that must be addressed.”
+> President Bacow wrote that he had told his senior team to begin implementing the recommendations “as soon as possible.” Provost Alan Garber, as chair of the Gift Policy Committee, was to lead work on the review of potential gifts, and Vice President Brian Lee was to carry it into development practice. He wrote that he had also asked Dean Claudine Gay “to respond to those aspects of the report that relate directly to the Faculty of Arts and Sciences.” Her letter of the same day is set out on the Program’s page . A separate review had found $200,937 of Epstein’s gifts unspent, and that sum was divided equally between My Life My Choice and Girls Educational Mentoring Services. The figure is in the President’s letter; the report does not mention it. The President wrote that the report “describes principled decision-making but also reveals institutional and individual shortcomings that must be addressed.”
 
 - [ ] Supported by the document as written.
 

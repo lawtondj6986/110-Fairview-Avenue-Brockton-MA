@@ -39,7 +39,7 @@ Caveat that must travel with it: Female seniors only; contact involving physical
 
 **2. /campus-safety/**
 
-> 2015 (Association of American Universities) More than 50 percent 16 percent of female seniors in the College reported nonconsensual completed or attempted penetration during their time at Harvard. Including nonconsensual touching, the figure was 31.2 percent. The published chart describes this as contact involving physical force or incapacitation.
+> 2015 (Association of American Universities) 53 percent of all degree-seeking students, as the President’s statement gives it 16 percent of female seniors in the College reported nonconsensual completed or attempted penetration during their time at Harvard. Including nonconsensual touching, the figure was 31.2 percent. The published chart describes this as contact involving physical force or incapacitation.
 
 - [ ] Supported by the document as written.
 

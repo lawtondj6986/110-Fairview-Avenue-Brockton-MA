@@ -1,6 +1,6 @@
 # Launch runbook
 
-The steps that remain to put the site on its own domain, in order. State on 28 December 2026.
+The steps that remain to put the site on its own domain, in order. State on 29 December 2026.
 `docs/LAUNCH-CHECKLIST.md` carries the same items with boxes to tick.
 
 ## Where things stand
@@ -132,7 +132,14 @@ Ledger row S-01 cites the first two and says they were not read.
 
 For each: open the document, compare every statement that cites it, correct what differs, add a `checked`
 date in `src/data/sources.ts` (and in `src/data/claims.ts` for a row whose sources are now all dated),
-`npm run check`, push. Until then the status page lists them as unread, which is accurate.
+`npm run check`, push. Until then the status page lists them as unread, which is accurate. All three
+addresses refused an automated request again on 29 December 2026; `/harvard-pages/` and
+`docs/archive/harvard-pages-2026-12-29.json` record the answers, and the page lists the Harvard hosts that
+the checking network does not reach, for anyone who wants to save those pages from a browser.
+
+One ledger row, P-44, was reworded on 29 December 2026 in the pass that compared that day's additions, and
+carries no check date. Compare it with the Kennedy School's published message
+(`hks-2026-wexner-building-denaming-update`) in a pass that did not write it, then add the date.
 
 ### 6. Reference statements still unchecked
 

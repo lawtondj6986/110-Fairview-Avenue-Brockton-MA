@@ -5,12 +5,12 @@
 **File:** `src/content/law/trademark-nominative-fair-use.md`  
 **Page:** `/law/trademark-nominative-fair-use/`  
 **Group:** Federal  
-**Risk score:** 315
+**Risk score:** 333
 
 For each statement: find it in an official or authoritative text, then tick it, correct the file,
 or soften the sentence so it no longer asserts what cannot be confirmed. Record the source you used.
 
-## Statements to check (19)
+## Statements to check (20)
 
 1. A trademark is a word, name, symbol or device used to identify a person's goods and distinguish them from those of others, and to indicate their source (15 U.S.C. § 1127).
    - Flags: Legal citation, Other number
@@ -28,63 +28,67 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-5. False statements that harm a reputation are the subject of defamation law, but the Lanham Act does reach misrepresentation of another person's goods, services or commercial activities in commercial advertising or promotion (15 U.S.C. § 1125(a)(1)(B)).
+5. In Prestonettes the Supreme Court said that when a mark is used in a way that does not deceive the public, it saw "no such sanctity in the word as to prevent its being used to tell the truth." Its dilution provision excludes fair use of a famous mark, other than as a designation of source, including use in criticizing or commenting upon the mark's owner (15 U.S.C. § 1125(c)(3)(A)(ii)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-6. A federal statute on cybersquatting provides a claim against a person who registers, traffics in or uses a domain name that is identical or confusingly similar to a distinctive mark with a bad faith intent to profit from the mark (15 U.S.C. § 1125(d)).
+6. False statements that harm a reputation are the subject of defamation law, but the Lanham Act does reach misrepresentation of another person's goods, services or commercial activities in commercial advertising or promotion (15 U.S.C. § 1125(a)(1)(B)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-7. The Act also recognizes that domain name registrars may have their own policies against names that are identical or confusingly similar to another's mark (15 U.S.C. § 1114(2)(D)).
+7. A federal statute on cybersquatting provides a claim against a person who registers, traffics in or uses a domain name that is identical or confusingly similar to a distinctive mark with a bad faith intent to profit from the mark (15 U.S.C. § 1125(d)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-8. The statute bars the import of goods that copy or simulate a registered mark or the name of a domestic manufacturer or trader (15 U.S.C. § 1124).
+8. The Act also recognizes that domain name registrars may have their own policies against names that are identical or confusingly similar to another's mark (15 U.S.C. § 1114(2)(D)).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-9. Remedies in a civil suit include injunctions (15 U.S.C. § 1116) and, under § 1117, the defendant's profits, damages and, in exceptional cases, attorney's fees.
+9. The statute bars the import of goods that copy or simulate a registered mark or the name of a domestic manufacturer or trader (15 U.S.C. § 1124).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-10. It gives notice that the mark is registered (15 U.S.C. § 1111).
+10. Remedies in a civil suit include injunctions (15 U.S.C. § 1116) and, under § 1117, the defendant's profits, damages and, in exceptional cases, attorney's fees.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-11. The Lanham Act is at 15 U.S.C. § 1051 and following.
+11. It gives notice that the mark is registered (15 U.S.C. § 1111).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-12. Infringement of registered marks is in § 1114.
+12. The Lanham Act is at 15 U.S.C. § 1051 and following.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-13. Unregistered marks, dilution and cybersquatting are addressed in § 1125.
+13. Infringement of registered marks is in § 1114.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-14. Statutory defenses are in § Nominative fair use is found mainly in court decisions.
+14. Unregistered marks, dilution and cybersquatting are addressed in § 1125.
+   - Flags: Legal citation, Other number
+   - [ ] Confirmed. Source: ______
+
+15. Statutory defenses are in § Nominative fair use is found mainly in court decisions.
    - Flags: Legal citation
    - [ ] Confirmed. Source: ______
 
-15. The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117, 1125 and 1127, and with § 1124.
+16. The statutory statements on this page were compared with 15 U.S.C. §§ 1111, 1114, 1115, 1116, 1117, 1125 and 1127, and with § 1124.
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 
-16. The other statements, apart from two, were compared on 28 December 2026 with the Supreme Court's opinions in Prestonettes, Inc. v.
+17. The other statements, apart from two, were compared on 28 December 2026 with the Supreme Court's opinions in Prestonettes, Inc. v.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-17. Coty (1924), KP Permanent Make-Up v.
+18. Coty (1924), KP Permanent Make-Up v.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-18. Lasting Impression (2004) and B&B Hardware v.
+19. Lasting Impression (2004) and B&B Hardware v.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-19. Hargis Industries (2015), and with overviews published by Cornell Law School's Legal Information Institute.
+20. Hargis Industries (2015), and with overviews published by Cornell Law School's Legal Information Institute.
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 

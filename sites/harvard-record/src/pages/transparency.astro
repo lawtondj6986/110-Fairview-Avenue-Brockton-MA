@@ -184,7 +184,7 @@ const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
       {read.not.length > 0 && <div><dt>Listed and not read ({read.not.length})</dt><dd class="small"><ul>{read.not.map(([id, s]) => <li><a href={`/sources/${id}/`}>{s.title}</a>, {s.publisher}</li>)}</ul></dd></div>}
     </dl>
   </details>
-  <p>The <a href="/status/">status page</a> gives the reason for each source read in part or not at all.</p>
+  <p>The <a href="/status/">status page</a> gives the reason for each source read in part or not at all. What each address on Harvard’s own hosts returned, and when, is recorded on <a href="/harvard-pages/">Harvard’s own pages</a>.</p>
 
   <h2 id="harvard-review">What rests on Harvard’s own review</h2>
   <p>

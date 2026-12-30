@@ -9,6 +9,8 @@
 **Original:** https://www.harvard.edu/media-relations/2022/02/10/harvard-statements/  
 **Status:** checked 2026-12-18
 
+**Note on this source:** On 29 December 2026 this address returned the page; the statements were word for word the same as in the copy read on 22 December 2026, and the site menu at the head of the page listed nine items where that copy listed three.
+
 ## Before you start
 
 - [ ] The link opens the publisher's own copy of the document.

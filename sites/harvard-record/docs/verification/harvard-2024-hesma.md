@@ -9,7 +9,7 @@
 **Original:** https://www.harvard.edu/president/news/2024/results-of-student-survey-on-sexual-misconduct-and-awareness  
 **Status:** checked 2026-12-18
 
-**Note on this source:** The full survey tables are published at hesma.harvard.edu.
+**Note on this source:** The full survey tables are published at hesma.harvard.edu. On 29 December 2026 this address returned a redirect (HTTP 301) to the same address with a closing slash, which returned the page; its words were the same as in the copy read on 22 December 2026.
 
 ## Before you start
 

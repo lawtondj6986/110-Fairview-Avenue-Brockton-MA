@@ -1,0 +1,99 @@
+---
+/**
+ * Harvard's own pages: what each address returned and when. Printed from src/data/harvard-pages.ts.
+ * Nothing is typed here but the frame: add a reading in the data file and the table follows.
+ */
+import Base from '../layouts/Base.astro';
+import { harvardPages, hostsNotReached, harvardPagesRead } from '../data/harvard-pages';
+import { sources } from '../data/sources';
+import { formatDate } from '../lib/citations';
+
+const rows = harvardPages.map((p) => ({ ...p, last: p.readings[0] }));
+const cited = rows.filter((p) => p.source && sources[p.source]);
+const others = rows.filter((p) => !(p.source && sources[p.source]));
+const count = (a: string) => rows.filter((p) => p.last.answer === a).length;
+---
+<Base
+  article={false}
+  title="Harvard’s own pages: what each returned and when"
+  description="A table of addresses on Harvard University’s own web hosts, with what each returned on the date this site requested it and a SHA-256 hash of the copy saved."
+  eyebrow="Standards"
+  lede={`This table records what an address on one of Harvard’s own web hosts returned on the date this site requested it. The latest requests were made on ${formatDate(harvardPagesRead)}.`}
+  reviewed="2026-12-29"
+>
+  <h2 id="what">What this table is, and what it is not</h2>
+  <ul>
+    <li><strong>It is a record of an answer on a date.</strong> Each row gives an address, the day it was requested, what came back, and where the site cites the page.</li>
+    <li><strong>It is not a claim about why.</strong> Pages move, are reorganised and are edited for many ordinary reasons. Where a page differs from an earlier copy, the row says what differs and nothing more. This site draws no conclusion from a difference, a redirect or a refusal.</li>
+    <li><strong>A refusal is not an absence.</strong> “Refused the request” means the host answered an automated request with an error page. It does not show whether the page opens in a browser, and it is not evidence about the document.</li>
+    <li><strong>The hash lets you compare a copy.</strong> Each row ends with the SHA-256 hash of the bytes this site saved. Anyone who holds a copy of the same page can compute the same hash (for example with <code>sha256sum</code>) and compare. The same hash means the same bytes. A different hash does not mean different words: these pages carry values that change from one request to the next, such as the name of a statistics script. Where this site compared the words, the note says so.</li>
+    <li><strong>It is not a search of Harvard’s websites.</strong> It lists the Harvard pages this site cites and a few of the other addresses that were requested. The Harvard Crimson and Harvard Magazine are independent publications and are not listed.</li>
+  </ul>
+
+  <ul class="figures full">
+    <li><span class="num">{rows.length}</span><span class="lbl">Addresses in this table</span></li>
+    <li><span class="num">{count('returned the page') + count('redirected, then returned the page')}</span><span class="lbl">Returned the page, directly or after a redirect</span></li>
+    <li><span class="num">{count('refused the request (403)')}</span><span class="lbl">Refused an automated request</span></li>
+  </ul>
+
+  <h2 id="cited">Pages this site cites</h2>
+  <div class="table-wrap full">
+    <table class="stack">
+      <caption>Addresses on Harvard’s hosts that the source register gives, with what each returned when last requested.</caption>
+      <colgroup><col style="width:30%" /><col style="width:13%" /><col style="width:19%" /><col style="width:38%" /></colgroup>
+      <thead><tr><th>Page and address</th><th>Requested</th><th>Returned</th><th>Note, and SHA-256 of the saved copy</th></tr></thead>
+      <tbody>
+        {cited.map((p) => (
+          <tr>
+            <th><a href={`/sources/${p.source}/`}>{p.title}</a><br /><span class="small hash-url"><a href={p.url} rel="nofollow noopener">{p.url}</a></span></th>
+            <td data-label="Requested"><time datetime={p.last.readUtc}>{formatDate(p.last.read)}</time></td>
+            <td data-label="Returned">{p.last.answer}{!p.last.answer.includes(p.last.http) && <> (HTTP {p.last.http})</>}{p.last.finalUrl && <>; the page came from <span class="small hash-url">{p.last.finalUrl}</span></>}</td>
+            <td data-label="Note">{p.note}<br /><span class="small">{p.last.sha256 ? <>SHA-256: <code class="hash">{p.last.sha256}</code></> : 'No hash: no copy of the page was obtained.'}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="others">Other Harvard pages requested</h2>
+  <p>These pages are not cited on this site. A list of titles is recorded for what it returned; it is not a search of the texts behind it.</p>
+  <div class="table-wrap full">
+    <table class="stack">
+      <colgroup><col style="width:30%" /><col style="width:13%" /><col style="width:19%" /><col style="width:38%" /></colgroup>
+      <thead><tr><th>Page and address</th><th>Requested</th><th>Returned</th><th>Note, and SHA-256 of the saved copy</th></tr></thead>
+      <tbody>
+        {others.map((p) => (
+          <tr>
+            <th>{p.title}<br /><span class="small hash-url"><a href={p.url} rel="nofollow noopener">{p.url}</a></span></th>
+            <td data-label="Requested"><time datetime={p.last.readUtc}>{formatDate(p.last.read)}</time></td>
+            <td data-label="Returned">{p.last.answer}{!p.last.answer.includes(p.last.http) && <> (HTTP {p.last.http})</>}</td>
+            <td data-label="Note">{p.note}<br /><span class="small">{p.last.sha256 ? <>SHA-256: <code class="hash">{p.last.sha256}</code></> : 'No hash: no copy of the page was obtained.'}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="not-reached">Harvard hosts that were not reached</h2>
+  <p>
+    The checks ran on a network that allows only some hosts. Requests to the hosts below did not leave that network,
+    so Harvard’s servers gave no answer. This is a limit of the checking, and says nothing about the pages.
+  </p>
+  <ul>
+    {hostsNotReached.map((h) => (<li><code>{h.host}</code>: {h.sought}</li>))}
+  </ul>
+
+  <h2 id="how">How the requests were made</h2>
+  <p>
+    Each address was requested as an ordinary public page, without a login. Several passes ran on the same day,
+    each making at most one request a second to a host, so some addresses were requested more than once that day,
+    two of the refused ones among them; the table gives one request for each address. Where a host refused, the
+    request was not made again in another form and no other copy was sought. An address
+    that this site made up by analogy and that answered “not found” is not listed: it is not a page known to have
+    existed. Times are kept
+    in the data file in Coordinated Universal Time; the dates printed are the publisher’s. Where an earlier saved
+    copy existed, the words on the two copies were compared line by line. The <a href="/status/">status page</a>
+    lists the sources that could not be opened, and <a href="/transparency/#read">How the sources were read</a>
+    says which were read in a copy on another site.
+  </p>
+</Base>

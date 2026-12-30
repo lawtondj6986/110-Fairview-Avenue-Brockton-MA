@@ -46,9 +46,9 @@ Caveat that must travel with it: The Crimson’s figures from the survey report,
 
 > On 4 August 2025 Harvard announced that it would combine its Office for Gender Equity and Office for Community Conduct in a new Office for Community Support, Non-Discrimination, Rights, and Responsibilities, led by the University’s Title IX coordinator.
 
-Caveat that must travel with it: Read through the Crimson. The date is derived from the article’s “Monday” and its web address. The announcement said the consolidation does not change any existing University policies. The Crimson also reports that the Title IX Office and the Office for Sexual Assault Prevention and Response were dissolved in 2021 and moved under the Office for Gender Equity.
+Caveat that must travel with it: The announcement was read through the Crimson. A Harvard page last updated in November 2026 says: “In August 2025, Harvard announced the creation of the Office for Community Support, Non-Discrimination, Rights and Responsibilities (CSNDR)”, made up of “the confidential SHARE Team (Sexual Harassment/Assault Resources and Education), the Prevention Team, and the Non-Discrimination Policy and Title IX Compliance Team.” The date is derived from the article’s “Monday” and its web address. The announcement said the consolidation does not change any existing University policies. The Crimson also reports that the Title IX Office and the Office for Sexual Assault Prevention and Response were dissolved in 2021 and moved under the Office for Gender Equity.
 
-Also rests on: crimson-2025-csndr
+Also rests on: crimson-2025-csndr, harvard-2026-csndr-description
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -77,7 +77,7 @@ Also rests on: crimson-2025-csndr
 
 **4. /campus-safety/**
 
-> The Crimson reported that in 2021 the Title IX Office and the Office for Sexual Assault Prevention and Response were dissolved and moved under the Office for Gender Equity as one entity. On 4 August 2025 Harvard announced that it would combine the Office for Gender Equity and the Office for Community Conduct in a new Office for Community Support, Non-Discrimination, Rights, and Responsibilities, led by the University’s Title IX coordinator. The Crimson reported that, according to the announcement, the consolidation does not change any existing University policies or eliminate resources, and that a mandatory e-learning module for all students, faculty, staff and postdoctoral fellows was introduced with it. “We recognized that our community was confused by different offices handling concerns that touched on issues of discrimination,” the coordinator told the Harvard Gazette, a University publication.
+> The Crimson reported that in 2021 the Title IX Office and the Office for Sexual Assault Prevention and Response were dissolved and moved under the Office for Gender Equity as one entity. On 4 August 2025 Harvard announced that it would combine the Office for Gender Equity and the Office for Community Conduct in a new Office for Community Support, Non-Discrimination, Rights, and Responsibilities, led by the University’s Title IX coordinator. The Crimson reported that, according to the announcement, the consolidation does not change any existing University policies or eliminate resources, and that a mandatory e-learning module for all students, faculty, staff and postdoctoral fellows was introduced with it. “We recognized that our community was confused by different offices handling concerns that touched on issues of discrimination,” the coordinator told the Harvard Gazette, a University publication. A Harvard page last updated in November 2026 describes the office as made up of three teams: “the confidential SHARE Team (Sexual Harassment/Assault Resources and Education), the Prevention Team, and the Non-Discrimination Policy and Title IX Compliance Team.”
 
 - [ ] Supported by the document as written.
 

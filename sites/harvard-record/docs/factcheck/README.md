@@ -7,11 +7,11 @@ statutes or agency pages. This register lists every sentence that makes a checka
 (a number, date, dollar threshold, deadline, legal citation, recent change or absolute claim) and every
 external link. Work from the top: the list is ordered by risk, and law explainers weigh most.
 
-**Scope:** 518 files; 261 have something to check; 823 flagged statements; 132 links.
+**Scope:** 518 files; 261 have something to check; 824 flagged statements; 132 links.
 
 | Flag | Statements |
 |---|---|
-| Legal citation | 313 |
+| Legal citation | 314 |
 | Dollar amount | 21 |
 | Percentage or rate | 15 |
 | Deadline or period | 20 |
@@ -19,15 +19,15 @@ external link. Work from the top: the list is ordered by risk, and law explainer
 | Date or year | 244 |
 | Recent change (may be out of date) | 28 |
 | Absolute statement | 131 |
-| Other number | 660 |
+| Other number | 661 |
 
 | # | File | Group | Statements | Links | Risk |
 |---|---|---|---|---|---|
 | 1 | [law/hipaa-privacy-rule](law/hipaa-privacy-rule.md) | Federal | 23 | 2 | 424 |
 | 2 | [law/title-vii](law/title-vii.md) | Federal | 22 | 2 | 376 |
 | 3 | [law/title-ix](law/title-ix.md) | Federal | 21 | 2 | 352 |
-| 4 | [law/charitable-contribution-deduction-and-quid-pro-quo](law/charitable-contribution-deduction-and-quid-pro-quo.md) | Federal | 14 | 2 | 319 |
-| 5 | [law/trademark-nominative-fair-use](law/trademark-nominative-fair-use.md) | Federal | 19 | 3 | 315 |
+| 4 | [law/trademark-nominative-fair-use](law/trademark-nominative-fair-use.md) | Federal | 20 | 3 | 333 |
+| 5 | [law/charitable-contribution-deduction-and-quid-pro-quo](law/charitable-contribution-deduction-and-quid-pro-quo.md) | Federal | 14 | 2 | 319 |
 | 6 | [law/fda-human-subjects-rules](law/fda-human-subjects-rules.md) | Federal | 19 | 2 | 313 |
 | 7 | [law/common-rule](law/common-rule.md) | Federal | 17 | 2 | 298 |
 | 8 | [law/phs-research-misconduct-policy](law/phs-research-misconduct-policy.md) | Federal | 16 | 2 | 268 |

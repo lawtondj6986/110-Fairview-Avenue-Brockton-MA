@@ -63,6 +63,11 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: Her view, not a finding. She made the remark the day before the article, and on 25 February Harvard announced the steps recorded at R-06 and N-09. The Globe reported that a Harvard spokesperson declined to answer its questions about employees’ relationships with Epstein but said officials were moving “expeditiously” to review the files to determine what actions are warranted.
    - Source: Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/
 
+4. (Row H-58) In his message of 1 May 2020 Harvard’s president wrote that he had asked Dean Claudine Gay “to respond to those aspects of the report that relate directly to the Faculty of Arts and Sciences.”
+   - The site classes this as: “Documented activity”.
+   - It adds this caveat: The President’s own statement of what he asked. The message does not say what the response was to be. What Dean Gay wrote and did that day is at R-02.
+   - Source: Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard
+
 The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/
 
 After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.

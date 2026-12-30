@@ -414,7 +414,7 @@ export const named: Named[] = [
       { kind: 'statement', on: '2021-03-25', in: 'Harvard Magazine', about: 'on the sanctions she imposed', quote: 'proportionate to the severity of the behavior observed and seek to uphold and further our shared community standards, while keeping the way open to productivity and improvement.' },
       { kind: 'statement', on: '2026-02-24', in: 'The Boston Globe', about: 'on Harvard and Epstein', quote: 'It is past time for the university to address what we’ve all learned on these matters in the last few months' },
     ],
-    claims: ['R-02', 'R-03', 'H-56'], pages: ['/program-for-evolutionary-dynamics/', '/harvard-reviews/'],
+    claims: ['R-02', 'R-03', 'H-56', 'H-58'], pages: ['/program-for-evolutionary-dynamics/', '/harvard-reviews/'],
   },
   {
     name: 'Hopi E. Hoekstra', sort: 'Hoekstra', role: 'staff',
@@ -669,7 +669,7 @@ export const named: Named[] = [
       { kind: 'declined', on: '2026-07', in: 'The Harvard Crimson', about: 'through a spokesperson, on his giving' },
       { kind: 'declined', on: '2026-11-06', in: 'Associated Press, carried by AOL', about: 'through a spokesperson, on Ohio State University’s decision' },
     ],
-    claims: ['B-09', 'B-14', 'P-01', 'P-02', 'P-03', 'P-04', 'P-05', 'P-06', 'P-07', 'P-20', 'P-21', 'P-22', 'P-26', 'P-27', 'P-28', 'B-31', 'B-32', 'B-41', 'P-30', 'P-33', 'N-29', 'N-30', 'P-34', 'X-11', 'X-15', 'X-21', 'X-16', 'P-15', 'P-13', 'P-35', 'P-38'], pages: ['/before-2008/', '/donors-and-community/', '/document-releases/', '/ghislaine-maxwell/', '/harvard-reviews/'],
+    claims: ['B-09', 'B-14', 'P-01', 'P-02', 'P-03', 'P-04', 'P-05', 'P-06', 'P-07', 'P-20', 'P-21', 'P-22', 'P-26', 'P-27', 'P-28', 'P-44', 'B-31', 'B-32', 'B-41', 'P-30', 'P-33', 'N-29', 'N-30', 'P-34', 'X-11', 'X-15', 'X-21', 'X-16', 'P-15', 'P-13', 'P-35', 'P-38'], pages: ['/before-2008/', '/donors-and-community/', '/document-releases/', '/ghislaine-maxwell/', '/harvard-reviews/'],
   },
   {
     name: 'Derek C. Bok', sort: 'Bok', role: 'staff',
@@ -780,7 +780,7 @@ export const named: Named[] = [
       { kind: 'for', on: '2026-02', in: 'The Harvard Crimson', quote: 'Jeffrey Epstein’s crimes are reprehensible.' },
       { kind: 'for', on: '2026-03', in: 'The Harvard Crimson', about: 'on the proposal to remove a name', quote: 'We take concerns raised by members of our community very seriously,' },
     ],
-    claims: ['P-05', 'P-06', 'P-07', 'P-20', 'P-26', 'P-30', 'A-08', 'P-02', 'N-10', 'B-33', 'H-18', 'D-06', 'P-36'], pages: ['/donors-and-community/'],
+    claims: ['P-05', 'P-06', 'P-07', 'P-20', 'P-26', 'P-44', 'P-30', 'A-08', 'P-02', 'N-10', 'B-33', 'H-18', 'D-06', 'P-36'], pages: ['/donors-and-community/'],
   },
   {
     name: 'Harvard Graduate Council', sort: 'Graduate Council', role: 'institution',

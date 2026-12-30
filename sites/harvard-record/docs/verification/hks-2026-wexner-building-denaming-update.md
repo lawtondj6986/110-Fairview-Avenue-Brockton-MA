@@ -18,13 +18,24 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### P-26 · Documented activity · graded A1
 
 > The Kennedy School published the dean’s message of 17 June 2026 on its website: the Office of the President had informed him and the submitters that “the University’s legal obligations prohibit such a denaming”, and he announced an annual named lecture, a leader in residence, two research seminars, listening sessions from 9 July, and a process from the fall to explore ways to contextualise the history.
 
 Caveat that must travel with it: The published message does not say what the legal obligations are and does not mention the proposed endowed chair. It records no response from Wexner; his reaction, as the Crimson reported it, is in the caveat to P-06.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### P-44 · Documented activity · graded A1
+
+> In his message of 17 June 2026, as the Kennedy School published it, the dean wrote that “it was communicated that Harvard’s policy leaves room for HKS to consider whether some form of contextualization of Wexner’s past association with Jeffrey Epstein would be appropriate”, that “it is critical that we engage in meaningful conversations about the broader issues raised by the Epstein case, including sexual violence, human trafficking, and the circumstances that contributed to a lack of accountability for these crimes”, and: “I know this news will be disappointing for those who wish to rename the building.”
+
+Caveat that must travel with it: The dean’s own words, from the same message as P-26. The message records no response from Wexner; his reaction, as the Crimson reported it, is in the caveat to P-06. He has not been charged and denies wrongdoing (P-03).
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -41,7 +52,7 @@ Caveat that must travel with it: The published message does not say what the leg
 
 **2. /donors-and-community/**
 
-> June 2026, steps the dean announced. In the same email the dean said Harvard’s policy left room for “some form of contextualization of Wexner’s past association with Jeffrey Epstein.” He announced an annual lecture, a visiting leader in residence, two research seminars and listening sessions. The email did not mention the proposed chair. The text the School published adds detail. The dean writes that “beginning in the fall I will initiate a process to explore potential ways to contextualize this part of our history.” The lecture “will be named for a prominent champion of women’s rights, to be determined in consultation with faculty, staff, and students”, and the first listening session was set for 9 July.
+> June 2026, steps the dean announced. In the same email the dean said Harvard’s policy left room for “some form of contextualization of Wexner’s past association with Jeffrey Epstein.” He announced an annual lecture, a visiting leader in residence, two research seminars and listening sessions. The email did not mention the proposed chair. The text the School published adds detail. Its sentence on contextualization reads: “Additionally, it was communicated that Harvard’s policy leaves room for HKS to consider whether some form of contextualization of Wexner’s past association with Jeffrey Epstein would be appropriate.” The dean writes that “beginning in the fall I will initiate a process to explore potential ways to contextualize this part of our history.” The lecture “will be named for a prominent champion of women’s rights, to be determined in consultation with faculty, staff, and students”, and the first listening session was set for 9 July. He also writes that “it is critical that we engage in meaningful conversations about the broader issues raised by the Epstein case, including sexual violence, human trafficking, and the circumstances that contributed to a lack of accountability for these crimes”, and: “I know this news will be disappointing for those who wish to rename the building.”
 
 - [ ] Supported by the document as written.
 

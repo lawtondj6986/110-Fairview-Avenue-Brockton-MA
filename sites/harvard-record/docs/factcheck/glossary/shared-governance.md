@@ -20,7 +20,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
    - Flags: Date or year, Other number
    - [ ] Confirmed. Source: ______
 
-3. The Supreme Court said in 1984 that it had never recognized a constitutional right of faculty to take part in academic policymaking.
+3. The Supreme Court said in 1984 that it had never recognized a constitutional right of faculty to take part in policymaking in academic institutions.
    - Flags: Date or year, Absolute statement, Other number
    - [ ] Confirmed. Source: ______
 

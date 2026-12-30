@@ -9,7 +9,7 @@
 **Original:** https://www.harvard.edu/denamingproposals  
 **Status:** checked 2026-12-22
 
-**Note on this source:** The page says it was last updated on 27 August 2025; read as saved on 22 December 2026. It describes the process in general and is not an account of any one request.
+**Note on this source:** The page says it was last updated on 27 August 2025; read as saved on 22 December 2026. It describes the process in general and is not an account of any one request. On 29 December 2026 this address returned a redirect (HTTP 301) to the same address with a closing slash, which returned the page; its words were the same as in the copies saved on 22 and on 27 December 2026. The page prints “This page was last updated August 27, 2025.”; its metadata gives a modification time of 8 October 2026 and does not say what was modified.
 
 ## Before you start
 
@@ -17,13 +17,24 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
 
 ### P-28 · Documented activity · graded A1
 
 > Harvard’s web page on denaming proposals says the initial review considers whether a gift or other legal agreement bears on the ability to dename, that a submission “contrary to legal obligations” does not go to full review, and that in such cases the Office of the President and Provost “will provide an explanation to the party or parties making the request.”
 
-Caveat that must travel with it: A description of the process in general, last updated on 27 August 2025, before the Wexner proposal was filed. It is not an account of that request. What the submitters said they were told is at P-06.
+Caveat that must travel with it: A description of the process in general. It is not an account of that request. What the submitters said they were told is at P-06.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### P-43 · Documented activity · graded A1
+
+> Harvard’s web page on denaming proposals says that, for a request that advances to a full review, a committee appointed by the dean’s office gives a final recommendation that the dean “Take no action”, “Dename”, or “Keep the name but contextualize it.”
+
+Caveat that must travel with it: A description of the process in general, not an account of any one request. The Crimson reported that the proposal about the Wexner name was turned down at the first stage and was not examined by a school committee (P-06). The page says it was last updated on 27 August 2025; its metadata gives a modification time of 8 October 2026 and does not say what was modified.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -34,7 +45,7 @@ Caveat that must travel with it: A description of the process in general, last u
 
 **1. /donors-and-community/**
 
-> The process in Harvard’s own words. Harvard’s web page on denaming proposals, which says it was last updated on 27 August 2025, lists among the points the initial review considers: “Whether there is a gift or other legal agreement that bears upon the ability to dename.” It says a submission does not go forward to full review if, among other reasons, it “is contrary to legal obligations”. It also says: “In cases where requests do not move forward to full review, the Office of the President and Provost will provide an explanation to the party or parties making the request.” The page describes the process in general. It is dated before the Wexner proposal was filed and does not mention it. The submitters’ statement that they were given no explanation of the legal obligations is reported above . One of them, a professor, told the Crimson: “The contact I received from the President’s office didn’t explain the reasoning, it just said that it had been determined that they can’t legally dename the building”. A student who backed the proposal said that the message was a four-sentence e-mail. The sources read record no answer from Harvard to those statements.
+> The process in Harvard’s own words. Harvard’s web page on denaming proposals, which says it was last updated on 27 August 2025, lists among the points the initial review considers: “Whether there is a gift or other legal agreement that bears upon the ability to dename.” It says a submission does not go forward to full review if, among other reasons, it “is contrary to legal obligations”. It also says: “In cases where requests do not move forward to full review, the Office of the President and Provost will provide an explanation to the party or parties making the request.” The page also says that for requests that advance to a full review, a committee appointed by the dean’s office “will provide a final recommendation that the Dean either”: “Take no action”, “Dename”, or “Keep the name but contextualize it.” The Crimson reported that the Wexner proposal was turned down at the first stage and was not examined by a school committee. The page describes the process in general. The date it prints is before the Wexner proposal was filed, and it does not mention the proposal. The page’s metadata gives a modification time of 8 October 2026 and does not say what was modified. The submitters’ statement that they were given no explanation of the legal obligations is reported above . One of them, a professor, told the Crimson: “The contact I received from the President’s office didn’t explain the reasoning, it just said that it had been determined that they can’t legally dename the building”. A student who backed the proposal said that the message was a four-sentence e-mail. The sources read record no answer from Harvard to those statements.
 
 - [ ] Supported by the document as written.
 

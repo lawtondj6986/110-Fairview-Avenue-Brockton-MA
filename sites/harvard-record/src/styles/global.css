@@ -338,6 +338,9 @@ td > a.small.sans { padding-block: 0.16rem; }
 .figures .lbl { display: block; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-top: 0.35rem; }
 
 /* ---------- Tables ---------- */
+/* A hash or a long address in a table cell: it may break anywhere, so that it never widens the table. */
+code.hash, .hash-url { overflow-wrap: anywhere; word-break: break-all; }
+code.hash { font-size: 0.78rem; }
 .table-wrap { margin: 1.75rem 0; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); overflow-x: auto; position: relative; }
 table { border-collapse: collapse; width: 100%; font-size: 0.93rem; line-height: 1.45; }
 caption { caption-side: top; text-align: left; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); padding: 0.75rem 0.9rem; border-bottom: 1px solid var(--rule); }

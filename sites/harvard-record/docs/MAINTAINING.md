@@ -183,6 +183,39 @@ publisher's group, and what a correction corrected), and the figures for pairs c
   `say`, `reply` and `why`. A statement about one matter is not a reply about another. When a source
   answers one, remove it and say so in the update log. Keep between 12 and 20.
 
+## Recording what Harvard's own addresses returned
+
+`/harvard-pages/` is printed from `src/data/harvard-pages.ts`. It records what each address on a Harvard host
+returned to one request on a date. It is a record of an answer, never of a reason. To repeat it:
+
+1. Take the addresses from the file (every source in the register whose address is on a `harvard.edu` host must
+   be in it; `tests/harvard-pages.test.ts` fails otherwise).
+2. Request each once (if several passes run, say on the page and in the archive that some addresses were
+   requested more than once) as an ordinary public page: `curl -sS -D headers -o body URL`, with curl's own user agent,
+   no login, at most one request a second for each host. For a redirect (301 or 302), request the address it
+   names once and save that. Note the time of each request in UTC.
+3. Stop at a refusal. If an address answers 401, 403 or 429, shows a challenge page, or the network refuses the
+   host, record that and do not ask again with other headers, and do not look for a mirror or a cache. For an
+   address that answers 404 or 410 and is a page known to have existed, look once for a copy at web.archive.org
+   and record the date of its capture. An address made up by analogy that answers 404 is not recorded at all.
+   A search address is not recorded either, and a note does not say what a list or a search lacks: what a
+   search page returns depends on how the search is built, and is no record of the texts behind it.
+4. Compute `sha256sum` of each saved body. Compare the words with the last saved copy (strip the tags and
+   compare line by line): the hash alone will differ between requests even when no word has changed, because
+   these pages carry a week-numbered script name and other values that change.
+5. Add a line at the head of `readings` for each address, and leave the earlier lines in place. Write in `note`
+   only what was compared with what, and the result. Do not write "removed", "deleted", "taken down", "hidden",
+   "still up", "no longer" or "now", and give no reason for a difference: a page that has moved or changed is a
+   fact with a date, not evidence of why. The test rejects those words in the data and on the page.
+6. Set `harvardPagesRead` to the publisher's date of the latest request. Put the full list of requests, with times
+   and hashes and without the saved pages, in `docs/archive/harvard-pages-YYYY-MM-DD.json`.
+7. If the words a page of the site cites have changed, treat it as in "Checking a source by hand": the source
+   note says what the address returned and when, and the row and the page follow the text that was read.
+   A source that had been refused and is read for the first time gets `opened`, not `checked`, loses
+   `unreadable`, and every "could not be opened" that speaks of it (rows S-01, S-15 and S-34, the page on campus
+   safety) is changed to what is then true.
+8. Add an entry to the update log. Say what was requested, what came back, and nothing about why.
+
 ## Handling a correction request
 
 1. Acknowledge it. Requests from people named on the site come first.

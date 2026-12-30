@@ -12,7 +12,7 @@ or soften the sentence so it no longer asserts what cannot be confirmed. Record 
 
 ## Statements to check (1)
 
-1. Federal agencies, for example, are told to document decisions and commitments reached orally (36 C.F.R. § 1222.22).
+1. Federal agencies, for example, are told to document substantive decisions and commitments reached orally (36 C.F.R. § 1222.22).
    - Flags: Legal citation, Other number
    - [ ] Confirmed. Source: ______
 

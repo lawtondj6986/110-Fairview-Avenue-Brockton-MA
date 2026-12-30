@@ -10,7 +10,7 @@
 **Original:** https://www.harvard.edu/president/news/2019/a-message-to-the-community-regarding-jeffrey-epstein/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** An interim statement made while the review was under way. Its figures (about $8.9 million in all; $186,000 unspent) were superseded on 1 May 2020. The research inventory lists this document as harvard-2019-bacow-message.
+**Note on this source:** An interim statement made while the review was under way. Its figures (about $8.9 million in all; $186,000 unspent) were superseded on 1 May 2020. The research inventory lists this document as harvard-2019-bacow-message. On 29 December 2026 this address returned a redirect (HTTP 301) to https://www.harvard.edu/president/news-and-statements-by-president-bacow/2019/a-message-to-the-community-regarding-jeffrey-epstein/, which returned the page; its words were the same as in the copy read on 22 December 2026. The page prints “Published on September 13, 2019”; its metadata gives 2019-09-13T00:02:48Z, the evening of 12 September in Cambridge, and the General Counsel’s letter dates the message 12 September 2019, the date used here.
 
 ## Before you start
 

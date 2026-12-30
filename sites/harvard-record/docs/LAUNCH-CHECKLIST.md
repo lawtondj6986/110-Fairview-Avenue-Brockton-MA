@@ -1,6 +1,6 @@
 # Launch checklist
 
-State on 28 December 2026. A ticked box means the item is done and was confirmed. An unticked box means it
+State on 29 December 2026. A ticked box means the item is done and was confirmed. An unticked box means it
 is not done, or could not be confirmed; nothing here is ticked on trust. `docs/LAUNCH-RUNBOOK.md` gives the
 same open items as steps in order.
 
@@ -24,6 +24,9 @@ same open items as steps in order.
   paragraphs, for whenever the owner wants to send them to a lawyer.
 - **Size on the evening of 28 December 2026:** 891 pages; 322 sources, 319 with a check date; 419 ledger
   rows, all with a check date; 274 automated tests. `npm run audit` gives the current count.
+- **Size on 29 December 2026:** 896 pages; 326 sources, 323 with a check date (three are unread); 426 ledger
+  rows, 425 with a check date (row P-44 was reworded in the separate pass and awaits another); 280 automated
+  tests.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
 
@@ -164,7 +167,11 @@ it and how.
 - [ ] **Read them, or leave them marked unread.** Who: the owner, or anyone who can open the documents.
       `npm run audit` lists the three: `ocr-2014-letter` and `ocr-2014-agreement` (the Office for Civil
       Rights letter and agreement of 2014; the hosting site refused access) and `hupd-asr` (the Harvard
-      police annual security report; the publisher's site refused automated access). Row S-01 lists the
+      police annual security report; the publisher's site refused automated access). All three addresses
+      refused an automated request again on 29 December 2026 (HTTP 403); the Department of Education's own
+      hosts for the two documents of 2014 (`www2.ed.gov`, `www.ed.gov`) are outside the network the checks
+      run on. To read them: open them in a browser, or allow `www2.ed.gov` in the session's network
+      settings. No mirror or cache was sought. Row S-01 lists the
       first two and says they were not read; the audit reports it as the one known inconsistency. Two STAT
       articles were read only in the part STAT shows without a subscription, and the status page says so.
 - [x] **Finish the check of four reworded ledger rows.** Who: a reader who wrote none of them. Rows G-10, G-19,
@@ -173,6 +180,19 @@ it and how.
       `docs/verification/` holds the worksheets.
 - [x] **Check row S-31 and its source.** Who: a reader who did not write them. Both were added late on 28 December.
       They were then compared with the saved text of the Harvard Magazine article (`hm-2026-union-actions`) and dated the same day.
+
+- [x] **Compare the additions of 29 December in a separate pass.** Who: a pass that did not write them. Done
+      the same day for the four new sources (`harvard-2019-aau-message`, `harvard-2015-survey-statement`,
+      `hks-annual-security-report-page`, `harvard-2026-csndr-description`), for six of the seven new rows
+      (P-43, D-17, H-58, S-32, S-33, S-34), for the two extended rows (S-07, S-19) and for P-28 after a
+      sentence was taken out of its caveat: each quotation and figure was found in the saved pages, which
+      are listed, with hashes, in `docs/archive/harvard-pages-2026-12-29.json`. The copy of Harvard's page
+      on denaming proposals saved on 22 December 2026 was found and has the same words as those of 27 and
+      29 December.
+- [ ] **Compare row P-44 once more.** Who: a pass that did not write it. The separate pass reworded it: the
+      dean's published message says "it was communicated that Harvard's policy leaves room", and the row
+      had given that as the dean's own statement about the policy. The row carries no check date. The page
+      on donors and the community quotes the sentence whole.
 
 ### (f) Reference statements still unchecked
 
@@ -190,7 +210,7 @@ it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (322 sources and 419 claims on 28 December).
+      `public/og.png` are typed into `scripts/og-card.html` (326 sources and 426 claims on 29 December; rendered again that day).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 
@@ -213,6 +233,18 @@ can require a login for production. That is the owner's decision.
 
 ## Done
 
+- [x] A table of what Harvard's own addresses returned, and when (29 December 2026). `/harvard-pages/` is
+      printed from `src/data/harvard-pages.ts`: every Harvard address in the source register and a few
+      others, each with the answer it gave to a request, the time, and a hash of the copy saved. Each row
+      was compared by script with the record of the requests (status, time, hash and size agree), and each
+      hash with the saved file. Some addresses were requested by more than one pass that day; the page and
+      the archive say so. A search address and a sentence about the titles in a list were taken out in the
+      separate pass: neither is a record of the texts behind it. No page
+      the site cites was found gone or changed in the words cited. The record of every request of that day
+      is in `docs/archive/harvard-pages-2026-12-29.json`. Most Harvard school hosts and the Gazette are
+      outside the network the requests ran on; the page lists them as not reached.
+      `tests/harvard-pages.test.ts` holds the table to its rules, among them that no note gives a reason
+      for an answer. `docs/MAINTAINING.md` says how to repeat it.
 - [x] The three sentences that had not had a read of their own were read by a reader who did not write
       them (28 December 2026). One was wrong and is corrected in the update log; two were narrowed.
 - [x] Replies and wording in rows, entries and source notes that are read alone (28 December 2026). A

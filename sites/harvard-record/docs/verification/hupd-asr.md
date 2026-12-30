@@ -9,7 +9,7 @@
 **Original:** https://www.hupd.harvard.edu/annual-security-report  
 **Status:** PENDING CHECK
 
-**Note on this source:** The Crimson reported the releases of 2025 and 2026 in the first days of October. Read the tables directly; counts depend on the reporting geography.
+**Note on this source:** The Crimson reported the releases of 2025 and 2026 in the first days of October. Read the tables directly; counts depend on the reporting geography. On 29 December 2026 this address returned an “Access Denied” page (HTTP 403) to an automated request; the report was not read on any date.
 
 ## Before you start
 
@@ -24,7 +24,7 @@ _None. This source is used for context or corroboration only._
 
 **1. /campus-safety/**
 
-> Annual Security Report. Federal law (the Clery Act) requires each college or university in the United States that takes part in federal student aid programs to prepare, publish and distribute an annual security report every year. The Department of Education’s regulations require the report to be distributed to enrolled students and current employees by October 1 of each year, and list rape and fondling among the crimes to be counted. The duty is the institution’s. Harvard’s report is issued by its police department; the Crimson reported that the report covering 2025 was released on 1 October 2026. Counts depend on which locations are included, so read the tables and their notes together.
+> Annual Security Report. Federal law (the Clery Act) requires each college or university in the United States that takes part in federal student aid programs to prepare, publish and distribute an annual security report every year. The Department of Education’s regulations require the report to be distributed to enrolled students and current employees by October 1 of each year, and list rape and fondling among the crimes to be counted. The duty is the institution’s. A Harvard Kennedy School policy page says the Harvard University Police Department publishes the report, that it “contains three years of statistics on reported campus or campus-related crimes”, and that a “hard copy of the Annual Security Report may be obtained by contacting the Harvard University Police Department”. The Crimson reported that the report covering 2025 was released on 1 October 2026. Counts depend on which locations are included, so read the tables and their notes together.
 
 - [ ] Supported by the document as written.
 
