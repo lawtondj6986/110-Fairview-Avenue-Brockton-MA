@@ -1,0 +1,344 @@
+{
+ "about": "Record of the requests made on the publisher’s date 30 December 2026 (16:06 to 16:12 UTC on 30 December 2026) to addresses on Harvard’s web hosts, to the hosts their redirects named, and to three addresses of the U.S. Department of Education: addresses, times, answers and SHA-256 hashes of the bytes saved. 44 requests in five parts. The saved pages themselves are not kept in the repository. An entry records what an address returned to a plain automated request on that date; it is not a statement about why. “network blocked” means the request did not leave the network the checks ran on, so the host gave no answer. No hash is kept for a refusal or a redirect. src/data/harvard-pages.ts is the part of this record that the site prints. Requests made the same day to this site’s own addresses are not part of this record.",
+ "publisher_date": "2026-12-30",
+ "method": "curl, without a login, with the user agent “HarvardPublicRecordProject-PageWatch/1.0 (independent reference site, not affiliated with Harvard University)” and no other added header. Five passes ran side by side, each requesting an address once and waiting at least 2 seconds between two requests to one host. Three addresses on news.harvard.edu were requested by two passes (the Gazette articles of 12 April 2015, 18 April 2019 and 21 October 2024), and each pair of answers had the same bytes. An address that answered 403 was not requested again, in any form; no mirror or cache was sought. Where a redirect named another address, that address was requested once. Addresses were the home page of a host or were taken from links on pages already saved or returned that day, with two exceptions that their entries note. Search addresses and their answers are listed here and are not in the table.",
+ "parts": {
+  "gazette": [
+   {
+    "url": "https://news.harvard.edu/gazette/?s=epstein",
+    "read_at_utc": "2026-12-30T16:08:27Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "eea41cf021669711aeb972ef0dab894f0a466e64f0176d44442df5fdb973a0c2",
+    "bytes": 114866,
+    "note": "a search address; the page returned draws its results by script and none were obtained; not recorded in the table"
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2021/02/harvard-issues-report-on-sexual-harassment/",
+    "read_at_utc": "2026-12-30T16:10:10Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "d2db42323e15bca11a1c44e7526a29d3ff0674f6cdbafea0447e7e01c7b333e1",
+    "bytes": 152749
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2020/06/alan-garber-and-brian-lee-discuss-the-universitys-gift-policy",
+    "read_at_utc": "2026-12-30T16:10:13Z",
+    "http": "301",
+    "status": "redirected"
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2024/10/significant-decline-in-sexual-misconduct-at-harvard-survey-finds/",
+    "read_at_utc": "2026-12-30T16:10:16Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "d66599e88fca1e724baf7c29271ef1bf1f9c8ec7ab5c97787b5e786010ecdc73",
+    "bytes": 146610
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2020/10/harvard-announces-committee-to-articulate-principles-on-renaming/",
+    "read_at_utc": "2026-12-30T16:10:19Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "12c9cf9d7d2d9c5b43d6433148780c7e48ebfda363eb20dfb7c2d4f725cb9ce2",
+    "bytes": 155646
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2023/11/committee-to-review-request-to-dename-winthrop-house/",
+    "read_at_utc": "2026-12-30T16:10:22Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "535e08e6c04b657326471481b0c3f2b7dcec59d550ae1967a34682afa89fa136",
+    "bytes": 146898
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2025/07/committee-recommends-maintaining-name-of-winthrop-house-adding-historical-context/",
+    "read_at_utc": "2026-12-30T16:10:25Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "a38f3ca7f8979f107fba6a06b3d99ad62ff1b2f80d36ca47bd36cea5c6e2d2b3",
+    "bytes": 144588
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2020/06/alan-garber-and-brian-lee-discuss-the-universitys-gift-policy/",
+    "read_at_utc": "2026-12-30T16:10:32Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "4d3cfa2f6ac9151b5b35ac0d00f7fb7c20ff5a01204bb906f2661707ded0fbf9",
+    "bytes": 152814
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/archives/",
+    "read_at_utc": "2026-12-30T16:11:16Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "78be98105410af08ec64aa63aa93f782ee48d1dd8482f04ee6ec4a93946718a7",
+    "bytes": 213446
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2019/04/harvard-launches-new-student-survey-on-sexual-misconduct/",
+    "read_at_utc": "2026-12-30T16:11:19Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "78a7a4b98abb55fb29801d40d086a2459ec98a24f52fe94193187d0ef78608a0",
+    "bytes": 151308
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2015/04/seeking-answers-on-campus-sexual-assault/",
+    "read_at_utc": "2026-12-30T16:11:22Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "20aa2dfeb09a4dad5010233a27e61a48edf8ae6dd66aa72575e92b3de055c63d",
+    "bytes": 157285
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/newsplus/wexners-give-3m-to-hkss-center-for-public-leadership/",
+    "read_at_utc": "2026-12-30T16:11:50Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "20619278d1a6529ea0db69c3c18c355f4d9784ff0689ad52f9292e0ea2be6682",
+    "bytes": 139632
+   }
+  ],
+  "gift_policy": [
+   {
+    "url": "https://provost.harvard.edu/gift-policies",
+    "read_at_utc": "2026-12-30T16:09:14Z",
+    "http": "403",
+    "status": "refused",
+    "note": "the address came from the request list of 29 December 2026 and was not found as a link in a saved page; not recorded in the table"
+   },
+   {
+    "url": "https://alumni.harvard.edu/giving/gift-policy-guide",
+    "read_at_utc": "2026-12-30T16:09:17Z",
+    "http": "403",
+    "status": "refused",
+    "note": "the address came from the request list of 29 December 2026; the Harvard Gazette interview returned later the same day links to it. The body returned was a challenge page; the challenge was not attempted"
+   },
+   {
+    "url": "https://provost.harvard.edu/files/provost/files/report_of_committee_to_president_bacow_january_2021.pdf",
+    "read_at_utc": "2026-12-30T16:10:22Z",
+    "http": "403",
+    "status": "refused"
+   },
+   {
+    "url": "https://alumni.harvard.edu/sites/default/files/page/files/Gift_Policy_Guide_Overview.pdf",
+    "read_at_utc": "2026-12-30T16:10:25Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "989d5acddc678fe4b8264fb715e1ca670f30f71079083f97465d7ed4eb6fae31",
+    "bytes": 77369
+   }
+  ],
+  "safety_offices": [
+   {
+    "url": "https://titleix.harvard.edu/",
+    "read_at_utc": "2026-12-30T16:07:46Z",
+    "http": "403",
+    "status": "refused"
+   },
+   {
+    "url": "https://oge.harvard.edu/",
+    "read_at_utc": "2026-12-30T16:07:48Z",
+    "http": "403",
+    "status": "refused"
+   },
+   {
+    "url": "https://csndr.harvard.edu/",
+    "read_at_utc": "2026-12-30T16:07:51Z",
+    "http": "403",
+    "status": "refused"
+   },
+   {
+    "url": "https://hesma.harvard.edu/",
+    "read_at_utc": "2026-12-30T16:07:53Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "3550cdca82a2417dfa5f29c9d43e883aa57830971b5099ab000655cda2b4cb59",
+    "bytes": 87651
+   },
+   {
+    "url": "https://hesma.harvard.edu/files/2024/10/HESMA-Results-At-A-Glance-2024-1.pdf",
+    "read_at_utc": "2026-12-30T16:08:09Z",
+    "http": "302",
+    "status": "redirected",
+    "redirect_to": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/4/628/files/2024/10/HESMA-Results-At-A-Glance-2024-1.pdf",
+    "note": "the redirect names a host that is not Harvard’s; the request to that host did not leave the network the checks ran on"
+   },
+   {
+    "url": "https://hesma.harvard.edu/files/2024/10/Harvard_2024_Final_Report_Appendices_Data_Tables.pdf",
+    "read_at_utc": "2026-12-30T16:08:11Z",
+    "http": "302",
+    "status": "redirected",
+    "redirect_to": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/4/628/files/2024/10/Harvard_2024_Final_Report_Appendices_Data_Tables.pdf",
+    "note": "the redirect names a host that is not Harvard’s; the request to that host did not leave the network the checks ran on"
+   },
+   {
+    "url": "https://hesma.harvard.edu/files/2024/10/20241022-HESMA-Community-Event-Presentation.pdf",
+    "read_at_utc": "2026-12-30T16:08:13Z",
+    "http": "302",
+    "status": "redirected",
+    "redirect_to": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/4/628/files/2024/10/20241022-HESMA-Community-Event-Presentation.pdf",
+    "note": "the redirect names a host that is not Harvard’s; the request to that host did not leave the network the checks ran on"
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2024/10/significant-decline-in-sexual-misconduct-at-harvard-survey-finds/",
+    "read_at_utc": "2026-12-30T16:08:16Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "d66599e88fca1e724baf7c29271ef1bf1f9c8ec7ab5c97787b5e786010ecdc73",
+    "bytes": 146610
+   },
+   {
+    "url": "https://news.harvard.edu/wp-content/uploads/2015/09/final_report_harvard_9.21.15.pdf?m=1442784546&utm_source=SilverpopMailing&utm_medium=email&utm_campaign=Mailing%209.21.15%20",
+    "read_at_utc": "2026-12-30T16:08:19Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "3a1556b31bfb9b6605d5ffa87996df396a8f17f2b1006c1abd614e0c38574080",
+    "bytes": 2728671
+   },
+   {
+    "url": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/4/628/files/2024/10/HESMA-Results-At-A-Glance-2024-1.pdf",
+    "read_at_utc": "2026-12-30T16:08:27Z",
+    "http": "000",
+    "status": "network blocked"
+   },
+   {
+    "url": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/4/628/files/2024/10/Harvard_2024_Final_Report_Appendices_Data_Tables.pdf",
+    "read_at_utc": "2026-12-30T16:08:29Z",
+    "http": "000",
+    "status": "network blocked"
+   },
+   {
+    "url": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/4/628/files/2024/10/20241022-HESMA-Community-Event-Presentation.pdf",
+    "read_at_utc": "2026-12-30T16:08:31Z",
+    "http": "000",
+    "status": "network blocked"
+   },
+   {
+    "url": "https://www.westat.com/wp-content/uploads/2024/10/HESMA_FinalAggregateReport_10_21_24.pdf",
+    "read_at_utc": "2026-12-30T16:08:57Z",
+    "http": "000",
+    "status": "network blocked"
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2019/04/harvard-launches-new-student-survey-on-sexual-misconduct/",
+    "read_at_utc": "2026-12-30T16:09:00Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "78a7a4b98abb55fb29801d40d086a2459ec98a24f52fe94193187d0ef78608a0",
+    "bytes": 151308
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2015/04/seeking-answers-on-campus-sexual-assault/",
+    "read_at_utc": "2026-12-30T16:09:02Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "20aa2dfeb09a4dad5010233a27e61a48edf8ae6dd66aa72575e92b3de055c63d",
+    "bytes": 157285
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2018/09/harvard-adds-to-title-ix-initiatives/",
+    "read_at_utc": "2026-12-30T16:09:35Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "ed2baa9ade7083c71900834ab59c5c4ec461e2ab835677e725e93330d047cf7c",
+    "bytes": 145254
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2018/05/harvard-charts-road-ahead-on-title-ix-efforts/",
+    "read_at_utc": "2026-12-30T16:09:38Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "68f737d9f1e6269f7ced5d2acf00745e8771497cb912bdc553616474ca6073ea",
+    "bytes": 153259
+   },
+   {
+    "url": "https://odr.harvard.edu/",
+    "read_at_utc": "2026-12-30T16:09:55Z",
+    "http": "000",
+    "status": "network blocked"
+   },
+   {
+    "url": "https://osapr.harvard.edu/",
+    "read_at_utc": "2026-12-30T16:09:57Z",
+    "http": "000",
+    "status": "network blocked"
+   }
+  ],
+  "schools": [
+   {
+    "url": "https://www.fas.harvard.edu/",
+    "read_at_utc": "2026-12-30T16:06:41Z",
+    "http": "403",
+    "status": "refused"
+   },
+   {
+    "url": "https://hls.harvard.edu/",
+    "read_at_utc": "2026-12-30T16:06:41Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "761c9323180ce7885e7b90b7dde7d26a43d095747d91b8539b502e55b64e8288",
+    "bytes": 709880
+   },
+   {
+    "url": "https://hms.harvard.edu/",
+    "read_at_utc": "2026-12-30T16:06:41Z",
+    "http": "200",
+    "status": "challenge page",
+    "sha256": "168342371f360d4e395e980f144061ff2623b38312c05c488896865d45444627",
+    "bytes": 5996,
+    "note": "HTTP 200 carrying a challenge page in place of the home page; treated as a refusal; no further request to the host; not recorded in the table"
+   },
+   {
+    "url": "https://hls.harvard.edu/search",
+    "read_at_utc": "2026-12-30T16:07:10Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "25eaeac6b6a37e769a8cddba4c1d6b9eae008678b0834381042cbad72fdb1014",
+    "bytes": 599228,
+    "note": "a search address; results are drawn by script and none were in the page returned; not recorded in the table"
+   },
+   {
+    "url": "https://hls.harvard.edu/?s=Epstein",
+    "read_at_utc": "2026-12-30T16:07:21Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "648951aac551596ae78df1c232c06145ddf3eaf23f3511e99e9056e041663f51",
+    "bytes": 599352,
+    "note": "a search address; results are drawn by script and none were in the page returned; not recorded in the table"
+   },
+   {
+    "url": "https://hls.harvard.edu/today/",
+    "read_at_utc": "2026-12-30T16:07:44Z",
+    "http": "200",
+    "status": "returned",
+    "sha256": "25a3045dfc2d8d55c101b16fd4ba6eeff1707b8bf7c59009b06ca881aac0620b",
+    "bytes": 661859
+   }
+  ],
+  "department_of_education": [
+   {
+    "url": "https://www2.ed.gov/documents/press-releases/harvard-law-letter.pdf",
+    "read_at_utc": "2026-12-30T16:06:42Z",
+    "http": "403",
+    "status": "refused",
+    "note": "not a Harvard host; the body returned was a block page, not the document"
+   },
+   {
+    "url": "https://www2.ed.gov/documents/press-releases/harvard-law-agreement.pdf",
+    "read_at_utc": "2026-12-30T16:06:45Z",
+    "http": "403",
+    "status": "refused",
+    "note": "not a Harvard host; the body returned was a block page, not the document"
+   },
+   {
+    "url": "https://www.ed.gov/news/press-releases/harvard-law-school-found-violation-title-ix-agrees-remedy-sexual-harassment-including-sexual-assault-students",
+    "read_at_utc": "2026-12-30T16:07:24Z",
+    "http": "403",
+    "status": "refused",
+    "note": "not a Harvard host; the body returned was a block page, not the document"
+   }
+  ]
+ }
+}

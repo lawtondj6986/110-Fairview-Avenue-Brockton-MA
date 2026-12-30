@@ -39,6 +39,17 @@ day, and the commands the maintainer runs once the owner says “done”.
   again after that pass and has had no separate read. `npm run audit` gives the current count.
 - **Size on the morning of 30 December 2026:** 899 pages; 328 sources, 325 with a check date (three are unread);
   438 ledger rows, all with a check date; 337 automated tests.
+- **Size after the reading of Harvard's own pages on 30 December 2026:** 910 pages; 339 sources, 335 with a
+  check date, one (the Gift Policy Guide) read on 30 December and pending check, three unread; 449 ledger rows,
+  440 with a check date and nine pending check (H-59 to H-61, H-11, H-36, H-38, H-51 and P-17, each of which
+  rests in part on the Gift Policy Guide, and S-04, reworded in the separate pass); 338 automated tests.
+  A separate pass on 30 December compared 13 rows and 10 sources with the saved texts and they carry that
+  date. **Owner's decision, open:** the guide's page on `alumni.harvard.edu` refused the request (403) and the
+  guide's PDF, at another address on the same host that Harvard Magazine prints, was requested 68 seconds later
+  and returned. If that is not allowed by the rule that a refusal is not worked round, the source
+  `harvard-2020-gift-policy-guide`, rows H-59 to H-61 and the guide-based passages in H-11, H-36, H-38, H-51,
+  P-17 and on `/harvard-reviews/` come out; if it is allowed, those rows and the source can be dated.
+  `npm run audit` gives the current count.
 - **Changes of 30 December 2026, before the DNS change** (none adds a statement about the subject): the section
   list reopens when a narrow window is widened; the search page speaks its count once, after typing pauses, and is
   marked `noindex` and left out of the sitemap; the back-links and grade badges in every reference list are named
@@ -47,10 +58,14 @@ day, and the commands the maintainer runs once the owner says “done”.
   carries no HTML entity; a character outside the first-screen fonts is drawn in the site's typeface; the Privacy
   page says “sign-up forms” where it said “forms”. `tests/launch-guards.test.mjs`, three new rules in
   `scripts/check-dist.mjs` and two checks in `scripts/smoke.mjs` hold each of them.
-- **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
-  outside what that machine may reach. The commands in item (c) are the check. A rehearsal on 30 December 2026
-  ran rows 2 to 11 and 14 against a build served on that machine with the headers of `vercel.json`; each gave
-  the expected answer. Rows 1, 12 and 13 need the real host.
+- **Confirmed on the address that is live today, 30 December 2026 (16:05 to 16:10 UTC):** rows 2 to 11 and 14
+  to 16 of item (c), run against `https://harvard-public-record.vercel.app`, each gave the expected answer, and
+  38 pages (the home page, `/ledger/`, `/sources/`, one source record, `/search/` and 33 others) returned `200`,
+  and each matched the build of commit `8530da1` byte for byte. **Not confirmed:** rows 1, 12 and 13, which need
+  the domain after the DNS change; the certificate cannot be judged from the maintainer's machine, whose network
+  re-signs connections. On that day `www.harvarduniversityalumni.com` showed the registrar's parking page and
+  the bare domain did not complete a secure connection from the maintainer's machine. Row 17 (the two
+  redirects to the corrections policy) was added after that run and is not yet deployed.
 - **What the Vercel connector reported on 30 December 2026:** both names attached and verified; the bare domain
   redirecting to `www`; DNS still the registrar's parking page (the registrar is Namecheap); no redirect yet on
   `harvard-public-record.vercel.app`.
@@ -80,9 +95,11 @@ it and how.
          shows the latest commit.
       2. Open `https://harvard-public-record.vercel.app/` and look at the home page, `/ledger/`, `/search/` and
          `/updates/`.
-      3. The maintainer runs rows 2 to 11 and rows 14 to 16 of item (c) against that address.
+      3. The maintainer runs rows 2 to 11 and rows 14 to 17 of item (c) against that address. Rows 2 to 11
+         and 14 to 16 were run on 30 December 2026 for the commit then live (`8530da1`) and passed; repeat
+         after any later push.
       Do not start (a) until this passes. If the maintainer's machine cannot reach the hosts (the assistant's
-      could not on 30 December 2026), the owner's browser check of item (c) stands in for rows 2 to 11, and the
+      could not reach the custom domain's site, and could reach the Vercel address, on 30 December 2026), the owner's browser check of item (c) stands in for rows 2 to 11, and the
       maintainer confirms DNS with the Vercel connector (`get_domain_config` for both names: `misconfigured` must
       be `false`). The owner can instead allow `harvard-public-record.vercel.app`,
       `www.harvarduniversityalumni.com` and `harvarduniversityalumni.com` in the session's network settings.
@@ -179,6 +196,7 @@ it and how.
       | 14 | `curl -sI https://www.harvarduniversityalumni.com/sources/crimson-2023-lopez-retires/` | `308` with `location: /updates/#2026-12-28-48` (a source record removed on 28 December, sent to the log entry that says so) |
       | 15 | `curl -sI https://www.harvarduniversityalumni.com/nav.js` | `200` with a `cache-control` that contains `max-age=86400` (the host may drop the `stale-while-revalidate` part; that is expected) |
       | 16 | `curl -s https://www.harvarduniversityalumni.com/updates.xml \| head -2` | a second line beginning `<rss version="2.0"` |
+      | 17 | `curl -sI https://www.harvarduniversityalumni.com/corrections/` and the same for `/contact/` | `308` with `location: /about/#corrections` for both (two addresses that no page uses, sent to the corrections policy) |
 
       In a browser: open the Console tab on the home page,
       `/ledger/`, `/search/` and `/briefing/` and see no blocked script or style. Then open `/updates.xml`: in
@@ -186,10 +204,10 @@ it and how.
       reports a blocked style that belongs to the browser's own viewer for XML, not to the site. That is
       expected, and the sitemap address behaves the same way. Do not loosen the policy in `vercel.json` for it.
 
-      If row 1 or 2 shows the parking page or a certificate error, DNS has not finished changing: wait and
-      repeat. If any of rows 3 to 9, or rows 14 to 16, differs, `vercel.json` is not being applied as written: tell the
+      If row 1 prints nothing, or row 1 or 2 shows the parking page or a certificate error, DNS has not
+      finished changing: wait and repeat. If any of rows 3 to 9, or rows 14 to 17, differs, `vercel.json` is not being applied as written: tell the
       maintainer before going on. The same commands with `https://harvard-public-record.vercel.app` in
-      place of the domain (rows 2 to 11 and 14 to 16) check the address that is live today: that is the second item above.
+      place of the domain (rows 2 to 11 and 14 to 17) check the address that is live today: that is the second item above.
 - [ ] **Redirect the Vercel address to the domain.** Who: the owner. Only after every row above passes, and
       not before: until then the Vercel address is the only one that shows the site. Vercel → project →
       Settings → Domains → `harvard-public-record.vercel.app` → Edit → redirect to
@@ -289,7 +307,7 @@ it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (328 sources and 438 claims after the additions from saved texts, dated 29 December; rendered again then).
+      `public/og.png` are typed into `scripts/og-card.html` (339 sources and 449 claims after the reading of Harvard's own pages on 30 December; rendered again then).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 
@@ -320,8 +338,12 @@ can require a login for production. That is the owner's decision.
       the archive say so. A search address and a sentence about the titles in a list were taken out in the
       separate pass: neither is a record of the texts behind it. No page
       the site cites was found gone or changed in the words cited. The record of every request of that day
-      is in `docs/archive/harvard-pages-2026-12-29.json`. Most Harvard school hosts and the Gazette are
-      outside the network the requests ran on; the page lists them as not reached.
+      is in `docs/archive/harvard-pages-2026-12-29.json`. Most Harvard school hosts and the Gazette were
+      outside the network the requests ran on that day; the page lists the hosts not reached, with a date.
+      On 30 December 2026 ten of those hosts answered: the Gazette and three others returned pages, five
+      refused the request and one returned a challenge page. The page names them, the table has a row for
+      each address that is recorded, and `docs/archive/harvard-pages-2026-12-30.json` lists every request
+      of that day.
       `tests/harvard-pages.test.ts` holds the table to its rules, among them that no note gives a reason
       for an answer. `docs/MAINTAINING.md` says how to repeat it.
 - [x] The three sentences that had not had a read of their own were read by a reader who did not write

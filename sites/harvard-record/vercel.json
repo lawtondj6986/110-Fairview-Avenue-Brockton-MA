@@ -1,7 +1,9 @@
 {
   "trailingSlash": true,
   "redirects": [
-    { "source": "/sources/crimson-2023-lopez-retires/", "destination": "/updates/#2026-12-28-48", "permanent": true }
+    { "source": "/sources/crimson-2023-lopez-retires/", "destination": "/updates/#2026-12-28-48", "permanent": true },
+    { "source": "/corrections/", "destination": "/about/#corrections", "permanent": true },
+    { "source": "/contact/", "destination": "/about/#corrections", "permanent": true }
   ],
   "headers": [
     {

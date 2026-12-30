@@ -22,9 +22,9 @@
 
 > Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
 
-Caveat that must travel with it: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. A dated copy of the guide was not seen.
+Caveat that must travel with it: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. The copy of the guide read on 30 December 2026 is dated “May 2020” on its cover; it does not give a day or say when it was first made public. The Harvard Gazette’s interview with the Provost and the Vice President, dated 30 June 2020, speaks of a guide “shared today”.
 
-Also rests on: crimson-2020-gift-guide, crimson-2021-faculty-meeting
+Also rests on: crimson-2020-gift-guide, crimson-2021-faculty-meeting, harvard-2020-gift-policy-guide, gazette-2020-gift-policy
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,9 +35,9 @@ Also rests on: crimson-2020-gift-guide, crimson-2021-faculty-meeting
 
 > Harvard released a gift policy guide in 2020 after its Epstein report recommended clearer procedures; the guide says naming recognition may be revoked where a donor’s conduct makes continued use of the name damaging to the University, with norms ordinarily assessed at the time of the gift.
 
-Caveat that must travel with it: Quoted from the Crimson’s reports of the guide, not the guide itself. Three Crimson articles date its release: 30 June 2020, late May 2020 and, in a report of May 2021, May 2020.
+Caveat that must travel with it: Quoted from the Crimson’s report of the guide; the same sentences are in the copy of the guide read on 30 December 2026 (p. 5), which says that the University may do so “with approval of the Corporation” (H-61). Three Crimson articles date its release: 30 June 2020, late May 2020 and, in a report of May 2021, May 2020. The copy read is dated “May 2020” on its cover. The Harvard Gazette’s interview with the Provost and the Vice President, dated 30 June 2020, speaks of a guide “shared today”.
 
-Also rests on: crimson-2020-gift-guide, crimson-2021-faculty-meeting
+Also rests on: crimson-2020-gift-guide, crimson-2021-faculty-meeting, harvard-2020-gift-policy-guide, gazette-2020-gift-policy
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -65,13 +65,13 @@ Caveat that must travel with it: None.
 
 **2. /donors-and-community/**
 
-> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee “be formally tasked with developing a set of written expectations that will expand the universe of gifts and donors who should be evaluated.” On 30 June 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020, and a third, of May 2021, to May 2020. What Harvard Magazine quoted from the policy is on the Harvard reviews page.
+> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee “be formally tasked with developing a set of written expectations that will expand the universe of gifts and donors who should be evaluated.” On 30 June 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020, and a third, of May 2021, to May 2020. The copy of the guide read for this site on 30 December 2026 is dated “May 2020” on its cover and gives no day. The Harvard Gazette’s interview with the Provost and the Vice President, dated 30 June 2020, speaks of a guide “shared today”. What Harvard Magazine quoted from the policy is on the Harvard reviews page.
 
 - [ ] Supported by the document as written.
 
 **3. /harvard-reviews/**
 
-> The Crimson reported on 30 June 2020 that Harvard had released a gift policy guide, which it called the first of its kind. The guide lists priorities that include “upholding academic freedom,” “adhering to institutional values” and “avoiding conflicts of interest.” Provost Garber described it as “a living document” and “a companion to a process,” not a set of rules standing apart from the Gift Policy Committee. A later Crimson article dates the six-page guide to late May 2020. A third, of 4 May 2021, reports that Provost Garber “reminded faculty of the University’s gift policy guide released in May 2020.” Two of the three Crimson accounts therefore give May 2020, and the first describes a release on Tuesday 30 June. We have not seen a dated copy of the guide. “First of its kind” is the Crimson’s description of the published guide. A year earlier, in late May 2019, the Crimson had quoted a Harvard website as referring to an internal “University Gift Policy Guide” that the alumni affairs and development office kept up to date, and had reported that the gift policy was “not made available to the public.” The sources read do not say how the 2020 guide relates to that earlier internal one.
+> The Crimson reported on 30 June 2020 that Harvard had released a gift policy guide, which it called the first of its kind. The guide lists priorities that include “upholding academic freedom,” “adhering to institutional values” and “avoiding conflicts of interest.” Provost Garber described it as “a living document” and “a companion to a process,” not a set of rules standing apart from the Gift Policy Committee. A later Crimson article dates the six-page guide to late May 2020. A third, of 4 May 2021, reports that Provost Garber “reminded faculty of the University’s gift policy guide released in May 2020.” Two of the three Crimson accounts therefore give May 2020, and the first describes a release on Tuesday 30 June. The copy of the guide read for this site on 30 December 2026 is dated “May 2020” on its cover. It does not give a day, and does not say when it was first made public. The Harvard Gazette, the University’s news office, printed an interview with Provost Garber and Vice President Lee under the date 30 June 2020. Its interviewer says to the Provost: “you’ve shared today a guide that outlines how Harvard approaches philanthropy”, and the Provost speaks of “this gift policy guide that we’ve shared today”. That is the same day as the first Crimson account. The interview does not mention Jeffrey Epstein or the report of May 2020. “First of its kind” is the Crimson’s description of the published guide. A year earlier, in late May 2019, the Crimson had quoted a Harvard website as referring to an internal “University Gift Policy Guide” that the alumni affairs and development office kept up to date, and had reported that the gift policy was “not made available to the public.” The sources read do not say how the 2020 guide relates to that earlier internal one.
 
 - [ ] Supported by the document as written.
 

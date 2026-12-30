@@ -10,7 +10,7 @@
 **Original:** https://www.harvard.edu/president/news-faust/2015/statement-on-the-results-of-the-sexual-conduct-survey  
 **Status:** checked 2026-12-29
 
-**Note on this source:** The President’s statement on the survey results, dated 21 September 2015 on the page and signed “Drew Faust”. It gives 31 percent where Harvard Magazine (hm-2015-aau) gives 31.2 percent for the same group. The survey report itself was not read. It does not mention Jeffrey Epstein.
+**Note on this source:** The President’s statement on the survey results, dated 21 September 2015 on the page and signed “Drew Faust”. It gives 31 percent where Harvard Magazine (hm-2015-aau) gives 31.2 percent for the same group. The survey report is a separate source (harvard-2015-aau-report). It does not mention Jeffrey Epstein.
 
 ## Before you start
 
@@ -24,7 +24,9 @@
 
 > Harvard’s president wrote on 21 September 2015 that the participation rate in the survey was “53 percent of all degree-seeking students across our schools”, that 31 percent of the female Harvard College seniors who responded “(or 172 women)” said they had experienced some form of nonconsensual sexual contact since college began, and that ninety women, 16 percent of those who responded, reported penetration or attempted penetration without their consent.
 
-Caveat that must travel with it: The President’s summary of the survey. She added: “The stated numbers of women do not account for the incidence of sexual assault among female seniors who did not complete the survey.” Harvard Magazine gives 31.2 percent for the first figure (S-03); this row gives the President’s figure. Female seniors only; not comparable like-for-like with 2019.
+Caveat that must travel with it: The President’s summary of the survey. She added: “The stated numbers of women do not account for the incidence of sexual assault among female seniors who did not complete the survey.” Harvard Magazine gives 31.2 percent for the first figure (S-03); this row gives the President’s figure. Female seniors only; not comparable like-for-like with 2019. The survey report’s Table 4.8 gives 29.2 percent and 14.9 percent for female seniors as weighted estimates (for 29.2 percent, S-36); whether the measures are the same was not established. The report gives the response rate as 53.2 percent (S-35).
+
+Also rests on: harvard-2015-aau-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,7 +37,7 @@ Caveat that must travel with it: The President’s summary of the survey. She ad
 
 **1. /campus-safety/**
 
-> 2015 (Association of American Universities) 53 percent of all degree-seeking students, as the President’s statement gives it 16 percent of female seniors in the College reported nonconsensual completed or attempted penetration during their time at Harvard. Including nonconsensual touching, the figure was 31.2 percent. The published chart describes this as contact involving physical force or incapacitation.
+> 2015 (Association of American Universities) 53.2 percent: 11,104 of the 20,880 enrolled students identified to take part, as the survey report gives it. The President’s statement gives 53 percent. 16 percent of female seniors in the College reported nonconsensual completed or attempted penetration during their time at Harvard. Including nonconsensual touching, the figure was 31.2 percent. The published chart describes this as contact involving physical force or incapacitation.
 
 - [ ] Supported by the document as written.
 

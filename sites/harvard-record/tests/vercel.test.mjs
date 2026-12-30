@@ -58,22 +58,33 @@ test('only known top-level settings, in the shapes Vercel accepts', () => {
   assert.equal(new Set(config.headers.map((r) => r.source)).size, config.headers.length, 'two rules with the same source');
 });
 
-test('each redirect is a literal old address that no page uses, sent for good to an address that exists', async () => {
+test('each redirect is a literal address that no page uses, sent for good to an address that exists', async () => {
   const { updates } = await import('../src/data/updates.ts');
   const { updateId } = await import('../src/lib/export.ts');
   const { sources } = await import('../src/data/sources.ts');
   const ids = new Set(updates.map((u, i) => updateId(u, i, updates.length)));
   assert.ok(Array.isArray(config.redirects) && config.redirects.length >= 1);
   assert.equal(new Set(config.redirects.map((r) => r.source)).size, config.redirects.length, 'two redirects from one address');
+  // Two addresses a reader may type; each goes to the corrections policy on the About page.
+  const toPolicy = ['/corrections/', '/contact/'];
+  const about = readFileSync(new URL('../src/pages/about.astro', import.meta.url), 'utf8');
   for (const r of config.redirects) {
     assert.deepEqual(Object.keys(r).sort(), ['destination', 'permanent', 'source']);
     assert.equal(r.permanent, true);
-    // Only addresses of removed source records so far, each sent to the log entry that records the removal.
+    if (toPolicy.includes(r.source)) {
+      assert.equal(r.destination, '/about/#corrections');
+      assert.match(about, /id="corrections"/, 'the About page has the section the redirect names');
+      const name = r.source.replace(/\//g, '');
+      assert.ok(!existsSync(new URL(`../src/pages/${name}.astro`, import.meta.url)) && !existsSync(new URL(`../src/pages/${name}/`, import.meta.url)), `${r.source} is a page of the site`);
+      continue;
+    }
+    // Otherwise the address of a removed source record, sent to the log entry that records the removal.
     const id = r.source.match(/^\/sources\/([a-z0-9-]+)\/$/)?.[1];
     assert.ok(id && !(id in sources), `${r.source} must be the address of a source record that no longer exists`);
     const entry = r.destination.match(/^\/updates\/#(\d{4}-\d{2}-\d{2}-\d+)$/)?.[1];
     assert.ok(entry && ids.has(entry), `${r.destination} is not an entry in the update log`);
   }
+  for (const a of toPolicy) assert.ok(config.redirects.some((r) => r.source === a), `${a} has no redirect`);
 });
 
 test('the security headers are sent, unchanged, on every kind of address', () => {

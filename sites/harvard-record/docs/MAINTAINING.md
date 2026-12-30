@@ -210,7 +210,10 @@ returned to one request on a date. It is a record of an answer, never of a reaso
    "still up", "no longer" or "now", and give no reason for a difference: a page that has moved or changed is a
    fact with a date, not evidence of why. The test rejects those words in the data and on the page.
 6. Set `harvardPagesRead` to the publisher's date of the latest request. Put the full list of requests, with times
-   and hashes and without the saved pages, in `docs/archive/harvard-pages-YYYY-MM-DD.json`.
+   and hashes and without the saved pages, in `docs/archive/harvard-pages-YYYY-MM-DD.json`, and add the date to the
+   list in the test “the record of the requests is kept”. An answer that no value of `PageAnswer` describes (a
+   challenge page sent with HTTP 200, a redirect to a host that is not Harvard's) is kept in that file only. A PDF
+   has no `textSha256`.
 7. If the words a page of the site cites have changed, treat it as in "Checking a source by hand": the source
    note says what the address returned and when, and the row and the page follow the text that was read.
    A source that had been refused and is read for the first time gets `opened`, not `checked`, loses
@@ -289,7 +292,7 @@ and is printed nowhere on the site. The saved `.txt` beside each copy is the tex
 | `status differs` | The chain of HTTP statuses is not the one recorded. | Record the status returned, and the date. For a 404 or 410, step 3 says when to look for an archived copy. |
 | `refused` | The host answered 401, 403, 407 or 429, or the redirect named a sign-in address. | Record the refusal. Stop there. |
 | `not requested` | The last recorded answer for the address is a refusal, so no request was made. | Nothing. The recorded refusal stands, with its date. |
-| `not reached` | No answer came from Harvard's server, or none that arrived whole: the network the script ran on refused the host, the request failed, or the transfer was cut off. | Record nothing about the page. If the host is new to the list, add it to `hostsNotReached`. |
+| `not reached` | No answer came from Harvard's server, or none that arrived whole: the network the script ran on refused the host, the request failed, or the transfer was cut off. | Record nothing about the page. If the host is new to the list, add it to `hostsNotReached` with the date. When a host on that list answers on a later day, take it off the list and add it to `hostsAnsweredLater` with what came back; a host is in one list only (`tests/harvard-pages.test.ts`). |
 | `not compared` | The bytes differ and there is no text hash to compare: none is recorded for the last reading, or the copy of this run is not a page whose text could be read (the finding says which). | Compare the words yourself with `--previous`, then record a reading with a `textSha256`. |
 
 **A refusal is not an absence, and neither is an unreached host.** “Refused” means that a server answered this
@@ -352,6 +355,7 @@ date last modified.
 Two glossary entries should not list the same alias. Where they do, an entry named by the phrase wins, and otherwise
 the first by file name. When a published address is retired, add a line to `redirects` in `vercel.json`: a removed
 source record goes to the update log entry that says it was removed (`tests/vercel.test.mjs` holds the form).
+`/corrections/` and `/contact/`, which no page uses, go to the corrections policy on the About page.
 
 ## Page titles
 

@@ -728,7 +728,9 @@ test('watch data: every returned page carries a text hash, no refusal does, and 
       assert.notEqual(r.textSha256, r.sha256, p.url);
     }
     const last = p.readings[0];
-    if (/returned the page$/.test(last.answer)) assert.ok(last.textSha256, `${p.url}: the latest reading has no text hash for the watch to compare with`);
+    // A PDF has no visible text for the script to hash (see PageReading.textSha256).
+    const isPdf = new URL(last.finalUrl ?? p.url).pathname.toLowerCase().endsWith('.pdf');
+    if (/returned the page$/.test(last.answer) && !isPdf) assert.ok(last.textSha256, `${p.url}: the latest reading has no text hash for the watch to compare with`);
   }
   assert.ok(n > 0);
   assert.doesNotMatch(read('src/pages/harvard-pages.astro'), /textSha256/);

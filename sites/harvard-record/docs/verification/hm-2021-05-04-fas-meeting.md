@@ -10,7 +10,7 @@
 **Original:** https://www.harvardmagazine.com/university-news/faculty-of-arts-and-sciences-rule-changes-teaching-awards  
 **Status:** checked 2026-12-29
 
-**Note on this source:** Harvard Magazine’s report of the Faculty of Arts and Sciences meeting of Tuesday 4 May 2021; the date is the one the page prints and its metadata gives. Cited for one sentence on what the President, the Provost and the Dean presented and at whose request (H-36). The magazine’s parenthesis describing the 2005 fellowship is not used; what Harvard’s report says of the fellowship is at B-43. The written policies were not read. The words quoted were compared with the saved text, in a separate pass, on 29 December 2026.
+**Note on this source:** Harvard Magazine’s report of the Faculty of Arts and Sciences meeting of Tuesday 4 May 2021; the date is the one the page prints and its metadata gives. Cited for one sentence on what the President, the Provost and the Dean presented and at whose request (H-36). The magazine’s parenthesis describing the 2005 fellowship is not used; what Harvard’s report says of the fellowship is at B-43. The gift policy guide was read on 30 December 2026 (harvard-2020-gift-policy-guide); no other written policy was read. The words quoted were compared with the saved text, in a separate pass, on 29 December 2026.
 
 ## Before you start
 
@@ -24,7 +24,7 @@
 
 > The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance. Harvard Magazine reported that at the same meeting, “at the request of the faculty’s docket committee”, President Bacow, Provost Alan Garber and Dean Claudine Gay “spelled out the steps Harvard and the FAS have taken”, among them “promulgation of the first public gift policy, steps to assure its enforcement, and changes in the way the faculty grants visiting fellowships”.
 
-Caveat that must travel with it: This is President Bacow’s description as the Crimson reported it, and Harvard Magazine’s summary of what he, the Provost and the Dean presented; the written policies were not read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
+Caveat that must travel with it: This is President Bacow’s description as the Crimson reported it, and Harvard Magazine’s summary of what he, the Provost and the Dean presented; the gift policy guide was read on 30 December 2026 (H-59, H-60); no other written policy was read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
 
 Also rests on: crimson-2021-faculty-meeting, bacow-2020, harvard-2020-report
 

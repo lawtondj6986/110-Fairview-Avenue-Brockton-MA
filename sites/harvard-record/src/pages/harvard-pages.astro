@@ -4,7 +4,7 @@
  * Nothing is typed here but the frame: add a reading in the data file and the table follows.
  */
 import Base from '../layouts/Base.astro';
-import { harvardPages, hostsNotReached, harvardPagesRead } from '../data/harvard-pages';
+import { harvardPages, hostsNotReached, hostsAnsweredLater, harvardPagesRead } from '../data/harvard-pages';
 import { sources } from '../data/sources';
 import { formatDate } from '../lib/citations';
 
@@ -19,7 +19,7 @@ const count = (a: string) => rows.filter((p) => p.last.answer === a).length;
   description="A table of addresses on Harvard University’s own web hosts, with what each returned on the date this site requested it and a SHA-256 hash of the copy saved."
   eyebrow="Standards"
   lede={`This table records what an address on one of Harvard’s own web hosts returned on the date this site requested it. The latest requests were made on ${formatDate(harvardPagesRead)}.`}
-  reviewed="2026-12-29"
+  reviewed="2026-12-30"
 >
   <h2 id="what">What this table is, and what it is not</h2>
   <ul>
@@ -56,7 +56,7 @@ const count = (a: string) => rows.filter((p) => p.last.answer === a).length;
   </div>
 
   <h2 id="others">Other Harvard pages requested</h2>
-  <p>These pages are not cited on this site. A list of titles is recorded for what it returned; it is not a search of the texts behind it.</p>
+  <p>These pages are not cited on this site, and nothing on this site is taken from them. A list of titles is recorded for what it returned; it is not a search of the texts behind it.</p>
   <div class="table-wrap full">
     <table class="stack">
       <colgroup><col style="width:30%" /><col style="width:13%" /><col style="width:19%" /><col style="width:38%" /></colgroup>
@@ -77,17 +77,29 @@ const count = (a: string) => rows.filter((p) => p.last.answer === a).length;
   <h2 id="not-reached">Harvard hosts that were not reached</h2>
   <p>
     The checks ran on a network that allows only some hosts. Requests to the hosts below did not leave that network,
-    so Harvard’s servers gave no answer. This is a limit of the checking, and says nothing about the pages.
+    so Harvard’s servers gave no answer. This is a limit of the checking, and says nothing about the pages. Each
+    line gives the date of the request.
   </p>
   <ul>
-    {hostsNotReached.map((h) => (<li><code>{h.host}</code>: {h.sought}</li>))}
+    {hostsNotReached.map((h) => (<li><code>{h.host}</code>: {h.sought} ({formatDate(h.on)})</li>))}
+  </ul>
+  <h3 id="answered-later">Hosts not reached on 29 December 2026 that answered on 30 December 2026</h3>
+  <p>
+    The record kept for 29 December 2026 lists these {hostsAnsweredLater.length} hosts as not reached. On 30 December
+    2026 a request to each of them reached Harvard’s server, and this is what came back. An address that was refused
+    was not requested again.
+  </p>
+  <ul>
+    {hostsAnsweredLater.map((h) => (<li><code>{h.host}</code>: {h.answered}</li>))}
   </ul>
 
   <h2 id="how">How the requests were made</h2>
   <p>
-    Each address was requested as an ordinary public page, without a login. Several passes ran on the same day,
+    Each address was requested as an ordinary public page, without a login. On 29 December 2026 several passes ran,
     each making at most one request a second to a host, so some addresses were requested more than once that day,
-    two of the refused ones among them; the table gives one request for each address. Where a host refused, the
+    two of the refused ones among them. On 30 December 2026 several passes ran again, each with a user agent that
+    names this project and at least two seconds between two requests to a host, and three addresses of the Harvard
+    Gazette were requested by two of them. The table gives one request for each address. Where a host refused, the
     request was not made again in another form and no other copy was sought. An address
     that this site made up by analogy and that answered “not found” is not listed: it is not a page known to have
     existed. Times are kept

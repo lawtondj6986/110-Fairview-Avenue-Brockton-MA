@@ -24,7 +24,9 @@
 
 > Harvard Magazine reported, in a brief posted on 7 February 2020, on a conversation with President Lawrence Bacow in December 2019 about a review of the University’s gifts policy. It wrote that the result “is intended by the end of the academic year to be a written policy for the entire community, made public”, and added: “as the current gift policy is not”. It reported him as saying that “Harvard does not accept anonymously any gift that it would be embarrassed to accept publicly”, and that he expected that to be spelled out.
 
-Caveat that must travel with it: The magazine’s account of what he said, not direct quotation of him, and a statement of what a review was intended to produce. For the gift policy guide that the Crimson reported Harvard released in 2020, and for Harvard Magazine’s description of it, see H-11 and H-38. This site has not compared that guide with what the President described, and this row does not say that the two are the same.
+Caveat that must travel with it: The magazine’s account of what he said, not direct quotation of him, and a statement of what a review was intended to produce. For the gift policy guide that the Crimson reported Harvard released in 2020, and for Harvard Magazine’s description of it, see H-11 and H-38. The guide, in the copy read on 30 December 2026, says: “Harvard will not accept a gift anonymously that it would not accept publicly.” (p. 4). This row does not say that the guide is the written policy he described.
+
+Also rests on: harvard-2020-gift-policy-guide
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -46,7 +48,7 @@ Caveat that must travel with it: The magazine’s words. The words “his counte
 
 **1. /harvard-reviews/**
 
-> December: the President on the gift policy review. Harvard Magazine reported, in a brief posted on 7 February 2020 for its issue of March and April 2020, that the University “is conducting a broad review of its gifts policy”, and described what President Bacow had said about it in a conversation in December 2019. The magazine wrote that the result “is intended by the end of the academic year to be a written policy for the entire community, made public”, and added of the policy then in force: “as the current gift policy is not”. It reported him as saying that “Harvard does not accept anonymously any gift that it would be embarrassed to accept publicly”, and that he expected that to be spelled out. These are the magazine’s words for what he said, not direct quotations of him. What the Crimson and Harvard Magazine later reported about a gift policy guide released in 2020 is set out below . This site has not compared that guide with what the President described.
+> December: the President on the gift policy review. Harvard Magazine reported, in a brief posted on 7 February 2020 for its issue of March and April 2020, that the University “is conducting a broad review of its gifts policy”, and described what President Bacow had said about it in a conversation in December 2019. The magazine wrote that the result “is intended by the end of the academic year to be a written policy for the entire community, made public”, and added of the policy then in force: “as the current gift policy is not”. It reported him as saying that “Harvard does not accept anonymously any gift that it would be embarrassed to accept publicly”, and that he expected that to be spelled out. These are the magazine’s words for what he said, not direct quotations of him. What the Crimson and Harvard Magazine later reported about a gift policy guide released in 2020 is set out below . The guide, in the copy read for this site, says: “Harvard will not accept a gift anonymously that it would not accept publicly.” This site does not say that the guide is the written policy the President described.
 
 - [ ] Supported by the document as written.
 

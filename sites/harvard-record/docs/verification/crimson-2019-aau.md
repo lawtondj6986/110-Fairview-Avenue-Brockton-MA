@@ -22,7 +22,9 @@
 
 > In the 2019 survey, roughly 33 percent of all undergraduate women surveyed reported some form of nonconsensual sexual contact.
 
-Caveat that must travel with it: Overall response rate 36.1 percent.
+Caveat that must travel with it: Overall response rate 36.1 percent, as the Crimson reported. The Harvard Gazette wrote on 18 April 2019 that the survey was launched at Harvard on 2 April and “remains open through April 30”, and that similar surveys were being administered at 32 additional institutions. The survey report itself was not read.
+
+Also rests on: gazette-2019-survey-launch
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -33,7 +35,7 @@ Caveat that must travel with it: Overall response rate 36.1 percent.
 
 **1. /campus-safety/**
 
-> 2019 (Association of American Universities) 36.1 percent Roughly 33 percent of all undergraduate women surveyed reported some form of nonconsensual sexual contact.
+> 2019 (Association of American Universities) 36.1 percent, as the Crimson reported. The Harvard Gazette wrote on 18 April 2019 that the survey was launched at Harvard on 2 April and “remains open through April 30”. Roughly 33 percent of all undergraduate women surveyed reported some form of nonconsensual sexual contact.
 
 - [ ] Supported by the document as written.
 

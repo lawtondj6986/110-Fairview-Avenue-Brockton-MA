@@ -70,10 +70,16 @@ curl -sI https://harvard-public-record.vercel.app/ledger/ | grep -iE '^HTTP|^loc
 - The owner has said that a lawyer has been consulted. A lawyer's read is not a step below. The review
   pack (`npm run review-pack`, which writes `docs/review-pack.html`) exists so that the record pages can
   be sent to a lawyer with numbered paragraphs whenever that is wanted.
-- Neither host could be reached from the machine that wrote this, so nothing in step 3 has been confirmed
-  by this pass. A rehearsal on 30 December 2026 ran every command of step 3 against a build of the site served
-  on that machine with the headers of `vercel.json`, and each gave the answer written beside it; the certificate
-  and the bare-domain redirect can only be seen on the real host.
+- On 30 December 2026 `harvard-public-record.vercel.app` answered from the maintainer's machine. Every command
+  of step 3 that applies to that address (all but the first and the last, and not the two redirects to the
+  corrections policy, which were added afterwards) gave the answer written beside it between 16:05 and 16:10
+  UTC: the redirect to `/ledger/`, the seven header lines, `noindex` on a source record and on the six data
+  files, the redirect for the removed source record, `max-age=86400` on `/nav.js`, the feed, and a `404` for a
+  made-up address. 38 pages (the home page, `/ledger/`, `/sources/`, one source record, `/search/` and 33
+  others) returned `200` with the non-affiliation notice first, and each matched the build byte for byte. The
+  certificate could not be judged from that machine, whose network re-signs connections; the owner's browser
+  shows it. `www.harvarduniversityalumni.com` answered with the registrar's parking page, and the bare domain
+  did not complete a secure connection from the maintainer's machine.
 - The Vercel connector answered on 30 December 2026: both names are attached and verified, the bare domain
   redirects to `www`, DNS is still the registrar's parking page (nameservers `dns1` and
   `dns2.registrar-servers.com`, which are Namecheap's), and `harvard-public-record.vercel.app` has no redirect.
@@ -119,9 +125,9 @@ In Vercel → Deployments, the top production deployment says “Ready” and sh
 maintainer runs the commands of step 3 with `D=https://harvard-public-record.vercel.app` (all but the first and the
 last). The domain will show whatever is deployed when DNS changes, so do not start step 1 until this passes.
 
-If the maintainer's machine cannot reach the hosts (on 30 December 2026 the assistant's could not: its network
-allowed none of `harvard-public-record.vercel.app`, `www.harvarduniversityalumni.com` and
-`harvarduniversityalumni.com`), the owner's browser check of checklist item (c) stands in for rows 2 to 11, and
+If the maintainer's machine cannot reach the hosts (on 30 December 2026 the assistant's could reach
+`harvard-public-record.vercel.app`, and could not reach the site on `www.harvarduniversityalumni.com` or
+`harvarduniversityalumni.com`, which DNS had not yet pointed at it), the owner's browser check of checklist item (c) stands in for rows 2 to 11, and
 the maintainer confirms DNS with the Vercel connector (`get_domain_config` for both names: `misconfigured` must
 be `false`). The owner can instead allow those three hosts in the session's network settings.
 
@@ -203,6 +209,7 @@ for f in claims.csv claims.json sources.csv sources.json sources.bib search-inde
 curl -sI $D/sources/crimson-2023-lopez-retires/ | grep -iE '^HTTP|^location' # 308, location: /updates/#2026-12-28-48
 curl -sI $D/nav.js | grep -i cache-control                                    # a cache-control line that contains max-age=86400 (the host may drop the stale-while-revalidate part; that is expected)
 curl -s $D/updates.xml | head -2                                              # the second line begins <rss version="2.0"
+for a in corrections contact; do curl -sI $D/$a/ | grep -iE '^HTTP|^location'; done   # 308, location: /about/#corrections, twice
 curl -sv $D/ -o /dev/null 2>&1 | grep -E 'subject:|expire date:|SSL certificate verify'   # the domain's name, a future date, "verify ok"
 ```
 
@@ -217,7 +224,9 @@ home page, `/ledger/`, `/search/` and `/briefing/`; three record pages read prop
 log”, and its Console reports a blocked style. That style belongs to the browser's own viewer for XML, not to
 the site, and is expected; the sitemap address behaves the same way.
 
-If the first command shows the parking page or a certificate error, DNS has not finished changing. If any
+If the first command prints nothing, or shows the parking page or a certificate error, DNS has not finished
+changing. (Before the change, on 30 December 2026, the bare domain did not complete a secure connection from the
+maintainer's machine and the `www` address showed the registrar's parking page.) If any
 other answer differs, stop and tell the maintainer: `vercel.json` is not being applied as written.
 
 When all of it passes, redirect `harvard-public-record.vercel.app` to `www.harvarduniversityalumni.com` (308) under
@@ -260,12 +269,20 @@ For each: open the document, compare every statement that cites it, correct what
 date in `src/data/sources.ts` (and in `src/data/claims.ts` for a row whose sources are now all dated),
 `npm run check`, push. Until then the status page lists them as unread, which is accurate. All three
 addresses refused an automated request again on 29 December 2026; `/harvard-pages/` and
-`docs/archive/harvard-pages-2026-12-29.json` record the answers, and the page lists the Harvard hosts that
-the checking network does not reach, for anyone who wants to save those pages from a browser.
+`docs/archive/harvard-pages-2026-12-29.json` record the answers (the requests of 30 December 2026 are in
+`docs/archive/harvard-pages-2026-12-30.json`), and the page lists the Harvard hosts that
+the checking network did not reach, for anyone who wants to save those pages from a browser.
 
-One ledger row, P-44, was reworded on 29 December 2026 in the pass that compared that day's additions, and
-carries no check date. Compare it with the Kennedy School's published message
-(`hks-2026-wexner-building-denaming-update`) in a pass that did not write it, then add the date.
+Ledger row P-44, reworded on 29 December 2026, was compared again that day in a pass that did not write it
+and carries that date.
+
+Nine ledger rows and one source carry no check date after the reading of Harvard's own pages on 30 December
+2026. Row S-04 was reworded in the separate pass of that day; compare it with the Harvard Gazette's article of
+18 April 2019 (`gazette-2019-survey-launch`) in a pass that did not write it, then add the date. Rows H-59 to
+H-61, H-11, H-36, H-38, H-51 and P-17 and the source `harvard-2020-gift-policy-guide` wait on the owner's
+decision set out in the checklist under “Size after the reading of Harvard's own pages”: the guide's page
+refused the request and the PDF was read at another address on the same host. The separate pass found that
+every quotation from the guide matches the saved PDF; only the dates are held back.
 
 ### 6. Reference statements still unchecked
 

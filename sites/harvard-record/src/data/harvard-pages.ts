@@ -16,6 +16,9 @@
  * `read` is the publisher's date (the date printed on the site); `readUtc` is the time of the request.
  * Several passes ran on 29 December 2026 and some addresses were requested by more than one of them; a reading
  * gives one of those requests, and docs/archive/harvard-pages-2026-12-29.json lists them all.
+ * On 30 December 2026 some addresses were requested by more than one pass; docs/archive/harvard-pages-2026-12-30.json
+ * lists every request of that day. A page that answered with HTTP 200 and a challenge page in place of its own text is
+ * kept in that file only: no value of PageAnswer describes it.
  * A search address is not recorded: what a search page returns depends on how the search is built, and it is not a
  * record of the texts behind it.
  * The Harvard Crimson and Harvard Magazine are not Harvard's own hosts and are not listed here.
@@ -88,7 +91,7 @@ export const harvardPages: HarvardPage[] = [
     url: 'https://www.harvard.edu/president/news/2021/report-of-the-external-review-committee-to-review-sexual-harassment/',
     title: 'Report of the External Review Committee to Review Sexual Harassment',
     host: 'www.harvard.edu', source: 'erc-2021',
-    note: 'Words on the page the same as in the copy saved on 22 December 2026 (44 lines of text compared). The copy of 22 December already gave the longer address as its canonical link. The page is the President’s letter of 4 February 2021; the committee’s report is a separate document on another host, which was not reached.',
+    note: 'Words on the page the same as in the copy saved on 22 December 2026 (44 lines of text compared). The copy of 22 December already gave the longer address as its canonical link. The page is the President’s letter of 4 February 2021; the committee’s report is a separate document on another host; that address refused an automated request on 30 December 2026 and no copy was obtained.',
     readings: [{ read: '2026-12-29', readUtc: '2026-12-30T03:28:47Z', answer: 'redirected, then returned the page', http: '301, 200', finalUrl: 'https://www.harvard.edu/president/news-and-statements-by-president-bacow/2021/report-of-the-external-review-committee-to-review-sexual-harassment/', sha256: 'ca6f8f482746a04ddacb34d7ccd98ec8e92f088d24a2b01b285de31192d767de', bytes: 40338, textSha256: 'a557e79db281aa594845fc76fd64a84c5cafa50e5b5c846e4b32f9b22edbe96d' }],
   },
   {
@@ -190,6 +193,84 @@ export const harvardPages: HarvardPage[] = [
     note: 'First read for this site on 29 December 2026, and only the passages on the Office for Community Support, Non-Discrimination, Rights and Responsibilities; no earlier copy. The page prints “Last updated November 2026”.',
     readings: [{ read: '2026-12-29', readUtc: '2026-12-30T03:23:51Z', answer: 'returned the page', http: '200', sha256: 'bcc02c50bf341073d13e2036dad9115f38d759393c589c7f844fe302aeefe67a', bytes: 141972, textSha256: '86a77d4b7df87ccb1fd549ac9b80051dc66b992d46a51ebda58ceb5ebb644e0e' }],
   },
+  // ---------------------------------------------------------------- first read on 30 December 2026, and cited
+  {
+    url: 'https://news.harvard.edu/gazette/story/newsplus/wexners-give-3m-to-hkss-center-for-public-leadership/',
+    title: 'Wexners give $3M to HKS’s Center for Public Leadership',
+    host: 'news.harvard.edu', source: 'gazette-2012-wexner-cpl',
+    note: 'No earlier copy. The page prints August 29, 2012.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:11:50Z', answer: 'returned the page', http: '200', sha256: '20619278d1a6529ea0db69c3c18c355f4d9784ff0689ad52f9292e0ea2be6682', bytes: 139632, textSha256: '7eb8e7d7f46ed54c8630a61d8d978f83a7aba224f1b41492329bea94b744e280' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2020/06/alan-garber-and-brian-lee-discuss-the-universitys-gift-policy',
+    title: 'The changing ecosystem of philanthropy',
+    host: 'news.harvard.edu', source: 'gazette-2020-gift-policy',
+    note: 'No earlier copy. The redirect adds a closing slash to the address. The page prints June 30, 2020.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:10:32Z', answer: 'redirected, then returned the page', http: '301, 200', finalUrl: 'https://news.harvard.edu/gazette/story/2020/06/alan-garber-and-brian-lee-discuss-the-universitys-gift-policy/', sha256: '4d3cfa2f6ac9151b5b35ac0d00f7fb7c20ff5a01204bb906f2661707ded0fbf9', bytes: 152814, textSha256: '45ec5bd68ebe18d5aeec5e07f70d10072314230950e985701927efb3fdde7c97' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2021/02/harvard-issues-report-on-sexual-harassment/',
+    title: 'Harvard issues report on sexual harassment',
+    host: 'news.harvard.edu', source: 'gazette-2021-erc',
+    note: 'No earlier copy. The page prints February 4, 2021.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:10:10Z', answer: 'returned the page', http: '200', sha256: 'd2db42323e15bca11a1c44e7526a29d3ff0674f6cdbafea0447e7e01c7b333e1', bytes: 152749, textSha256: 'f3d0d5ce9d2c7f062a29c0f28772ca3a2b7bfbe345c9f48c6b1b7e0cc36def16' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2024/10/significant-decline-in-sexual-misconduct-at-harvard-survey-finds/',
+    title: 'Significant decline in sexual misconduct at Harvard, survey finds',
+    host: 'news.harvard.edu', source: 'gazette-2024-hesma',
+    note: 'No earlier copy. The page prints October 21, 2024. Two passes requested the address on 30 December 2026 and received the same bytes.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:10:16Z', answer: 'returned the page', http: '200', sha256: 'd66599e88fca1e724baf7c29271ef1bf1f9c8ec7ab5c97787b5e786010ecdc73', bytes: 146610, textSha256: 'ff9059c287651c40fb45ff5c9f6b368aed12253fe62c83783f5d5975c1ad8a0f' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2020/10/harvard-announces-committee-to-articulate-principles-on-renaming/',
+    title: 'Harvard announces Committee to Articulate Principles on Renaming',
+    host: 'news.harvard.edu', source: 'gazette-2020-renaming',
+    note: 'No earlier copy. The page prints October 26, 2020.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:10:19Z', answer: 'returned the page', http: '200', sha256: '12c9cf9d7d2d9c5b43d6433148780c7e48ebfda363eb20dfb7c2d4f725cb9ce2', bytes: 155646, textSha256: '81473367287b6d7072b5d709b229237ac8865cd7c6d89b692e74523ce3200594' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2018/05/harvard-charts-road-ahead-on-title-ix-efforts/',
+    title: 'The road ahead for Title IX efforts',
+    host: 'news.harvard.edu', source: 'gazette-2018-05-title-ix',
+    note: 'No earlier copy. The page prints May 14, 2018.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:09:38Z', answer: 'returned the page', http: '200', sha256: '68f737d9f1e6269f7ced5d2acf00745e8771497cb912bdc553616474ca6073ea', bytes: 153259, textSha256: '3b52f6ccdeaff1f1687a421bea82f9503540c83cd407582725d4dcdfcb52cd93' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2018/09/harvard-adds-to-title-ix-initiatives/',
+    title: 'Harvard adds to Title IX initiatives',
+    host: 'news.harvard.edu', source: 'gazette-2018-09-title-ix',
+    note: 'No earlier copy. The page prints September 27, 2018.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:09:35Z', answer: 'returned the page', http: '200', sha256: 'ed2baa9ade7083c71900834ab59c5c4ec461e2ab835677e725e93330d047cf7c', bytes: 145254, textSha256: '7cea1e9f2d2addb2bebabf25a302c1fab0ec4d9aba64df6908ae7a78446391ca' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2019/04/harvard-launches-new-student-survey-on-sexual-misconduct/',
+    title: 'New student survey asks about sexual assault and misconduct',
+    host: 'news.harvard.edu', source: 'gazette-2019-survey-launch',
+    note: 'No earlier copy. The page prints April 18, 2019. Two passes requested the address on 30 December 2026 and received the same bytes.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:11:19Z', answer: 'returned the page', http: '200', sha256: '78a7a4b98abb55fb29801d40d086a2459ec98a24f52fe94193187d0ef78608a0', bytes: 151308, textSha256: '0afb0d9ec86945bc3d97c8f66acf7708a3677694a5a41ab65bc9a94855c53c39' }],
+  },
+  {
+    url: 'https://news.harvard.edu/wp-content/uploads/2015/09/final_report_harvard_9.21.15.pdf?m=1442784546&utm_source=SilverpopMailing&utm_medium=email&utm_campaign=Mailing%209.21.15%20',
+    title: 'Report on the AAU Campus Climate Survey on Sexual Assault and Sexual Misconduct: Harvard University (PDF)',
+    host: 'news.harvard.edu', source: 'harvard-2015-aau-report',
+    note: 'No earlier copy. A PDF of 254 pages, dated September 21, 2015 on its cover. The address is given as Harvard’s page for the 2024 survey links to it.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:08:19Z', answer: 'returned the page', http: '200', sha256: '3a1556b31bfb9b6605d5ffa87996df396a8f17f2b1006c1abd614e0c38574080', bytes: 2728671 }],
+  },
+  {
+    url: 'https://hesma.harvard.edu/',
+    title: 'Higher Education Sexual Misconduct and Awareness Survey (HESMA)',
+    host: 'hesma.harvard.edu', source: 'harvard-hesma-page',
+    note: 'No earlier copy. The page prints no date. It links the Harvard report and data tables of the 2024 survey; those files were not obtained.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:07:53Z', answer: 'returned the page', http: '200', sha256: '3550cdca82a2417dfa5f29c9d43e883aa57830971b5099ab000655cda2b4cb59', bytes: 87651, textSha256: 'e23a089faf3e2c86f43ea0a27ea7bd099ab54fb509ffaa1b23eb09dcfad3cb4b' }],
+  },
+  {
+    url: 'https://alumni.harvard.edu/sites/default/files/page/files/Gift_Policy_Guide_Overview.pdf',
+    title: 'Gift Policy Guide (PDF)',
+    host: 'alumni.harvard.edu', source: 'harvard-2020-gift-policy-guide',
+    note: 'No earlier copy. A PDF of six pages, dated May 2020 on its cover.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:10:25Z', answer: 'returned the page', http: '200', sha256: '989d5acddc678fe4b8264fb715e1ca670f30f71079083f97465d7ed4eb6fae31', bytes: 77369 }],
+  },
   // ---------------------------------------------------------------- read, not cited
   {
     url: 'https://www.harvard.edu/president/news/',
@@ -204,6 +285,48 @@ export const harvardPages: HarvardPage[] = [
     host: 'www.hks.harvard.edu',
     note: 'No earlier copy. The page lists 20 items dated 16 March to 2 December 2026. One concerns the Wexner name: “Wexner Building Denaming Update” (18 June 2026), listed above.',
     readings: [{ read: '2026-12-29', readUtc: '2026-12-30T03:23:56Z', answer: 'returned the page', http: '200', sha256: 'ab706c45bed07eb725f8d8339ee60202172ab9ce025381226cb17cba1c45584f', bytes: 96235, textSha256: '1e2e91083250f8561dfb0cc685127f9713e4d91eec370144cb3eb9188b9d7ae4' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2015/04/seeking-answers-on-campus-sexual-assault/',
+    title: 'Seeking answers on campus sexual assault',
+    host: 'news.harvard.edu',
+    note: 'No earlier copy. The page prints April 12, 2015. Two passes requested the address on 30 December 2026 and received the same bytes.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:11:22Z', answer: 'returned the page', http: '200', sha256: '20aa2dfeb09a4dad5010233a27e61a48edf8ae6dd66aa72575e92b3de055c63d', bytes: 157285, textSha256: 'c5c0838c1950aa8608dccb0ced1b5e5f5ff9d1ddfd1839485422afd97aed1e32' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2023/11/committee-to-review-request-to-dename-winthrop-house/',
+    title: 'Committee to review request to dename Winthrop House',
+    host: 'news.harvard.edu',
+    note: 'No earlier copy. The page prints November 16, 2023. It does not contain the name Epstein.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:10:22Z', answer: 'returned the page', http: '200', sha256: '535e08e6c04b657326471481b0c3f2b7dcec59d550ae1967a34682afa89fa136', bytes: 146898, textSha256: '6d8b5f977c84e388b5bb3f41d4cabc721ca7c942b184a1e29b2b6b53543ff4c5' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2025/07/committee-recommends-maintaining-name-of-winthrop-house-adding-historical-context/',
+    title: 'Committee recommends maintaining name of Winthrop House, adding historical context',
+    host: 'news.harvard.edu',
+    note: 'No earlier copy. The page prints July 17, 2025. It does not contain the name Epstein.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:10:25Z', answer: 'returned the page', http: '200', sha256: 'a38f3ca7f8979f107fba6a06b3d99ad62ff1b2f80d36ca47bd36cea5c6e2d2b3', bytes: 144588, textSha256: 'd66a9dd44658f4c762915a8f0dffb40ea858d68256d53a8b01be3734c3f8fb31' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/archives/',
+    title: 'All articles, Harvard Gazette (first page of the list)',
+    host: 'news.harvard.edu',
+    note: 'No earlier copy. The first of 935 numbered pages of a list, newest first. A list of titles is not a search of the articles.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:11:16Z', answer: 'returned the page', http: '200', sha256: '78be98105410af08ec64aa63aa93f782ee48d1dd8482f04ee6ec4a93946718a7', bytes: 213446, textSha256: 'ee1c8216c07f2afa6eacdac950b7394bbd458a45fe6b790c0c877c3fe98fc6da' }],
+  },
+  {
+    url: 'https://hls.harvard.edu/',
+    title: 'Harvard Law School (home page)',
+    host: 'hls.harvard.edu',
+    note: 'No earlier copy. The home page of the school’s site. No statement of the school was read from it.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:06:41Z', answer: 'returned the page', http: '200', sha256: '761c9323180ce7885e7b90b7dde7d26a43d095747d91b8539b502e55b64e8288', bytes: 709880, textSha256: 'babe49cec0a13b54af0a8e779d7ded11e79999ee658574c502f1f65e1a50cb5a' }],
+  },
+  {
+    url: 'https://hls.harvard.edu/today/',
+    title: 'Harvard Law Today (first page of the news list)',
+    host: 'hls.harvard.edu',
+    note: 'No earlier copy. A list of recent articles. A list of titles is not a search of the articles.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:07:44Z', answer: 'returned the page', http: '200', sha256: '25a3045dfc2d8d55c101b16fd4ba6eeff1707b8bf7c59009b06ca881aac0620b', bytes: 661859, textSha256: 'b90589d58b8a2de4781eaa735018fc531d085aaa2500cf34f19e27255e424e80' }],
   },
   // ---------------------------------------------------------------- refused, not cited
   {
@@ -220,35 +343,88 @@ export const harvardPages: HarvardPage[] = [
     note: 'The address answered a plain automated request with an “Access Denied” page on 29 December 2026. No copy was obtained.',
     readings: [{ read: '2026-12-29', readUtc: '2026-12-30T03:23:12Z', answer: 'refused the request (403)', http: '403' }],
   },
+  {
+    url: 'https://alumni.harvard.edu/giving/gift-policy-guide',
+    title: 'Gift policy guide (page on the alumni site; the address the Harvard Gazette’s interview of 30 June 2020 links to)',
+    host: 'alumni.harvard.edu',
+    note: 'The address refused an automated request on 30 December 2026. No copy of this page was obtained. The PDF of the guide is at another address on the same host, listed above.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:09:17Z', answer: 'refused the request (403)', http: '403' }],
+  },
+  {
+    url: 'https://provost.harvard.edu/files/provost/files/report_of_committee_to_president_bacow_january_2021.pdf',
+    title: 'Report of the External Review Committee, January 2021 (PDF; the address the President’s letter links to)',
+    host: 'provost.harvard.edu',
+    note: 'The address answered a plain automated request with an “Access Denied” page on 30 December 2026. No copy was obtained.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:10:22Z', answer: 'refused the request (403)', http: '403' }],
+  },
+  {
+    url: 'https://titleix.harvard.edu/',
+    title: 'Title IX Office (home page)',
+    host: 'titleix.harvard.edu',
+    note: 'The address answered a plain automated request with an “Access Denied” page on 30 December 2026. No copy was obtained.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:07:46Z', answer: 'refused the request (403)', http: '403' }],
+  },
+  {
+    url: 'https://oge.harvard.edu/',
+    title: 'Office for Gender Equity (home page)',
+    host: 'oge.harvard.edu',
+    note: 'The address answered a plain automated request with an “Access Denied” page on 30 December 2026. No copy was obtained.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:07:48Z', answer: 'refused the request (403)', http: '403' }],
+  },
+  {
+    url: 'https://csndr.harvard.edu/',
+    title: 'Office for Community Support, Non-Discrimination, Rights and Responsibilities (home page)',
+    host: 'csndr.harvard.edu',
+    note: 'The address answered a plain automated request with an “Access Denied” page on 30 December 2026. No copy was obtained.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:07:51Z', answer: 'refused the request (403)', http: '403' }],
+  },
+  {
+    url: 'https://www.fas.harvard.edu/',
+    title: 'Faculty of Arts and Sciences (home page)',
+    host: 'www.fas.harvard.edu',
+    note: 'The address answered a plain automated request with an “Access Denied” page on 30 December 2026. No copy was obtained.',
+    readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:06:41Z', answer: 'refused the request (403)', http: '403' }],
+  },
 ];
 
 /**
- * Harvard hosts that could not be reached from the network this site's checks ran on, on 29 December 2026.
- * The request did not leave that network, so Harvard's server gave no answer. This says nothing about the pages.
- * No person is named here: a host is listed with the kind of page sought, not whose page it was.
+ * Harvard hosts that could not be reached from the network this site's checks ran on, with the publisher's date of
+ * the request. The request did not leave that network, so Harvard's server gave no answer. This says nothing about
+ * the pages. No person is named here: a host is listed with the kind of page sought, not whose page it was.
+ * A host that was on this list for 29 December 2026 and answered on 30 December 2026 is taken off it and named in
+ * `hostsAnsweredLater`; the kept record of 29 December still lists it for that day.
  */
-export const hostsNotReached: { host: string; sought: string }[] = [
-  { host: 'news.harvard.edu', sought: 'the Harvard Gazette' },
-  { host: 'provost.harvard.edu', sought: 'the External Review Committee’s report of January 2021; gift policies' },
-  { host: 'alumni.harvard.edu', sought: 'the gift policy guide' },
-  { host: 'hesma.harvard.edu', sought: 'the tables of the 2024 survey' },
-  { host: 'oge.harvard.edu', sought: 'annual reports on disclosures and complaints' },
-  { host: 'csndr.harvard.edu', sought: 'annual reports on disclosures and complaints' },
-  { host: 'titleix.harvard.edu', sought: 'the Title IX Office’s pages' },
-  { host: 'www.fas.harvard.edu', sought: 'messages of the Dean of the Faculty of Arts and Sciences' },
-  { host: 'ped.fas.harvard.edu', sought: 'the Program for Evolutionary Dynamics’ pages' },
-  { host: 'hms.harvard.edu', sought: 'Harvard Medical School’s pages' },
-  { host: 'hls.harvard.edu', sought: 'Harvard Law School’s pages' },
-  { host: 'genetics.hms.harvard.edu', sought: 'a department’s faculty page' },
-  { host: 'arep.med.harvard.edu', sought: 'a laboratory’s pages' },
-  { host: 'pgp.med.harvard.edu', sought: 'the Personal Genome Project’s pages' },
-  { host: 'wyss.harvard.edu', sought: 'the Wyss Institute’s pages' },
-  { host: 'hutchinscenter.fas.harvard.edu', sought: 'the Hutchins Center’s pages' },
-  { host: 'www.math.harvard.edu', sought: 'a department’s directory page' },
-  { host: 'www.oeb.harvard.edu', sought: 'a department’s directory page' },
-  { host: 'www.physics.harvard.edu', sought: 'a department’s faculty page' },
-  { host: 'english.fas.harvard.edu', sought: 'a department’s directory page' },
-  { host: 'www.gse.harvard.edu', sought: 'a school’s directory page' },
+export const hostsNotReached: { host: string; sought: string; on: string }[] = [
+  { host: 'ped.fas.harvard.edu', sought: 'the Program for Evolutionary Dynamics’ pages', on: '2026-12-29' },
+  { host: 'genetics.hms.harvard.edu', sought: 'a department’s faculty page', on: '2026-12-29' },
+  { host: 'arep.med.harvard.edu', sought: 'a laboratory’s pages', on: '2026-12-29' },
+  { host: 'pgp.med.harvard.edu', sought: 'the Personal Genome Project’s pages', on: '2026-12-29' },
+  { host: 'wyss.harvard.edu', sought: 'the Wyss Institute’s pages', on: '2026-12-29' },
+  { host: 'hutchinscenter.fas.harvard.edu', sought: 'the Hutchins Center’s pages', on: '2026-12-29' },
+  { host: 'www.math.harvard.edu', sought: 'a department’s directory page', on: '2026-12-29' },
+  { host: 'www.oeb.harvard.edu', sought: 'a department’s directory page', on: '2026-12-29' },
+  { host: 'www.physics.harvard.edu', sought: 'a department’s faculty page', on: '2026-12-29' },
+  { host: 'english.fas.harvard.edu', sought: 'a department’s directory page', on: '2026-12-29' },
+  { host: 'www.gse.harvard.edu', sought: 'a school’s directory page', on: '2026-12-29' },
+  { host: 'odr.harvard.edu', sought: 'the Office for Dispute Resolution’s pages', on: '2026-12-30' },
+  { host: 'osapr.harvard.edu', sought: 'the pages of the Office of Sexual Assault Prevention and Response', on: '2026-12-30' },
 ];
 
-export const harvardPagesRead = '2026-12-29';
+/**
+ * Hosts that the kept record of 29 December 2026 lists as not reached and that answered a request on 30 December
+ * 2026. `answered` is what came back, in the words the page prints; it is an answer on a date and gives no reason.
+ */
+export const hostsAnsweredLater: { host: string; answered: string }[] = [
+  { host: 'news.harvard.edu', answered: 'returned pages, listed above' },
+  { host: 'hesma.harvard.edu', answered: 'returned its home page, listed above; the three files requested from it redirected to a host that is not Harvard’s, which was not reached' },
+  { host: 'alumni.harvard.edu', answered: 'returned one file and refused one page, both listed above' },
+  { host: 'hls.harvard.edu', answered: 'returned pages, listed above' },
+  { host: 'provost.harvard.edu', answered: 'refused the two addresses requested (HTTP 403); one of them, the address of the External Review Committee’s report, is listed above' },
+  { host: 'titleix.harvard.edu', answered: 'refused the request (HTTP 403)' },
+  { host: 'oge.harvard.edu', answered: 'refused the request (HTTP 403)' },
+  { host: 'csndr.harvard.edu', answered: 'refused the request (HTTP 403)' },
+  { host: 'www.fas.harvard.edu', answered: 'refused the request (HTTP 403)' },
+  { host: 'hms.harvard.edu', answered: 'returned, with HTTP 200, a challenge page in place of the school’s home page; no page of the school was obtained and no other address on the host was requested' },
+];
+
+export const harvardPagesRead = '2026-12-30';

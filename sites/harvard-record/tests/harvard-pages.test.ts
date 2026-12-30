@@ -6,7 +6,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { harvardPages, hostsNotReached, harvardPagesRead } from '../src/data/harvard-pages.ts';
+import { harvardPages, hostsNotReached, hostsAnsweredLater, harvardPagesRead } from '../src/data/harvard-pages.ts';
 import { sources } from '../src/data/sources.ts';
 
 const read = (p: string) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
@@ -97,16 +97,34 @@ test('harvard pages: the table is linked from the pages that speak of sources th
 });
 
 test('harvard pages: the record of the requests is kept, and agrees with the table', () => {
-  const kept = JSON.parse(read('docs/archive/harvard-pages-2026-12-29.json'));
-  assert.equal(kept.publisher_date, '2026-12-29');
-  const all = Object.values(kept.parts).flat() as { url?: string; sha256?: string }[];
-  const hashes = new Set(all.map((e) => e.sha256).filter(Boolean));
-  const urls = new Set(all.map((e) => e.url));
-  for (const p of harvardPages) {
-    for (const r of p.readings.filter((x) => x.read === '2026-12-29')) {
-      assert.ok(urls.has(p.url) || urls.has(r.finalUrl), `${p.url}: not in the kept record`);
-      if (r.sha256) assert.ok(hashes.has(r.sha256), `${p.url}: its hash is not in the kept record`);
+  for (const day of ['2026-12-29', '2026-12-30']) {
+    const text = read(`docs/archive/harvard-pages-${day}.json`);
+    const kept = JSON.parse(text);
+    assert.equal(kept.publisher_date, day);
+    const all = Object.values(kept.parts).flat() as { url?: string; sha256?: string }[];
+    const hashes = new Set(all.map((e) => e.sha256).filter(Boolean));
+    const urls = new Set(all.map((e) => e.url));
+    for (const p of harvardPages) {
+      for (const r of p.readings.filter((x) => x.read === day)) {
+        assert.ok(urls.has(p.url) || urls.has(r.finalUrl), `${p.url}: not in the kept record of ${day}`);
+        if (r.sha256) assert.ok(hashes.has(r.sha256), `${p.url}: its hash is not in the kept record of ${day}`);
+      }
     }
+    assert.doesNotMatch(text, /\/tmp\/|\/home\//, 'no path of the machine the requests ran on');
+    if (day !== '2026-12-29') assert.doesNotMatch(text, MOTIVE, `${day}: the kept record gives no reason`);
   }
-  assert.doesNotMatch(JSON.stringify(kept), /\/tmp\/|\/home\//, 'no path of the machine the requests ran on');
+});
+
+test('harvard pages: a host is in one list only, and a host that answered later has a row or says what came back', () => {
+  const notReached = new Set(hostsNotReached.map((h) => h.host));
+  for (const h of hostsNotReached) assert.match(h.on, /^2026-12-(29|30)$/, h.host);
+  for (const h of hostsAnsweredLater) {
+    assert.match(h.host, /(^|\.)harvard\.edu$/, h.host);
+    assert.ok(!notReached.has(h.host), `${h.host}: listed as not reached and as answered`);
+    assert.doesNotMatch(h.answered, MOTIVE, h.host);
+    assert.doesNotMatch(h.answered, /\bbecause\b|\bin order to\b|\bso that\b/i, h.host);
+    if (/listed above/.test(h.answered)) assert.ok(harvardPages.some((p) => p.host === h.host), `${h.host}: no row in the table`);
+  }
+  // No host with a row in the table is still listed as not reached.
+  for (const p of harvardPages) assert.ok(!notReached.has(p.host), `${p.host}: has a row, yet is listed as not reached`);
 });

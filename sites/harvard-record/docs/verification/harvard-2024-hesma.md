@@ -9,7 +9,7 @@
 **Original:** https://www.harvard.edu/president/news/2024/results-of-student-survey-on-sexual-misconduct-and-awareness  
 **Status:** checked 2026-12-18
 
-**Note on this source:** The full survey tables are published at hesma.harvard.edu. On 29 December 2026 this address returned a redirect (HTTP 301) to the same address with a closing slash, which returned the page; its words were the same as in the copy read on 22 December 2026.
+**Note on this source:** Harvard’s page at hesma.harvard.edu links the Harvard report and data tables; the files were not obtained. On 29 December 2026 this address returned a redirect (HTTP 301) to the same address with a closing slash, which returned the page; its words were the same as in the copy read on 22 December 2026.
 
 ## Before you start
 
@@ -38,13 +38,13 @@
 
 **2. /campus-safety/**
 
-> Student surveys. Harvard took part in national surveys in 2015 and 2019, and in 2024 in a survey taken with nine other universities.
+> Student surveys. Harvard took part in national surveys in 2015 and 2019, and in 2024 in a survey taken with nine other universities. Harvard’s page for the 2024 survey says it asks “all Harvard degree students”, that the survey “will run from April 2 to May 2”, that the research firm Westat “will administer this Survey”, and that it “fulfills Harvard’s state requirements” under a Massachusetts law of 2021 requiring climate surveys. It says that information given in the survey “will not constitute a disclosure, report, or formal complaint to the University.”
 
 - [ ] Supported by the document as written.
 
 **3. /campus-safety/**
 
-> 2024 (Higher Education Sexual Misconduct and Awareness survey, ten universities) 35.1 percent of the 24,115 enrolled students invited, as the Crimson reported. Harvard’s president said the rate was more than 10 percentage points above the average of the participating universities. The Crimson reported that the share of female undergraduates who experienced sexual contact involving “physical force, inability to consent or stop what was happening, coercion, or without voluntary agreement” fell from 32.5 percent to 22.1 percent between the 2019 and 2024 surveys. Harvard’s president reported a statistically significant decline since 2019 and described prevalence as still “alarmingly high.” He added that only a minority of students who experienced harassing, controlling or abusive behavior reported it.
+> 2024 (Higher Education Sexual Misconduct and Awareness survey, ten universities) 35.1 percent of the 24,115 enrolled students invited, as the Crimson reported. The Harvard Gazette, the University’s news office, printed a University vice president’s statement that “over 35 percent of Harvard students” took part. Harvard’s president said the rate was more than 10 percentage points above the average of the participating universities. The Crimson reported that the share of female undergraduates who experienced sexual contact involving “physical force, inability to consent or stop what was happening, coercion, or without voluntary agreement” fell from 32.5 percent to 22.1 percent between the 2019 and 2024 surveys. Harvard’s president reported a statistically significant decline since 2019 and described prevalence as still “alarmingly high.” He added that only a minority of students who experienced harassing, controlling or abusive behavior reported it.
 
 - [ ] Supported by the document as written.
 

@@ -7,7 +7,7 @@
 > says so. Send it from an address the recipient can reply to, because it asks for a reply to that address.
 
 **Role on the site:** Harvard officers and staff  
-**Verification status of the statements below:** all sources checked  
+**Verification status of the statements below:** NOT YET VERIFIED. Do not send.  
 **Send to:** ______________________ (a press office, a published professional address, or a lawyer or representative on record; not a home address, and never a public post)  
 **Date sent:** ____________  **Reply requested by:** ____________ (allow at least ten working days)
 
@@ -34,7 +34,7 @@ The site gives this reason:
 
 Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#garber, summarizes the record as follows:
 
-> He led the gift policy work after the 2020 report and described the guide as a living document. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide. Harvard Magazine wrote in December 2019 that he had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.
+> He led the gift policy work after the 2020 report and described the guide as a living document. In an interview that the Harvard Gazette printed under the date 30 June 2020 he spoke of “this gift policy guide that we’ve shared today”. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide. Harvard Magazine wrote in December 2019 that he had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.
 
 It also states what the record does not say:
 
@@ -50,8 +50,8 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
 
 1. (Row H-11) Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
    - The site classes this as: “Documented activity”.
-   - It adds this caveat: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. A dated copy of the guide was not seen.
-   - Sources: Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/; Student Groups Call For Increased Transparency in Harvard’s New Gift Policies (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/; Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/
+   - It adds this caveat: Three Crimson articles bear on the release date: one of 30 June 2020 describes a release that day, one of 2020 says late May, and one of 4 May 2021 says May 2020. The copy of the guide read on 30 December 2026 is dated “May 2020” on its cover; it does not give a day or say when it was first made public. The Harvard Gazette’s interview with the Provost and the Vice President, dated 30 June 2020, speaks of a guide “shared today”.
+   - Sources: Harvard Releases Gift Policy Guide, Outlines Considerations for Philanthropic Gifts (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/7/1/harvard-releases-gift-policy-guide/; Student Groups Call For Increased Transparency in Harvard’s New Gift Policies (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/8/20/gift-policy-guide-letter/; Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/5/5/faculty-mtg-epstein/; Gift Policy Guide (Harvard University, 2020) https://alumni.harvard.edu/sites/default/files/page/files/Gift_Policy_Guide_Overview.pdf; The changing ecosystem of philanthropy (Harvard Gazette, 2020) https://news.harvard.edu/gazette/story/2020/06/alan-garber-and-brian-lee-discuss-the-universitys-gift-policy
 
 2. (Row H-20) In a letter of 17 June 2026 the ranking Democrat on the House Judiciary Committee asserted that Harvard’s earlier investigations were incomplete and asked Harvard for seven categories of records, including any review reports, by 1 July 2026.
    - The site classes this as: “Documented activity”.

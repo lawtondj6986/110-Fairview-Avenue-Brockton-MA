@@ -498,7 +498,7 @@ export const named: Named[] = [
   {
     name: 'Alan M. Garber', sort: 'Garber', role: 'staff',
     why: 'Provost in 2020 and chair of the Gift Policy Committee; president in 2026 and addressee of the congressional letter.',
-    recordSays: 'He led the gift policy work after the 2020 report and described the guide as a living document. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide. Harvard Magazine wrote in December 2019 that he had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.',
+    recordSays: 'He led the gift policy work after the 2020 report and described the guide as a living document. In an interview that the Harvard Gazette printed under the date 30 June 2020 he spoke of “this gift policy guide that we’ve shared today”. In an interview on 24 October 2019, as chair of the Gift Policy Committee, he told the Crimson there “may well” be occasions when a gift should be returned. The Crimson reported in May 2021 that he reminded the faculty of the gift policy guide. Harvard Magazine wrote in December 2019 that he had declined to make public the committee’s membership or the University’s policies, which it described as “under review”.',
     recordDoesNotSay: 'The congressional letter is addressed to him as president; it makes no assertion about his conduct.',
     response: 'On the confidentiality of the committee’s membership, he and a Vice President wrote on 7 August 2020, in reply to student groups, that the committee “must maintain a high level of confidentiality and discretion in order to ensure the integrity of its process,”.',
     replies: [
@@ -509,11 +509,11 @@ export const named: Named[] = [
   {
     name: 'Brian K. Lee', sort: 'Lee', role: 'staff',
     why: 'Vice President for Alumni Affairs and Development in 2020.',
-    recordSays: 'He was asked to carry the new gift procedures into development practice and co-signed the reply to student groups. Harvard Magazine quoted him in 2020 on the new gift policy’s rule about donors with a family member applying for admission. President Bacow said in May 2021 that fundraising deans across the schools now report to the holder of his office. Harvard’s 2020 report says President Bacow had already directed the leaders of the development staff of most Harvard schools to have a reporting relationship to him (p. 24).',
+    recordSays: 'He was asked to carry the new gift procedures into development practice and co-signed the reply to student groups. Harvard Magazine quoted him in 2020 on the new gift policy’s rule about donors with a family member applying for admission. In an interview that the Harvard Gazette printed under the date 30 June 2020 he said the University was “in conversations across the Schools” about training for those involved in fundraising and was “developing new processes around data governance”. President Bacow said in May 2021 that fundraising deans across the schools now report to the holder of his office. Harvard’s 2020 report says President Bacow had already directed the leaders of the development staff of most Harvard schools to have a reporting relationship to him (p. 24).',
     recordDoesNotSay: 'Named for an official role only. No finding or allegation on this site concerns this person.',
     noResponseLine: 'official-role',
     replies: [],
-    claims: ['H-11', 'H-36', 'H-38', 'H-40'], pages: ['/harvard-reviews/'],
+    claims: ['H-11', 'H-36', 'H-38', 'H-40', 'H-62'], pages: ['/harvard-reviews/'],
   },
     {
     name: 'Howard Gardner', sort: 'Gardner', role: 'faculty',

@@ -10,7 +10,7 @@
 **Original:** https://www.harvardmagazine.com/2020/08/jhj-news-briefs-so20  
 **Status:** checked 2026-12-22
 
-**Note on this source:** News Briefs, September–October 2020 issue. Quotes Harvard’s gift policy guide and a Harvard Gazette interview; neither was read.
+**Note on this source:** News Briefs, September–October 2020 issue. Quotes Harvard’s gift policy guide and a Harvard Gazette interview. Both were read on 30 December 2026 (harvard-2020-gift-policy-guide; gazette-2020-gift-policy).
 
 ## Before you start
 
@@ -22,9 +22,11 @@
 
 ### H-38 · Documented activity · graded A2
 
-> Harvard Magazine reported in its issue of September and October 2020 that Harvard’s new gift policy states: “Harvard will not accept a gift anonymously that it would not accept publicly. Corporations are not granted anonymity.” It reported that large corporate gifts and naming gifts require Gift Policy Committee review, and quoted Vice President Brian Lee: “[G]ifts will not be solicited from donors and prospective donors who are known to have a family member applying for admission to Harvard.”
+> Harvard Magazine reported in its issue of September and October 2020 that Harvard’s new gift policy states: “Harvard will not accept a gift anonymously that it would not accept publicly. Corporations are not granted anonymity.” It reported that, for corporate donors, large gifts and naming gifts require Gift Policy Committee review, and quoted Vice President Brian Lee: “[G]ifts will not be solicited from donors and prospective donors who are known to have a family member applying for admission to Harvard.”
 
-Caveat that must travel with it: Quoted from the policy and from a Harvard Gazette interview by Harvard Magazine; neither the policy nor the Gazette article was read.
+Caveat that must travel with it: Quoted by Harvard Magazine from the guide and from a Harvard Gazette interview. Both were read on 30 December 2026. The two sentences quoted from the guide are in the copy read (p. 4), which also says: “All large corporate gifts and all corporate naming recognition must be reviewed by the Gift Policy Committee” (p. 3). The Gazette interview, dated 30 June 2020, carries the sentence quoted from Vice President Lee, beginning “For example, gifts will not be solicited”.
+
+Also rests on: harvard-2020-gift-policy-guide, gazette-2020-gift-policy
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,7 +37,7 @@ Caveat that must travel with it: Quoted from the policy and from a Harvard Gazet
 
 **1. /harvard-reviews/**
 
-> Harvard Magazine’s issue of September and October 2020 describes what the policy says. It quotes it as addressing “the manner in which philanthropic gifts are considered, accepted, and administered within Harvard”, and as stating: “Harvard will not accept a gift anonymously that it would not accept publicly. Corporations are not granted anonymity.” It reports that large corporate gifts and naming gifts require review by the Gift Policy Committee, and that donors cannot require the University to “prevent funds from being used to pay overhead, indirect costs, or administrative costs.” It quotes Vice President Lee as telling the Harvard Gazette: “[G]ifts will not be solicited from donors and prospective donors who are known to have a family member applying for admission to Harvard.” The magazine wrote that the policy addresses “several deficiencies uncovered in Harvard’s internal Epstein investigation”. These are the policy and the Gazette as quoted by Harvard Magazine; we have not read either.
+> Harvard Magazine’s issue of September and October 2020 describes what the policy says. It quotes it as addressing “the manner in which philanthropic gifts are considered, accepted, and administered within Harvard”, and as stating: “Harvard will not accept a gift anonymously that it would not accept publicly. Corporations are not granted anonymity.” It reports that, for corporate donors, large gifts and naming gifts require review by the Gift Policy Committee, and that donors cannot require the University to “prevent funds from being used to pay overhead, indirect costs, or administrative costs.” It quotes Vice President Lee as telling the Harvard Gazette: “[G]ifts will not be solicited from donors and prospective donors who are known to have a family member applying for admission to Harvard.” The magazine wrote that the policy addresses “several deficiencies uncovered in Harvard’s internal Epstein investigation”. The sentences the magazine quotes from the guide are in the copy read for this site on 30 December 2026, and the sentence it quotes from Vice President Lee is in the Gazette’s interview of 30 June 2020.
 
 - [ ] Supported by the document as written.
 

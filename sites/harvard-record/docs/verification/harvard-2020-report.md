@@ -906,7 +906,7 @@ Also rests on: globe-2020-seven-things, crimson-2020-05-13-hks-fellows, crimson-
 
 > The Crimson reported that at a meeting of the Faculty of Arts and Sciences on 4 May 2021 President Bacow said fundraising deans from across Harvard’s schools now all report to the Vice President for Alumni Affairs and Development and meet “on a biweekly basis”, so that decisions to reject a donor’s gifts can be “easily and directly communicated”, and that the University had increased vetting of outside gifts before acceptance. Harvard Magazine reported that at the same meeting, “at the request of the faculty’s docket committee”, President Bacow, Provost Alan Garber and Dean Claudine Gay “spelled out the steps Harvard and the FAS have taken”, among them “promulgation of the first public gift policy, steps to assure its enforcement, and changes in the way the faculty grants visiting fellowships”.
 
-Caveat that must travel with it: This is President Bacow’s description as the Crimson reported it, and Harvard Magazine’s summary of what he, the Provost and the Dean presented; the written policies were not read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
+Caveat that must travel with it: This is President Bacow’s description as the Crimson reported it, and Harvard Magazine’s summary of what he, the Provost and the Dean presented; the gift policy guide was read on 30 December 2026 (H-59, H-60); no other written policy was read, and no later account of how they have worked was found. Harvard’s 2020 report says he had already directed that the leaders of the development staff of most Harvard schools have a reporting relationship to the Vice President for Alumni Affairs and Development (p. 24).
 
 Also rests on: crimson-2021-faculty-meeting, hm-2021-05-04-fas-meeting, bacow-2020
 
@@ -1719,7 +1719,7 @@ Caveat that must travel with it: An institution’s own report, citing the other
 
 **80. /donors-and-community/**
 
-> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee “be formally tasked with developing a set of written expectations that will expand the universe of gifts and donors who should be evaluated.” On 30 June 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020, and a third, of May 2021, to May 2020. What Harvard Magazine quoted from the policy is on the Harvard reviews page.
+> 2019 to 2020, gift policy. In November 2019 Harvard’s then president said a review of gift policies was under way that was “more searching” than the routine ones. Harvard’s 2020 report recommended that the Gift Policy Committee “be formally tasked with developing a set of written expectations that will expand the universe of gifts and donors who should be evaluated.” On 30 June 2020 the Crimson reported the release of a gift policy guide, which it called the first of its kind. A later Crimson article dates the guide’s release to late May 2020, and a third, of May 2021, to May 2020. The copy of the guide read for this site on 30 December 2026 is dated “May 2020” on its cover and gives no day. The Harvard Gazette’s interview with the Provost and the Vice President, dated 30 June 2020, speaks of a guide “shared today”. What Harvard Magazine quoted from the policy is on the Harvard reviews page.
 
 - [ ] Supported by the document as written.
 
@@ -2019,7 +2019,7 @@ Caveat that must travel with it: An institution’s own report, citing the other
 
 **130. /**
 
-> $7.5M Given to support one professor’s work by donors he introduced, with a further $2 million for a second professor’s, between 2010 and 2015
+> $7.5M From donors he introduced, 2010 to 2015: $7.5 million to support one professor’s work and a further $2 million for a second professor’s
 
 - [ ] Supported by the document as written.
 
