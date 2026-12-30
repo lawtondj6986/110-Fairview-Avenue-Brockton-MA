@@ -11,6 +11,7 @@ const faces = [...css.matchAll(/@font-face\s*\{([^}]*)\}/g)].map((m) => ({
   src: m[1].match(/url\('([^']+)'\)/)?.[1] ?? '',
   range: m[1].match(/unicode-range:\s*([^;]+);/)?.[1] ?? '',
   display: m[1].match(/font-display:\s*(\w+)/)?.[1],
+  weight: m[1].match(/font-weight:\s*([^;]+);/)?.[1].trim(),
 }));
 const files = { 'Source Serif 4 Variable': 'source-serif-4-first-screen.woff2', 'Inter Variable': 'inter-first-screen.woff2' };
 
@@ -22,6 +23,9 @@ test('fonts: each typeface ends with its first-screen subset, and only the subse
     assert.ok(mine.at(-1).src.endsWith(`assets/fonts/${file}`), `${family}: the subset is the last rule`);
     assert.match(mine.at(-2).src, /-latin-wght-normal\.woff2$/, `${family}: the full Latin file stays declared, for characters the subset lacks`);
     for (const f of mine) assert.equal(f.display, 'swap', `${family}: text is shown in the fallback face while a font loads`);
+    // Chromium falls through from the subset to the full file only when the rules agree on everything but
+    // src and unicode-range. With another weight range a character the subset lacks is drawn in a system font.
+    assert.equal(new Set(mine.map((f) => f.weight)).size, 1, `${family}: the three rules declare one font-weight range (${mine.map((f) => f.weight).join(' / ')})`);
     assert.ok(layout.includes(`'../assets/fonts/${file}?url'`), `the layout preloads ${file}`);
     const size = statSync(new URL(`src/assets/fonts/${file}`, root)).size;
     assert.ok(size > 10_000 && size < 34_000, `${file} is ${size} bytes; a first-screen subset is about 23 to 29 KB`);

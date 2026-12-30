@@ -25,7 +25,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems, sitemapProblems, ledgerRefProblems, shareCardProblems, subjectCardPages, aiWordingProblems, TEXT_FILE } from './lib/dist-checks.mjs';
+import { parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems, sitemapProblems, structuredDataProblems, spokenNameProblems, noindexProblems, ledgerRefProblems, shareCardProblems, subjectCardPages, aiWordingProblems, TEXT_FILE } from './lib/dist-checks.mjs';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const dist = process.argv[2] ? resolve(process.argv[2]) + sep : fileURLToPath(new URL('../dist/', import.meta.url));
@@ -126,6 +126,9 @@ if (sourcesJson) {
   add(sourceHeadProblems(sourcesJson.sources, (id) => htmlByUrl.get(`/sources/${id}/`)));
 }
 add(duplicateTitleProblems(htmlByUrl));
+add(structuredDataProblems(htmlByUrl));
+add(spokenNameProblems(htmlByUrl));
+add(noindexProblems(htmlByUrl));
 if (existsSync(join(dist, 'sitemap-0.xml'))) add(sitemapProblems(readFileSync(join(dist, 'sitemap-0.xml'), 'utf8'), new Map([...htmlByUrl].filter(([url]) => url !== '/404.html'))));
 else fail('/sitemap-0.xml', 'missing');
 

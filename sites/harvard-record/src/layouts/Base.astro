@@ -154,7 +154,7 @@ const graph: Record<string, unknown>[] = [
       ? { potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${site.url}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } }
       : {}),
   },
-  { '@type': 'Organization', '@id': publisherId, name: site.publisher, url: `${site.url}/`, ...(site.correctionsEmail ? { email: site.correctionsEmail } : {}) },
+  { '@type': 'Project', '@id': publisherId, name: site.publisher, url: `${site.url}/`, ...(site.correctionsEmail ? { email: site.correctionsEmail } : {}) },
   {
     '@type': isArticle ? 'Article' : 'WebPage',
     '@id': pageId,
@@ -370,10 +370,10 @@ const brief = (t: string) => t.split(':')[0];
                       <li id={`ref-${i + 1}`}>
                         <span class="n">{i + 1}.</span>
                         <span>
-                          <a class={`grade grade-${s.grade}`} href={`/methodology/#grade-${s.grade.toLowerCase()}`} title={`${s.grade}: ${grades[s.grade].label}`}>{s.grade}</a>{' '}
+                          <a class={`grade grade-${s.grade}`} href={`/methodology/#grade-${s.grade.toLowerCase()}`} title={`${s.grade}: ${grades[s.grade].label}`}><span class="visually-hidden">Reliability grade </span>{s.grade}</a>{' '}
                           {s.url ? <a class="src-title" href={s.url} rel="noopener external">{s.title}</a> : <span class="src-title">{s.title}</span>}
-                          <span class="back" aria-label="Back to text">
-                            {Array.from({ length: uses[id] }, (_, k) => <a href={`#cite-${i + 1}-${k + 1}`} aria-label={`Back to citation ${uses[id] > 1 ? letters(k) : k + 1}`}>↑{uses[id] > 1 ? letters(k) : ''}</a>)}
+                          <span class="back">
+                            {Array.from({ length: uses[id] }, (_, k) => <a href={`#cite-${i + 1}-${k + 1}`} aria-label={`Back to citation ${i + 1}${uses[id] > 1 ? letters(k) : ''} in the text`}>↑{uses[id] > 1 ? letters(k) : ''}</a>)}
                           </span>
                           <span class="src-meta">
                             {[s.author, s.publisher, fmt(s.date)].filter(Boolean).join(' · ')}

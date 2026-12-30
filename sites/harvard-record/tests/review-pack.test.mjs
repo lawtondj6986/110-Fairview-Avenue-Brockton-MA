@@ -66,7 +66,14 @@ test('right-of-reply drafts describe the site as it is: online at a preview addr
   const { PREVIEW_URL, PREVIEW_ADDRESS } = await import('../scripts/right-of-reply.mjs');
   const { site } = await import('../src/config.ts');
   // Run without the flag or the environment variable, the script drafts for the preview address.
-  if (!process.argv.includes('--domain-live') && !process.env.SITE_DOMAIN_LIVE) assert.equal(PREVIEW_URL, PREVIEW_ADDRESS);
+  if (!site.domainLive && !process.argv.includes('--domain-live') && !process.env.SITE_DOMAIN_LIVE) assert.equal(PREVIEW_URL, PREVIEW_ADDRESS);
+  // The setting in src/config.ts decides by itself: once it is true, a run with no flag drafts for the domain.
+  const { domainIsLive } = await import('../scripts/right-of-reply.mjs');
+  assert.equal(domainIsLive([], {}, { domainLive: true }), true);
+  assert.equal(domainIsLive([], {}, { domainLive: false }), false);
+  assert.equal(domainIsLive(['--domain-live'], {}, { domainLive: false }), true);
+  assert.equal(domainIsLive([], { SITE_DOMAIN_LIVE: '1' }, { domainLive: false }), true);
+  assert.equal(typeof site.domainLive, 'boolean', 'src/config.ts says whether the domain is live');
   for (const n of named) {
     for (const domainLive of [false, true]) {
       const letter = draftLetter(n, { domainLive });
@@ -92,12 +99,16 @@ test('right-of-reply drafts describe the site as it is: online at a preview addr
   }
 });
 
-test('the switch to the domain is a flag or an environment variable, not an edit to the script', async () => {
+test('the switch to the domain is a setting, a flag or an environment variable, not an edit to the script', async () => {
   const { domainIsLive } = await import('../scripts/right-of-reply.mjs');
-  assert.equal(domainIsLive(['node', 'x'], {}), false);
-  assert.equal(domainIsLive(['node', 'x', '--domain-live'], {}), true);
-  for (const v of ['1', 'true', 'YES']) assert.equal(domainIsLive(['node', 'x'], { SITE_DOMAIN_LIVE: v }), true, v);
-  for (const v of ['', '0', 'false', 'no']) assert.equal(domainIsLive(['node', 'x'], { SITE_DOMAIN_LIVE: v }), false, v);
+  // The setting is passed here, so that the test reads the same on either side of the day it is changed.
+  const off = { domainLive: false };
+  assert.equal(domainIsLive(['node', 'x'], {}, off), false);
+  assert.equal(domainIsLive(['node', 'x', '--domain-live'], {}, off), true);
+  for (const v of ['1', 'true', 'YES']) assert.equal(domainIsLive(['node', 'x'], { SITE_DOMAIN_LIVE: v }, off), true, v);
+  for (const v of ['', '0', 'false', 'no']) assert.equal(domainIsLive(['node', 'x'], { SITE_DOMAIN_LIVE: v }, off), false, v);
+  // No flag can say the domain is not live once the setting says it is.
+  for (const v of ['', '0', 'false']) assert.equal(domainIsLive(['node', 'x'], { SITE_DOMAIN_LIVE: v }, { domainLive: true }), true, v);
 });
 
 test('a right-of-reply draft promises a contact address only when src/config.ts has one', async () => {

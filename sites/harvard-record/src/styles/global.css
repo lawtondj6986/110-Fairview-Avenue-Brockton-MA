@@ -271,8 +271,8 @@ small, .small { font-size: 0.875rem; }
   /* A page whose filter bar carries a letter row (the glossary) keeps one bar at the top, not two. */
   .js main:has(.lbar-one .az) .toc { position: static; }
 }
-/* A phone held sideways has too little height for a bar that stays. */
-@media (max-height: 30rem) and (max-width: 61.99rem) { .js .toc { position: static; } }
+/* A phone held sideways, or a window zoomed to 200%, has too little height for a bar that stays. */
+@media (max-height: 36rem) and (max-width: 61.99rem) { .js .toc { position: static; } }
 .to-top {
   position: fixed; right: 0.75rem; bottom: 0.75rem; z-index: 4; display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.95rem;
   font-family: var(--sans); font-size: 0.8rem; font-weight: 600; text-decoration: none;
@@ -466,7 +466,8 @@ ul.state-list > li > .state:first-child { display: flex; margin-bottom: 0.15rem;
 /* When the filter buttons are shown they carry the key themselves. */
 .tl-filter:not([hidden]) + .tl-legend { display: none; }
 .tl-count { margin: 0; font-size: 0.8rem; color: var(--muted); }
-.tl-count:empty { display: none; }
+/* Empty, the line stays in the page so that a screen reader announces the count when it is first written; it takes no room in the row. */
+.tl-count:empty { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 :is(.tl-legend, .tl-filter) i, .timeline > li::before { width: 0.7rem; height: 0.7rem; flex: none; border: 2px solid currentColor; border-radius: 50%; }
 .timeline > li::before { color: var(--bar); background: var(--paper); }
 .tl-legend i { color: var(--bar); }

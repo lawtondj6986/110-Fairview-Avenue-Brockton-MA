@@ -39,7 +39,8 @@ const urls = [...readFileSync(join(dist, 'sitemap-0.xml'), 'utf8').matchAll(/<lo
 const core = urls.filter((u) => u.split('/').filter(Boolean).length <= 1);
 const generated = urls.filter((u) => !core.includes(u));
 const sample = all ? generated : ['glossary', 'law', 'guides', 'sources', 'tools'].flatMap((s) => generated.filter((u) => u.startsWith(`/${s}/`)).filter((_, i, a) => i === 0 || i === Math.floor(a.length / 2) || i === a.length - 1));
-const targets = [...core, ...sample];
+// The search page is marked noindex and so is not in the sitemap; it is tested all the same.
+const targets = [...core, ...(core.includes('/search/') ? [] : ['/search/']), ...sample];
 
 // Node runs Astro directly: killing `npx` would leave the server it started running.
 const server = spawn(process.execPath, [join(root, 'node_modules/astro/astro.js'), 'preview', '--port', String(PORT), ...(folder ? ['--outDir', dist] : [])], { cwd: root, stdio: 'ignore' });
@@ -108,6 +109,15 @@ for (const [label, viewport] of [['phone', { width: 390, height: 800 }], ['deskt
     if (await page.locator('.nav ul').isVisible()) fail('phone /', 'navigation should start collapsed');
     await page.click('.nav summary');
     if (!(await page.locator('.nav ul a').first().isVisible())) fail('phone /', 'navigation did not open');
+    // A window loaded narrow and then widened (zoom back to 100%, a tablet turned, a window maximised) has no
+    // button for the section list, so the list must open by itself; narrowed again, it closes.
+    await page.reload();
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.waitForTimeout(150);
+    if (!(await page.locator('.nav ul a').first().isVisible())) fail('phone /', 'the section list stays closed, with no button, when a narrow window is widened');
+    await page.setViewportSize(viewport);
+    await page.waitForTimeout(150);
+    if (await page.locator('.nav ul').isVisible()) fail('phone /', 'the section list stays open when a wide window is narrowed');
   } else if (!(await page.locator('.nav ul a').first().isVisible())) fail('desktop /', 'navigation not visible');
 
   current = '/program-for-evolutionary-dynamics/ (timeline)';
@@ -149,6 +159,12 @@ for (const [label, viewport] of [['phone', { width: 390, height: 800 }], ['deskt
   await page.goto(base + '/search/?q=clery');
   await page.waitForFunction(() => !/Type at least/.test(document.getElementById('status').textContent), null, { timeout: 5000 }).catch(() => {});
   if ((await page.locator('#results li').count()) === 0) fail(label, 'search for "clery" returned nothing');
+  // The count is read aloud once, after typing has paused, from a hidden line; the visible line is not a live region.
+  const liveRegions = await page.locator('main [role="status"], main [aria-live]').evaluateAll((els) => els.map((e) => e.id));
+  if (liveRegions.join() !== 'status-live') fail(label, `the search page should have one live region, #status-live; found ${liveRegions.join(', ') || 'none'}`);
+  await page.waitForTimeout(750);
+  const [seen, said] = [await page.locator('#status').textContent(), await page.locator('#status-live').textContent()];
+  if (!/result/.test(said ?? '') || said !== seen) fail(label, 'the search count was not passed to the line a screen reader hears');
 
   await ctx.close();
 }

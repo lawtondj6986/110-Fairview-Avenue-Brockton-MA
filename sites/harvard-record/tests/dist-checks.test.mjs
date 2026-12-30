@@ -8,7 +8,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
   parseTerms, bannedTermProblems, withheldIdProblems, shareCardProblems, subjectCardPages, NEUTRAL_RECORD_PAGES, sourceHeadProblems, duplicateTitleProblems,
-  sitemapProblems, ledgerRefs, ledgerRefProblems, WITHHELD_ID, aiWordingProblems,
+  sitemapProblems, ledgerRefs, ledgerRefProblems, WITHHELD_ID, aiWordingProblems, structuredDataProblems, spokenNameProblems, noindexProblems,
 } from '../scripts/lib/dist-checks.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -197,4 +197,38 @@ test('AI wording: while the statement is not approved only the earlier words may
   }
   assert.match(run([...on, ['faq/index.html', old]], true)[0], /^faq\/index\.html still says/);
   assert.match(run(off.slice(1), false)[0], /^index\.html carries the words .* 0 time/);
+});
+
+test('structured data: plain text only, and the publisher is a Project', () => {
+  const ld = (o) => `<html><head><script type="application/ld+json">${JSON.stringify(o)}</script></head><body></body></html>`;
+  const run = (o) => structuredDataProblems(new Map([['/faq/', ld(o)]])).map((p) => p.msg);
+  const ok = { '@graph': [{ '@type': 'Project', '@id': 'https://example.org/#publisher', name: 'A project' }, { '@type': 'Answer', text: 'My Life My Choice and Girls Educational & Mentoring Services' }, { '@type': 'Article', publisher: { '@id': 'https://example.org/#publisher' } }] };
+  assert.deepEqual(run(ok), []);
+  assert.match(run({ '@type': 'Answer', text: 'Girls Educational &amp; Mentoring Services' })[0], /HTML entity or tag: “.*&amp;/);
+  assert.match(run({ '@type': 'Answer', text: 'It says &#8220;so&#8221;.' })[0], /entity/);
+  assert.match(run({ '@type': 'Answer', text: 'See <a href="/ledger/">the ledger</a>.' })[0], /entity or tag/);
+  assert.match(run({ '@type': 'Organization', '@id': 'https://example.org/#publisher', name: 'A project' })[0], /declared as a schema\.org Organization/);
+  assert.deepEqual(structuredDataProblems(new Map([['/', '<script type="application/ld+json">{oops</script>']])).map((p) => p.msg), ['structured data is not valid JSON']);
+});
+
+test('names a screen reader reads: grade badges, back-links, and no label on a bare span', () => {
+  const run = (body) => spokenNameProblems(new Map([['/a/', `<html><body>${body}</body></html>`]])).map((p) => p.msg);
+  const grade = '<a class="grade grade-A1" href="/methodology/#grade-a1" title="A1: x"><span class="visually-hidden">Reliability grade </span>A1</a>';
+  const back = (n, k, label) => `<a href="#cite-${n}-${k}" aria-label="${label}">↑</a>`;
+  assert.deepEqual(run(grade + '<span class="back">' + back(3, 1, 'Back to citation 3 in the text') + back(4, 1, 'Back to citation 4a in the text') + back(4, 2, 'Back to citation 4b in the text') + '</span>'), []);
+  assert.match(run('<a class="grade grade-A1" href="/methodology/#grade-a1" title="A1: x">A1</a>')[0], /1 grade badge/);
+  assert.match(run('<span class="grade grade-B2" title="B2: x">B2</span>')[0], /1 grade badge/);
+  assert.match(run(back(3, 1, 'Back to citation 1'))[0], /not named for the citation/);
+  assert.match(run(back(3, 1, 'Back to citation 1 in the text'))[0], /not named for the citation/);
+  assert.match(run(back(4, 1, 'Back to citation 4a in the text') + back(4, 2, 'Back to citation 4a in the text'))[0], /share a name/);
+  assert.match(run('<span class="back" aria-label="Back to text"></span>')[0], /aria-label on a <span>/);
+  assert.deepEqual(run('<span role="img" aria-label="A chart"></span>'), []);
+});
+
+test('noindex: source records, the search page and the not-found page, and nothing else', () => {
+  const pages = (over = {}) => new Map(Object.entries({ '/': page(), '/sources/': page(), '/sources/x/': page({ noindex: true }), '/search/': page({ noindex: true }), '/404.html': page({ noindex: true }), ...over }));
+  assert.deepEqual(noindexProblems(pages()), []);
+  assert.match(noindexProblems(pages({ '/search/': page() }))[0].msg, /should be marked noindex/);
+  assert.match(noindexProblems(pages({ '/sources/x/': page() }))[0].msg, /should be marked noindex/);
+  assert.match(noindexProblems(pages({ '/ledger/': page({ noindex: true }) }))[0].msg, /only source records/);
 });

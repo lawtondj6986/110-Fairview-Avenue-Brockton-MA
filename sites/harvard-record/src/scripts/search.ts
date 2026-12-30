@@ -30,6 +30,14 @@ const kinds = document.getElementById('kinds')!;
 const idle = document.getElementById('search-idle')!;
 const none = document.getElementById('search-none')!;
 const START = status.textContent ?? '';
+// The visible line changes as each letter is typed. A screen reader is told the count once typing has paused,
+// through a second, hidden line, so that it does not queue a sentence per letter.
+const live = document.getElementById('status-live')!;
+let spoken = 0;
+new MutationObserver(() => {
+  clearTimeout(spoken);
+  spoken = window.setTimeout(() => { live.textContent = status.textContent; }, 600);
+}).observe(status, { childList: true });
 
 let index: Promise<Index> | null = null;
 let only: Kind | '' = '';

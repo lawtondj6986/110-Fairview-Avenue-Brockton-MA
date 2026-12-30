@@ -81,8 +81,8 @@
   .lbar-count { min-height: 1.5rem; font-size: 0.8rem; }
   .lbar.lbar-one .az { order: 3; }
 }
-/* A short screen held sideways: the bar scrolls away with the page instead of covering it. */
-@media (max-height: 30rem) { .lbar { position: static; } }
+/* A short screen held sideways, or a window zoomed to 200%: the bar scrolls away with the page instead of covering it. */
+@media (max-height: 36rem) { .lbar { position: static; } }
 
 /* Anything reached by its anchor stops below the sticky bar. --bar-h is set by the script that shows the bar. */
 [data-claim], [data-source], .lx-topic h2, .sx-group h2, .named, .named-group h2, [data-cat] h2 { scroll-margin-top: calc(var(--bar-h, 0px) + 0.9rem); }

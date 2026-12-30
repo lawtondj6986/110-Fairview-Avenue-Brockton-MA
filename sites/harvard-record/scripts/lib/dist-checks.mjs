@@ -243,3 +243,82 @@ export function aiWordingProblems(files, approved, statement) {
   if (approved && !/\bid="ai"/.test(seen.get('transparency/index.html')?.raw ?? '')) problems.push({ where: 'transparency/index.html', msg: 'has no section with the id “ai”' });
   return problems;
 }
+
+// ------------------------------------------------------------------------------------- (h) structured data
+
+/**
+ * The JSON-LD blocks of each page. A script element decodes no entity, so "&amp;" or a tag left in a string is
+ * read by a search engine as those characters, and the structured answer no longer matches the words on the
+ * page. The publisher is a private individual writing under a project's name (the About page says so), so the
+ * publisher node is a schema.org Project, never a bare Organization.
+ */
+export function structuredDataProblems(pages) {
+  const problems = [];
+  const strings = (v, out = []) => {
+    if (typeof v === 'string') out.push(v);
+    else if (v && typeof v === 'object') for (const x of Object.values(v)) strings(x, out);
+    return out;
+  };
+  const nodes = (v, out = []) => {
+    if (Array.isArray(v)) for (const x of v) nodes(x, out);
+    else if (v && typeof v === 'object') { out.push(v); for (const x of Object.values(v)) nodes(x, out); }
+    return out;
+  };
+  for (const [where, html] of pages) {
+    for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      let data;
+      try { data = JSON.parse(m[1]); } catch { problems.push({ where, msg: 'structured data is not valid JSON' }); continue; }
+      const bad = strings(data).find((s) => /&(?:[a-z]+|#\d+|#x[0-9a-f]+);|<\/?[a-z][^>]*>/i.test(s));
+      if (bad) problems.push({ where, msg: `structured data carries an HTML entity or tag: “${bad.match(/.{0,30}(?:&(?:[a-z]+|#\d+|#x[0-9a-f]+);|<\/?[a-z][^>]*>).{0,30}/i)[0]}”` });
+      for (const n of nodes(data)) {
+        if (typeof n['@id'] === 'string' && n['@id'].endsWith('#publisher') && '@type' in n && n['@type'] !== 'Project')
+          problems.push({ where, msg: `the publisher is declared as a schema.org ${n['@type']}; it is a Project (a private individual, not an organisation)` });
+      }
+    }
+  }
+  return problems;
+}
+
+// --------------------------------------------------------------------------- (i) names read by a screen reader
+
+/**
+ * Links whose spoken name must say what they are when read out of context, in a list of the page's links:
+ *  - every reliability-grade badge is named "Reliability grade A1", wherever it is printed;
+ *  - every back-link in a reference list names the number of the citation it returns to, and no two on a page
+ *    share a name;
+ *  - an aria-label sits only on an element that has a role to carry it, so none on a bare <span>.
+ */
+export function spokenNameProblems(pages) {
+  const problems = [];
+  for (const [where, html] of pages) {
+    const bare = (html.match(/<(?:a|span) class="grade grade-[A-Z]\d"[^>]*>(?!<span class="visually-hidden">Reliability grade <\/span>)/g) ?? []).length;
+    if (bare) problems.push({ where, msg: `${bare} grade badge(s) without the words “Reliability grade” for a screen reader` });
+    const seen = new Set();
+    let wrong = 0, twice = 0;
+    for (const m of html.matchAll(/<a href="#cite-(\d+)-(\d+)" aria-label="([^"]*)"/g)) {
+      if (!new RegExp(`^Back to citation ${m[1]}[a-z]* in the text$`).test(m[3])) wrong++;
+      if (seen.has(m[3])) twice++;
+      seen.add(m[3]);
+    }
+    if (wrong) problems.push({ where, msg: `${wrong} back-link(s) in the reference list not named for the citation they return to` });
+    if (twice) problems.push({ where, msg: `${twice} back-link(s) in the reference list share a name with another` });
+    if (/<span(?![^>]*\srole=)[^>]*\saria-label=/.test(html)) problems.push({ where, msg: 'an aria-label on a <span> with no role is not read out' });
+  }
+  return problems;
+}
+
+// ------------------------------------------------------------------------------------ (j) pages kept out of search
+
+/**
+ * Which pages ask not to be indexed: the source record pages (other publishers' headlines), the search page (no
+ * text of its own, and every search address is the same page) and the not-found page. Nothing else may.
+ */
+export function noindexProblems(pages) {
+  const problems = [];
+  for (const [where, html] of pages) {
+    const should = /^\/sources\/[^/]+\/$/.test(where) || where === '/search/' || where === '/404.html';
+    if (should && !isNoindex(html)) problems.push({ where, msg: 'page should be marked noindex and is not' });
+    if (!should && isNoindex(html)) problems.push({ where, msg: 'page is marked noindex; only source records, the search page and the not-found page are' });
+  }
+  return problems;
+}

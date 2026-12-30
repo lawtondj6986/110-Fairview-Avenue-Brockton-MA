@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import { faq } from '../data/faq';
 const slug = (t: string) => t.toLowerCase().replace(/[^a-z]+/g, '-');
-const strip = (h: string) => h.replace(/<[^>]+>/g, '').trim();
+// The answers are HTML; the structured data is plain text, so tags come out and entities are decoded (a script element decodes none).
+const strip = (h: string) => h.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim();
 const ld = {
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: faq.flatMap((s) => s.items).map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: strip(i.a) } })),

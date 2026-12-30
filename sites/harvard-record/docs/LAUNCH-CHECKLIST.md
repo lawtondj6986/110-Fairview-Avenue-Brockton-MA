@@ -1,8 +1,9 @@
 # Launch checklist
 
-State on 29 December 2026. A ticked box means the item is done and was confirmed. An unticked box means it
+State on the morning of 30 December 2026, before the DNS change. A ticked box means the item is done and was confirmed. An unticked box means it
 is not done, or could not be confirmed; nothing here is ticked on trust. `docs/LAUNCH-RUNBOOK.md` gives the
-same open items as steps in order.
+same open items as steps in order, and opens with “At noon”: the one short list of what the owner does on the
+day, and the commands the maintainer runs once the owner says “done”.
 
 ## Where things stand
 
@@ -36,15 +37,42 @@ same open items as steps in order.
   restated what a row already said (F-04, B-43, H-36, N-44, J-01), and added no statement; the
   update log says so. The `about` line of Alan Dershowitz's reply to Axios in `src/data/named.ts` was written
   again after that pass and has had no separate read. `npm run audit` gives the current count.
+- **Size on the morning of 30 December 2026:** 899 pages; 328 sources, 325 with a check date (three are unread);
+  438 ledger rows, all with a check date; 337 automated tests.
+- **Changes of 30 December 2026, before the DNS change** (none adds a statement about the subject): the section
+  list reopens when a narrow window is widened; the search page speaks its count once, after typing pauses, and is
+  marked `noindex` and left out of the sitemap; the back-links and grade badges in every reference list are named
+  for a screen reader; the filter bars let go of the top of a window zoomed to 200%; `/nav.js` is kept by the
+  browser for a day; the structured data names the publisher as a project and not an organisation, and the FAQ's
+  carries no HTML entity; a character outside the first-screen fonts is drawn in the site's typeface; the Privacy
+  page says “sign-up forms” where it said “forms”. `tests/launch-guards.test.mjs`, three new rules in
+  `scripts/check-dist.mjs` and two checks in `scripts/smoke.mjs` hold each of them.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
-  outside what that machine may reach. The commands in item (c) are the check.
+  outside what that machine may reach. The commands in item (c) are the check. A rehearsal on 30 December 2026
+  ran rows 2 to 11 and 14 against a build served on that machine with the headers of `vercel.json`; each gave
+  the expected answer. Rows 1, 12 and 13 need the real host.
+- **What the Vercel connector reported on 30 December 2026:** both names attached and verified; the bare domain
+  redirecting to `www`; DNS still the registrar's parking page (the registrar is Namecheap); no redirect yet on
+  `harvard-public-record.vercel.app`.
 
 ## Open items
 
-Seven, (a) to (g), after one check that comes first. They are in the order they should be done. Each says who does
+Seven, (a) to (g), after one decision and one check that come first. They are in the order they should be done. Each says who does
 it and how.
 
-### First: the site that is already public
+### First: the repository
+
+- [ ] **Decide whether the repository stays public.** Who: the owner. The GitHub repository that holds this site
+      is public (seen on 30 December 2026), and anyone who finds it can read everything in it. To make it
+      private: GitHub → the repository → Settings → General → Danger Zone → Change repository visibility → Private.
+      Then the maintainer pushes one small commit and Vercel → Deployments must show it “Ready”: on a free Vercel
+      plan a private repository may refuse a commit whose author is not the account's owner (the deployment that is
+      live stays live if so). GitHub Pages, which is switched on for the repository, may stop being served; nothing
+      of this site is served from there. Going private does not recall a copy already made.
+- [ ] **See that the domain's registration record (WHOIS) has privacy protection on.** Who: the owner, at the
+      registrar. Not readable from the machine that made this pass.
+
+### Then: the site that is already public
 
 - [ ] **Before touching DNS, check the site that is already public.** Who: the owner, with the maintainer. The domain
       will show whatever is deployed at the moment DNS changes.
@@ -52,31 +80,41 @@ it and how.
          shows the latest commit.
       2. Open `https://harvard-public-record.vercel.app/` and look at the home page, `/ledger/`, `/search/` and
          `/updates/`.
-      3. The maintainer runs rows 2 to 11 and row 14 of item (c) against that address.
-      Do not start (a) until this passes.
+      3. The maintainer runs rows 2 to 11 and rows 14 to 16 of item (c) against that address.
+      Do not start (a) until this passes. If the maintainer's machine cannot reach the hosts (the assistant's
+      could not on 30 December 2026), the owner's browser check of item (c) stands in for rows 2 to 11, and the
+      maintainer confirms DNS with the Vercel connector (`get_domain_config` for both names: `misconfigured` must
+      be `false`). The owner can instead allow `harvard-public-record.vercel.app`,
+      `www.harvarduniversityalumni.com` and `harvarduniversityalumni.com` in the session's network settings.
 
 ### (a) DNS at the registrar
 
-- [ ] **Point the domain at Vercel.** Who: the owner, signed in at the registrar where
-      `harvarduniversityalumni.com` is held. How, in the registrar's DNS settings for the domain (often
-      called “Advanced DNS” or “Manage DNS”):
-      1. Before changing anything, take a screenshot of the whole DNS page, and copy down the type, host,
+- [ ] **Point the domain at Vercel.** Who: the owner, signed in at Namecheap, where
+      `harvarduniversityalumni.com` is held. How (the menu names are Namecheap's as the maintainer knows them, and
+      were not looked at on the day): Namecheap → Domain List → `harvarduniversityalumni.com` → Manage → Advanced
+      DNS → Host Records.
+      1. Before changing anything, take a screenshot of the whole page, and copy down the type, host,
          value and TTL of every record. This is your way back.
-      2. Remove only the parking records: the one for host `@` and the one for host `www` (each may be shown
-         as `A`, `CNAME`, `ALIAS` or “URL redirect”). If there is also an `AAAA` record for `@` or `www`, note it
-         and remove it too. Do not touch `MX`, `TXT`, `CAA` or any other record. If you see anything else for
-         `@` or `www` that you do not recognise, stop and ask.
-      3. Add an `A` record: host `@`, value `216.150.1.1`, TTL automatic.
-      4. Add a `CNAME` record: host `www`, value `11ad4b21a75dc1d0.vercel-dns-016.com`, TTL automatic.
-         Some registrars want a full stop at the end of the value; use the form their page shows.
-      5. Save. Do not change the nameservers.
+      2. Remove only the two parking records: the “URL Redirect Record” for host `@`, and the “CNAME Record” for
+         host `www` whose value is `parkingpage.namecheap.com`. (If the parking record for `@` is shown as an `A`
+         record with the value `192.64.119.148`, that is the one.) If there is also an `AAAA` record for `@` or
+         `www`, note it and remove it too. Do not touch `MX`, `TXT`, `CAA` or any other record. If you see anything
+         else for `@` or `www` that you do not recognise, stop and ask.
+      3. Open Vercel → project `harvard-public-record` → Settings → Domains in a second tab first, and copy from
+         there the `A` value for `harvarduniversityalumni.com` and the `CNAME` value for `www`. On 23 December 2026
+         they were `216.150.1.1` and `11ad4b21a75dc1d0.vercel-dns-016.com`; Vercel's general values, `76.76.21.21`
+         and `cname.vercel-dns.com`, which its connector recommended on 30 December, are also accepted. The page
+         shows the values Vercel checks for, so the page wins.
+      4. Add an `A` record: host `@`, the `A` value, TTL automatic.
+      5. Add a `CNAME` record: host `www`, the `CNAME` value, TTL automatic. If Namecheap's page shows a full stop
+         at the end of such values, keep it.
+      6. Save. Leave the Nameservers setting on “Namecheap BasicDNS”, and leave Mail Settings as they are.
       Then: Vercel → project `harvard-public-record` → Settings → Domains. Both names should change to
       “Valid Configuration”, usually within an hour and at most two days. Vercel issues the certificate by
-      itself once they do. If Vercel's Domains page shows different values from the two above, use the
-      values Vercel shows: they are the ones it checks for.
+      itself once they do.
 
-      To undo: delete the two records you added (`A` `@` `216.150.1.1` and `CNAME` `www`
-      `11ad4b21a75dc1d0.vercel-dns-016.com`) and type back the ones in your screenshot. The parking page returns,
+      To undo: delete the two records you added (the `A` record for `@` and the `CNAME` record for `www`) and
+      type back the ones in your screenshot. The parking page returns,
       usually within an hour. The site stays at `harvard-public-record.vercel.app` throughout, unless you have
       already redirected that address (item (c)); if so, remove that redirect first.
 - [ ] **Do not treat the domain as live until item (c) passes.** Who: the same person.
@@ -87,12 +125,21 @@ it and how.
       printed anywhere at present, and the corrections policy on the About page says the address will be
       published there. How:
       1. The owner provides an address that exists and is read. Send a test message to it and see it
-         arrive before going on.
-      2. The maintainer puts it in `site.correctionsEmail` in `src/config.ts`. Nothing else needs editing:
-         the About page, the foot of every page, the structured data and the right-of-reply letters all
-         take it from there.
-      3. Run `npm run check`, then push.
-      4. Regenerate any right-of-reply letter not yet sent (item (d)), so that it gives the address.
+         arrive before going on. If the address is on the domain: Namecheap → Advanced DNS → Mail Settings →
+         choose Email Forwarding (or Private Email for a real mailbox), create the alias, wait until Namecheap
+         shows its `MX` records, then send the test message. This does not conflict with the `A` and `CNAME`
+         records of item (a). A forwarded address receives only: a reply sent from a personal mailbox shows that
+         mailbox's name and address, so reply from a mailbox made for the site. The mailbox password is never
+         written in the repository or given to the maintainer.
+      2. The maintainer puts it in `site.correctionsEmail` in `src/config.ts`. Nothing else on the site needs
+         editing: the About page, the foot of every page, the structured data and the right-of-reply letters all
+         take it from there (tried in a copy on 30 December 2026: 899 of 899 pages, 62 of 62 letters).
+      3. The maintainer adds an entry to `src/data/updates.ts`, dated the day the address is set, marked Update:
+         “A contact address for corrections and responses is now published on the About page and at the foot of
+         every page.” The older entries that say there was none are not altered.
+      4. Run `npm run check`, then push.
+      5. Regenerate any right-of-reply letter not yet sent (item (d): `npm run right-of-reply`, with
+         `domainLive` set as that item says), so that it gives the address.
       Until this is done a person named on the site has no address to write to except the one a letter
       was sent from.
 
@@ -121,7 +168,7 @@ it and how.
       | 3 | `curl -sI https://www.harvarduniversityalumni.com/ledger` | `308` with `location: /ledger/` |
       | 4 | `curl -sI https://www.harvarduniversityalumni.com/ledger/` | `200` |
       | 5 | `curl -sI https://www.harvarduniversityalumni.com/claims.csv` | `200`, no redirect, `content-type: text/csv; charset=utf-8`, `x-robots-tag: noindex` |
-      | 6 | `curl -sI https://www.harvarduniversityalumni.com/ \| grep -iE 'content-security-policy\|x-frame-options\|x-content-type-options\|referrer-policy\|permissions-policy\|cross-origin-opener-policy'` | six lines: a `content-security-policy` whose `script-src` is `'self'` with no `'unsafe-inline'`; `x-frame-options: DENY`; `x-content-type-options: nosniff`; `referrer-policy: strict-origin-when-cross-origin`; a `permissions-policy`; `cross-origin-opener-policy: same-origin` |
+      | 6 | `curl -sI https://www.harvarduniversityalumni.com/ \| grep -iE 'content-security-policy\|x-frame-options\|x-content-type-options\|referrer-policy\|permissions-policy\|cross-origin-opener-policy\|strict-transport-security'` | seven lines: a `content-security-policy` whose `script-src` is `'self'` with no `'unsafe-inline'`; `x-frame-options: DENY`; `x-content-type-options: nosniff`; `referrer-policy: strict-origin-when-cross-origin`; a `permissions-policy`; `cross-origin-opener-policy: same-origin`; and a `strict-transport-security` with a `max-age` of 63072000, which the host adds (it is not in `vercel.json`; if it is missing, tell the maintainer, and go on) |
       | 7 | `curl -sI https://www.harvarduniversityalumni.com/sources/harvard-2020-report/` | `200` with `x-robots-tag: noindex` |
       | 8 | `curl -sI https://www.harvarduniversityalumni.com/sources/` | `200` with no `x-robots-tag` line |
       | 9 | `for f in claims.json sources.json sources.csv sources.bib search-index.json; do curl -sI https://www.harvarduniversityalumni.com/$f \| grep -iE '^HTTP\|x-robots-tag'; done` | `200` and `x-robots-tag: noindex` for each of the five |
@@ -130,15 +177,19 @@ it and how.
       | 12 | `curl -sv https://www.harvarduniversityalumni.com/ -o /dev/null 2>&1 \| grep -E 'subject:\|issuer:\|expire date:\|SSL certificate verify'` | a `subject` naming `www.harvarduniversityalumni.com`, an `expire date` in the future, and `SSL certificate verify ok.` |
       | 13 | the command in row 12 with `https://harvarduniversityalumni.com/` | the same, for the bare domain |
       | 14 | `curl -sI https://www.harvarduniversityalumni.com/sources/crimson-2023-lopez-retires/` | `308` with `location: /updates/#2026-12-28-48` (a source record removed on 28 December, sent to the log entry that says so) |
+      | 15 | `curl -sI https://www.harvarduniversityalumni.com/nav.js` | `200` with a `cache-control` that contains `max-age=86400` (the host may drop the `stale-while-revalidate` part; that is expected) |
+      | 16 | `curl -s https://www.harvarduniversityalumni.com/updates.xml \| head -2` | a second line beginning `<rss version="2.0"` |
 
       In a browser: open the Console tab on the home page,
-      `/ledger/`, `/search/` and `/briefing/` and see no blocked script or style; open `/updates.xml` and
-      see the feed.
+      `/ledger/`, `/search/` and `/briefing/` and see no blocked script or style. Then open `/updates.xml`: in
+      Chrome it shows as unbroken text beginning “Harvard Public Record Project: update log”, and the Console
+      reports a blocked style that belongs to the browser's own viewer for XML, not to the site. That is
+      expected, and the sitemap address behaves the same way. Do not loosen the policy in `vercel.json` for it.
 
       If row 1 or 2 shows the parking page or a certificate error, DNS has not finished changing: wait and
-      repeat. If any of rows 3 to 9, or row 14, differs, `vercel.json` is not being applied as written: tell the
+      repeat. If any of rows 3 to 9, or rows 14 to 16, differs, `vercel.json` is not being applied as written: tell the
       maintainer before going on. The same commands with `https://harvard-public-record.vercel.app` in
-      place of the domain (rows 2 to 11 and 14) check the address that is live today: that is the first item above.
+      place of the domain (rows 2 to 11 and 14 to 16) check the address that is live today: that is the second item above.
 - [ ] **Redirect the Vercel address to the domain.** Who: the owner. Only after every row above passes, and
       not before: until then the Vercel address is the only one that shows the site. Vercel → project →
       Settings → Domains → `harvard-public-record.vercel.app` → Edit → redirect to
@@ -147,7 +198,11 @@ it and how.
       should give `308` with `location: https://www.harvarduniversityalumni.com/ledger/`. If the domain is
       ever removed from the project, undo this redirect first.
 - [ ] **Submit the sitemap** (`https://www.harvarduniversityalumni.com/sitemap-index.xml`) in Google
-      Search Console and Bing Webmaster Tools. Who: the owner. Only after the rows above pass.
+      Search Console and Bing Webmaster Tools. Who: the owner. Only after the rows above pass. Both ask for proof
+      of ownership first: Search Console → Add property → Domain → `harvarduniversityalumni.com`. Google shows a
+      `TXT` value beginning `google-site-verification=`. In Namecheap Advanced DNS add a `TXT` record, host `@`,
+      with that value (an addition; remove nothing), then press Verify and submit the sitemap. In Bing Webmaster
+      Tools choose Import from Google Search Console. This needs no push and no change to the site.
 - [ ] **Paste two addresses into a link-preview checker**: the home page should show the card that reads
       “Harvard and Jeffrey Epstein: what the public record shows”; `/campus-safety/` should show the card
       that carries only the project's name. Who: the owner or the maintainer.
@@ -155,9 +210,11 @@ it and how.
 ### (d) Switch the letters to the custom domain
 
 - [ ] **Regenerate the right-of-reply drafts for the domain.** Who: the maintainer, after item (c) passes.
-      How: `npm run right-of-reply -- --domain-live` (or `SITE_DOMAIN_LIVE=1 npm run right-of-reply`).
-      Without the flag the drafts give the preview address and say the site is online there ahead of its
-      launch on its own domain; with it they give the domain only. Nothing in the script needs editing.
+      How: set `domainLive: true` in `site` in `src/config.ts`, then `npm run right-of-reply`; afterwards
+      `grep -rl 'vercel\.app' docs/right-of-reply | wc -l` must print 0. While the setting is `false` the drafts
+      give the preview address and say the site is online there ahead of its launch on its own domain; once it
+      is `true` they give the domain only, and no later run can write the preview wording again. (The flag
+      `--domain-live` does the same for a single run.) Nothing in the script needs editing.
       The folder `docs/right-of-reply/` is cleared and rewritten each time, so keep notes about what was
       sent somewhere else (`docs/progress/`).
 - [ ] **Send the letters, or record a decision not to.** Who: the owner. No letter is recorded as sent.

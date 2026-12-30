@@ -26,7 +26,8 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [sitemap({
     // Source record pages carry other publishers' headlines; they are marked noindex and left out of the sitemap.
-    filter: (page) => !/\/sources\/[^/]+\/$/.test(page),
+    // The search page has no text of its own, and every search address is the same page; it is marked noindex too.
+    filter: (page) => !/\/sources\/[^/]+\/$/.test(page) && !/\/search\/$/.test(page),
     serialize(item) {
       item.lastmod = reviewedByPath.get(new URL(item.url).pathname) ?? newestUpdate;
       return item;

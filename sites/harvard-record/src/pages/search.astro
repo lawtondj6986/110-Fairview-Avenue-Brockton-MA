@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import '../styles/index-pages.css';
 ---
-<Base title="Search" description="Search the site’s named index, pages, glossary, law explainers, guides, claims and sources." eyebrow="Reference" toc={false} article={false}>
+<Base title="Search" description="Search the site’s named index, pages, glossary, law explainers, guides, claims and sources." eyebrow="Reference" toc={false} article={false} noindex>
   <form role="search" class="full sr-form" id="search-form" data-index="/search-index.json" data-js-only hidden>
     <label class="sr-label" for="q">Search the site</label>
     <div class="sr-box">
@@ -10,7 +10,8 @@ import '../styles/index-pages.css';
     </div>
     <p id="sr-keys" class="sr-keys">Keys: <kbd>↓</kbd> and <kbd>↑</kbd> move through the results, <kbd>Esc</kbd> clears the box.</p>
   </form>
-  <p id="status" class="sans small muted sr-status" role="status" aria-live="polite" data-js-only hidden>Type at least two characters.</p>
+  <p id="status" class="sans small muted sr-status" data-js-only hidden>Type at least two characters.</p>
+  <p id="status-live" class="visually-hidden" role="status"></p>
   <div id="kinds" class="chips full" role="group" aria-label="Show one kind of result" hidden></div>
   <div id="results" class="sr-results"></div>
 
