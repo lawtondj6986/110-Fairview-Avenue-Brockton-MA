@@ -108,3 +108,9 @@ table.lx tr:target > th { box-shadow: inset 3px 0 0 var(--accent); }
   table.lx tr:target { box-shadow: none; background: none; }
   table.lx tr:target > * { background: none; }
 }
+
+/* Touch targets on a phone: the copy button and the links under a row. */
+@media (max-width: 39.99rem) {
+  table.lx .lg-copy { min-height: 2.75rem; padding-inline: 0.9rem; }
+  table.lx .lg-tools a { padding-block: 0.7rem; }
+}

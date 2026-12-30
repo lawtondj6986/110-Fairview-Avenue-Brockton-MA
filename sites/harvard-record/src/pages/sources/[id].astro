@@ -113,6 +113,6 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
   </div>
   <p class="visually-hidden" data-copy-status role="status" aria-live="polite"></p>
 
-  <p class="small sans"><a href="/sources/">Back to the full register</a></p>
+  <p class="small sans"><a href={`/sources/#${id}`}>This entry in the full register</a>&nbsp;· <a href="/ledger/">Claim ledger</a></p>
   <script src="../../scripts/source-page.ts"></script>
 </Base>

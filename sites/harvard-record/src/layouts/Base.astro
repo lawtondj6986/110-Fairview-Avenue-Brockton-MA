@@ -205,8 +205,13 @@ const current = (href: string) =>
 // Previous and next, for the record pages only, in reading order (recordOrder in src/config.ts).
 const seq = recordOrder;
 const at = seq.findIndex((n) => n.href === path);
-const prevPage = at > 0 ? seq[at - 1] : at === 0 ? { href: '/', label: 'Overview', long: 'Overview' } : null;
-const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.length - 1 ? { href: '/chronology/', label: 'Chronology', long: 'Chronology' } : null;
+// The chronology closes the sequence: the last record page leads to it, and it leads back to the overview.
+const overviewPage = { href: '/', label: 'Overview', long: 'Overview' };
+const isChron = path === '/chronology/';
+const prevPage = isChron ? seq[seq.length - 1] : at > 0 ? seq[at - 1] : at === 0 ? overviewPage : null;
+const nextPage = isChron ? overviewPage : at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.length - 1 ? { href: '/chronology/', label: 'Chronology', long: 'Chronology' } : null;
+// In the pager and the footer a page goes by the part of its title before the colon; the h1 carries the whole title.
+const brief = (t: string) => t.split(':')[0];
 ---
 <!doctype html>
 <html lang="en" style={printVars}>
@@ -254,7 +259,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
       <div class="wrap">
         <a class="wordmark" href="/">
           <strong>{site.name}</strong>
-          <span class="strap">Independent<span class="strap-sep"> · </span><span class="strap-2">Not affiliated with Harvard University</span></span>
+          <span class="strap"><span class="strap-1">Independent</span><span class="strap-sep"> · </span><span class="strap-2">Not affiliated with Harvard University</span></span>
         </a>
         <nav class="util" aria-label="About this site">
           <ul>
@@ -318,6 +323,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
                   {reviewed && <li><b>Last reviewed</b> <time datetime={reviewed}>{fmt(reviewed)}</time></li>}
                   {partUpdated && <li>Some passages were updated on <time datetime={partUpdated}>{fmt(partUpdated)}</time></li>}
                   {basis && <li><b>Rests mainly on</b> {basis}</li>}
+                  <slot name="head-meta" />
                   <li><a href="/about/#corrections">{site.correctionsEmail ? 'Report an error' : 'Corrections policy'}</a></li>
                 </ul>
               )}
@@ -340,6 +346,15 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
           )}
           <div>
             <article class="prose"><Fragment set:html={body} /></article>
+
+            {/* The next step comes straight after the text, before the reference list, which can be many screens long. */}
+            {(prevPage || nextPage) && (
+              <nav class="pager" aria-label="Record pages in order">
+                {prevPage ? <a href={prevPage.href}><span>Previous</span>{brief(prevPage.long)}</a> : <span></span>}
+                {nextPage ? <a href={nextPage.href} class="next"><span>Next</span>{brief(nextPage.long)}</a> : <span></span>}
+              </nav>
+            )}
+            {(prevPage || nextPage) && <p class="sans small no-print"><a href="/ledger/">Claim ledger</a>&nbsp;· <a href="/sources/">Full source register</a>&nbsp;· <a href="/named/">People and bodies named</a></p>}
 
             {order.length > 0 && (
               <section class="refs prose" aria-labelledby="references">
@@ -372,13 +387,6 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
                 </ol>
               </section>
             )}
-
-            {(prevPage || nextPage) && (
-              <nav class="pager" aria-label="Record pages in order">
-                {prevPage ? <a href={prevPage.href}><span>Previous</span>{prevPage.long}</a> : <span></span>}
-                {nextPage ? <a href={nextPage.href} class="next"><span>Next</span>{nextPage.long}</a> : <span></span>}
-              </nav>
-            )}
           </div>
         </div>
       </div>
@@ -394,7 +402,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
           </div>
           <nav aria-labelledby="footer-sections">
             <h2 id="footer-sections">The record</h2>
-            <ul>{recordOrder.map((n) => <li><a href={n.href}>{n.long}</a></li>)}</ul>
+            <ul>{recordOrder.map((n) => <li><a href={n.href}>{brief(n.long)}</a></li>)}</ul>
           </nav>
           <nav aria-labelledby="footer-find">
             <h2 id="footer-find">Find and check</h2>
@@ -407,7 +415,7 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
               <li><a href="/named/">People and bodies named</a></li>
               <li><a href="/responses/">Who has responded</a></li>
               <li><a href="/open-questions/">What is still not known</a></li>
-              <li><a href="/reference/">Glossary, law explainers, guides and claim ledger</a></li>
+              <li><a href="/reference/">Reference: glossary, law explainers and guides</a></li>
               <li><a href="/tools/">Tools</a></li>
               <li><a href="/faq/">Questions and answers</a></li>
               <li><a href="/search/">Search</a></li>
@@ -416,14 +424,14 @@ const nextPage = at >= 0 && at < seq.length - 1 ? seq[at + 1] : at === seq.lengt
           <nav aria-labelledby="footer-standards">
             <h2 id="footer-standards">Standards</h2>
             <ul>
-              <li><a href="/methodology/">How sources are graded</a></li>
+              <li><a href="/methodology/">Methodology: how sources are graded</a></li>
               <li><a href="/transparency/">How solid is this record?</a></li>
               {aiDisclosureApproved && <li><a href="/transparency/#ai">How AI tools were used</a></li>}
               <li><a href="/status/">Verification status</a></li>
               <li><a href="/harvard-pages/">Harvard’s own pages</a></li>
               <li><a href="/updates/">Update log</a></li>
               <li><a href="/about/#corrections">Corrections policy</a></li>
-              <li><a href="/about/">About, disclaimer and corrections</a></li>
+              <li><a href="/about/">About and disclaimer</a></li>
               <li><a href="/privacy/">Privacy</a></li>
               <li><a href="/accessibility/">Accessibility</a></li>
             </ul>

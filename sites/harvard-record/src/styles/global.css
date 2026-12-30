@@ -82,6 +82,8 @@ h1, h2, h3, h4 { color: var(--ink); line-height: 1.2; font-weight: 600; text-wra
 h1 { font-size: clamp(2rem, 5vw, 2.9rem); letter-spacing: -0.015em; margin: 0 0 1rem; }
 h2 { font-size: clamp(1.45rem, 3vw, 1.8rem); margin: 3rem 0 0.75rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
 h3 { font-size: 1.2rem; margin: 2rem 0 0.5rem; }
+/* A subsection heading in running text: larger than the body on a wide screen, so it is not carried by weight alone. */
+.prose > h3 { font-size: clamp(1.2rem, 1.05rem + 0.7vw, 1.35rem); }
 h4 { font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 1.5rem 0 0.4rem; }
 p { margin: 0 0 1.1rem; text-wrap: pretty; }
 ul, ol { padding-left: 1.3rem; margin: 0 0 1.1rem; }
@@ -150,14 +152,18 @@ small, .small { font-size: 0.875rem; }
   .nav { font-size: 0.8125rem; }
   .nav ul { column-gap: 0.8rem; }
 }
-/* The strapline is one line where it fits; on a narrow phone it is set on two lines on purpose. */
+/* The strapline is one line where it fits; on a narrow phone only its second part is shown. */
 .wordmark .strap span { font-size: inherit; }
 @media (max-width: 30rem) {
   .wordmark .strap { letter-spacing: 0.05em; line-height: 1.35; margin-top: 0.1rem; font-size: min(0.75rem, 3.3vw); }
   .wordmark .strap-2 { white-space: nowrap; }
-  .wordmark .strap-sep { display: none; }
+  /* The notice directly above says "Independent"; on a phone the strap keeps only the non-affiliation line. */
+  .wordmark .strap-1, .wordmark .strap-sep { display: none; }
   .wordmark .strap-2 { display: block; letter-spacing: inherit; }
+  .masthead .wrap { padding-top: 0.7rem; }
 }
+/* The narrowest phones: the notice fits two lines. */
+@media (max-width: 23.5rem) { .notice { font-size: 0.74rem; letter-spacing: 0; } }
 @media (max-width: 61.99rem) {
   .masthead .wrap { padding-bottom: 0.8rem; }
   .wordmark { width: 100%; }
@@ -178,18 +184,19 @@ small, .small { font-size: 0.875rem; }
   :is(.nav, .util) li { border-bottom: 1px solid var(--rule); }
   :is(.nav, .util) a { display: block; padding: 0.7rem 0; border-bottom: 0; }
   :is(.nav, .util) a[aria-current] { color: var(--accent); }
-  /* On a phone there is room for each page's full name. */
-  .lbl-l { display: inline; }
-  .lbl-l + .lbl-s, .lbl-s:has(+ .lbl-l) { display: none; }
+  /* The open menu fits one phone screen: the short names in two columns. Each link's title holds the full name. */
+  .nav ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; }
+  .nav li:first-child { grid-column: 1 / -1; }
+  .util a { color: var(--ink); }
   .util { font-size: 0.875rem; }
   .util ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; }
   .util li { border-bottom: 0; }
-  /* Menu closed: only Search stays in view, beside the button. */
+  /* Menu closed: Start here and Search stay in view, beside the button. */
   .masthead:has(#site-nav:not([open])) .nav { width: auto; }
   .masthead:has(#site-nav:not([open])) .util { width: auto; margin-top: 0.35rem; }
-  .masthead:has(#site-nav:not([open])) .util ul { display: block; }
-  .masthead:has(#site-nav:not([open])) .util li:not(:last-child) { display: none; }
-  .masthead:has(#site-nav:not([open])) .util a { padding: 0.6rem 0.25rem; color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  .masthead:has(#site-nav:not([open])) .util ul { display: flex; flex-direction: row; flex-wrap: nowrap; gap: 0 0.75rem; }
+  .masthead:has(#site-nav:not([open])) .util li:not(:first-child):not(:last-child) { display: none; }
+  .masthead:has(#site-nav:not([open])) .util a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.6rem 0.25rem; color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 }
 
 /* ---------- Page header ---------- */
@@ -197,7 +204,8 @@ small, .small { font-size: 0.875rem; }
 .crumbs { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); margin: 0 0 1.25rem; }
 .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0 0.5rem; margin: 0; padding: 0; }
 .crumbs li { margin: 0; min-width: 0; padding: 0.15rem 0; }
-.crumbs li + li::before { content: '/'; margin-right: 0.5rem; color: var(--muted); }
+/* The slash ends the line it belongs to, so a title that wraps starts flush left. */
+.crumbs li:not(:last-child)::after { content: '/'; margin-left: 0.5rem; color: var(--muted); }
 .crumbs a { color: var(--muted); }
 .crumbs a:hover { color: var(--link); }
 .crumbs [aria-current] { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -211,6 +219,9 @@ small, .small { font-size: 0.875rem; }
 .page-head.has-aside { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-top: clamp(1.5rem, 4vw, 2.75rem); }
 .page-head.has-aside h1 { font-size: clamp(1.9rem, 4.2vw, 2.6rem); }
 .page-head.has-aside .lede { font-size: 1.06em; line-height: 1.55; margin-bottom: 0; }
+/* The second paragraph is a note on method, set apart from the standfirst. */
+.page-head.has-aside .head-rest .lede { font-family: var(--sans); font-size: 0.9rem; line-height: 1.55; color: var(--muted); max-width: 36rem; }
+.page-head.has-aside .meta { margin-top: 0.85rem; }
 /* In the source the panel follows the first sentence of the lede, and the rest of the lede follows the panel: on a
    phone that is the order shown, so the panel is on the first screen. On a wide screen the two parts of the lede
    sit one under the other in the first column and the panel takes the second. */
@@ -223,7 +234,8 @@ small, .small { font-size: 0.875rem; }
 @media (min-width: 62rem) {
   .page-head.has-aside { grid-template-columns: minmax(0, 1fr) minmax(22rem, 27rem); gap: 0 3rem; align-items: start; grid-template-rows: auto 1fr; }
   .page-head.has-aside .head-aside { grid-area: 1 / 2 / 3 / 3; }
-  .page-head.has-aside .head-rest { grid-area: 2 / 1; margin-top: 0.6rem; }
+  .page-head.has-aside .head-rest { grid-area: 2 / 1; margin-top: 1.1rem; }
+  .page-head.has-aside h1 { font-size: clamp(2.6rem, 3.6vw, 3rem); }
 }
 
 /* ---------- Article layout with on-page contents ---------- */
@@ -256,6 +268,8 @@ small, .small { font-size: 0.875rem; }
   /* A bar that stays at the top of a phone screen; it opens over the text and closes when a section is chosen. */
   .js .toc { position: sticky; top: 0; z-index: 3; margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); border-inline: 0; border-radius: 0; box-shadow: 0 1px 6px rgb(0 0 0 / 0.08); }
   .js .toc details[open] { max-height: 65vh; overflow-y: auto; }
+  /* A page whose filter bar carries a letter row (the glossary) keeps one bar at the top, not two. */
+  .js main:has(.lbar-one .az) .toc { position: static; }
 }
 /* A phone held sideways has too little height for a bar that stays. */
 @media (max-height: 30rem) and (max-width: 61.99rem) { .js .toc { position: static; } }
@@ -270,7 +284,7 @@ small, .small { font-size: 0.875rem; }
 .footer .to-top:focus-visible { outline-color: var(--focus); }
 
 /* ---------- Citations ---------- */
-sup.cite { font-family: var(--sans); font-size: 0.68em; line-height: 0; font-weight: 600; margin-left: 0.1em; white-space: nowrap; }
+sup.cite { font-family: var(--sans); font-size: max(0.68em, 0.6875rem); line-height: 0; font-weight: 600; margin-left: 0.1em; white-space: nowrap; }
 sup.cite a { text-decoration: none; padding: 0.1em 0.2em; border-radius: 2px; }
 sup.cite a:hover, sup.cite a:focus-visible { background: var(--tint); text-decoration: underline; }
 sup.cite.seq { margin-left: 0; }
@@ -287,6 +301,8 @@ td:has(> .grade ~ sup.cite) { line-height: 1.9; }
 .refs { margin-top: 3.5rem; }
 .refs ol { list-style: none; padding: 0; margin: 0; counter-reset: none; font-size: 0.95rem; }
 .refs li { overflow-wrap: anywhere; display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); gap: 0 0.25rem; padding: 0.75rem 0; border-bottom: 1px solid var(--rule); margin: 0; }
+/* The text of a note keeps a readable measure on a full-width page; the rule under it still spans the page. */
+.refs li > :last-child { max-width: 46rem; }
 .refs li:target { background: var(--tint); outline: 6px solid var(--tint); }
 .refs .n { font-family: var(--sans); font-weight: 600; color: var(--muted); font-size: 0.85rem; padding-top: 0.15rem; }
 .refs .src-title { font-weight: 600; }
@@ -336,6 +352,12 @@ td > a.small.sans { padding-block: 0.16rem; }
 .figures li { flex: 1 1 11rem; background: var(--surface); padding: 1rem 1.1rem; margin: 0; }
 .figures .num { display: block; font-size: 1.7rem; font-weight: 600; line-height: 1.1; letter-spacing: -0.01em; font-variant-numeric: lining-nums tabular-nums; }
 .figures .lbl { display: block; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-top: 0.35rem; }
+/* On a phone the counts sit two to a row; with an odd number the first (the total) takes a row of its own. */
+@media (max-width: 39.99rem) {
+  .figures:not(.figures-4) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .figures:not(.figures-4) li { padding: 0.8rem 0.9rem; }
+  .figures:not(.figures-4) li:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+}
 
 /* ---------- Tables ---------- */
 /* A hash or a long address in a table cell: it may break anywhere, so that it never widens the table. */
@@ -514,7 +536,7 @@ dl.terms dd { margin: 0.15rem 0 0; font-size: 0.93rem; color: var(--muted); }
 ul.related { padding-left: 1.1rem; }
 ul.related li { margin: 0.3rem 0; }
 ul.related .small { margin-left: 0.35rem; white-space: nowrap; }
-.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 1rem; font-family: var(--sans); font-size: 0.95rem; }
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 2.5rem; font-family: var(--sans); font-size: 0.95rem; }
 .pager a { border: 1px solid var(--rule); border-radius: 4px; padding: 0.8rem 1rem; background: var(--surface); text-decoration: none; color: var(--link); font-weight: 600; }
 .pager a:hover { border-color: var(--link); }
 .pager a span { display: block; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
@@ -660,4 +682,21 @@ ol.briefing p { margin: 0; }
   .toc ol a[aria-current] { border-left-color: Highlight; }
   .sr-results mark { forced-color-adjust: none; background: Mark; color: MarkText; }
   .state i, .sx-status::before, :is(.tl-legend, .tl-filter) i, .timeline > li::before { forced-color-adjust: none; --ink: CanvasText; --muted: CanvasText; --bar: CanvasText; --paper: Canvas; }
+}
+
+/* ---------- Touch targets on a phone ----------
+   Controls that stand alone are at least 44px tall. Links and citation numbers inside running text are left as they are. */
+@media (max-width: 39.99rem) {
+  .crumbs ol { align-items: center; }
+  .crumbs li { padding: 0; }
+  .crumbs a { display: inline-block; padding: 0.7rem 0; margin-block: -0.45rem; }
+  .toc ol a { padding-block: 0.65rem; }
+  .toc-cols ol a { padding-block: 0.75rem; }
+  .tl-filter button { min-height: 2.75rem; }
+  .print-btn { min-height: 2.75rem; padding-inline: 0.9rem; }
+  details.fold > summary { padding-block: 0.7rem; }
+  /* The chips, the copy buttons and the fold-outs of the index pages are sized in index-pages.css, ledger.css and
+     the update log's own style block, which load after this file. */
+  .footer li a { padding: 0.5rem 0; }
+  .footer .cols { gap: 1.5rem; }
 }

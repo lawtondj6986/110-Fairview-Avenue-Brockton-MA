@@ -39,6 +39,7 @@ const rows = updates.map((u) => {
   <style>
     .log-more > summary { cursor: pointer; font-family: var(--sans); font-size: 0.85rem; font-weight: 600; color: var(--accent); padding: 0.3rem 0; }
     .log-more > p { margin-top: 0.4rem; }
+    @media (max-width: 39.99rem) { .log-more > summary { padding-block: 0.7rem; } }
     @media print {
       .log-more > summary { display: none; }
       .log-more::details-content { content-visibility: visible; display: block; }

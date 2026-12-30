@@ -70,6 +70,16 @@
   .lbar-panel { display: none; grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); }
   .lbar-panel.is-open { display: grid; }
   .lbar.lbar-one { grid-template-columns: minmax(0, 1fr); }
+  /* 16px on a touch screen: below that, iPhone Safari zooms the page when the control takes focus. */
+  .lbar .filter-input, .lbar select { font-size: 1rem; }
+}
+/* A phone: the bar that follows the reader is as short as it can be. The label stays for a screen reader; the placeholder says what to type. */
+@media (max-width: 39.99rem) {
+  .lbar { padding-block: 0.5rem 0.35rem; row-gap: 0.3rem; }
+  .lbar:not(.ref-filter) .lbar-q label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .lbar .filter-input, .lbar select, .lbar-more { min-height: 2.75rem; }
+  .lbar-count { min-height: 1.5rem; font-size: 0.8rem; }
+  .lbar.lbar-one .az { order: 3; }
 }
 /* A short screen held sideways: the bar scrolls away with the page instead of covering it. */
 @media (max-height: 30rem) { .lbar { position: static; } }
@@ -111,6 +121,8 @@
 .legend dl { margin: 0; }
 .legend dl > div { display: grid; grid-template-columns: 13.75rem minmax(0, 1fr); gap: 0.1rem 1rem; padding: 0.4rem 0; border-top: 1px solid var(--rule); align-items: baseline; }
 .legend dt { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; }
+/* A grade label that wraps continues under the label, not under the badge. */
+.legend dt:has(> .grade) { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 0.4rem; align-items: baseline; }
 .legend dd { margin: 0; font-family: var(--sans); font-size: 0.82rem; line-height: 1.45; color: var(--ink); }
 /* The labels on a row run the full width under the two lists. */
 .legend-labels { grid-column: 1 / -1; }
@@ -219,8 +231,10 @@ table.sx-claims th a { white-space: nowrap; }
 .named.nx .nx-not { border: 1px dashed var(--muted); border-left-width: 3px; padding: 0.7rem 1rem 0.8rem; margin-top: 0.75rem; border-radius: 0 4px 4px 0; }
 .named.nx .nx-where { padding: 0.75rem 0 0; }
 .named.nx .nx-where dt { display: inline; margin-right: 0.5rem; }
-.named.nx .nx-where dd { display: inline; }
-.named.nx .nx-where a { display: inline-block; padding-block: 0.15rem; }
+/* The links wrap as text, so a separator never starts a line; a ledger reference does not break at its hyphen. */
+.named.nx .nx-where dd { display: inline; line-height: 1.9; }
+.named.nx .nx-where a { display: inline; padding-block: 0.15rem; }
+.named.nx .nx-where a[href^="/ledger/#"] { white-space: nowrap; }
 
 /* ---------- Glossary and reference cards ---------- */
 dl.terms.gx { gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); margin-top: 1.25rem; }
@@ -257,6 +271,7 @@ dl.terms.gx dd { margin-top: 0.3rem; font-size: 0.9rem; line-height: 1.5; color:
 .sr-n { color: var(--muted); font-weight: 400; letter-spacing: 0; margin-left: 0.3rem; }
 .sr-group .search-results { margin: 0; }
 .sr-group .search-results li { padding: 0.8rem 0; }
+.sr-group .search-results li > * { max-width: 42rem; }
 .sr-group .search-results a { display: inline-block; font-size: 1.05rem; line-height: 1.35; }
 /* A ledger row's title is the whole claim: set as text, with its reference in bold. */
 .sr-group .search-results a.sr-claim { font-weight: 400; font-size: 1rem; line-height: 1.45; }
@@ -351,3 +366,15 @@ html:root { scroll-behavior: auto; }
 .dl-cols dd { margin: 0; }
 @media (max-width: 40rem) { .dl-cols > div { grid-template-columns: 1fr; } }
 @media print { .dl-note details > summary { display: none; } }
+
+/* A count after a link in a list ("(24 citations)") stays whole. */
+li > a + span.muted.sans.small { white-space: nowrap; }
+
+/* ---------- Touch targets on a phone ----------
+   Controls that stand alone are at least 44px tall. The glossary's sticky letter row keeps its own, shorter size. */
+@media (max-width: 39.99rem) {
+  .chip, .jump a { min-height: 2.75rem; }
+  .az .chip { min-width: 2.75rem; min-height: 2.75rem; }
+  .lbar-clear, .sr-more, .copy-btn, .lg-copy { min-height: 2.75rem; padding-inline: 0.9rem; }
+  .dl-note summary, .named.nx .nx-more > summary { padding-block: 0.7rem; }
+}

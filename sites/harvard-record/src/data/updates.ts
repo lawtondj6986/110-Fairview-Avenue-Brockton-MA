@@ -32,6 +32,12 @@ export interface UpdateEntry {
 /** Public change log. Newest first. Add an entry for every substantive edit or correction. */
 export const updates: UpdateEntry[] = [
   {
+    date: '2026-12-30',
+    kind: 'Update',
+    summary: 'Layout and wording of the site’s own pages were changed for reading on a phone and for plainer navigation; no statement in the record changed.',
+    text: 'Layout and wording of the site’s own pages were changed; no statement in the record, no ledger row and no source changed. On a record page the links to the previous and the next page now come before the reference list, and the chronology has them too. On a phone the menu gives the short page names in two columns, “Start here” stays beside “Search”, and the overview’s “Where to start” panel and the filter bars are shorter. The About page now begins with the disclaimer, who publishes the site and the corrections policy, and says that while there is no contact address an error cannot be reported here. The overview’s opening note gives the number of sources whose statements were compared in place of the word “most”, its fourth headline figure has a shorter label with the same figures and citation, and the heading “The research behind this site” is now “What the registers hold”. The introductions to three reading paths on the Start here page were shortened, and the opening paragraphs of the methodology and of “How solid is this record?” were reworded. On the overview “established reporting” now reads “published reporting” and the sentence “This is a reference work, not a commentary” was removed; the About page’s Purpose paragraph was rewritten and no longer mentions court filings and document releases. In the claim ledger, two sources of one row that had the same short label now each show the full publisher and date. A search for a general word now lists the record pages before the glossary, unless the word is the name of a glossary, law or guide entry. Some links were renamed so that one page has one name.',
+  },
+  {
     date: '2026-12-29',
     kind: 'Update',
     summary: 'Five rows had their further separate read; passages from texts already saved were added to fourteen rows, with two new rows and one new source, and were compared in a separate pass.',

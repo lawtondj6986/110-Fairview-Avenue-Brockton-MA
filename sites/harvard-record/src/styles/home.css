@@ -15,12 +15,22 @@
 .start a:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 .start a:hover::after { color: var(--link); }
 @media (min-width: 40rem) and (max-width: 61.99rem) { .start ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; } .start li:nth-child(2) { border-top: 0; } }
+/* On a phone the panel is four names, two to a row, so the figures follow sooner. The descriptions stay for a screen reader. */
+@media (max-width: 39.99rem) {
+  .start { padding: 0.7rem 0.9rem 0.2rem; }
+  .start ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.25rem; }
+  .start li:nth-child(2) { border-top: 0; }
+  .start a { display: flex; align-items: center; min-height: 2.75rem; padding: 0.35rem 0; }
+  .start a::after { content: none; }
+  .start b { font-size: 0.9rem; }
+  .start span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
 
 /* ---------- Headline figures ---------- */
 /* Four figures: two by two, then one row. Never three and an orphan. */
-.figures-4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 0; }
+.figures-4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 0; border-top: 3px solid var(--accent); }
 .figures-4 .num { font-size: clamp(1.7rem, 3.4vw, 2.15rem); }
-.figures-4 .lbl { font-size: 0.84rem; line-height: 1.45; color: var(--ink); }
+.figures-4 .lbl { font-size: 0.84rem; line-height: 1.45; color: var(--ink); text-wrap: pretty; }
 @media (max-width: 21.99rem) { .figures-4 { grid-template-columns: minmax(0, 1fr); } }
 @media (min-width: 56rem) { .figures-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
@@ -32,15 +42,16 @@
 .findings p { font-size: 0.95rem; line-height: 1.55; margin: 0 0 0.75rem; }
 .findings .finding-meta { margin: auto 0 0; padding-top: 0.6rem; border-top: 1px solid var(--rule); font-family: var(--sans); font-size: 0.8rem; line-height: 1.8; color: var(--muted); }
 .findings .finding-meta .state { margin-right: 0.6rem; vertical-align: baseline; }
-.findings .finding-meta a { display: inline-block; }
+.findings .finding-meta a { display: inline-block; margin-right: 0.75rem; }
 /* The same card, with the broken rule the site uses for "nothing on record". */
 .not-shown { background: var(--surface); border: 1px solid var(--rule); border-top: 3px dashed var(--muted); border-radius: 0 0 4px 4px; padding: 1.1rem 1.25rem 1.15rem; margin: 0 0 1rem; }
 .not-shown h2 { border: 0; padding: 0; margin: 0 0 0.5rem; font-size: 1.15rem; }
 .not-shown p { font-size: 0.95rem; line-height: 1.55; margin: 0; max-width: var(--measure); }
 @media (min-width: 62rem) {
   .not-shown { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: 2rem; align-items: start; }
-  .not-shown h2 { margin: 0; }
-  .not-shown p { max-width: none; }
+  .not-shown > h2 { margin: 0; grid-column: 1; grid-row: 1 / span 4; }
+  .not-shown > p { max-width: none; grid-column: 2; }
+  .not-shown > p + p { margin-top: 0.6rem; }
 }
 
 /* ---------- Scope: two columns of text on a wide screen ---------- */

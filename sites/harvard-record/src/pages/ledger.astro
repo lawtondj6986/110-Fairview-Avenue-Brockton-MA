@@ -10,12 +10,14 @@ import { sources } from '../data/sources';
 import { grades, states, type Grade as G, type EvidenceState } from '../data/grades';
 import { pageTitles } from '../lib/usage';
 import { isUnread, NOT_READ, secondHandLabel } from '../lib/rows';
+import { formatDate } from '../lib/citations';
 import { onePublisher, ONE_PUBLISHER } from '../lib/basis';
 import { aiDisclosureApproved } from '../config';
 const topics = [...new Set(claims.map((c) => c.topic))];
 const slug = (t: string) => t.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 const count = (s: string) => claims.filter((c) => c.state === s).length;
 const pending = claims.filter((c) => !c.checked).length;
+const shortLabel = (k: string) => `${sources[k].publisher.split(',')[0]}${sources[k].date ? `, ${sources[k].date!.slice(0, 4)}` : ''}`;
 const stateOrder: EvidenceState[] = ['verified', 'activity', 'intent', 'none'];
 const gradeOrder = Object.keys(grades) as G[];
 ---
@@ -172,7 +174,9 @@ const gradeOrder = Object.keys(grades) as G[];
                 <td class="lg-src">
                   {c.sources.map((id) => {
                     const src = sources[id];
-                    const link = <a href={`/sources/${id}/`} data-pub={src.publisher.includes(',') ? src.publisher : undefined}>{src.publisher.split(',')[0]}{src.date ? `, ${src.date.slice(0, 4)}` : ''}</a>;
+                    {/* Two sources of one row that would carry the same short label are told apart: each gives its full publisher and date. */}
+                    const twin = c.sources.some((k) => k !== id && shortLabel(k) === shortLabel(id));
+                    const link = <a href={`/sources/${id}/`} data-pub={twin || src.publisher.includes(',') ? src.publisher : undefined}>{twin ? `${src.publisher}, ${formatDate(src.date) || 'undated'}` : shortLabel(id)}</a>;
                     {/* A source with no check date was not read: the label keeps to its link, so the row is not read as resting on it. */}
                     return isUnread(src) ? <span class="lg-s">{link} <span class="lg-unread">{NOT_READ}</span></span> : link;
                   })}

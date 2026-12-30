@@ -9,9 +9,9 @@ const b2Words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
 <Base
   article={false}
   title="About, disclaimer and corrections"
-  description="Who publishes this site, its independence from Harvard University, and how to request a correction."
+  description="Who publishes this site, its independence from Harvard University, and how errors are corrected."
   eyebrow="About"
-  lede="An independent reference on what public records show about gifts, introduced donors and institutional access at Harvard University."
+  lede="Who publishes this site, what it is for, and how errors are corrected."
   reviewed="2026-12-28"
 >
   <h2 id="disclaimer">Non-affiliation disclaimer</h2>
@@ -22,18 +22,10 @@ const b2Words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
     donations, membership or personal information.
   </p>
 
-  <h2 id="purpose">Purpose</h2>
+  <h2 id="who">Who publishes this site</h2>
   <p>
-    Universities publish a great deal about themselves. Official reviews, court filings and document releases are
-    harder to find and to read together. This site gathers that record on one subject so that prospective students,
-    students, alumni and researchers can read it in one place, with the strength of each source made visible.
-  </p>
-  <p>It takes no position on what any reader should conclude about the University or any person named.</p>
-
-  <h2 id="who">Publisher</h2>
-  <p>
-    Published by {site.publisher}. The publisher is a private individual, who is not named on this site and who is
-    responsible for its content and for every correction. The site carries no advertising and receives no funding
+    This site is published by a private individual under the name {site.name}. The publisher is not named on this
+    site, and is responsible for its content and for every correction. The site carries no advertising and receives no funding
     from Harvard University or from any person or organisation discussed on it.
   </p>
   {aiDisclosureApproved && <p>
@@ -49,14 +41,23 @@ const b2Words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
   <p>
     {site.correctionsEmail
       ? <Fragment>If something here is wrong, incomplete or unfair, write to <a href={`mailto:${site.correctionsEmail}`}>{site.correctionsEmail}</a>. Please include the page, the sentence, and a public source we can check.</Fragment>
-      : <Fragment>If something here is wrong, incomplete or unfair, it will be corrected. The address to write to will be published here; a request should include the page, the sentence, and a public source we can check.</Fragment>}
+      : <Fragment>This site has no contact address yet, so an error cannot be reported here today. An address will be published on this page. A request will need the page, the sentence and a public source we can check.</Fragment>}
   </p>
   <ul>
-    <li>Requests are read by the publisher. Requests from people named on the site are handled first.</li>
+    <li>{site.correctionsEmail ? 'Requests are read by the publisher. Requests from people named on the site are handled first.' : 'Once there is an address, requests will be read by the publisher, and those from people named on the site will be handled first.'}</li>
     <li>Confirmed errors are corrected on the page and recorded in the <a href="/updates/">update log</a> with a description of what changed.</li>
-    <li>A person or institution discussed here may send a response for inclusion. Responses are added alongside the relevant passage. The replies found so far are listed under <a href="/responses/">Who has responded</a>.</li>
+    <li>{site.correctionsEmail ? 'A person or institution discussed here may send a response for inclusion. Responses are added alongside the relevant passage.' : 'Once there is an address, a person or institution discussed here may send a response for inclusion, and it will be added alongside the relevant passage.'} The replies found so far are listed under <a href="/responses/">Who has responded</a>.</li>
     <li>The {b2Words[b2] ?? b2} ledger rows that rest only on a second-hand account are graded B2 and labelled second-hand in the sentence, and a row found to rest only on such an account is treated the same way. Material that cannot be supported by any public source is removed.</li>
   </ul>
+
+  <h2 id="purpose">Purpose</h2>
+  <p>
+    Harvard’s reviews, official statements and published reporting on Jeffrey Epstein’s gifts to
+    Harvard University, his access to it and the University’s response are spread across many places.
+    This site sets them out in one place for prospective students, students, alumni and researchers, and shows a
+    grade for each source.
+  </p>
+  <p>It takes no position on what any reader should conclude about the University or any person named.</p>
 
   <h2 id="people">A note on people named</h2>
   <p>

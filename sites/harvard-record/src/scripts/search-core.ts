@@ -313,14 +313,22 @@ export function search(ix: Index, query: string): Result {
   // in the order of the navigation, the ledger, the register.
   hits.sort((a, b) => b.s - a.s);
 
-  // ---- Group order: the row asked for, then the named index when a name was typed, then by each group's best entry.
+  // ---- Group order: the row asked for, then the named index and the pages when a name was typed, then by each group's best entry.
   // A page counts for a quarter more than its score here: one page covers what many ledger rows and sources say singly.
   const bestOf = new Map<Kind, number>();
   for (const h of hits) if (!bestOf.has(h.d.k)) bestOf.set(h.d.k, h.s * (h.d.k === 'p' ? 1.25 : 1));
   const namedFirst = hits.some((h) => h.name);
+  // A word such as "report" is in many glossary titles, but the reader most often wants the record. The pages lead
+  // a reference group (glossary, law, guides, questions) unless what was typed is the title, or the start of the
+  // title, of a reference entry: "Clery" still opens on the Clery Act.
+  const REFERENCE: Kind[] = ['g', 'l', 'h', 'q'];
+  const termAsked = hits.some((h) => REFERENCE.includes(h.d.k) && (h.d.ft === q || (h.d.ft.startsWith(q) && !/[a-z0-9]/.test(h.d.ft[q.length] ?? ''))));
+  const lead = [...bestOf.keys()].sort((a, b) => bestOf.get(b)! - bestOf.get(a)!)[0];
   const order = [...bestOf.keys()].sort((a, b) =>
     (row ? Number(b === 'c') - Number(a === 'c') : 0)
     || (namedFirst ? Number(b === 'n') - Number(a === 'n') : 0)
+    || (namedFirst ? Number(b === 'p') - Number(a === 'p') : 0)
+    || (termAsked || !REFERENCE.includes(lead) ? 0 : Number(b === 'p') - Number(a === 'p'))
     || bestOf.get(b)! - bestOf.get(a)!
     || KIND_ORDER.indexOf(a) - KIND_ORDER.indexOf(b));
   if (row) marks.push(row.toLowerCase());

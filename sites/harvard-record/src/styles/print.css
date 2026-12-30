@@ -87,6 +87,9 @@
   .callout { border-color: #999; }
   ol.briefing li { padding: 0.4rem 0; }
   /* Citation markers are not tap targets on paper: in table cells they return to plain raised numbers. */
+  sup.cite { font-size: 0.68em; }
+  /* The links under a finding are not underlined on paper: a dot keeps two page names apart. */
+  .findings .finding-meta a:has(+ a)::after { content: ' ·'; }
   sup.cite a, :is(td, th) sup.cite a { display: inline; min-width: 0; height: auto; line-height: inherit; margin: 0; padding: 0; }
   :is(td, th):has(sup.cite), td:has(> .grade ~ sup.cite) { line-height: inherit; }
   /* A long timeline entry may run on to the next page; its heading stays with its first lines. The date sits
@@ -136,6 +139,8 @@
   .figures { background: #999; border-color: #999; }
   .figures .num { font-size: 15pt; }
   .figures .lbl { font-size: 8pt; color: #000; }
+  /* Four figures print on one row, not three and one. */
+  .figures li { flex-basis: 8.5rem; padding: 6pt 8pt; }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6pt; }
   .card { padding: 6pt 8pt; }
 

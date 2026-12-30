@@ -82,8 +82,8 @@ const shown = roles.filter((r) => sorted.some((n) => n.role === r));
             <div class="nx-where">
               <dt>Where</dt>
               <dd class="sans small">
-                {n.pages.map((p, i) => <>{i > 0 && ' · '}<a href={p}>{pageTitles[p] ?? p}</a></>)}
-                {' · Ledger: '}{sortRowIds(n.claims).map((c, i) => <>{i > 0 && ', '}<a href={`/ledger/#${c}`}>{c}</a></>)}
+                {n.pages.map((p, i) => <>{i > 0 && '\u00a0· '}<a href={p}>{pageTitles[p] ?? p}</a></>)}
+                {'\u00a0· Ledger: '}{sortRowIds(n.claims).map((c, i) => <>{i > 0 && ', '}<a href={`/ledger/#${c}`}>{c}</a></>)}
               </dd>
             </div>
           </dl>

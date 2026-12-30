@@ -63,7 +63,7 @@ const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
   title="How solid is this record?"
   description={`Transparency: what the statements on this site rest on, with rows with one publisher, grades, second-hand accounts, sources read in a copy or not at all, corrections,${aiDisclosureApproved ? ' the AI disclosure,' : ''} and what the counts do not show.`}
   eyebrow="Standards"
-  lede="What this site rests on, and where it is thin. The counts are made from the site’s own data every time the site is built. Which publisher group a source belongs to, and what a correction corrected, were decided by reading each entry. The figures for pairs compared are kept by hand."
+  lede="What this site rests on, and where it is thin. Most counts are made from the site’s own data each time the site is built; a note below says which are not."
   published="2026-12-28"
   reviewed="2026-12-28"
 >
@@ -83,6 +83,7 @@ const refs = (rows: { id: string }[]) => sortRowIds(rows.map((r) => r.id));
     <li>They count what was found. They cannot count a source that was never found, or an error that nobody has noticed.</li>
   </ul>
   <p>For these reasons the page gives no overall score.</p>
+  <p class="small">Which publisher group a source belongs to, and what a correction corrected, were decided by reading each entry. The figures for pairs compared are kept by hand.</p>
   <p>{askedForResponse}</p>
 
   <h2 id="publishers">Rows that rest on one publisher</h2>

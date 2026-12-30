@@ -43,8 +43,10 @@ if (!latest.some((u) => u.kind === 'Correction')) {
   title="Harvard and Jeffrey Epstein: what the public record shows"
   description="A source-by-source account of Jeffrey Epstein’s gifts to Harvard, his access after his 2008 conviction, the donors he introduced and Harvard’s response. Statements are cited and graded; the status page lists those not yet compared with a source."
   eyebrow="Independent public-record research"
-  lede="Gifts, access, introduced donors and the University’s response, set out from official statements, Harvard’s own review and established reporting."
-  ledeRest="Statements on these pages name their source and carry a reliability grade. Most have been compared with the text of the source; the status page lists those that have not, and the sources that could not be opened."
+  lede="Gifts, access, introduced donors and the University’s response, set out from official statements, Harvard’s own review and published reporting."
+  ledeRest={nClaimsPending === 0
+    ? `Statements on these pages name their source and carry a reliability grade. Those that cite ${nSourcesChecked} of the ${nSources} sources have been compared with the text that was read. The status page lists the other sources, and counts the statements in the glossary, law explainers and guides not yet compared with an official text.`
+    : 'Statements on these pages name their source and carry a reliability grade. Most have been compared with the text of the source; the status page lists those that have not, and the sources that could not be opened.'}
   reviewed="2026-12-28"
   toc={false}
   article={false}
@@ -58,13 +60,15 @@ if (!latest.some((u) => u.kind === 'Correction')) {
       <li><a href="/methodology/#checks"><b>How it was checked</b><span>The method and its checks</span></a></li>
     </ul>
   </nav>
+  <li slot="head-meta" class="no-print"><a href="/status/">Status page</a></li>
+  <li slot="head-meta" class="no-print"><a href="/about/#who">Who publishes this site</a></li>
 
   <p class="kicker" id="figures-h">Headline figures from Harvard’s 2020 report</p>
   <ul class="figures figures-4 full" aria-labelledby="figures-h">
     <li><span class="num">$9.18M</span><span class="lbl">Epstein’s gifts to Harvard, 1998 to 2007: $9,179,000 by the report’s count, “$9.1 million” in the President’s letter<Cite id="harvard-2020-report" loc="p. 3" /><Cite id="bacow-2020" /></span></li>
     <li><span class="num">$0</span><span class="lbl">Gifts the report found Harvard accepted from him after his 2008 conviction<Cite id="harvard-2020-report" loc="p. 3" /></span></li>
     <li><span class="num">40+</span><span class="lbl">Likely visits to one research program’s offices, 2010 to 2018, by the report’s estimate<Cite id="harvard-2020-report" loc="pp. 4, 18" /></span></li>
-    <li><span class="num">$7.5M</span><span class="lbl">Given to support one professor’s work by donors he introduced, with a further $2 million for a second professor’s, between 2010 and 2015<Cite id="harvard-2020-report" loc="p. 3" /></span></li>
+    <li><span class="num">$7.5M</span><span class="lbl">From donors he introduced, 2010 to 2015: $7.5 million to support one professor’s work and a further $2 million for a second professor’s<Cite id="harvard-2020-report" loc="p. 3" /></span></li>
   </ul>
 
 
@@ -73,7 +77,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     <li>
       <h3>$9,179,000 before the conviction, nothing after</h3>
       <p>Harvard’s 2020 report found that Epstein gave $9,179,000 between 1998 and 2007, and that the University accepted no gift from him after his 2008 conviction. Four of the gifts, totalling $736,000, were accepted after the charges against him became public in 2006.<Cite id="harvard-2020-report" loc="pp. 3, 10" /></p>
-      <p class="finding-meta"><State s="verified" /> <a href="/before-2008/">Before 2008</a> · <a href="/harvard-reviews/">Harvard’s reviews</a></p>
+      <p class="finding-meta"><State s="verified" /> <a href="/before-2008/">Before 2008</a> <a href="/harvard-reviews/">Harvard’s reviews</a></p>
     </li>
     <li>
       <h3>Access continued without gifts</h3>
@@ -88,12 +92,12 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     <li>
       <h3>Sanctions in 2021, a second review in 2025</h3>
       <p>In March 2021 the Faculty of Arts and Sciences found policy violations, restricted a professor’s research and advising for two years and said the Program would close.<Cite id="hm-2021-nowak" /> In November 2025, after new documents were released, Harvard opened a second review, which it widened in February 2026.<Cite id="hm-2026-probe" /><Cite id="crimson-2026-probe" /></p>
-      <p class="finding-meta"><State s="activity" /> The 2021 findings and restrictions are known from reports of the Dean’s letter, and the second review from Harvard’s statements. <a href="/harvard-reviews/">Harvard’s reviews</a> · <a href="/document-releases/">2025–26 releases</a></p>
+      <p class="finding-meta"><State s="activity" /> The 2021 findings and restrictions are known from reports of the Dean’s letter, and the second review from Harvard’s statements. <a href="/harvard-reviews/">Harvard’s reviews</a> <a href="/document-releases/">2025–26 releases</a></p>
     </li>
     <li>
       <h3>A $2,000 payment, and larger proposals with no record of payment found</h3>
       <p>CNN reported that a June 2014 invoice from a Massachusetts General Hospital physician included an initial $2,000 for sequencing, which Epstein’s staff paid, and that CNN did not find a record of payment for the larger projects the invoice described.<Cite id="cnn-2026-thakuria" /></p>
-      <p class="finding-meta"><State s="activity" /> <State s="intent" /> <a href="/dna-genetics/">DNA record</a> · <a href="/harvard-medical-school/">Harvard Medical School</a></p>
+      <p class="finding-meta"><State s="activity" /> <State s="intent" /> <a href="/dna-genetics/">DNA record</a> <a href="/harvard-medical-school/">Harvard Medical School</a></p>
     </li>
     <li>
       <h3>MIT’s record is different</h3>
@@ -146,12 +150,12 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     <li><a class="card" href="/harvard-reviews/"><h3>Harvard’s reviews</h3><p>The 2020 review, its recommendations, and the second review opened in November 2025.</p><span class="more">Institutional response</span></a></li>
     <li><a class="card" href="/before-2008/"><h3>Before 2008</h3><p>The gifts and appointments recorded before the conviction.</p><span class="more">The earlier record</span></a></li>
     <li><a class="card" href="/document-releases/"><h3>Document releases</h3><p>What was released in 2025 and 2026, by whom, and how this site uses reporting on it.</p><span class="more">Releases and their limits</span></a></li>
-    <li><a class="card" href="/donors-and-community/"><h3>Donors and the wider community</h3><p>What established reporting records about other donors and Harvard-affiliated bodies named in the releases.</p><span class="more">Reported contacts and responses</span></a></li>
+    <li><a class="card" href="/donors-and-community/"><h3>Donors and the wider community</h3><p>What published reporting records about other donors and Harvard-affiliated bodies named in the releases.</p><span class="more">Reported contacts and responses</span></a></li>
     <li><a class="card" href="/ghislaine-maxwell/"><h3>What Ghislaine Maxwell said about Harvard, and why it is untested</h3><p>What she said about Harvard in her 2025 interview with the Justice Department, how much weight it can bear, and what the record does not show.</p><span class="more">An untested account, with its limits</span></a></li>
     <li><a class="card" href="/dna-genetics/"><h3>DNA and genetics record</h3><p>Each genetics-related item taken separately, with its source and its evidence state.</p><span class="more">Claim-by-claim ledger</span></a></li>
     <li><a class="card" href="/campus-safety/"><h3>Campus safety and sexual misconduct</h3><p>Federal findings, climate surveys, crime statistics and the documented outcomes of faculty cases, with where to find the current numbers.</p><span class="more">Public-record summary</span></a></li>
     <li><a class="card" href="/comparison/"><h3>Cross-institutional comparison</h3><p>Harvard’s program, MIT and Harvard Medical School side by side on gifts, access, DNA activity, who knew and institutional response.</p><span class="more">Comparison table</span></a></li>
-    <li><a class="card" href="/harvard-and-mit/"><h3>Harvard and MIT in one source</h3><p>The matters in which a single source names both institutions, each with the source’s words and its limits, and what no source read says.</p><span class="more">One source at a time</span></a></li>
+    <li><a class="card" href="/harvard-and-mit/"><h3>Harvard and MIT named in the same source</h3><p>The matters in which a single source names both institutions, each with the source’s words and its limits, and what no source read says.</p><span class="more">One source at a time</span></a></li>
     <li><a class="card" href="/clintons-and-harvard/"><h3>The Clintons, the Clinton Foundation and Harvard</h3><p>What the sources we read show and do not show. The page starts with what was not found. It then gives four statements about Bill Clinton and a person or matter at Harvard, each with its limits, and lists events at Harvard and appointments. No source read connects those events with Epstein.</p><span class="more">Mostly absences, each with its limits</span></a></li>
     <li><a class="card" href="/chronology/"><h3>Chronology</h3><p>The dated events from four pages’ timelines in one sequence.</p><span class="more">Dates and sources</span></a></li>
   </ul>
@@ -168,7 +172,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
   <h2 id="checked">How it was checked</h2>
   <ul class="standards full">
     <li><a href="/methodology/#grades">Sources graded</a><span>Each source carries a reliability grade, A1 to B2.</span></li>
-    <li><a href="/named/">Responses printed</a><span>Where a response was found in the sources read, it is printed with what the record says.</span></li>
+    <li><a href="/responses/">Responses printed</a><span>Where a response was found in the sources read, it is printed with what the record says.</span></li>
     <li><a href="/updates/">Corrections logged</a><span>Corrections are logged publicly, newest first.</span></li>
   </ul>
   <ol class="steps full">
@@ -177,13 +181,13 @@ if (!latest.some((u) => u.kind === 'Correction')) {
     <li><h3>Read again in a separate pass</h3><p>The comparisons were made with {aiDisclosureApproved ? <a href="/transparency/#ai">AI tools</a> : 'the help of AI research tools'}, in separate passes, so that the pass that checks a statement is not the pass that wrote it. The second comparisons that were counted led to {research.pairsChanged} changes. {aiDisclosureApproved && 'No person is known to have made any of these comparisons. '}The publisher is responsible for the result and for every correction.</p></li>
     <li><h3>Gaps are labelled</h3><p>Sources that could not be opened are listed on the <a href="/status/">status page</a>. A ledger row added or reworded since its sources were checked is shown as not yet checked until it has been compared.</p></li>
   </ol>
-  <p class="sans small"><a href="/transparency/">How solid is this record?</a> · <a href="/methodology/">Full methodology</a> · <a href="/ledger/">Claim ledger</a> · <a href="/named/">People and bodies named</a> · <a href="/responses/">Who has responded</a> · <a href="/updates/">Corrections and update log</a></p>
+  <p class="sans small"><a href="/transparency/">How solid is this record?</a>&nbsp;· <a href="/methodology/">Methodology</a>&nbsp;· <a href="/ledger/">Claim ledger</a>&nbsp;· <a href="/named/">People and bodies named</a>&nbsp;· <a href="/responses/">Who has responded</a>&nbsp;· <a href="/updates/">Update log</a></p>
 
   <section class="research full" aria-labelledby="research-h">
-    <h2 id="research-h">The research behind this site</h2>
+    <h2 id="research-h">What the registers hold</h2>
     <p class="research-intro">
-      This is a reference work, not a commentary. Each figure below is counted from the site’s own registers, which
-      are open for inspection, except the number of pairs compared and the changes that followed, which are kept by hand.
+      Each figure below is counted from the site’s own registers, which
+      are linked, except the number of pairs compared and the changes that followed, which are kept by hand.
     </p>
     <ul class="research-grid">
       <li><a href="/sources/"><span class="num">{fmt(nSources)}</span><span class="lbl">sources in the register, {nPrimary} of them primary records</span></a></li>
@@ -216,7 +220,7 @@ if (!latest.some((u) => u.kind === 'Correction')) {
       </li>
     ))}
   </ol>
-  <p class="sans small"><a href="/updates/">All corrections and updates</a> · <a href="/updates.xml">RSS feed</a> · <a href="/about/#corrections">{site.correctionsEmail ? 'Report an error' : 'Corrections policy'}</a></p>
+  <p class="sans small"><a href="/updates/">All corrections and updates</a>&nbsp;· <a href="/updates.xml">RSS feed</a>&nbsp;· <a href="/about/#corrections">{site.correctionsEmail ? 'Report an error' : 'Corrections policy'}</a></p>
 
   <h2 id="status">Status of this edition</h2>
   <p>
