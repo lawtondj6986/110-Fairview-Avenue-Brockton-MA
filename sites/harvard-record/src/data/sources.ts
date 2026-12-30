@@ -286,7 +286,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for its paragraph on MIT; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date.',
+    note: 'Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for its paragraph on MIT; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it, was read again in a further separate pass and carries the check date of 29 December 2026.',
     checked: '2026-12-18',
   },
   'hm-2026-summers': {
@@ -350,7 +350,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2026/2/3/jeffrey-epstein-cambridge-house/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Date taken from the URL. Rests on a former housekeeper’s account and Justice Department records. Used for the rental and its dates and, on the page about Ghislaine Maxwell, for the housekeeper’s statement about her visits. The housekeeper is not named on this site. The rest of the housekeeper’s account is not used.',
+    note: 'Date taken from the URL. Rests on a former housekeeper’s account and Justice Department records. Used for the rental and its dates, for two emails of 2009 and 2013 in which, as the Crimson quotes them, Epstein mentioned the rental, for the owner’s non-response and, on the page about Ghislaine Maxwell, for the housekeeper’s statement about her visits. The owner and Epstein’s two correspondents are not named on this site. The housekeeper is not named on this site. The rest of the housekeeper’s account is not used. The two emails and the owner’s non-response were added on 29 December 2026 and were compared with the saved text, in a separate pass, on that date.',
     checked: '2026-12-18',
   },
   'crimson-2025-summers-emails': {
@@ -2076,7 +2076,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was read on 22 December 2026, and the passages are now cited to it; the Globe’s version of the footnote and of the application has a comma that the report’s does not, and omits the footnote’s last sentence. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-07) for one sentence giving the date of Harvard’s report in relation to MIT’s; that use was compared with the text read, in a separate pass, on 29 December 2026.',
+    note: 'Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was read on 22 December 2026, and the passages are now cited to it; the Globe’s version of the footnote and of the application has a comma that the report’s does not, and omits the footnote’s last sentence. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-07) for one sentence giving the date of Harvard’s report in relation to MIT’s; that use was compared with the text read, in a separate pass, on 29 December 2026. Also cited, from 29 December 2026, for two sentences it quotes from Dean Claudine Gay’s message of 1 May 2020 (R-02). That use was compared with the saved text, in a separate pass, on 29 December 2026.',
     checked: '2026-12-22',
   },
   'globe-2020-seven-things': {
@@ -2112,6 +2112,17 @@ export const sources: Record<string, Source> = {
     note: 'A short item relaying the Associated Press, whose report was not read. Cited only for the sentence of Professor Nowak’s statement that it prints in full. Date from the page; the web address carries 29 March 2021.',
     checked: '2026-12-22',
   },
+  'hm-2021-05-04-fas-meeting': {
+    title: 'Faculty of Arts and Sciences Rule Changes Teaching Awards',
+    publisher: 'Harvard Magazine',
+    author: 'John S. Rosenberg',
+    date: '2021-05-04',
+    url: 'https://www.harvardmagazine.com/university-news/faculty-of-arts-and-sciences-rule-changes-teaching-awards',
+    grade: 'A2',
+    topic: 'Harvard',
+    note: 'Harvard Magazine’s report of the Faculty of Arts and Sciences meeting of Tuesday 4 May 2021; the date is the one the page prints and its metadata gives. Cited for one sentence on what the President, the Provost and the Dean presented and at whose request (H-36). The magazine’s parenthesis describing the 2005 fellowship is not used; what Harvard’s report says of the fellowship is at B-43. The written policies were not read. The words quoted were compared with the saved text, in a separate pass, on 29 December 2026.',
+    checked: '2026-12-29',
+  },
   'crimson-2021-faculty-meeting': {
     title: 'Faculty Discuss Response to Epstein Report, Conflict of Interest Reporting',
     publisher: 'The Harvard Crimson',
@@ -2131,7 +2142,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2019/9/21/ogc-conducting-epstein-review/',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Reports the General Counsel’s e-mail of Friday 20 September 2019. Date from the page metadata (20 September 2019, 22:08 UTC); the web address carries 21 September. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for the paragraph on MIT with which the article ends; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date.',
+    note: 'Reports the General Counsel’s e-mail of Friday 20 September 2019. Date from the page metadata (20 September 2019, 22:08 UTC); the web address carries 21 September. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for the paragraph on MIT with which the article ends; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it, was read again in a further separate pass and carries the check date of 29 December 2026.',
     checked: '2026-12-22',
   },
   'crimson-2019-bacow-external-review': {
@@ -2164,7 +2175,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Reports an e-mailed statement of Wednesday 11 September 2019 by Harvard Hillel’s executive director, made from Hillel’s records, which were not seen. Relays a 1991 New York Times report, which was not read. Records that Henry Rosovsky and Leslie Wexner did not respond.',
+    note: 'Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Reports an e-mailed statement of Wednesday 11 September 2019 by Harvard Hillel’s executive director, made from Hillel’s records, which were not seen. Relays a 1991 New York Times report, which was not read. Records that Henry Rosovsky and Leslie Wexner did not respond. Also cited, from 29 December 2026, for its sentence that Mr Wexner “has also donated more than $19 million to the Harvard Kennedy School over the years” (P-02); the article gives no source or period for that figure. That use was compared with the saved text, in a separate pass, on 29 December 2026.',
     checked: '2026-12-22',
   },
   'crimson-2019-hpt-donates': {
@@ -2229,7 +2240,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/metro/2019/07/11/how-jeffrey-epstein-made-himself-into-harvard-man/m672RjwFJFwWOVzF9WRNjO/story.html',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Cited only for Alan Dershowitz’s statements about seminars and about his professional relationship with Epstein, for Elisa New’s statement to WBUR as the Globe relays it, and for the Hasty Pudding Institute’s non-response. Nothing else in the article about any person is used. The page metadata gives 12 July 2019 00:42 UTC, which is the evening of 11 July in Boston; the web address carries 11 July.  Also cited, from 28 December 2026, for the sentence that Hillel did not respond to repeated requests for comment; that use had its second, separate read on 28 December 2026.',
+    note: 'Cited only for Alan Dershowitz’s statements about seminars and about his professional relationship with Epstein, for Elisa New’s statement to WBUR as the Globe relays it, and for the Hasty Pudding Institute’s non-response. Nothing else in the article about any person other than Epstein is used. Also cited, from 29 December 2026, for its sentences on press releases of Epstein’s foundation and on what Epstein was not at Harvard (A-24); the press releases were not read. That use was compared with the saved text, in a separate pass, on 29 December 2026. The page metadata gives 12 July 2019 00:42 UTC, which is the evening of 11 July in Boston; the web address carries 11 July.  Also cited, from 28 December 2026, for the sentence that Hillel did not respond to repeated requests for comment; that use had its second, separate read on 28 December 2026.',
     checked: '2026-12-22',
   },
   'globe-2025-report-omitted-gift': {
@@ -3031,7 +3042,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/metro/2019/09/12/harvard-says-received-million-from-epstein/aPYi4VffmSqnXRSWO2jKtI/story.html',
     grade: 'A2',
     topic: 'Harvard',
-    note: 'Date taken from the web address; the article reports the President’s message of Thursday 12 September 2019. Cited for four things only. First, the Globe’s report that “a number of scholarly papers published between 2006 and 2008” carry an acknowledgment that the Program for Evolutionary Dynamics “is sponsored by Jeffrey Epstein”; the Globe does not list the papers, and they were not read. Second, its report that a Harvard website giving the schedule of Professor George Church’s laboratory “lists a meeting with Epstein in Nowak’s office”, in a sentence whose only date is “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who else was to attend it or on what date; the website was not seen. Third, its sentences that Professor Church “has apologized for his ties to Epstein” and that Professor Nowak did not respond to requests for comment. Fourth, from 29 December 2026, on /harvard-and-mit/ (J-03), its two sentences that “revelations this past week at MIT have raised new questions about his involvement at Harvard” and that at MIT Epstein “talked to other wealthy people about donating to that university’s Media Lab”; these are the Globe’s own sentences and name no donor. The same use takes the article’s sentence that Harvard’s President announced that the University would expand its review. The words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date. What the article reports from emails released by a former employee of the MIT Media Lab, and about a researcher this site does not name, is not used.',
+    note: 'Date taken from the web address; the article reports the President’s message of Thursday 12 September 2019. Cited for four things only. First, the Globe’s report that “a number of scholarly papers published between 2006 and 2008” carry an acknowledgment that the Program for Evolutionary Dynamics “is sponsored by Jeffrey Epstein”; the Globe does not list the papers, and they were not read. Second, its report that a Harvard website giving the schedule of Professor George Church’s laboratory “lists a meeting with Epstein in Nowak’s office”, in a sentence whose only date is “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who else was to attend it or on what date; the website was not seen. Third, its sentences that Professor Church “has apologized for his ties to Epstein” and that Professor Nowak did not respond to requests for comment. Fourth, from 29 December 2026, on /harvard-and-mit/ (J-03), its two sentences that “revelations this past week at MIT have raised new questions about his involvement at Harvard” and that at MIT Epstein “talked to other wealthy people about donating to that university’s Media Lab”; these are the Globe’s own sentences and name no donor. The same use takes the article’s sentence that Harvard’s President announced that the University would expand its review. The words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it, was read again in a further separate pass and carries the check date of 29 December 2026. What the article reports from emails released by a former employee of the MIT Media Lab, and about a researcher this site does not name, is not used.',
     checked: '2026-12-28',
   },
   'globe-2026-02-04-randall': {
@@ -3468,7 +3479,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.aol.com/articles/billionaire-leon-black-expected-testify-100010000.html',
     grade: 'A2',
     topic: 'Donors',
-    note: 'A CBS News report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it, and the page shows an update the same day; CBS News’s own page was not read. Cited only for Mr Black’s words in his opening statement to the committee, as it quotes them, and for what it says he said about when and why he began paying Epstein. The statement itself was not read. The article does not mention his gifts to Harvard or MIT; its one mention of Harvard is in another person’s title. Nothing else in it is used.',
+    note: 'A CBS News report, as carried by AOL; the address is AOL’s. The date is the date AOL posted it, and the page shows an update the same day; CBS News’s own page was not read. Cited for Mr Black’s words in his opening statement to the committee, as it quotes them, for what it says he said about when and why he began paying Epstein, and, from 29 December 2026, for what it reports two of his attorneys said and for its sentence on who conducted an internal investigation at Apollo and what the investigators wrote of his belief. The statement itself, the attorney’s letter and the investigation’s report were not read. The article’s passage on personal matters is not used. The article does not mention his gifts to Harvard or MIT; its one mention of Harvard is in another person’s title. Nothing else in it is used. The uses added on 29 December 2026 were compared with the saved text, in a separate pass, on that date.',
     checked: '2026-12-28',
     copyOn: 'AOL',
   },

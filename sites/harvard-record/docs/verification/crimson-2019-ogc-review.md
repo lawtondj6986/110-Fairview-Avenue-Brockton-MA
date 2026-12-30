@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2019/9/21/ogc-conducting-epstein-review/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Reports the General Counsel’s e-mail of Friday 20 September 2019. Date from the page metadata (20 September 2019, 22:08 UTC); the web address carries 21 September. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for the paragraph on MIT with which the article ends; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date.
+**Note on this source:** Reports the General Counsel’s e-mail of Friday 20 September 2019. Date from the page metadata (20 September 2019, 22:08 UTC); the web address carries 21 September. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for the paragraph on MIT with which the article ends; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it, was read again in a further separate pass and carries the check date of 29 December 2026.
 
 ## Before you start
 

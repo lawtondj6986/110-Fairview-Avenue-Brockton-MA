@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/2/3/jeffrey-epstein-cambridge-house/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Date taken from the URL. Rests on a former housekeeper’s account and Justice Department records. Used for the rental and its dates and, on the page about Ghislaine Maxwell, for the housekeeper’s statement about her visits. The housekeeper is not named on this site. The rest of the housekeeper’s account is not used.
+**Note on this source:** Date taken from the URL. Rests on a former housekeeper’s account and Justice Department records. Used for the rental and its dates, for two emails of 2009 and 2013 in which, as the Crimson quotes them, Epstein mentioned the rental, for the owner’s non-response and, on the page about Ghislaine Maxwell, for the housekeeper’s statement about her visits. The owner and Epstein’s two correspondents are not named on this site. The housekeeper is not named on this site. The rest of the housekeeper’s account is not used. The two emails and the owner’s non-response were added on 29 December 2026 and were compared with the saved text, in a separate pass, on that date.
 
 ## Before you start
 
@@ -24,7 +24,7 @@
 
 > The Crimson reported that Epstein rented a house on Follen Street, near Harvard Square, in the early 1990s until July 1995.
 
-Caveat that must travel with it: The Crimson says it is unclear when the rental began. The owner is not named on this site.
+Caveat that must travel with it: The Crimson says it is unclear when the rental began. It reported that the Justice Department records include emails in which Epstein himself mentioned the rental: asked in 2009 whether he knew the owner, he replied, “I rented his house in cambridge,” and in 2013 he wrote to another correspondent: “i rented his house in cambridge”. It wrote that the owner “did not respond to repeated requests for comment.” The owner and the two correspondents are not named on this site.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -48,7 +48,7 @@ Also rests on: doj-2025-maxwell-interview-day2
 
 **1. /before-2008/**
 
-> The Crimson also reported in February 2026, from a former housekeeper’s account and Justice Department records, that Epstein rented a house on Follen Street, near Harvard Square, in the early 1990s, until its owner sold it in July 1995. The housekeeper, employed there from 1993 to 1995, said he visited “about half a dozen times” and usually stayed one night. The Crimson said it is unclear when the rental began.
+> The Crimson also reported in February 2026, from a former housekeeper’s account and Justice Department records, that Epstein rented a house on Follen Street, near Harvard Square, in the early 1990s, until its owner sold it in July 1995. The housekeeper, employed there from 1993 to 1995, said he visited “about half a dozen times” and usually stayed one night. The Crimson reported that the Justice Department records include emails in which Epstein himself mentioned the rental: asked in 2009 whether he knew the owner, he replied, “I rented his house in cambridge,” and in 2013 he wrote to another correspondent: “i rented his house in cambridge”. The owner, whom this site does not name, “did not respond to repeated requests for comment”, the Crimson wrote. The Crimson said it is unclear when the rental began.
 
 - [ ] Supported by the document as written.
 

@@ -89,7 +89,7 @@ Also rests on: harvard-2020-report, crimson-2020-report
 
 > Harvard’s 2020 report found that in 2013 Epstein’s publicist asked the Program to post on its Harvard website links to his foundations’ websites, and in 2014 asked Professor Nowak to feature Epstein in a full page on that website; “Professor Nowak approved each of these requests.” It says the Program removed the page “after PED and Harvard received complaints in 2014 from a sexual assault survivor’s group”, and dates those contacts to October 2014.
 
-Caveat that must travel with it: The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). Professor Nowak did not respond to the Crimson’s request for comment on the day of the report; the Faculty’s 2021 finding is R-03 and his statement of 26 March 2021 is R-13. Report, pp. 4 and 21 to 23.
+Caveat that must travel with it: The report says: “We found no evidence that University or FAS leadership knew about these postings.” It dates the publicist’s first approach to mid-2013; it does not give the day on which the links were added. It says the foundations’ websites included “false claims about the level of support he provided to Harvard” (A-19). It says he agreed to the page of 2014 after the publicist “specifically requested that PED post information about Epstein on the harvard.edu domain because ‘it would be very helpful in terms of Google results if his name were attached to a Harvard.edu url.’” The reason quoted is the publicist’s (p. 22). Professor Nowak did not respond to the Crimson’s request for comment on the day of the report; the Faculty’s 2021 finding is R-03 and his statement of 26 March 2021 is R-13. Report, pp. 4 and 21 to 23.
 
 Also rests on: harvard-2020-report, crimson-2020-report, globe-2020-seven-things
 
@@ -141,9 +141,9 @@ Also rests on: harvard-2020-report, bacow-2020, crimson-2020-report
 
 > On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.
 
-Caveat that must travel with it: The leave was pending a review, not a finding. Professor Nowak did not respond to the Crimson’s request for comment.
+Caveat that must travel with it: The leave was pending a review, not a finding. Professor Nowak did not respond to the Crimson’s request for comment. The Boston Globe quoted from the Dean’s message of that day: “We are reminded on a near daily basis what a privilege it is to be a member of this academic community,” and: “With that privilege comes a responsibility to hold one another accountable and to make sure, as an institution, we align our practices with the highest ethical standards.”
 
-Also rests on: crimson-2020-report, bacow-2020
+Also rests on: crimson-2020-report, bacow-2020, globe-2020-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -167,7 +167,7 @@ Also rests on: harvard-2020-report, bacow-2020
 
 > Harvard’s 2020 report says that Leon Black told the review, through a representative, that after Epstein made introductions he met Professors George Church and Martin Nowak to discuss their research. It prints the representative’s statement, which says: “The gifts made in support of Professor Church’s and Professor Nowak’s research were made by Mr. Black. None of the funds were provided by Mr. Epstein and no attempt was made to conceal the source of these gifts.”
 
-Caveat that must travel with it: The report says records relating to one of the gifts “included a contemporaneous email from Epstein’s accountant corroborating that the Blacks and the Black Foundation, not Epstein, funded the gift”, and that its review “did not reveal any evidence showing that the Blacks used Epstein’s money to make these donations.” It also says that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (D-10). The amounts and dates are at D-01 and D-02. Report, pp. 13 to 15.
+Caveat that must travel with it: The report says records relating to one of the gifts “included a contemporaneous email from Epstein’s accountant corroborating that the Blacks and the Black Foundation, not Epstein, funded the gift”, and that its review “did not reveal any evidence showing that the Blacks used Epstein’s money to make these donations.” It also says that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (D-10). The amounts and dates are at D-01 and D-02. The representative’s statement begins: “Over the past decade, principally through his family foundation, Mr. Black has contributed (or pledged) approximately $20 million to Harvard (including its graduate schools) in support of a variety of charitable projects and causes.” The figure is the representative’s and counts pledges with gifts; the statement names one of them, “a $7.5 million pledge made in 2018” for a fellowship program. A pledge is not a gift (p. 14). Report, pp. 13 to 15.
 
 Also rests on: harvard-2020-report
 
@@ -217,7 +217,7 @@ Also rests on: harvard-2020-report, bacow-2020
 
 **5. /program-for-evolutionary-dynamics/**
 
-> The same day Dean Claudine Gay wrote that the actions of Professor Nowak “as described in the report warrant review to determine whether FAS policies and standards of professional conduct were violated”, and that he had been placed on paid administrative leave. She wrote that she had “assured him that he will be afforded appropriate participation in the FAS process”. The leave was pending that review. It was not a finding. The Crimson reported that Professor Nowak did not respond to a request for comment. The Boston Globe reported the same of its own requests.
+> The same day Dean Claudine Gay wrote that the actions of Professor Nowak “as described in the report warrant review to determine whether FAS policies and standards of professional conduct were violated”, and that he had been placed on paid administrative leave. She wrote that she had “assured him that he will be afforded appropriate participation in the FAS process”. The Boston Globe quoted another passage of her message: “We are reminded on a near daily basis what a privilege it is to be a member of this academic community,” and: “With that privilege comes a responsibility to hold one another accountable and to make sure, as an institution, we align our practices with the highest ethical standards.” The leave was pending that review. It was not a finding. The Crimson reported that Professor Nowak did not respond to a request for comment. The Boston Globe reported the same of its own requests.
 
 - [ ] Supported by the document as written.
 

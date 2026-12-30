@@ -100,7 +100,7 @@ Also rests on: crimson-2025-pudding-gratitude
 
 > The Crimson reported, from Justice Department emails, that in November 2016 a Harvard mathematics professor introduced Gerald Chan to Epstein about a proposed Boston-area branch of Tsinghua University and that the two arranged a lunch for December 2016; the plans never materialised.
 
-Caveat that must travel with it: The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. One outlet. Chan did not immediately respond to the Crimson’s request on 30 January 2026; no later statement was found.
+Caveat that must travel with it: The reporting shows a meeting was arranged, not that it took place, and reports no gift or transaction between them. One outlet. Chan did not immediately respond to the Crimson’s request on 30 January 2026; no later statement was found. The Crimson reported that the professor had written to it in November that his “only interaction” with Epstein had been through another professor, that he “did not know his background whatsoever”, that no one in China was interested in Epstein’s proposal to visit the country, and that it was never pursued.
 
 Also rests on: crimson-2026-chan-tsinghua
 

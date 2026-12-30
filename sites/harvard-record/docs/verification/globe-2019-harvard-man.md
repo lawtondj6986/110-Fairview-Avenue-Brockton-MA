@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/metro/2019/07/11/how-jeffrey-epstein-made-himself-into-harvard-man/m672RjwFJFwWOVzF9WRNjO/story.html  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Cited only for Alan Dershowitz’s statements about seminars and about his professional relationship with Epstein, for Elisa New’s statement to WBUR as the Globe relays it, and for the Hasty Pudding Institute’s non-response. Nothing else in the article about any person is used. The page metadata gives 12 July 2019 00:42 UTC, which is the evening of 11 July in Boston; the web address carries 11 July.  Also cited, from 28 December 2026, for the sentence that Hillel did not respond to repeated requests for comment; that use had its second, separate read on 28 December 2026.
+**Note on this source:** Cited only for Alan Dershowitz’s statements about seminars and about his professional relationship with Epstein, for Elisa New’s statement to WBUR as the Globe relays it, and for the Hasty Pudding Institute’s non-response. Nothing else in the article about any person other than Epstein is used. Also cited, from 29 December 2026, for its sentences on press releases of Epstein’s foundation and on what Epstein was not at Harvard (A-24); the press releases were not read. That use was compared with the saved text, in a separate pass, on 29 December 2026. The page metadata gives 12 July 2019 00:42 UTC, which is the evening of 11 July in Boston; the web address carries 11 July.  Also cited, from 28 December 2026, for the sentence that Hillel did not respond to repeated requests for comment; that use had its second, separate read on 28 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### B-40 · Documented activity · graded A2
 
@@ -44,7 +44,18 @@ Also rests on: crimson-2019-pudding-new
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+### A-24 · Documented activity · graded A2
+
+> The Boston Globe reported on 11 July 2019: “As recently as 2014, Epstein’s foundation issued press releases referring to him as a ‘Harvard mogul,’ and ‘renowned science and Harvard investor.’” It added: “He was not a Harvard alum, a Harvard professor, or a Harvard parent.”
+
+Caveat that must travel with it: The Globe’s report of press releases that were not read for this site; it does not list them or say which of Epstein’s foundations issued them. The descriptions are his foundation’s, not Harvard’s, and the article does not say that anyone at Harvard knew of the press releases. What Harvard’s 2020 report says about a statement on a website of one of his foundations is at A-19.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (4)
 
 **1. /before-2008/**
 
@@ -61,6 +72,12 @@ Also rests on: crimson-2019-pudding-new
 **3. /donors-and-community/**
 
 > On the earlier funding of Hillel’s building, Hillel made its own statement in 2019. On 12 September 2019 the Crimson reported that its executive director had written, in an e-mail the day before, that Hillel’s records show Epstein himself never contributed funds to the project. “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. Henry Rosovsky, the former dean for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication, and Wexner did not respond either. The Boston Globe had reported in July 2019 that the plaque was no longer there, according to a person it did not name, and that “Hillel did not respond to repeated requests for comment.”
+
+- [ ] Supported by the document as written.
+
+**4. /program-for-evolutionary-dynamics/**
+
+> The Boston Globe reported on 11 July 2019: “As recently as 2014, Epstein’s foundation issued press releases referring to him as a ‘Harvard mogul,’ and ‘renowned science and Harvard investor.’” It added: “He was not a Harvard alum, a Harvard professor, or a Harvard parent.” The Globe does not list the press releases or say which of his foundations issued them, and they were not read for this page. The descriptions are his foundation’s, not Harvard’s, and the article does not say that anyone at Harvard knew of the press releases.
 
 - [ ] Supported by the document as written.
 

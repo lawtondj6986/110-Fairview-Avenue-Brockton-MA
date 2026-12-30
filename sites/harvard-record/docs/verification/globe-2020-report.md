@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was read on 22 December 2026, and the passages are now cited to it; the Globe’s version of the footnote and of the application has a comma that the report’s does not, and omits the footnote’s last sentence. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-07) for one sentence giving the date of Harvard’s report in relation to MIT’s; that use was compared with the text read, in a separate pass, on 29 December 2026.
+**Note on this source:** Boston Globe news report of 1 May 2020 on Harvard’s report. Cited for a footnote on off-campus contact that it quotes from the report, for a remark by Dr Kosslyn that it gives “according to the report”, for words it quotes from Epstein’s second Visiting Fellow application without saying in terms where it took them, for its description of the report as 27 pages, and for its statements that Professor Nowak and Dr Kosslyn did not respond. The footnote as printed names no one. Nothing else in the article about any other person is used. The report itself was read on 22 December 2026, and the passages are now cited to it; the Globe’s version of the footnote and of the application has a comma that the report’s does not, and omits the footnote’s last sentence. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-07) for one sentence giving the date of Harvard’s report in relation to MIT’s; that use was compared with the text read, in a separate pass, on 29 December 2026. Also cited, from 29 December 2026, for two sentences it quotes from Dean Claudine Gay’s message of 1 May 2020 (R-02). That use was compared with the saved text, in a separate pass, on 29 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,20 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (7)
+## Ledger claims resting on this source (8)
+
+### R-02 · Documented activity · graded A2
+
+> On 1 May 2020 the General Counsel’s report was released and Dean Claudine Gay placed Professor Martin Nowak on paid administrative leave pending a review of whether Faculty policies and standards of professional conduct were violated.
+
+Caveat that must travel with it: The leave was pending a review, not a finding. Professor Nowak did not respond to the Crimson’s request for comment. The Boston Globe quoted from the Dean’s message of that day: “We are reminded on a near daily basis what a privilege it is to be a member of this academic community,” and: “With that privilege comes a responsibility to hold one another accountable and to make sure, as an institution, we align our practices with the highest ethical standards.”
+
+Also rests on: hm-2020-report, crimson-2020-report, bacow-2020
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### B-36 · Documented activity · graded A1
 
@@ -125,7 +138,7 @@ Caveat that must travel with it: A statement of sequence; the wording, including
 
 **3. /program-for-evolutionary-dynamics/**
 
-> The same day Dean Claudine Gay wrote that the actions of Professor Nowak “as described in the report warrant review to determine whether FAS policies and standards of professional conduct were violated”, and that he had been placed on paid administrative leave. She wrote that she had “assured him that he will be afforded appropriate participation in the FAS process”. The leave was pending that review. It was not a finding. The Crimson reported that Professor Nowak did not respond to a request for comment. The Boston Globe reported the same of its own requests.
+> The same day Dean Claudine Gay wrote that the actions of Professor Nowak “as described in the report warrant review to determine whether FAS policies and standards of professional conduct were violated”, and that he had been placed on paid administrative leave. She wrote that she had “assured him that he will be afforded appropriate participation in the FAS process”. The Boston Globe quoted another passage of her message: “We are reminded on a near daily basis what a privilege it is to be a member of this academic community,” and: “With that privilege comes a responsibility to hold one another accountable and to make sure, as an institution, we align our practices with the highest ethical standards.” The leave was pending that review. It was not a finding. The Crimson reported that Professor Nowak did not respond to a request for comment. The Boston Globe reported the same of its own requests.
 
 - [ ] Supported by the document as written.
 

@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for its paragraph on MIT; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it and carries no check date.
+**Note on this source:** Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Also cited, from 29 December 2026, on /harvard-and-mit/ (J-04) for its paragraph on MIT; the words quoted were compared with the text read, in a separate pass, on 29 December 2026; the row was reworded after it, was read again in a further separate pass and carries the check date of 29 December 2026.
 
 ## Before you start
 

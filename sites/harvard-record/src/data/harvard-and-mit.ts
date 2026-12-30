@@ -43,7 +43,7 @@ export const bothItems: BothItem[] = [
       'See Report Concerning Jeffrey Epstein’s Interactions with the Massachusetts Institute of Technology, January 10, 2020, at 10',
     ],
     context: 'Harvard',
-    responses: 'The footnote says the researcher “did not respond to our voice mail or email asking to speak with him”. The report states no conclusion about him. Later news reports about the researcher were not read for this site, so any statement he has since made is not recorded here. The Crimson and the Boston Globe each reported in May 2020 that Professor Nowak did not respond to requests for comment on the report. On 26 March 2021 he said: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” (row R-13). His other statements are on <a href="/program-for-evolutionary-dynamics/">the page about the Program</a>.',
+    responses: 'The footnote says the researcher “did not respond to our voice mail or email asking to speak with him”. The report states no conclusion about him. News reports about the researcher later than the report were not read for this site, so any statement he has since made is not recorded here. Two articles in The Tech of February 2026 that were read mention him and record no statement by him; nothing about him is taken from them. The Crimson and the Boston Globe each reported in May 2020 that Professor Nowak did not respond to requests for comment on the report. On 26 March 2021 he said: “While I have always been grateful to anyone who would support my research, I regret the connection I was part of fostering between Harvard and Jeffrey Epstein and the hurt that it has caused.” (row R-13). His other statements are on <a href="/program-for-evolutionary-dynamics/">the page about the Program</a>.',
     limit: 'This footnote is the only place where Harvard’s report mentions MIT. “We understand” are the report’s words: it reports an understanding and cites MIT’s report for it. MIT’s report was not read for this site, so what its page 10 says is known here only through this footnote. Harvard’s reviewers wrote that they “were unable to determine whether Epstein provided financial support” to the researcher after he left MIT. The report prints his surname; this site does not, and the square brackets mark where it stands.',
   },
   {
@@ -107,7 +107,7 @@ export const bothItems: BothItem[] = [
     cites: [{ id: 'cnn-2019-harvard-rejected-donations' }],
     passage: ['Bacow’s message comes amid an ongoing investigation at MIT, by an outside law firm hired by the university, related to Epstein donations.'],
     context: 'Harvard',
-    responses: 'None is called for: the sentence reports two public announcements.',
+    responses: 'None is called for: the sentence states when the President’s message came in relation to MIT’s investigation.',
     limit: 'A statement of timing. “Bacow” is Lawrence Bacow, then Harvard’s President. The clause about an outside law firm describes MIT’s investigation; CNN does not compare it with Harvard’s review. How each review was carried out is in the comparison table, from each institution’s own documents.',
   },
   {

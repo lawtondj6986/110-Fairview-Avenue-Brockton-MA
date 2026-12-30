@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (15)
+## Ledger claims resting on this source (16)
 
 ### A-11 · Documented activity · graded A2
 
@@ -183,6 +183,17 @@ Also rests on: crimson-2003-magnate-30m, crimson-2003-mogul-donor, crimson-2003-
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
+### N-48 · Documented activity · graded A2
+
+> The Boston Globe wrote on 25 February 2026 that the documents the government had released “mention Harvard more than 12,000 times”.
+
+Caveat that must travel with it: The Globe’s count; the article does not say how it was made. A count of mentions is not a count of documents, and a mention is not a finding about anyone. The count was not reproduced for this site. The Globe wrote in the same article that authorities have not accused any Harvard employees of wrongdoing in relation to Epstein’s crimes (N-03). Counts for one name are at A-07.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
 ### N-47 · Documented activity · graded A2
 
 > The Boston Globe reported in February 2026, from the Justice Department files, that in a November 2014 email exchange about Elisa New’s project Epstein asked Lawrence Summers, her husband, whether Harvard would accept his donation, and that Summers suggested funding options outside Harvard, writing that even “asking will generate much discussion and people who don’t like Lisa and me will go to town.”
@@ -215,7 +226,7 @@ Caveat that must travel with it: Her view, not a finding. She made the remark th
 
 **2. /document-releases/**
 
-> 30 January 2026 Department of Justice Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed. More on the Department’s letter of that date and its report to Congress of 14 February 2026 is below .
+> 30 January 2026 Department of Justice Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents, and wrote that the documents the government had released “mention Harvard more than 12,000 times”; it does not say how that count was made, and a count of mentions is not a count of documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed. More on the Department’s letter of that date and its report to Congress of 14 February 2026 is below .
 
 - [ ] Supported by the document as written.
 

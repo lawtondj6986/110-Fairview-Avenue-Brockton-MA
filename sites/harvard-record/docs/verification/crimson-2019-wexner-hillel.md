@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Reports an e-mailed statement of Wednesday 11 September 2019 by Harvard Hillel’s executive director, made from Hillel’s records, which were not seen. Relays a 1991 New York Times report, which was not read. Records that Henry Rosovsky and Leslie Wexner did not respond.
+**Note on this source:** Published 12 September 2019 according to the page’s metadata; the web address is dated 13 September 2019. Reports an e-mailed statement of Wednesday 11 September 2019 by Harvard Hillel’s executive director, made from Hillel’s records, which were not seen. Relays a 1991 New York Times report, which was not read. Records that Henry Rosovsky and Leslie Wexner did not respond. Also cited, from 29 December 2026, for its sentence that Mr Wexner “has also donated more than $19 million to the Harvard Kennedy School over the years” (P-02); the article gives no source or period for that figure. That use was compared with the saved text, in a separate pass, on 29 December 2026.
 
 ## Before you start
 
@@ -18,7 +18,20 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (5)
+## Ledger claims resting on this source (6)
+
+### P-02 · Documented activity · graded A2
+
+> Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
+
+Caveat that must travel with it: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. It covers several parts of Harvard, among them the Harvard College Fund (more than $30 million), and the article does not give a full breakdown. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A commitment is not a gift. A Crimson article of 12 September 2019 gives a smaller figure: he “has also donated more than $19 million to the Harvard Kennedy School over the years.” That article gives no source and no period for the figure, and records that he did not respond to requests for comment. The three figures come from articles of different dates and are not reconciled here. The Crimson’s article of July 2026 also says that the Wexner Foundation announced in October 2023 that it was ending its 34-year partnership with the University, and that the foundation said it was doing so over Harvard’s response to the attack on Israel of 7 October 2023 and a student group statement about the violence; the article does not report that decision as related to Epstein.
+
+Also rests on: crimson-2026-wexner-100m, crimson-2020-wexner-l-brands
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### P-13 · Documented activity · graded A2
 
@@ -81,7 +94,7 @@ Caveat that must travel with it: The page gives Hillel’s own statement as Hill
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+## Sentences on the site that cite this source (8)
 
 **1. /before-2008/**
 
@@ -109,17 +122,23 @@ Caveat that must travel with it: The page gives Hillel’s own statement as Hill
 
 **5. /donors-and-community/**
 
-> On the earlier funding of Hillel’s building, Hillel made its own statement in 2019. On 12 September 2019 the Crimson reported that its executive director had written, in an e-mail the day before, that Hillel’s records show Epstein himself never contributed funds to the project. “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. Henry Rosovsky, the former dean for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication, and Wexner did not respond either. The Boston Globe had reported in July 2019 that the plaque was no longer there, according to a person it did not name, and that “Hillel did not respond to repeated requests for comment.”
+> Wexner is a retail businessman. Harvard said he and his wife had committed more than $42 million to Harvard Kennedy School by 2012, and one of the school’s main buildings carries his name. That is the wording of the Crimson’s article of July 2026, which calls the sum “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. A Crimson article of 9 February 2020 worded it differently: “Wexner donated more than $42 million to the Kennedy School before 2012”. That article gives no source for the figure, and it records that Wexner did not respond to a request for comment. One wording speaks of a commitment by him and his wife, the other of a donation by him. This page gives both and does not choose between them. A commitment is not a gift. An earlier Crimson article, of 12 September 2019, gives a smaller figure: he “has also donated more than $19 million to the Harvard Kennedy School over the years.” That article gives no source and no period for the figure, and records that he did not respond to requests for comment. The figures come from articles of different dates and are not reconciled here. In July 2026 the Crimson reported, from internal Harvard records it obtained with the programme Pablo Torre Finds Out, that Harvard’s giving database lists $142,426,095 in gifts from him between December 1989 and September 2024, including a $35 million pledge for the building. The article says more than $30 million of this went to the Harvard College Fund, which supports unrestricted undergraduate spending, that the records also show a pledge of roughly $15 million to the “Wexner Family Winter Garden Fund” at the Kennedy School, and that there were contributions to the Graduate School of Design and the Faculty of Arts and Sciences. It does not give a full breakdown of the total. A spokesperson for Wexner declined to comment on that report, and a Harvard spokesperson declined to discuss his donations, citing a policy against commenting on gifts from individual donors. In October 2023 the Wexner Foundation announced that it was ending its 34-year relationship with Harvard, over the University’s response to the 7 October 2023 attack on Israel. The Crimson reported that the database credited Wexner with about $1.5 million for the Wexner Israel Fellowship between December 2023 and September 2024, and wrote that these payments “appear to have fulfilled commitments made before the foundation cut ties, rather than reflecting new gifts pledged afterward.”
 
 - [ ] Supported by the document as written.
 
 **6. /donors-and-community/**
 
+> On the earlier funding of Hillel’s building, Hillel made its own statement in 2019. On 12 September 2019 the Crimson reported that its executive director had written, in an e-mail the day before, that Hillel’s records show Epstein himself never contributed funds to the project. “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. Henry Rosovsky, the former dean for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication, and Wexner did not respond either. The Boston Globe had reported in July 2019 that the plaque was no longer there, according to a person it did not name, and that “Hillel did not respond to repeated requests for comment.”
+
+- [ ] Supported by the document as written.
+
+**7. /donors-and-community/**
+
 > The Crimson’s later articles describe the same gift in different words. One says that in 1991 Epstein “orchestrated” a $2 million donation from Wexner for the building’s construction and later gave $50,000 himself. Another says Wexner funded the building’s $3.6 million construction in 1994 in a deal Epstein facilitated, and a third that Wexner “helped fund” it. The 2019 article gives the building’s cost as roughly $3.6 million and its completion as 1994, and relays a 1991 New York Times report that four men, among them Epstein and Wexner, had pledged to raise $2 million for it. Crimson articles of 2003 and 2018 had described Epstein as one of the building’s funders; they are set beside Hillel’s statement on the Before 2008 page. On who gave the money, this page reports Hillel’s statement as Hillel’s statement. We have not seen Hillel’s records.
 
 - [ ] Supported by the document as written.
 
-**7. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
+**8. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
 > A donation for Harvard Hillel’s building. The Crimson’s accounts of this gift differ. In 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction”, and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift. In 2018 it gave the year as 1990. On 12 September 2019 it reported a statement by Harvard Hillel’s executive director: Epstein “facilitated” the gift, which “was donated by the Wexners”; the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991; and Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment for that article. The Crimson wrote in 2019 that Epstein was Mr Wexner’s financial adviser at the time of the gift. In 2026 it reported that Epstein arranged a $2 million donation from Mr Wexner for the building in 1991. The accounts still differ on the year.
 

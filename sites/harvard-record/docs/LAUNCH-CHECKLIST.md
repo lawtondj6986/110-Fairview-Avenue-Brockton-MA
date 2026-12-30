@@ -30,6 +30,12 @@ same open items as steps in order.
 - **Size after the page on Harvard and MIT was added (dated 29 December 2026):** 898 pages; 327 sources, 324
   with a check date (three are unread); 436 ledger rows, 431 with a check date (P-44 and the four rows J-01,
   J-03, J-04 and J-05, reworded after a separate pass of 29 December, await another); 286 automated tests.
+- **Size after the additions from saved texts (dated 29 December 2026):** 899 pages; 328 sources, 325 with a check date
+  (three are unread); 438 ledger rows, all 438 with a check date; 286 automated tests. A separate pass compared the fourteen rows extended, the two new rows (A-24 and N-48), row J-01 and the new source
+  with the saved texts on 29 December. Five changes made after that pass took words out, moved a page reference or
+  restated what a row already said (F-04, B-43, H-36, N-44, J-01), and added no statement; the
+  update log says so. The `about` line of Alan Dershowitz's reply to Axios in `src/data/named.ts` was written
+  again after that pass and has had no separate read. `npm run audit` gives the current count.
 - **Not confirmed from the machine that made this pass:** anything on either live host. Both addresses are
   outside what that machine may reach. The commands in item (c) are the check.
 
@@ -192,17 +198,13 @@ it and how.
       are listed, with hashes, in `docs/archive/harvard-pages-2026-12-29.json`. The copy of Harvard's page
       on denaming proposals saved on 22 December 2026 was found and has the same words as those of 27 and
       29 December.
-- [ ] **Compare row P-44 once more.** Who: a pass that did not write it. The separate pass reworded it: the
-      dean's published message says "it was communicated that Harvard's policy leaves room", and the row
-      had given that as the dean's own statement about the policy. The row carries no check date. The page
-      on donors and the community quotes the sentence whole.
+- [x] **Compare row P-44 once more.** Who: a pass that did not write it. Done on 29 December 2026: the row
+      had its further separate read and carries that check date.
 - [ ] **Compare the rows of `/harvard-and-mit/` with their sources.** Who: a pass that did not write them. A separate
       pass on 29 December 2026 compared every quotation with the text read; rows J-06 to J-11 and the source
       `cnn-2019-harvard-rejected-donations` carry that check date. Rows J-01, J-03, J-04 and J-05 were reworded
-      after it and carry no check date; the notes of the three sources behind J-03 and J-04 say so. Still to do
-      for those four: read the new wording against the source (J-01: the words "which he used intermittently"
-      and the sentence that later news reports about the researcher were not read; J-03: the Globe's sentence
-      on the President's announcement; J-04: "each carry"; J-05: a sentence was taken out). For J-01, a Boston
+      after it; a further separate pass the same day read the new wording against the sources, and the four
+      carry the check date of 29 December 2026. For J-01, a Boston
       Globe article of 21 November 2025 about the researcher was not read; if it carries a statement of his,
       print it beside the footnote, without his name, and take out the sentence that says it was not read.
       Each quotation is held in `src/data/harvard-and-mit.ts` (`passage`). Three are printed
@@ -230,7 +232,7 @@ it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (327 sources and 436 claims after the page on Harvard and MIT was added, dated 29 December; rendered again then).
+      `public/og.png` are typed into `scripts/og-card.html` (328 sources and 438 claims after the additions from saved texts, dated 29 December; rendered again then).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 

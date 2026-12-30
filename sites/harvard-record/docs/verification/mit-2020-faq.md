@@ -126,7 +126,7 @@ Also rests on: mit-2020-report, harvard-2020-report
 
 **5. /harvard-and-mit/**
 
-> MIT’s 2020 report by the law firm Goodwin Procter was not read for this site: the address that Harvard’s footnote gives for it could not be opened. What this site says about it comes from MIT’s news release and FAQ, and from the newspapers and the footnote that quote or cite it. Also not read: the tax filings of Epstein’s foundations; later news reports about the researcher of the footnote; the emails and other documents that the newspapers cited here describe; and a number of news pages that refused to open. A statement on this page that something was not found is to be read with that list in mind.
+> MIT’s 2020 report by the law firm Goodwin Procter was not read for this site: the address that Harvard’s footnote gives for it could not be opened. What this site says about it comes from MIT’s news release and FAQ, and from the newspapers and the footnote that quote or cite it. Also not read: the tax filings of Epstein’s foundations; news reports about the researcher of the footnote later than the report (two articles in The Tech of February 2026 that were read mention him, and nothing about him is taken from them); the emails and other documents that the newspapers cited here describe; and a number of news pages that refused to open. A statement on this page that something was not found is to be read with that list in mind.
 
 - [ ] Supported by the document as written.
 
