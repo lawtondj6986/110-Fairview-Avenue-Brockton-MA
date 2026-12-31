@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Southern Trust Company. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+The site refers to Southern Trust Company. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#southern-trust, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#southern-trust, summarizes the record as follows:
 
 > The territory’s Attorney General alleged that it made fraudulent misrepresentations to obtain tax benefits. The case settled in 2022.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as V-03 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as V-03 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row V-03) The Government of the Virgin Islands alleged that Southern Trust Company made fraudulent misrepresentations to the Economic Development Authority about its qualifications for tax benefits.
    - The site classes this as: “Stated intent”.
@@ -58,9 +57,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The release does not itemise the $80 million separately from the $105 million. It records no admission of liability and no statement from the defendants.
    - Source: U.S. Virgin Islands Attorney General Settles Sex Trafficking Case Against Estate Of Jeffrey Epstein And Co-Defendants For Over $105 Million (U.S. Virgin Islands Department of Justice, 2022) https://usvidoj.com/u-s-virgin-islands-attorney-general-settles-sex-trafficking-case-against-estate-of-jeffrey-epstein-and-co-defendants-for-over-105-million/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/dna-genetics/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/dna-genetics/
 
 ## What I am asking
 
@@ -81,7 +78,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

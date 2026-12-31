@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#bok, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#bok, summarizes the record as follows:
 
 > The Crimson reported on 13 September 2006 that he wrote that he was unfamiliar with the specific details of Epstein’s donation and stood by his 1979 open letter on accepting controversial gifts. It had reported that he could not be reached on 31 July 2006 and did not respond to requests for comment that week. Harvard’s 2020 report repeats the Crimson’s account of his email (p. 9).
 
@@ -46,16 +45,14 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as B-27 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as B-27 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row B-27) The Crimson reported on 13 September 2006 that a Harvard spokesman said the University “is not considering returning this gift”, and that the interim president, Derek Bok, wrote that he was unfamiliar with the details of the donation and stood by a 1979 open letter on accepting controversial gifts. It had reported on 31 July 2006 that he could not be reached and on 4 August 2006 that he did not respond to requests for comment.
    - The site classes this as: “Documented activity”.
    - It adds this caveat: The spokesman is not named. No request by anyone that Harvard return the gift is recorded in the sources read; a 2019 Crimson article says the University “refused to return” it (B-22). In December 2018 a University spokesperson declined to comment on questions about Epstein, including whether Harvard planned to return the donation. Harvard’s 2020 report repeats the spokesman’s statement and Mr Bok’s email as the Crimson reported them (p. 9).
    - Sources: Harvard To Keep Epstein Gift (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/9/13/harvard-to-keep-epstein-gift-after/; Billionaire Harvard Donor Arrested For Soliciting Prostitutes (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/7/31/billionaire-harvard-donor-arrested-for-soliciting/; Donor Charged With Soliciting Sex from Women (The Harvard Crimson, 2006) https://www.thecrimson.com/article/2006/8/4/donor-charged-with-soliciting-sex-from/; Billionaire and Convicted Sex Offender Jeffrey Epstein Boasts Deep, Longstanding Ties to Harvard (The Harvard Crimson, 2018) https://www.thecrimson.com/article/2018/12/3/epstein-harvard-ties/; ‘I Profoundly Regret Harvard's Past Association With Him’: Bacow Announces Univ. Will Donate Unspent Epstein Gifts (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/harvard-reviews-epstein-gifts/; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-The matters above are set out on: https://harvard-public-record.vercel.app/before-2008/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/before-2008/
 
 ## What I am asking
 
@@ -76,7 +73,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

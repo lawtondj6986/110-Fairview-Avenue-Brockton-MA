@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#ito, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#ito, summarizes the record as follows:
 
 > MIT’s news release says the review found that Epstein’s nine campus visits and all his gifts after the conviction were driven by Mr Ito or by Seth Lloyd, and that the Media Lab received $525,000. The same release says the review found that three MIT vice presidents learned in 2013 of Epstein’s donations to the Media Lab and of his status as a convicted sex offender, and that they approved later gifts under an informal framework (row M-03). MIT’s president wrote on 7 September 2019 that he had resigned “as Director of the Media Lab and as a professor and employee of the Institute.” The Crimson reported in January 2020 that he “also left his role at Harvard as a visiting professor”, and in April 2020 that he “stepped down as a visiting professor at Harvard”. The Tech reported on 19 February 2026, from what it calls “Epstein Library documents”, that he and MIT’s Buddhist chaplain corresponded with Epstein from 2015 to 2017 about donations to a Buddhist nonprofit the chaplain founded (row M-12).
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-02 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as M-02 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row M-02) MIT’s news release says nine of Epstein’s ten gifts to MIT were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
    - The site classes this as: “Documented activity”.
@@ -98,9 +97,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: His own words, as the two outlets quoted them. The omission in the second quotation is The Tech’s; neither the email nor a recording of the meeting was read. The Tech wrote on 21 August 2019 that he and a colleague “declined The Tech’s requests for further comment”, and on 7 September 2019 that he “did not immediately respond to The Tech’s request for comment”. MIT Technology Review wrote on 7 September 2019 that he, a development official and MIT “did not immediately respond to direct requests for comment”. His account of how the decision was made is at M-32.
    - Sources: Article of 5 September 2019 reporting a meeting at the MIT Media Lab on 4 September 2019 (headline not reproduced) (MIT Technology Review, 2019); Media Lab Director Joi Ito resigns after efforts to hide his ties with Epstein are revealed (The Tech (MIT), 2019) https://thetech.com/2019/09/07/joi-ito-resigns; Two academics to leave Media Lab over Epstein ties (The Tech (MIT), 2019) https://thetech.com/2019/08/21/academics-leave-media-lab-epstein-ties; Joi Ito, director of MIT Media Lab, resigns over ties to Jeffrey Epstein (MIT Technology Review, 2019) https://www.technologyreview.com/2019/09/07/133122/joi-ito-mit-media-lab-resignation-jeffrey-epstein-sex-abuse-donation/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/harvard-and-mit/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/harvard-and-mit/
 
 ## What I am asking
 
@@ -121,7 +118,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Goodwin Procter. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+The site refers to Goodwin Procter. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#goodwin-procter, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#goodwin-procter, summarizes the record as follows:
 
 > MIT’s president wrote on 9 September 2019 that MIT had retained the firm “to perform a thorough investigation of the facts surrounding Jeffrey Epstein’s interactions with MIT.” This site read MIT’s news release about the firm’s report, not the report itself. The Tech reported that at MIT’s faculty meeting of 18 September 2019 faculty members “raised concerns about previous close connections between MIT and the firm Goodwin Procter”; it gave no detail of them (row M-30). A reported concern is not a finding. MIT wrote in its FAQ of 10 January 2020 that the firm “has worked with the Institute in the past” and “has extensive experience conducting internal investigations at academic institutions”, and that this background “allowed the firm to get up to speed quickly as it began its review.” The same answer says that soon afterwards the Executive Committee of the MIT Corporation engaged a second law firm, Paul Weiss, which had “no prior relationship with MIT”, and that the Committee felt that firm’s “independence from the Institute was valuable.”
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-01 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as M-01 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row M-01) MIT’s news release says the 2020 review found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, the earliest being $100,000 in 2002.
    - The site classes this as: “Documented activity”.
@@ -83,9 +82,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: MIT’s own statement about the review it commissioned; the report itself was not read. Harvard’s 2020 report counts more than 40 individuals interviewed and more than 250,000 pages of documents. One counts pages and the other emails and documents, so the two are not like for like.
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Jeffrey Epstein and MIT: FAQs (MIT News, 2020) https://news.mit.edu/2020/faq-fact-finding-report-jeffrey-epstein-0110; Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 
 ## What I am asking
 
@@ -106,7 +103,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

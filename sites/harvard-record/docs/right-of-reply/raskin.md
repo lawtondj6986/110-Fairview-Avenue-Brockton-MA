@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#raskin, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#raskin, summarizes the record as follows:
 
 > He asserted that Harvard’s earlier reviews were incomplete and requested records by 1 July 2026.
 
@@ -42,7 +41,7 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-20 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as H-20 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row H-20) In a letter of 17 June 2026 the ranking Democrat on the House Judiciary Committee asserted that Harvard’s earlier investigations were incomplete and asked Harvard for seven categories of records, including any review reports, by 1 July 2026.
    - The site classes this as: “Documented activity”.
@@ -69,9 +68,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: An assertion in a minority member’s letters to other universities, not a finding of the committee. Each institution is named once in each letter, in that list, with no figure, no date and no allegation specific to either; the list continues with other colleges. The sentence is the one quoted at H-53. His letter of 17 June 2026 to Harvard (H-20) does not name MIT. No response by Harvard or MIT to the January letters was found in the sources read.
    - Sources: Letter to the President of New York University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-01-14-raskin-to-mills-nyu-re-epstein.pdf; Letter to the Acting President of Columbia University (U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin, 2026) https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-01-14-raskin-to-shipman-columbia-re-epstein_0.pdf
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/harvard-and-mit/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/harvard-and-mit/
 
 ## What I am asking
 
@@ -92,7 +89,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Foley Hoag. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+The site refers to Foley Hoag. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#foley-hoag, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#foley-hoag, summarizes the record as follows:
 
 > The report’s title page lists a lawyer of the firm as one of its three authors, and the Crimson and the FAS Dean’s letter identify it as the outside counsel. The Crimson reported after its interview with President Bacow on 7 October 2019 that the University had hired the firm to help with the review, and quoted him as calling it “one of the more prominent firms in Boston”.
 
@@ -42,7 +41,7 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-03 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as H-03 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row H-03) The 2020 review was conducted by Harvard’s Vice President and General Counsel, Diane E. Lopez, with one attorney from her office and outside counsel from the firm Foley Hoag. The report’s title page lists the three as its authors.
    - The site classes this as: “Official finding”.
@@ -59,9 +58,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The page count is of the copy read. Consistent with the General Counsel’s statement that she worked with one attorney from her office and outside counsel (H-03). Report, p. 1.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Jeffrey Epstein’s Harvard ties were extensive, new report reveals (The Boston Globe, 2020) https://www.bostonglobe.com/2020/05/01/metro/jeffrey-epsteins-harvard-ties-were-extensive-new-report-reveals/; Jeffrey Epstein helped broker a major gift for Larry Summers’ wife. She said it ‘changed everything’ for her at Harvard. (The Boston Globe, 2025) https://www.bostonglobe.com/2025/11/18/metro/epstein-summers-wife-emails-harvard/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-reviews/
 
 ## What I am asking
 
@@ -82,7 +79,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

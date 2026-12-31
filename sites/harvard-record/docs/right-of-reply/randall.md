@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#randall, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#randall, summarizes the record as follows:
 
 > The Crimson reported emails, calls and meetings over nearly a decade, continuing after 2008, and that documents indicate a brief visit to Epstein’s island and a flight on his aircraft on 30 November 2014. The Crimson noted that her statement did not address the 2014 flight.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as N-18 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as N-18 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row N-18) The Crimson reported on 1 February 2026, from the Justice Department release, that Professor Lisa Randall’s contact with Epstein spanned nearly a decade and continued after 2008, and that documents indicate a brief visit to his island and a flight on his aircraft on 30 November 2014; she said she deeply regrets maintaining contact.
    - The site classes this as: “Documented activity”.
@@ -58,9 +57,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: No findings from the review appear in the sources checked.
    - Sources: Harvard To Launch New Investigation Into Epstein’s Ties to Summers, Other University Affiliates (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/19/harvard-opens-investigation-into-summers-epstein/; Harvard Expands Epstein Probe to Include Donors, Faculty Named in New Justice Department Records (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/2/11/harvard-expands-epstein-probe/; House Lawmakers Seek Summers, Dershowitz Testimony Over Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/document-releases/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 
@@ -81,7 +78,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

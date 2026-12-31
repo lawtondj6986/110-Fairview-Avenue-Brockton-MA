@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#wexner, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#wexner, summarizes the record as follows:
 
 > Epstein was his financial adviser; he has said that he ended the relationship in 2007. The Crimson and CNN report that internal FBI documents of 2019 list him as a “co-conspirator” (in one, by CNN’s account, a “secondary” one) and that one notes “There is limited evidence regarding his involvement.”; he has not been charged with any crime, and a spokesperson told CNN he was told in 2019 that he “was neither a co-conspirator nor target in any respect”. An internal FBI label is not a charge or a finding. Harvard declined in June 2026 to remove his name from the building, citing legal obligations. Inside Higher Ed reported in August 2026 that he had stepped down as chair of the Ohio State University Wexner Medical Center board, remaining as chair emeritus, and reported on 9 November 2026 that Ohio State’s interim provost had declined to open a fuller review, which a university committee had recommended, of matters raised in requests to remove his name, writing that he “has denied these allegations, including under oath”; that was the position as of that date. The Associated Press, in a report on that decision which AOL carried on 6 November 2026, wrote: “Both Ohio State and Harvard have said they could revisit the naming issue if additional information arises about Wexner.” The Associated Press gives no source or date for Harvard’s statement, and the dean’s message of 17 June 2026, as the Kennedy School published it, does not contain such a statement. Harvard Hillel’s executive director said in September 2019, as the Crimson reported, that the leading gift for Hillel’s building was donated by him and his wife and that Epstein facilitated it.
 
@@ -50,7 +49,7 @@ Separately, under the heading “An untested account (Maxwell interview, 2025)�
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as B-09 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as B-09 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row B-09) The Crimson reported in 2019 a statement by Harvard Hillel’s executive director that the naming gift for Hillel’s building was donated by Leslie Wexner and his wife, that Epstein facilitated it and did not contribute to it, and that Epstein himself gave $50,000 at a Hillel fundraising dinner in 1991; in 2026 it reported that in 1991 Epstein arranged a $2 million donation from Mr Wexner for the building’s construction.
    - The site classes this as: “Documented activity”.
@@ -212,9 +211,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The Associated Press’s statement. It gives no source or date for Harvard’s statement, and the dean’s message of 17 June 2026, as the Kennedy School published it, does not contain such a statement. It wrote in the same report: “A spokesperson for Wexner declined comment.” Inside Higher Ed’s report of the same Ohio State decision is set out at P-22. The date is the date AOL posted the report; the Associated Press’s own page was not read.
    - Source: Wexner name to remain on Ohio State buildings despite Epstein-driven protests (Associated Press, 2026) https://www.aol.com/articles/wexner-name-remain-ohio-state-210009000.html
 
-The matters above are set out on: https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/ghislaine-maxwell/, https://harvard-public-record.vercel.app/harvard-reviews/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/donors-and-community/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/ghislaine-maxwell/, https://www.harvarduniversityalumni.com/harvard-reviews/
 
 ## What I am asking
 
@@ -235,7 +232,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

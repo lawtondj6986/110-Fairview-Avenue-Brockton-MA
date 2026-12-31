@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#lloyd, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#lloyd, summarizes the record as follows:
 
 > MIT’s review recorded $225,000 in gifts after the conviction and concluded, in the report’s words as MIT’s news release quotes them, that he “purposefully decided not to alert the Institute to Epstein’s criminal record” in 2012; he disputed the finding, as set out under his response. MIT’s release says the review also found that he received a personal gift of $60,000 from Epstein in 2005 or 2006, which he acknowledged was deposited into a personal bank account and not reported to MIT; the faculty panel found no violation over it. A majority of a faculty panel found two policy violations over the 2012 gifts. In December 2020 the Provost imposed five years of restrictions and required professional-conduct training before he resumed teaching. He was placed on leave on 10 January 2020, and The Tech reported in February 2020 that the head of the physics department had suspended his secondary appointment in physics. The Tech reported on 10 February 2026 that “he retains tenure and has continued to teach” and “has taught or co-taught classes every semester since spring 2022.”
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-02 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as M-02 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row M-02) MIT’s news release says nine of Epstein’s ten gifts to MIT were made after the 2008 conviction; they included $525,000 to the Media Lab and $225,000 to support Professor Seth Lloyd’s work.
    - The site classes this as: “Documented activity”.
@@ -98,9 +97,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The review’s findings are read from MIT’s news release, not from the report itself. Professor Lloyd’s reply is read through The Tech and Inside Higher Ed and is set out at M-10: he also wrote that MIT knew the donor was Epstein and approved the donation with that knowledge, that the accusation that he accepted money from Epstein was true, and that he stood by his apology. Of the personal gift, The Tech reported that he wrote that, because it preceded Epstein’s 2008 conviction, “accepting an unrestricted personal grant from him for performing scientific research was unproblematic” at the time. The release says he acknowledged that the gift was deposited into a personal bank account. The later faculty panel found no violation over the 2005–2006 gift and did not find that he sought to conceal the donor’s name; a majority found that he violated two MIT policies in connection with the 2012 donations (M-09).
    - Sources: MIT releases results of fact-finding on engagements with Jeffrey Epstein (MIT News Office, 2020) https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110; Seth Lloyd denies he hid Epstein’s identity from MIT, says he followed MIT policies (The Tech (MIT), 2020) https://thetech.com/2020/01/23/seth-lloyd-report-comments; Seth Lloyd Pushes Back on MIT’s Epstein Report (Inside Higher Ed, 2020) https://www.insidehighered.com/quicktakes/2020/01/20/seth-lloyd-pushes-back-mits-epstein-report; Decision on Professor Seth Lloyd (MIT, Office of the Provost, 2020) https://orgchart.mit.edu/letters/decision-professor-seth-lloyd
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/
 
 ## What I am asking
 
@@ -121,7 +118,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

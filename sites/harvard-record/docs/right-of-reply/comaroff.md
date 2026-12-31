@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#comaroff, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#comaroff, summarizes the record as follows:
 
 > Harvard said reviews found that he engaged in verbal conduct violating its sexual harassment and professional conduct policies, and sanctioned him in January 2022. The Crimson reported that he retired on 30 June 2024 and had not been granted emeritus status; a Faculty spokesperson declined to comment on the status.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as S-11 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as S-11 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row S-11) On 20 January 2022 Harvard sanctioned John Comaroff, including unpaid leave for the spring semester, after reviews found verbal conduct violating its policies. He said: “I categorically deny all the accusations against me”.
    - The site classes this as: “Documented activity”.
@@ -68,9 +67,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: His lawyers’ statements, recorded as what they said. The press release was not read, and the second statement is their description of Harvard’s investigations, not Harvard’s. Harvard’s announced finding is at S-11. He was not a party to the lawsuit, which was settled in August 2024 (S-12). No source read reports any connection between him and Jeffrey Epstein.
    - Sources: 38 Harvard Faculty Sign Open Letter Questioning Results of Misconduct Investigations into Prof. John Comaroff (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/2/4/comaroff-sanctions-open-letter/; More than a Quarter of Surveyed Faculty Know Someone in their Department Who Experienced Sexual Harassment (The Harvard Crimson, 2022) https://www.thecrimson.com/article/2022/5/16/faculty-survey-sexual-harassment/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/campus-safety/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/campus-safety/
 
 ## What I am asking
 
@@ -91,7 +88,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

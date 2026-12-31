@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Debra and Leon Black Family Foundation. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+The site refers to Debra and Leon Black Family Foundation. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#debra-and-leon-black-family-foundation, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#debra-and-leon-black-family-foundation, summarizes the record as follows:
 
 > On 18 October 2018 Harvard Kennedy School announced a $7.5 million gift from the foundation for fellowships for U.S. veterans and active duty military members.
 
@@ -42,7 +41,7 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as D-06 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as D-06 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row D-06) Harvard Kennedy School’s announcement of the Debra and Leon Black Family Foundation’s 2018 gift of $7.5 million for military and veteran fellowships does not mention Epstein.
    - The site classes this as: “Nothing on record”.
@@ -74,9 +73,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The cover letter does not name the donor; the report does. The report prints the donor’s representative’s statement that the gifts were made by the donor and that none of the funds were provided by Epstein, and says its review did not reveal any evidence to the contrary (D-04). Report, pp. 14 to 15.
    - Sources: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf; Report Regarding Jeffrey Epstein’s Connections to Harvard (Harvard University, Office of the President, 2020) https://www.harvard.edu/president/news/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard; Harvard Reports Jeffrey Epstein Gifts (Harvard Magazine, 2020) https://www.harvardmagazine.com/2020/05/harvard-report-jeffrey-epstein-gifts
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donor-pathways/
 
 ## What I am asking
 
@@ -97,7 +94,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

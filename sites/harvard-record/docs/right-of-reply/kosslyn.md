@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#kosslyn, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#kosslyn, summarizes the record as follows:
 
 > Harvard’s 2020 report found that he recommended Epstein’s admission as a Visiting Fellow, that Epstein had given $200,000 to support his work in two gifts of 1998 and 2002, and that the application form did not require him to disclose that (pp. 3, 5 and 26). It says he acknowledged that Epstein was not qualified to conduct aspects of the research his proposal outlined (p. 6), and that the Graduate School of Arts and Sciences approved a second year; the file does not state whether he provided a recommendation for it (p. 8). It quotes an email of November 2008 in which he, then Divisional Dean for Social Sciences, relayed that President Faust was opposed to taking Epstein’s money (pp. 10 to 11). The Crimson reports that he was among the faculty guests at a dinner on 2 December 2003 that Epstein attended, and that in an October 2005 email chain he wrote that he saw Epstein “as a prospect for lots of things”; it does not say whether he was asked about the email. The Crimson reported in February 2003 that he “has also received research money from Epstein” and quoted him as writing that Epstein was “one of the most intellectual people I’ve ever met”. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by the House Oversight Committee. The report says he recalled that Epstein “was barely ever around” during the fellowship (p. 8). Harvard Magazine wrote that he left Harvard’s faculty in 2011.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-08 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as H-08 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row H-08) The 2020 review found that Dr. Stephen Kosslyn, then chair of the Psychology Department, recommended Epstein’s admission as a Visiting Fellow in 2005, that Epstein had given $200,000 to support his work, that the application form did not require him to disclose that, and that Epstein lacked the usual academic qualifications.
    - The site classes this as: “Official finding”.
@@ -118,9 +117,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The Crimson’s own sentence; it does not quote any of them or say when or where they did so. Mr Rosovsky died in 2022.
    - Source: Prominent Harvard Affiliates Sent Birthday Letters to Jeffrey Epstein, WSJ Reports (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/7/19/harvard-affiliates-epstein-album/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/document-releases/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 
@@ -141,7 +138,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

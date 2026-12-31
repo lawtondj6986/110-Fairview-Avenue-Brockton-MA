@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#lee, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#lee, summarizes the record as follows:
 
 > He was asked to carry the new gift procedures into development practice and co-signed the reply to student groups. Harvard Magazine quoted him in 2020 on the new gift policy’s rule about donors with a family member applying for admission. In an interview that the Harvard Gazette printed under the date 30 June 2020 he said the University was “in conversations across the Schools” about training for those involved in fundraising and was “developing new processes around data governance”. President Bacow said in May 2021 that fundraising deans across the schools now report to the holder of his office. Harvard’s 2020 report says President Bacow had already directed the leaders of the development staff of most Harvard schools to have a reporting relationship to him (p. 24).
 
@@ -42,7 +41,7 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-11 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as H-11 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row H-11) Harvard released a gift policy guide in mid-2020; seven student groups criticized it on 13 July 2020 and the Provost and Vice President replied on 7 August 2020 that the Gift Policy Committee’s membership must remain confidential.
    - The site classes this as: “Documented activity”.
@@ -69,9 +68,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: His statements of what was under way in June 2020, in the University’s own news publication; not a record of what was completed. The words in square brackets are the Gazette’s. The interview does not mention Jeffrey Epstein or the report of May 2020.
    - Source: The changing ecosystem of philanthropy (Harvard Gazette, 2020) https://news.harvard.edu/gazette/story/2020/06/alan-garber-and-brian-lee-discuss-the-universitys-gift-policy
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-reviews/
 
 ## What I am asking
 
@@ -92,7 +89,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

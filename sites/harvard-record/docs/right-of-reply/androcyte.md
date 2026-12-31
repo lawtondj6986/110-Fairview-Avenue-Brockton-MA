@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Androcyte. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+The site refers to Androcyte. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#androcyte, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#androcyte, summarizes the record as follows:
 
 > CNN reports emails discussing possible investments through Georgarage in three businesses, of which this was one.
 
@@ -46,16 +45,14 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as G-18 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as G-18 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row G-18) CNN found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed for the investment company.
    - The site classes this as: “Nothing on record”.
    - It adds this caveat: CNN’s statement about the released files. eGenesis said it received no funding from Georgarage or Epstein. Androcyte’s founder said he rejected Epstein’s proposal.
    - Source: How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-medical-school/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-medical-school/
 
 ## What I am asking
 
@@ -76,7 +73,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

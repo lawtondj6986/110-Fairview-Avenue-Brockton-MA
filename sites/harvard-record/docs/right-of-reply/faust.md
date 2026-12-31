@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#faust, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#faust, summarizes the record as follows:
 
 > Harvard’s 2020 report says that after she took office, and no later than November 2008, she learned that Epstein planned another donation and, after being briefed about him, concluded that Harvard should no longer accept gifts from him; it says: “President Faust’s decision was unequivocal” (p. 10). The cover letter dates the decision to 2008.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as F-03 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as F-03 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row F-03) Harvard’s 2020 report found that Harvard accepted no gifts from Epstein after his 2008 conviction. It says that after taking office on 1 July 2007 President Drew Faust decided that Harvard should no longer accept gifts from him, and that records indicate the decision was made no later than November 2008.
    - The site classes this as: “Official finding”.
@@ -78,9 +77,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The report gives as an example an email of January 2010 that, it says, describes him as “trying to figure out a way to have Jeffrey Epstein give PED funds.” It does not say who wrote the email; the words are the writer’s, not his (p. 11). The report says that in March 2014 the chair of the Mathematics Department told Professor Nowak that “there is a temporary hold on contributions from Jeffrey Epstein, although I hope it will be lifted by summer.” It says: “We have found no evidence that Harvard did, in fact, consider lifting its ban on Epstein’s donating to Harvard”. It says he never spoke directly to President Faust about the issue, and that he asked again in December 2014. The report explains that the Program had used Epstein’s unrestricted 2003 gift to pay rent on its offices and needed a gift that could be used for rent (p. 13). Report, pp. 11 to 12.
    - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/before-2008/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/
 
 ## What I am asking
 
@@ -101,7 +98,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

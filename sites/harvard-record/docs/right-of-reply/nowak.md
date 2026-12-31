@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#nowak, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#nowak, summarizes the record as follows:
 
 > Harvard’s 2020 report, read in full, says that before 2017 he had authorised the Program to give Epstein and his assistants proximity cards (p. 19); that he approved the requests of Epstein’s publicist to post links and a page about Epstein on the Program’s website (pp. 4 and 21 to 23); that he “was aware of Epstein’s status as a registered sex offender” (p. 26); and that he and the Program’s Chief Administrative Officer “provided false information to the Templeton Foundation about the actual source of the ‘additional funding’ the foundation required” (p. 17). The report referred these matters to the Faculty of Arts and Sciences to decide whether further action should be taken (pp. 26 to 27). In March 2021 the Faculty of Arts and Sciences found that his actions violated several Faculty and Harvard policies, including on professional conduct, campus access and requests for endorsements, and imposed two-year restrictions. The Crimson reported that these were lifted in March 2023 and that the findings were not overturned. He was placed on paid leave again on 25 February 2026 pending a formal investigation. The Boston Globe reported the same day, in its own words, that a Harvard spokesperson said the investigation “would follow established procedures for misconduct investigations, which allow professors to make a formal response to allegations.” Inside Higher Ed reported on 10 March 2026 that the University would arrange for another professor to teach his one spring-term class. A Crimson article of 9 October 2026 described the leave as “pending an investigation into his Epstein ties”. No outcome had been reported in the sources searched to 27 December 2026 (latest report: 9 October 2026). An investigation is not a finding. The Crimson reported on 25 February 2026 that he “made contact with Epstein at least 150 times after his conviction”, that a record of Epstein’s schedule shows the two met in Boston as late as May 2019, and that he visited Epstein’s properties; he did not immediately respond to its request for comment. CNN reported that a will dated 8 August 2019 left him $5 million; his statement on the bequest is under his response. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by the House Oversight Committee.  In 2003 he told the Crimson there were “not any disadvantages to associating with him”. The Crimson reported in 2003 a figure of $500,000 in earlier funding from Epstein, attributed in February to New York Magazine and in May to him. The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met him and other academics in March 2015; the Journal’s report was not read, and the Crimson wrote that a participant confirmed to it that the meeting took place at his Harvard office (row A-20). The Crimson wrote on 7 February 2003, in an article about Epstein’s gift, that Epstein “introduced Nowak to President Bill Clinton” (row C-10). The Boston Globe reported on 12 September 2019 that “a number of scholarly papers published between 2006 and 2008” carry an acknowledgment that the Program “is sponsored by Jeffrey Epstein”; it does not list them or say how many (row F-14). The Crimson reported on 2 April 2026 that a Romanian university said it was reviewing its 2010 decision to award him an honorary doctorate and had found no record of a formal relationship with the Program; a review is not a finding (row R-18). The Boston Globe’s article of 12 September 2019 also reported that a Harvard website giving the schedule of Professor George Church’s laboratory “lists a meeting with Epstein in Nowak’s office”, in a sentence whose only date is “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who else was to attend it or on what date (row G-27). A footnote of the 2020 report says he permitted a researcher whose primary affiliation from 2014 to 2016 was with MIT’s Media Lab to have access to the Program’s offices from 2014 to 2019; the report states no conclusion about the researcher, whom this site does not name (row J-01).
 
@@ -50,7 +49,7 @@ Separately, under the heading “An untested account (Maxwell interview, 2025)�
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as F-02 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as F-02 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row F-02) Epstein made a gift of $6.5 million in 2003 to help create the Program for Evolutionary Dynamics, directed by Professor Martin Nowak.
    - The site classes this as: “Official finding”.
@@ -377,9 +376,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: An institution’s own report, citing the other institution’s report; “We understand” are its words. The footnote says the researcher “did not respond to our voice mail or email asking to speak with him”, and the report states no conclusion about him. News reports about the researcher later than the report were not read for this site, so any statement he has since made is not recorded here. Two articles in The Tech of February 2026 that were read mention him and record no statement by him; nothing about him is taken from them. The footnote says Epstein introduced him to Professor Nowak in 2014, that the Program’s website listed him as a research scientist from 2014 until 2019, that Professor Nowak continued to give him access to office space at the Program, “which he used intermittently”, that he “often met with Epstein at PED when Epstein visited”, and that the Program has no record of his executing a Visitor Participation Agreement. The reviewers wrote that they “were unable to determine whether Epstein provided financial support” to him after he left MIT, and noted that at least two papers he published after he left MIT included acknowledgments of support from Epstein and the Program. The footnote is the only place where Harvard’s report mentions MIT. MIT’s report was not read for this site. The report prints the researcher’s surname; this site does not, and the square brackets mark where it stands. Report, p. 20, footnote 14.
    - Source: Report Concerning Jeffrey E. Epstein’s Connections to Harvard University (Harvard University, Office of the General Counsel, 2020) https://ogc.harvard.edu/sites/g/files/omnuum12481/files/ogc/files/report_concerning_jeffrey_e._epsteins_connections_to_harvard_university.pdf
 
-The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/ghislaine-maxwell/, https://harvard-public-record.vercel.app/clintons-and-harvard/, https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/harvard-and-mit/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/ghislaine-maxwell/, https://www.harvarduniversityalumni.com/clintons-and-harvard/, https://www.harvarduniversityalumni.com/harvard-medical-school/, https://www.harvarduniversityalumni.com/harvard-and-mit/
 
 ## What I am asking
 
@@ -400,7 +397,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

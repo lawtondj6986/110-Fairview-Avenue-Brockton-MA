@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#church, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#church, summarizes the record as follows:
 
 > STAT reports a 2005 to 2007 donation to his lab and his 2019 apology. He told STAT in 2019 that he met Epstein in 2006, confirmed six phone calls and meetings with him in 2014, and said he met him “several times” in each year after that. Harvard’s 2020 report says in a footnote that Epstein “had previously provided gifts totaling $686,000 to support Professor Church’s work” (p. 13). It found that between 2010 and 2015 donors whom Epstein introduced to him provided $2 million to support his work, and says the donors denied that Epstein directed their donations (p. 3). It says Epstein’s accountant, rather than the donor, notified Medical School development staff of the intended gift (p. 15). CNN reports 2014 emails about an investment company and found no evidence in the released files that Epstein ultimately invested in any of the three companies discussed for it. STAT reports a 2013 dispute over Epstein’s sample in his lab. In the excerpt of STAT’s 2026 article that the Globe published, STAT reported that he said he had been made aware of Epstein’s crimes at the time of the 2008 conviction and had been influenced by colleagues who downplayed their severity; STAT wrote, of the 2013 dispute, that its interviews and emails “suggest Church learned more details about Epstein’s activities at that time than he has previously acknowledged”, and that files “show Church received funding from Epstein or through his associates in the years immediately following the blowup” of 2013. The wording and the hedges are STAT’s. On the funding, that is STAT’s description, read in the part of the article STAT shows without a subscription and in the Globe’s excerpt; the rest was not read. Neither text gives an amount, a date, a payer or a document, the part read does not say whether this is the $2 million from introduced donors that Harvard’s report records, Harvard’s report found no gift from Epstein himself after 2008, and the excerpt records no response from him on the funding point in particular. Second-hand, as relayed by the Crimson from Bloomberg News: an itemised budget found in Epstein’s email, described alongside a 2006 email about funding the project, showed plans to spend $1 million on the Personal Genome Project; neither the email nor Bloomberg’s article was read. The Boston Globe reported on 12 September 2019 that a Harvard website giving the schedule of his laboratory “lists a meeting with Epstein in Nowak’s office” (Professor Martin Nowak’s), in a sentence whose only date is “as late as 2012”; that is an entry on a schedule, and the Globe does not say that the meeting took place, who else was to attend it or on what date; the website was not seen. The Globe wrote in the same article that he “has apologized for his ties to Epstein”.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as F-06 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as F-06 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row F-06) STAT reported that Epstein made a donation of unrestricted funding to George Church’s laboratory from 2005 to 2007. A footnote of Harvard’s 2020 report says: “Epstein had previously provided gifts totaling $686,000 to support Professor Church’s work.”
    - The site classes this as: “Documented activity”.
@@ -183,9 +182,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: These are the outlets’ statements as of February 2026. They are statements of absence, not findings of innocence or guilt by any authority, and later developments may not be reflected.
    - Sources: Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/; Even More Higher Ed Names in the Epstein Files (Inside Higher Ed, 2026) https://www.insidehighered.com/news/faculty/2026/02/05/even-more-higher-ed-names-epstein-files; How Epstein enlisted Harvard scientists to burnish his reputation — and try to make a profit (CNN, 2026) https://www.cnn.com/2026/02/19/politics/harvard-epstein-donations-influence-exclusive
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-medical-school/, https://harvard-public-record.vercel.app/dna-genetics/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/document-releases/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-medical-school/, https://www.harvarduniversityalumni.com/dna-genetics/, https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 
@@ -206,7 +203,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

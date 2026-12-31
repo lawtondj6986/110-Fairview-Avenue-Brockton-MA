@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#black, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#black, summarizes the record as follows:
 
 > Harvard’s 2020 report lists three gifts from Leon and Debra Black or the Black Family Foundation to support Professor Nowak’s work, of $2 million in November 2011, $4 million in December 2014 and $1 million in October 2015 (p. 13), and refers to his $2 million gift to support Professor Church’s work (p. 15). It says Epstein introduced him to the two professors, and that Epstein’s accountant and other staff “played a role in facilitating the Black donations” (pp. 13 to 15). In a footnote it notes that “public filings indicate that Epstein was a trustee of the Black Foundation through 2012” (p. 15). A congressional letter asserts that Epstein facilitated $7 million in donations from him between 2011 and 2015. The Crimson reported a gift to Elisa New that she wrote Epstein helped broker; the Boston Globe’s article of 18 November 2025 about the gift says that a spokesperson for him declined to comment (row D-13). The Tech reported in February 2026 emails that, in its reading, “appeared to confirm” Epstein’s involvement in a $5 million gift to MIT; the emails were not read for this site. CNN and the Associated Press reported that the House of Representatives held him in contempt of Congress on 16 September 2026 for not complying with House Oversight Committee subpoenas, and that he is suing the committee; contempt of Congress here concerns non-compliance with a subpoena and is not a finding about his dealings with Epstein.
 
@@ -50,7 +49,7 @@ Separately, under the heading “An untested account (Maxwell interview, 2025)�
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as D-04 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as D-04 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row D-04) Harvard’s 2020 report says that Leon Black told the review, through a representative, that after Epstein made introductions he met Professors George Church and Martin Nowak to discuss their research. It prints the representative’s statement, which says: “The gifts made in support of Professor Church’s and Professor Nowak’s research were made by Mr. Black. None of the funds were provided by Mr. Epstein and no attempt was made to conceal the source of these gifts.”
    - The site classes this as: “Official finding”.
@@ -142,9 +141,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: His own account, not a finding. “An isolated incident” is what he says Epstein told him. The statement itself was not read. The committee served two subpoenas on him that day; its chair said this was “a result of refusing to answer specific questions,” and his lawyer called it a “planned political stunt.” What followed is at N-27. CBS News reported in the same article that an attorney for him wrote to a senator in April 2026 that the documents released that year under the Epstein Files Transparency Act “do not contain any credible evidence that Mr. Black was aware of, or involved with, Mr. Epstein’s then-ongoing criminal activities”, and that another of his attorneys had told it the previous December that an internal investigation at Apollo “concluded that Mr. Black paid Epstein for estate planning and tax advice, no more, no less.” It wrote that the investigation was conducted by a law firm and that the investigators wrote “that Black genuinely believed that Epstein was extremely smart, capable, and saved him substantial amounts of money.” The letter and the investigation’s report were not read. Neither article mentions his gifts to Harvard or MIT.
    - Sources: Lawmakers subpoena billionaire Leon Black after contentious interview on Epstein payments (Associated Press, 2026) https://www.aol.com/articles/billionaire-investor-leon-black-set-120441000.html; Billionaire Leon Black subpoenaed to return to House Epstein panel in 3 weeks (CBS News, 2026) https://www.aol.com/articles/billionaire-leon-black-expected-testify-100010000.html
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/ghislaine-maxwell/, https://harvard-public-record.vercel.app/harvard-reviews/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/ghislaine-maxwell/, https://www.harvarduniversityalumni.com/harvard-reviews/
 
 ## What I am asking
 
@@ -165,7 +162,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

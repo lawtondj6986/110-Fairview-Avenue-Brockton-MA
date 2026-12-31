@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#bacow, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#bacow, summarizes the record as follows:
 
 > In a message of 12 September 2019 he wrote that he had asked two weeks earlier for a review of Epstein’s donations, and that he profoundly regretted Harvard’s past association with Epstein. He published the report on 1 May 2020. The Crimson reported that in an interview on 7 October 2019 he said an outside law firm, which it identified as Foley Hoag, was assisting the review, and that he declined to commit to releasing its results, and that on 4 May 2021 he told a faculty meeting that fundraising deans across the schools now report to the Vice President for Alumni Affairs and Development. Harvard Magazine reported that in a conversation in December 2019 he described a review of the gifts policy whose result “is intended by the end of the academic year to be a written policy for the entire community, made public”.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as R-01 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as R-01 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row R-01) On 12 September 2019 Harvard’s President issued a message about Epstein’s relationship with the University. The General Counsel’s letter of May 2020 says that in it he asked for a further review of Epstein’s donations and a review of the circumstances of his appointment as a Visiting Fellow. The President’s own letter of May 2020 says he requested the full review in September, following a partial review of the donations.
    - The site classes this as: “Documented activity”.
@@ -97,9 +96,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: A statement of timing. The clause about an outside law firm describes MIT’s investigation; CNN does not compare it with Harvard’s review. How each was carried out is on the comparison page, from each institution’s own documents.
    - Source: Harvard says it rejected Epstein donations after financier’s guilty plea (CNN, 2019) https://www.cnn.com/2019/09/13/us/harvard-rejected-epstein-donations
 
-The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/harvard-and-mit/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/, https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/harvard-and-mit/
 
 ## What I am asking
 
@@ -120,7 +117,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#comer, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#comer, summarizes the record as follows:
 
 > He said he planned to interview Alan Dershowitz. CNN reported that he issued a 137-page report on the committee’s investigation in November 2026, and that he criticised Leon Black’s lawsuit against the committee. CNN quoted him on 25 February 2026, before the committee’s depositions of Bill and Hillary Clinton: “No one is accusing the Clintons of any wrongdoing,” and “We just have a lot of questions.”
 
@@ -42,7 +41,7 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-22 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as H-22 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row H-22) In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
    - The site classes this as: “Documented activity”.
@@ -79,9 +78,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: Their own statements and the chair’s, recorded as what was said. By “their” Hillary Clinton’s statement refers to Jeffrey Epstein and Ghislaine Maxwell. CNN reported on 24 August 2025 that a spokesperson for Bill Clinton said: “As we have consistently said, the Clintons know nothing about Jeffrey Epstein’s terrible crimes.” The committee’s own transcripts and recordings were not read. The passages used do not concern Harvard.
    - Sources: [Live report of 27 February 2026 on Bill Clinton’s deposition to the House Oversight Committee, cited only for one sentence from his opening statement] (CNN, 2026); [Associated Press report of 26 February 2026 on Hillary Clinton’s deposition to the House Oversight Committee, as carried by the Boston Globe; cited only for her own statement] (The Boston Globe (Associated Press), 2026); [Article of 25 February 2026 about the House Oversight Committee’s depositions of Bill and Hillary Clinton, cited only for one sentence about Hillary Clinton and for a statement by the committee’s chair] (CNN, 2026); [Article of 24 August 2025 about a conference of 2013, cited only for one sentence by a spokesperson for Bill Clinton] (CNN, 2025)
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/clintons-and-harvard/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/clintons-and-harvard/
 
 ## What I am asking
 
@@ -102,7 +99,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

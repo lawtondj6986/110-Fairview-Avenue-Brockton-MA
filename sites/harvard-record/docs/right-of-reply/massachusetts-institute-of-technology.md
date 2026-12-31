@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Massachusetts Institute of Technology. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+The site refers to Massachusetts Institute of Technology. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#massachusetts-institute-of-technology, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#massachusetts-institute-of-technology, summarizes the record as follows:
 
 > MIT’s news release says its 2020 review found ten gifts from Epstein totalling $850,000, nine after his conviction, and nine campus visits. It quotes the review’s report as saying that “Certain Senior Team members, however, made significant mistakes of judgment in deciding to accept Epstein’s post-conviction donations.” Its president pledged in August 2019 to give an equal amount to charity; MIT announced four recipient nonprofits in January 2020 and said in December 2020 that donations totalling $850,000 had been made. Its president at the time, L. Rafael Reif, wrote in September 2019 that he had apparently signed a 2012 letter thanking Epstein for a gift, which he did not recall, and had been present at a senior team meeting where Epstein gifts were discussed; he wrote that “we could and should have asked more questions about Jeffrey Epstein”, and: “I take responsibility for those errors.” The Tech reported that its president in 2026, Sally Kornbluth, said on 11 February 2026 that the administration was not then running an internal investigation into the files released in 2026.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-01 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as M-01 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row M-01) MIT’s news release says the 2020 review found that Epstein made ten gifts to MIT totalling $850,000 between 2002 and 2017, the earliest being $100,000 in 2002.
    - The site classes this as: “Documented activity”.
@@ -263,9 +262,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: Each is one sentence of background in an article about something else. Neither names a person, a dinner, a date or a gift, and neither gives its basis. The Crimson’s words are the second half of a longer sentence. Neither says anything about a relation between the two institutions.
    - Sources: Martin Nowak Placed on Leave a Second Time (Harvard Magazine, 2026) https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein; Epstein’s Birthday Album Includes Notes Apparently Signed by Harvard Faculty, Administrators (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/9/10/epstein-birthday-album/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/harvard-and-mit/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/harvard-and-mit/
 
 ## What I am asking
 
@@ -286,7 +283,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

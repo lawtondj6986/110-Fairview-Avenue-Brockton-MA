@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#gates, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#gates, summarizes the record as follows:
 
 > MIT’s news release says Epstein said in 2014 that he had arranged an anonymous $2 million gift from him. It says the law firm that conducted the review “did not find evidence to support the claim that Epstein arranged for donations to MIT from other wealthy individuals”, and that the review found no evidence that the money was Epstein’s. The Tech reported on 19 February 2026 that released emails “appear to contradict” his representatives’ 2020 statement. That is The Tech’s reading; the emails were not read for this site.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-06 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as M-06 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row M-06) On 19 February 2026 MIT’s student newspaper reported, in its own reading of emails that were not read for this site, that released emails “appear to contradict” a 2020 statement that Bill Gates’s giving to MIT was independent of Epstein and “appeared to confirm” Epstein’s involvement in a $5 million gift from Leon Black’s family foundation, a question the 2020 review had left unresolved.
    - The site classes this as: “Documented activity”.
@@ -68,9 +67,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The statements quoted by ABC News and the Associated Press are general ones about his meetings with Epstein; neither article mentions MIT, Harvard or the gift to the Media Lab. The sentence about a donation to MIT is the Tampa Free Press’s paraphrase, and it does not mention the Media Lab. None of the three presents his words as a reply to The Tech’s report (M-06). ABC News also reported that he said his interactions with Epstein were limited to business and that he never witnessed Epstein commit a crime. The transcript was not read. His spokesperson’s denial that Epstein directed his giving is at M-35.
    - Sources: [Article of 23 June 2026 on the transcript of Bill Gates’s interview with the House Oversight Committee, cited only for his general statement about his meetings with Epstein] (ABC News, 2026); Lawmakers subpoena billionaire Leon Black after contentious interview on Epstein payments (Associated Press, 2026) https://www.aol.com/articles/billionaire-investor-leon-black-set-120441000.html; [Article of 24 June 2026 on the transcript of Bill Gates’s interview with the House Oversight Committee, cited only for what it says he explained about a donation to MIT] (Tampa Free Press, 2026)
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donor-pathways/
 
 ## What I am asking
 
@@ -91,7 +88,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

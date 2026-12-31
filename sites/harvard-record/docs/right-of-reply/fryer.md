@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#fryer, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#fryer, summarizes the record as follows:
 
 > In July 2019 the Dean wrote that Harvard’s Office for Dispute Resolution had concluded that he engaged in unwelcome sexual conduct toward several individuals, creating a hostile work environment. He was placed on administrative leave for two years and his lab was closed. The Crimson reported that he returned to teaching and research in July 2021, barred from advisory or supervisory roles for two further years. No source read says whether that bar ended after the two years.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as S-09 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as S-09 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row S-09) On 10 July 2019 the Dean of the Faculty of Arts and Sciences wrote that Harvard’s Office for Dispute Resolution had concluded that Roland Fryer “engaged in unwelcome sexual conduct toward several individuals, resulting in the creation of a hostile work environment”; he was placed on administrative leave for two years and his lab was closed.
    - The site classes this as: “Official finding”.
@@ -63,9 +62,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The Crimson’s own sentences in two news reports; neither quotes a denial or says when or where it was made. The second sentence goes on to give the Crimson’s own label for the allegations, which is not repeated here, and is followed by: “He did not respond to a request for comment on EdLabs’s closure or his current employment.” Harvard’s finding is at S-09, with his apology of 2021 in its caveat. No source read reports any connection between him and Jeffrey Epstein.
    - Sources: Harvard Places Fryer on Administrative Leave, Levies Sanctions (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/7/10/fryer-administrative-leave/; Harvard Closes Fryer’s Research Lab As Sanctions Take Effect (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/10/5/fryer-edlabs-closes/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/campus-safety/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/campus-safety/
 
 ## What I am asking
 
@@ -86,7 +83,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

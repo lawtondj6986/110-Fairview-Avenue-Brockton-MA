@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#maxwell, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#maxwell, summarizes the record as follows:
 
 > CNN reported that a jury found her guilty on five of six counts on 29 December 2021, including sex trafficking of a minor, and that she was sentenced to 20 years in prison on 28 June 2022. It reported that the Supreme Court declined to hear her appeal on 6 October 2025, and that she filed a habeas petition in December 2025. The Associated Press, as carried by AOL on 25 August 2026, reported that a federal judge rejected the petition. The Associated Press, in its report of her sentencing in June 2022, described her as someone “who denies abusing anyone”. The Deputy Attorney General interviewed her on 24 and 25 July 2025 in what the transcript calls “a proffer”; he told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted; the transcript records no oath. In it she said: “He had a group of scientists that he was very, very friendly with, all centered around Harvard.” The sentence follows directly on the name of a person who has died, whom this site omits, and the transcript does not make clear whether “He” is that person or Epstein. Second-hand, as relayed by the Crimson: a former housekeeper said she “visited the house two or three times, never alone” at a house Epstein rented in Cambridge in the early 1990s.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as X-01 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as X-01 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row X-01) CNN reported that on 29 December 2021 a jury found Ghislaine Maxwell guilty on five of six counts: “Maxwell, 60, was found guilty of five federal charges: sex trafficking of a minor, transporting a minor with the intent to engage in criminal sexual activity and three related counts of conspiracy.”
    - The site classes this as: “Documented activity”.
@@ -178,9 +177,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The Crimson’s reading of the logs, which were not read for this site. The spokesperson’s statement, as the Crimson quotes it, does not mention Maxwell. A listing on a flight is not evidence of wrongdoing. Mr Summers’s flights are at B-16; what Maxwell said about flights in the 2025 interview is at X-12.
    - Source: Summers Visited Epstein’s Island During 2005 Honeymoon (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/21/summers-honeymoon-epstein-island/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/ghislaine-maxwell/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/harvard-and-mit/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/ghislaine-maxwell/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/harvard-and-mit/
 
 ## What I am asking
 
@@ -201,7 +198,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

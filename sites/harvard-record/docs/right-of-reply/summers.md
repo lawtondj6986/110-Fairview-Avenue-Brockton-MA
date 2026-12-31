@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#summers, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#summers, summarizes the record as follows:
 
 > The Crimson reported hundreds of messages between 2013 and 5 July 2019. He went on leave from teaching and from a Kennedy School directorship on 19 November 2025, and on 25 February 2026 Harvard announced his resignation from that directorship and his retirement from his appointments at the end of the academic year. The Crimson wrote on 2 December 2025 that he “has stepped back or been removed from roles” at several outside bodies; the sources read do not say for every role whether he resigned or was removed (ledger rows N-07, N-08, N-10 and N-28). The Crimson reported on 8 April 2026 that a Harvard spokesperson confirmed he would not hold the emeritus title after his retirement. The Crimson reported in February 2003 that Epstein pledged the 2003 gift at a meeting with him two weeks before, and in May 2003 that the two served together on the Trilateral Commission and the Council on Foreign Relations; an unnamed source told the Crimson that he had told Epstein a public donation would be in the best interest of the program. The Crimson reported in 2026, from Harvard contact reports, entries for his presidency that include a lunch with Epstein in September 2003, two dinners at the president’s residence in December 2003 and November 2004, and a flight from New York to Boston on Epstein’s private jet on 15 April 2004. It reported in November 2025, from publicly available flight logs, three flights on Epstein’s aircraft during his presidency and one in September 1998, and his spokesperson confirmed a visit to Epstein’s island during his honeymoon in December 2005; the spokesperson’s words are under his response. The Boston Globe reported in February 2026 that from 2013 Epstein arranged two international consulting projects for him and that one of Epstein’s foundations paid a $14,000 airfare; the Globe wrote that it was “unclear how much Summers stood to make”. The Crimson reported in December 2025 that a will Epstein signed in November 2014 named him as a successor executor, and that court filings indicate he was later removed. On 14 November 2025 the Justice Department asked a federal prosecutor to investigate ties between Epstein and a list of prominent figures, him among them; no outcome is reported in the sources read. On 2 December 2025 the American Economic Association accepted his resignation and banned him from membership for life. CNN and the Crimson reported that Senator Elizabeth Warren urged Harvard on 17 November 2025 to cut ties with him. The Crimson reported on 2 March 2026 that former President Bill Clinton testified to the House Oversight Committee that, in a call in 2001 or 2002, Mr Summers described Epstein to him as an “information hungry person” who had contributed “several million dollars” to brain research (row N-14). The Crimson reported in July 1999 that he had been confirmed as Treasury Secretary, and in November 2001 described him as the University President “who served as Clinton’s secretary of the treasury” (row C-22).
 
@@ -50,7 +49,7 @@ Separately, under the heading “An untested account (Maxwell interview, 2025)�
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-14 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as H-14 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row H-14) The Crimson reported that the 2020 report names Lawrence Summers once and that the contact reports log meetings between him and Epstein in 2003 and 2004; a spokesperson said he was interviewed for the 2020 review and that all his fundraising involving Epstein took place during his presidency, before Epstein’s 2006 arrest.
    - The site classes this as: “Documented activity”.
@@ -250,9 +249,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The Crimson’s reading of the logs, which were not read for this site. The spokesperson’s statement, as the Crimson quotes it, does not mention Maxwell. A listing on a flight is not evidence of wrongdoing. Mr Summers’s flights are at B-16; what Maxwell said about flights in the 2025 interview is at X-12.
    - Source: Summers Visited Epstein’s Island During 2005 Honeymoon (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/11/21/summers-honeymoon-epstein-island/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/ghislaine-maxwell/, https://harvard-public-record.vercel.app/clintons-and-harvard/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/donors-and-community/, https://www.harvarduniversityalumni.com/ghislaine-maxwell/, https://www.harvarduniversityalumni.com/clintons-and-harvard/
 
 ## What I am asking
 
@@ -273,7 +270,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

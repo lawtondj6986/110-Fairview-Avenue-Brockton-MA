@@ -17,8 +17,8 @@ To deploy on Vercel, create a separate project and set its **Root Directory** to
 
 ## Launch
 
-The site has been public at `harvard-public-record.vercel.app` since 23 December 2026. The steps for the domain are in
-`docs/LAUNCH-CHECKLIST.md`.
+The site has been public since 23 December 2026, and at `https://www.harvarduniversityalumni.com` since 31 December 2026.
+The earlier address, `harvard-public-record.vercel.app`, still answers. What remains is in `docs/LAUNCH-CHECKLIST.md`.
 
 ## Known gaps in this edition
 

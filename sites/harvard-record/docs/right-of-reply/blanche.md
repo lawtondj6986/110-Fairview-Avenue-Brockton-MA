@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#blanche, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#blanche, summarizes the record as follows:
 
 > The transcripts record that he interviewed her on 24 and 25 July 2025, told her “you have what’s called immunity”, with exceptions, and warned her that a false statement could be prosecuted.
 
@@ -42,7 +41,7 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as X-04 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as X-04 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row X-04) The Deputy Attorney General interviewed Ghislaine Maxwell on 24 and 25 July 2025, and the Justice Department published redacted transcripts of both days, of 338 pages in all, on a page marked “Updated August 22, 2025”.
    - The site classes this as: “Documented activity”.
@@ -64,9 +63,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: An absence in the transcript, not a finding that no oath was given off the record: the words “oath”, “sworn” and “swear” do not appear in the body of either day. Day 1, pp. 1, 3 and 215; day 2, pp. 216 to 218. On day 2 he said only: “And the same -- the same kind of rules apply.” The appearances pages list no one representing any person she was asked about.
    - Sources: Maxwell Interview Transcript Day 1 (Redacted): interview of Ghislaine Maxwell, 24 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20(Redacted).pdf; Maxwell Interview Transcript Day 2 (Redacted): interview of Ghislaine Maxwell, 25 July 2025 (U.S. Department of Justice, 2025) https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25%20(Redacted).pdf
 
-The matters above are set out on: https://harvard-public-record.vercel.app/ghislaine-maxwell/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/ghislaine-maxwell/
 
 ## What I am asking
 
@@ -87,7 +84,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#farkas, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#farkas, summarizes the record as follows:
 
 > The Crimson reports a business partnership with Epstein in a Virgin Islands marina, nearly 2,000 emails (ledger row P-09), and that they visited each other’s properties and had meetings scheduled as late as April 2019. Petitions in February 2026 asked him to resign as chair and asked Harvard to rename the hall; the New York Times reported in July 2026 that at least 175 people had signed them. The Boston Globe reported that Epstein named him as an alternate executor of a will two years before 2014.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as P-01 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as P-01 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row P-01) On 11 February 2026 a Harvard spokesperson confirmed that the University’s Epstein review would expand to include major donors identified in the Justice Department records; Harvard did not say which donors are covered.
    - The site classes this as: “Documented activity”.
@@ -103,9 +102,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: Their own statements, as the Globe reported them. What the Institute’s chair wrote about the later gifts and about the money given away is at P-11 and P-37.
    - Source: Epstein donated at least $150,000 to theatrical group at Harvard in years before his death, tax filings show (The Boston Globe, 2025) https://www.bostonglobe.com/2025/12/04/metro/jeffrey-epstein-hasty-pudding-harvard/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donors-and-community/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donors-and-community/
 
 ## What I am asking
 
@@ -126,7 +123,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

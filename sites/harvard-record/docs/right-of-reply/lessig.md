@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#lessig, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#lessig, summarizes the record as follows:
 
 > He told the Crimson he felt Professor Nowak had been “scapegoated” by the 2020 report. In an opinion article in the Crimson in April 2021 he wrote that Professor Nowak “is being disciplined because of offenses that are plainly not offenses at all, or that when committed, were not viewed as anything more than simple mistakes.” (row R-17).
 
@@ -42,7 +41,7 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as R-04 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as R-04 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row R-04) The Crimson reported in May 2023 that a department chair had confirmed that Professor Nowak’s advising and research privileges were restored in March 2023; the Crimson later reported that the underlying findings were not overturned.
    - The site classes this as: “Documented activity”.
@@ -54,9 +53,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: One professor’s published argument, in an opinion article. It is not a finding and it is not this site’s view. It rests on his reading of letters and e-mails that were not read for this site, among them the Dean’s notification, and the article records no reply from Harvard. The reports of the March 2021 findings read for this site do not list the grant among those findings; the Boston Globe’s report mentions it only as something Harvard’s 2020 report had found. What Harvard’s 2020 report concluded about the Templeton Foundation, and how it qualified that conclusion, is on the page under “The grant”. The Faculty’s findings of March 2021 are at R-03, and the Crimson reported in 2026 that the underlying findings were not overturned (R-04). What the article says about other people is not used.
    - Source: Epstein at Harvard: We’re Not Finished Yet (The Harvard Crimson, 2021) https://www.thecrimson.com/article/2021/4/14/lessig-epstein-at-harvard/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/
 
 ## What I am asking
 
@@ -77,7 +74,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

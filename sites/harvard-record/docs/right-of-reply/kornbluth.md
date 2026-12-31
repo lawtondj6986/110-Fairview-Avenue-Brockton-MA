@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#kornbluth, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#kornbluth, summarizes the record as follows:
 
 > The Tech reported that she said on 11 February 2026 that the administration was not then running an internal investigation into the newly released files and that it was “premature to say how we’re going to proceed”.
 
@@ -42,7 +41,7 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-11 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as M-11 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row M-11) The Tech reported that MIT’s president, Sally Kornbluth, said in an interview on 11 February 2026 that the Institute’s administration was not then running an internal investigation into the files released in 2026 and was “waiting and seeing”.
    - The site classes this as: “Documented activity”.
@@ -54,9 +53,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The newspaper’s own sentences, not President Kornbluth’s. The article reports her as calling MIT’s 2020 report “thorough”; that word was about MIT’s report only, and she is not reported as saying anything about Harvard. Her statements are at M-11. The sentence about Harvard continues with matters concerning a named person and another university, which are not used; The Tech corrected part of that continuation on 19 February 2026. What Harvard said on 11 February 2026 about widening its review is at P-01.
    - Source: MIT to “monitor” the release of Epstein files before probe decision, President Kornbluth says (The Tech (MIT), 2026) https://thetech.com/2026/02/19/kornbluth-interview-02-11-26
 
-The matters above are set out on: https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/harvard-and-mit/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/harvard-and-mit/
 
 ## What I am asking
 
@@ -77,7 +74,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

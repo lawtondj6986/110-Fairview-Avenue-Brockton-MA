@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Wexner Foundation. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+The site refers to Wexner Foundation. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#wexner-foundation, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#wexner-foundation, summarizes the record as follows:
 
 > It announced in October 2023 that it was ending its 34-year relationship with Harvard over the University’s response to the 7 October 2023 attack on Israel.
 
@@ -46,16 +45,14 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as P-02 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as P-02 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row P-02) Harvard said Leslie Wexner and his wife had committed more than $42 million to Harvard Kennedy School by 2012; the Crimson reported from internal Harvard records that the giving database lists $142,426,095 in gifts from him between December 1989 and September 2024.
    - The site classes this as: “Documented activity”.
    - It adds this caveat: The larger figure comes from internal records obtained by the Crimson; Harvard and a Wexner spokesperson declined to comment. It covers several parts of Harvard, among them the Harvard College Fund (more than $30 million), and the article does not give a full breakdown. The Crimson has worded the $42 million in two ways. Its article of July 2026 calls it “the amount Harvard said he and his wife had committed to the Kennedy School by 2012”. Its article of 9 February 2020 says: “Wexner donated more than $42 million to the Kennedy School before 2012”. The page gives both and does not choose between them. A Harvard Gazette item dated 29 August 2012 words the figure as “the Wexners’ total commitment to the center and HKS”, reached with an additional gift of $3 million that the couple announced that day. A commitment is not a gift. A Crimson article of 12 September 2019 gives a smaller figure: he “has also donated more than $19 million to the Harvard Kennedy School over the years.” That article gives no source and no period for the figure, and records that he did not respond to requests for comment. The three figures come from articles of different dates and are not reconciled here. The Crimson’s article of July 2026 also says that the Wexner Foundation announced in October 2023 that it was ending its 34-year partnership with the University, and that the foundation said it was doing so over Harvard’s response to the attack on Israel of 7 October 2023 and a student group statement about the violence; the article does not report that decision as related to Epstein.
    - Sources: Les Wexner Gave $100 Million More to Harvard Than Previously Known (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/7/17/wexner-donor-records-uncovered/; Article of 9 February 2020 about Leslie Wexner and his company (headline not reproduced) (The Harvard Crimson, 2020) https://www.thecrimson.com/article/2020/2/10/wexner-l-brands/; Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/; Wexners give $3M to HKS’s Center for Public Leadership (Harvard Gazette, 2012) https://news.harvard.edu/gazette/story/newsplus/wexners-give-3m-to-hkss-center-for-public-leadership/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donors-and-community/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donors-and-community/
 
 ## What I am asking
 
@@ -76,7 +73,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

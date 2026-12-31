@@ -1,20 +1,33 @@
 # Launch checklist
 
-State on the morning of 30 December 2026, before the DNS change. A ticked box means the item is done and was confirmed. An unticked box means it
+State on 31 December 2026, after the DNS change: the site is public at `https://www.harvarduniversityalumni.com`. A ticked box means the item is done and was confirmed. An unticked box means it
 is not done, or could not be confirmed; nothing here is ticked on trust. `docs/LAUNCH-RUNBOOK.md` gives the
 same open items as steps in order, and opens with “At noon”: the one short list of what the owner does on the
 day, and the commands the maintainer runs once the owner says “done”.
 
 ## Where things stand
 
-- **The site is public at one address:** `https://harvard-public-record.vercel.app`. The Vercel project
+- **The site is public at `https://www.harvarduniversityalumni.com` since 31 December 2026.** The Vercel project
   `harvard-public-record` builds production from the branch `ccr-d7651432-x1refx`. Every push to that
   branch is built and put live with no step in between. There is no staging copy.
-- **The custom domain is attached but does not resolve to the site.** `www.harvarduniversityalumni.com`
-  and the bare domain (set to redirect to `www`) were added to the Vercel project on 23 December 2026. The
-  DNS records at the registrar still point to the registrar's parking page, so a visitor to the domain
-  sees that page and not the site. The canonical links, the sitemap and `robots.txt` already name the
-  domain.
+- **Confirmed from the maintainer's machine on 31 December 2026 at about 16:05 UTC:** the
+  home page `200` and byte for byte the same as the local build; the bare domain and the `http` address each `308` to
+  `https://www.harvarduniversityalumni.com/`; `/corrections/` `308` to `/about/#corrections`; a made-up address `404`;
+  seven security header lines, among them `strict-transport-security` with `max-age=63072000`; `robots.txt` and the
+  sitemap answering on the domain; the canonical link naming the domain.
+  Certificates for both names were issued through Vercel at about 16:03 UTC. **Not confirmed:** the certificate as
+  a browser sees it (the maintainer's network re-signs connections), and rows 3 to 5, 7 to 10 and 14 to 16 of item
+  (c) and `/contact/` of row 17, which were not run against the domain that day.
+- **The earlier address still answers.** `https://harvard-public-record.vercel.app` shows the site and has no
+  redirect yet, so the site is readable at two addresses. The canonical links, the sitemap and `robots.txt` name
+  the domain.
+- **What remains for the owner:** whether the repository stays public; a corrections address; the Namecheap
+  password (the owner's to keep, and to change if it was shared or typed anywhere on the day); the WHOIS privacy
+  check; a look at the certificate in a browser; later, the redirect of the `vercel.app` address, then Search
+  Console and Bing; the letters. **For the maintainer:** the rows of item (c) not yet run on the domain; the
+  address when it is given; the `askedForResponse` sentence on the day the first letter is sent.
+- **Unchanged on 31 December 2026:** `site.correctionsEmail` is empty; `aiDisclosureApproved` is `false`;
+  `askedForResponse` says no one has been asked; the repository is public.
 - **Decisions the owner took on 23 December 2026:** keep the domain; keep the project name; the publisher
   is a private individual and is not named (the About page says so); no contact address is printed for
   now. `site.correctionsEmail` in `src/config.ts` is empty, and every page, the structured data and the
@@ -59,7 +72,7 @@ day, and the commands the maintainer runs once the owner says “done”.
   carries no HTML entity; a character outside the first-screen fonts is drawn in the site's typeface; the Privacy
   page says “sign-up forms” where it said “forms”. `tests/launch-guards.test.mjs`, three new rules in
   `scripts/check-dist.mjs` and two checks in `scripts/smoke.mjs` hold each of them.
-- **Confirmed on the address that is live today, 30 December 2026 (16:05 to 16:10 UTC):** rows 2 to 11 and 14
+- **Confirmed on the Vercel address before the change, 30 December 2026 (16:05 to 16:10 UTC):** rows 2 to 11 and 14
   to 16 of item (c), run against `https://harvard-public-record.vercel.app`, each gave the expected answer, and
   38 pages (the home page, `/ledger/`, `/sources/`, one source record, `/search/` and 33 others) returned `200`,
   and each matched the build of commit `8530da1` byte for byte. **Not confirmed:** rows 1, 12 and 13, which need
@@ -78,7 +91,7 @@ it and how.
 
 ### First: the repository
 
-- [ ] **Decide whether the repository stays public.** Who: the owner. The GitHub repository that holds this site
+- [ ] **Decide whether the repository stays public.** Who: the owner. Still open on 31 December 2026. The GitHub repository that holds this site
       is public (seen on 30 December 2026), and anyone who finds it can read everything in it. To make it
       private: GitHub → the repository → Settings → General → Danger Zone → Change repository visibility → Private.
       Then the maintainer pushes one small commit and Vercel → Deployments must show it “Ready”: on a free Vercel
@@ -107,7 +120,9 @@ it and how.
 
 ### (a) DNS at the registrar
 
-- [ ] **Point the domain at Vercel.** Who: the owner, signed in at Namecheap, where
+- [x] **Point the domain at Vercel.** Done by the owner on 31 December 2026: both names answered with the site
+      from the maintainer's machine at about 16:05 UTC, and Vercel issued certificates for both at about 16:03 UTC.
+      The steps are kept for the way back. Who: the owner, signed in at Namecheap, where
       `harvarduniversityalumni.com` is held. How (the menu names are Namecheap's as the maintainer knows them, and
       were not looked at on the day): Namecheap → Domain List → `harvarduniversityalumni.com` → Manage → Advanced
       DNS → Host Records.
@@ -135,7 +150,9 @@ it and how.
       type back the ones in your screenshot. The parking page returns,
       usually within an hour. The site stays at `harvard-public-record.vercel.app` throughout, unless you have
       already redirected that address (item (c)); if so, remove that redirect first.
-- [ ] **Do not treat the domain as live until item (c) passes.** Who: the same person.
+- [ ] **Do not treat the domain as live until item (c) passes.** Who: the same person. On 31 December 2026 the
+      owner said the change was done and rows 1, 2, 6 and 11 and `/corrections/` of row 17 passed on the domain;
+      `domainLive` was set to `true` on that. The other rows of item (c) are still to be run.
 
 ### (b) A contact address for corrections and responses
 
@@ -172,7 +189,11 @@ it and how.
       4. Open `/no-such-page/`: the site’s own “not found” page appears.
       5. Search for `Clery`: results appear.
       If you see a parking page or a security warning, wait an hour and try again.
-- [ ] **For the maintainer: run these and compare each answer.** From a Mac or Linux terminal, or Git Bash on
+- [ ] **For the maintainer: run these and compare each answer.** In part on 31 December 2026, at about 16:05 UTC:
+      rows 1, 2, 6 and 11 and `/corrections/` of row 17 gave the expected answer; the `http` address also gave
+      `308` to the `www` address; the home page matched the local build byte for byte. Rows 12 and 13 cannot be
+      judged from the maintainer's machine. Rows 3 to 5, 7 to 10, 14 to 16 and `/contact/` of row 17 were not run
+      against the domain. From a Mac or Linux terminal, or Git Bash on
       Windows; ten minutes. PowerShell and the Command Prompt cannot run them. `curl -sI` prints the response headers only. Header names may print in lower
       case. Copy the commands from the rendered page (GitHub shows it), not from the raw file: there each
       `|` in the table is written with a backslash before it, and the command will not work. Step 3 of
@@ -209,7 +230,7 @@ it and how.
       finished changing: wait and repeat. If any of rows 3 to 9, or rows 14 to 17, differs, `vercel.json` is not being applied as written: tell the
       maintainer before going on. The same commands with `https://harvard-public-record.vercel.app` in
       place of the domain (rows 2 to 11 and 14 to 17) check the address that is live today: that is the second item above.
-- [ ] **Redirect the Vercel address to the domain.** Who: the owner. Only after every row above passes, and
+- [ ] **Redirect the Vercel address to the domain.** Who: the owner. Not done on 31 December 2026: the address still answers with the site. Only after every row above passes, and
       not before: until then the Vercel address is the only one that shows the site. Vercel → project →
       Settings → Domains → `harvard-public-record.vercel.app` → Edit → redirect to
       `www.harvarduniversityalumni.com`, permanent (308). Otherwise the whole site stays readable, and open
@@ -228,7 +249,8 @@ it and how.
 
 ### (d) Switch the letters to the custom domain
 
-- [ ] **Regenerate the right-of-reply drafts for the domain.** Who: the maintainer, after item (c) passes.
+- [x] **Regenerate the right-of-reply drafts for the domain.** Done on 31 December 2026: `domainLive` is `true`,
+      `npm run right-of-reply` wrote 62 drafts and the `grep` below printed 0. Who: the maintainer, after item (c) passes.
       How: set `domainLive: true` in `site` in `src/config.ts`, then `npm run right-of-reply`; afterwards
       `grep -rl 'vercel\.app' docs/right-of-reply | wc -l` must print 0. While the setting is `false` the drafts
       give the preview address and say the site is online there ahead of its launch on its own domain; once it
@@ -363,8 +385,11 @@ can require a login for production. That is the owner's decision.
 - [x] Vercel production branch set to `ccr-d7651432-x1refx` (23 December 2026). Every push builds and
       goes live.
 - [x] Production live at `harvard-public-record.vercel.app` (23 December 2026).
+- [x] The domain shows the site (31 December 2026, about 16:05 UTC, from the maintainer's machine; the evidence is
+      under “Where things stand”). `site.domainLive` is `true`, the update log has an entry of that date, and
+      the right-of-reply drafts give the domain only.
 - [x] `www.harvarduniversityalumni.com` and the bare domain attached to the Vercel project, the bare
-      domain set to redirect to `www` (23 December 2026). DNS is item (a).
+      domain set to redirect to `www` (23 December 2026). DNS, item (a), was done on 31 December 2026.
 - [x] Owner's decisions recorded (23 December 2026): the domain is kept; the project name is kept; the
       publisher is a private individual, not named, and the About page says so; no contact address is
       printed for now.
@@ -450,8 +475,10 @@ asked for:
 - [ ] `npm run prelaunch` passes (checks, full smoke test, strict audit). It cannot pass while item (e) is
       open, because the strict audit fails on a pending source.
 - [ ] Security headers, the trailing-slash redirect, and the caching and `noindex` headers in
-      `vercel.json` are confirmed on the live host. (Item (c).)
-- [ ] The certificate for both names is valid. (Item (c), rows 12 and 13.)
+      `vercel.json` are confirmed on the live host. (Item (c). On 31 December 2026 the seven security header
+      lines were seen on the domain; the other three were not run there.)
+- [ ] The certificate for both names is valid. (Item (c), rows 12 and 13. Issued through Vercel on 31 December
+      2026 at about 16:03 UTC; not seen as a browser sees it.)
 - [ ] The site has been read on a real phone, and navigated with the keyboard only and with a screen
       reader on at least two pages. (Automated checks only so far, among them a scripted keyboard walk of four pages on 28 December: see
       `docs/progress/2026-12-28.md`.)

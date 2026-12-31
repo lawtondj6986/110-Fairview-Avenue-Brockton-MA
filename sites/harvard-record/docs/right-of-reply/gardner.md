@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#gardner, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#gardner, summarizes the record as follows:
 
 > The Crimson reported on 30 September 2025 that he wrote in a statement to it that Epstein had funded some of his research in the 1990s and early 2000s.
 
@@ -46,16 +45,14 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as B-49 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as B-49 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row B-49) The Crimson reported on 30 September 2025 that Howard Gardner, a professor at the Harvard Graduate School of Education, wrote in a statement to it that Epstein had funded some of his research in the 1990s and early 2000s.
    - The site classes this as: “Documented activity”.
    - It adds this caveat: His own account, as the Crimson reported it. The article gives no amount and does not say whether the money was given through Harvard; the sources read do not say whether it is part of the total in Harvard’s 2020 report. He wrote: “Once he had been arrested, I made it clear to him that I could no longer accept any funding but, as a friend and beneficiary of his philanthropy, I tried to be supportive,” and: “Of course, no one I knew (which included dozens of Harvard faculty) had any idea of the nature and extent of Epstein’s crimes, which only became clear in the following years.”
    - Source: Jeffrey Epstein’s Emails Reveal Close Correspondence With Harvard Professors, Bloomberg Reports (The Harvard Crimson, 2025) https://www.thecrimson.com/article/2025/9/30/epstein-harvard-emails-bloomberg/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/before-2008/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/before-2008/
 
 ## What I am asking
 
@@ -76,7 +73,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

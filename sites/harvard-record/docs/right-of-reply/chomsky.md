@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#chomsky, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#chomsky, summarizes the record as follows:
 
 > The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met him, Professor Martin Nowak and “other unidentified academics” in March 2015; the Journal’s report was not read. The Crimson wrote: “The meeting took place at Nowak’s Harvard office at 1 Brattle Square, Chomsky confirmed Tuesday.” It reported that he wrote that the group discussed neuroscience and computer science.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as A-20 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as A-20 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row A-20) The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met Professor Martin Nowak, Noam Chomsky and “other unidentified academics” in March 2015; and that the meeting “took place at Nowak’s Harvard office at 1 Brattle Square, Chomsky confirmed Tuesday.”
    - The site classes this as: “Documented activity”.
@@ -58,9 +57,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: Second-hand: Inside Higher Ed relays the Journal, whose article was not read, and gives no date for the reply beyond the year. Recorded as his own published reply; it is not a finding about him. He is named on this site only as the participant who confirmed one meeting, and what he told the Crimson in May 2023 is at A-20. Nothing else that Inside Higher Ed reports about him is used.
    - Source: 5 Higher Ed Names in the Epstein Files (Inside Higher Ed, 2025) https://www.insidehighered.com/news/governance/executive-leadership/2025/11/19/5-higher-ed-names-epstein-files
 
-The matters above are set out on: https://harvard-public-record.vercel.app/program-for-evolutionary-dynamics/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/program-for-evolutionary-dynamics/
 
 ## What I am asking
 
@@ -81,7 +78,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

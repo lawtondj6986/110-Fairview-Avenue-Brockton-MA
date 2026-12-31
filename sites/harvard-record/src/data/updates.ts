@@ -32,6 +32,11 @@ export interface UpdateEntry {
 /** Public change log. Newest first. Add an entry for every substantive edit or correction. */
 export const updates: UpdateEntry[] = [
   {
+    date: '2026-12-31',
+    kind: 'Update',
+    text: 'The site is now served at www.harvarduniversityalumni.com. The earlier address, harvard-public-record.vercel.app, still answers for now. No statement in the record, no ledger row and no source changed.',
+  },
+  {
     date: '2026-12-30',
     kind: 'Correction', about: ['self', 'wording', 'label', 'date'],
     summary: 'Statements on five record pages, on the ledger and methodology pages and in this log that were wrong, or that no longer matched the text around them, were put right; no source and no figure changed.',

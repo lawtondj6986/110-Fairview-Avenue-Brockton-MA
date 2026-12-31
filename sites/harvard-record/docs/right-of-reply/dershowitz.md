@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#dershowitz, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#dershowitz, summarizes the record as follows:
 
 > The Crimson reported messages with Epstein as late as spring 2019, largely forwarded articles. The House Oversight Committee asked him in June 2026 to sit for an interview; in July 2026 he said his attorneys had told him he could not legally testify. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear for the interview scheduled for 20 July and that the committee’s chair asked him to appear on 2 September 2026. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”. The Crimson reported in September 2025 that he was listed in the table of contents of a 2003 birthday album for Epstein released by that committee. The Crimson described him in 2003 as Epstein’s friend, reported that Epstein had introduced him to Stephen Kosslyn, with whom he then taught a course, and quoted him as saying of the 2003 gift, which he said Epstein had been “very anxious” to make anonymously, that “the school put some pressure on him to do it”; the article presents this as pressure to make the gift public. The Crimson reported in July 2025 that he said he “very possibly” sent Epstein a birthday card in 2003 but had “no recollection of it.”
 
@@ -50,7 +49,7 @@ Separately, under the heading “An untested account (Maxwell interview, 2025)�
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-22 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as H-22 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row H-22) In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
    - The site classes this as: “Documented activity”.
@@ -117,9 +116,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: His own view, given in 2026 and recorded as what he said. The article was read as carried by AOL; the Post’s own page was not read and the recording was not checked. It was given after the Crimson’s sentence of 2023, which is at N-43. The Crimson has reported that he was never charged with wrongdoing related to Epstein.
    - Sources: [Article of 6 May 2026 about the newspaper’s podcast interview with Alan Dershowitz, cited only for his answer about having represented Epstein] (New York Post, 2026); Dershowitz Asked to Testify Before House Oversight Committee in July on Epstein Ties (The Harvard Crimson, 2026) https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/ghislaine-maxwell/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/ghislaine-maxwell/
 
 ## What I am asking
 
@@ -140,7 +137,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

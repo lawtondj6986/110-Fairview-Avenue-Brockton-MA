@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#new, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#new, summarizes the record as follows:
 
 > An Epstein foundation gave $110,000 to her nonprofit in 2016. Harvard’s 2020 report names her once, in a footnote that records that gift and says it was not a gift to Harvard and that the review did not examine its circumstances (p. 10, footnote 6). The Crimson reported, from the House release, that she accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker (row D-13); the articles cited for that row do not say whether the gift went to Harvard or to her nonprofit. The Crimson reported a 2014 discussion with Epstein of a potential $500,000 contribution, and that the proposal said the planned funding “would underwrite interviews with prominent figures — including Bill Clinton” (row C-12). The Crimson reported on 11 December 2025 that PBS had stopped airing the programme; her spokesperson’s reply is under her response.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as D-13 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as D-13 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row D-13) The Crimson reported, from emails released by the U.S. House of Representatives, that Elisa New accepted an unspecified amount of money from Leon Black in a gift that she wrote Epstein helped broker.
    - The site classes this as: “Documented activity”.
@@ -93,9 +92,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: One newspaper’s reading of released emails, which were not read for this site. The Globe reported that Summers declined to answer its questions about his financial and personal relationship with Epstein. The sources checked do not say that the $500,000 contribution discussed in 2014 was made (N-15). Professor New’s statements are at N-16.
    - Source: Introductions to women. Free flights. Business deals. Jeffrey Epstein’s ties to Harvard run deeper than previously known. (The Boston Globe, 2026) https://www.bostonglobe.com/2026/02/25/metro/jeffrey-epstein-harvard-spotlight-report/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/donor-pathways/, https://harvard-public-record.vercel.app/document-releases/, https://harvard-public-record.vercel.app/donors-and-community/, https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/clintons-and-harvard/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/donor-pathways/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/donors-and-community/, https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/clintons-and-harvard/
 
 ## What I am asking
 
@@ -116,7 +113,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

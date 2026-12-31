@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-The site refers to Harvard Hillel. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+The site refers to Harvard Hillel. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#hillel, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#hillel, summarizes the record as follows:
 
 > The Crimson reported in 2026 that a $2 million donation for its building came from Leslie Wexner and that Epstein separately gave $50,000 at a fundraising dinner. In September 2019 the Crimson reported its executive director’s statement, made from Hillel’s records, that the leading gift for the building “was donated by the Wexners”, that Epstein “facilitated” it, that Epstein’s only recorded contribution was $50,000 at a fundraising dinner in 1991, and that the plaque bearing his name had been replaced. Crimson articles of 2003 and 2018 had described Epstein as one of the building’s funders.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as B-09 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as B-09 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row B-09) The Crimson reported in 2019 a statement by Harvard Hillel’s executive director that the naming gift for Hillel’s building was donated by Leslie Wexner and his wife, that Epstein facilitated it and did not contribute to it, and that Epstein himself gave $50,000 at a Hillel fundraising dinner in 1991; in 2026 it reported that in 1991 Epstein arranged a $2 million donation from Mr Wexner for the building’s construction.
    - The site classes this as: “Documented activity”.
@@ -73,9 +72,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: The page gives Hillel’s own statement as Hillel’s statement. Hillel’s records were not seen. Henry Rosovsky and Leslie Wexner did not respond to the Crimson’s requests for comment. Same statement as B-41.
    - Source: Epstein ‘Facilitated’ — But Didn’t Actually Fund — Wexner’s Donation to Construct Harvard Hillel Building, Director Says (The Harvard Crimson, 2019) https://www.thecrimson.com/article/2019/9/13/epstein-wexner-hillel/
 
-The matters above are set out on: https://harvard-public-record.vercel.app/before-2008/, https://harvard-public-record.vercel.app/donors-and-community/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/before-2008/, https://www.harvarduniversityalumni.com/donors-and-community/
 
 ## What I am asking
 
@@ -96,7 +93,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

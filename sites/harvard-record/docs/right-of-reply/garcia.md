@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#garcia, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#garcia, summarizes the record as follows:
 
 > He said he wanted Lawrence Summers to testify. CNN reported in November 2026 that, reacting to the committee chair’s report, he criticised the Republicans’ work as “incomplete”, and that he will soon lead the committee. Newsweek, in an article carried by AOL on 15 December 2026, reported that he had released a report on how the committee would continue its investigation in the new Congress; the report was not read. CNN reported on 25 December 2026 that the Justice Department declined to deliver, by 24 December, records about Epstein that he had requested, and that the Department’s reply argued that the new law requires only that members of Congress have un-redacted access to the records, not that the records be delivered to them. NBC News, in an article carried by AOL on 25 December 2026, reported that the Associate Attorney General wrote in a letter to him that the Department had “not refused to comply with its legal obligations to produce the Epstein files”, and quoted a statement by him: “This Christmas, Trump’s Department of Justice has signaled a clear intent to double down on its illegal White House cover-up”.
 
@@ -42,7 +41,7 @@ It also states what the record does not say:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as H-22 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as H-22 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row H-22) In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
    - The site classes this as: “Documented activity”.
@@ -64,9 +63,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: News accounts; the law and the lawsuits were not read, and the articles report no ruling. A lawsuit states what one side asks for and is not a finding. Reuters reported that the Attorney General said parts of the law conflict with the Constitution or existing laws, and that the Justice Department did not immediately respond to its request for comment on Oklahoma’s lawsuit. Newsweek reported on 15 December 2026 that the ranking Democrat on the House Oversight Committee had released a report on how the committee would continue its investigation in the new Congress; the report was not read. None of the articles listed mentions Harvard.
    - Sources: Rebuke of Trump’s Epstein veto is a preview how his influence may wane as a lame duck (The Boston Globe (Associated Press), 2026) https://www.bostonglobe.com/2026/12/18/nation/trump-epstein-veto-congress; Trump administration gears up for a legal fight over new Epstein files law (Associated Press, 2026) https://www.aol.com/articles/trump-administration-gears-legal-fight-200746000.html; DOJ threatens to challenge Epstein files law, backing Trump (Reuters, 2026) https://www.aol.com/articles/us-justice-dept-may-challenge-180034000.html; Republican-led state becomes first to sue DOJ over Epstein after Trump veto override (Reuters, 2026) https://www.aol.com/articles/republican-led-state-becomes-first-224646000.html; Trump faces Epstein bill signature deadline as Democrats share inquiry plan (Newsweek, 2026) https://www.aol.com/articles/trump-faces-epstein-bill-signature-235032000.html
 
-The matters above are set out on: https://harvard-public-record.vercel.app/harvard-reviews/, https://harvard-public-record.vercel.app/document-releases/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/harvard-reviews/, https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 
@@ -87,7 +84,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

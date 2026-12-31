@@ -12,10 +12,11 @@ export const site = {
   /** The day the site was put online for the public (docs/LAUNCH-CHECKLIST.md, “Done”). No page gives an earlier date of publication. */
   publicSince: '2026-12-23',
   /**
-   * Whether the domain in `url` shows the site. Set to true once item (c) of docs/LAUNCH-CHECKLIST.md passes. Until then the
-   * right-of-reply letters give the host's own address, which is the one a recipient can open. Nothing on the site reads it.
+   * Whether the domain in `url` shows the site. True since 31 December 2026, when the domain answered with the site
+   * (docs/LAUNCH-CHECKLIST.md, item (c)). While it was false the right-of-reply letters gave the host's own address.
+   * Nothing on the site reads it.
    */
-  domainLive: false,
+  domainLive: true,
   /** Owner's decision, 23 Dec 2026: no address is printed for now; the owner will supply one. Set it here and every page shows it. */
   correctionsEmail: '',
   /** Owner's decision, 23 Dec 2026: project name only; the About page says the publisher is a private individual, not named. */

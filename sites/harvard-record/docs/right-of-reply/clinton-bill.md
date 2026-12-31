@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#clinton-bill, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#clinton-bill, summarizes the record as follows:
 
 > The Crimson reported on 2 March 2026 that he testified to the House Oversight Committee on 27 February 2026 that Lawrence Summers, in a call in 2001 or 2002, described Epstein as an “information hungry person” who had contributed “several million dollars” to brain research, and that he then took trips on Epstein’s aircraft (row N-14). CNN wrote on 15 December 2025: “Bill Clinton has never been accused by law enforcement of any wrongdoing related to Epstein, and a spokesperson has repeatedly said he cut ties with Epstein before his arrest on federal charges in 2019 and didn’t know about his crimes.” The Crimson wrote on 7 February 2003, in an article about Epstein’s gift to Harvard, that Epstein “introduced Nowak to President Bill Clinton” (row C-10). Harvard’s 2020 report mentions him once: it says that a 2002 magazine profile of Epstein, which two members of Harvard’s staff printed, “quoted former President Clinton”, among others (p. 7; row C-11). The Crimson reported in November 2025 that a proposal for a $500,000 contribution by Epstein to a Harvard professor’s television project said the planned funding “would underwrite interviews with prominent figures — including Bill Clinton” (row C-12). The Crimson reported that he spoke at Harvard on 19 November 2001 and at Class Day in June 2007, where he “was made an honorary member of the class of 2007”, that the Harvard School of Public Health honoured him as one of three recipients of its Centennial Medals on 24 October 2013, and that he spoke at a Harvard Kennedy School lecture held online on 7 April 2021 (rows C-13 to C-16). The Crimson reported that the 2013 medals “do not come with a monetary prize”.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as N-14 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as N-14 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row N-14) The Crimson reported on 2 March 2026 that former President Bill Clinton testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002, and that Summers did not immediately respond to a request for comment.
    - The site classes this as: “Documented activity”.
@@ -118,9 +117,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: Their own statements and the chair’s, recorded as what was said. By “their” Hillary Clinton’s statement refers to Jeffrey Epstein and Ghislaine Maxwell. CNN reported on 24 August 2025 that a spokesperson for Bill Clinton said: “As we have consistently said, the Clintons know nothing about Jeffrey Epstein’s terrible crimes.” The committee’s own transcripts and recordings were not read. The passages used do not concern Harvard.
    - Sources: [Live report of 27 February 2026 on Bill Clinton’s deposition to the House Oversight Committee, cited only for one sentence from his opening statement] (CNN, 2026); [Associated Press report of 26 February 2026 on Hillary Clinton’s deposition to the House Oversight Committee, as carried by the Boston Globe; cited only for her own statement] (The Boston Globe (Associated Press), 2026); [Article of 25 February 2026 about the House Oversight Committee’s depositions of Bill and Hillary Clinton, cited only for one sentence about Hillary Clinton and for a statement by the committee’s chair] (CNN, 2026); [Article of 24 August 2025 about a conference of 2013, cited only for one sentence by a spokesperson for Bill Clinton] (CNN, 2025)
 
-The matters above are set out on: https://harvard-public-record.vercel.app/clintons-and-harvard/, https://harvard-public-record.vercel.app/document-releases/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/clintons-and-harvard/, https://www.harvarduniversityalumni.com/document-releases/
 
 ## What I am asking
 
@@ -141,7 +138,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 

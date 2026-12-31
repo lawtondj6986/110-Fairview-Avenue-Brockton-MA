@@ -19,10 +19,9 @@ I am writing on behalf of Harvard Public Record Project, an independent referenc
 records and published reporting show about Jeffrey Epstein’s gifts to Harvard University, his access
 to it and the University’s response. The site is not affiliated with the University.
 
-You are named on the site. It is online now at a preview address, https://harvard-public-record.vercel.app,
-ahead of its launch on its own domain, https://www.harvarduniversityalumni.com. I am writing to invite you to correct any
-error and to respond. Any response you send for publication will be printed beside the passages it
-concerns, and every correction is recorded in the site’s public update log.
+You are named on the site. I am writing to invite you to correct any error and to respond.
+Any response you send for publication will be printed beside the passages it concerns, and every
+correction is recorded in the site’s public update log.
 
 ## Why your name appears
 
@@ -32,7 +31,7 @@ The site gives this reason:
 
 ## What the site says
 
-Your entry in the site’s index of people and bodies, https://harvard-public-record.vercel.app/named/#reif, summarizes the record as follows:
+Your entry in the site’s index of people and bodies, https://www.harvarduniversityalumni.com/named/#reif, summarizes the record as follows:
 
 > He wrote on 12 September 2019 that he “apparently signed” a 2012 letter thanking Epstein for a gift, which he did not recall, that Epstein gifts were discussed at a senior team meeting at which he was present, and: “I take responsibility for those errors.” In remarks prepared for the faculty meeting of 18 September 2019 he said of the 2012 letter: “I did not recognize the name, and I sign many standard thank-you letters every week.” He said that readers of the last of his letters had understood him “to be trying to distance myself from responsibility for the events and decisions involved”, and: “I especially regret that, since it is the opposite of what I intended.” The Tech reported on 26 September 2019 that he said in an interview: “What is clear is that there were judgment errors, and there were system errors, and I would like to know the details of how that happened,” and: “I appoint people to work with me and I feel responsible for all decisions being made in this place.” He wrote to faculty and staff on 16 February 2022: “In addition to establishing the Gift Acceptance Committee (GAC) as a standing body, we will make the following changes to MIT’s gift acceptance processes”.
 
@@ -46,7 +45,7 @@ Under the heading “Response” it prints this:
 
 ## The individual statements and their sources
 
-These are rows of the site’s claim ledger, https://harvard-public-record.vercel.app/ledger/. A letter and number such as M-17 is the reference of a row there. The classes are explained at https://harvard-public-record.vercel.app/methodology/.
+These are rows of the site’s claim ledger, https://www.harvarduniversityalumni.com/ledger/. A letter and number such as M-17 is the reference of a row there. The classes are explained at https://www.harvarduniversityalumni.com/methodology/.
 
 1. (Row M-17) MIT’s president, L. Rafael Reif, wrote on 12 September 2019 that he “apparently signed” on 16 August 2012 a standard acknowledgment letter thanking Epstein for a gift to Professor Lloyd, which he did not recall; that Epstein gifts “were discussed at at least one of MIT’s regular senior team meetings, and I was present”; that “we could and should have asked more questions about Jeffrey Epstein and about his interactions with Joi”; and, of those failures: “I take responsibility for those errors.”
    - The site classes this as: “Documented activity”.
@@ -113,9 +112,7 @@ These are rows of the site’s claim ledger, https://harvard-public-record.verce
    - It adds this caveat: Recommendations, not a record of what was carried out; MIT’s later guidance on campus visitors was not read. A footnote allows for exceptions, which it expects to be rare, on a written request and a unanimous vote of the Provost, the Chancellor, and the Executive Vice President and Treasurer. Report, pp. 2 to 3, 11 and 13.
    - Sources: Letter from President Reif: Learning from the facts and taking action (MIT News, 2020) https://news.mit.edu/2020/letter-president-reif-fact-finding-report-0110; MIT Working Group on Campus Visitors and Safety: Final Report (Massachusetts Institute of Technology, 2022) https://orgchart.mit.edu/system/files/reports/visitors-and-safety_0.pdf
 
-The matters above are set out on: https://harvard-public-record.vercel.app/comparison/, https://harvard-public-record.vercel.app/donor-pathways/
-
-After the launch the same pages will be at the same paths under https://www.harvarduniversityalumni.com.
+The matters above are set out on: https://www.harvarduniversityalumni.com/comparison/, https://www.harvarduniversityalumni.com/donor-pathways/
 
 ## What I am asking
 
@@ -136,7 +133,7 @@ If you can, please reply by ____________. A reply that comes later will be treat
   declined to comment unless you tell me that is your answer.
 
 Please reply to the address this letter was sent from. The site does not print a contact address at
-present. Its corrections policy is at https://harvard-public-record.vercel.app/about/#corrections.
+present. Its corrections policy is at https://www.harvarduniversityalumni.com/about/#corrections.
 
 Yours sincerely,
 
