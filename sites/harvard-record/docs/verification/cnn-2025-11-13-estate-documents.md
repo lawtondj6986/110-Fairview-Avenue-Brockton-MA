@@ -31,7 +31,7 @@ Also rests on: crimson-2025-summers-emails, crimson-2025-summers-steps-back
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
 **1. /document-releases/**
 
@@ -42,6 +42,12 @@ Also rests on: crimson-2025-summers-emails, crimson-2025-summers-steps-back
 **2. /document-releases/**
 
 > 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The sources differ on the count and on the unit, and this page does not choose between them.
+
+- [ ] Supported by the document as written.
+
+**3. /epstein-emails/**
+
+> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson, which says that it reviewed the messages, described “more than 20,000 documents” in one article and “a cache of 23,000 documents” in another. The committee’s own page did not open to the request made for this page. entries below are taken from the Crimson’s and the Boston Globe’s reports of this release.
 
 - [ ] Supported by the document as written.
 

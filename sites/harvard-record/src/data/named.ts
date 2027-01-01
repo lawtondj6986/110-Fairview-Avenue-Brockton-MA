@@ -119,7 +119,7 @@ export const named: Named[] = [
     recordDoesNotSay: 'The site makes no claim about his conduct beyond what the cited institutional reports, filings and reporting state.',
     noResponseLine: 'not-searched',
     replies: [],
-    claims: ['F-01', 'F-02', 'F-03', 'A-01', 'A-02'], pages: ['/program-for-evolutionary-dynamics/', '/donor-pathways/', '/dna-genetics/', '/before-2008/', '/harvard-reviews/'],
+    claims: ['F-01', 'F-02', 'F-03', 'A-01', 'A-02'], pages: ['/program-for-evolutionary-dynamics/', '/donor-pathways/', '/dna-genetics/', '/before-2008/', '/harvard-reviews/', '/epstein-emails/'],
   },
   {
     name: 'Ghislaine Maxwell', sort: 'Maxwell', role: 'convicted',
@@ -153,7 +153,7 @@ export const named: Named[] = [
       { kind: 'statement', on: '2026-02-25', in: 'The Boston Globe', quote: 'I was urged to cultivate Mr. Epstein to continue his financial support of academic endeavors.' },
       { kind: 'statement', on: '2026-02-25', in: 'The Boston Globe', about: 'that a $5 million bequest came as a surprise and that he has received no payment' },
     ],
-    claims: ['F-02', 'F-04', 'F-09', 'A-02', 'A-03', 'A-04', 'A-07', 'A-11', 'A-12', 'R-02', 'R-03', 'R-04', 'R-06', 'R-07', 'R-08', 'R-10', 'R-11', 'H-18', 'H-27', 'N-23', 'B-03', 'B-25', 'B-29', 'B-31', 'B-35', 'A-13', 'A-14', 'F-11', 'R-13', 'R-14', 'N-30', 'A-01', 'A-06', 'A-17', 'A-18', 'A-19', 'F-10', 'F-12', 'F-13', 'D-01', 'D-15', 'H-40', 'X-10', 'X-14', 'A-20', 'F-08', 'D-11', 'D-04', 'D-06', 'D-10', 'D-12', 'R-12', 'C-10', 'R-15', 'R-16', 'F-14', 'G-27', 'R-17', 'R-18', 'H-55', 'N-03', 'F-15', 'A-22', 'A-23', 'J-01'], pages: ['/program-for-evolutionary-dynamics/', '/harvard-reviews/', '/before-2008/', '/document-releases/', '/ghislaine-maxwell/', '/clintons-and-harvard/', '/harvard-medical-school/', '/harvard-and-mit/'],
+    claims: ['F-02', 'F-04', 'F-09', 'A-02', 'A-03', 'A-04', 'A-07', 'A-11', 'A-12', 'R-02', 'R-03', 'R-04', 'R-06', 'R-07', 'R-08', 'R-10', 'R-11', 'H-18', 'H-27', 'N-23', 'B-03', 'B-25', 'B-29', 'B-31', 'B-35', 'A-13', 'A-14', 'F-11', 'R-13', 'R-14', 'N-30', 'A-01', 'A-06', 'A-17', 'A-18', 'A-19', 'F-10', 'F-12', 'F-13', 'D-01', 'D-15', 'H-40', 'X-10', 'X-14', 'A-20', 'F-08', 'D-11', 'D-04', 'D-06', 'D-10', 'D-12', 'R-12', 'C-10', 'R-15', 'R-16', 'F-14', 'G-27', 'R-17', 'R-18', 'H-55', 'N-03', 'F-15', 'A-22', 'A-23', 'J-01', 'E-06'], pages: ['/program-for-evolutionary-dynamics/', '/harvard-reviews/', '/before-2008/', '/document-releases/', '/ghislaine-maxwell/', '/clintons-and-harvard/', '/harvard-medical-school/', '/harvard-and-mit/', '/epstein-emails/'],
   },
   {
     name: 'George M. Church', sort: 'Church', role: 'faculty',
@@ -169,7 +169,7 @@ export const named: Named[] = [
       { kind: 'statement', on: '2026-02', in: 'STAT, as quoted by The Boston Globe', quote: 'I felt he had served his time, and that was bad judgment.' },
       { kind: 'statement', on: '2026-02', in: 'STAT, in an excerpt published by The Boston Globe', about: 'on the staff who objected in 2013', quote: 'I made a decision that was contrary to their particular points of view. And in retrospect they were right.' },
     ],
-    claims: ['F-06', 'R-09', 'D-09', 'G-01', 'G-02', 'G-17', 'G-18', 'G-20', 'G-21', 'G-22', 'G-23', 'G-24', 'G-25', 'B-08', 'D-02', 'D-15', 'G-26', 'F-08', 'D-11', 'D-04', 'D-10', 'D-12', 'F-11', 'G-27', 'G-28', 'H-55', 'N-03'], pages: ['/harvard-medical-school/', '/dna-genetics/', '/harvard-reviews/', '/before-2008/', '/donor-pathways/', '/program-for-evolutionary-dynamics/', '/document-releases/'],
+    claims: ['F-06', 'R-09', 'D-09', 'G-01', 'G-02', 'G-17', 'G-18', 'G-20', 'G-21', 'G-22', 'G-23', 'G-24', 'G-25', 'B-08', 'D-02', 'D-15', 'G-26', 'F-08', 'D-11', 'D-04', 'D-10', 'D-12', 'F-11', 'G-27', 'G-28', 'H-55', 'N-03'], pages: ['/harvard-medical-school/', '/dna-genetics/', '/harvard-reviews/', '/before-2008/', '/donor-pathways/', '/program-for-evolutionary-dynamics/', '/document-releases/', '/epstein-emails/'],
   },
   {
     name: 'Joseph Thakuria', sort: 'Thakuria', role: 'other',
@@ -201,7 +201,7 @@ export const named: Named[] = [
       { kind: 'for', on: '2026-09-03', in: 'CNN', about: 'his lawyers, in a statement announcing his lawsuit against the committee', quote: 'We want to reiterate that Mr. Black had no awareness of the criminal activities that led to Epstein’s arrest in 2019.' },
       { kind: 'for', on: '2026-09', in: 'CNN', about: 'his lawyers, on the committee’s contempt action', quote: 'an outrageous action that ignores the facts and the truth about Mr. Black' },
     ],
-    claims: ['D-04', 'D-06', 'D-07', 'D-13', 'M-06', 'M-08', 'N-27', 'D-01', 'D-02', 'D-03', 'D-10', 'D-15', 'D-16', 'X-16', 'G-20', 'H-50', 'N-41', 'N-44'], pages: ['/donor-pathways/', '/comparison/', '/document-releases/', '/ghislaine-maxwell/', '/harvard-reviews/'],
+    claims: ['D-04', 'D-06', 'D-07', 'D-13', 'M-06', 'M-08', 'N-27', 'D-01', 'D-02', 'D-03', 'D-10', 'D-15', 'D-16', 'X-16', 'G-20', 'H-50', 'N-41', 'N-44', 'E-03'], pages: ['/donor-pathways/', '/comparison/', '/document-releases/', '/ghislaine-maxwell/', '/harvard-reviews/', '/epstein-emails/'],
   },
   {
     name: 'Joi Ito', sort: 'Ito', role: 'other',
@@ -216,7 +216,7 @@ export const named: Named[] = [
       { kind: 'statement', on: '2019-09-04', in: 'MIT Technology Review', about: 'at the same meeting', quote: 'I’m part of the problem when I thought I was part of the solution,' },
       { kind: 'statement', on: '2019-09', in: 'The Tech, relaying The New York Times', about: 'on the New Yorker article that preceded his resignation', quote: 'full of factual errors.' },
     ],
-    claims: ['M-02', 'M-03', 'M-04', 'M-05', 'M-16', 'M-23', 'M-29', 'M-12', 'M-32', 'M-36'], pages: ['/donor-pathways/', '/comparison/', '/harvard-and-mit/'],
+    claims: ['M-02', 'M-03', 'M-04', 'M-05', 'M-16', 'M-23', 'M-29', 'M-12', 'M-32', 'M-36', 'E-04'], pages: ['/donor-pathways/', '/comparison/', '/harvard-and-mit/', '/epstein-emails/'],
   },
   {
     name: 'Seth Lloyd', sort: 'Lloyd', role: 'other',
@@ -317,7 +317,7 @@ export const named: Named[] = [
       { kind: 'statement', on: '2019-10-03', in: 'The Tech', about: 'its president at the time', quote: 'I want to begin by saying, with my whole heart, that I am deeply sorry for the actions I took and failed to take that have been part of bringing this trouble to all of you, the students of MIT,' },
       { kind: 'for', on: '2026-02', in: 'The Tech', about: 'that the Prajnopaya Institute is not an “MIT entity”' },
     ],
-    claims: ['M-01', 'M-02', 'M-03', 'M-04', 'M-07', 'M-11', 'M-12', 'M-13', 'M-14', 'M-15', 'M-17', 'M-19', 'M-20', 'M-21', 'M-22', 'M-24', 'M-25', 'M-30', 'M-05', 'M-06', 'M-08', 'M-09', 'M-10', 'M-16', 'M-18', 'M-26', 'M-28', 'M-29', 'M-31', 'M-33', 'M-38', 'M-39', 'M-40', 'J-01', 'J-03', 'J-04', 'J-05', 'J-06', 'J-07', 'J-08', 'J-09', 'J-10', 'J-11'], pages: ['/donor-pathways/', '/comparison/', '/harvard-and-mit/'],
+    claims: ['M-01', 'M-02', 'M-03', 'M-04', 'M-07', 'M-11', 'M-12', 'M-13', 'M-14', 'M-15', 'M-17', 'M-19', 'M-20', 'M-21', 'M-22', 'M-24', 'M-25', 'M-30', 'M-05', 'M-06', 'M-08', 'M-09', 'M-10', 'M-16', 'M-18', 'M-26', 'M-28', 'M-29', 'M-31', 'M-33', 'M-38', 'M-39', 'M-40', 'J-01', 'J-03', 'J-04', 'J-05', 'J-06', 'J-07', 'J-08', 'J-09', 'J-10', 'J-11', 'E-04'], pages: ['/donor-pathways/', '/comparison/', '/harvard-and-mit/', '/epstein-emails/'],
   },
   {
     name: 'Sally Kornbluth', sort: 'Kornbluth', role: 'source',
@@ -471,7 +471,7 @@ export const named: Named[] = [
       { kind: 'statement', on: '2025-12-11', in: 'The Harvard Crimson, relaying The Boston Globe', about: 'that she was unaware of Harvard’s bar on gifts from Epstein when she accepted the donation of 2016' },
       { kind: 'for', on: '2025-12-11', in: 'The Harvard Crimson, relaying GBH', about: 'on the end of her programme’s arrangement with the station' },
     ],
-    claims: ['D-13', 'N-15', 'N-16', 'N-17', 'P-32', 'H-39', 'H-50', 'C-12', 'N-47'], pages: ['/donor-pathways/', '/document-releases/', '/donors-and-community/', '/harvard-reviews/', '/clintons-and-harvard/'],
+    claims: ['D-13', 'N-15', 'N-16', 'N-17', 'P-32', 'H-39', 'H-50', 'C-12', 'N-47', 'E-01', 'E-02', 'E-03', 'E-07'], pages: ['/donor-pathways/', '/document-releases/', '/donors-and-community/', '/harvard-reviews/', '/clintons-and-harvard/', '/epstein-emails/'],
   },
   {
     name: 'Bill Gates', sort: 'Gates', role: 'donor',
@@ -568,7 +568,7 @@ export const named: Named[] = [
       { kind: 'declined', on: '2026-06-11', in: 'The Harvard Crimson', about: 'through a spokesperson, on whether he had been formally asked to testify to a House committee' },
       { kind: 'declined', on: '2026-06-19', in: 'The Harvard Crimson', about: 'through a spokesperson, on a letter, after a House committee’s ranking Democrat had called for him to appear' },
     ],
-    claims: ['H-14', 'H-18', 'H-22', 'B-51', 'B-07', 'B-15', 'B-16', 'N-04', 'N-05', 'N-06', 'N-07', 'N-08', 'N-09', 'N-10', 'N-11', 'N-12', 'N-13', 'N-14', 'P-14', 'H-26', 'H-28', 'N-28', 'B-25', 'B-30', 'B-31', 'N-29', 'N-30', 'N-31', 'N-32', 'N-33', 'X-12', 'N-16', 'P-24', 'C-13', 'C-22', 'B-46', 'N-42', 'P-40', 'N-47', 'X-26'], pages: ['/harvard-reviews/', '/before-2008/', '/document-releases/', '/donors-and-community/', '/ghislaine-maxwell/', '/clintons-and-harvard/'],
+    claims: ['H-14', 'H-18', 'H-22', 'B-51', 'B-07', 'B-15', 'B-16', 'N-04', 'N-05', 'N-06', 'N-07', 'N-08', 'N-09', 'N-10', 'N-11', 'N-12', 'N-13', 'N-14', 'P-14', 'H-26', 'H-28', 'N-28', 'B-25', 'B-30', 'B-31', 'N-29', 'N-30', 'N-31', 'N-32', 'N-33', 'X-12', 'N-16', 'P-24', 'C-13', 'C-22', 'B-46', 'N-42', 'P-40', 'N-47', 'X-26', 'E-01', 'E-07'], pages: ['/harvard-reviews/', '/before-2008/', '/document-releases/', '/donors-and-community/', '/ghislaine-maxwell/', '/clintons-and-harvard/', '/epstein-emails/'],
   },
   {
     name: 'Alan M. Dershowitz', sort: 'Dershowitz', role: 'faculty',
@@ -648,7 +648,7 @@ export const named: Named[] = [
     replies: [
       { kind: 'statement', on: '2018-12-03', in: 'The Harvard Crimson', about: 'on seminars at the Program', quote: 'attended a couple of sessions and lost interest.' },
     ],
-    claims: ['B-14', 'B-29', 'B-31', 'B-41', 'B-47', 'P-13', 'B-51'], pages: ['/before-2008/', '/donors-and-community/'],
+    claims: ['B-14', 'B-29', 'B-31', 'B-41', 'B-47', 'P-13', 'B-51', 'E-05'], pages: ['/before-2008/', '/donors-and-community/', '/epstein-emails/'],
   },
   {
     name: 'Leslie H. Wexner', sort: 'Wexner', role: 'donor',
@@ -746,7 +746,7 @@ export const named: Named[] = [
       { kind: 'statement', on: '2026-02-01', in: 'The Harvard Crimson', quote: 'I regret my association with Mr. Epstein and condemn his crimes.' },
       { kind: 'statement', on: '2026-07', in: 'The New York Times', about: 'on the name of Farkas Hall', quote: 'Naming Farkas Hall after my late father is and always will be one of my proudest moments.' },
     ],
-    claims: ['P-01', 'P-08', 'P-09', 'P-10', 'P-11', 'P-23', 'P-24', 'P-25', 'P-29', 'P-37', 'P-42'], pages: ['/donors-and-community/'],
+    claims: ['P-01', 'P-08', 'P-09', 'P-10', 'P-11', 'P-23', 'P-24', 'P-25', 'P-29', 'P-37', 'P-42', 'E-04'], pages: ['/donors-and-community/', '/epstein-emails/'],
   },
   {
     name: 'Gerald Chan', sort: 'Chan', role: 'donor',
@@ -768,7 +768,7 @@ export const named: Named[] = [
       { kind: 'statement', on: '2026-02', in: 'The Harvard Crimson', about: 'its graduate board', quote: 'has donated well over the amount of the donations in question to worthy organizations.' },
       { kind: 'statement', on: '2026-02', in: 'The Harvard Crimson', about: 'its graduate board, on which charities received the money', quote: 'Donations to the Pudding are fungible and are not tied to specific programming or activity, and so it is difficult if not impossible to specifically track where funds went from an individual donor' },
     ],
-    claims: ['P-09', 'P-10', 'P-11', 'P-25', 'P-31', 'H-39', 'P-08', 'P-37', 'P-42'], pages: ['/donors-and-community/'],
+    claims: ['P-09', 'P-10', 'P-11', 'P-25', 'P-31', 'H-39', 'P-08', 'P-37', 'P-42', 'E-04'], pages: ['/donors-and-community/', '/epstein-emails/'],
   },
   {
     name: 'Harvard Kennedy School', sort: 'Kennedy School', role: 'institution',
@@ -904,7 +904,7 @@ export const named: Named[] = [
       { kind: 'statement', on: '2026-02-27', in: 'CNN', about: 'to a House committee', quote: 'I saw nothing, and I did nothing wrong,' },
       { kind: 'statement', on: '2026-12-17', in: 'Reuters, carried by AOL', about: 'as Reuters summarised his position: that he denies wrongdoing and regrets his past association with Epstein' },
     ],
-    claims: ['N-14', 'C-05', 'C-06', 'C-07', 'C-08', 'C-09', 'C-10', 'C-11', 'C-12', 'C-13', 'C-14', 'C-15', 'C-16', 'C-18', 'C-28'], pages: ['/clintons-and-harvard/', '/document-releases/'],
+    claims: ['N-14', 'C-05', 'C-06', 'C-07', 'C-08', 'C-09', 'C-10', 'C-11', 'C-12', 'C-13', 'C-14', 'C-15', 'C-16', 'C-18', 'C-28'], pages: ['/clintons-and-harvard/', '/document-releases/', '/epstein-emails/'],
   },
   {
     name: 'Hillary Clinton', sort: 'Clinton, Hillary', role: 'other',

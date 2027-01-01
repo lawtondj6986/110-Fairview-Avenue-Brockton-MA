@@ -1,0 +1,179 @@
+---
+import Base from '../layouts/Base.astro';
+import Cite from '../components/Cite.astro';
+import Callout from '../components/Callout.astro';
+import { emailEntries, emailReleases, emailsNotRead } from '../data/epstein-emails';
+
+const entries = [...emailEntries].sort((a, b) => a.year - b.year || a.order - b.order);
+const years = [...new Set(entries.map((e) => e.year))];
+const releaseName = Object.fromEntries(emailReleases.map((r) => [r.id, r]));
+const words = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
+const from = (id: string) => entries.filter((e) => e.release === id).length;
+const quoting = entries.filter((e) => e.passage.length > 0).length;
+---
+<Base
+  terms
+  termExclude={["attorney-general", "declined-to-comment"]}
+  title="Emails that mention Harvard"
+  heading="Emails that mention Harvard: what was released, and what each source says"
+  description="Epstein emails that mention Harvard: an index of emails to or from Jeffrey Epstein that mention Harvard, or that a source reports in its account of a Harvard matter, and that an official body released or quoted. It gives the date, the sender and the recipient as each source gives them, the source’s words, the responses recorded and the limits. In some entries the quoted words do not name Harvard. It is not a complete set, and it says why."
+  eyebrow="Released emails"
+  lede="This page lists emails to or from Jeffrey Epstein that mention Harvard, or that a source reports in its account of a Harvard matter, and that are public because an official body released or quoted them. Each is given only as a named source gives it, with the responses recorded and what the source does not say."
+  reviewed="2027-01-01"
+  published="2027-01-01"
+  basis="Harvard’s 2020 report, read in full; reporting by the Harvard Crimson, the Boston Globe and CNN on the documents released by the House Oversight Committee and the Justice Department. No document of those two releases was read for this site"
+>
+  <Callout title="How to read this page" plain>
+    <p>
+      An email shows what someone wrote. It does not show that what was written was true, or that anything was done
+      about it. Being a correspondent of Epstein, or being mentioned in an email, is not an allegation, and appearing
+      on this page is not a finding of wrongdoing.
+    </p>
+    <p>
+      This is not a complete set. The House committee and the Justice Department released very large collections,
+      and their own sites did not open to the requests made for this page, so no document of either release was
+      read: each email from them is given as a newspaper or broadcaster reports it. Emails that involve private
+      individuals are not listed, and nothing is taken from material that was not officially released. The
+      addresses that refused are listed <a href="#not-here">below</a>. A separate pass
+      compared the seven ledger rows written for this page with the saved texts of their sources. Six carry its
+      date. Row <a class="row-id" href="/ledger/#E-04">E-04</a> was reworded after that pass, so the ledger marks
+      it pending check.
+    </p>
+  </Callout>
+
+  <h2 id="summary">Summary</h2>
+  <ul>
+    <li>The index has {entries.length} entries, dated from 2012 to 2019. One comes from Harvard’s own report of 2020. The other {entries.length - 1} come from news reports on the two official releases.</li>
+    <li>{words[quoting]} entries quote words from a message; in one of them the words are a newspaper’s sentence about the email. One entry describes a body of several hundred messages and quotes none.</li>
+    <li>In some entries the words quoted do not themselves name Harvard. Each of those was written to or by a person who held a Harvard post, and the entry says so.</li>
+    <li>An entry says what followed an email only where its source does. Where a source says that something is not known, the entry gives its words.</li>
+  </ul>
+
+  <h2 id="releases">How the emails became public</h2>
+  <div class="table-wrap full">
+    <table class="stack">
+      <thead><tr><th>When</th><th>Released by</th><th>What was released, and how it reaches this page</th></tr></thead>
+      <tbody>
+        <tr id="release-harvard-2020">
+          <th>1 May 2020</th>
+          <td data-label="Released by">Harvard University</td>
+          <td data-label="What was released">Harvard published the report of its review of Epstein’s connections to
+            the University. The report quotes and describes some emails and other messages. It was read in full for
+            this site, in a copy of the document.<Cite id="harvard-2020-report" /> One entry below is taken from
+            it. The report also quotes emails that are not to or from Epstein; they are outside this index and are
+            treated on <a href="/harvard-reviews/">the page about Harvard’s reviews</a> and
+            <a href="/program-for-evolutionary-dynamics/">the page about the Program</a>.</td>
+        </tr>
+        <tr id="release-house-2025-11">
+          <th>12 November 2025</th>
+          <td data-label="Released by">House Oversight Committee</td>
+          <td data-label="What was released">The committee released documents it had received from Epstein’s
+            estate. CNN described the release as “an additional 20,000 pages of documents.”<Cite id="cnn-2025-11-13-estate-documents" />
+            The Crimson, which says that it reviewed the messages, described “more than 20,000 documents” in one
+            article and “a cache of 23,000 documents” in another.<Cite id="crimson-2025-summers-emails" /><Cite id="crimson-2025-summers-steps-back" />
+            The committee’s own page did not open to the request made for this page. {words[from('house-2025-11')]} entries below are taken
+            from the Crimson’s and the Boston Globe’s reports of this release.</td>
+        </tr>
+        <tr id="release-doj-2025-26">
+          <th>19 December 2025 and 30 January 2026</th>
+          <td data-label="Released by">Department of Justice</td>
+          <td data-label="What was released">The Crimson reported that the Department made public “thousands of
+            files” on 19 December 2025.<Cite id="crimson-2025-summers-will" /> The Department’s press release of 30
+            January 2026 says that it “published over 3 million additional pages” that day.<Cite id="doj-2026-3-5-million-pages-release" />
+            The Department’s library of the files did not open to the requests made for this page. {words[from('doj-2025-26')]} entries
+            below are taken from reports by the Crimson, the Boston Globe and CNN, which do not all say which of
+            the Department’s releases a document came from.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    The releases are described more fully, with the counts each source gives, on
+    <a href="/document-releases/#releases">the page about the 2025–26 document releases</a>.
+  </p>
+
+  <h2 id="index">The index, in date order</h2>
+  <p>
+    An entry is placed under the year its source gives. A body of messages, or an email the source does not date,
+    is placed where the source says it began. “Not given” means that the source does not give the date, the sender
+    or the recipient; none has been worked out from anything else.
+  </p>
+  <p class="jump">By year: {years.map((y, i) => <>{i > 0 && ' · '}<a href={`#year-${y}`}>{y}</a></>)}</p>
+  <ul class="jump-list">
+    {emailReleases.map((r) => (
+      <li>{r.name}: {entries.filter((e) => e.release === r.id).map((e, i) => <>{i > 0 && '; '}<a href={`#${e.id}`}>{e.heading}</a></>)}</li>
+    ))}
+  </ul>
+
+  {years.map((y) => (
+    <>
+      <h3 id={`year-${y}`}>{y}</h3>
+      {entries.filter((e) => e.year === y).map((e) => (
+        <section id={e.id} class="both-item email-item">
+          <h4>{e.heading}</h4>
+          <dl class="email-facts">
+            <div><dt>Date</dt><dd>{e.date}</dd></div>
+            <div><dt>From</dt><dd>{e.from}</dd></div>
+            <div><dt>To</dt><dd>{e.to}</dd></div>
+            <div><dt>Released by</dt><dd><a href={`#release-${e.release}`}>{releaseName[e.release].by}</a>{e.releaseNote ? `. ${e.releaseNote}` : `, ${releaseName[e.release].when}`}</dd></div>
+            <div><dt>Read through</dt><dd>{e.through}</dd></div>
+          </dl>
+          <p><Fragment set:html={e.statement} />{e.cites.map((c) => <Cite id={c.id} loc={c.loc} />)}</p>
+          {e.passage.length > 0 && <p>The source’s words:</p>}
+          {e.passage.map((q) => <blockquote><p>{q}</p></blockquote>)}
+          <p>Responses on record. <Fragment set:html={e.responses} /></p>
+          <p>Limit. <Fragment set:html={e.limit} /></p>
+          <p>Named in this entry: {e.people.join('; ')}. Each has an entry in <a href="/named/">the index of people named</a>.</p>
+          <p>Ledger {e.rows.length > 1 ? 'rows' : 'row'} {e.rows.map((r, i) => <>{i > 0 && ', '}<a class="row-id" href={`/ledger/#${r}`}>{r}</a></>)}</p>
+        </section>
+      ))}
+    </>
+  ))}
+
+  <h2 id="not-here">What this index does not contain</h2>
+  <ul>
+    <li>Any email read in the original. Every entry from the House and Justice Department releases rests on a news report, and a quotation from a news report carries that report’s grade, not the grade of the document.</li>
+    <li>Emails that involve anyone who has no entry in <a href="/named/">the index of people named</a>. Such an email is not listed and is not described, whoever reported it.</li>
+    <li>Emails between Harvard’s own officers and staff, which are not to or from Epstein.</li>
+    <li>Emails from collections that no official body released. One news organisation has reported on emails it obtained by itself; nothing from them is listed here.</li>
+    <li>Descriptions of correspondence whose source does not say that it mentions Harvard. Rows <a class="row-id" href="/ledger/#N-18">N-18</a>, <a class="row-id" href="/ledger/#N-19">N-19</a> and <a class="row-id" href="/ledger/#P-09">P-09</a> of the ledger record three such descriptions.</li>
+    <li>Anything on the subjects this site leaves out of an index of this kind: nothing about a person’s private life is taken from any email.</li>
+    <li>A count. The Boston Globe wrote that the released documents “mention Harvard more than 12,000 times” and did not say how that was counted.<Cite id="globe-2026-spotlight" /> A count of mentions is not a count of emails, and this page makes none.</li>
+  </ul>
+  <h3 id="refused">Addresses asked for and not read</h3>
+  <p>
+    The requests were made on 1 January 2027. Several passes ran, and each requested an address once; the Axios
+    address was requested by two of them. A page that refused was not asked for again and was not reached by
+    another route. The address of a news article is given up to its headline: an article that was not read is not
+    described here by its headline.
+  </p>
+  <div class="table-wrap full">
+    <table class="stack">
+      <thead><tr><th>What</th><th>Address</th><th>What came back</th></tr></thead>
+      <tbody>
+        {emailsNotRead.map((n) => (
+          <tr><th>{n.what}</th><td data-label="Address" class="small hash-url">{n.url}</td><td data-label="What came back">{n.result}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Also not read: the index pages of the Justice Department’s twelve data sets, which list files by number and
+    cannot be searched by word; the documents that a congressional letter of June 2026 cites by number; the
+    articles of Bloomberg News and the Wall Street Journal that other newspapers relay; and the part of two STAT
+    articles that lies behind a paywall. Eight addresses on AOL for copies of agency reports returned “not found”.
+    The saved texts of earlier work were searched by pattern, so an email that a report describes without quoting
+    it may have been missed.
+  </p>
+
+  <h2 id="originals">Where the originals are</h2>
+  <p>
+    These are the publishers’ own addresses. Only the first document was read for this site; the others are given
+    so that a reader can go to the releases themselves.
+  </p>
+  <ul>
+    <li>Harvard’s report of May 2020: the address and the copy that was read are in <a href="/sources/harvard-2020-report/">its entry in the source register</a>.</li>
+    <li>House Oversight Committee, release of documents from Epstein’s estate: <a href="https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/" rel="noopener noreferrer">oversight.house.gov</a>. The address is the one a search gave for the committee’s release; it refused the request made for this page, so the page was not seen.</li>
+    <li>Department of Justice, Epstein library: <a href="https://www.justice.gov/epstein" rel="noopener noreferrer">justice.gov/epstein</a>. The Department’s press release of 30 January 2026 is in <a href="/sources/doj-2026-3-5-million-pages-release/">the source register</a>.</li>
+  </ul>
+</Base>

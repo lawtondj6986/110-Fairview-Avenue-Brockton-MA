@@ -38,6 +38,7 @@ export const PAGES = [
   ['CHRON', '/chronology/'],
   ['COMP', '/comparison/'],
   ['BOTH', '/harvard-and-mit/'],
+  ['MAIL', '/epstein-emails/'],
   ['NAMED', '/named/'],
   ['RESP', '/responses/'],
   ['OPEN', '/open-questions/'],

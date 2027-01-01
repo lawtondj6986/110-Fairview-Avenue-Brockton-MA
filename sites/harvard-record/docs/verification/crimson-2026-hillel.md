@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### P-13 · Documented activity · graded A2
 
@@ -59,7 +59,18 @@ Also rests on: crimson-2003-mogul-donor, crimson-2018-epstein-ties, crimson-2019
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (8)
+### E-05 · Stated intent · graded A2
+
+> The Crimson reported, from Justice Department files, that after a meeting of April 2012 Henry Rosovsky emailed Epstein that a group of people he had assembled was “extremely interesting” and expressed hope that their next session would be “a bit more one on one.”
+
+Caveat that must travel with it: Two short phrases set in the Crimson’s own sentence, which does not make clear which of the two men had assembled the group. The article does not give the date of the email, and does not say who was in the group, where the meeting was held or whether a further session took place. The quoted words do not name Harvard. Mr Rosovsky, a former dean of the Faculty of Arts and Sciences, died in 2022; the article records no comment made for him, and no response to this email is on record. Row P-13 records the meetings the article says were scheduled. The email was not read for this site.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (9)
 
 **1. /before-2008/**
 
@@ -106,6 +117,12 @@ Also rests on: crimson-2003-mogul-donor, crimson-2018-epstein-ties, crimson-2019
 **8. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
 > A donation for Harvard Hillel’s building. The Crimson’s accounts of this gift differ. In 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction”, and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift. In 2018 it gave the year as 1990. On 12 September 2019 it reported a statement by Harvard Hillel’s executive director: Epstein “facilitated” the gift, which “was donated by the Wexners”; the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991; and Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment for that article. The Crimson wrote in 2019 that Epstein was Mr Wexner’s financial adviser at the time of the gift. In 2026 it reported that Epstein arranged a $2 million donation from Mr Wexner for the building in 1991. The accounts still differ on the year.
+
+- [ ] Supported by the document as written.
+
+**9. /epstein-emails/ (E-05, P-13)**
+
+> The Crimson reported, from Justice Department files, that after a meeting of April 2012 Henry Rosovsky, a former dean of Harvard’s Faculty of Arts and Sciences, emailed Epstein that a group of people he had assembled was “extremely interesting” and expressed hope that their next session would be “a bit more one on one.” The source’s words: “extremely interesting” “a bit more one on one.”
 
 - [ ] Supported by the document as written.
 

@@ -43,7 +43,7 @@ Also rests on: doj-2026-01-30-efta-production-letter
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (4)
 
 **1. /document-releases/**
 
@@ -60,6 +60,12 @@ Also rests on: doj-2026-01-30-efta-production-letter
 **3. /document-releases/**
 
 > 30 January 2026 Department of Justice Harvard Magazine dated a further release to 30 January 2026 and said the Department’s most recent release “includes millions of pages of financial records, correspondence, and photographs dating back more than a decade.” The Boston Globe put the Department’s release at 3.5 million documents, and wrote that the documents the government had released “mention Harvard more than 12,000 times”; it does not say how that count was made, and a count of mentions is not a count of documents. The Department’s own press release of 30 January 2026 counts pages, not documents, and gives 3.5 million as a total across its releases. It says the Department that day “published over 3 million additional pages” and that, with earlier releases, “this makes the total production nearly 3.5 million pages released in compliance with the Act.” It gives 19 November 2025 as the date the Act was signed. More on the Department’s letter of that date and its report to Congress of 14 February 2026 is below .
+
+- [ ] Supported by the document as written.
+
+**4. /epstein-emails/**
+
+> 19 December 2025 and 30 January 2026 Department of Justice The Crimson reported that the Department made public “thousands of files” on 19 December 2025. The Department’s press release of 30 January 2026 says that it “published over 3 million additional pages” that day. The Department’s library of the files did not open to the requests made for this page. entries below are taken from reports by the Crimson, the Boston Globe and CNN, which do not all say which of the Department’s releases a document came from.
 
 - [ ] Supported by the document as written.
 

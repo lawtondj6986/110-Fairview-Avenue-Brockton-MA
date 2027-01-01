@@ -31,7 +31,7 @@ Caveat that must travel with it: The Crimson reported that court filings indicat
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
 **1. /document-releases/**
 
@@ -42,6 +42,12 @@ Caveat that must travel with it: The Crimson reported that court filings indicat
 **2. /document-releases/**
 
 > On 22 December 2025 the Crimson reported that a will signed by Epstein in November 2014, among the files that appeared briefly on the Justice Department’s website, named Summers as a successor executor who would serve if one of three named executors did not. The Crimson reported that court filings indicate he was later removed from Epstein’s estate planning documents. A spokesperson for Summers said he “had absolutely no knowledge that he was included in an early version of Epstein’s will and had no involvement in his financial matters or the administration of his estate.”
+
+- [ ] Supported by the document as written.
+
+**3. /epstein-emails/**
+
+> 19 December 2025 and 30 January 2026 Department of Justice The Crimson reported that the Department made public “thousands of files” on 19 December 2025. The Department’s press release of 30 January 2026 says that it “published over 3 million additional pages” that day. The Department’s library of the files did not open to the requests made for this page. entries below are taken from reports by the Crimson, the Boston Globe and CNN, which do not all say which of the Department’s releases a document came from.
 
 - [ ] Supported by the document as written.
 

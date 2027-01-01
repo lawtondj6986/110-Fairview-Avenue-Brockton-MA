@@ -59,6 +59,11 @@ day, and the commands the maintainer runs once the owner says “done”.
   sources, 343 with a check date and three unread; 453 ledger rows, 451 with a check date and two pending
   (N-14 and C-32, both reworded after the separate pass of that day); 339 automated tests. A separate pass
   compared that day's additions with the saved texts; nine rows and eight sources carry its date.
+- **Size after the page on emails that mention Harvard was added on 1 January 2027:** 918 pages; 346 sources,
+  343 with a check date and three unread; 460 ledger rows, 457 with a check date and three pending (N-14, C-32
+  and E-04); 345 automated tests. A separate pass compared the seven rows E-01 to E-07 written for
+  `/epstein-emails/` with the saved texts that day: six carry its date, and E-04 was reworded after it. The
+  check dates of the sources were not moved.
   A separate pass on 30 December compared 21 rows and 11 sources with the saved texts and they carry that
   date. **Owner's decision, made 30 December 2026: the Gift Policy Guide is kept.** The guide's page on
   `alumni.harvard.edu` refused the request (403) and the guide's PDF, at another address on the same host that
@@ -302,6 +307,19 @@ it and how.
       29 December.
 - [x] **Compare row P-44 once more.** Who: a pass that did not write it. Done on 29 December 2026: the row
       had its further separate read and carries that check date.
+- [ ] **Compare row E-04 of `/epstein-emails/` with its sources once more.** Who: a pass that did not write
+      it. Rows E-01 to E-07 were written on 1 January 2027 from texts already read. A separate pass of that day
+      compared all seven, and the eleven entries, with the saved texts; E-01, E-02, E-03, E-05, E-06 and E-07
+      carry its date (in E-06 only a pointer to another row was corrected, from R-13 to R-13 and R-10). E-04 was
+      reworded after the pass (the committee and the date of the release are not given by the Crimson; the
+      statement of Mr Farkas at P-09; no comment from the Hasty Pudding Institute or MIT on the exchange) and
+      carries no check date. The entry `epstein-ito-2019` also gained rows P-09 and P-25 and `releaseNote`.
+      The page prints the addresses of nine unread news articles only up to the headline; the full addresses
+      as requested were: Axios https://www.axios.com/local/boston/2026/02/19/harvard-epstein-probe-donors-faculty-summers-nowak-church-farkas; the Chronicle https://www.chronicle.com/article/heres-what-the-latest-epstein-files-say-about-his-ties-to-higher-ed; Boston.com https://www.boston.com/news/national-news/2026/02/03/more-harvard-connections-jeffrey-epstein-revealed-new-documents/; NPR https://www.npr.org/2025/11/20/nx-s1-5613427/the-latest-epstein-emails-reveal-the-powerful-people-who-sought-his-counsel; Scientific American https://www.scientificamerican.com/article/jeffrey-epstein-emails-reveal-ties-to-prominent-scientists/; Times Higher Education https://www.timeshighereducation.com/news/he-was-surrounded-smart-people-academics-epstein-files; NBC News https://www.nbcnews.com/news/us-news/larry-summers-years-emails-jeffrey-epstein-roil-harvard-rcna244798; CP24 https://www.cp24.com/news/world/2026/02/13/professors-in-the-epstein-files-say-they-hoped-friendship-would-lead-to-research-funding/; Yahoo News https://www.yahoo.com/news/articles/jeffrey-epstein-larry-summers-exchanges-171053479.html. Each quotation is held in `src/data/epstein-emails.ts` (`passage`) and in the row.
+      The saved texts are the Crimson's articles of 12 and 27 November and 11 December 2025 and 1 February 2026,
+      the Boston Globe's of 18 November and 4 December 2025, and Harvard's report (p. 22, footnote 15). No
+      document of the House or Justice Department releases was read; if one is obtained, compare the entry with
+      it and say so in the entry's `through`.
 - [ ] **Compare the rows of `/harvard-and-mit/` with their sources.** Who: a pass that did not write them. A separate
       pass on 29 December 2026 compared every quotation with the text read; rows J-06 to J-11 and the source
       `cnn-2019-harvard-rejected-donations` carry that check date. Rows J-01, J-03, J-04 and J-05 were reworded
@@ -334,7 +352,7 @@ it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (346 sources and 453 claims after the further search for the page on the Clintons and Harvard on 1 January 2027; rendered again then).
+      `public/og.png` are typed into `scripts/og-card.html` (346 sources and 460 claims after the page on emails that mention Harvard was added on 1 January 2027; rendered again then).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 

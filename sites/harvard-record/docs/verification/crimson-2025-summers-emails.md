@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (6)
+## Ledger claims resting on this source (7)
 
 ### N-01 · Documented activity · graded A2
 
@@ -94,7 +94,18 @@ Caveat that must travel with it: A plan stated in a funding proposal. The articl
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+### E-01 · Stated intent · graded A2
+
+> The Crimson reported, from emails that it says a House committee released, that in a 2014 thread with Epstein about a potential $500,000 contribution to her project Elisa New asked him for feedback and edits on her draft budget; that the planned funding was intended, she wrote, to “give me discretion over its disbursement to Harvard and WGBH.”; and that she wrote that Lawrence Summers had told her that Epstein and “a friend would like to contribute.”
+
+Caveat that must travel with it: What she wrote, including what she wrote that Mr Summers had told her; it is not a finding that he said it, that it was true or that anything was done. The thread is row N-15, and this row adds only the words quoted here. The Crimson does not say whether they and the words at N-15 and C-12 come from one message or from several, and it does not name the friend. The sources checked do not say that the $500,000 contribution was made. Mr Summers wrote to the Crimson for the same article: “I have great regrets in my life,” and “As I have said before, my association with Jeffrey Epstein was a major error of judgement.” Professor New’s statements are at N-16. University spokespeople declined to comment on the article and referred the Crimson to Harvard’s 2020 report. The emails were not read for this site.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (10)
 
 **1. /clintons-and-harvard/**
 
@@ -135,6 +146,24 @@ Caveat that must travel with it: A plan stated in a funding proposal. The articl
 **7. /document-releases/**
 
 > The Crimson reported, from the House release, that in a 2014 thread New and Epstein discussed a potential $500,000 contribution to the project, that she asked him for comments on a draft budget, and that she wrote: “It will absolutely be a Harvard gift,” adding that the donation “will count as Campaign success.” The sources checked do not say that a $500,000 gift was made. Harvard Magazine described the new information as “Epstein’s apparent role in soliciting a donation sometime in 2014 or 2015” for the project, and said the 2020 report had not mentioned it. The Crimson also reported that New wrote in the released emails that Epstein had helped broker a gift of an unspecified amount from a private-equity executive, and that the correspondence ran from 2013 to at least 2018. Donors named in the releases are covered at Donors and community .
+
+- [ ] Supported by the document as written.
+
+**8. /epstein-emails/**
+
+> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson, which says that it reviewed the messages, described “more than 20,000 documents” in one article and “a cache of 23,000 documents” in another. The committee’s own page did not open to the request made for this page. entries below are taken from the Crimson’s and the Boston Globe’s reports of this release.
+
+- [ ] Supported by the document as written.
+
+**9. /epstein-emails/ (N-04)**
+
+> The Crimson reported that it reviewed hundreds of messages between Lawrence Summers, Harvard’s president from 2001 to 2006, and Epstein, spanning 2013 to 2019 and continuing until 5 July 2019. Row N-04 and the page about the releases give what the Crimson and other outlets reported from them.
+
+- [ ] Supported by the document as written.
+
+**10. /epstein-emails/ (N-15, C-12, E-01)**
+
+> The Crimson reported that in a 2014 thread Elisa New, a Harvard professor who is now emerita, and Epstein discussed a potential $500,000 contribution to her “Poetry in America” project. It reported that, according to an email from her, Epstein and Lawrence Summers had previously talked about the idea, and that she asked Epstein for feedback and edits on her draft budget. It quoted her: “It will absolutely be a Harvard gift,” and that the donation “will count as Campaign success.” It reported that a proposal said the planned funding “would underwrite interviews with prominent figures — including Bill Clinton”, and was intended, she wrote, to “give me discretion over its disbursement to Harvard and WGBH.” It reported that she wrote that Mr Summers had told her that Epstein and “a friend would like to contribute.” The source’s words: “It will absolutely be a Harvard gift,” “will count as Campaign success.” “give me discretion over its disbursement to Harvard and WGBH.” “a friend would like to contribute.”
 
 - [ ] Supported by the document as written.
 

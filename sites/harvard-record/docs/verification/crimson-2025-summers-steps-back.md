@@ -72,7 +72,7 @@ Also rests on: crimson-2025-warren-summers, cnn-2025-11-17-summers-ashamed
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (4)
+## Sentences on the site that cite this source (6)
 
 **1. /document-releases/**
 
@@ -95,6 +95,18 @@ Also rests on: crimson-2025-warren-summers, cnn-2025-11-17-summers-ashamed
 **4. /document-releases/**
 
 > 17 and 18 November 2025 Summers said he would step back from public commitments while continuing to teach. He stepped down as an adviser to the Yale Budget Lab and his fellowship at the Center for American Progress ended. On 18 November the New York Times said it did not intend to renew his one-year contract as a contributing opinion writer.
+
+- [ ] Supported by the document as written.
+
+**5. /epstein-emails/**
+
+> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson, which says that it reviewed the messages, described “more than 20,000 documents” in one article and “a cache of 23,000 documents” in another. The committee’s own page did not open to the request made for this page. entries below are taken from the Crimson’s and the Boston Globe’s reports of this release.
+
+- [ ] Supported by the document as written.
+
+**6. /epstein-emails/ (N-04)**
+
+> The Crimson reported that it reviewed hundreds of messages between Lawrence Summers, Harvard’s president from 2001 to 2006, and Epstein, spanning 2013 to 2019 and continuing until 5 July 2019. Row N-04 and the page about the releases give what the Crimson and other outlets reported from them.
 
 - [ ] Supported by the document as written.
 

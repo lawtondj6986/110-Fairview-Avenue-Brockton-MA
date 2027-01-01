@@ -1670,7 +1670,7 @@ export const sources: Record<string, Source> = {
     url: 'https://www.bostonglobe.com/2025/12/04/metro/jeffrey-epstein-hasty-pudding-harvard/',
     grade: 'A2',
     topic: 'Donors',
-    note: 'Date taken from the page’s metadata. Cited only for two statements it carries, one by a spokesperson for Andrew Farkas and one on behalf of the Hasty Pudding’s alumni board, and for its sentence, credited to the Crimson, on what the Institute said it would do after the later gifts were reported. The gifts it reports are given on this site from other sources.',
+    note: 'Date taken from the page’s metadata. Cited for two statements it carries, one by a spokesperson for Andrew Farkas and one on behalf of the Hasty Pudding’s alumni board, for its sentence, credited to the Crimson, on what the Institute said it would do after the later gifts were reported, and, since 1 January 2027, for its sentence that it is not known whether Mr Farkas gave to the MIT lab (row E-04). The gifts it reports are given on this site from other sources.',
     checked: '2026-12-28',
   },
   'globe-2025-doj-files-harvard-summers': {

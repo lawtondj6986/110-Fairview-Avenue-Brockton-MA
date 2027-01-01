@@ -3319,4 +3319,54 @@ export const claims: Claim[] = [
     caveat: 'Harvard’s own description of the survey, on a page that prints no date and was read on 30 December 2026; its questions and answers are in the future tense. The page links the Harvard report and data tables, which were not obtained and were not read.',
     checked: '2026-12-30',
   },
+
+  // ------------------------------------------------------------ Emails that mention Harvard (added 1 January 2027 for /epstein-emails/; words not on the site before, each from a text already read; a separate pass of the same day compared the seven rows with the saved texts and six carry its date; E-04 was reworded after that pass and carries none)
+  {
+    id: 'E-01', page: '/epstein-emails/', topic: 'Document releases',
+    claim: 'The Crimson reported, from emails that it says a House committee released, that in a 2014 thread with Epstein about a potential $500,000 contribution to her project Elisa New asked him for feedback and edits on her draft budget; that the planned funding was intended, she wrote, to “give me discretion over its disbursement to Harvard and WGBH.”; and that she wrote that Lawrence Summers had told her that Epstein and “a friend would like to contribute.”',
+    state: 'intent', grade: 'A2', sources: ['crimson-2025-summers-emails'],
+    caveat: 'What she wrote, including what she wrote that Mr Summers had told her; it is not a finding that he said it, that it was true or that anything was done. The thread is row N-15, and this row adds only the words quoted here. The Crimson does not say whether they and the words at N-15 and C-12 come from one message or from several, and it does not name the friend. The sources checked do not say that the $500,000 contribution was made. Mr Summers wrote to the Crimson for the same article: “I have great regrets in my life,” and “As I have said before, my association with Jeffrey Epstein was a major error of judgement.” Professor New’s statements are at N-16. University spokespeople declined to comment on the article and referred the Crimson to Harvard’s 2020 report. The emails were not read for this site.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'E-02', page: '/epstein-emails/', topic: 'Document releases',
+    claim: 'The Crimson reported, from emails that it says the House Oversight Committee released, that in a 2015 email to Epstein Elisa New wrote: “Jeffrey, you have been such a wonderful supporter of my Poetry in America project,”.',
+    state: 'intent', grade: 'A2', sources: ['crimson-2025-poetry'],
+    caveat: 'Her words as the Crimson quotes them; they do not say what support had been given by then. The article says of her: “She did not respond to multiple requests for comment for this article.” Her other statements are at N-16. The article also says: “A University spokesperson did not respond to a request for comment Thursday afternoon.” The same article quotes another message of 2015 from her to Epstein (E-03) and does not say whether the two are one email. The gift on record from an Epstein foundation to her nonprofit is $110,000 in 2016 (N-15). The email was not read for this site.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'E-03', page: '/epstein-emails/', topic: 'Introduced donors',
+    claim: 'The Crimson reported that Elisa New wrote to Epstein in 2015: “The Leon Black gift changed everything for me last year,” and “It gave me leverage, enabling me to set down a solid Harvard base for my activities by giving the school something to point to.”, and that she added: “The money did it: as soon as they heard about the gift, they took my project more seriously,”.',
+    state: 'intent', grade: 'A2', sources: ['crimson-2025-poetry', 'globe-2025-report-omitted-gift'],
+    caveat: 'Her own account in an email, not a finding about the gift. The gift is row D-13, which already carries part of the second sentence; this row adds the rest of her words. The article does not say who “they” were, does not give the amount, and does not say whether the gift went to Harvard or to the nonprofit that produces her series. The Crimson’s description of Epstein’s part in the gift is the newspaper’s and is not a quotation from this email. Professor New did not respond to the Crimson’s requests for comment for the article; her other statements are at N-16. The Crimson’s article records no response from Mr Black on this gift and does not say whether he was asked; the Boston Globe reported on 18 November 2025 that a spokesperson for him declined to comment. A University spokesperson did not respond to the Crimson’s request. The email was not read for this site.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'E-04', page: '/epstein-emails/', topic: 'Document releases',
+    claim: 'The Crimson reported, from “emails released by Congress last week”, that in 2019, after Joi Ito, then the director of the MIT Media Lab, told Epstein that a $25,000 gift had been rejected, Epstein wrote: “i can have andrew farkas , he gave a building to the hasty pudding harvard. fund plant guys,”, and that when Mr Ito replied that Mr Farkas could contribute directly to him at MIT and asked about the amount, Epstein replied: “100-200.”',
+    state: 'intent', grade: 'A2', sources: ['crimson-2025-pudding-gratitude', 'globe-2025-hasty-pudding'],
+    caveat: 'What Epstein wrote about Mr Farkas; it does not show that Mr Farkas knew of it, agreed to it or gave anything, and neither article reports such a gift. The Boston Globe, reporting the same emails on 4 December 2025, wrote: “It is not known whether Farkas himself donated to the MIT lab.” The Crimson’s article is dated 27 November 2025; it says the messages began in February 2019 and speaks of “the spring of 2019”, and it gives no unit for “100-200”. The Crimson’s article records no comment from Mr Farkas on this exchange; the Globe’s article quotes a spokesperson for him: “While Mr. Farkas’ dealings with Mr. Epstein were entirely related to their business relationship, he regrets their association and condemns Epstein’s crimes”. His statement is at P-09. The sources read record no response from Mr Ito to this exchange; his apology of 15 August 2019, as The Tech reported it, is in his entry in the index of people named. The two newspapers word Mr Ito’s description of the rejected gift differently, and it is not quoted here. The Crimson does not name the committee or give the date of the release; the Globe says the emails “were released by the House Oversight Committee in November.” Neither article records a comment from the Hasty Pudding Institute or from MIT on this exchange. The emails were not read for this site.',
+  },
+  {
+    id: 'E-05', page: '/epstein-emails/', topic: 'Document releases',
+    claim: 'The Crimson reported, from Justice Department files, that after a meeting of April 2012 Henry Rosovsky emailed Epstein that a group of people he had assembled was “extremely interesting” and expressed hope that their next session would be “a bit more one on one.”',
+    state: 'intent', grade: 'A2', sources: ['crimson-2026-hillel'],
+    caveat: 'Two short phrases set in the Crimson’s own sentence, which does not make clear which of the two men had assembled the group. The article does not give the date of the email, and does not say who was in the group, where the meeting was held or whether a further session took place. The quoted words do not name Harvard. Mr Rosovsky, a former dean of the Faculty of Arts and Sciences, died in 2022; the article records no comment made for him, and no response to this email is on record. Row P-13 records the meetings the article says were scheduled. The email was not read for this site.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'E-06', page: '/epstein-emails/', topic: 'Funding',
+    claim: 'Harvard’s 2020 report says in a footnote that in May 2014 Professor Martin Nowak “wrote Epstein”, and prints his words: “it was great to talk. our current lease ends on 30 June 2015. [...] so it would be good to get something this summer. We could then extend our lease until 2017.”',
+    state: 'intent', grade: 'A1', sources: ['harvard-2020-report'],
+    caveat: 'What he wrote, as the report prints it; it does not show that anything was given in answer to it. The report does not say by what means he wrote. The footnote is attached to the report’s statement that in 2014 Professor Nowak “needed additional funds to keep PED operating at its One Brattle Square offices”. The three points in square brackets mark one sentence left out here, which refers to a member of the Program’s staff by office. The report prints no quotation mark at the end of the passage. The words speak of the Program’s lease and do not name Harvard. No response to this passage is on record; his statement of 26 March 2021 is at R-13, his statement of 25 February 2026 is at R-10, and both are in his entry in the index of people named. Report, p. 22, footnote 15.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'E-07', page: '/epstein-emails/', topic: 'Document releases',
+    claim: 'The Boston Globe reported, from emails that it says a House committee released, that in 2014 Elisa New wrote to Epstein that Lawrence Summers had told her that both Epstein and a friend wanted to donate to her work, and that she wrote: “Hallelujah and thank you a million times, Jeffrey,”.',
+    state: 'intent', grade: 'A2', sources: ['globe-2025-report-omitted-gift'],
+    caveat: 'The Globe’s account of an email that was not read for this site. Its sentence ends “suggesting a $500,000 gift” and does not make clear who suggested the figure; it does not name the friend in this passage. What she wrote that Mr Summers had told her is her account, not his. Neither the Globe nor the Crimson says whether this email belongs to the thread at N-15, and this site does not say that it does. The same article quotes her as writing that “your friend would like this to be a Harvard gift.” (D-13). The sources checked do not say that a gift of $500,000 was made. The Globe reported in the same article that she did not respond to its detailed questions and that she said she was “deeply sorry for maintaining contact with him.”, and that Mr Summers said in a statement that he was “deeply ashamed of my actions and recognize the pain they have caused.”',
+    checked: '2027-01-01',
+  },
 ];

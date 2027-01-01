@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (5)
 
 ### N-16 · Documented activity · graded A2
 
@@ -57,7 +57,31 @@ Also rests on: crimson-2025-review, globe-2025-report-omitted-gift
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+### E-02 · Stated intent · graded A2
+
+> The Crimson reported, from emails that it says the House Oversight Committee released, that in a 2015 email to Epstein Elisa New wrote: “Jeffrey, you have been such a wonderful supporter of my Poetry in America project,”.
+
+Caveat that must travel with it: Her words as the Crimson quotes them; they do not say what support had been given by then. The article says of her: “She did not respond to multiple requests for comment for this article.” Her other statements are at N-16. The article also says: “A University spokesperson did not respond to a request for comment Thursday afternoon.” The same article quotes another message of 2015 from her to Epstein (E-03) and does not say whether the two are one email. The gift on record from an Epstein foundation to her nonprofit is $110,000 in 2016 (N-15). The email was not read for this site.
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### E-03 · Stated intent · graded A2
+
+> The Crimson reported that Elisa New wrote to Epstein in 2015: “The Leon Black gift changed everything for me last year,” and “It gave me leverage, enabling me to set down a solid Harvard base for my activities by giving the school something to point to.”, and that she added: “The money did it: as soon as they heard about the gift, they took my project more seriously,”.
+
+Caveat that must travel with it: Her own account in an email, not a finding about the gift. The gift is row D-13, which already carries part of the second sentence; this row adds the rest of her words. The article does not say who “they” were, does not give the amount, and does not say whether the gift went to Harvard or to the nonprofit that produces her series. The Crimson’s description of Epstein’s part in the gift is the newspaper’s and is not a quotation from this email. Professor New did not respond to the Crimson’s requests for comment for the article; her other statements are at N-16. The Crimson’s article records no response from Mr Black on this gift and does not say whether he was asked; the Boston Globe reported on 18 November 2025 that a spokesperson for him declined to comment. A University spokesperson did not respond to the Crimson’s request. The email was not read for this site.
+
+Also rests on: globe-2025-report-omitted-gift
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (7)
 
 **1. /document-releases/**
 
@@ -86,6 +110,18 @@ Also rests on: crimson-2025-review, globe-2025-report-omitted-gift
 **5. /donor-pathways/**
 
 > A separate gift came to light in 2025. The Crimson reported, from emails released by a committee of the U.S. House of Representatives, that Elisa New, a professor of English, now emerita, accepted an unspecified amount of money from Mr Black “in a gift that she wrote Epstein helped broker.” A later Crimson article said Harvard’s 2020 report did not include that gift. The report mentions no gift from Mr Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. Professor New did not respond to the Crimson’s requests for comment for that article, of 11 December 2025, and neither did a University spokesperson. The Crimson reported in the same article that she had told the Boston Globe she was unaware of Harvard’s bar on gifts from Epstein when she took a donation from Epstein in 2016; her statements are set out at document releases . The two Crimson articles record no response from Mr Black on this gift and do not say whether he was asked; the Boston Globe’s article of 18 November 2025 about it says that a spokesperson for him declined to comment. It says that Professor New did not respond to its detailed questions, among them how much money Epstein had arranged for her to receive from Mr Black, and that she did say she regretted accepting another gift directly from Epstein and was “deeply sorry for maintaining contact with him.” Two passages bear on which body received it and do not settle the point. The Crimson quoted her e-mail of 2015, which says that the gift enabled her “to set down a solid Harvard base for my activities by giving the school something to point to.” The Globe reported that in 2014, after a gift of $500,000 had been suggested, she wrote to Epstein that “your friend would like this to be a Harvard gift.” The Crimson articles do not say whether the gift was made to Harvard or to the nonprofit that produces her series, Poetry in America.
+
+- [ ] Supported by the document as written.
+
+**6. /epstein-emails/ (E-02)**
+
+> The Crimson reported that in a 2015 email to Epstein Professor New wrote: “Jeffrey, you have been such a wonderful supporter of my Poetry in America project,”. The source’s words: “Jeffrey, you have been such a wonderful supporter of my Poetry in America project,”
+
+- [ ] Supported by the document as written.
+
+**7. /epstein-emails/ (D-13, E-03)**
+
+> The Crimson reported that Professor New wrote to Epstein in 2015: “The Leon Black gift changed everything for me last year,” and “It gave me leverage, enabling me to set down a solid Harvard base for my activities by giving the school something to point to.” It reported that she added: “The money did it: as soon as they heard about the gift, they took my project more seriously,”. Row D-13 records what the Crimson and the Globe reported about the gift. The source’s words: “The Leon Black gift changed everything for me last year,” “It gave me leverage, enabling me to set down a solid Harvard base for my activities by giving the school something to point to.” “The money did it: as soon as they heard about the gift, they took my project more seriously,”
 
 - [ ] Supported by the document as written.
 

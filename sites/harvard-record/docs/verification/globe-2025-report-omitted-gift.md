@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (6)
 
 ### N-16 · Documented activity · graded A2
 
@@ -72,7 +72,31 @@ Also rests on: crimson-2023-summers-wsj, crimson-2023-nowak, crimson-2018-epstei
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (6)
+### E-03 · Stated intent · graded A2
+
+> The Crimson reported that Elisa New wrote to Epstein in 2015: “The Leon Black gift changed everything for me last year,” and “It gave me leverage, enabling me to set down a solid Harvard base for my activities by giving the school something to point to.”, and that she added: “The money did it: as soon as they heard about the gift, they took my project more seriously,”.
+
+Caveat that must travel with it: Her own account in an email, not a finding about the gift. The gift is row D-13, which already carries part of the second sentence; this row adds the rest of her words. The article does not say who “they” were, does not give the amount, and does not say whether the gift went to Harvard or to the nonprofit that produces her series. The Crimson’s description of Epstein’s part in the gift is the newspaper’s and is not a quotation from this email. Professor New did not respond to the Crimson’s requests for comment for the article; her other statements are at N-16. The Crimson’s article records no response from Mr Black on this gift and does not say whether he was asked; the Boston Globe reported on 18 November 2025 that a spokesperson for him declined to comment. A University spokesperson did not respond to the Crimson’s request. The email was not read for this site.
+
+Also rests on: crimson-2025-poetry
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### E-07 · Stated intent · graded A2
+
+> The Boston Globe reported, from emails that it says a House committee released, that in 2014 Elisa New wrote to Epstein that Lawrence Summers had told her that both Epstein and a friend wanted to donate to her work, and that she wrote: “Hallelujah and thank you a million times, Jeffrey,”.
+
+Caveat that must travel with it: The Globe’s account of an email that was not read for this site. Its sentence ends “suggesting a $500,000 gift” and does not make clear who suggested the figure; it does not name the friend in this passage. What she wrote that Mr Summers had told her is her account, not his. Neither the Globe nor the Crimson says whether this email belongs to the thread at N-15, and this site does not say that it does. The same article quotes her as writing that “your friend would like this to be a Harvard gift.” (D-13). The sources checked do not say that a gift of $500,000 was made. The Globe reported in the same article that she did not respond to its detailed questions and that she said she was “deeply sorry for maintaining contact with him.”, and that Mr Summers said in a statement that he was “deeply ashamed of my actions and recognize the pain they have caused.”
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (7)
 
 **1. /before-2008/**
 
@@ -107,6 +131,12 @@ Also rests on: crimson-2023-summers-wsj, crimson-2023-nowak, crimson-2018-epstei
 **6. /harvard-reviews/**
 
 > In an unsigned brief posted on 10 December 2025 for its issue of January and February 2026, Harvard Magazine wrote of the 2020 report: “Not mentioned was the donation Epstein apparently helped secure for” Elisa New, a professor emerita, “raising fresh questions about the thoroughness of Harvard’s earlier investigation”. The words between the two quoted passages, which describe her, are left out here. The sentence is the magazine’s characterisation, and “apparently” is its word. It is not a finding. The brief does not say who gave the donation. The Crimson had reported in November 2025 that she accepted an unspecified amount of money from the donor Leon Black “in a gift that she wrote Epstein helped broker.” What the report itself says is this. It mentions no gift from Mr. Black for her work; it names her once, in a footnote about a 2016 gift from an Epstein foundation to her nonprofit, which it says was not a gift to Harvard and which it did not examine. The brief records no response from Professor New or from Harvard on this point. The Boston Globe reported, in an article of 18 November 2025 read as updated on 12 December 2025, that she did not respond to its detailed questions; that she said she regretted accepting another gift, made directly by Epstein, and was “deeply sorry for maintaining contact with him”; and that a spokesperson for Mr. Black declined to comment. Her statements to other outlets are on the Document releases page.
+
+- [ ] Supported by the document as written.
+
+**7. /epstein-emails/ (E-07, D-13)**
+
+> The Boston Globe reported that in 2014 Professor New wrote to Epstein that Lawrence Summers had told her that both Epstein and a friend wanted to donate to her work, “suggesting a $500,000 gift”, in the Globe’s words. It quoted her: “Hallelujah and thank you a million times, Jeffrey,” and “your friend would like this to be a Harvard gift.” The source’s words: “Hallelujah and thank you a million times, Jeffrey,” “your friend would like this to be a Harvard gift.”
 
 - [ ] Supported by the document as written.
 

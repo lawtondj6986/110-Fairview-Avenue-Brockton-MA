@@ -85,6 +85,7 @@ export const recordOrder: { href: string; label: string; long: string }[] = [
   byHref('/donor-pathways/'),
   byHref('/harvard-reviews/'),
   byHref('/document-releases/'),
+  { href: '/epstein-emails/', label: 'Released emails', long: 'Emails that mention Harvard: what was released, and what each source says' },
   { href: '/donors-and-community/', label: 'Donors and community', long: 'Donors named in the releases, and how the Harvard community responded' },
   { href: '/ghislaine-maxwell/', label: 'Maxwell interview', long: 'What Ghislaine Maxwell said about Harvard, and why it is untested' },
   byHref('/dna-genetics/'),

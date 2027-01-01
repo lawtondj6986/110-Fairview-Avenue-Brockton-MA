@@ -394,3 +394,12 @@ test('search: a page printed from a data file is found by the words of its items
   const ix2 = prepare(buildIndex([...small, E2('Harvard and MIT in one source', '/harvard-and-mit/', 'p', 'The matters in which a single source names both.', x)]));
   assert.ok(shown(search(ix2, 'media lab')).some((h) => h.d.u === '/harvard-and-mit/'));
 });
+
+test('search: the index of released emails is found by the words of its entries', () => {
+  const x = pageDataText['/epstein-emails/'];
+  for (const w of ['Hallelujah', 'Rosovsky', 'Georgarage', 'wonderful supporter', 'Hasty Pudding', 'E-04', 'N-47', 'House Oversight']) {
+    if (w === 'Georgarage') { assert.ok(!x.includes(w), 'a matter the index leaves to another page is in its search text'); continue; }
+    assert.ok(x.includes(w), `the index of emails is not found by “${w}”`);
+  }
+  assert.ok(!/<[^>]+>/.test(x), 'tags in the search text');
+});

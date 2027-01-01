@@ -6,6 +6,7 @@
  * Add a line here for any such page. Plain text: tags are removed.
  */
 import { bothItems, bothNotFound } from '../data/harvard-and-mit.ts';
+import { emailEntries, emailReleases } from '../data/epstein-emails.ts';
 
 const plain = (s: string) => s.replace(/<[^>]+>/g, ' ');
 
@@ -13,5 +14,9 @@ export const pageDataText: Record<string, string> = {
   '/harvard-and-mit/': plain([
     ...bothItems.flatMap((i) => [i.heading, i.statement, ...i.passage, i.responses, i.limit, i.row]),
     ...bothNotFound,
+  ].join(' ')),
+  '/epstein-emails/': plain([
+    ...emailEntries.flatMap((e) => [e.heading, e.date, e.from, e.to, e.releaseNote ?? '', e.through, e.statement, ...e.passage, e.responses, e.limit, ...e.people, ...e.rows]),
+    ...emailReleases.flatMap((r) => [r.name, r.by, r.when]),
   ].join(' ')),
 };

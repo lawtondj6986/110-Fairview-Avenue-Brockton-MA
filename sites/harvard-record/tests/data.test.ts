@@ -328,7 +328,7 @@ test('record order: every record page once, the header pages among them, each wi
   assert.equal(new Set(hrefs).size, hrefs.length);
   const util = ['/', '/reference/', '/methodology/', '/about/'];
   for (const n of nav) if (!util.includes(n.href)) assert.ok(hrefs.includes(n.href), `${n.href} is in the header and not in recordOrder`);
-  for (const h of ['/before-2008/', '/donors-and-community/', '/ghislaine-maxwell/', '/clintons-and-harvard/', '/harvard-and-mit/']) assert.ok(hrefs.includes(h), `${h} missing`);
+  for (const h of ['/before-2008/', '/donors-and-community/', '/ghislaine-maxwell/', '/clintons-and-harvard/', '/harvard-and-mit/', '/epstein-emails/']) assert.ok(hrefs.includes(h), `${h} missing`);
   const files = readdirSync(new URL('../src/pages/', import.meta.url));
   for (const n of recordOrder) { assert.ok(files.includes(`${n.href.replace(/\//g, '')}.astro`), `no page for ${n.href}`); assert.ok(n.long && n.label); }
 });
@@ -505,4 +505,109 @@ test('Harvard and MIT: people and matters left off the page stay off it', () => 
   // The researcher of footnote 14 is named nowhere in the site's data.
   const all = [JSON.stringify(claims), JSON.stringify(sources), JSON.stringify(named), JSON.stringify(updates)].join(' ');
   for (const w of held.slice(0, 2)) assert.ok(!new RegExp(`\\b${w}\\b`).test(all), 'the researcher of footnote 14 is named in the data');
+});
+
+// ------------------------------------------------------------------ Emails that mention Harvard
+import { emailEntries, emailReleases, emailsNotRead, SENSITIVE } from '../src/data/epstein-emails.ts';
+
+// Words the page may not use in its own voice. They may stand inside a source's quoted words.
+const EMAIL_BANNED = /\b(network\w*|ring|cabal|exposed?|scandal\w*|cover-?up)\b/i;
+const emailFields = (e: (typeof emailEntries)[number]) => [e.heading, e.date, e.from, e.to, e.through, e.statement, ...e.passage, e.responses, e.limit];
+
+test('emails: every person in an entry has an entry in the index of people named', () => {
+  const names = new Set(named.map((n) => n.name));
+  for (const e of emailEntries) {
+    assert.ok(e.people.length >= 2 && e.people.includes('Jeffrey Epstein'), `${e.id}: people`);
+    for (const p of e.people) assert.ok(names.has(p), `${e.id}: ${p} is not in src/data/named.ts`);
+    // A surname of the index that appears in the entry's words must be listed in `people`.
+    const text = emailFields(e).join(' ');
+    for (const n of named.filter((n) => !['institution', 'source', 'campus'].includes(n.role))) {
+      const surname = n.sort.split(',')[0];
+      // Two surnames are also common words, so they are looked for with a title or a given name.
+      const first = n.name.split(' ')[0];
+      const re = surname === 'Clinton' ? new RegExp(first === 'Bill' ? 'Bill Clinton|Mr Clinton' : `${first} Clinton|Mrs Clinton|Secretary Clinton`) : ['New', 'Black', 'Smith', 'Lee', 'Gay', 'Bok'].includes(surname) ? new RegExp(`(Professor|Mr|Ms|Dean|${n.name.split(' ')[0]}) (\\w\\. )?${surname}\\b`) : new RegExp(`\\b${surname}\\b`);
+      if (re.test(text)) assert.ok(e.people.includes(n.name), `${e.id}: the words name ${n.name}, who is not in its list of people`);
+    }
+    // And the entry of each person listed says that the person is on this page.
+    for (const p of e.people) assert.ok(named.find((n) => n.name === p)!.pages.includes('/epstein-emails/'), `${p}: the index of people named does not list /epstein-emails/`);
+  }
+});
+
+test('emails: every entry has a source, a release, ledger rows, a limit and responses', () => {
+  const rowIds = new Map(claims.map((c) => [c.id, c]));
+  const releases = new Set(emailReleases.map((r) => r.id));
+  assert.equal(new Set(emailEntries.map((e) => e.id)).size, emailEntries.length);
+  for (const e of emailEntries) {
+    assert.ok(e.cites.length > 0, `${e.id}: no source`);
+    assert.ok(e.rows.length > 0, `${e.id}: no ledger row`);
+    for (const r of e.rows) assert.ok(rowIds.has(r), `${e.id}: no ledger row ${r}`);
+    for (const c of e.cites) {
+      assert.ok(sources[c.id], `${e.id}: unknown source ${c.id}`);
+      assert.ok(e.rows.some((r) => rowIds.get(r)!.sources.includes(c.id)), `${e.id}: cites ${c.id}, which none of its ledger rows does`);
+    }
+    assert.ok(releases.has(e.release), `${e.id}: release`);
+    assert.ok(e.limit.length > 60, `${e.id}: every entry states its limit`);
+    assert.ok(e.responses.length > 60, `${e.id}: every entry states the responses on record, or that none is`);
+    for (const f of ['date', 'from', 'to', 'through'] as const) assert.ok(e[f].length > 3, `${e.id}: ${f}`);
+    assert.match(e.date, /\d{4}/, `${e.id}: the date gives a year, or the year of what it followed`);
+    // Only Harvard's report was read in the original; every other entry must say that the email was not read.
+    if (e.release !== 'harvard-2020') assert.match(e.through, /not read for this site/, `${e.id}: must say the email was not read`);
+    // A quotation in the statement that is given as the email's words is among the passages.
+    for (const q of e.passage) assert.ok(q.length >= 8 && !/^[“"]/.test(q), `${e.id}: a passage is held without its opening quotation mark`);
+  }
+});
+
+test('emails: the E rows are written for this page, state their limits and are no finding', () => {
+  const rows = claims.filter((c) => c.page === '/epstein-emails/');
+  assert.ok(rows.length >= 7);
+  for (const c of rows) {
+    assert.match(c.id, /^E-\d{2}$/, c.id);
+    assert.notEqual(c.state, 'verified', `${c.id}: what someone wrote is not an official finding`);
+    assert.ok(c.caveat && c.caveat.length > 120, `${c.id}: every row on this page states its limits`);
+    assert.ok(emailEntries.some((e) => e.rows.includes(c.id)), `${c.id}: an E row with no entry on the page`);
+    assert.ok(!SENSITIVE.test(`${c.claim} ${c.caveat}`), `${c.id}: ${`${c.claim} ${c.caveat}`.match(SENSITIVE)?.[0]}`);
+    assert.ok(!EMAIL_BANNED.test(unquote(`${c.claim} ${c.caveat}`)), `${c.id}: a banned word outside quotation marks`);
+  }
+  for (const c of claims.filter((c) => /^E-/.test(c.id))) assert.equal(c.page, '/epstein-emails/', c.id);
+});
+
+test('emails: no entry carries a sensitive term, and the page’s own words carry none of the banned words', () => {
+  for (const e of emailEntries) for (const f of emailFields(e)) {
+    assert.ok(!SENSITIVE.test(f), `${e.id}: “${f.match(SENSITIVE)?.[0]}”`);
+  }
+  for (const w of ['sex crimes', 'a victim', 'her health', 'his daughter', 'massage', 'DNA', 'patients']) assert.ok(SENSITIVE.test(w), `the list does not catch “${w}”`);
+  for (const w of ['Summers', 'Harvard Medical School', 'minority', 'a professor of genetics', 'person']) assert.ok(!SENSITIVE.test(w), `the list catches “${w}”`);
+  const page = readFileSync(new URL('../src/pages/epstein-emails.astro', import.meta.url), 'utf8');
+  const own = unquote(page.replace(/^---[\s\S]*?---/, '').replace(/<[^>]+>/g, ' ').replace(/\{[^}]*\}/g, ' '));
+  assert.ok(!EMAIL_BANNED.test(own), `the page: ${own.match(EMAIL_BANNED)?.[0]}`);
+  assert.ok(!SENSITIVE.test(own), `the page: ${own.match(SENSITIVE)?.[0]}`);
+  for (const e of emailEntries) for (const f of [e.heading, e.date, e.from, e.to, e.through, e.statement, e.responses, e.limit]) {
+    assert.ok(!EMAIL_BANNED.test(unquote(f)), `${e.id}: “${unquote(f).match(EMAIL_BANNED)?.[0]}” outside quotation marks`);
+    assert.ok(!/—/.test(unquote(f)), `${e.id}: a dash outside quotation marks`);
+  }
+  for (const n of emailsNotRead) {
+    assert.ok(!EMAIL_BANNED.test(unquote(`${n.what} ${n.result}`)), n.url);
+    assert.equal(new URL(n.url).protocol, 'https:');
+  }
+  assert.equal(new Set(emailsNotRead.map((n) => n.url)).size, emailsNotRead.length);
+  for (const w of ['network', 'a ring', 'cabal', 'exposed', 'scandal', 'cover-up', 'coverup']) assert.ok(EMAIL_BANNED.test(w), w);
+  for (const w of ['referring', 'offering', 'during']) assert.ok(!EMAIL_BANNED.test(w), w);
+});
+
+test('emails: the page says what an email is and is not, and what it leaves out', () => {
+  const page = readFileSync(new URL('../src/pages/epstein-emails.astro', import.meta.url), 'utf8').replace(/\s+/g, ' ');
+  assert.match(page, /An email shows what someone wrote\. It does not show that what was written was true, or that anything was done about it\./);
+  assert.match(page, /is not an allegation, and appearing on this page is not a finding of wrongdoing\./);
+  assert.match(page, /This is not a complete set\./);
+  assert.match(page, /Emails that involve private individuals are not listed/);
+  for (const id of ['releases', 'index', 'not-here', 'refused', 'originals']) assert.ok(page.includes(`id="${id}"`), id);
+  // The page never says that a person compared anything, and never joins two entries.
+  assert.ok(!/\b(we|I|a person|an editor|a reviewer|a lawyer) (checked|verified|confirmed)\b/i.test(page));
+  // Matters that were left out of the index stay out of it: the entries name nobody outside their lists of people.
+  const held = ['4b6f73736c796e', '5468616b75726961', '52616e64616c6c', '44657273686f7769747a', '4368616e', '426c6f6f6d62657267']
+    .map((h) => Buffer.from(h, 'hex').toString('utf8'));
+  const data = JSON.stringify(emailEntries);
+  for (const w of held) assert.ok(!new RegExp(`\\b${w}\\b`).test(data), `a name that was left out of the index is in an entry (${w.length} letters, beginning “${w.slice(0, 2)}”)`);
+  // In date order within the page: the page sorts by year and then by `order`.
+  for (const e of emailEntries) assert.ok(e.year >= 1998 && e.year <= 2019, e.id);
 });

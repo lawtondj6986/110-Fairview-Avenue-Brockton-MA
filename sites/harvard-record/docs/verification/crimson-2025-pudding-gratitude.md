@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (4)
+## Ledger claims resting on this source (5)
 
 ### P-08 · Documented activity · graded A2
 
@@ -72,7 +72,20 @@ Also rests on: crimson-2019-pudding-new
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (7)
+### E-04 · Stated intent · graded A2
+
+> The Crimson reported, from “emails released by Congress last week”, that in 2019, after Joi Ito, then the director of the MIT Media Lab, told Epstein that a $25,000 gift had been rejected, Epstein wrote: “i can have andrew farkas , he gave a building to the hasty pudding harvard. fund plant guys,”, and that when Mr Ito replied that Mr Farkas could contribute directly to him at MIT and asked about the amount, Epstein replied: “100-200.”
+
+Caveat that must travel with it: What Epstein wrote about Mr Farkas; it does not show that Mr Farkas knew of it, agreed to it or gave anything, and neither article reports such a gift. The Boston Globe, reporting the same emails on 4 December 2025, wrote: “It is not known whether Farkas himself donated to the MIT lab.” The Crimson’s article is dated 27 November 2025; it says the messages began in February 2019 and speaks of “the spring of 2019”, and it gives no unit for “100-200”. The Crimson’s article records no comment from Mr Farkas on this exchange; the Globe’s article quotes a spokesperson for him: “While Mr. Farkas’ dealings with Mr. Epstein were entirely related to their business relationship, he regrets their association and condemns Epstein’s crimes”. His statement is at P-09. The sources read record no response from Mr Ito to this exchange; his apology of 15 August 2019, as The Tech reported it, is in his entry in the index of people named. The two newspapers word Mr Ito’s description of the rejected gift differently, and it is not quoted here. The Crimson does not name the committee or give the date of the release; the Globe says the emails “were released by the House Oversight Committee in November.” Neither article records a comment from the Hasty Pudding Institute or from MIT on this exchange. The emails were not read for this site.
+
+Also rests on: globe-2025-hasty-pudding
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (8)
 
 **1. /donors-and-community/**
 
@@ -113,6 +126,12 @@ Also rests on: crimson-2019-pudding-new
 **7. /donors-and-community/**
 
 > The Boston Globe reported on 4 December 2025 that a statement on behalf of the Pudding’s alumni board said that the organization is “perpetually focused on doing right, and philanthropy is at the core of our mission”, and: “The Pudding has contributed far more than the donations in question to community and cultural organizations, including the Girls Educational and Mentoring Services (GEMS), the nation’s leading organization for empowering exploited and trafficked girls and young women”. The Globe also wrote, attributing it to the Crimson, that after the later gifts were reported the Institute “said it would match the amount with contributions to the anti-sex trafficking organization Girls Educational and Mentoring Services”. The Crimson’s article of November 2025, as read, does not say this. In February 2026 the graduate board said the Institute “has donated well over the amount of the donations in question to worthy organizations” and that donations “are fungible,” so that it is “difficult if not impossible to specifically track where funds went from an individual donor.” It did not name recipients, amounts or dates.
+
+- [ ] Supported by the document as written.
+
+**8. /epstein-emails/ (E-04, P-09, P-25)**
+
+> The Crimson reported that, after Joi Ito, then the director of the MIT Media Lab, told Epstein that a $25,000 gift had been rejected, Epstein wrote: “i can have andrew farkas , he gave a building to the hasty pudding harvard. fund plant guys,”. It reported that when Mr Ito replied that Mr Farkas could contribute directly to him at MIT and asked about the amount, Epstein replied: “100-200.” The Boston Globe, reporting the same emails, wrote: “It is not known whether Farkas himself donated to the MIT lab.” The source’s words: “i can have andrew farkas , he gave a building to the hasty pudding harvard. fund plant guys,” “100-200.”
 
 - [ ] Supported by the document as written.
 

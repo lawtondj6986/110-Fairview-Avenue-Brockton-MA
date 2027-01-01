@@ -122,7 +122,7 @@ These are rows of the site’s claim ledger, https://www.harvarduniversityalumni
    - It adds this caveat: Their own statements and the chair’s, recorded as what was said. By “their” Hillary Clinton’s statement refers to Jeffrey Epstein and Ghislaine Maxwell. CNN reported on 24 August 2025 that a spokesperson for Bill Clinton said: “As we have consistently said, the Clintons know nothing about Jeffrey Epstein’s terrible crimes.” The committee’s own transcripts and recordings were not read. The passages used do not concern Harvard.
    - Sources: [Live report of 27 February 2026 on Bill Clinton’s deposition to the House Oversight Committee, cited only for one sentence from his opening statement] (CNN, 2026); [Associated Press report of 26 February 2026 on Hillary Clinton’s deposition to the House Oversight Committee, as carried by the Boston Globe; cited only for her own statement] (The Boston Globe (Associated Press), 2026); [Article of 25 February 2026 about the House Oversight Committee’s depositions of Bill and Hillary Clinton, cited only for one sentence about Hillary Clinton and for a statement by the committee’s chair] (CNN, 2026); [Article of 24 August 2025 about a conference of 2013, cited only for one sentence by a spokesperson for Bill Clinton] (CNN, 2025)
 
-The matters above are set out on: https://www.harvarduniversityalumni.com/clintons-and-harvard/, https://www.harvarduniversityalumni.com/document-releases/
+The matters above are set out on: https://www.harvarduniversityalumni.com/clintons-and-harvard/, https://www.harvarduniversityalumni.com/document-releases/, https://www.harvarduniversityalumni.com/epstein-emails/
 
 ## What I am asking
 

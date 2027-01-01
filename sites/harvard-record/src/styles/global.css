@@ -363,6 +363,14 @@ td > a.small.sans { padding-block: 0.16rem; }
 /* A hash or a long address in a table cell: it may break anywhere, so that it never widens the table. */
 code.hash, .hash-url { overflow-wrap: anywhere; word-break: break-all; }
 code.hash { font-size: 0.78rem; }
+/* /epstein-emails/: the date, sender and recipient of an entry, as label and value; one column on a phone. */
+dl.email-facts { margin: 0.75rem 0 1rem; font-family: var(--sans); font-size: 0.9rem; border-top: 1px solid var(--rule); }
+dl.email-facts > div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0 1rem; padding: 0.4rem 0; border-bottom: 1px solid var(--rule); }
+dl.email-facts dt { font-weight: 600; color: var(--muted); }
+dl.email-facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 520px) { dl.email-facts > div { grid-template-columns: 1fr; } }
+.email-item { margin: 0 0 2.5rem; }
+ul.jump-list { font-size: 0.95rem; }
 .table-wrap { margin: 1.75rem 0; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); overflow-x: auto; position: relative; }
 table { border-collapse: collapse; width: 100%; font-size: 0.93rem; line-height: 1.45; }
 caption { caption-side: top; text-align: left; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); padding: 0.75rem 0.9rem; border-bottom: 1px solid var(--rule); }

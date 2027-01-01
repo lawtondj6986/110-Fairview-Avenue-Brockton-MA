@@ -159,7 +159,7 @@ Also rests on: hm-2026-probe
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (16)
+## Sentences on the site that cite this source (17)
 
 **1. /before-2008/**
 
@@ -254,6 +254,12 @@ Also rests on: hm-2026-probe
 **16. /comparison/ (Institutional response; Harvard Medical School and the Personal Genome Project)**
 
 > Professor Church apologised publicly in 2019. CNN wrote in 2026 that he has not been accused of any wrongdoing related to Epstein and that he did not return its request for comment for its article of 6 February 2026. STAT reported later in February 2026, in an excerpt published by the Boston Globe, that he said he had not personally pushed for special treatment of Epstein’s sample in 2013 and that the staff who objected were right. In February 2026 Harvard widened its review to professors who corresponded with Epstein in the released files. CNN reported that Harvard did not respond when asked whether the review includes Professor Church. No finding had been reported in the sources searched to 27 December 2026 (latest report on the review: 15 July 2026). An open review is not a finding.
+
+- [ ] Supported by the document as written.
+
+**17. /epstein-emails/ (D-09, G-18)**
+
+> CNN reported that in July 2014 Epstein emailed George Church, a professor at Harvard Medical School: “I have a great idea. lets speak today if possible.” What CNN reported about the emails that followed, and what it did not find, is at rows D-09 and G-18 and on the page about the Medical School . The source’s words: “I have a great idea. lets speak today if possible.”
 
 - [ ] Supported by the document as written.
 
