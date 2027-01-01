@@ -52,7 +52,7 @@ Also rests on: crimson-2001-clinton-to-address
 
 Caveat that must travel with it: Background to a career that other pages of this site describe. The Crimson’s report of 20 November 2001 describes him as the University President “who served as Clinton’s secretary of the treasury”. None of the three articles mentions Epstein. What the sources report about Mr Summers and Epstein is on the document releases page.
 
-Also rests on: crimson-1999-summers-treasury, crimson-2001-summers-ascent
+Also rests on: crimson-1999-summers-treasury, crimson-2001-summers-ascent, crimson-2016-h-is-for-hillary
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

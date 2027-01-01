@@ -26,7 +26,7 @@
 
 Caveat that must travel with it: Reports of an appointment, a leave and a departure. The 2016 article records that, through a Kennedy School spokesperson, she “said she was unavailable to comment.” The 2017 article says she “cited her long commute and feeling that she had achieved her primary goals as her reason for leaving.” None of the three mentions Epstein, and nothing is alleged about her.
 
-Also rests on: crimson-2014-williams-iop, crimson-2016-williams-leave
+Also rests on: crimson-2014-williams-iop, crimson-2016-williams-leave, crimson-2016-h-is-for-hillary
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

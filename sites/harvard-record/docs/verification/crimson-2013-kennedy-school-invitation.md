@@ -37,7 +37,7 @@ Also rests on: crimson-2013-centennial-ceremony
 
 > The Crimson reported in August 2013 that a Kennedy School spokesperson wrote to it: “We have extended an invitation to Secretary Clinton to consider engaging with the university and would of course welcome her interest in a range of roles”.
 
-Caveat that must travel with it: An invitation, not an appointment. No source read reports that she accepted it or has held any post at Harvard. The article records: “Clinton spokespeople did not respond to a request for comment for this article.” It relays a report by Politico, which was not read, that a Clinton spokesperson said: “A number of academic institutions have reached out with ideas. We’re following up with each to discuss them”. It does not mention Epstein.
+Caveat that must travel with it: An invitation, not an appointment. No source read reports that she accepted it or has held any post at Harvard. The article records: “Clinton spokespeople did not respond to a request for comment for this article.” It relays a report by Politico, which was not read, that a Clinton spokesperson said: “A number of academic institutions have reached out with ideas. We’re following up with each to discuss them”. It does not mention Epstein. The article says that Bill Clinton “helped announce the creation” in 2011 of a Kennedy School fellowship which it names as one possible role; it does not say where or how, and no source read reports that either Clinton held the fellowship.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -48,7 +48,7 @@ Caveat that must travel with it: An invitation, not an appointment. No source re
 
 **1. /clintons-and-harvard/**
 
-> August 2013 A Kennedy School spokesperson wrote to the Crimson: “We have extended an invitation to Secretary Clinton to consider engaging with the university and would of course welcome her interest in a range of roles”. The Crimson recorded: “Clinton spokespeople did not respond to a request for comment for this article.” It relayed a report by Politico, which was not read, that a Clinton spokesperson said: “A number of academic institutions have reached out with ideas. We’re following up with each to discuss them”. No source read reports what came of the invitation. (C-18)
+> August 2013 A Kennedy School spokesperson wrote to the Crimson: “We have extended an invitation to Secretary Clinton to consider engaging with the university and would of course welcome her interest in a range of roles”. The Crimson recorded: “Clinton spokespeople did not respond to a request for comment for this article.” It relayed a report by Politico, which was not read, that a Clinton spokesperson said: “A number of academic institutions have reached out with ideas. We’re following up with each to discuss them”. No source read reports what came of the invitation. The article named as one possibility “appointment to a fellowship such as the Angelopoulos Fellowship for high profile leaders transitioning out of public office”, and said: “Former President Bill Clinton helped announce the creation of the fellowship in 2011.” It does not say where or how he did so, and no source read reports that either of them held it. (C-18)
 
 - [ ] Supported by the document as written.
 

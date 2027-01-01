@@ -348,12 +348,23 @@ test('meta description: the non-affiliation sentence comes first, and a long des
 
 test('the Clintons page: its ledger rows are checked against checked sources, none is an official finding, and the page keeps its limits', () => {
   const rows = claims.filter((c) => c.page === '/clintons-and-harvard/');
-  assert.equal(rows.length, 28);
+  assert.equal(rows.length, 32);
+  // Reworded after the separate pass of 1 January 2027: this row carries no check date. The rows that pass compared
+  // and that were not reworded afterwards carry its date; every other row keeps the date of its second read.
+  const pending = ['C-32'];
+  const datedThatDay = ['C-01', 'C-14', 'C-18', 'C-22', 'C-24', 'C-25', 'C-29', 'C-30', 'C-31'];
+  // First read on 1 January 2027 and compared in the separate pass of that day.
+  const opened = ['hks-2026-podesta-study-group-listing', 'gazette-2010-education-forum', 'crimson-2007-acting-in-time', 'crimson-2016-h-is-for-hillary', 'hm-2016-shalala-commencement', 'crimson-2019-vision-justice', 'hm-2023-radcliffe-day'];
+  for (const id of opened) assert.ok(sources[id].checked === '2027-01-01' && !sources[id].opened, `${id}: compared on 1 January 2027, and no longer marked as only opened`);
+  assert.deepEqual(rows.filter((c) => c.checked === '2027-01-01').map((c) => c.id).sort(), datedThatDay);
+  assert.deepEqual(rows.filter((c) => !c.checked).map((c) => c.id).sort(), pending);
+  assert.equal(claims.find((c) => c.id === 'N-14')!.checked, undefined, 'N-14 was reworded after the separate pass of 1 January 2027 and awaits a further one');
   for (const c of rows) {
     assert.match(c.id, /^C-\d{2}$/, c.id);
     assert.equal(c.topic, 'Clintons and Harvard', c.id);
-    assert.ok(['2026-12-23', '2026-12-27', '2026-12-28'].includes(c.checked ?? ''), `${c.id}: the row was compared with its sources in the second read of 23 December 2026, or again in the reads of 27 or 28 December`);
+    if (!pending.includes(c.id) && !datedThatDay.includes(c.id)) assert.ok(['2026-12-23', '2026-12-27', '2026-12-28'].includes(c.checked ?? ''), `${c.id}: the row was compared with its sources in the second read of 23 December 2026, or again in the reads of 27 or 28 December`);
     for (const id of c.sources) assert.ok(sources[id].checked, `${c.id}: cites ${id}, which carries no check date`);
+    if (c.sources.some((id) => opened.includes(id))) assert.ok(!c.checked || c.checked === '2027-01-01', `${c.id}: cites a source first read on 1 January 2027 and keeps an earlier check date`);
     assert.notEqual(c.state, 'verified', `${c.id}: no row on this page is an official finding`);
     assert.ok(c.caveat, `${c.id}: every row on this page states its limits`);
   }
@@ -380,6 +391,28 @@ test('the Clintons page: its ledger rows are checked against checked sources, no
   const n14 = claims.find((c) => c.id === 'N-14')!;
   assert.match(n14.claim, /^The Crimson reported on 2 March 2026 that former President Bill Clinton testified/);
   assert.match(n14.caveat ?? '', /I never saw anything that I knew was illegal/);
+});
+
+// The words are held as hexadecimal so that this file does not contain them. They are the vocabulary of theories
+// about the people on this page that are false or unsupported, and of one wrong description of two brothers. The
+// page, its ledger rows, the sources first read for it on 1 January 2027 and the entries for the people it names
+// must contain none of them, in any letter case.
+test('the Clintons page: the page, its rows, its newest sources and its entries use none of the words of a conspiracy theory', () => {
+  const words = ['70697a7a6167617465', '70697a7a61', '636f6d65742070696e67', '70696e6720706f6e67', '73706972697420636f6f6b696e67', '616472656e6f6368726f6d65', '71616e6f6e', '6672617a7a6c6564726970', '736174616e', '636162616c', '64656570207374617465', '7065646f7068696c', '706165646f7068696c', '686f74646f67', '686f7420646f67', '7365782072696e67', '747261666669636b696e672072696e67', '626f647920636f756e74', '61726b616e63696465', '7477696e73'].map((h) => Buffer.from(h, 'hex').toString('utf8'));
+  assert.equal(words.length, 20);
+  const page = readFileSync(new URL('../src/pages/clintons-and-harvard.astro', import.meta.url), 'utf8');
+  const rows = claims.filter((c) => c.page === '/clintons-and-harvard/' || c.id === 'N-14');
+  assert.ok(rows.length >= 33);
+  const texts: [string, string][] = [['the page', page]];
+  for (const c of rows) texts.push([c.id, `${c.claim} ${c.caveat ?? ''} ${c.history ?? ''}`]);
+  const newest = ['hks-2026-podesta-study-group-listing', 'gazette-2010-education-forum', 'crimson-2007-acting-in-time', 'crimson-2016-h-is-for-hillary', 'hm-2016-shalala-commencement', 'crimson-2019-vision-justice', 'hm-2023-radcliffe-day'];
+  for (const id of newest) texts.push([id, `${sources[id].title} ${sources[id].note ?? ''}`]);
+  for (const [id, s] of Object.entries(sources)) if (s.opened === '2027-01-01') texts.push([id, `${s.title} ${s.note ?? ''}`]);
+  for (const n of named.filter((x) => /Clinton/.test(x.name))) texts.push([n.name, JSON.stringify(n)]);
+  for (const [where, text] of texts) for (const w of words) assert.ok(!text.toLowerCase().includes(w), `${where} contains a barred word (${Buffer.from(w).toString('hex')})`);
+  // One Podesta is named on the page, and only as a guest speaker; no entry in the index of names is made for him.
+  assert.ok(page.includes('John Podesta') && !/Tony|Anthony/.test(page));
+  assert.match(page, /Nothing is alleged about him\./);
 });
 
 // ------------------------------------------------------------------ Harvard and MIT named by one source

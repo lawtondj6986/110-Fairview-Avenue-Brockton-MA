@@ -16,7 +16,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
 
 ### H-22 · Documented activity · graded A2
 
@@ -25,6 +25,19 @@
 Caveat that must travel with it: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. Neither article cited here reports that either man has testified; later articles about Professor Dershowitz, the latest of them dated 1 September 2026, are at N-20. The Oversight inquiry is not a review of Harvard.
 
 Also rests on: crimson-2026-house-testimony
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### N-14 · Documented activity · graded A2
+
+> The Crimson reported on 2 March 2026 that former President Bill Clinton testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002, and that Summers did not immediately respond to a request for comment.
+
+Caveat that must travel with it: The Crimson’s headline and first sentence say that Mr Summers “introduced” Mr Clinton to Epstein, and the first sentence gives the time as “in the early 2000s”. The article does not quote Mr Clinton using the word “introduced”; the words it quotes from Mr Clinton describe a telephone call. This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked, which record no later response from Mr Summers on the point. The Crimson reported that Mr Clinton said he was unaware of Epstein’s crimes at the time, and quoted him: “Honestly, I never saw anything that I knew was illegal.” The committee’s own transcript and recording were not read; the testimony is known here through the Crimson’s report. The Crimson’s later articles of 11 June and 18 July 2026 word the testimony differently (“March testimony”; “after they had left office”); the transcript was not read. The article of 11 June reports that Mr Summers “declined to comment, through a spokesperson, on whether he had been formally asked to testify.”
+
+Also rests on: crimson-2026-clinton-summers, crimson-2026-house-testimony
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -44,15 +57,21 @@ Also rests on: crimson-2026-dershowitz-comer, guardian-2026-09-01-dershowitz-com
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (3)
 
-**1. /document-releases/**
+**1. /clintons-and-harvard/**
+
+> How the Crimson’s later articles word it. The Crimson’s two later articles word the testimony differently. On 11 June 2026 it wrote that Mr Clinton “told the Oversight Committee that Summers introduced him to Epstein in the early 2000s”, and called it “March testimony”; its first report calls it “a Friday deposition” and says the recording was “released Monday”, which this site dates to 27 February and 2 March 2026. On 18 July 2026 it wrote that he “said he was introduced to Epstein by the former Treasury secretary after they had left office”. Neither article records a comment from Mr Summers on the testimony. The article of 11 June reports: “Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify.” This site has not read the transcript and does not say which wording is nearest to what was said.
+
+- [ ] Supported by the document as written.
+
+**2. /document-releases/**
 
 > On 18 July 2026 the Crimson reported that Dershowitz said his attorneys had told him he could not legally testify at the interview, by then scheduled for the following Monday, that a committee spokesperson said the committee had contacted his attorney to reschedule, and that he said he remained eager to testify. It reported that he had said he would offer the committee documentation showing that individuals with ties to Epstein should be evaluated “case by case”, and that the full story of Epstein’s connections was “more nuanced and complex than its been presented.” It reported that his attorneys did not immediately respond to a request for comment. The Crimson wrote that it was unclear what legal obligations stood in the way.
 
 - [ ] Supported by the document as written.
 
-**2. /harvard-reviews/**
+**3. /harvard-reviews/**
 
 > The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, and that he remained eager to do so. It reported that a spokesperson for the committee said the committee had contacted his attorney to reschedule. The articles cited here do not report that either man has testified (the latest of them about Professor Dershowitz is dated 1 September 2026 and is set out on the document releases page). CNN’s articles about the committee of 10 November and 25 December 2026 do not report that either has.
 

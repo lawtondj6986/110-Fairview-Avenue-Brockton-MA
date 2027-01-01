@@ -26,7 +26,7 @@
 
 Caveat that must travel with it: Background to a career that other pages of this site describe. The Crimson’s report of 20 November 2001 describes him as the University President “who served as Clinton’s secretary of the treasury”. None of the three articles mentions Epstein. What the sources report about Mr Summers and Epstein is on the document releases page.
 
-Also rests on: crimson-2001-summers-ascent, crimson-2001-clinton-addresses
+Also rests on: crimson-2001-summers-ascent, crimson-2001-clinton-addresses, crimson-2016-h-is-for-hillary
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -37,7 +37,7 @@ Also rests on: crimson-2001-summers-ascent, crimson-2001-clinton-addresses
 
 **1. /clintons-and-harvard/**
 
-> The Crimson has reported moves between Harvard’s faculty and the federal government for decades. In 1999 it called Lawrence Summers “the latest in a long line of Harvard professors” to take a senior government post. Four people are listed here: Mr Summers, because other pages of this site concern him, and three whose appointments the Crimson reported at first hand when they were announced. No source read connects any of the appointments below with Epstein, and none of the articles cited in this list mentions him. Nothing is alleged about anyone in it. Each entry gives only what the Crimson reported, with the person’s comment where the article records one. Other people whom the Crimson reported as having worked both in the administration and at Harvard were read about and are not listed: their names would add nothing about the University’s dealings with the Clintons or the Foundation.
+> The Crimson has reported moves between Harvard’s faculty and the federal government for decades. In 1999 it called Lawrence Summers “the latest in a long line of Harvard professors” to take a senior government post. The Crimson made the grouping itself in a news article of May 2016: “Former top staffers who served with Hillary or in Bill Clinton’s presidential administration have also served in leading roles at Harvard.” It named Margaret “Maggie” Williams, Mr Summers, David Ellwood and one other professor, who is not named here. That article is about the 2016 campaign and does not mention Epstein. Four people are listed here: Mr Summers, because other pages of this site concern him, and three whose appointments the Crimson reported at first hand when they were announced. No source read connects any of the appointments below with Epstein, and none of the articles cited in this list mentions him. Nothing is alleged about anyone in it. Each entry gives only what the Crimson reported, with the person’s comment where the article records one. Other people whom the Crimson reported as having worked both in the administration and at Harvard were read about and are not listed: their names would add nothing about the University’s dealings with the Clintons or the Foundation.
 
 - [ ] Supported by the document as written.
 

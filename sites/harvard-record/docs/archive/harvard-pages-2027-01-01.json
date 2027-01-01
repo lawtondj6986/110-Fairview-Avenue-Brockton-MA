@@ -1,0 +1,123 @@
+{
+  "about": "Record of the requests made on the publisher’s date 1 January 2027 (20:07 to 20:10 UTC on 1 January 2027) to addresses on Harvard’s web hosts, for the page on the Clintons and Harvard: addresses, times, answers and SHA-256 hashes of the bytes saved. 16 requests in three parts. The saved pages themselves are not kept in the repository. An entry records what an address returned to a plain automated request on that date; it is not a statement about why. “network blocked” means the request did not leave the network the requests ran on, so the host gave no answer. No hash is kept for a refusal. src/data/harvard-pages.ts is the part of this record that the site prints. Requests made the same day to hosts that are not Harvard’s are not part of this record.",
+  "publisher_date": "2027-01-01",
+  "method": "curl, without a login, with the user agent “HarvardPublicRecordProject-PageWatch/1.0 (independent reference site, not affiliated with Harvard University)”. Several passes ran side by side, each requesting an address once. An address that answered 403, or that did not leave the network, was not requested again in any form; no mirror or cache was sought. Addresses came from web searches made that day.",
+  "parts": {
+    "other_names": [
+      {
+        "url": "https://hcuk.clubs.harvard.edu/article.html?aid=462",
+        "read_at_utc": "2027-01-01T20:07:56Z",
+        "http": "000",
+        "status": "network blocked"
+      },
+      {
+        "url": "https://hcdc.clubs.harvard.edu/article.html?aid=1716",
+        "read_at_utc": "2027-01-01T20:07:56Z",
+        "http": "000",
+        "status": "network blocked"
+      },
+      {
+        "url": "https://archive.blogs.harvard.edu/provectus/2015/10/07/congress-and-the-for-profit-education-industry-some-background/",
+        "read_at_utc": "2027-01-01T20:07:58Z",
+        "http": "000",
+        "status": "network blocked"
+      }
+    ],
+    "john_podesta": [
+      {
+        "url": "https://news.harvard.edu/gazette/story/2010/11/like-minded/",
+        "read_at_utc": "2027-01-01T20:08:14Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "f764bd9a34bcf087f6fe9f12c58f5e666f123e9b0def079bb6f5b7102fd94a73",
+        "bytes": 142945
+      },
+      {
+        "url": "https://www.hks.harvard.edu/events/study-group-chris-whipple-2026-midterm-elections-preview-john-podesta",
+        "read_at_utc": "2027-01-01T20:08:17Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "58285d084fe91b24859ad325123e0298f6b09c0bd32237fe4689c06c9f54d0ff",
+        "bytes": 57451
+      },
+      {
+        "url": "https://iop.harvard.edu/events/study-group-chris-whipple-preview-2026-midterm-elections-john-podesta",
+        "read_at_utc": "2027-01-01T20:08:18Z",
+        "http": "000",
+        "status": "network blocked"
+      },
+      {
+        "url": "https://heep.hks.harvard.edu/news/2025/09/longtime-political-advisor-john-podesta-cites-progress-and-setbacks-climate-policy",
+        "read_at_utc": "2027-01-01T20:08:19Z",
+        "http": "000",
+        "status": "network blocked"
+      },
+      {
+        "url": "https://www.hks.harvard.edu/events/labor-market-impacts-energy-transition",
+        "read_at_utc": "2027-01-01T20:08:30Z",
+        "http": "403",
+        "status": "refused"
+      },
+      {
+        "url": "https://salatainstitute.harvard.edu/podcasts/",
+        "read_at_utc": "2027-01-01T20:08:32Z",
+        "http": "000",
+        "status": "network blocked"
+      },
+      {
+        "url": "https://news.harvard.edu/gazette/tag/john-podesta",
+        "read_at_utc": "2027-01-01T20:09:17Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "0a167195fe6818d87ec0c7ad87c6c60a536c08ba6ab340a400cb0dc8b0069882",
+        "bytes": 122739
+      },
+      {
+        "url": "https://www.hks.harvard.edu/centers/wiener/programs/economy/green-energy-transition",
+        "read_at_utc": "2027-01-01T20:09:19Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "9b8389deacac8f5e9a72e265aef7bcb00b2fbbbabe0b3e8ce9a11e6b8e5fd7e3",
+        "bytes": 44758
+      },
+      {
+        "url": "https://www.hks.harvard.edu/faculty-research/policy-topics/environment-energy/faculty-focus-climate",
+        "read_at_utc": "2027-01-01T20:09:23Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "77f5c0b33db4d3b14ef79e7eee50c49dce5049dcee47ebfba8c34cf83c1a0a83",
+        "bytes": 82957
+      }
+    ],
+    "clintons_and_foundation": [
+      {
+        "url": "https://hms.harvard.edu/news/advancing-wellness-education-workplace",
+        "read_at_utc": "2027-01-01T20:08:25Z",
+        "http": "403",
+        "status": "refused"
+      },
+      {
+        "url": "https://hsph.harvard.edu/news/harvard-chan-school-joins-initiative-to-address-migration-causes-in-central-america",
+        "read_at_utc": "2027-01-01T20:08:26Z",
+        "http": "000",
+        "status": "network blocked"
+      },
+      {
+        "url": "https://www.hks.harvard.edu/centers/cid/publications/including-oral-health-training-health-system-strengthening-program-rwanda",
+        "read_at_utc": "2027-01-01T20:09:24Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "d010e96b58180e1ad58bb67f526ea6400ba10227af81894496a3212da3aadbba",
+        "bytes": 63885
+      },
+      {
+        "url": "https://www.hks.harvard.edu/centers/wappp/community/students/student-funding/interns",
+        "read_at_utc": "2027-01-01T20:09:54Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "4de138de49f18a4bc95e31b1e54bbc1ba4c37bf72193c4d83985b22724b5a61a",
+        "bytes": 114146
+      }
+    ]
+  }
+}

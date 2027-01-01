@@ -97,7 +97,7 @@ test('harvard pages: the table is linked from the pages that speak of sources th
 });
 
 test('harvard pages: the record of the requests is kept, and agrees with the table', () => {
-  for (const day of ['2026-12-29', '2026-12-30']) {
+  for (const day of ['2026-12-29', '2026-12-30', '2027-01-01']) {
     const text = read(`docs/archive/harvard-pages-${day}.json`);
     const kept = JSON.parse(text);
     assert.equal(kept.publisher_date, day);
@@ -117,7 +117,7 @@ test('harvard pages: the record of the requests is kept, and agrees with the tab
 
 test('harvard pages: a host is in one list only, and a host that answered later has a row or says what came back', () => {
   const notReached = new Set(hostsNotReached.map((h) => h.host));
-  for (const h of hostsNotReached) assert.match(h.on, /^2026-12-(29|30)$/, h.host);
+  for (const h of hostsNotReached) assert.match(h.on, /^(2026-12-(29|30)|2027-01-01)$/, h.host);
   for (const h of hostsAnsweredLater) {
     assert.match(h.host, /(^|\.)harvard\.edu$/, h.host);
     assert.ok(!notReached.has(h.host), `${h.host}: listed as not reached and as answered`);

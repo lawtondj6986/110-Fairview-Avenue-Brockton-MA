@@ -24,7 +24,7 @@
 
 > No source read for this site reports a gift, grant or pledge from the Clinton Foundation, the Clinton Global Initiative or the Clinton Health Access Initiative to Harvard University or to any of its schools.
 
-Caveat that must travel with it: An absence in the sources read for this page, not proof of absence. Harvard publishes no full list of its donors. The Clinton Foundation’s own site and donor lists, its tax filings, the Harvard Gazette and the sites of most of Harvard’s schools could not be read from where this research was done. The two nearest items found are an announcement made at a Clinton Global Initiative meeting in 2008, where the backer named is another foundation (C-26), and a programme paid for with U.S. government money (C-27). The methodology page sets out what was searched.
+Caveat that must travel with it: An absence in the sources read for this page, not proof of absence. Harvard publishes no full list of its donors. The Clinton Foundation’s own site and donor lists, its tax filings and the sites of most of Harvard’s schools could not be read from where this research was done. The Harvard Gazette was not searched; one of its articles was read on 1 January 2027, and it does not concern this row. The two nearest items found are an announcement made at a Clinton Global Initiative meeting in 2008, where the backer named is another foundation (C-26), and a programme paid for with U.S. government money (C-27). The methodology page sets out what was searched.
 
 Also rests on: globe-2015-rwanda-health-programme
 

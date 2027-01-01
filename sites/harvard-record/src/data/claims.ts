@@ -891,10 +891,9 @@ export const claims: Claim[] = [
   {
     id: 'N-14', page: '/document-releases/', topic: 'Document releases',
     claim: 'The Crimson reported on 2 March 2026 that former President Bill Clinton testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002, and that Summers did not immediately respond to a request for comment.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-clinton-summers'],
-    caveat: 'This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked, which record no later response from Mr Summers on the point. The Crimson reported that Mr Clinton said he was unaware of Epstein’s crimes at the time, and quoted him: “Honestly, I never saw anything that I knew was illegal.” The committee’s own transcript and recording were not read; the testimony is known here through the Crimson’s report.',
-    history: 'Until 23 December 2026 this row described the witness as “A former President of the United States” and did not name him. The source’s headline, printed in the reference list, has named him throughout.',
-    checked: '2026-12-27',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-clinton-summers', 'crimson-2026-house-testimony', 'crimson-2026-dershowitz-testimony'],
+    caveat: 'The Crimson’s headline and first sentence say that Mr Summers “introduced” Mr Clinton to Epstein, and the first sentence gives the time as “in the early 2000s”. The article does not quote Mr Clinton using the word “introduced”; the words it quotes from Mr Clinton describe a telephone call. This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked, which record no later response from Mr Summers on the point. The Crimson reported that Mr Clinton said he was unaware of Epstein’s crimes at the time, and quoted him: “Honestly, I never saw anything that I knew was illegal.” The committee’s own transcript and recording were not read; the testimony is known here through the Crimson’s report. The Crimson’s later articles of 11 June and 18 July 2026 word the testimony differently (“March testimony”; “after they had left office”); the transcript was not read. The article of 11 June reports that Mr Summers “declined to comment, through a spokesperson, on whether he had been formally asked to testify.”',
+    history: 'Until 23 December 2026 this row described the witness as “A former President of the United States” and did not name him. The source’s headline, printed in the reference list, has named him throughout. On 1 January 2027 the caveat gained a sentence on the Crimson’s word “introduced” and the wording of its two later articles, which were added to the sources. That sentence was reworded after a separate pass of the same day, and the row as reworded awaits a further pass.',
   },
   {
     id: 'N-15', page: '/document-releases/', topic: 'Document releases',
@@ -2617,8 +2616,9 @@ export const claims: Claim[] = [
     id: 'C-01', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
     claim: 'No source read for this site reports a gift, grant or pledge from the Clinton Foundation, the Clinton Global Initiative or the Clinton Health Access Initiative to Harvard University or to any of its schools.',
     state: 'none', grade: 'A2', sources: ['crimson-2008-09-25-education-center', 'globe-2015-rwanda-health-programme'],
-    caveat: 'An absence in the sources read for this page, not proof of absence. Harvard publishes no full list of its donors. The Clinton Foundation’s own site and donor lists, its tax filings, the Harvard Gazette and the sites of most of Harvard’s schools could not be read from where this research was done. The two nearest items found are an announcement made at a Clinton Global Initiative meeting in 2008, where the backer named is another foundation (C-26), and a programme paid for with U.S. government money (C-27). The methodology page sets out what was searched.',
-    checked: '2026-12-23',
+    caveat: 'An absence in the sources read for this page, not proof of absence. Harvard publishes no full list of its donors. The Clinton Foundation’s own site and donor lists, its tax filings and the sites of most of Harvard’s schools could not be read from where this research was done. The Harvard Gazette was not searched; one of its articles was read on 1 January 2027, and it does not concern this row. The two nearest items found are an announcement made at a Clinton Global Initiative meeting in 2008, where the backer named is another foundation (C-26), and a programme paid for with U.S. government money (C-27). The methodology page sets out what was searched.',
+    history: 'Until 1 January 2027 the caveat said that the Harvard Gazette could not be read.',
+    checked: '2027-01-01',
   },
   {
     id: 'C-02', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
@@ -2706,10 +2706,11 @@ export const claims: Claim[] = [
   },
   {
     id: 'C-14', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
-    claim: 'The Crimson reported in March 2007 that the Senior Class Committee had announced Bill Clinton as the Class Day speaker for that year, and in June 2007 that he gave the Class Day speech in Tercentenary Theatre.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2007-class-day-speaker', 'crimson-2007-class-day-address', 'hm-2007-brevia'],
-    caveat: 'A public event. The Crimson’s report says the speech was given “yesterday” and its web address is dated 6 June 2007; Harvard Magazine had given the date in advance as 6 June. This site gives the month. The announcement article says he “has since established the William J. Clinton Foundation”, and records that his office declined a request for comment and that a representative said a statement would follow. The June article says he “was made an honorary member of the class of 2007”. None of the three mentions Epstein or a fee.',
-    checked: '2026-12-23',
+    claim: 'The Crimson reported in March 2007 that the Senior Class Committee had announced Bill Clinton as the Class Day speaker for that year, and in June 2007 that he gave the Class Day speech in Tercentenary Theatre. It reported in May 2007 that he was the keynote speaker at a Kennedy School of Government conference launching the School’s “Acting in Time Initiative”.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2007-class-day-speaker', 'crimson-2007-class-day-address', 'hm-2007-brevia', 'crimson-2007-acting-in-time'],
+    caveat: 'A public event. The Crimson’s report says the speech was given “yesterday” and its web address is dated 6 June 2007; Harvard Magazine had given the date in advance as 6 June. This site gives the month. The announcement article says he “has since established the William J. Clinton Foundation”, and records that his office declined a request for comment and that a representative said a statement would follow. The June article says he “was made an honorary member of the class of 2007”. None of the four mentions Epstein or a fee. The May 2007 article carries a correction that the appearance “was at the Charles Hotel, not the Kennedy School of government.”; its date is taken from the web address.',
+    history: 'The Kennedy School conference of May 2007 was added on 1 January 2027, and the row was compared with its sources in a separate pass that day.',
+    checked: '2027-01-01',
   },
   {
     id: 'C-15', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
@@ -2736,8 +2737,9 @@ export const claims: Claim[] = [
     id: 'C-18', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
     claim: 'The Crimson reported in August 2013 that a Kennedy School spokesperson wrote to it: “We have extended an invitation to Secretary Clinton to consider engaging with the university and would of course welcome her interest in a range of roles”.',
     state: 'intent', grade: 'A2', sources: ['crimson-2013-kennedy-school-invitation'],
-    caveat: 'An invitation, not an appointment. No source read reports that she accepted it or has held any post at Harvard. The article records: “Clinton spokespeople did not respond to a request for comment for this article.” It relays a report by Politico, which was not read, that a Clinton spokesperson said: “A number of academic institutions have reached out with ideas. We’re following up with each to discuss them”. It does not mention Epstein.',
-    checked: '2026-12-23',
+    caveat: 'An invitation, not an appointment. No source read reports that she accepted it or has held any post at Harvard. The article records: “Clinton spokespeople did not respond to a request for comment for this article.” It relays a report by Politico, which was not read, that a Clinton spokesperson said: “A number of academic institutions have reached out with ideas. We’re following up with each to discuss them”. It does not mention Epstein. The article says that Bill Clinton “helped announce the creation” in 2011 of a Kennedy School fellowship which it names as one possible role; it does not say where or how, and no source read reports that either Clinton held the fellowship.',
+    history: 'The sentence about the fellowship was added on 1 January 2027, and the row was compared with its sources in a separate pass that day.',
+    checked: '2027-01-01',
   },
   {
     id: 'C-19', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
@@ -2763,9 +2765,10 @@ export const claims: Claim[] = [
   {
     id: 'C-22', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
     claim: 'The Crimson reported in July 1999 that Lawrence Summers had been confirmed as Treasury Secretary, calling him “the latest in a long line of Harvard professors” to take a senior government post, and in January 2001 that his “eight years on the Clinton Administration’s payroll” were ending and that he was among the leading contenders for the presidency of Harvard.',
-    state: 'activity', grade: 'A2', sources: ['crimson-1999-summers-treasury', 'crimson-2001-summers-ascent', 'crimson-2001-clinton-addresses'],
+    state: 'activity', grade: 'A2', sources: ['crimson-1999-summers-treasury', 'crimson-2001-summers-ascent', 'crimson-2001-clinton-addresses', 'crimson-2016-h-is-for-hillary'],
     caveat: 'Background to a career that other pages of this site describe. The Crimson’s report of 20 November 2001 describes him as the University President “who served as Clinton’s secretary of the treasury”. None of the three articles mentions Epstein. What the sources report about Mr Summers and Epstein is on the document releases page.',
-    checked: '2026-12-23',
+    history: 'On 1 January 2027 the Crimson’s article of May 2016, which the page cites for one sentence, was added to the sources. The added source was compared in a separate pass that day.',
+    checked: '2027-01-01',
   },
   {
     id: 'C-23', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
@@ -2777,16 +2780,18 @@ export const claims: Claim[] = [
   {
     id: 'C-24', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
     claim: 'The Crimson reported in February 1993 that President Clinton named David Ellwood, then Academic Dean of the Kennedy School, to a post at the Department of Health and Human Services, and in June 2004 that “University President Lawrence H. Summers has tapped Ellwood to lead the Kennedy School.”',
-    state: 'activity', grade: 'A2', sources: ['crimson-1993-ellwood-hhs', 'crimson-2004-ellwood-dean'],
+    state: 'activity', grade: 'A2', sources: ['crimson-1993-ellwood-hhs', 'crimson-2004-ellwood-dean', 'crimson-2016-h-is-for-hillary'],
     caveat: 'Reports of appointments. The 1993 article records that he “could not be reached yesterday for comment.” The 2004 article says he left the administration in 1995 and returned to the Kennedy School. Neither mentions Epstein, and nothing is alleged about him.',
-    checked: '2026-12-23',
+    history: 'On 1 January 2027 the Crimson’s article of May 2016, which the page cites for one sentence, was added to the sources. The added source was compared in a separate pass that day.',
+    checked: '2027-01-01',
   },
   {
     id: 'C-25', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
     claim: 'The Crimson reported in June 2014 that the Kennedy School named Margaret “Maggie” Williams, whom it described as a close adviser to Bill and Hillary Clinton for more than 20 years and the manager of Hillary Clinton’s 2008 presidential campaign, as director of the Institute of Politics; in August 2016 that she would take an unpaid leave of absence to join a team planning for Hillary Clinton’s possible transition to the White House; and in April 2017 that she would step down after three years as director.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2014-williams-iop', 'crimson-2016-williams-leave', 'crimson-2017-williams-leaves'],
+    state: 'activity', grade: 'A2', sources: ['crimson-2014-williams-iop', 'crimson-2016-williams-leave', 'crimson-2017-williams-leaves', 'crimson-2016-h-is-for-hillary'],
     caveat: 'Reports of an appointment, a leave and a departure. The 2016 article records that, through a Kennedy School spokesperson, she “said she was unavailable to comment.” The 2017 article says she “cited her long commute and feeling that she had achieved her primary goals as her reason for leaving.” None of the three mentions Epstein, and nothing is alleged about her.',
-    checked: '2026-12-23',
+    history: 'On 1 January 2027 the Crimson’s article of May 2016, which the page cites for one sentence, was added to the sources. The added source was compared in a separate pass that day.',
+    checked: '2027-01-01',
   },
   {
     id: 'C-26', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
@@ -2808,6 +2813,35 @@ export const claims: Claim[] = [
     state: 'intent', grade: 'A2', sources: ['globe-2015-rwanda-health-programme'],
     caveat: 'The money described is U.S. government money, paid through Rwanda’s government. It is not money of the Clinton Foundation or of the Clinton Health Access Initiative. The article gives no sum for Harvard Medical School and does not say what, if anything, it was paid, so the row is marked as a proposal. The article is about the State Department’s decision to fund the programme while Hillary Clinton was Secretary of State. It says: “there is no evidence that Hillary Clinton herself intervened in any way for her husband’s plan.” It quotes a State Department spokesman: “it’s on those merits which we based our decision to support it”. It records that a spokeswoman for the Clinton Health Access Initiative “declined to comment” and that “Hillary Clinton’s presidential campaign also declined to comment.” It reports that the Initiative had ended its involvement in the programme by December 2013. It does not mention Epstein.',
     checked: '2026-12-28',
+  },
+  // ------------------------------------------------------------ Added 1 January 2027 from a further search; compared in a separate pass that day, except C-32, reworded after it
+  {
+    id: 'C-29', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
+    claim: 'No source read for this site records an appointment, fellowship, degree or gift at Harvard for John Podesta, and none connects him with Epstein’s dealings with Harvard. The sources read record him at Harvard as a guest.',
+    state: 'none', grade: 'A2', sources: ['crimson-2006-podesta-energy-lecture', 'crimson-2010-education-panel', 'hks-2023-energy-transition-webinar', 'gazette-2010-education-forum', 'hks-2026-podesta-study-group-listing'],
+    caveat: 'An absence in what was searched, not a finding, and nothing is alleged about him. The sources cited record him at Harvard as a guest; none mentions Epstein. One of them is a listing of an event and does not show that the session took place. The Crimson’s own search could not be used, so earlier appearances may exist that were not found. Harvard publishes no full list of its donors.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'C-30', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
+    claim: 'Harvard Magazine reported on 26 May 2016 that Donna Shalala, whom it described as “president of the Clinton Foundation”, delivered the Commencement address at the Harvard T.H. Chan School of Public Health “on Thursday”.',
+    state: 'activity', grade: 'A2', sources: ['hm-2016-shalala-commencement'],
+    caveat: 'A public event. The article says she “served as secretary of health and human services under President Bill Clinton and then as president of the University of Miami”. It reports no joint programme, no fee and no money passing in either direction. It does not mention Epstein, and nothing is alleged about her.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'C-31', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
+    claim: 'The Crimson reported in April 2019 that “Clinton Foundation Vice Chair Chelsea Clinton” was among the speakers at “Vision and Justice”, a two-day gathering hosted by the Radcliffe Institute for Advanced Study.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2019-vision-justice'],
+    caveat: 'A public event. The article names her in a list of speakers and does not report what she said. It reports no joint programme and no money passing in either direction. It does not mention Epstein.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'C-32', page: '/clintons-and-harvard/', topic: 'Clintons and Harvard',
+    claim: 'Harvard Magazine reported on 26 May 2023 that Chelsea Clinton gave introductory remarks at Radcliffe Day, where, it wrote, another person “was presented with this year’s Radcliffe Medal”.',
+    state: 'activity', grade: 'A2', sources: ['hm-2023-radcliffe-day'],
+    caveat: 'A public event. The article describes her as someone “who sits on the board of Partners In Health”; it does not mention the Clinton Foundation. The medal’s recipient is not named here because no source read connects her with the subject of this page. The article reports no joint programme and no money passing in either direction. It does not mention Epstein.',
+    history: 'Until a separate pass of 1 January 2027, the day it was added, this row said that the Radcliffe Institute for Advanced Study presented the medal. The article names no presenter, and the row now quotes its words; as reworded it awaits a further pass.',
   },
   // ------------------------------------------------------------ Published responses found in saved pages (added 28 December 2026; not yet checked)
   {

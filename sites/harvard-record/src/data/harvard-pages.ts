@@ -19,6 +19,8 @@
  * On 30 December 2026 some addresses were requested by more than one pass; docs/archive/harvard-pages-2026-12-30.json
  * lists every request of that day. A page that answered with HTTP 200 and a challenge page in place of its own text is
  * kept in that file only: no value of PageAnswer describes it.
+ * On 1 January 2027 several passes ran for the page on the Clintons and Harvard; docs/archive/harvard-pages-2027-01-01.json
+ * lists every request of that day to a Harvard host.
  * A search address is not recorded: what a search page returns depends on how the search is built, and it is not a
  * record of the texts behind it.
  * The Harvard Crimson and Harvard Magazine are not Harvard's own hosts and are not listed here.
@@ -271,6 +273,21 @@ export const harvardPages: HarvardPage[] = [
     note: 'No earlier copy. A PDF of six pages, dated May 2020 on its cover.',
     readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:10:25Z', answer: 'returned the page', http: '200', sha256: '989d5acddc678fe4b8264fb715e1ca670f30f71079083f97465d7ed4eb6fae31', bytes: 77369 }],
   },
+  // ---------------------------------------------------------------- first read on 1 January 2027, and cited
+  {
+    url: 'https://news.harvard.edu/gazette/story/2010/11/like-minded/',
+    title: 'Like-minded',
+    host: 'news.harvard.edu', source: 'gazette-2010-education-forum',
+    note: 'No earlier copy. The page as returned is dated November 19, 2010 and does not contain the name Epstein.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:08:14Z', answer: 'returned the page', http: '200', sha256: 'f764bd9a34bcf087f6fe9f12c58f5e666f123e9b0def079bb6f5b7102fd94a73', bytes: 142945, textSha256: 'a705832224fade1e33854d5727429651d9614a432b86119279f3ed5fbfc059de' }],
+  },
+  {
+    url: 'https://www.hks.harvard.edu/events/study-group-chris-whipple-2026-midterm-elections-preview-john-podesta',
+    title: 'Study Group with Chris Whipple: 2026 Midterm Elections Preview with John Podesta',
+    host: 'www.hks.harvard.edu', source: 'hks-2026-podesta-study-group-listing',
+    note: 'A text copy of the page was saved on 23 December 2026; the two copies were not compared line by line. The page as returned gives the date of the event as October 27, 2026 and does not contain the name Epstein.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:08:17Z', answer: 'returned the page', http: '200', sha256: '58285d084fe91b24859ad325123e0298f6b09c0bd32237fe4689c06c9f54d0ff', bytes: 57451, textSha256: '7f745a3e53aff1ae4f257d56c18d627fd3a3cee015a35a9e7f3cf14ad3f56c85' }],
+  },
   // ---------------------------------------------------------------- read, not cited
   {
     url: 'https://www.harvard.edu/president/news/',
@@ -327,6 +344,56 @@ export const harvardPages: HarvardPage[] = [
     host: 'hls.harvard.edu',
     note: 'No earlier copy. A list of recent articles. A list of titles is not a search of the articles.',
     readings: [{ read: '2026-12-30', readUtc: '2026-12-30T16:07:44Z', answer: 'returned the page', http: '200', sha256: '25a3045dfc2d8d55c101b16fd4ba6eeff1707b8bf7c59009b06ca881aac0620b', bytes: 661859, textSha256: 'b90589d58b8a2de4781eaa735018fc531d085aaa2500cf34f19e27255e424e80' }],
+  },
+  // ---------------------------------------------------------------- requested on 1 January 2027, not cited
+  {
+    url: 'https://news.harvard.edu/gazette/tag/john-podesta',
+    title: 'Harvard Gazette, articles tagged “John Podesta”',
+    host: 'news.harvard.edu',
+    note: 'No earlier copy. The page lists one tagged article, dated November 19, 2010. A list of tagged articles is not a search of the texts.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:09:17Z', answer: 'returned the page', http: '200', sha256: '0a167195fe6818d87ec0c7ad87c6c60a536c08ba6ab340a400cb0dc8b0069882', bytes: 122739, textSha256: '7f0a56edfa8bcb05117fc700f8c8d1aa5da7a2c350ccbf2d4ea24fd5a2c5d76a' }],
+  },
+  {
+    url: 'https://www.hks.harvard.edu/centers/wiener/programs/economy/green-energy-transition',
+    title: 'Green Energy Transition, Harvard Kennedy School',
+    host: 'www.hks.harvard.edu',
+    note: 'No earlier copy. The page does not contain the name Epstein.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:09:19Z', answer: 'returned the page', http: '200', sha256: '9b8389deacac8f5e9a72e265aef7bcb00b2fbbbabe0b3e8ce9a11e6b8e5fd7e3', bytes: 44758, textSha256: 'e510d26ed7fcf2eab3324748a20bdb074883df20c706a9c15f072eeaac3dbf0c' }],
+  },
+  {
+    url: 'https://www.hks.harvard.edu/faculty-research/policy-topics/environment-energy/faculty-focus-climate',
+    title: 'Harvard Kennedy School faculty focus on climate',
+    host: 'www.hks.harvard.edu',
+    note: 'No earlier copy. The page does not contain the name Epstein.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:09:23Z', answer: 'returned the page', http: '200', sha256: '77f5c0b33db4d3b14ef79e7eee50c49dce5049dcee47ebfba8c34cf83c1a0a83', bytes: 82957, textSha256: 'd5acc7d9dc7963f1ff21203bdb68b36e0964b325bc6936f18feaf8a807fa8faf' }],
+  },
+  {
+    url: 'https://www.hks.harvard.edu/centers/cid/publications/including-oral-health-training-health-system-strengthening-program-rwanda',
+    title: 'Including oral health training in a health system strengthening program in Rwanda',
+    host: 'www.hks.harvard.edu',
+    note: 'No earlier copy. A page for a publication. The page does not contain the name Epstein.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:09:24Z', answer: 'returned the page', http: '200', sha256: 'd010e96b58180e1ad58bb67f526ea6400ba10227af81894496a3212da3aadbba', bytes: 63885, textSha256: '1c70e95464550d9fd0d2856f8cd80534068bf774013b94743aa4c4e5b161573c' }],
+  },
+  {
+    url: 'https://www.hks.harvard.edu/centers/wappp/community/students/student-funding/interns',
+    title: 'Meet Our WAPPP Interns, Harvard Kennedy School',
+    host: 'www.hks.harvard.edu',
+    note: 'No earlier copy. The page does not contain the name Epstein.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:09:54Z', answer: 'returned the page', http: '200', sha256: '4de138de49f18a4bc95e31b1e54bbc1ba4c37bf72193c4d83985b22724b5a61a', bytes: 114146, textSha256: '1ebda8cbe7898807f6cf16f2507d6280d538f629eb951892c8570d0ed0c71e07' }],
+  },
+  {
+    url: 'https://www.hks.harvard.edu/events/labor-market-impacts-energy-transition',
+    title: 'Labor Market Impacts of the Energy Transition (events listing)',
+    host: 'www.hks.harvard.edu',
+    note: 'The address refused an automated request on 1 January 2027. No copy was obtained.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:08:30Z', answer: 'refused the request (403)', http: '403' }],
+  },
+  {
+    url: 'https://hms.harvard.edu/news/advancing-wellness-education-workplace',
+    title: 'A news page of Harvard Medical School (title not obtained)',
+    host: 'hms.harvard.edu',
+    note: 'The address refused an automated request on 1 January 2027. No copy was obtained.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:08:25Z', answer: 'refused the request (403)', http: '403' }],
   },
   // ---------------------------------------------------------------- refused, not cited
   {
@@ -408,6 +475,13 @@ export const hostsNotReached: { host: string; sought: string; on: string }[] = [
   { host: 'www.gse.harvard.edu', sought: 'a school’s directory page', on: '2026-12-29' },
   { host: 'odr.harvard.edu', sought: 'the Office for Dispute Resolution’s pages', on: '2026-12-30' },
   { host: 'osapr.harvard.edu', sought: 'the pages of the Office of Sexual Assault Prevention and Response', on: '2026-12-30' },
+  { host: 'iop.harvard.edu', sought: 'the Institute of Politics’ listing of an event', on: '2027-01-01' },
+  { host: 'heep.hks.harvard.edu', sought: 'a news item of a Kennedy School programme', on: '2027-01-01' },
+  { host: 'salatainstitute.harvard.edu', sought: 'a list of podcasts', on: '2027-01-01' },
+  { host: 'hsph.harvard.edu', sought: 'a news item of the School of Public Health', on: '2027-01-01' },
+  { host: 'hcuk.clubs.harvard.edu', sought: 'an article on a Harvard club’s site', on: '2027-01-01' },
+  { host: 'hcdc.clubs.harvard.edu', sought: 'an article on a Harvard club’s site', on: '2027-01-01' },
+  { host: 'archive.blogs.harvard.edu', sought: 'a post on a blog that Harvard hosts', on: '2027-01-01' },
 ];
 
 /**
@@ -424,7 +498,7 @@ export const hostsAnsweredLater: { host: string; answered: string }[] = [
   { host: 'oge.harvard.edu', answered: 'refused the request (HTTP 403)' },
   { host: 'csndr.harvard.edu', answered: 'refused the request (HTTP 403)' },
   { host: 'www.fas.harvard.edu', answered: 'refused the request (HTTP 403)' },
-  { host: 'hms.harvard.edu', answered: 'returned, with HTTP 200, a challenge page in place of the school’s home page; no page of the school was obtained and no other address on the host was requested' },
+  { host: 'hms.harvard.edu', answered: 'returned, with HTTP 200, a challenge page in place of the school’s home page; no page of the school was obtained and no other address on the host was requested that day; on 1 January 2027 one address on the host refused the request, listed above' },
 ];
 
-export const harvardPagesRead = '2026-12-30';
+export const harvardPagesRead = '2027-01-01';

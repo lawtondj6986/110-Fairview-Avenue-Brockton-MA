@@ -8,9 +8,9 @@
 **Date:** 2026-12-17  
 **Grade:** A2  
 **Original:** https://www.aol.com/articles/factbox-jeffrey-epsteins-ties-politicians-173900000.html  
-**Status:** checked 2026-12-28
+**Status:** checked 2027-01-01
 
-**Note on this source:** A Reuters factbox, as carried by AOL; the address is AOL’s. The date is the date AOL posted it; the dateline is “WASHINGTON, Dec 17 (Reuters)”, and Reuters’s own page was not read. Cited only for the sentence: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.” That is the outlet’s statement as of that date, not a finding by any authority. Nothing the factbox says about any other person is used.
+**Note on this source:** A Reuters factbox, as carried by AOL; the address is AOL’s. The date is the date AOL posted it; the dateline is “WASHINGTON, Dec 17 (Reuters)”, and Reuters’s own page was not read. Cited only for two sentences: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.” and, as Mr Clinton’s published position: “Clinton has denied wrongdoing and says he regrets his past association with Epstein.” Each is the outlet’s statement as of that date, not a finding by any authority; the second is its summary of his position, not a quotation from him, and was added on 1 January 2027. Nothing else the factbox says about any person is used.
 
 ## Before you start
 
@@ -33,9 +33,15 @@ Also rests on: ihe-2026-02-25-summers-resigns
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+## Sentences on the site that cite this source (2)
 
-**1. /harvard-reviews/**
+**1. /clintons-and-harvard/**
+
+> Mr Clinton’s own statements. The Crimson reported of his testimony: “He said he was unaware of Epstein’s crimes at the time.” It quoted him: “Honestly, I never saw anything that I knew was illegal.” It reported that he said he was most interested in Epstein’s offer to fly him, his staff and his Secret Service detail, which it described as “travel he believed would accelerate his effort to expand global access to AIDS medication.” CNN wrote on 15 December 2025: “Bill Clinton has never been accused by law enforcement of any wrongdoing related to Epstein, and a spokesperson has repeatedly said he cut ties with Epstein before his arrest on federal charges in 2019 and didn’t know about his crimes.” CNN reported on 27 February 2026 that he said in his opening statement to the committee: “I saw nothing, and I did nothing wrong,”. CNN reported on 24 August 2025 that a spokesperson for him said: “As we have consistently said, the Clintons know nothing about Jeffrey Epstein’s terrible crimes.” Reuters, in a factbox carried by AOL on 17 December 2026, wrote: “Clinton has denied wrongdoing and says he regrets his past association with Epstein.” That is Reuters’s summary of his position, not a quotation from him.
+
+- [ ] Supported by the document as written.
+
+**2. /harvard-reviews/**
 
 > On 25 February 2026 a Harvard spokesperson said that, “in connection with the ongoing review,” the Dean of the Harvard Kennedy School had accepted Lawrence Summers’s resignation as co-director of a research center there. The spokesperson said in addition that Mr. Summers had announced that he would retire from his academic and faculty appointments at the end of the academic year; that sentence, as Harvard Magazine quotes it, does not mention the review. Mr. Summers called his decision to retire “difficult.” Harvard Magazine reported that he had earlier written that he was “deeply ashamed” of his actions and took “full responsibility for my misguided decision to continue communicating with Mr. Epstein.” A Reuters factbox, carried by AOL on 17 December 2026, says: “No evidence of wrongdoing has surfaced, but Summers stepped down from positions at Harvard, OpenAI and other prominent institutions following the release of those documents.”
 

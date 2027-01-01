@@ -48,11 +48,11 @@ Also rests on: crimson-2013-centennial-awards, crimson-2001-clinton-addresses, c
 
 ### C-14 · Documented activity · graded A2
 
-> The Crimson reported in March 2007 that the Senior Class Committee had announced Bill Clinton as the Class Day speaker for that year, and in June 2007 that he gave the Class Day speech in Tercentenary Theatre.
+> The Crimson reported in March 2007 that the Senior Class Committee had announced Bill Clinton as the Class Day speaker for that year, and in June 2007 that he gave the Class Day speech in Tercentenary Theatre. It reported in May 2007 that he was the keynote speaker at a Kennedy School of Government conference launching the School’s “Acting in Time Initiative”.
 
-Caveat that must travel with it: A public event. The Crimson’s report says the speech was given “yesterday” and its web address is dated 6 June 2007; Harvard Magazine had given the date in advance as 6 June. This site gives the month. The announcement article says he “has since established the William J. Clinton Foundation”, and records that his office declined a request for comment and that a representative said a statement would follow. The June article says he “was made an honorary member of the class of 2007”. None of the three mentions Epstein or a fee.
+Caveat that must travel with it: A public event. The Crimson’s report says the speech was given “yesterday” and its web address is dated 6 June 2007; Harvard Magazine had given the date in advance as 6 June. This site gives the month. The announcement article says he “has since established the William J. Clinton Foundation”, and records that his office declined a request for comment and that a representative said a statement would follow. The June article says he “was made an honorary member of the class of 2007”. None of the four mentions Epstein or a fee. The May 2007 article carries a correction that the appearance “was at the Charles Hotel, not the Kennedy School of government.”; its date is taken from the web address.
 
-Also rests on: crimson-2007-class-day-speaker, hm-2007-brevia
+Also rests on: crimson-2007-class-day-speaker, hm-2007-brevia, crimson-2007-acting-in-time
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

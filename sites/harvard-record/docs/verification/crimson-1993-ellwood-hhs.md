@@ -26,7 +26,7 @@
 
 Caveat that must travel with it: Reports of appointments. The 1993 article records that he “could not be reached yesterday for comment.” The 2004 article says he left the administration in 1995 and returned to the Kennedy School. Neither mentions Epstein, and nothing is alleged about him.
 
-Also rests on: crimson-2004-ellwood-dean
+Also rests on: crimson-2004-ellwood-dean, crimson-2016-h-is-for-hillary
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

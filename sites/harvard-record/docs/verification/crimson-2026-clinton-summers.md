@@ -24,7 +24,9 @@
 
 > The Crimson reported on 2 March 2026 that former President Bill Clinton testified to the House Oversight Committee on 27 February 2026 that Summers described Epstein to him in a call in 2001 or 2002, and that Summers did not immediately respond to a request for comment.
 
-Caveat that must travel with it: This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked, which record no later response from Mr Summers on the point. The Crimson reported that Mr Clinton said he was unaware of Epstein’s crimes at the time, and quoted him: “Honestly, I never saw anything that I knew was illegal.” The committee’s own transcript and recording were not read; the testimony is known here through the Crimson’s report.
+Caveat that must travel with it: The Crimson’s headline and first sentence say that Mr Summers “introduced” Mr Clinton to Epstein, and the first sentence gives the time as “in the early 2000s”. The article does not quote Mr Clinton using the word “introduced”; the words it quotes from Mr Clinton describe a telephone call. This is one person’s account of a conversation about another, given in testimony. It is not corroborated in the sources checked, which record no later response from Mr Summers on the point. The Crimson reported that Mr Clinton said he was unaware of Epstein’s crimes at the time, and quoted him: “Honestly, I never saw anything that I knew was illegal.” The committee’s own transcript and recording were not read; the testimony is known here through the Crimson’s report. The Crimson’s later articles of 11 June and 18 July 2026 word the testimony differently (“March testimony”; “after they had left office”); the transcript was not read. The article of 11 June reports that Mr Summers “declined to comment, through a spokesperson, on whether he had been formally asked to testify.”
+
+Also rests on: crimson-2026-house-testimony, crimson-2026-dershowitz-testimony
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -44,7 +46,7 @@ Also rests on: harvard-2020-report
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (6)
+## Sentences on the site that cite this source (7)
 
 **1. /clintons-and-harvard/**
 
@@ -66,19 +68,25 @@ Also rests on: harvard-2020-report
 
 **4. /clintons-and-harvard/**
 
-> Mr Summers’s response. The Crimson wrote: “Summers did not immediately respond to a request for comment.” The sources read record no later response from him on this point.
+> The Crimson’s headline reads “Bill Clinton Says Larry Summers Introduced Him to Epstein in House Testimony”, and its first sentence gives the time as “in the early 2000s”. The word “Introduced” is in the Crimson’s headline and its own sentences; the article does not quote him using it. The words it quotes from him describe a telephone call. It also reported him as testifying that Mr Summers said Epstein wanted to discuss economics and politics.
 
 - [ ] Supported by the document as written.
 
 **5. /clintons-and-harvard/**
 
-> Mr Clinton’s own statements. The Crimson reported of his testimony: “He said he was unaware of Epstein’s crimes at the time.” It quoted him: “Honestly, I never saw anything that I knew was illegal.” It reported that he said he was most interested in Epstein’s offer to fly him, his staff and his Secret Service detail, which it described as “travel he believed would accelerate his effort to expand global access to AIDS medication.” CNN wrote on 15 December 2025: “Bill Clinton has never been accused by law enforcement of any wrongdoing related to Epstein, and a spokesperson has repeatedly said he cut ties with Epstein before his arrest on federal charges in 2019 and didn’t know about his crimes.” CNN reported on 27 February 2026 that he said in his opening statement to the committee: “I saw nothing, and I did nothing wrong,”. CNN reported on 24 August 2025 that a spokesperson for him said: “As we have consistently said, the Clintons know nothing about Jeffrey Epstein’s terrible crimes.”
+> Mr Summers’s response. The Crimson wrote: “Summers did not immediately respond to a request for comment.” The sources read record no later response from him on this point.
 
 - [ ] Supported by the document as written.
 
-**6. /document-releases/**
+**6. /clintons-and-harvard/**
 
-> The Crimson reported on 2 March 2026 that former President Bill Clinton told the House Oversight Committee in a deposition on 27 February 2026 that Summers had described Epstein to him in a telephone call in 2001 or 2002, and that he then took trips on Epstein’s aircraft. He said he had no further communication with Summers about Epstein. This is Mr Clinton’s account. The Crimson reported on 2 March 2026 that Summers did not immediately respond to its request for comment; the sources read record no later response on this point. It reported of Mr Clinton’s testimony: “He said he was unaware of Epstein’s crimes at the time.” The testimony and its limits are set out on the page about the Clintons and Harvard .
+> Mr Clinton’s own statements. The Crimson reported of his testimony: “He said he was unaware of Epstein’s crimes at the time.” It quoted him: “Honestly, I never saw anything that I knew was illegal.” It reported that he said he was most interested in Epstein’s offer to fly him, his staff and his Secret Service detail, which it described as “travel he believed would accelerate his effort to expand global access to AIDS medication.” CNN wrote on 15 December 2025: “Bill Clinton has never been accused by law enforcement of any wrongdoing related to Epstein, and a spokesperson has repeatedly said he cut ties with Epstein before his arrest on federal charges in 2019 and didn’t know about his crimes.” CNN reported on 27 February 2026 that he said in his opening statement to the committee: “I saw nothing, and I did nothing wrong,”. CNN reported on 24 August 2025 that a spokesperson for him said: “As we have consistently said, the Clintons know nothing about Jeffrey Epstein’s terrible crimes.” Reuters, in a factbox carried by AOL on 17 December 2026, wrote: “Clinton has denied wrongdoing and says he regrets his past association with Epstein.” That is Reuters’s summary of his position, not a quotation from him.
+
+- [ ] Supported by the document as written.
+
+**7. /document-releases/**
+
+> The Crimson reported on 2 March 2026 that former President Bill Clinton told the House Oversight Committee in a deposition on 27 February 2026 that Summers had described Epstein to him in a telephone call in 2001 or 2002, and that he then took trips on Epstein’s aircraft. He said he had no further communication with Summers about Epstein. This is Mr Clinton’s account. The Crimson’s headline says that Summers “Introduced Him to Epstein”; the article does not quote Mr Clinton using that word, and the words it quotes from him describe a telephone call. The Crimson reported on 2 March 2026 that Summers did not immediately respond to its request for comment; the sources read record no later response on this point. It reported of Mr Clinton’s testimony: “He said he was unaware of Epstein’s crimes at the time.” The testimony and its limits are set out on the page about the Clintons and Harvard .
 
 - [ ] Supported by the document as written.
 

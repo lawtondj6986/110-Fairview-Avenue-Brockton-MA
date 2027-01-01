@@ -55,6 +55,10 @@ day, and the commands the maintainer runs once the owner says “done”.
 - **Size after the reading of Harvard's own pages on 30 December 2026:** 910 pages; 339 sources, 336 with a
   check date and three unread; 449 ledger rows, 448 with a check date and one pending check (S-04, reworded
   in the separate pass); 338 automated tests.
+- **Size after the further search for the page on the Clintons and Harvard on 1 January 2027:** 917 pages; 346
+  sources, 343 with a check date and three unread; 453 ledger rows, 451 with a check date and two pending
+  (N-14 and C-32, both reworded after the separate pass of that day); 339 automated tests. A separate pass
+  compared that day's additions with the saved texts; nine rows and eight sources carry its date.
   A separate pass on 30 December compared 21 rows and 11 sources with the saved texts and they carry that
   date. **Owner's decision, made 30 December 2026: the Gift Policy Guide is kept.** The guide's page on
   `alumni.harvard.edu` refused the request (403) and the guide's PDF, at another address on the same host that
@@ -330,7 +334,7 @@ it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (339 sources and 449 claims after the reading of Harvard's own pages on 30 December; rendered again then).
+      `public/og.png` are typed into `scripts/og-card.html` (346 sources and 453 claims after the further search for the page on the Clintons and Harvard on 1 January 2027; rendered again then).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 

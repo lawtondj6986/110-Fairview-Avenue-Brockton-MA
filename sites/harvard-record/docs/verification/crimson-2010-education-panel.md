@@ -18,14 +18,32 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (0)
+## Ledger claims resting on this source (1)
 
-_None. This source is used for context or corroboration only._
-## Sentences on the site that cite this source (1)
+### C-29 · Nothing on record · graded A2
+
+> No source read for this site records an appointment, fellowship, degree or gift at Harvard for John Podesta, and none connects him with Epstein’s dealings with Harvard. The sources read record him at Harvard as a guest.
+
+Caveat that must travel with it: An absence in what was searched, not a finding, and nothing is alleged about him. The sources cited record him at Harvard as a guest; none mentions Epstein. One of them is a listing of an event and does not show that the session took place. The Crimson’s own search could not be used, so earlier appearances may exist that were not found. Harvard publishes no full list of its donors.
+
+Also rests on: crimson-2006-podesta-energy-lecture, hks-2023-energy-transition-webinar, gazette-2010-education-forum, hks-2026-podesta-study-group-listing
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (2)
 
 **1. /clintons-and-harvard/**
 
-> John Podesta, whom the Crimson described in 2010 as “former White House Chief of Staff John Podesta”, is listed only because the search for this page covered his name. Nothing is alleged about him. No source read connects him with Epstein’s dealings with Harvard, and none records an appointment, fellowship, degree or gift at Harvard for him. The sources read record him at Harvard as a guest: the Crimson reported a lecture he gave in March 2006 in a series of the Harvard Center for the Environment, and his part in a panel on education at the Institute of Politics in November 2010; a Kennedy School blog post of October 2023 reports his part in a webinar that one of the School’s projects hosted with another organisation. None of the three mentions Epstein. These are absences in what was searched: the texts saved for this site, the full text of the Crimson’s articles of 2019 to 2026, and web searches for his name. The Crimson’s own search could not be used, so earlier guest appearances may exist that were not found.
+> John Podesta, whom the Crimson described in 2010 as “former White House Chief of Staff John Podesta”, is listed only because the search for this page covered his name. Nothing is alleged about him. No source read connects him with Epstein’s dealings with Harvard, and none records an appointment, fellowship, degree or gift at Harvard for him (C-29). The sources read record him at Harvard as a guest.
+
+- [ ] Supported by the document as written.
+
+**2. /clintons-and-harvard/**
+
+> The Crimson reported his part in a panel on education at the Institute of Politics on 18 November 2010. The Harvard Gazette reported the same panel, gave the forum’s title as “Strange Bedfellows: The Politics of Education and the Future of Reform”, and described him as “director of the Center for American Progress in Washington”.
 
 - [ ] Supported by the document as written.
 
