@@ -24,7 +24,7 @@
 
 > Harvard Magazine reported on 26 May 2023 that Chelsea Clinton gave introductory remarks at Radcliffe Day, where, it wrote, another person “was presented with this year’s Radcliffe Medal”.
 
-Caveat that must travel with it: A public event. The article describes her as someone “who sits on the board of Partners In Health”; it does not mention the Clinton Foundation. The medal’s recipient is not named here because no source read connects her with the subject of this page. The article reports no joint programme and no money passing in either direction. It does not mention Epstein.
+Caveat that must travel with it: A public event. The article describes her as someone “who sits on the board of Partners In Health”; it does not mention the Clinton Foundation. The medal’s recipient is not named here: the article connects her with Chelsea Clinton only through Partners In Health, and no source read connects her with Epstein. The article reports no joint programme and no money passing in either direction. It does not mention Epstein.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

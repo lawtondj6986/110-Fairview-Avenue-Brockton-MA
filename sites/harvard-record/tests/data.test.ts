@@ -349,16 +349,30 @@ test('meta description: the non-affiliation sentence comes first, and a long des
 test('the Clintons page: its ledger rows are checked against checked sources, none is an official finding, and the page keeps its limits', () => {
   const rows = claims.filter((c) => c.page === '/clintons-and-harvard/');
   assert.equal(rows.length, 32);
-  // Reworded after the separate pass of 1 January 2027: this row carries no check date. The rows that pass compared
-  // and that were not reworded afterwards carry its date; every other row keeps the date of its second read.
-  const pending = ['C-32'];
-  const datedThatDay = ['C-01', 'C-14', 'C-18', 'C-22', 'C-24', 'C-25', 'C-29', 'C-30', 'C-31'];
+  // C-05 and C-09 were reworded on 1 January 2027 from the House Oversight Committee's transcript and its majority
+  // staff report, which were first read then, and again after a third separate pass of that day: they carry no
+  // check date. C-32, reworded after the first two passes, was compared by the third and carries its date. The rows
+  // a pass compared and that were not reworded afterwards carry its date; every other row keeps the date of its second read.
+  const pending = ['C-05', 'C-09'];
+  // First read in part on 1 January 2027 and compared with the saved files in the third pass of that day.
+  const comparedThatDay = ['ogr-2026-02-27-clinton-deposition', 'ogr-2026-11-10-majority-report', 'ogd-2026-11-10-garcia-report-statement'];
+  for (const id of comparedThatDay) assert.ok(sources[id].checked === '2027-01-01' && !sources[id].opened, `${id}: compared on 1 January 2027, and no longer marked as only opened`);
+  const datedThatDay = ['C-01', 'C-14', 'C-18', 'C-22', 'C-24', 'C-25', 'C-29', 'C-30', 'C-31', 'C-32'];
   // First read on 1 January 2027 and compared in the separate pass of that day.
   const opened = ['hks-2026-podesta-study-group-listing', 'gazette-2010-education-forum', 'crimson-2007-acting-in-time', 'crimson-2016-h-is-for-hillary', 'hm-2016-shalala-commencement', 'crimson-2019-vision-justice', 'hm-2023-radcliffe-day'];
   for (const id of opened) assert.ok(sources[id].checked === '2027-01-01' && !sources[id].opened, `${id}: compared on 1 January 2027, and no longer marked as only opened`);
   assert.deepEqual(rows.filter((c) => c.checked === '2027-01-01').map((c) => c.id).sort(), datedThatDay);
   assert.deepEqual(rows.filter((c) => !c.checked).map((c) => c.id).sort(), pending);
-  assert.equal(claims.find((c) => c.id === 'N-14')!.checked, undefined, 'N-14 was reworded after the separate pass of 1 January 2027 and awaits a further one');
+  assert.equal(claims.find((c) => c.id === 'N-14')!.checked, '2027-01-01', 'N-14 was reworded from the committee’s transcript on 1 January 2027 and compared as reworded in a further pass of that day');
+  // The entry for Mr Summers no longer says that the transcript was not read, and the testimony keeps its limits there.
+  const summers = named.find((n) => n.name === 'Lawrence H. Summers')!;
+  assert.ok(!/transcript was not read/.test(JSON.stringify(summers)), 'Summers: the transcript was read in part');
+  assert.ok(/do not say which gift or commitment was meant or whether it had been paid/.test(summers.recordDoesNotSay ?? ''), 'Summers: the quoted words keep their limit');
+  // The majority's sentence is called a characterisation, not a wording of the testimony.
+  assert.ok(/majority’s characterisation/.test(claims.find((c) => c.id === 'C-09')!.caveat ?? '') && !/majority’s wording/.test(claims.find((c) => c.id === 'C-09')!.caveat ?? ''));
+  // The row no longer says that the transcript was not read, and it gives the transcript’s page for each of its words.
+  assert.ok(!/transcript (and recording )?w(as|ere) not read[;.]/.test(claims.find((c) => c.id === 'N-14')!.caveat ?? ''));
+  assert.ok(claims.find((c) => c.id === 'N-14')!.sources.includes('ogr-2026-02-27-clinton-deposition'));
   for (const c of rows) {
     assert.match(c.id, /^C-\d{2}$/, c.id);
     assert.equal(c.topic, 'Clintons and Harvard', c.id);

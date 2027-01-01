@@ -22,11 +22,11 @@
 
 ### C-09 · Nothing on record · graded A2
 
-> No source read for this site reports a finding by the House Oversight Committee, the Justice Department or Harvard about Bill Clinton or Hillary Clinton in connection with Harvard.
+> No source read for this site reports a finding by the House Oversight Committee, the Justice Department or Harvard about Bill Clinton or Hillary Clinton in connection with Harvard. One sentence in a report by the committee’s majority staff names Harvard in describing his testimony; the caveat quotes it.
 
-Caveat that must travel with it: An absence in the sources read for this page, not proof of absence. The committee’s own transcript and recording of the testimony of February 2026 could not be read from where this research was done; the testimony is known here only through the Crimson’s report (N-14). CNN wrote on 15 December 2025, before that testimony: “Bill Clinton has never been accused by law enforcement of any wrongdoing related to Epstein”.
+Caveat that must travel with it: An absence in the sources read for this page, not proof of absence. The majority staff report of 10 November 2026 was read on 1 January 2027 only in the pages that name Harvard. It states: “Epstein’s donations to Harvard for brain research led to his introduction to President Clinton.” (p. 99), and cites his deposition for it. That sentence is the majority’s characterisation of his testimony about a call from Mr Summers (N-14). The passages of the transcript that were read print “commitment” and “called me on the phone”, not “donations” or “introduction”. It states nothing that he did at Harvard or for it. The committee’s ranking minority member, Robert Garcia, said of the report the same day: “Oversight Republicans have released a report based on an incomplete investigation and zero public hearings on Jeffrey Epstein.” His statement does not speak of this sentence. The rest of the report was not read. The committee’s transcript of Bill Clinton’s deposition was read only in the passages that name Mr Summers or Harvard, its other transcripts were not read, and the recordings were not heard. CNN wrote on 15 December 2025, before that testimony: “Bill Clinton has never been accused by law enforcement of any wrongdoing related to Epstein”.
 
-Also rests on: harvard-2020-report
+Also rests on: harvard-2020-report, ogr-2026-11-10-majority-report, ogd-2026-11-10-garcia-report-statement
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.

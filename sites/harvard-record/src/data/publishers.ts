@@ -24,6 +24,8 @@ export const publisherGroups = {
   ed: { name: 'U.S. Department of Education', kind: 'government' },
   congress: { name: 'U.S. Congress (statutes)', kind: 'government' },
   hjd: { name: 'House Judiciary Committee, Democratic members', kind: 'government' },
+  ogr: { name: 'House Oversight Committee (the committee’s own site and its majority)', kind: 'government' },
+  ogd: { name: 'House Oversight Committee, Democratic members', kind: 'government' },
   usvi: { name: 'U.S. Virgin Islands Department of Justice', kind: 'government' },
   ap: { name: 'Associated Press', kind: 'news' },
   nyt: { name: 'The New York Times', kind: 'news' },
@@ -95,5 +97,9 @@ export const publisherGroupOf: Record<string, PublisherGroup> = {
   'U.S. Department of Justice, Office of the Deputy Attorney General': 'doj',
   'U.S. House Committee on the Judiciary, Democrats': 'hjd',
   'U.S. House Committee on the Judiciary, Ranking Member Jamie Raskin': 'hjd',
+  'U.S. House Committee on Oversight and Government Reform': 'ogr',
+  'U.S. House Committee on Oversight and Government Reform, majority staff': 'ogr',
+  'U.S. House Committee on Oversight and Government Reform, Republican staff': 'ogr',
+  'U.S. House Committee on Oversight and Government Reform, Democrats': 'ogd',
   'U.S. Virgin Islands Department of Justice': 'usvi',
 };

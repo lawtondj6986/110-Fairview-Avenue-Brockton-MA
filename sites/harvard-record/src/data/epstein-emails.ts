@@ -4,9 +4,12 @@
  * quoted them.
  *
  * The rules for this file (tests/data.test.ts holds the ones a test can hold):
- *  1. An email is recorded only as a named source gives it. No official document of the House or Justice
- *     Department releases was read for this site, so every entry from those releases is a news report's account,
- *     and says so. A date, sender or recipient that the source does not give is "not given"; none is guessed.
+ *  1. An email is recorded only as a named source gives it. The House committee's released documents are on
+ *     Google Drive and Dropbox and the Justice Department's are in its own library; none of them was read for
+ *     this site. The one file of released emails that was read, three pages on the site of the committee's
+ *     Democratic members, does not mention Harvard and is not used. So every entry from those releases is a
+ *     news report's account, and says so. A date, sender or recipient that the source does not give is
+ *     "not given"; none is guessed.
  *  2. Every correspondent and every person mentioned is Epstein or a person with an entry in src/data/named.ts.
  *     `people` lists them by the name used there. An email that involves anyone else is not recorded here and its
  *     existence is not described.
@@ -222,7 +225,7 @@ export const emailEntries: EmailEntry[] = [
     people: ['Jeffrey Epstein', 'Joi Ito', 'Andrew Farkas', 'Hasty Pudding Institute of 1770', 'Massachusetts Institute of Technology'],
     rows: ['E-04', 'P-09', 'P-25'],
     responses: 'The Crimson’s article records no comment from Mr Farkas on this exchange. The Globe’s article quotes a spokesperson for him: “While Mr. Farkas’ dealings with Mr. Epstein were entirely related to their business relationship, he regrets their association and condemns Epstein’s crimes”. Mr Farkas wrote, in a statement the Crimson published on 1 February 2026, that his connections to Epstein were “professional, not personal” (row P-09); the New York Times wrote in July 2026 that he “has never been accused of any criminal behavior or charged with any crime” (row P-25). The sources read record no response from Mr Ito to this exchange. The Tech reported that he wrote in an apology of 15 August 2019: “In all of my interactions with Epstein, I was never involved in, never heard him talk about, and never saw any evidence of the horrific acts that he was accused of. That said, I take full responsibility for my error in judgment.” Neither article records a comment from the Hasty Pudding Institute or from MIT on this exchange. The Institute’s statements about the gifts it received are on <a href="/donors-and-community/#pudding">the page about donors and community</a>.',
-    limit: 'This shows what Epstein wrote about Mr Farkas. It does not show that Mr Farkas knew of it, agreed to it or gave anything, and neither article reports such a gift. The article gives no unit for “100-200”. The two newspapers word Mr Ito’s description of the rejected gift differently, so it is not quoted here, and the Globe prints Epstein’s sentence with small differences and without its last three words. What Epstein wrote about a building is his own statement; what this site records about Mr Farkas and the Hasty Pudding Institute is on <a href="/donors-and-community/#farkas-epstein">the page about donors and community</a>.',
+    limit: 'This shows what Epstein wrote about Mr Farkas. It does not show that Mr Farkas knew of it, agreed to it or gave anything, and neither article reports such a gift. The article gives no unit for “100-200”. The two newspapers word Mr Ito’s description of the rejected gift differently, so it is not quoted here. They also differ on the interval: the Crimson writes that Epstein “immediately suggested turning to Farkas instead”, and the Globe that he did so “Several months later”. The Globe prints Epstein’s sentence with small differences and without its last three words. What Epstein wrote about a building is his own statement; what this site records about Mr Farkas and the Hasty Pudding Institute is on <a href="/donors-and-community/#farkas-epstein">the page about donors and community</a>.',
   },
 ];
 
@@ -234,10 +237,13 @@ export const SENSITIVE = /\b(sex\w*|victim\w*|survivor\w*|minors?|underage|girls
  * official page is given in full. The address of a news article is given up to its headline: an article that was
  * not read is not characterised by its headline, least of all one that names people. The full addresses are in
  * docs/LAUNCH-CHECKLIST.md. Each was requested once and not again. Printed on the page under "What this index does not contain".
+ *
+ * Two rows stood here until a further pass of 1 January 2027: the committee's page for its release of 12 November
+ * 2025 and the front page of its minority's site, both refused by the proxy an earlier pass used. The further pass
+ * read the first (it is in the register) and pages of the second; the page says so under "refused".
  */
 export const emailsNotRead: { what: string; url: string; result: string }[] = [
-  { what: 'The House Oversight Committee’s page for its release of documents from Epstein’s estate', url: 'https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/', result: 'Refused by the proxy the request was made through (HTTP 403). The committee’s list of documents is linked from that page, so no document of the estate release was requested or read.' },
-  { what: 'The site of the committee’s minority', url: 'https://oversightdemocrats.house.gov/', result: 'Refused by the proxy the request was made through (HTTP 403).' },
+  { what: 'The search of the site of the House Oversight Committee’s Democratic members, for the words Epstein and Harvard', url: 'https://oversightdemocrats.house.gov/search?q=Epstein+Harvard', result: 'HTTP 403, an “Access Denied” page. No search of that site by word was therefore run; its lists of press releases were read instead, and not for every month.' },
   { what: 'The Justice Department’s Epstein library', url: 'https://www.justice.gov/epstein', result: 'Returned a page that checks for automated browsers, with no content.' },
   { what: 'The search of that library, for the word Harvard', url: 'https://www.justice.gov/multimedia-search?keys=Harvard&page=0', result: 'HTTP 403, “Access Denied”. No search of the Department’s library was therefore run.' },
   { what: 'The Justice Department file that CNN links for the email of July 2014', url: 'https://www.justice.gov/epstein/files/DataSet%2010/EFTA01980272.pdf', result: 'Returned the Department’s age-verification page, not the document. No other file of the Department’s releases was requested.' },

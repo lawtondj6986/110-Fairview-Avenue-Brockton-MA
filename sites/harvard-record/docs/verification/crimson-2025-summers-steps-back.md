@@ -82,7 +82,7 @@ Also rests on: crimson-2025-warren-summers, cnn-2025-11-17-summers-ashamed
 
 **2. /document-releases/**
 
-> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The sources differ on the count and on the unit, and this page does not choose between them.
+> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson described it as “more than 20,000 documents” in one article and as “a cache of 23,000 documents” in another. The committee’s own press release says that it “released an additional 20,000 pages of documents received from the estate of Jeffrey Epstein”, and places them in folders on Google Drive and Dropbox, which were not read. The sources differ on the count and on the unit, and this page does not choose between them.
 
 - [ ] Supported by the document as written.
 
@@ -100,7 +100,7 @@ Also rests on: crimson-2025-warren-summers, cnn-2025-11-17-summers-ashamed
 
 **5. /epstein-emails/**
 
-> 12 November 2025 House Oversight Committee The committee released documents it had received from Epstein’s estate. CNN described the release as “an additional 20,000 pages of documents.” The Crimson, which says that it reviewed the messages, described “more than 20,000 documents” in one article and “a cache of 23,000 documents” in another. The committee’s own page did not open to the request made for this page. entries below are taken from the Crimson’s and the Boston Globe’s reports of this release.
+> 12 November 2025 House Oversight Committee: its majority and its Democratic members, each with a release of its own The press release on the committee’s own site is two sentences long. It says that the committee “released an additional 20,000 pages of documents received from the estate of Jeffrey Epstein”, with a Google Drive folder, and: “A backup of the documents can be found here”, with a Dropbox folder. No document is on the committee’s own site. On the same day the committee’s Democratic members published a release that prints three emails from the estate’s production and links them as a file of three pages on their own site. That release and that file were read. Neither mentions Harvard, and the three emails involve people who have no entry in the index of people named , so they are not listed or described here. A memorandum of the committee’s Republican staff dated 16 November 2025, published on the committee’s own site, says that the Democratic members “selectively released information with targeted redactions”; that is the majority’s characterisation, and the memorandum does not mention Harvard. CNN described the release as “an additional 20,000 pages of documents.” The Crimson, which says that it reviewed the messages, described “more than 20,000 documents” in one article and “a cache of 23,000 documents” in another. The folders were not read. entries below are taken from the Crimson’s and the Boston Globe’s reports of this release.
 
 - [ ] Supported by the document as written.
 

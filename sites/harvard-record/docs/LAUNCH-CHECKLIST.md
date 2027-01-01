@@ -64,6 +64,13 @@ day, and the commands the maintainer runs once the owner says “done”.
   and E-04); 345 automated tests. A separate pass compared the seven rows E-01 to E-07 written for
   `/epstein-emails/` with the saved texts that day: six carry its date, and E-04 was reworded after it. The
   check dates of the sources were not moved.
+- **Size after the House committees' own sites were read on 1 January 2027:** 931 pages; 359 sources, 352 with
+  a check date, four read that day and pending check (`opened`: the majority's releases of 16 September and
+  17 October 2025 and 10 November 2026, and the Republican staff memorandum of 16 November 2025), and three
+  unread; 460 ledger rows, 458 with a check date and two pending (C-05 and C-09, reworded after the third
+  separate pass of that day, which dated N-14, C-32 and nine of the thirteen new sources); 345
+  automated tests. No email was added to `/epstein-emails/`: the released documents are on Google Drive and
+  Dropbox, which were not read.
   A separate pass on 30 December compared 21 rows and 11 sources with the saved texts and they carry that
   date. **Owner's decision, made 30 December 2026: the Gift Policy Guide is kept.** The guide's page on
   `alumni.harvard.edu` refused the request (403) and the guide's PDF, at another address on the same host that
@@ -307,13 +314,23 @@ it and how.
       29 December.
 - [x] **Compare row P-44 once more.** Who: a pass that did not write it. Done on 29 December 2026: the row
       had its further separate read and carries that check date.
-- [ ] **Compare row E-04 of `/epstein-emails/` with its sources once more.** Who: a pass that did not write
+- [ ] **Compare rows C-05 and C-09 and four sources with the saved files.** Who: a pass that did not write
+      them. On 1 January 2027 the House Oversight Committee's transcript of Bill Clinton's deposition and its
+      majority staff report were first read, in part. A third separate pass of that day compared the reworded
+      rows and the new sources with the files saved under the research folder of that day; N-14, C-32 and nine
+      sources carry its date. C-05 (the figure in the answer on pp. 17-18 of the transcript) and C-09 (the
+      majority's sentence called a characterisation, with the transcript's words beside it) were reworded after
+      it and carry no check date. Four sources are `opened`: `ogr-2025-09-16-new-actions-release` and
+      `ogr-2025-11-16-republican-staff-memorandum`, added after that pass, and `ogr-2025-10-17-estate-records-release`
+      and `ogr-2026-11-10-report-release`, whose notes were corrected after it. The memorandum was read only in
+      its overview and the passages about the release of 12 November 2025.
+- [x] **Compare row E-04 of `/epstein-emails/` with its sources once more.** Who: a pass that did not write
       it. Rows E-01 to E-07 were written on 1 January 2027 from texts already read. A separate pass of that day
       compared all seven, and the eleven entries, with the saved texts; E-01, E-02, E-03, E-05, E-06 and E-07
       carry its date (in E-06 only a pointer to another row was corrected, from R-13 to R-13 and R-10). E-04 was
       reworded after the pass (the committee and the date of the release are not given by the Crimson; the
-      statement of Mr Farkas at P-09; no comment from the Hasty Pudding Institute or MIT on the exchange) and
-      carries no check date. The entry `epstein-ito-2019` also gained rows P-09 and P-25 and `releaseNote`.
+      statement of Mr Farkas at P-09; no comment from the Hasty Pudding Institute or MIT on the exchange). Done
+      later on 1 January 2027: a second separate pass compared the row as reworded, and it carries that date. The entry `epstein-ito-2019` also gained rows P-09 and P-25 and `releaseNote`.
       The page prints the addresses of nine unread news articles only up to the headline; the full addresses
       as requested were: Axios https://www.axios.com/local/boston/2026/02/19/harvard-epstein-probe-donors-faculty-summers-nowak-church-farkas; the Chronicle https://www.chronicle.com/article/heres-what-the-latest-epstein-files-say-about-his-ties-to-higher-ed; Boston.com https://www.boston.com/news/national-news/2026/02/03/more-harvard-connections-jeffrey-epstein-revealed-new-documents/; NPR https://www.npr.org/2025/11/20/nx-s1-5613427/the-latest-epstein-emails-reveal-the-powerful-people-who-sought-his-counsel; Scientific American https://www.scientificamerican.com/article/jeffrey-epstein-emails-reveal-ties-to-prominent-scientists/; Times Higher Education https://www.timeshighereducation.com/news/he-was-surrounded-smart-people-academics-epstein-files; NBC News https://www.nbcnews.com/news/us-news/larry-summers-years-emails-jeffrey-epstein-roil-harvard-rcna244798; CP24 https://www.cp24.com/news/world/2026/02/13/professors-in-the-epstein-files-say-they-hoped-friendship-would-lead-to-research-funding/; Yahoo News https://www.yahoo.com/news/articles/jeffrey-epstein-larry-summers-exchanges-171053479.html. Each quotation is held in `src/data/epstein-emails.ts` (`passage`) and in the row.
       The saved texts are the Crimson's articles of 12 and 27 November and 11 December 2025 and 1 February 2026,
@@ -352,7 +369,7 @@ it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (346 sources and 460 claims after the page on emails that mention Harvard was added on 1 January 2027; rendered again then).
+      `public/og.png` are typed into `scripts/og-card.html` (359 sources and 460 claims after the House committees' own sites were read on 1 January 2027; rendered again then).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 

@@ -85,7 +85,7 @@ Also rests on: harvard-2020-report, crimson-2026-raskin
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (9)
+## Sentences on the site that cite this source (10)
 
 **1. /donor-pathways/**
 
@@ -93,49 +93,55 @@ Also rests on: harvard-2020-report, crimson-2026-raskin
 
 - [ ] Supported by the document as written.
 
-**2. /harvard-reviews/**
+**2. /epstein-emails/**
 
-> On 17 June 2026 Representative Jamie Raskin, the ranking Democrat on the House Judiciary Committee, wrote to Harvard’s president, Alan Garber. The letter is a request from the committee’s minority. It is not a subpoena, and what it says are assertions by its author, not findings. A press release of the committee’s Democrats dated 23 December 2026, which does not mention Harvard, describes Mr. Raskin as the committee’s incoming chair.
+> Emails that a letter of 17 June 2026 from the ranking minority member of the House Judiciary Committee to Harvard’s president quotes and cites by the Justice Department’s file numbers. The letter was read again on 1 January 2027. What it gives is its author’s transcription; the files are not on the committee’s site and were not read. A member’s letter is a political body’s account of documents, and this index takes no description of an email from one. No entry is taken from the letter.
 
 - [ ] Supported by the document as written.
 
 **3. /harvard-reviews/**
 
-> The letter asserts that Harvard “investigated its links to Mr. Epstein twice, first in 2008 and then again in 2019,” and that “both efforts were widely considered failures.” Harvard’s own account is different: it describes a decision, made no later than November 2008, not to accept gifts, and a full review, requested in September 2019 after a partial review of his donations and published in May 2020.
+> On 17 June 2026 Representative Jamie Raskin, the ranking Democrat on the House Judiciary Committee, wrote to Harvard’s president, Alan Garber. The letter is a request from the committee’s minority. It is not a subpoena, and what it says are assertions by its author, not findings. A press release of the committee’s Democrats dated 23 December 2026, which does not mention Harvard, describes Mr. Raskin as the committee’s incoming chair.
 
 - [ ] Supported by the document as written.
 
 **4. /harvard-reviews/**
 
-> The letter asserts that the results of the later investigation “were at best incomplete, and at worst deliberately misleading,” and that it failed to uncover donations made after 2008, the full extent of Epstein’s relationships with faculty, and his involvement with admissions and research. The 2020 review found that Harvard accepted no gifts from Epstein after his conviction.
+> The letter asserts that Harvard “investigated its links to Mr. Epstein twice, first in 2008 and then again in 2019,” and that “both efforts were widely considered failures.” Harvard’s own account is different: it describes a decision, made no later than November 2008, not to accept gifts, and a full review, requested in September 2019 after a partial review of his donations and published in May 2020.
 
 - [ ] Supported by the document as written.
 
 **5. /harvard-reviews/**
 
-> On the current review, the letter states that, other than Professor Nowak’s leave and Mr. Summers’s resignation, “no interim results or actions have been announced.”
+> The letter asserts that the results of the later investigation “were at best incomplete, and at worst deliberately misleading,” and that it failed to uncover donations made after 2008, the full extent of Epstein’s relationships with faculty, and his involvement with admissions and research. The 2020 review found that Harvard accepted no gifts from Epstein after his conviction.
 
 - [ ] Supported by the document as written.
 
 **6. /harvard-reviews/**
 
+> On the current review, the letter states that, other than Professor Nowak’s leave and Mr. Summers’s resignation, “no interim results or actions have been announced.”
+
+- [ ] Supported by the document as written.
+
+**7. /harvard-reviews/**
+
 > The letter asks Harvard to provide, by 5:00 p.m. on 1 July 2026, seven categories of records from 1998 to the present. They include “all final, interim, or other reports” relating to Harvard’s investigation or review.
 
 - [ ] Supported by the document as written.
 
-**7. /program-for-evolutionary-dynamics/**
+**8. /program-for-evolutionary-dynamics/**
 
 > On 17 June 2026 the ranking member of the House Judiciary Committee wrote to Harvard’s President requesting records, including records on Epstein’s relationship with Professor Nowak and the Program. The letter asserts that, other than the leave and one resignation, “no interim results or actions have been announced”. The letter’s statements are assertions by its author, not findings. The Crimson reported the same day that Harvard confirmed receipt and referred to its ongoing review, and wrote that Professor Nowak “was placed on paid administrative leave in February after the Faculty of Arts and Sciences opened a formal investigation”. A Crimson article of 9 October 2026 on another subject described the leave as “pending an investigation into his Epstein ties”; that is the latest status in the sources read for this page, and it is not a finding.
 
 - [ ] Supported by the document as written.
 
-**8. /program-for-evolutionary-dynamics/ (Timeline: 17 June 2026)**
+**9. /program-for-evolutionary-dynamics/ (Timeline: 17 June 2026)**
 
 > Congressional letter requests records. The ranking member of the House Judiciary Committee wrote to Harvard’s President asking for records by 1 July, including records on Epstein’s relationship with Professor Nowak and the Program. The letter asserts that Harvard’s earlier investigations were incomplete. Its assertions are not findings. A Harvard spokesperson confirmed receipt and referred to the University’s ongoing review. It reports no outcome of the Faculty’s investigation.
 
 - [ ] Supported by the document as written.
 
-**9. /harvard-reviews/ (Timeline: 17 June 2026)**
+**10. /harvard-reviews/ (Timeline: 17 June 2026)**
 
 > Congressional letter requests records. Representative Jamie Raskin, ranking Democrat on the House Judiciary Committee, wrote to Harvard’s president asserting that its earlier reviews were incomplete and asking for records by 1 July 2026. These are the author’s assertions, not findings. Harvard referred to its ongoing review.
 
