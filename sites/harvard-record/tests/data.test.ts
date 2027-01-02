@@ -198,6 +198,17 @@ test('FAQ answers are non-empty, wrapped in paragraphs and link only inside the 
   }
 });
 
+test('each FAQ question has an anchor of its own, written by hand and unlike any other id on the page', () => {
+  const ids = faq.flatMap((s) => s.items.map((i) => i.id));
+  for (const id of ids) assert.match(id, /^q-[a-z0-9]+(-[a-z0-9]+)*$/, `FAQ id: ${id}`);
+  assert.equal(new Set(ids).size, ids.length, 'two questions share an id');
+  // The section headings take their ids from their words (src/pages/faq.astro); "q-" keeps a question's id apart from them.
+  const headings = new Set(faq.map((s) => s.section.toLowerCase().replace(/[^a-z]+/g, '-')));
+  for (const id of ids) assert.ok(!headings.has(id), `FAQ id ${id} is also a section heading`);
+  // Addresses that have been published: a reworded question keeps its id.
+  for (const id of ['q-official-site', 'q-after-2008', 'q-review-finished', 'q-harvard-mit', 'q-respond']) assert.ok(ids.includes(id), id);
+});
+
 // ---------------------------------------------------------------- Named index
 import { named, roleLabels } from '../src/data/named.ts';
 import { sentences } from '../src/lib/text.ts';

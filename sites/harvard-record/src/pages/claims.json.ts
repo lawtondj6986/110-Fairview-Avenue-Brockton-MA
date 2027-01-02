@@ -8,4 +8,4 @@ import { claimsJson, buildDate, responsesByClaim } from '../lib/export';
 const rows = claims.map((c) => ({ ...c, onePublisher: onePublisher(c) }));
 const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
 export const GET: APIRoute = () =>
-  new Response(JSON.stringify(claimsJson(rows, labels, buildDate(), responsesByClaim(named, site.url)), null, 2), { headers: { 'Content-Type': 'application/json' } });
+  new Response(JSON.stringify(claimsJson(rows, labels, buildDate(), responsesByClaim(named, site.url), site.url), null, 2), { headers: { 'Content-Type': 'application/json' } });

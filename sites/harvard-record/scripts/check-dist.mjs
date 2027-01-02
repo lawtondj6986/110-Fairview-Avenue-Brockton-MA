@@ -16,6 +16,13 @@
  *   - the share card that names Jeffrey Epstein is on the overview and the record pages about Epstein and Harvard
  *     only; every other page takes the neutral card, and each page's alternative text matches its card
  *   - every ledger row named in text ("row B-01", "(B-01)") exists, except those in scripts/absent-ledger-rows.txt
+ *   - the sitemap date of a page is the date of last review the page itself states, where it states one
+ *   - the structured data is plain text, the publisher is a Project, and no block rates a claim, marks up a person,
+ *     calls the site a news publisher or ties it to Harvard other than as its subject
+ *   - every page carries the notice bar, the strap, the footer disclaimer, the project's name as og:site_name, and a
+ *     canonical address on the site's own host
+ *   - no page loads anything from another host, carries a script of its own or any mark of an analytics product
+ *   - no address of the site, in a page, the feed or the sitemap, carries a campaign label (utm_…)
  *   - the words about AI tools, in every page, feed and data file, are those that aiDisclosureApproved in src/config.ts allows
  * Run after `npm run build`. Exits 1 on any failure.
  *
@@ -25,7 +32,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems, sitemapProblems, structuredDataProblems, spokenNameProblems, noindexProblems, ledgerRefProblems, shareCardProblems, subjectCardPages, aiWordingProblems, TEXT_FILE } from './lib/dist-checks.mjs';
+import { parseTerms, bannedTermProblems, withheldIdProblems, sourceHeadProblems, duplicateTitleProblems, sitemapProblems, structuredDataProblems, spokenNameProblems, noindexProblems, ledgerRefProblems, shareCardProblems, subjectCardListProblems, aiWordingProblems, disambiguationProblems, thirdPartyProblems, utmProblems, TEXT_FILE } from './lib/dist-checks.mjs';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const dist = process.argv[2] ? resolve(process.argv[2]) + sep : fileURLToPath(new URL('../dist/', import.meta.url));
@@ -132,9 +139,15 @@ add(noindexProblems(htmlByUrl));
 if (existsSync(join(dist, 'sitemap-0.xml'))) add(sitemapProblems(readFileSync(join(dist, 'sitemap-0.xml'), 'utf8'), new Map([...htmlByUrl].filter(([url]) => url !== '/404.html'))));
 else fail('/sitemap-0.xml', 'missing');
 
-// Share cards: which page takes which is decided from the reading order in src/config.ts.
-const { recordOrder, aiDisclosureApproved, aiDisclosure } = await import('../src/config.ts');
-add(shareCardProblems(htmlByUrl, subjectCardPages(recordOrder), built));
+// Share cards: the pages that take the card naming Epstein are listed in src/config.ts.
+const { site, recordOrder, subjectCardPages, aiDisclosureApproved, aiDisclosure } = await import('../src/config.ts');
+add(subjectCardListProblems(subjectCardPages, recordOrder));
+add(shareCardProblems(htmlByUrl, new Set(subjectCardPages), built));
+
+// The signs that this is not Harvard's site, on every page; nothing loaded from another host and nothing that counts readers; no campaign labels on the site's own addresses.
+add(disambiguationProblems(htmlByUrl, site));
+add(thirdPartyProblems(files.map(rel).filter((p) => isSite(p) && /\.(html|js)$/.test(p)).map((p) => [p, readFileSync(join(dist, p), 'utf8')]), site.url));
+add(utmProblems(files.map(rel).filter((p) => isSite(p) && /\.(html|xml)$/.test(p)).map((p) => [p, readFileSync(join(dist, p), 'utf8')]), site.url));
 
 // The words about AI tools follow the publisher's decision in src/config.ts.
 add(aiWordingProblems(files.map(rel).filter((p) => isSite(p) && /\.(html|xml|json|csv|bib|txt)$/.test(p)).map((p) => [p, readFileSync(join(dist, p), 'utf8')]), aiDisclosureApproved, aiDisclosure));

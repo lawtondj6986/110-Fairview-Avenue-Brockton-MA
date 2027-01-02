@@ -110,8 +110,11 @@ test('sources.csv and the JSON files: the same lead, the old columns in the old 
   assert.equal(sj.sources.length, entries.length);
   for (const s of sj.sources) { assert.ok(typeof s.checked === 'string' && (s.checked === 'not yet checked' || /^\d{4}-\d{2}-\d{2}$/.test(s.checked))); assert.ok(Array.isArray(s.response)); }
   const labels = Object.fromEntries(Object.entries(states).map(([k, v]) => [k, v.label]));
-  const cj = claimsJson(claims, labels, '2026-12-28', responsesByClaim(named, base));
+  const cj = claimsJson(claims, labels, '2026-12-28', responsesByClaim(named, base), base);
   assert.deepEqual(Object.keys(cj), ['notice', 'rows', 'built', 'claims']);
+  // Each row gives the address of the row on the ledger page, where its limits and the responses stand beside it.
+  for (const c of cj.claims) assert.equal(c.url, `${base}/ledger/#${c.id}`);
+  assert.ok(!CLAIMS_CSV_HEADER.includes('url'), 'the CSV columns are unchanged');
   assert.equal(cj.rows, CLAIM_ROWS_ARE);
   for (const c of cj.claims) {
     assert.equal(c.pending, c.checked === 'not yet checked');

@@ -100,13 +100,16 @@ export const claimCsvCells = (c: CsvClaim, labels: Record<string, string>, ctx?:
 export const claimsCsv = (rows: CsvClaim[], labels: Record<string, string>, ctx?: DownloadContext): string =>
   toCsv(CLAIMS_CSV_HEADER, rows.map((c) => claimCsvCells(c, labels, ctx)));
 
-/** The claims as /claims.json prints them: the notice fields first, then the rows with the fields of the CSV file and each row's history. */
-export function claimsJson<T extends CsvClaim>(rows: T[], labels: Record<string, string>, built: string, responses: Map<string, string[]>) {
+/**
+ * The claims as /claims.json prints them: the notice fields first, then the rows with the fields of the CSV file and each row's history.
+ * `url` is the address of the row on the ledger page, where its limits and the responses are printed beside it. The CSV file has no such column.
+ */
+export function claimsJson<T extends CsvClaim>(rows: T[], labels: Record<string, string>, built: string, responses: Map<string, string[]>, siteUrl: string) {
   return {
     notice: exportNotice,
     rows: CLAIM_ROWS_ARE,
     built,
-    claims: rows.map((c) => ({ ...c, checked: c.checked ?? NOT_CHECKED, pending: !c.checked, stateShown: c.checked ? (labels[c.state] ?? c.state) : PENDING_LABEL, response: responses.get(c.id) ?? [] })),
+    claims: rows.map((c) => ({ ...c, url: `${siteUrl}/ledger/#${c.id}`, checked: c.checked ?? NOT_CHECKED, pending: !c.checked, stateShown: c.checked ? (labels[c.state] ?? c.state) : PENDING_LABEL, response: responses.get(c.id) ?? [] })),
   };
 }
 

@@ -5,7 +5,7 @@ import '../styles/print.css';
 // The two cut-down font files that nearly every page is drawn with (see src/styles/fonts.css). Only these are preloaded.
 import serifLatin from '../assets/fonts/source-serif-4-first-screen.woff2?url';
 import sansLatin from '../assets/fonts/inter-first-screen.woff2?url';
-import { site, nav, recordOrder, aiDisclosureApproved } from '../config';
+import { site, nav, recordOrder, subjectCardPages, aiDisclosureApproved } from '../config';
 import { sources } from '../data/sources';
 import { grades } from '../data/grades';
 import { processCitations, formatDate, slugify } from '../lib/citations';
@@ -54,8 +54,8 @@ const fullTitle = !isHome && `${ownTitle} | ${site.shortName}`.length > 60 ? own
 // Two share cards. The card that names Jeffrey Epstein goes only with the overview and the record pages whose
 // subject is Epstein and Harvard. Every other page (campus safety, the Clintons page, the page on Alan Dershowitz, the glossary, the law
 // explainers, guides, tools, indexes and source records) takes the neutral card, which names no person.
-const neutralRecordPages = ['/campus-safety/', '/clintons-and-harvard/', '/dershowitz-and-harvard/'];
-const subjectCard = isHome || recordOrder.some((n) => n.href === path && !neutralRecordPages.includes(n.href));
+// The pages that take the first card are listed in src/config.ts; a new record page takes the neutral card until it is added there.
+const subjectCard = subjectCardPages.includes(path);
 const ogImage = new URL(subjectCard ? '/og.png' : '/og-neutral.png', site.url).href;
 const ogAlt = subjectCard
   ? 'Harvard and Jeffrey Epstein: what the public record shows. Harvard Public Record Project. Not affiliated with Harvard University.'
@@ -118,6 +118,9 @@ const fmt = formatDate;
 // ---- Machine-readable description of the page (schema.org JSON-LD) ----
 // One graph per page: the site, its publisher, the page, and the trail back to the overview.
 // The publisher's name comes from src/config.ts and nowhere else. No type here rates a claim about a person.
+// The site and its publisher each carry the non-affiliation line (disambiguatingDescription), and the site names
+// Harvard University as what it is about: the subject, never the publisher, author or parent. That node has no
+// @id here and nothing points to it. scripts/lib/dist-checks.mjs (structuredDataProblems) holds all of this.
 const sectionNames: Record<string, string> = { glossary: 'Glossary', law: 'Law explainers', guides: 'Guides', sources: 'Source register', tools: 'Tools' };
 const parts = path.split('/').filter(Boolean);
 const isNotFound = parts[0] === '404' || parts[0] === '404.html';
@@ -148,13 +151,16 @@ const graph: Record<string, unknown>[] = [
     alternateName: site.shortName,
     url: `${site.url}/`,
     description: site.tagline,
+    disambiguatingDescription: site.disclaimerShort,
     inLanguage: 'en-US',
+    about: { '@type': 'CollegeOrUniversity', name: 'Harvard University', url: 'https://www.harvard.edu/' },
     publisher: { '@id': publisherId },
     ...(isHome
       ? { potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${site.url}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } }
       : {}),
   },
-  { '@type': 'Project', '@id': publisherId, name: site.publisher, url: `${site.url}/`, ...(site.correctionsEmail ? { email: site.correctionsEmail } : {}) },
+  // The publisher's address is the page that says who publishes the site.
+  { '@type': 'Project', '@id': publisherId, name: site.publisher, alternateName: site.name, url: `${site.url}/about/`, description: site.tagline, disambiguatingDescription: site.disclaimerShort, ...(site.correctionsEmail ? { email: site.correctionsEmail } : {}) },
   {
     '@type': isArticle ? 'Article' : 'WebPage',
     '@id': pageId,

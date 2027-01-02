@@ -95,3 +95,25 @@ export const recordOrder: { href: string; label: string; long: string }[] = [
   { href: '/clintons-and-harvard/', label: 'Clintons and Harvard', long: 'Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources we read show and do not show' },
   { href: '/dershowitz-and-harvard/', label: 'Dershowitz and Harvard', long: 'Alan M. Dershowitz, Harvard Law School and Jeffrey Epstein: what the sources we read show and do not show' },
 ] as { href: string; label: string; long: string }[];
+
+/**
+ * The pages whose share card names Jeffrey Epstein (public/og.png): the overview and the record pages whose subject
+ * is Epstein and Harvard. A list of the pages that take it, not of the pages that do not: a record page added to
+ * recordOrder takes the neutral card, which names no person, until it is added here on purpose.
+ * The layout and scripts/check-dist.mjs both read this list.
+ */
+export const subjectCardPages: string[] = [
+  '/',
+  '/before-2008/',
+  '/program-for-evolutionary-dynamics/',
+  '/harvard-medical-school/',
+  '/donor-pathways/',
+  '/harvard-reviews/',
+  '/document-releases/',
+  '/epstein-emails/',
+  '/donors-and-community/',
+  '/ghislaine-maxwell/',
+  '/dna-genetics/',
+  '/comparison/',
+  '/harvard-and-mit/',
+];

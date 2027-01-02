@@ -115,11 +115,22 @@ export function duplicateTitleProblems(pages) {
 
 /**
  * Every address in the sitemap carries a date and names a built page that may be indexed, and every page that
- * may be indexed is in the sitemap.
+ * may be indexed is in the sitemap. Where a page states its own date of last review in its structured data, the
+ * sitemap gives the same date.
  */
 export function sitemapProblems(sitemapXml, pages) {
   const problems = [];
   const listed = new Set();
+  // The date the page itself gives in its structured data (the "Last reviewed" or check date it prints), if it gives one.
+  const pageDate = (html) => {
+    for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      let data;
+      try { data = JSON.parse(m[1]); } catch { continue; }
+      const n = (Array.isArray(data['@graph']) ? data['@graph'] : [data]).find((x) => x && typeof x['@id'] === 'string' && x['@id'].endsWith('#page'));
+      if (n && typeof n.dateModified === 'string') return n.dateModified;
+    }
+    return undefined;
+  };
   for (const m of sitemapXml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
     const loc = m[1].match(/<loc>([^<]*)<\/loc>/)?.[1] ?? '';
     const path = loc.replace(/^https?:\/\/[^/]+/, '');
@@ -130,6 +141,11 @@ export function sitemapProblems(sitemapXml, pages) {
     const html = pages.get(path);
     if (html === undefined) problems.push({ where: path, msg: 'sitemap lists an address that was not built' });
     else if (isNoindex(html)) problems.push({ where: path, msg: 'sitemap lists a page marked noindex' });
+    else {
+      // A sitemap date is only of use if it is the page's own: it may not differ from the date the page states.
+      const own = pageDate(html);
+      if (own && lastmod && lastmod.slice(0, 10) !== own.slice(0, 10)) problems.push({ where: path, msg: `sitemap <lastmod> ${lastmod.slice(0, 10)} differs from the page's own dateModified ${own.slice(0, 10)}` });
+    }
   }
   if (!listed.size) problems.push({ where: '/sitemap-0.xml', msg: 'sitemap is empty' });
   for (const [url, html] of pages) if (!isNoindex(html) && !listed.has(url)) problems.push({ where: url, msg: 'indexable page is missing from the sitemap' });
@@ -166,13 +182,26 @@ export function ledgerRefProblems(pages, ledgerIds, absent) {
 
 // ------------------------------------------------------------------------------------------- (f) share cards
 
-/** The record pages that take the neutral card although they are in the reading order. */
+/** The record pages that must never take the card that names Epstein: campus safety, and the pages on named living people. */
 export const NEUTRAL_RECORD_PAGES = ['/campus-safety/', '/clintons-and-harvard/', '/dershowitz-and-harvard/'];
 export const SUBJECT_CARD = '/og.png';
 export const NEUTRAL_CARD = '/og-neutral.png';
 
-/** The pages that take the card naming Jeffrey Epstein: the overview and the record pages about Epstein and Harvard. */
-export const subjectCardPages = (recordOrder) => new Set(['/', ...recordOrder.map((n) => n.href).filter((h) => !NEUTRAL_RECORD_PAGES.includes(h))]);
+/**
+ * The pages that take the card naming Jeffrey Epstein are listed by hand in src/config.ts (subjectCardPages), so
+ * that a new record page takes the neutral card until someone decides otherwise. The list may hold only the
+ * overview and record pages, each once, and none of the pages above.
+ */
+export function subjectCardListProblems(list, recordOrder) {
+  const problems = [];
+  const record = new Set(recordOrder.map((n) => n.href));
+  for (const url of list) {
+    if (url !== '/' && !record.has(url)) problems.push({ where: url, msg: 'listed to take the card that names Epstein, but it is not the overview or a record page' });
+    if (NEUTRAL_RECORD_PAGES.includes(url)) problems.push({ where: url, msg: 'this page takes the neutral card, which names no person; remove it from subjectCardPages in src/config.ts' });
+  }
+  if (new Set(list).size !== list.length) problems.push({ where: 'src/config.ts', msg: 'subjectCardPages lists a page twice' });
+  return problems;
+}
 
 /**
  * Two share cards. The card that names Jeffrey Epstein belongs only to the pages in `subject`; every other page
@@ -251,7 +280,17 @@ export function aiWordingProblems(files, approved, statement) {
  * read by a search engine as those characters, and the structured answer no longer matches the words on the
  * page. The publisher is a private individual writing under a project's name (the About page says so), so the
  * publisher node is a schema.org Project, never a bare Organization.
+ *
+ * What the site is not is held here too. It gives no verdicts, so no type or property of a fact check or a rating;
+ * it is a reference and not a news publisher; it marks up no person; its only publisher, author or creator is its
+ * own publisher node; and Harvard University appears only as what the site is about, never as something the site
+ * is the same as, part of, or funded by.
  */
+export const FORBIDDEN_TYPES = ['ClaimReview', 'Claim', 'Review', 'Rating', 'AggregateRating', 'NewsArticle', 'ReportageNewsArticle', 'AnalysisNewsArticle', 'OpinionNewsArticle', 'BackgroundNewsArticle', 'ReviewNewsArticle', 'NewsMediaOrganization', 'Person', 'ProfilePage', 'Organization', 'EducationalOrganization'];
+export const FORBIDDEN_PROPERTIES = ['claimReviewed', 'reviewRating', 'reviewedBy', 'itemReviewed', 'aggregateRating'];
+/** Properties that would say the site is Harvard's, belongs to it or is paid for by it, if their value named Harvard. */
+export const AFFILIATION_PROPERTIES = ['sameAs', 'parentOrganization', 'memberOf', 'alumniOf', 'affiliation', 'sourceOrganization', 'funder', 'sponsor', 'copyrightHolder', 'provider'];
+const BY_THIS_SITE = ['publisher', 'author', 'creator'];
 export function structuredDataProblems(pages) {
   const problems = [];
   const strings = (v, out = []) => {
@@ -259,9 +298,10 @@ export function structuredDataProblems(pages) {
     else if (v && typeof v === 'object') for (const x of Object.values(v)) strings(x, out);
     return out;
   };
-  const nodes = (v, out = []) => {
-    if (Array.isArray(v)) for (const x of v) nodes(x, out);
-    else if (v && typeof v === 'object') { out.push(v); for (const x of Object.values(v)) nodes(x, out); }
+  // Each object in the data, with the property it is the value of (undefined at the top, and for a member of @graph).
+  const nodes = (v, key, out = []) => {
+    if (Array.isArray(v)) for (const x of v) nodes(x, key, out);
+    else if (v && typeof v === 'object') { out.push([v, key]); for (const [k, x] of Object.entries(v)) nodes(x, k === '@graph' ? undefined : k, out); }
     return out;
   };
   for (const [where, html] of pages) {
@@ -270,9 +310,25 @@ export function structuredDataProblems(pages) {
       try { data = JSON.parse(m[1]); } catch { problems.push({ where, msg: 'structured data is not valid JSON' }); continue; }
       const bad = strings(data).find((s) => /&(?:[a-z]+|#\d+|#x[0-9a-f]+);|<\/?[a-z][^>]*>/i.test(s));
       if (bad) problems.push({ where, msg: `structured data carries an HTML entity or tag: “${bad.match(/.{0,30}(?:&(?:[a-z]+|#\d+|#x[0-9a-f]+);|<\/?[a-z][^>]*>).{0,30}/i)[0]}”` });
-      for (const n of nodes(data)) {
+      for (const [n, key] of nodes(data)) {
+        const types = [].concat(n['@type'] ?? []);
         if (typeof n['@id'] === 'string' && n['@id'].endsWith('#publisher') && '@type' in n && n['@type'] !== 'Project')
           problems.push({ where, msg: `the publisher is declared as a schema.org ${n['@type']}; it is a Project (a private individual, not an organisation)` });
+        for (const t of types) if (FORBIDDEN_TYPES.includes(t) && !(typeof n['@id'] === 'string' && n['@id'].endsWith('#publisher')))
+          problems.push({ where, msg: `structured data declares a schema.org ${t}; this site gives no verdicts, is not a news publisher and marks up no person or organisation` });
+        for (const k of FORBIDDEN_PROPERTIES) if (k in n) problems.push({ where, msg: `structured data carries the property ${k}; this site reviews and rates nothing and does not say that anyone reviewed a page` });
+        for (const k of BY_THIS_SITE) {
+          if (!(k in n)) continue;
+          for (const v of [].concat(n[k])) if (!(v && typeof v === 'object' && typeof v['@id'] === 'string' && v['@id'].endsWith('#publisher')))
+            problems.push({ where, msg: `${k} is not this site’s publisher node` });
+        }
+        for (const k of AFFILIATION_PROPERTIES) if (k in n && strings(n[k]).some((x) => /harvard/i.test(x) && !/harvarduniversityalumni\.com/i.test(x)))
+          problems.push({ where, msg: `${k} names Harvard; Harvard University is what the site is about, not something it is part of, the same as, or paid for by` });
+        // Harvard University is named once, as the subject of the site: a node of its own with no address on this site.
+        if (types.includes('CollegeOrUniversity')) {
+          if (key !== 'about') problems.push({ where, msg: `a CollegeOrUniversity is the value of ${key ?? 'the graph'}; it may only be what the site is about` });
+          if ('@id' in n) problems.push({ where, msg: 'the CollegeOrUniversity node carries an @id; nothing on this site may point to it' });
+        }
       }
     }
   }
@@ -319,6 +375,94 @@ export function noindexProblems(pages) {
     const should = /^\/sources\/[^/]+\/$/.test(where) || where === '/search/' || where === '/404.html';
     if (should && !isNoindex(html)) problems.push({ where, msg: 'page should be marked noindex and is not' });
     if (!should && isNoindex(html)) problems.push({ where, msg: 'page is marked noindex; only source records, the search page and the not-found page are' });
+  }
+  return problems;
+}
+
+// --------------------------------------------------------------------- (k) the signs that this is not Harvard's site
+
+/**
+ * What separates the site from Harvard's own, on every page: the notice bar with the short disclaimer, the strap
+ * under the name, the long disclaimer in the footer, the project's name as the site name of a link preview, and a
+ * canonical address and preview address on the site's own host. One layout prints them today; this holds any page
+ * that comes from somewhere else to the same. `site` is { url, name, disclaimerShort } from src/config.ts.
+ */
+export function disambiguationProblems(pages, site) {
+  const problems = [];
+  const attr = (h, re) => { const m = h.match(re); return m ? decode(m[1]) : undefined; };
+  for (const [where, html] of pages) {
+    const bad = (msg) => problems.push({ where, msg });
+    const notice = html.match(/<aside class="notice"[^>]*>([\s\S]*?)<\/aside>/)?.[1];
+    if (notice === undefined) bad('has no non-affiliation notice bar');
+    else if (!decode(notice.replace(/<[^>]+>/g, ' ')).includes(site.disclaimerShort)) bad('the notice bar does not carry the short disclaimer');
+    const masthead = html.match(/<header class="masthead"[^>]*>([\s\S]*?)<\/header>/)?.[1] ?? '';
+    if (!/Not affiliated with Harvard University/.test(masthead.replace(/<[^>]+>/g, ''))) bad('the masthead does not say “Not affiliated with Harvard University”');
+    if (!/\sid="site-disclaimer"/.test(html)) bad('the footer has no long disclaimer (id "site-disclaimer")');
+    const h = head(html);
+    if (attr(h, /<meta property="og:site_name" content="([^"]*)"/) !== site.name) bad(`og:site_name is not “${site.name}”`);
+    const canonical = attr(h, /<link rel="canonical" href="([^"]*)"/), ogUrl = attr(h, /<meta property="og:url" content="([^"]*)"/);
+    if (where === '/404.html') continue;
+    const want = site.url + where;
+    if (canonical !== want) bad(`canonical address is ${canonical ?? 'missing'}; expected ${want}`);
+    if (ogUrl !== want) bad(`og:url is ${ogUrl ?? 'missing'}; expected ${want}`);
+  }
+  return problems;
+}
+
+// ------------------------------------------------------------------- (l) nothing from anyone else, and no counting
+
+/** Names that only an analytics or tracking product brings with it. */
+export const TRACKER_MARKS = ['googletagmanager', 'google-analytics', 'gtag(', '/_vercel/insights', '/_vercel/speed-insights', 'plausible.io', 'usefathom', 'clarity.ms', 'hotjar', 'document.cookie'];
+
+/**
+ * The privacy page says: no cookies, no analytics or advertising scripts, no third-party code on any page, and
+ * reading a page contacts no other company's servers. The Content-Security-Policy in vercel.json enforces it in
+ * the browser; this fails the build first. `files` is [path, text] for every HTML page and script file.
+ * In a page: nothing is loaded from another host (any src or srcset, and any <link> other than the canonical
+ * address), and there is no script written into the page other than the structured data. In a page or a script:
+ * none of the names above. An ordinary link to a source (<a href>) is not a load and is left alone.
+ */
+export function thirdPartyProblems(files, siteUrl) {
+  const problems = [];
+  const PRIVACY = 'the privacy page says no analytics, cookies or third-party code: change /privacy/ first';
+  const offSite = (u) => /^(?:https?:)?\/\//i.test(u.trim()) && !u.trim().startsWith(siteUrl + '/');
+  for (const [where, text] of files) {
+    const bad = (msg) => problems.push({ where: `/${where}`, msg: `${msg} (${PRIVACY})` });
+    let body = text;
+    if (where.endsWith('.html')) {
+      body = text.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '');
+      for (const m of body.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)) if (!/\ssrc=/.test(m[1]) && m[2].trim()) bad('a script is written into the page');
+      const loads = [];
+      for (const m of body.matchAll(/<(?!a\b)[a-z][^>]*?\s(?:src|poster|data)="([^"]*)"/gi)) loads.push(m[1]);
+      for (const m of body.matchAll(/\ssrcset="([^"]*)"/gi)) loads.push(...m[1].split(',').map((x) => x.trim().split(/\s+/)[0]));
+      for (const m of body.matchAll(/<link\b[^>]*>/gi)) if (!/\srel="canonical"/.test(m[0])) loads.push(m[0].match(/\shref="([^"]*)"/)?.[1] ?? '');
+      for (const m of body.matchAll(/<(?:form)\b[^>]*\saction="([^"]*)"/gi)) loads.push(m[1]);
+      for (const u of loads) if (offSite(decode(u))) bad(`loads ${decode(u).slice(0, 80)} from another host`);
+    }
+    const lower = body.toLowerCase();
+    for (const mark of TRACKER_MARKS) if (lower.includes(mark)) bad(`contains “${mark}”`);
+  }
+  return problems;
+}
+
+// ----------------------------------------------------------------------------------------- (m) campaign labels
+
+/**
+ * The site's own links, its feed and its sitemap never carry a campaign label (utm_source and the like): a label
+ * on an internal link would replace the place a reader really came from and put a tracking string into addresses
+ * that readers copy into citations. A source's own address on another host is left as the source gives it.
+ * `files` is [path, text] for the HTML pages, the feed and the sitemap.
+ */
+export function utmProblems(files, siteUrl) {
+  const problems = [];
+  const own = (u) => u.startsWith('/') || u.startsWith(siteUrl);
+  const tagged = (u) => /[?&]utm_[a-z]+=/i.test(u.replace(/&amp;/g, '&'));
+  for (const [where, text] of files) {
+    const found = where.endsWith('.html')
+      ? [...text.matchAll(/\s(?:href|content|action)="([^"]*)"/g)].map((m) => m[1])
+      : [...text.matchAll(/<(?:loc|link|guid|id)\b[^>]*>([^<]*)</g)].map((m) => m[1]).concat([...text.matchAll(/\shref="([^"]*)"/g)].map((m) => m[1]));
+    const bad = found.find((u) => own(u) && tagged(u));
+    if (bad) problems.push({ where: `/${where}`, msg: `an address of this site carries a campaign label: ${bad}` });
   }
   return problems;
 }

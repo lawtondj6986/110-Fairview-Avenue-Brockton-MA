@@ -54,7 +54,7 @@ test('one publisher: the groups on the page add up to the marked rows, which are
   assert.ok(lines[0].endsWith(',onePublisher'));
   assert.equal(lines.filter((l) => l.endsWith(',true')).length, marked.length);
   assert.equal(lines.filter((l) => l.endsWith(',false')).length, claims.length - marked.length);
-  assert.deepEqual(claimsJson(rows, labels, '2026-12-28', new Map()).claims.filter((c) => c.onePublisher).map((c) => c.id).sort(), marked);
+  assert.deepEqual(claimsJson(rows, labels, '2026-12-28', new Map(), 'https://www.harvarduniversityalumni.com').claims.filter((c) => c.onePublisher).map((c) => c.id).sort(), marked);
 });
 
 test('one publisher: the ledger page prints the mark from the rule, and the script and the filter read it', () => {

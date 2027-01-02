@@ -357,6 +357,24 @@ the first by file name. When a published address is retired, add a line to `redi
 source record goes to the update log entry that says it was removed (`tests/vercel.test.mjs` holds the form).
 `/corrections/` and `/contact/`, which no page uses, go to the corrections policy on the About page.
 
+## Signals for search engines
+
+- **Structured data.** `src/layouts/Base.astro` writes one graph per page: the site, its publisher (a schema.org
+  Project whose address is `/about/`), the page and its breadcrumb. The site and the publisher both carry the
+  short disclaimer as `disambiguatingDescription`, and the site names Harvard University as what it is `about`.
+  That node has no `@id` and nothing may point to it.
+- **Share cards.** The pages that take the card naming Jeffrey Epstein are listed in `subjectCardPages` in
+  `src/config.ts`. A new record page takes the neutral card until it is added there on purpose; a page about a
+  named living person is never added.
+- **Sitemap dates.** `astro.config.mjs` gives each page its own date: the `reviewed` date of a page file, the
+  `checked` date of a glossary entry, law explainer or guide, and otherwise the day the site went online. Only
+  `/updates/` takes the date of the newest log entry. The build check compares each date with the page's
+  `dateModified`.
+- **FAQ anchors.** Every question in `src/data/faq.ts` has an `id` starting `q-`. It is the address of the answer
+  (`/faq/#q-after-2008`). Write a new one by hand; never change one that has been published.
+- **The non-affiliation signs.** `disambiguationProblems` fails the build if any page lacks the notice bar, the
+  strap, the footer disclaimer, the project's name as `og:site_name`, or a canonical address on the site's own host.
+
 ## Page titles
 
 The `<title>` a search result shows is cut at about 60 characters. The layout adds the site's name to a
@@ -390,6 +408,7 @@ into both "first-screen" rules in `src/styles/fonts.css`. `tests/fonts.test.mjs`
   after the existing ones (`onePublisher` is the last), and `tests/export.test.ts` holds the order. The column lists printed under
   "What the columns are" on the ledger and the register are written by hand in `src/pages/ledger.astro` and
   `src/pages/sources/index.astro`: change them when a column changes.
+  Each row of `claims.json` also carries `url`, the address of the row on the ledger page; the CSV file has no such column.
 - Search ranking lives in `src/scripts/search-core.ts` and has no browser code in it, so it can be tested:
   `tests/search.test.ts` holds the cases (misspelt names, sums written several ways, row references, people
   first for a name). Add a case there before changing a weight. A headline listed in
@@ -401,6 +420,16 @@ into both "first-screen" rules in `src/styles/fonts.css`. `tests/fonts.test.mjs`
 - Do not connect two facts in a sentence unless a source connects them.
 - Do not describe an allegation as a finding, or a proposal as an act.
 - Do not add analytics, cookies, embedded third-party content or a donation button. The privacy page says
-  there are none.
+  there are none. `node scripts/check-dist.mjs` fails the build if a page loads anything from another host,
+  carries a script of its own or the name of an analytics product (`thirdPartyProblems`). A brief that asks for
+  Google Analytics is answered from the host's request totals; see `docs/DISCOVERABILITY-PLAN.md`, area 2.
+- Do not group or filter the host's request figures by requesting address, user agent, fingerprint or full
+  referring address. Use only: page or file requested, status, content type, referring host name, bot
+  category, country. Do not set up a log drain to an outside service. The privacy page says the publisher does
+  not use the logs to identify readers, and the list filters write what a reader typed into the address.
+- Do not add structured data that rates a claim (ClaimReview, Review, Rating), calls the site a news publisher
+  (NewsArticle), marks up a person, or ties the site to Harvard other than as its subject. `structuredDataProblems`
+  fails the build on each.
+- Do not put a campaign label (`utm_…`) on a link inside the site, in the feed or in the sitemap (`utmProblems`).
 - Do not use Harvard's shield, seal, colors or typefaces, or wording that suggests an official connection.
 - Do not delete an entry from the update log.
