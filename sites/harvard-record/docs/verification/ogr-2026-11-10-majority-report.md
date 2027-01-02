@@ -9,7 +9,7 @@
 **Original:** https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf  
 **Status:** checked 2027-01-01
 
-**Note on this source:** 137 pages. The committee’s release of the same day calls it “a majority staff report”. A primary record of what the committee’s majority states; its statements are the majority’s characterisations and are not findings of a court or of this site. The ranking minority member published a reply the same day, which is a separate entry. Not read through: on 1 January 2027 the text was searched for the word Harvard, and pages 96 to 99, where every use of the word stands, were read. Cited only for the fact that those pages name Harvard and for one sentence on page 99. The Justice Department files that its footnotes cite by number were not read. Nothing else in it is used.
+**Note on this source:** 137 pages. The committee’s release of the same day calls it “a majority staff report”. A primary record of what the committee’s majority states; its statements are the majority’s characterisations and are not findings of a court or of this site. The ranking minority member published a reply the same day, which is a separate entry. Not read through: on 1 January 2027 the text was searched for the word Harvard, and pages 96 to 99, where every use of the word stands, were read. Cited for the fact that those pages name Harvard, for one sentence on page 99 and for the entry on page 18 described below. The Justice Department files that its footnotes cite by number were not read. Nothing else in it is used. Also cited for one entry of its chronology on page 18, about the committee’s request to Alan Dershowitz. The text was searched for his name; only the chronology entry on page 18, about the committee’s request, is used. That use was added on 1 January 2027 and compared with the saved text, in a separate pass, that day.
 
 ## Before you start
 
@@ -17,7 +17,20 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (2)
+
+### N-20 · Documented activity · graded A2
+
+> On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear on 20 July, that he had told it his lawyers “instructed him that he is not permitted to testify at this time”, and that the chair wrote on 21 July asking him to appear on 2 September 2026. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”. The committee’s majority staff report of 10 November 2026 states: “Only five days before he was scheduled to appear for his interview, Dershowitz informed the Committee that he would no longer be able to provide testimony.”
+
+Caveat that must travel with it: A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page was not read. ABC News reported that he had told it in early June 2026: “I want it to be open. I want it to be under oath.” The committee’s letter of 21 July 2026 says his counsel notified the committee on 15 July that he “cannot now testify in Congress concerning the matters in which [the Committee] are interested”, and asserts that counsel gave no reason; it describes the request of 12 June as one for “a voluntary transcribed interview”. A letter from a committee chair states the committee’s position and is not a finding. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of the four news articles reports that an interview has taken place; the latest of them is dated 1 September 2026. The report’s sentence is the majority’s own account (p. 18). The report was searched for his name and not read through; its chronology has no later entry about him, and it does not say whether he appeared on 2 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.
+
+Also rests on: crimson-2026-dershowitz-comer, crimson-2026-dershowitz-testimony, guardian-2026-09-01-dershowitz-committee, abc-2026-07-21-dershowitz-committee, cnn-2026-comer-oversight-epstein-report, cnn-2026-doj-oversight-records-deadline, ogr-2026-06-12-dershowitz-letter, ogr-2026-07-21-dershowitz-letter
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### C-09 · Nothing on record · graded A2
 
@@ -32,7 +45,7 @@ Also rests on: harvard-2020-report, cnn-2025-12-15-oversight-testimony, ogd-2026
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+## Sentences on the site that cite this source (7)
 
 **1. /clintons-and-harvard/**
 
@@ -40,9 +53,39 @@ Also rests on: harvard-2020-report, cnn-2025-12-15-oversight-testimony, ogd-2026
 
 - [ ] Supported by the document as written.
 
-**2. /epstein-emails/**
+**2. /dershowitz-and-harvard/**
+
+> The committee’s majority staff report of 10 November 2026 gives its own account. It says the committee wrote to him on 12 June 2026 “requesting his presence for a transcribed interview following his public statements expressing his desire to testify before the Committee”, and: “Only five days before he was scheduled to appear for his interview, Dershowitz informed the Committee that he would no longer be able to provide testimony.” His own account, given above, is that his lawyers told him he was not permitted to testify at that time and that he remained eager to testify. The report’s text was searched for his name; its chronology has no later entry about him. That is the majority’s account and is not a finding of a court or of this site.
+
+- [ ] Supported by the document as written.
+
+**3. /document-releases/**
+
+> ABC News, in an article AOL posted on 21 July 2026, reported that Dershowitz did not appear for the interview scheduled for Monday 20 July, that he had told it the previous Friday that his lawyers “instructed him that he is not permitted to testify at this time”, and that he declined to give further details about the reason. It reported that in a phone interview in early June he had told it: “I would be the most relevant person for them to call,” and: “I want it to be open. I want it to be under oath.” It reported that the committee’s chair, James Comer, wrote to him on 21 July asking him to appear on 2 September 2026, and that the letter said that otherwise the committee would “explore all available tools at its disposal, including the use of the compulsory process”. The committee’s letter of 21 July 2026 says that he had agreed to an interview on 20 July, and that on 15 July his counsel notified the committee that he “cannot now testify in Congress concerning the matters in which [the Committee] are interested.” The letter asserts that his counsel gave no reason. It describes the request of 12 June as one for “a voluntary transcribed interview”, and asks him to testify on 2 September 2026. These are the committee’s statements in a letter, not findings. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper on Tuesday that he was “working on a date”. It does not say whether the appearance took place. The committee’s majority staff report of 10 November 2026 gives its own account. It says the committee wrote to him on 12 June 2026 “requesting his presence for a transcribed interview following his public statements expressing his desire to testify before the Committee”, and: “Only five days before he was scheduled to appear for his interview, Dershowitz informed the Committee that he would no longer be able to provide testimony.” His own account, given above, is that his lawyers told him he was not permitted to testify at that time and that he remained eager to testify. The report’s text was searched for his name; its chronology has no later entry about him. That is the majority’s account and is not a finding of a court or of this site. None of the articles cited here reports that an interview has taken place; the latest of them about the interview is dated 1 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.
+
+- [ ] Supported by the document as written.
+
+**4. /document-releases/**
+
+> The report issued by the House Oversight Committee’s chair in November 2026 was not read through. Its text was searched for the word Harvard and for Alan Dershowitz’s name. The passages that name Harvard, and the one entry of its chronology about the committee’s request to him, are set out on the pages about released emails , the Clintons and Alan Dershowitz . The press accounts of the report that were read, by CNN and NBC News, do not mention Harvard.
+
+- [ ] Supported by the document as written.
+
+**5. /epstein-emails/**
 
 > 10 November 2026 House Oversight Committee, majority staff The committee published what its press release calls “a majority staff report”, a file of 137 pages on its own site, and linked 20 transcripts of interviews and depositions, 18 of them as files on the same site, one on Dropbox and one on Google Drive. The report was searched for the word Harvard, and the pages where it stands (96 to 99) were read. In those pages the report prints no words of an email that mention Harvard. Its footnotes there cite files of the Justice Department by number; those files are on the Department’s site and were not read, and nothing is taken from them. A report of this kind is the majority’s own account. The ranking minority member’s statement of the same day calls it “a report based on an incomplete investigation and zero public hearings on Jeffrey Epstein.” A transcript of testimony is not an email, and the transcripts are outside this index; one of them is used on the page about the Clintons and Harvard . No entry below is taken from the report.
+
+- [ ] Supported by the document as written.
+
+**6. /harvard-reviews/**
+
+> On 10 November 2026 CNN reported that Representative Comer had issued a 137-page report on the committee’s investigation, and that the committee “will soon be led by” Representative Garcia. CNN’s account of the report does not mention Harvard, Mr. Summers or Professor Dershowitz. The report was not read through; its one chronology entry about Professor Dershowitz’s interview is set out on the document releases page. CNN’s account is summarised on the document releases page.
+
+- [ ] Supported by the document as written.
+
+**7. /harvard-reviews/ (Timeline: 10 November 2026)**
+
+> House Oversight chair issues a report. CNN reported that the chair of the House Oversight Committee had issued a 137-page report on its Epstein investigation. CNN’s account of the report does not mention Harvard. The report was not read through; its one chronology entry about Professor Dershowitz’s interview is set out on the document releases page.
 
 - [ ] Supported by the document as written.
 

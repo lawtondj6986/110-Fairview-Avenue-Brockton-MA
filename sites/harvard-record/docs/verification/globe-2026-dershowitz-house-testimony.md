@@ -24,18 +24,30 @@
 
 > The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
 
-Caveat that must travel with it: A request and a reply. The sources checked do not report that an interview has taken place (H-22).
+Caveat that must travel with it: A request and a reply. The sources checked do not report that an interview has taken place (N-20).
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+## Sentences on the site that cite this source (3)
 
-**1. /harvard-reviews/**
+**1. /dershowitz-and-harvard/**
 
-> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, and that he remained eager to do so. It reported that a spokesperson for the committee said the committee had contacted his attorney to reschedule. The articles cited here do not report that either man has testified (the latest of them about Professor Dershowitz is dated 1 September 2026 and is set out on the document releases page). CNN’s articles about the committee of 10 November and 25 December 2026 do not report that either has.
+> The request of 12 June 2026. The committee’s chair wrote to him on 12 June 2026. The letter says: “Due to public reporting, documents released by the Department of Justice, documents obtained by the Committee, and your former role as Mr. Epstein’s attorney, the Committee believes you have information that will assist in its investigation.” It says he had recently made statements to the press expressing “willingness to appear to testify”, asks for “an in-person, videotaped transcribed interview on July 9, 2026”, and says the committee would release the transcript and video after the interview. He told the Crimson he was “happy to appear” but was then scheduled to be away on 9 July, and said: “This is something I wanted to do, still want to do, and I’m pleased to do it to help with the issue of transparency.” He also said: “I’m glad the letter reflected the fact that I wanted to appear,”. He told the Boston Globe: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
+
+- [ ] Supported by the document as written.
+
+**2. /dershowitz-and-harvard/**
+
+> 16 June 2026 , to the Boston Globe, by text message: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
+
+- [ ] Supported by the document as written.
+
+**3. /harvard-reviews/**
+
+> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School whom the Crimson describes as having helped negotiate Epstein’s plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Crimson wrote that he “has publicly offered to testify since February”, and quoted him: “I left a message saying ‘I’m anxious to testify, please get in touch with me.’” The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, and that he remained eager to do so. It reported that a spokesperson for the committee said the committee had contacted his attorney to reschedule. The articles cited here do not report that either man has testified (the latest of them about Professor Dershowitz is dated 1 September 2026 and is set out on the document releases page). CNN’s articles about the committee of 10 November and 25 December 2026 do not report that either has.
 
 - [ ] Supported by the document as written.
 

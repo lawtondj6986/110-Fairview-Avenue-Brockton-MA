@@ -159,7 +159,7 @@ test('each page carries the right share card, and alternative text that matches 
 
 test('the layout chooses the card from the reading order, and both card files exist at 1200 by 630', () => {
   const layout = readFileSync(root + 'src/layouts/Base.astro', 'utf8');
-  assert.match(layout, /const neutralRecordPages = \['\/campus-safety\/', '\/clintons-and-harvard\/'\];/);
+  assert.match(layout, /const neutralRecordPages = \['\/campus-safety\/', '\/clintons-and-harvard\/', '\/dershowitz-and-harvard\/'\];/);
   assert.match(layout, /subjectCard \? '\/og\.png' : '\/og-neutral\.png'/);
   for (const f of ['public/og.png', 'public/og-neutral.png']) {
     const png = readFileSync(root + f);

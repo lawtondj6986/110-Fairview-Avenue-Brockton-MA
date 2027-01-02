@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/6/12/summers-dershowitz-house-testimony/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Published 11 June 2026 according to the page’s metadata; the web address is dated 12 June 2026.
+**Note on this source:** Published 11 June 2026 according to the page’s metadata; the web address is dated 12 June 2026. Also cited, from 1 January 2027, for its sentence that he had publicly offered to testify since February 2026 and for his words about a message to the chair. The uses added on 1 January 2027 were compared with the saved text, in a separate pass, that day.
 
 ## Before you start
 
@@ -37,7 +37,7 @@ Also rests on: crimson-2026-raskin, globe-2026-hasty-pudding-farkas-nyt
 
 > In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
 
-Caveat that must travel with it: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. Neither article cited here reports that either man has testified; later articles about Professor Dershowitz, the latest of them dated 1 September 2026, are at N-20. The Oversight inquiry is not a review of Harvard.
+Caveat that must travel with it: A request to testify is not an accusation. The Crimson wrote on 11 June 2026 that Professor Dershowitz “has publicly offered to testify since February”. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. Neither article cited here reports that either man has testified; later articles about Professor Dershowitz, the latest of them dated 1 September 2026, are at N-20. The Oversight inquiry is not a review of Harvard.
 
 Also rests on: crimson-2026-dershowitz-testimony
 
@@ -111,7 +111,7 @@ Also rests on: crimson-2026-wexner-deposition-interview
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (11)
+## Sentences on the site that cite this source (13)
 
 **1. /clintons-and-harvard/**
 
@@ -125,57 +125,69 @@ Also rests on: crimson-2026-wexner-deposition-interview
 
 - [ ] Supported by the document as written.
 
-**3. /document-releases/**
+**3. /dershowitz-and-harvard/**
 
-> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein. The Crimson described the review as ongoing on 11 June 2026. No findings from it appear in the sources checked.
+> Before the request. The Crimson reported on 11 June 2026 that he “has publicly offered to testify since February”, and that he said he had left the committee’s chair a message: “I’m anxious to testify, please get in touch with me.” ABC News reported that in a phone interview in early June he had told it: “I would be the most relevant person for them to call,” and: “I want it to be open. I want it to be under oath.” On 10 June 2026 The Hill reported, in an article carried by AOL, that he told NewsNation he wanted any interview to be “videotaped, under oath and open to the public”, and that he said: “I’m very proud of my role in representing Epstein”, and: “I will personally not invoke privilege. I have nothing to hide.” The Hill wrote: “He has denied any wrongdoing in connection with Epstein’s crimes.” The Hill’s own page was not read. The Crimson reported that he said on Thursday 11 June: “I have nothing to hide. I did nothing wrong.”
 
 - [ ] Supported by the document as written.
 
 **4. /document-releases/**
 
-> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and a list of prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies, and that he had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents. A request to investigate is not a finding. The sources searched to 27 December 2026 record no outcome of that inquiry (latest report: 11 June 2026); the Justice Department’s own site could not be searched.
+> Harvard said on 18 November 2025 that it was reviewing information about individuals at Harvard included in the released documents, and confirmed on 11 February 2026 that the review would extend to donors and to professors shown in the Justice Department files to have corresponded with Epstein. The Crimson described the review as ongoing on 11 June 2026. No findings from it appear in the sources checked.
 
 - [ ] Supported by the document as written.
 
 **5. /document-releases/**
 
-> 10 June 2026 The ranking Democrat on the House Oversight Committee said he wanted Summers to testify before the committee. Summers declined, through a spokesperson, to say whether he had been formally asked. On 19 June 2026 the Crimson wrote that the ranking Democrat had “called for” Summers “to also appear before the committee”, and that Summers “declined to comment through a spokesperson on the letter.” The sources checked do not otherwise describe a letter.
+> 14 November 2025 After the President publicly urged it, the Justice Department asked a federal prosecutor to investigate ties between Epstein and a list of prominent figures, Summers among them. The Crimson noted that Summers had been a frequent critic of the President’s economic policies, and that he had written that his relationship with Epstein was a “major error of judgement” and had otherwise stayed quiet on the released documents. A request to investigate is not a finding. The sources searched to 27 December 2026 record no outcome of that inquiry (latest report: 11 June 2026); the Justice Department’s own site could not be searched.
 
 - [ ] Supported by the document as written.
 
 **6. /document-releases/**
 
-> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” The review had published no finding in the sources searched to 27 December 2026 (latest report: 15 July 2026). An open review is not a finding.
+> 10 June 2026 The ranking Democrat on the House Oversight Committee said he wanted Summers to testify before the committee. Summers declined, through a spokesperson, to say whether he had been formally asked. On 19 June 2026 the Crimson wrote that the ranking Democrat had “called for” Summers “to also appear before the committee”, and that Summers “declined to comment through a spokesperson on the letter.” The sources checked do not otherwise describe a letter.
 
 - [ ] Supported by the document as written.
 
 **7. /document-releases/**
 
+> The Crimson reported on 11 June 2026 that he “has publicly offered to testify since February”, and that he said he had left the chair of the House Oversight Committee a message: “I’m anxious to testify, please get in touch with me.” On 10 June The Hill reported, in an article carried by AOL, that he told NewsNation he wanted any interview to be “videotaped, under oath and open to the public”, and that he said: “I’m very proud of my role in representing Epstein”, and: “I will personally not invoke privilege. I have nothing to hide.” The Hill wrote: “He has denied any wrongdoing in connection with Epstein’s crimes.” The Hill’s own page was not read. On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview on 9 July. The committee’s letter says: “Due to public reporting, documents released by the Department of Justice, documents obtained by the Committee, and your former role as Mr. Epstein’s attorney, the Committee believes you have information that will assist in its investigation.” It says he had recently made statements to the press expressing “willingness to appear to testify”, and that the committee would release the transcript and video after the interview. Acting as a person’s lawyer is not wrongdoing. Dershowitz told the Crimson he was “happy to appear” but was then scheduled to be away on 9 July, and that he would try to arrange another date or format. He also said: “This is something I wanted to do, still want to do, and I’m pleased to do it to help with the issue of transparency.” A request to testify is not an accusation.
+
+- [ ] Supported by the document as written.
+
+**8. /document-releases/**
+
+> 11 June 2026. The Crimson described the review as ongoing, and did so again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” The review had published no finding in the sources searched to 27 December 2026 (latest report: 15 July 2026). An open review is not a finding.
+
+- [ ] Supported by the document as written.
+
+**9. /document-releases/**
+
 > The sources searched to 27 December 2026 do not record the outcome of the Justice Department inquiry requested in November 2025 (latest report: 11 June 2026).
-
-- [ ] Supported by the document as written.
-
-**8. /harvard-reviews/**
-
-> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 15 July 2026).
-
-- [ ] Supported by the document as written.
-
-**9. /harvard-reviews/**
-
-> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” That is the most recent news report of its status that we found. No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 15 July 2026).
 
 - [ ] Supported by the document as written.
 
 **10. /harvard-reviews/**
 
-> A separate committee, House Oversight, has been taking testimony about Epstein. Its inquiry is not a review of Harvard. The Crimson reported in June 2026 that the committee’s ranking Democrat, Representative Robert Garcia, said he wanted Lawrence Summers to testify. Mr. Summers declined, through a spokesperson, to comment on whether he had been formally asked.
+> No source searched to 27 December 2026 reports a published report, interim findings or a completion date for the review Harvard opened in November 2025 (latest report: 15 July 2026).
 
 - [ ] Supported by the document as written.
 
 **11. /harvard-reviews/**
 
-> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, and that he remained eager to do so. It reported that a spokesperson for the committee said the committee had contacted his attorney to reschedule. The articles cited here do not report that either man has testified (the latest of them about Professor Dershowitz is dated 1 September 2026 and is set out on the document releases page). CNN’s articles about the committee of 10 November and 25 December 2026 do not report that either has.
+> The Crimson described the review as ongoing on 11 June 2026 and again on 17 June 2026. The New York Times, in an article the Boston Globe republished on 15 July 2026, wrote that a University spokesperson “said Harvard was reviewing its ties to Epstein, including ‘some donors,’ but did not elaborate.” That is the most recent news report of its status that we found. No source searched to 27 December 2026 reports a published report, interim findings or a completion date (latest report: 15 July 2026).
+
+- [ ] Supported by the document as written.
+
+**12. /harvard-reviews/**
+
+> A separate committee, House Oversight, has been taking testimony about Epstein. Its inquiry is not a review of Harvard. The Crimson reported in June 2026 that the committee’s ranking Democrat, Representative Robert Garcia, said he wanted Lawrence Summers to testify. Mr. Summers declined, through a spokesperson, to comment on whether he had been formally asked.
+
+- [ ] Supported by the document as written.
+
+**13. /harvard-reviews/**
+
+> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School whom the Crimson describes as having helped negotiate Epstein’s plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Crimson wrote that he “has publicly offered to testify since February”, and quoted him: “I left a message saying ‘I’m anxious to testify, please get in touch with me.’” The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, and that he remained eager to do so. It reported that a spokesperson for the committee said the committee had contacted his attorney to reschedule. The articles cited here do not report that either man has testified (the latest of them about Professor Dershowitz is dated 1 September 2026 and is set out on the document releases page). CNN’s articles about the committee of 10 November and 25 December 2026 do not report that either has.
 
 - [ ] Supported by the document as written.
 

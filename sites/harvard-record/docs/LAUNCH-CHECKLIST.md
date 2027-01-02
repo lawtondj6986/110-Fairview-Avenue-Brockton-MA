@@ -71,6 +71,16 @@ day, and the commands the maintainer runs once the owner says “done”.
   separate pass of that day, which dated N-14, C-32 and nine of the thirteen new sources); 345
   automated tests. No email was added to `/epstein-emails/`: the released documents are on Google Drive and
   Dropbox, which were not read.
+- **Size after the page on Alan Dershowitz and Harvard was added on 1 January 2027:** 943 pages; 370 sources,
+  358 with a check date, nine read and pending check (`opened`: the four above and five of the eleven added
+  for the page) and three unread; 469 ledger rows, 461 with a check date and eight pending (C-05 and C-09 as
+  above; K-03, B-53 and B-54, reworded after the separate passes of that day; K-02, K-06 and N-20, each of
+  which rests on a register entry whose note was reworded after them); 348 automated tests. Separate passes
+  compared the page, the nine new rows (K-01 to K-06, B-52 to B-54) and the new sources with the saved texts
+  that day: six sources and rows K-01, K-04, K-05, B-52, B-31, B-40, H-22, H-25 and N-19 carry its date. The
+  five sources still pending are the Crimson's report of 11 November 2022, his letter of 4 December 2018
+  (its web address was taken out of the register after the passes), the committee's letters of 12 June and
+  21 July 2026, and an article by The Hill of 31 August 2026 that the page describes and does not rely on.
   A separate pass on 30 December compared 21 rows and 11 sources with the saved texts and they carry that
   date. **Owner's decision, made 30 December 2026: the Gift Policy Guide is kept.** The guide's page on
   `alumni.harvard.edu` refused the request (403) and the guide's PDF, at another address on the same host that
@@ -369,7 +379,7 @@ it and how.
 ### (g) Share card figures
 
 - [ ] **Render the card again if a source or ledger row is added.** Who: the maintainer. The figures on
-      `public/og.png` are typed into `scripts/og-card.html` (359 sources and 460 claims after the House committees' own sites were read on 1 January 2027; rendered again then).
+      `public/og.png` are typed into `scripts/og-card.html` (370 sources and 469 claims after the page on Alan Dershowitz and Harvard was added on 1 January 2027; rendered again then).
       `tests/share-card.test.ts` fails when the figures in that file differ from the data; it cannot see
       whether the image was rendered again.
 

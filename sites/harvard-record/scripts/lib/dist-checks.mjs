@@ -167,7 +167,7 @@ export function ledgerRefProblems(pages, ledgerIds, absent) {
 // ------------------------------------------------------------------------------------------- (f) share cards
 
 /** The record pages that take the neutral card although they are in the reading order. */
-export const NEUTRAL_RECORD_PAGES = ['/campus-safety/', '/clintons-and-harvard/'];
+export const NEUTRAL_RECORD_PAGES = ['/campus-safety/', '/clintons-and-harvard/', '/dershowitz-and-harvard/'];
 export const SUBJECT_CARD = '/og.png';
 export const NEUTRAL_CARD = '/og-neutral.png';
 

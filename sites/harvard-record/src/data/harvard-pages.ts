@@ -20,7 +20,8 @@
  * lists every request of that day. A page that answered with HTTP 200 and a challenge page in place of its own text is
  * kept in that file only: no value of PageAnswer describes it.
  * On 1 January 2027 several passes ran for the page on the Clintons and Harvard; docs/archive/harvard-pages-2027-01-01.json
- * lists every request of that day to a Harvard host.
+ * lists every request of that day to a Harvard host. Later that day four addresses were requested for the page on
+ * Alan Dershowitz and Harvard; the same file lists them as a further part, and the two that the site cites are rows here.
  * A search address is not recorded: what a search page returns depends on how the search is built, and it is not a
  * record of the texts behind it.
  * The Harvard Crimson and Harvard Magazine are not Harvard's own hosts and are not listed here.
@@ -287,6 +288,20 @@ export const harvardPages: HarvardPage[] = [
     host: 'www.hks.harvard.edu', source: 'hks-2026-podesta-study-group-listing',
     note: 'A text copy of the page was saved on 23 December 2026; the two copies were not compared line by line. The page as returned gives the date of the event as October 27, 2026 and does not contain the name Epstein.',
     readings: [{ read: '2027-01-01', readUtc: '2027-01-01T20:08:17Z', answer: 'returned the page', http: '200', sha256: '58285d084fe91b24859ad325123e0298f6b09c0bd32237fe4689c06c9f54d0ff', bytes: 57451, textSha256: '7f745a3e53aff1ae4f257d56c18d627fd3a3cee015a35a9e7f3cf14ad3f56c85' }],
+  },
+  {
+    url: 'https://news.harvard.edu/gazette/story/2013/10/alan-dershowitz-never-boring/',
+    title: 'Alan Dershowitz: ‘Never boring’',
+    host: 'news.harvard.edu', source: 'gazette-2013-dershowitz-never-boring',
+    note: 'No earlier copy. The page as returned is dated October 4, 2013 and does not contain the name Epstein.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T23:09:26Z', answer: 'returned the page', http: '200', sha256: '5db424098aa28a709fa5c2f6653e40a225389e4ba2e62db182005133b823d8e1', bytes: 150523, textSha256: '5dcd02981288cb98a8b9747dbef12c1b1556f3ca604b9494128f2857d90eef28' }],
+  },
+  {
+    url: 'https://hls.harvard.edu/today/panelists-reflect-on-dershowitzs-50-year-career/',
+    title: 'Panelists reflect on Dershowitz’s 50-year career',
+    host: 'hls.harvard.edu', source: 'hls-2013-dershowitz-panels',
+    note: 'No earlier copy. The page’s metadata dates it 30 October 2013. The page as returned does not contain the name Epstein.',
+    readings: [{ read: '2027-01-01', readUtc: '2027-01-01T23:09:31Z', answer: 'returned the page', http: '200', sha256: '14ccd30494c2f06a42a11af65ab4708db3865ecfe9a5e5e1ecee9bb73d6a2347', bytes: 611336, textSha256: '0bc50530c45c83df96b3fcbdcae1f83869087d93d21a7ba452c4d5a38e24c769' }],
   },
   // ---------------------------------------------------------------- read, not cited
   {

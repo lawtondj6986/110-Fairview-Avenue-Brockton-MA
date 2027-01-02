@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2026/6/13/dershowitz-comer-house-testimony/  
 **Status:** checked 2026-12-18
 
-**Note on this source:** Cited only for the committee’s request, Mr Dershowitz’s response, and the Crimson’s statement that he was never charged with wrongdoing related to Epstein. Nothing else in it is used. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.
+**Note on this source:** Cited only for the committee’s request, Mr Dershowitz’s response, and the Crimson’s statement that he was never charged with wrongdoing related to Epstein. Nothing else in it is used. The quotation of 11 June 2026 runs on in the article; only its first two sentences are used. Published 12 June 2026 according to the page’s metadata; the web address is dated 13 June 2026.
 
 ## Before you start
 
@@ -18,15 +18,15 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### N-19 · Documented activity · graded A2
 
 > The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.
 
-Caveat that must travel with it: He appears on the page only in his capacity as Epstein’s former lawyer. He told the Crimson: “Jeffrey Epstein despised me after I had made the deal,” and: “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any finding by Harvard concerning him. An open review is not a finding.
+Caveat that must travel with it: He appears on the page only in his capacity as Epstein’s former lawyer. He told the Crimson: “Jeffrey Epstein despised me after I had made the deal,” and: “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The same article says that Epstein was charged in July 2019 “when Dershowitz was no longer serving as his legal counsel.” Asked in September 2025 about correspondence reported by Bloomberg in which he wrote that “Jeffrey is a good person who does many good things”, he wrote in an email, as the Crimson reported: “I was his lawyer,” and: “It was my legal duty to advocate for him.” The Crimson’s articles do not date that correspondence. The Bloomberg report was not read. Acting as a person’s lawyer is not wrongdoing. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source read records any finding by Harvard concerning him. An open review is not a finding.
 
-Also rests on: crimson-2025-dershowitz-emails
+Also rests on: crimson-2025-dershowitz-emails, crimson-2025-bloomberg-emails
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -35,11 +35,11 @@ Also rests on: crimson-2025-dershowitz-emails
 
 ### N-20 · Documented activity · graded A2
 
-> On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear on 20 July, that he had told it his lawyers “instructed him that he is not permitted to testify at this time”, and that the chair wrote on 21 July asking him to appear on 2 September 2026. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”.
+> On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear on 20 July, that he had told it his lawyers “instructed him that he is not permitted to testify at this time”, and that the chair wrote on 21 July asking him to appear on 2 September 2026. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”. The committee’s majority staff report of 10 November 2026 states: “Only five days before he was scheduled to appear for his interview, Dershowitz informed the Committee that he would no longer be able to provide testimony.”
 
-Caveat that must travel with it: A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page and the committee’s letter of 21 July were not read. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of these four articles reports that an interview has taken place; the latest of them is dated 1 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.
+Caveat that must travel with it: A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page was not read. ABC News reported that he had told it in early June 2026: “I want it to be open. I want it to be under oath.” The committee’s letter of 21 July 2026 says his counsel notified the committee on 15 July that he “cannot now testify in Congress concerning the matters in which [the Committee] are interested”, and asserts that counsel gave no reason; it describes the request of 12 June as one for “a voluntary transcribed interview”. A letter from a committee chair states the committee’s position and is not a finding. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of the four news articles reports that an interview has taken place; the latest of them is dated 1 September 2026. The report’s sentence is the majority’s own account (p. 18). The report was searched for his name and not read through; its chronology has no later entry about him, and it does not say whether he appeared on 2 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.
 
-Also rests on: crimson-2026-dershowitz-testimony, guardian-2026-09-01-dershowitz-committee, abc-2026-07-21-dershowitz-committee, cnn-2026-comer-oversight-epstein-report, cnn-2026-doj-oversight-records-deadline
+Also rests on: crimson-2026-dershowitz-testimony, guardian-2026-09-01-dershowitz-committee, abc-2026-07-21-dershowitz-committee, cnn-2026-comer-oversight-epstein-report, cnn-2026-doj-oversight-records-deadline, ogr-2026-06-12-dershowitz-letter, ogr-2026-07-21-dershowitz-letter, ogr-2026-11-10-majority-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -59,23 +59,72 @@ Also rests on: nypost-2026-05-06-dershowitz-podcast
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+### K-01 · Nothing on record · graded A1
 
-**1. /document-releases/**
+> No source read for this site records a finding by Harvard University or Harvard Law School concerning Alan Dershowitz in relation to Epstein, and Harvard’s report of 1 May 2020 does not mention him.
 
-> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Jeffrey Epstein despised me after I had made the deal,” he said. “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The Crimson has reported that he was never charged with wrongdoing related to Epstein.
+Caveat that must travel with it: An absence in the sources read, not a finding that nothing exists. The report’s text was searched for his name, which does not occur in it. The Crimson has reported that he was never charged with wrongdoing related to Epstein. He told the Boston Globe in June 2026: “I did no wrong and have nothing to hide.” The sources read record no published finding from the review Harvard opened in November 2025; an open review is not a finding.
+
+Also rests on: harvard-2020-report
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (9)
+
+**1. /dershowitz-and-harvard/**
+
+> Appearing on this page is not a finding of wrongdoing. A lawyer’s representation of a client is not wrongdoing, and being named in a document, an e-mail or a request to testify is not an allegation. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source read for this site records a finding by Harvard concerning him.
 
 - [ ] Supported by the document as written.
 
-**2. /document-releases/**
+**2. /dershowitz-and-harvard/**
 
-> On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview on 9 July. The committee wrote that it believed he had relevant information because of his role as Epstein’s attorney, among other reasons. Dershowitz told the Crimson he was “happy to appear” but was then scheduled to be away on 9 July, and that he would try to arrange another date or format. He also said: “This is something I wanted to do, still want to do, and I’m pleased to do it to help with the issue of transparency.” A request to testify is not an accusation.
+> It does not show that he was charged with anything. The Crimson has reported that he was never charged with wrongdoing related to Epstein.
 
 - [ ] Supported by the document as written.
 
-**3. /ghislaine-maxwell/**
+**3. /dershowitz-and-harvard/**
 
-> In 2003 the Crimson reported that Professor Dershowitz said he met Epstein through “mutual friends.” His response. No response to this interview is recorded in the sources read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. His statements are at document releases .
+> Before the request. The Crimson reported on 11 June 2026 that he “has publicly offered to testify since February”, and that he said he had left the committee’s chair a message: “I’m anxious to testify, please get in touch with me.” ABC News reported that in a phone interview in early June he had told it: “I would be the most relevant person for them to call,” and: “I want it to be open. I want it to be under oath.” On 10 June 2026 The Hill reported, in an article carried by AOL, that he told NewsNation he wanted any interview to be “videotaped, under oath and open to the public”, and that he said: “I’m very proud of my role in representing Epstein”, and: “I will personally not invoke privilege. I have nothing to hide.” The Hill wrote: “He has denied any wrongdoing in connection with Epstein’s crimes.” The Hill’s own page was not read. The Crimson reported that he said on Thursday 11 June: “I have nothing to hide. I did nothing wrong.”
+
+- [ ] Supported by the document as written.
+
+**4. /dershowitz-and-harvard/**
+
+> The request of 12 June 2026. The committee’s chair wrote to him on 12 June 2026. The letter says: “Due to public reporting, documents released by the Department of Justice, documents obtained by the Committee, and your former role as Mr. Epstein’s attorney, the Committee believes you have information that will assist in its investigation.” It says he had recently made statements to the press expressing “willingness to appear to testify”, asks for “an in-person, videotaped transcribed interview on July 9, 2026”, and says the committee would release the transcript and video after the interview. He told the Crimson he was “happy to appear” but was then scheduled to be away on 9 July, and said: “This is something I wanted to do, still want to do, and I’m pleased to do it to help with the issue of transparency.” He also said: “I’m glad the letter reflected the fact that I wanted to appear,”. He told the Boston Globe: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”
+
+- [ ] Supported by the document as written.
+
+**5. /dershowitz-and-harvard/**
+
+> 11 June 2026 , as the Crimson reported: “I have nothing to hide. I did nothing wrong.”
+
+- [ ] Supported by the document as written.
+
+**6. /dershowitz-and-harvard/**
+
+> 12 June 2026 , to the Crimson: “I’m glad the letter reflected the fact that I wanted to appear,”.
+
+- [ ] Supported by the document as written.
+
+**7. /document-releases/**
+
+> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Jeffrey Epstein despised me after I had made the deal,” he said. “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. Second-hand, as relayed by the same article: Bloomberg reported in September 2025 private correspondence in which he called Epstein “one of his close friends”. Bloomberg’s article was not read, and the Crimson’s articles do not date that correspondence. The Crimson reported that, asked about those words in September 2025, he wrote in an email: “I was his lawyer,” and: “It was my legal duty to advocate for him.” The Crimson has reported that he was never charged with wrongdoing related to Epstein. How the Crimson reported that litigation between him and a claimant was settled in November 2022 is set out on the page about him .
+
+- [ ] Supported by the document as written.
+
+**8. /document-releases/**
+
+> The Crimson reported on 11 June 2026 that he “has publicly offered to testify since February”, and that he said he had left the chair of the House Oversight Committee a message: “I’m anxious to testify, please get in touch with me.” On 10 June The Hill reported, in an article carried by AOL, that he told NewsNation he wanted any interview to be “videotaped, under oath and open to the public”, and that he said: “I’m very proud of my role in representing Epstein”, and: “I will personally not invoke privilege. I have nothing to hide.” The Hill wrote: “He has denied any wrongdoing in connection with Epstein’s crimes.” The Hill’s own page was not read. On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview on 9 July. The committee’s letter says: “Due to public reporting, documents released by the Department of Justice, documents obtained by the Committee, and your former role as Mr. Epstein’s attorney, the Committee believes you have information that will assist in its investigation.” It says he had recently made statements to the press expressing “willingness to appear to testify”, and that the committee would release the transcript and video after the interview. Acting as a person’s lawyer is not wrongdoing. Dershowitz told the Crimson he was “happy to appear” but was then scheduled to be away on 9 July, and that he would try to arrange another date or format. He also said: “This is something I wanted to do, still want to do, and I’m pleased to do it to help with the issue of transparency.” A request to testify is not an accusation.
+
+- [ ] Supported by the document as written.
+
+**9. /ghislaine-maxwell/**
+
+> In 2003 the Crimson reported that Professor Dershowitz said he met Epstein through “mutual friends.” His response. No response to this interview is recorded in the sources read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. His statements are at document releases . What the other sources read record about him is on the page about Alan Dershowitz and Harvard .
 
 - [ ] Supported by the document as written.
 

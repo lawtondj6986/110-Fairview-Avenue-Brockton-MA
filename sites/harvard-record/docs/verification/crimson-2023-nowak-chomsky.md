@@ -44,33 +44,39 @@ Also rests on: crimson-2006-donor-arrested
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+## Sentences on the site that cite this source (6)
 
-**1. /document-releases/**
+**1. /dershowitz-and-harvard/**
+
+> 3 May 2023. The Crimson wrote that he was one of two professors who “have said publicly they regret their association with Epstein.” That is the Crimson’s own sentence; it does not quote him or say when or where he said so.
+
+- [ ] Supported by the document as written.
+
+**2. /document-releases/**
 
 > The Crimson wrote on 3 May 2023 that he was one of two professors who “have said publicly they regret their association with Epstein.” That is the Crimson’s own sentence; it does not quote him or say when or where he said so. The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that he was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.” That is his own view; the recording was not checked.
 
 - [ ] Supported by the document as written.
 
-**2. /program-for-evolutionary-dynamics/**
+**3. /program-for-evolutionary-dynamics/**
 
 > On 3 May 2023 the Crimson reported that, according to the Wall Street Journal, Epstein met Professor Nowak, the linguist Noam Chomsky and “other unidentified academics” in March 2015. That part is second-hand: this site has not read the Journal’s report, which the Crimson says drew on Epstein’s schedules. The Crimson added: “The Journal could not verify whether all scheduled meetings actually occurred.” For this meeting the Crimson had a participant’s word. It wrote: “The meeting took place at Nowak’s Harvard office at 1 Brattle Square, Chomsky confirmed Tuesday.” Professor Nowak “did not respond to a request for comment for this article.” A University spokesperson declined to comment and referred the Crimson to the 2020 report.
 
 - [ ] Supported by the document as written.
 
-**3. /program-for-evolutionary-dynamics/**
+**4. /program-for-evolutionary-dynamics/**
 
 > The Crimson described Noam Chomsky as a professor at the University of Arizona and an emeritus professor at MIT. He is named here only because the Crimson names him as the participant who confirmed the meeting. The Crimson’s article reports no gift, payment or wrongdoing by him, and this site draws none. He wrote to the Crimson that the group discussed neuroscience and computer science, and that he and his wife “knew him and met with him a number of times.” He also wrote: “Like all of those in Cambridge who met and knew him, we knew that he had been convicted and served his time, which means that he re-enters society under prevailing norms”; his sentence continues, and he added: “I’ve had no pause about close friends who spent many years in prison, and were released. That’s quite normal in free societies.” He declined to name the other Harvard faculty present, writing that “it would be improper to subject others to slanderous attacks.” Inside Higher Ed reported on 19 November 2025 that when the Journal asked him about his relationship with Epstein for an article of 2023, he said: “First response is that it is none of your business. Or anyone’s. Second is that I knew him and we met occasionally.” That reply reaches this page at second hand, through Inside Higher Ed; the Journal’s article was not read.
 
 - [ ] Supported by the document as written.
 
-**4. /program-for-evolutionary-dynamics/**
+**5. /program-for-evolutionary-dynamics/**
 
 > Harvard made no announcement that we have found. On 3 May 2023, in its article on the meeting of March 2015 (see above ), the Crimson wrote that a Harvard spokesperson “declined to comment on Nowak’s current status or whether Gay had made a decision on restoring his privileges.” Claudine Gay was the Dean who had imposed the restrictions. On 21 May 2023 the Crimson reported that the chair of the Department of Organismic and Evolutionary Biology had confirmed that Professor Nowak’s advising and research privileges were restored in March. The account rests on the chair’s recollection: “I don’t remember the details, but essentially all sanctions have been lifted”. He said he understood Professor Nowak to be subject to “mild check-ins” and did not know who had made the decision. Two other faculty members told the Crimson they believed the sanctions had been lifted that semester. Spokespeople for the Faculty and the University declined to comment, as did Professor Nowak. In the same article Professor Lessig, whose published argument of April 2021 is set out above , said he felt Professor Nowak had been “scapegoated” by the 2020 report.
 
 - [ ] Supported by the document as written.
 
-**5. /program-for-evolutionary-dynamics/ (Timeline: March 2015)**
+**6. /program-for-evolutionary-dynamics/ (Timeline: March 2015)**
 
 > A meeting at the Program’s office, as reported in 2023. The Crimson reported on 3 May 2023 that, according to the Wall Street Journal, Epstein met Professor Nowak and other academics in March 2015. That part is second-hand: the Journal’s report was not read, and the Crimson wrote: “The Journal could not verify whether all scheduled meetings actually occurred.” The Crimson also reported that one participant, a scholar at other universities, confirmed to it that the meeting took place at Professor Nowak’s Harvard office at 1 Brattle Square. The article reports no gift, payment or wrongdoing by that participant; he is named, with his response, in the account of that meeting on the page about the Program for Evolutionary Dynamics . Professor Nowak did not respond to the Crimson’s request for comment for that article. A University spokesperson declined to comment and referred the Crimson to the 2020 report.
 

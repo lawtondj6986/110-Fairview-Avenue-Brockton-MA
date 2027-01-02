@@ -14,7 +14,7 @@ import type { EvidenceState, Grade } from './grades';
 export interface Claim {
   id: string;
   page: string; // path of the page that makes the claim
-  topic: 'Funding' | 'Access' | 'Institutional response' | 'Harvard reviews' | 'Before 2008' | 'Document releases' | 'Introduced donors' | 'Genetics' | 'U.S. Virgin Islands' | 'MIT' | 'Campus safety' | 'Law' | 'Clintons and Harvard';
+  topic: 'Funding' | 'Access' | 'Institutional response' | 'Harvard reviews' | 'Before 2008' | 'Document releases' | 'Introduced donors' | 'Genetics' | 'U.S. Virgin Islands' | 'MIT' | 'Campus safety' | 'Law' | 'Clintons and Harvard' | 'Dershowitz and Harvard';
   claim: string;
   state: EvidenceState;
   grade: Grade;
@@ -530,8 +530,9 @@ export const claims: Claim[] = [
     id: 'H-22', page: '/harvard-reviews/', topic: 'Institutional response',
     claim: 'In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.',
     state: 'activity', grade: 'A2', sources: ['crimson-2026-house-testimony', 'crimson-2026-dershowitz-testimony'],
-    caveat: 'A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. Neither article cited here reports that either man has testified; later articles about Professor Dershowitz, the latest of them dated 1 September 2026, are at N-20. The Oversight inquiry is not a review of Harvard.',
-    checked: '2026-12-28',
+    caveat: 'A request to testify is not an accusation. The Crimson wrote on 11 June 2026 that Professor Dershowitz “has publicly offered to testify since February”. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. Neither article cited here reports that either man has testified; later articles about Professor Dershowitz, the latest of them dated 1 September 2026, are at N-20. The Oversight inquiry is not a review of Harvard.',
+    history: 'The Crimson’s sentence that he had offered to testify since February was added on 1 January 2027.',
+    checked: '2027-01-01',
   },
   {
     id: 'H-23', page: '/harvard-reviews/', topic: 'Institutional response',
@@ -927,17 +928,17 @@ export const claims: Claim[] = [
   {
     id: 'N-19', page: '/document-releases/', topic: 'Document releases',
     claim: 'The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2025-dershowitz-emails', 'crimson-2026-dershowitz-comer'],
-    caveat: 'He appears on the page only in his capacity as Epstein’s former lawyer. He told the Crimson: “Jeffrey Epstein despised me after I had made the deal,” and: “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any finding by Harvard concerning him. An open review is not a finding.',
-    history: 'His words to the Crimson and to Axios were added on 29 December 2026.',
-    checked: '2026-12-29',
+    state: 'activity', grade: 'A2', sources: ['crimson-2025-dershowitz-emails', 'crimson-2026-dershowitz-comer', 'crimson-2025-bloomberg-emails'],
+    caveat: 'He appears on the page only in his capacity as Epstein’s former lawyer. He told the Crimson: “Jeffrey Epstein despised me after I had made the deal,” and: “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The same article says that Epstein was charged in July 2019 “when Dershowitz was no longer serving as his legal counsel.” Asked in September 2025 about correspondence reported by Bloomberg in which he wrote that “Jeffrey is a good person who does many good things”, he wrote in an email, as the Crimson reported: “I was his lawyer,” and: “It was my legal duty to advocate for him.” The Crimson’s articles do not date that correspondence. The Bloomberg report was not read. Acting as a person’s lawyer is not wrongdoing. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source read records any finding by Harvard concerning him. An open review is not a finding.',
+    history: 'His words to the Crimson and to Axios were added on 29 December 2026. The Crimson’s sentence on July 2019 and his reply of September 2025 were added on 1 January 2027.',
+    checked: '2027-01-01',
   },
   {
     id: 'N-20', page: '/document-releases/', topic: 'Document releases',
-    claim: 'On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear on 20 July, that he had told it his lawyers “instructed him that he is not permitted to testify at this time”, and that the chair wrote on 21 July asking him to appear on 2 September 2026. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”.',
-    state: 'activity', grade: 'A2', sources: ['crimson-2026-dershowitz-comer', 'crimson-2026-dershowitz-testimony', 'guardian-2026-09-01-dershowitz-committee', 'abc-2026-07-21-dershowitz-committee', 'cnn-2026-comer-oversight-epstein-report', 'cnn-2026-doj-oversight-records-deadline'],
-    caveat: 'A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page and the committee’s letter of 21 July were not read. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of these four articles reports that an interview has taken place; the latest of them is dated 1 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.',
-    checked: '2026-12-28',
+    claim: 'On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear on 20 July, that he had told it his lawyers “instructed him that he is not permitted to testify at this time”, and that the chair wrote on 21 July asking him to appear on 2 September 2026. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”. The committee’s majority staff report of 10 November 2026 states: “Only five days before he was scheduled to appear for his interview, Dershowitz informed the Committee that he would no longer be able to provide testimony.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2026-dershowitz-comer', 'crimson-2026-dershowitz-testimony', 'guardian-2026-09-01-dershowitz-committee', 'abc-2026-07-21-dershowitz-committee', 'cnn-2026-comer-oversight-epstein-report', 'cnn-2026-doj-oversight-records-deadline', 'ogr-2026-06-12-dershowitz-letter', 'ogr-2026-07-21-dershowitz-letter', 'ogr-2026-11-10-majority-report'],
+    caveat: 'A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page was not read. ABC News reported that he had told it in early June 2026: “I want it to be open. I want it to be under oath.” The committee’s letter of 21 July 2026 says his counsel notified the committee on 15 July that he “cannot now testify in Congress concerning the matters in which [the Committee] are interested”, and asserts that counsel gave no reason; it describes the request of 12 June as one for “a voluntary transcribed interview”. A letter from a committee chair states the committee’s position and is not a finding. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of the four news articles reports that an interview has taken place; the latest of them is dated 1 September 2026. The report’s sentence is the majority’s own account (p. 18). The report was searched for his name and not read through; its chronology has no later entry about him, and it does not say whether he appeared on 2 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.',
+    history: 'The committee’s two letters and one entry of its majority’s report were added on 1 January 2027; the row had said that the letter of 21 July was not read.',
   },
   {
     id: 'N-22', page: '/document-releases/', topic: 'Document releases',
@@ -1611,8 +1612,8 @@ export const claims: Claim[] = [
     id: 'H-25', page: '/harvard-reviews/', topic: 'Harvard reviews',
     claim: 'The Boston Globe reported on 16 June 2026 that the House Oversight Committee asked Alan Dershowitz for an in-person, videotaped transcribed interview on 9 July 2026, and that he replied: “I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.”',
     state: 'activity', grade: 'A2', sources: ['globe-2026-dershowitz-house-testimony'],
-    caveat: 'A request and a reply. The sources checked do not report that an interview has taken place (H-22).',
-    checked: '2026-12-22',
+    caveat: 'A request and a reply. The sources checked do not report that an interview has taken place (N-20).',
+    checked: '2027-01-01',
   },
   {
     id: 'H-26', page: '/harvard-reviews/', topic: 'Harvard reviews',
@@ -1713,8 +1714,9 @@ export const claims: Claim[] = [
     id: 'B-31', page: '/before-2008/', topic: 'Before 2008',
     claim: 'Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.',
     state: 'activity', grade: 'A2', sources: ['crimson-2003-magnate-30m', 'crimson-2003-mogul-donor', 'crimson-2003-people-in-news', 'crimson-2018-epstein-ties', 'crimson-2026-hms-rating', 'crimson-2025-summers-emails', 'globe-2026-spotlight', 'crimson-2026-wexner-reacts'],
-    caveat: 'Statements made in 2003, three years before the 2006 charges; none is an account of his crimes, and the 2003 articles do not say that any of these people knew of them. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.',
-    checked: '2026-12-28',
+    caveat: 'Statements made in 2003, three years before the 2006 charges; none is an account of his crimes, and the 2003 articles do not say that any of these people knew of them. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity. The May 2003 article dates Professor Dershowitz’s and Professor Kosslyn’s acquaintance with Epstein to “nearly a decade ago” and says the two came together “only recently”; it gives no year.',
+    history: 'The sentence on when the two came to know Epstein was added on 1 January 2027.',
+    checked: '2027-01-01',
   },
   {
     id: 'B-32', page: '/before-2008/', topic: 'Funding',
@@ -1841,10 +1843,11 @@ export const claims: Claim[] = [
   },
   {
     id: 'B-40', page: '/before-2008/', topic: 'Before 2008',
-    claim: 'Alan Dershowitz told the Boston Globe in July 2019 that Epstein had hosted lunches and seminars at One Brattle Square, which he sometimes attended and described as “very intellectual, very academic”, and said: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”',
+    claim: 'Alan Dershowitz told the Boston Globe in July 2019 that Epstein “had a close connection to Harvard” and that Epstein had hosted lunches and seminars at One Brattle Square, which he sometimes attended and described as “very intellectual, very academic”, and said: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”',
     state: 'activity', grade: 'A2', sources: ['globe-2019-harvard-man'],
-    caveat: 'His own statements about the seminars and about his professional relationship with Epstein, as the Globe quoted them. Nothing else in the article about him is used.',
-    checked: '2026-12-22',
+    caveat: 'His own statements about the seminars and about his professional relationship with Epstein, as the Globe quoted them. His words describe Epstein’s relation to Harvard as he saw it; they are not a finding by Harvard. Nothing else in the article about him is used.',
+    history: 'His words that Epstein “had a close connection to Harvard” were added on 1 January 2027.',
+    checked: '2027-01-01',
   },
   {
     id: 'B-41', page: '/before-2008/', topic: 'Funding',
@@ -3193,6 +3196,25 @@ export const claims: Claim[] = [
     caveat: 'The Crimson’s own sentence; it does not quote any of them or say when or where they did so. Mr Rosovsky died in 2022.',
     checked: '2026-12-28',
   },
+  {
+    id: 'B-52', page: '/before-2008/', topic: 'Before 2008',
+    claim: 'The Crimson reported on 31 July 2006 that Epstein “has hired Frankfurter Professor of Law Alan M. Dershowitz to serve in his defense”, and on 13 September 2006 that Epstein’s “defense attorneys include Alan M. Dershowitz, the Frankfurter professor of law”.',
+    state: 'activity', grade: 'A2', sources: ['crimson-2006-donor-arrested', 'crimson-2006-keep-gift', 'globe-2019-harvard-man'],
+    caveat: 'Acting as a lawyer for a client is not wrongdoing. The first article attributes his place on the defence team in part to the Palm Beach Post, which was not read. The Crimson reported that he could not be reached for comment on 31 July 2006. He told the Boston Globe in July 2019: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,”. Harvard’s 2020 report does not mention him.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'B-53', page: '/before-2008/', topic: 'Before 2008',
+    claim: 'The Crimson in May 2003 quoted Alan M. Dershowitz, then Frankfurter Professor of Law, on Epstein and the University: “He’ll benefit Harvard in a lot of ways,” and “He’s a real outsider and will challenge the current ways of thinking. He’ll have a substantial impact.”',
+    state: 'intent', grade: 'A2', sources: ['crimson-2003-mogul-donor', 'crimson-2018-epstein-ties'],
+    caveat: 'A statement made in 2003, three years before the 2006 charges; it is not an account of Epstein’s crimes. He said in an interview the Crimson reported on 3 December 2018: “None of us ever, ever suspected that he had any connection with anybody underage.” The article of May 2003 reports that he said Epstein was “brilliant” and was “the only person outside of Dershowitz’s immediate family to whom he sends pre-publication manuscripts.”',
+  },
+  {
+    id: 'B-54', page: '/before-2008/', topic: 'Law',
+    claim: 'The Justice Department’s Office of Professional Responsibility, in the executive summary of its report of November 2020 on the 2007 non-prosecution agreement with Epstein, concluded that the five Department lawyers it examined “did not commit professional misconduct with respect to the development, negotiation, and approval of the NPA”, that “none of the individual terms of the NPA violated Department or other applicable standards”, and that the U.S. Attorney’s “decision to resolve the federal investigation through the NPA constitutes poor judgment”, though the decision “was within the scope of” his “broad discretion” and the Office “does not find that it resulted from improper factors”.',
+    state: 'activity', grade: 'A1', sources: ['doj-opr-2020-npa-executive-summary'],
+    caveat: 'A conclusion about government lawyers, not about the defence. The summary names no defence lawyer. Representing a client is not wrongdoing. The summary gives the U.S. Attorney’s view that the federal responsibility “was to serve as a ‘backstop’ to state authorities by encouraging them to do more”. This site does not name him, and no reply by him to the report was read. Only the summary was read; the full report was not. The summary does not mention Harvard. Summary, pp. ix to x.',
+  },
   // ------------------------------------------------------------ Added 29 December 2026 from pages on Harvard’s own website. A separate pass compared them with the saved pages the same day; P-44 was reworded in that pass and carries no check date.
   {
     id: 'P-43', page: '/donors-and-community/', topic: 'Institutional response',
@@ -3372,5 +3394,45 @@ export const claims: Claim[] = [
     state: 'intent', grade: 'A2', sources: ['globe-2025-report-omitted-gift'],
     caveat: 'The Globe’s account of an email that was not read for this site. Its sentence ends “suggesting a $500,000 gift” and does not make clear who suggested the figure; it does not name the friend in this passage. What she wrote that Mr Summers had told her is her account, not his. Neither the Globe nor the Crimson says whether this email belongs to the thread at N-15, and this site does not say that it does. The same article quotes her as writing that “your friend would like this to be a Harvard gift.” (D-13). The sources checked do not say that a gift of $500,000 was made. The Globe reported in the same article that she did not respond to its detailed questions and that she said she was “deeply sorry for maintaining contact with him.”, and that Mr Summers said in a statement that he was “deeply ashamed of my actions and recognize the pain they have caused.”',
     checked: '2027-01-01',
+  },
+  // ------------------------------------------------------------ Dershowitz and Harvard
+  {
+    id: 'K-01', page: '/dershowitz-and-harvard/', topic: 'Dershowitz and Harvard',
+    claim: 'No source read for this site records a finding by Harvard University or Harvard Law School concerning Alan Dershowitz in relation to Epstein, and Harvard’s report of 1 May 2020 does not mention him.',
+    state: 'none', grade: 'A1', sources: ['harvard-2020-report', 'crimson-2026-dershowitz-comer'],
+    caveat: 'An absence in the sources read, not a finding that nothing exists. The report’s text was searched for his name, which does not occur in it. The Crimson has reported that he was never charged with wrongdoing related to Epstein. He told the Boston Globe in June 2026: “I did no wrong and have nothing to hide.” The sources read record no published finding from the review Harvard opened in November 2025; an open review is not a finding.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'K-02', page: '/dershowitz-and-harvard/', topic: 'Dershowitz and Harvard',
+    claim: 'The Harvard Gazette, the University’s own news publication, wrote on 4 October 2013 that Alan Dershowitz “joined the HLS faculty in 1964”, described him as “the Felix Frankfurter Professor of Law”, and wrote that he was “in his final semester of teaching and will relinquish his chair at the end of the academic year” and “will go on emeritus status”.',
+    state: 'activity', grade: 'A2', sources: ['gazette-2013-dershowitz-never-boring', 'hls-2013-dershowitz-panels', 'crimson-2013-dershowitz-50-years', 'crimson-2025-dershowitz-emails', 'crimson-2025-dershowitz-hks-forum-invitation', 'ogr-2026-07-21-dershowitz-letter'],
+    caveat: 'Written before he retired, so it states what was then planned; the Crimson wrote on 13 November 2025 that he “taught at Harvard Law School until his retirement in 2013”. Harvard Law School wrote on 30 October 2013 that he “is retiring at the conclusion of the fall semester”, and the Crimson, in an article its web address dates 13 December 2013, wrote: “In one week, Dershowitz will retire from a 50-year career at the Law School”. Both were written before the event; no source read gives the day on which emeritus status took effect. Neither article mentions Epstein. The Crimson wrote in September 2025 that he had taught there “for 50 years”, and a Kennedy School professor quoted in that article called him “the Felix Frankfurter professor emeritus at Harvard Law”; a letter to him from the House Oversight Committee of 21 July 2026 gives him the same title in its footnotes. The Gazette article is about his career and does not mention Epstein; no source read connects his retirement with Epstein, and this site does not. His post at Harvard is given here only to identify him.',
+  },
+  {
+    id: 'K-03', page: '/dershowitz-and-harvard/', topic: 'Dershowitz and Harvard',
+    claim: 'The Crimson reported on 11 November 2022 that the parties to defamation lawsuits between Alan Dershowitz and two other parties, one of them a claimant, had settled them that week: “The three parties announced a non-monetary settlement on Tuesday and filed papers asking the federal judge in the case to dismiss their claims.” It reported that the claimant said in a joint statement: “I now recognize I may have made a mistake in identifying Mr. Dershowitz.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2022-dershowitz-litigation-ends'],
+    caveat: 'This site does not describe the allegation the litigation concerned, and does not name the claimant. In the same statement, as the Crimson quotes it, the claimant said that he “has from the beginning consistently denied these allegations.” He told the Crimson on 10 November 2022 that “there wasn’t a word of truth” to what had been claimed, and: “I now feel totally vindicated,”. The joint statement and the court papers were not read; the words are as the Crimson quotes them, and the article does not report the judge’s order. The article describes him as a professor emeritus at Harvard Law School; it reports no action or statement by Harvard concerning him.',
+  },
+  {
+    id: 'K-04', page: '/dershowitz-and-harvard/', topic: 'Dershowitz and Harvard',
+    claim: 'The executive summary of the Justice Department’s Office of Professional Responsibility report of November 2020 says that the non-prosecution agreement with Epstein was signed on 24 September 2007, after meetings and communications between the U.S. Attorney’s Office and “Epstein’s team of attorneys”, and that Epstein pleaded guilty in state court on 30 June 2008. It says the Office identified five current or former Department lawyers “as subjects of its investigation”. The executive summary does not name Alan Dershowitz or any other defence lawyer.',
+    state: 'activity', grade: 'A1', sources: ['doj-opr-2020-npa-executive-summary', 'crimson-2025-dershowitz-emails'],
+    caveat: 'Representing a client is not wrongdoing. The summary says its investigation “focused on the actions of the subject attorneys”, and that the full report “identifies the defense attorneys who interacted with the subjects”. Only the summary was read; the full report was not. The description of him as part of the legal team that negotiated the agreement is the Crimson’s (N-19). He told the Crimson in November 2025: “Epstein and I did not get along personally after I represented him and helped get the deal.” The summary does not mention Harvard. What the summary concluded about the Department’s lawyers is at B-54. Summary, pp. i to ii, vi to vii and xii.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'K-05', page: '/dershowitz-and-harvard/', topic: 'Dershowitz and Harvard',
+    claim: 'The Hill reported on 10 June 2026, in an article carried by AOL, that Alan Dershowitz told NewsNation he wanted any interview with the House Oversight Committee to be “videotaped, under oath and open to the public”, and that he said: “I’m very proud of my role in representing Epstein”, and: “I will personally not invoke privilege. I have nothing to hide.”',
+    state: 'activity', grade: 'A2', sources: ['hill-2026-06-10-dershowitz-transparency'],
+    caveat: 'His own statement, as The Hill reported it; The Hill’s own page and the NewsNation interview were not read. The Hill wrote: “He has denied any wrongdoing in connection with Epstein’s crimes.” Nothing else in the article is used. The committee’s request of 12 June 2026 and what followed are at N-20.',
+    checked: '2027-01-01',
+  },
+  {
+    id: 'K-06', page: '/dershowitz-and-harvard/', topic: 'Dershowitz and Harvard',
+    claim: 'In a letter the Crimson published on 4 December 2018, Alan Dershowitz wrote of its article of the day before: “The Crimson story regarding Jeffrey Epstein omitted the central point I made in my interview with the reporter.”',
+    state: 'activity', grade: 'A2', sources: ['crimson-2018-dershowitz-letter', 'crimson-2018-epstein-ties'],
+    caveat: 'His own published reply, printed in the Crimson’s opinion section and signed as a professor of law emeritus at Harvard Law School. The point he refers to, and the rest of the letter, concern matters this site does not carry; the letter does not address the passages of the article quoted on this site. Published 4 December 2018 according to the page’s metadata; the web address is dated 5 December 2018.',
   },
 ];

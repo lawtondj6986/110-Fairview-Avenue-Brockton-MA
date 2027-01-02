@@ -42,6 +42,7 @@ export const publisherGroups = {
   cbs: { name: 'CBS News', kind: 'news' },
   tampa: { name: 'Tampa Free Press', kind: 'news' },
   nypost: { name: 'New York Post', kind: 'news' },
+  hill: { name: 'The Hill', kind: 'news' },
 } satisfies Record<string, { name: string; kind: PublisherKind }>;
 
 export type PublisherGroup = keyof typeof publisherGroups;
@@ -56,6 +57,7 @@ export const publisherGroupOf: Record<string, PublisherGroup> = {
   'Harvard Faculty of Arts and Sciences (copy hosted by WBUR)': 'harvard',
   'Harvard Gazette': 'harvard',
   'Harvard Kennedy School': 'harvard',
+  'Harvard Law School': 'harvard',
   'Harvard Kennedy School, Malcolm Wiener Center for Social Policy': 'harvard',
   'Harvard University': 'harvard',
   'Harvard University (report prepared by Westat)': 'harvard',
@@ -83,6 +85,7 @@ export const publisherGroupOf: Record<string, PublisherGroup> = {
   'The Boston Globe (republishing The New York Times)': 'nyt',
   'The Guardian': 'guardian',
   'The Harvard Crimson': 'crimson',
+  'The Hill': 'hill',
   'The Harvard Crimson (opinion)': 'crimson',
   'The Harvard Crimson, with Pablo Torre Finds Out': 'crimson',
   'The Tech (MIT)': 'tech',
@@ -93,6 +96,7 @@ export const publisherGroupOf: Record<string, PublisherGroup> = {
   'U.S. Department of Education, Office of Postsecondary Education': 'ed',
   'U.S. Department of Justice': 'doj',
   'U.S. Department of Justice and Federal Bureau of Investigation': 'doj',
+  'U.S. Department of Justice, Office of Professional Responsibility': 'doj',
   'U.S. Department of Justice, Office of Public Affairs': 'doj',
   'U.S. Department of Justice, Office of the Deputy Attorney General': 'doj',
   'U.S. House Committee on the Judiciary, Democrats': 'hjd',

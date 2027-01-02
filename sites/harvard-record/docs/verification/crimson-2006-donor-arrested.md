@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2006/7/31/billionaire-harvard-donor-arrested-for-soliciting/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Date taken from the web address; the page as read carries no date. Used only for the date and nature of the charge as then reported, the description of the 2003 gift, and the statement that Harvard’s president and Professor Nowak could not be reached. The rest of the article is not carried on this site.  Also cited, from 28 December 2026, for the sentence that Alan Dershowitz could not be reached for comment; that use had its second, separate read on 28 December 2026.
+**Note on this source:** Date taken from the web address; the page as read carries no date. Used only for the date and nature of the charge as then reported, the description of the 2003 gift, and the statement that Harvard’s president and Professor Nowak could not be reached. The rest of the article is not carried on this site.  Also cited, from 28 December 2026, for the sentence that Alan Dershowitz could not be reached for comment; that use had its second, separate read on 28 December 2026. Also cited, from 1 January 2027, for its sentence that Alan M. Dershowitz was one of Epstein’s defence lawyers; nothing else it says about the defence is carried. The uses added on 1 January 2027 were compared with the saved text, in a separate pass, that day.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (5)
+## Ledger claims resting on this source (6)
 
 ### B-04 · Documented activity · graded A2
 
@@ -85,7 +85,20 @@ Also rests on: crimson-2023-nowak-chomsky
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (5)
+### B-52 · Documented activity · graded A2
+
+> The Crimson reported on 31 July 2006 that Epstein “has hired Frankfurter Professor of Law Alan M. Dershowitz to serve in his defense”, and on 13 September 2006 that Epstein’s “defense attorneys include Alan M. Dershowitz, the Frankfurter professor of law”.
+
+Caveat that must travel with it: Acting as a lawyer for a client is not wrongdoing. The first article attributes his place on the defence team in part to the Palm Beach Post, which was not read. The Crimson reported that he could not be reached for comment on 31 July 2006. He told the Boston Globe in July 2019: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,”. Harvard’s 2020 report does not mention him.
+
+Also rests on: crimson-2006-keep-gift, globe-2019-harvard-man
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (8)
 
 **1. /before-2008/**
 
@@ -101,17 +114,35 @@ Also rests on: crimson-2023-nowak-chomsky
 
 **3. /before-2008/**
 
+> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. The article dates both men’s acquaintance with Epstein to “nearly a decade ago” and says they came together “at Epstein’s behest” and “only recently.” It does not give a year for either meeting. The same article, written three years before the 2006 charges, quotes him on Epstein and the University: “He’ll benefit Harvard in a lot of ways,” he said, and “He’s a real outsider and will challenge the current ways of thinking. He’ll have a substantial impact.” It reports that he said Epstein was “brilliant” and was “the only person outside of Dershowitz’s immediate family to whom he sends pre-publication manuscripts.” On 31 July 2006 the Crimson reported that Epstein “has hired Frankfurter Professor of Law Alan M. Dershowitz to serve in his defense”, and that Professor Dershowitz could not be reached for comment that day. On 13 September 2006 it wrote that Epstein’s “defense attorneys include Alan M. Dershowitz, the Frankfurter professor of law”. Acting as a lawyer for a client is not wrongdoing. His later legal work for Epstein is set out on the page about Alan Dershowitz and Harvard . The Crimson reported on 3 December 2018 that he said in an interview the previous Friday: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein “had a close connection to Harvard” and had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
+
+- [ ] Supported by the document as written.
+
+**4. /before-2008/**
+
 > The Crimson’s own reports from 2006 date the charge to July. On 31 July 2006, under a headline that uses the word “Arrested”, it reported that Epstein “has been charged with soliciting sex from prostitutes” under “an indictment that was unsealed last week”. On 13 September 2006 it wrote that he “was charged in July” and “last month pled not guilty to the charge of soliciting prostitution.” Neither article gives a date of arrest.
 
 - [ ] Supported by the document as written.
 
-**4. /before-2008/ (Timeline: 2006)**
+**5. /dershowitz-and-harvard/**
+
+> On 31 July 2006 the Crimson reported that Epstein “has hired Frankfurter Professor of Law Alan M. Dershowitz to serve in his defense”, and that Professor Dershowitz could not be reached for comment that day. The article attributes his place on the defence team in part to the Palm Beach Post, which was not read. On 13 September 2006 the Crimson wrote that Epstein’s “defense attorneys include Alan M. Dershowitz, the Frankfurter professor of law”. He told the Boston Globe in July 2019: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,”.
+
+- [ ] Supported by the document as written.
+
+**6. /dershowitz-and-harvard/**
+
+> 31 July 2006. The Crimson reported that he could not be reached for comment that day.
+
+- [ ] Supported by the document as written.
+
+**7. /before-2008/ (Timeline: 2006)**
 
 > Charge and arrest in Florida. The General Counsel’s letter refers to Epstein’s “2006 arrest”. The Crimson reported on 31 July 2006 that he had been charged with soliciting prostitution under an indictment unsealed the week before, and on 13 September 2006 that he “was charged in July” and pleaded not guilty in August. Harvard’s 2020 report gives no day or month for the arrest: it says the Crimson reported the news of criminal charges on 31 July 2006. The Crimson’s 2020 account of the report refers to “his September 2006 arrest”; in the report, September 2006 is the month in which he was asked to withdraw as a Visiting Fellow.
 
 - [ ] Supported by the document as written.
 
-**5. /before-2008/ (Timeline: 12 September 2006)**
+**8. /before-2008/ (Timeline: 12 September 2006)**
 
 > Harvard says it is not considering returning the 2003 gift. The Crimson reported on 13 September 2006 that a Harvard spokesman had said the day before: “The University is not considering returning this gift.” Derek Bok, the interim president, wrote that he was unfamiliar with the details of the donation and stood by a 1979 letter on accepting controversial gifts. The Crimson had reported on 31 July that he could not be reached and on 4 August that he did not respond. A 2019 Crimson article says the University “refused to return” the gift; no request to return it is recorded in the sources read.
 

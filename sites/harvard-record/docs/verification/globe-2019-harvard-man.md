@@ -10,7 +10,7 @@
 **Original:** https://www.bostonglobe.com/metro/2019/07/11/how-jeffrey-epstein-made-himself-into-harvard-man/m672RjwFJFwWOVzF9WRNjO/story.html  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Cited only for Alan Dershowitz’s statements about seminars and about his professional relationship with Epstein, for Elisa New’s statement to WBUR as the Globe relays it, and for the Hasty Pudding Institute’s non-response. Nothing else in the article about any person other than Epstein is used. Also cited, from 29 December 2026, for its sentences on press releases of Epstein’s foundation and on what Epstein was not at Harvard (A-24); the press releases were not read. That use was compared with the saved text, in a separate pass, on 29 December 2026. The page metadata gives 12 July 2019 00:42 UTC, which is the evening of 11 July in Boston; the web address carries 11 July.  Also cited, from 28 December 2026, for the sentence that Hillel did not respond to repeated requests for comment; that use had its second, separate read on 28 December 2026.
+**Note on this source:** Cited only for Alan Dershowitz’s statements about Epstein’s connection to Harvard, about seminars and about his professional relationship with Epstein, for Elisa New’s statement to WBUR as the Globe relays it, and for the Hasty Pudding Institute’s non-response. Nothing else in the article about any person other than Epstein is used. Also cited, from 29 December 2026, for its sentences on press releases of Epstein’s foundation and on what Epstein was not at Harvard (A-24); the press releases were not read. That use was compared with the saved text, in a separate pass, on 29 December 2026. The page metadata gives 12 July 2019 00:42 UTC, which is the evening of 11 July in Boston; the web address carries 11 July.  Also cited, from 28 December 2026, for the sentence that Hillel did not respond to repeated requests for comment; that use had its second, separate read on 28 December 2026. His words that Epstein “had a close connection to Harvard”, added on 1 January 2027, were compared with the saved text, in a separate pass, that day.
 
 ## Before you start
 
@@ -18,13 +18,13 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (3)
+## Ledger claims resting on this source (4)
 
 ### B-40 · Documented activity · graded A2
 
-> Alan Dershowitz told the Boston Globe in July 2019 that Epstein had hosted lunches and seminars at One Brattle Square, which he sometimes attended and described as “very intellectual, very academic”, and said: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
+> Alan Dershowitz told the Boston Globe in July 2019 that Epstein “had a close connection to Harvard” and that Epstein had hosted lunches and seminars at One Brattle Square, which he sometimes attended and described as “very intellectual, very academic”, and said: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
 
-Caveat that must travel with it: His own statements about the seminars and about his professional relationship with Epstein, as the Globe quoted them. Nothing else in the article about him is used.
+Caveat that must travel with it: His own statements about the seminars and about his professional relationship with Epstein, as the Globe quoted them. His words describe Epstein’s relation to Harvard as he saw it; they are not a finding by Harvard. Nothing else in the article about him is used.
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
@@ -55,27 +55,58 @@ Caveat that must travel with it: The Globe’s report of press releases that wer
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (4)
+### B-52 · Documented activity · graded A2
+
+> The Crimson reported on 31 July 2006 that Epstein “has hired Frankfurter Professor of Law Alan M. Dershowitz to serve in his defense”, and on 13 September 2006 that Epstein’s “defense attorneys include Alan M. Dershowitz, the Frankfurter professor of law”.
+
+Caveat that must travel with it: Acting as a lawyer for a client is not wrongdoing. The first article attributes his place on the defence team in part to the Palm Beach Post, which was not read. The Crimson reported that he could not be reached for comment on 31 July 2006. He told the Boston Globe in July 2019: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,”. Harvard’s 2020 report does not mention him.
+
+Also rests on: crimson-2006-donor-arrested, crimson-2006-keep-gift
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (7)
 
 **1. /before-2008/**
 
-> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. He later acted as one of Epstein’s lawyers; see document releases . In December 2018 he told the Crimson: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
+> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. The article dates both men’s acquaintance with Epstein to “nearly a decade ago” and says they came together “at Epstein’s behest” and “only recently.” It does not give a year for either meeting. The same article, written three years before the 2006 charges, quotes him on Epstein and the University: “He’ll benefit Harvard in a lot of ways,” he said, and “He’s a real outsider and will challenge the current ways of thinking. He’ll have a substantial impact.” It reports that he said Epstein was “brilliant” and was “the only person outside of Dershowitz’s immediate family to whom he sends pre-publication manuscripts.” On 31 July 2006 the Crimson reported that Epstein “has hired Frankfurter Professor of Law Alan M. Dershowitz to serve in his defense”, and that Professor Dershowitz could not be reached for comment that day. On 13 September 2006 it wrote that Epstein’s “defense attorneys include Alan M. Dershowitz, the Frankfurter professor of law”. Acting as a lawyer for a client is not wrongdoing. His later legal work for Epstein is set out on the page about Alan Dershowitz and Harvard . The Crimson reported on 3 December 2018 that he said in an interview the previous Friday: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein “had a close connection to Harvard” and had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
 
 - [ ] Supported by the document as written.
 
-**2. /donors-and-community/**
+**2. /dershowitz-and-harvard/**
+
+> His later statements. The Crimson reported on 3 December 2018 that he said in an interview the previous Friday: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 he told the Boston Globe that Epstein “had a close connection to Harvard”, and that Epstein had hosted lunches and seminars at One Brattle Square, which he sometimes attended and described as “very intellectual, very academic”. The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.” His words describe Epstein’s relation to Harvard as he saw it; they are not a finding by Harvard.
+
+- [ ] Supported by the document as written.
+
+**3. /dershowitz-and-harvard/**
+
+> On 31 July 2006 the Crimson reported that Epstein “has hired Frankfurter Professor of Law Alan M. Dershowitz to serve in his defense”, and that Professor Dershowitz could not be reached for comment that day. The article attributes his place on the defence team in part to the Palm Beach Post, which was not read. On 13 September 2006 the Crimson wrote that Epstein’s “defense attorneys include Alan M. Dershowitz, the Frankfurter professor of law”. He told the Boston Globe in July 2019: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,”.
+
+- [ ] Supported by the document as written.
+
+**4. /dershowitz-and-harvard/**
+
+> July 2019 , to the Boston Globe: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,”.
+
+- [ ] Supported by the document as written.
+
+**5. /donors-and-community/**
 
 > The Crimson’s article of April 2019 also reported that Gratitude America gave $110,000 in 2016 to Verse Video Education, the nonprofit that funds “Poetry in America”, a television and digital project led by Elisa New, a Harvard professor of English. It wrote that she “declined to comment on the donation.” Second-hand, as relayed by the Boston Globe in July 2019: she told the radio station WBUR that she was “profoundly troubled” by the latest allegations against Epstein, and that the funds had already been spent. The Globe added that the Hasty Pudding Institute did not respond to its requests for comment. We have not read WBUR’s report. Her later statements, and what the 2025 release showed, are on the document releases page.
 
 - [ ] Supported by the document as written.
 
-**3. /donors-and-community/**
+**6. /donors-and-community/**
 
 > On the earlier funding of Hillel’s building, Hillel made its own statement in 2019. On 12 September 2019 the Crimson reported that its executive director had written, in an e-mail the day before, that Hillel’s records show Epstein himself never contributed funds to the project. “Mr. Epstein facilitated a leading gift toward the construction of Harvard Hillel’s building, and his name was associated with that gift at the time – however, that gift itself was donated by the Wexners,” he wrote. The only contribution Hillel had on record from Epstein himself, the Crimson reported, was $50,000 given at a Hillel fundraising dinner in 1991, “long before his criminal activities became known,” in the director’s words. He added that Hillel had replaced the plaque bearing Epstein’s name “several years ago” with signage that leaves him out. Henry Rosovsky, the former dean for whom the building is named, did not respond to the Crimson’s requests for comment on its funding and dedication, and Wexner did not respond either. The Boston Globe had reported in July 2019 that the plaque was no longer there, according to a person it did not name, and that “Hillel did not respond to repeated requests for comment.”
 
 - [ ] Supported by the document as written.
 
-**4. /program-for-evolutionary-dynamics/**
+**7. /program-for-evolutionary-dynamics/**
 
 > The Boston Globe reported on 11 July 2019: “As recently as 2014, Epstein’s foundation issued press releases referring to him as a ‘Harvard mogul,’ and ‘renowned science and Harvard investor.’” It added: “He was not a Harvard alum, a Harvard professor, or a Harvard parent.” The Globe does not list the press releases or say which of his foundations issued them, and they were not read for this page. The descriptions are his foundation’s, not Harvard’s, and the article does not say that anyone at Harvard knew of the press releases.
 

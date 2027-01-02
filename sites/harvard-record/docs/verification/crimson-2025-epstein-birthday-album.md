@@ -44,21 +44,33 @@ Also rests on: hm-2026-nowak
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (5)
 
-**1. /document-releases/**
+**1. /dershowitz-and-harvard/**
+
+> The Crimson reported on 10 September 2025 that he was among the people listed in the table of contents of an album of letters compiled for Epstein’s fiftieth birthday in 2003, which the committee had released that week. Contributing to a birthday album in 2003 is not evidence of wrongdoing, and this site does not describe any entry. The Crimson reported that he had said in July 2025 that he “very possibly” sent Epstein a birthday card but had “no recollection of it”, and that he was unaware at the time of any crimes Epstein had committed. Second-hand, through CNN in an article it labels analysis: he told the Wall Street Journal, of a letter bearing his name in the album: “It’s been a long time and I don’t recall the content of what I may have written.” The Journal’s article was not read.
+
+- [ ] Supported by the document as written.
+
+**2. /dershowitz-and-harvard/**
+
+> July 2025 , to the Crimson, of a birthday card in 2003: that he “very possibly” sent one but had “no recollection of it”.
+
+- [ ] Supported by the document as written.
+
+**3. /document-releases/**
 
 > September 2025 House Oversight Committee The Crimson reported on 10 September 2025 that the committee had that week released a 238-page album of letters compiled for Epstein’s fiftieth birthday in 2003, which the committee had subpoenaed from his estate. The Crimson reported that Martin Nowak, Alan Dershowitz and Stephen Kosslyn, a professor of psychology, emeritus, “were all listed in a table of contents at the start of the album, which included letters bearing each of their signatures.” Its headline describes the notes as “Apparently Signed” by faculty members and administrators. The Crimson counted one current and four former faculty members in all. This page does not repeat the other two names and does not describe the content of any entry. Contributing to a birthday album in 2003 is not evidence of wrongdoing, and the Crimson does not say that it is. The Crimson wrote of four of the people it named, these three among them: “None of the four responded to requests for comment.” The Crimson added: “A Harvard spokesperson did not respond to a request for comment for this article.” The requests to the four were for its article of 10 September 2025, and the sources read record no later comment from the four on the album, but they record two earlier replies from Dershowitz. The Crimson reported that he had said in an interview in July 2025 that he “very possibly” sent Epstein a birthday card but had “no recollection of it”, that he was unaware at the time of any crimes Epstein had committed, and that he “never renewed a personal relationship” with Epstein after helping him reach a plea deal. CNN wrote on 9 September 2025, in an article it labels analysis, that Dershowitz told the Wall Street Journal, of a letter bearing his name in the album: “It’s been a long time and I don’t recall the content of what I may have written.” That reply reaches this page at second hand, through CNN; the Journal’s article was not read.
 
 - [ ] Supported by the document as written.
 
-**2. /ghislaine-maxwell/**
+**4. /ghislaine-maxwell/**
 
 > The album was released by a House committee in September 2025. What this site says about that release, and about which faculty members the Crimson reported as listed, is at document releases . Contributing to a birthday album is not evidence of wrongdoing, and this site does not describe any entry.
 
 - [ ] Supported by the document as written.
 
-**3. /harvard-and-mit/ (J-11)**
+**5. /harvard-and-mit/ (J-11)**
 
 > Harvard Magazine wrote on 27 February 2026, of the years in which Epstein visited the Program’s offices, that he attended dinners with professors of both institutions. The Crimson wrote on 10 September 2025, in the words quoted below, of his dealings with scientists of both and his gifts to their programs. The source’s words: “During that time, he cultivated friendships and attended dinners with Harvard and MIT professors and others.” “frequently associated with Harvard and MIT scientists and made major donations to their programs.”
 

@@ -10,38 +10,108 @@
 **Original:** https://www.thecrimson.com/article/2025/11/13/epstein-dershowitz-emails/  
 **Status:** checked 2026-12-18
 
+**Note on this source:** Also cited, from 1 January 2027, for its sentence on when he ceased to be Epstein’s counsel, for its sentence on his post at Harvard Law School, and for his reply of September 2025 about correspondence that Bloomberg reported; Bloomberg’s article and the Axios article it relays were not read. The uses added on 1 January 2027 were compared with the saved text, in a separate pass, that day.
+
 ## Before you start
 
 - [ ] The link opens the publisher's own copy of the document.
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (1)
+## Ledger claims resting on this source (3)
 
 ### N-19 · Documented activity · graded A2
 
 > The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.
 
-Caveat that must travel with it: He appears on the page only in his capacity as Epstein’s former lawyer. He told the Crimson: “Jeffrey Epstein despised me after I had made the deal,” and: “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source checked records any finding by Harvard concerning him. An open review is not a finding.
+Caveat that must travel with it: He appears on the page only in his capacity as Epstein’s former lawyer. He told the Crimson: “Jeffrey Epstein despised me after I had made the deal,” and: “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The same article says that Epstein was charged in July 2019 “when Dershowitz was no longer serving as his legal counsel.” Asked in September 2025 about correspondence reported by Bloomberg in which he wrote that “Jeffrey is a good person who does many good things”, he wrote in an email, as the Crimson reported: “I was his lawyer,” and: “It was my legal duty to advocate for him.” The Crimson’s articles do not date that correspondence. The Bloomberg report was not read. Acting as a person’s lawyer is not wrongdoing. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source read records any finding by Harvard concerning him. An open review is not a finding.
 
-Also rests on: crimson-2026-dershowitz-comer
+Also rests on: crimson-2026-dershowitz-comer, crimson-2025-bloomberg-emails
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (2)
+### K-02 · Documented activity · graded A2
 
-**1. /document-releases/**
+> The Harvard Gazette, the University’s own news publication, wrote on 4 October 2013 that Alan Dershowitz “joined the HLS faculty in 1964”, described him as “the Felix Frankfurter Professor of Law”, and wrote that he was “in his final semester of teaching and will relinquish his chair at the end of the academic year” and “will go on emeritus status”.
 
-> Alan M. Dershowitz taught at Harvard Law School until he retired in 2013. He appears here in his capacity as Epstein’s former lawyer: the Crimson describes him as part of the legal team that negotiated Epstein’s 2007 non-prosecution agreement in Florida. On 13 November 2025 the Crimson reported, from the House release, that Dershowitz and Epstein exchanged messages as late as spring 2019, that the tone “remained matter-of-fact, largely involving forwarded articles,” and that Epstein had privately disparaged Dershowitz to other correspondents over a period of years.
+Caveat that must travel with it: Written before he retired, so it states what was then planned; the Crimson wrote on 13 November 2025 that he “taught at Harvard Law School until his retirement in 2013”. Harvard Law School wrote on 30 October 2013 that he “is retiring at the conclusion of the fall semester”, and the Crimson, in an article its web address dates 13 December 2013, wrote: “In one week, Dershowitz will retire from a 50-year career at the Law School”. Both were written before the event; no source read gives the day on which emeritus status took effect. Neither article mentions Epstein. The Crimson wrote in September 2025 that he had taught there “for 50 years”, and a Kennedy School professor quoted in that article called him “the Felix Frankfurter professor emeritus at Harvard Law”; a letter to him from the House Oversight Committee of 21 July 2026 gives him the same title in its footnotes. The Gazette article is about his career and does not mention Epstein; no source read connects his retirement with Epstein, and this site does not. His post at Harvard is given here only to identify him.
+
+Also rests on: gazette-2013-dershowitz-never-boring, hls-2013-dershowitz-panels, crimson-2013-dershowitz-50-years, crimson-2025-dershowitz-hks-forum-invitation, ogr-2026-07-21-dershowitz-letter
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+### K-04 · Documented activity · graded A1
+
+> The executive summary of the Justice Department’s Office of Professional Responsibility report of November 2020 says that the non-prosecution agreement with Epstein was signed on 24 September 2007, after meetings and communications between the U.S. Attorney’s Office and “Epstein’s team of attorneys”, and that Epstein pleaded guilty in state court on 30 June 2008. It says the Office identified five current or former Department lawyers “as subjects of its investigation”. The executive summary does not name Alan Dershowitz or any other defence lawyer.
+
+Caveat that must travel with it: Representing a client is not wrongdoing. The summary says its investigation “focused on the actions of the subject attorneys”, and that the full report “identifies the defense attorneys who interacted with the subjects”. Only the summary was read; the full report was not. The description of him as part of the legal team that negotiated the agreement is the Crimson’s (N-19). He told the Crimson in November 2025: “Epstein and I did not get along personally after I represented him and helped get the deal.” The summary does not mention Harvard. What the summary concluded about the Department’s lawyers is at B-54. Summary, pp. i to ii, vi to vii and xii.
+
+Also rests on: doj-opr-2020-npa-executive-summary
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (9)
+
+**1. /dershowitz-and-harvard/**
+
+> The Harvard Gazette, the University’s own news publication, wrote on 4 October 2013 that Alan M. Dershowitz “joined the HLS faculty in 1964”. It described him as “the Felix Frankfurter Professor of Law”, and wrote that he was “in his final semester of teaching and will relinquish his chair at the end of the academic year” and “will go on emeritus status”. Harvard Law School wrote on 30 October 2013 that he “is retiring at the conclusion of the fall semester”. The Crimson, in an article its web address dates 13 December 2013, wrote: “In one week, Dershowitz will retire from a 50-year career at the Law School”. All three were written before the event. The Crimson has since written that he “taught at Harvard Law School until his retirement in 2013”. No source read gives the day on which emeritus status took effect.
 
 - [ ] Supported by the document as written.
 
-**2. /document-releases/**
+**2. /dershowitz-and-harvard/**
 
-> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Jeffrey Epstein despised me after I had made the deal,” he said. “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The Crimson has reported that he was never charged with wrongdoing related to Epstein.
+> The Crimson describes him as “part of the legal team that negotiated Epstein’s 2007 non-prosecution agreement in Florida”. That description is the Crimson’s. His own words to the Crimson in November 2025 were: “Epstein and I did not get along personally after I represented him and helped get the deal.”
+
+- [ ] Supported by the document as written.
+
+**3. /dershowitz-and-harvard/**
+
+> Second-hand, as relayed by the Crimson on 13 November 2025: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The same Crimson article says Epstein was charged in July 2019 “when Dershowitz was no longer serving as his legal counsel.”
+
+- [ ] Supported by the document as written.
+
+**4. /dershowitz-and-harvard/**
+
+> Second-hand, as relayed by the Crimson in September and November 2025: Bloomberg reported in September 2025 private correspondence in which he referred to Epstein as “one of his close friends” and wrote that “Jeffrey is a good person who does many good things.” Bloomberg’s article was not read, and the Crimson’s articles do not date that correspondence. The Crimson reported that, asked about those words in September 2025, he wrote in an e-mail: “I was his lawyer,” and: “It was my legal duty to advocate for him.”
+
+- [ ] Supported by the document as written.
+
+**5. /dershowitz-and-harvard/**
+
+> On 13 November 2025 the Crimson reported, from a release by the House Oversight Committee, that he and Epstein exchanged messages as late as spring 2019, that the tone “remained matter-of-fact, largely involving forwarded articles”, and that Epstein had privately disparaged him to other correspondents over a period of years. He told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement: “Jeffrey Epstein despised me after I had made the deal,” he said.
+
+- [ ] Supported by the document as written.
+
+**6. /dershowitz-and-harvard/**
+
+> December 2018 , to Axios, as relayed by the Crimson: “You never stop being a person’s lawyer”.
+
+- [ ] Supported by the document as written.
+
+**7. /dershowitz-and-harvard/**
+
+> November 2025 , to the Crimson: “Epstein and I did not get along personally after I represented him and helped get the deal.”
+
+- [ ] Supported by the document as written.
+
+**8. /document-releases/**
+
+> Alan M. Dershowitz joined the Harvard Law School faculty in 1964 and was the Felix Frankfurter Professor of Law; the Harvard Gazette wrote on 4 October 2013 that he was “in his final semester of teaching” and “will go on emeritus status”, and the Crimson has written that he taught there “until his retirement in 2013”. A fuller account of what the sources read record about him is on the page about Alan Dershowitz and Harvard . He appears here in his capacity as Epstein’s former lawyer: the Crimson describes him as part of the legal team that negotiated Epstein’s 2007 non-prosecution agreement in Florida. The same article says Epstein was charged in July 2019 “when Dershowitz was no longer serving as his legal counsel.” Acting as a person’s lawyer is not wrongdoing. On 13 November 2025 the Crimson reported, from the House release, that Dershowitz and Epstein exchanged messages as late as spring 2019, that the tone “remained matter-of-fact, largely involving forwarded articles”, and that Epstein had privately disparaged Dershowitz to other correspondents over a period of years.
+
+- [ ] Supported by the document as written.
+
+**9. /document-releases/**
+
+> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Jeffrey Epstein despised me after I had made the deal,” he said. “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. Second-hand, as relayed by the same article: Bloomberg reported in September 2025 private correspondence in which he called Epstein “one of his close friends”. Bloomberg’s article was not read, and the Crimson’s articles do not date that correspondence. The Crimson reported that, asked about those words in September 2025, he wrote in an email: “I was his lawyer,” and: “It was my legal duty to advocate for him.” The Crimson has reported that he was never charged with wrongdoing related to Epstein. How the Crimson reported that litigation between him and a claimant was settled in November 2022 is set out on the page about him .
 
 - [ ] Supported by the document as written.
 

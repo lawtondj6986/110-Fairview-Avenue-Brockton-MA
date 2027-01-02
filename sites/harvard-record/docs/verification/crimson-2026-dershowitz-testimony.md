@@ -22,7 +22,7 @@
 
 > In June 2026 the ranking Democrat on the House Oversight Committee said he wanted Lawrence Summers to testify, and the committee’s chair said he planned to interview Alan Dershowitz; in July 2026 Professor Dershowitz said his attorneys had told him he could not legally testify at a scheduled interview.
 
-Caveat that must travel with it: A request to testify is not an accusation. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. Neither article cited here reports that either man has testified; later articles about Professor Dershowitz, the latest of them dated 1 September 2026, are at N-20. The Oversight inquiry is not a review of Harvard.
+Caveat that must travel with it: A request to testify is not an accusation. The Crimson wrote on 11 June 2026 that Professor Dershowitz “has publicly offered to testify since February”. The Crimson reported that Mr Summers declined to comment, through a spokesperson, on whether he had been formally asked to testify. Professor Dershowitz said he remained eager to testify. Neither article cited here reports that either man has testified; later articles about Professor Dershowitz, the latest of them dated 1 September 2026, are at N-20. The Oversight inquiry is not a review of Harvard.
 
 Also rests on: crimson-2026-house-testimony
 
@@ -46,18 +46,18 @@ Also rests on: crimson-2026-clinton-summers, crimson-2026-house-testimony, ogr-2
 
 ### N-20 · Documented activity · graded A2
 
-> On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear on 20 July, that he had told it his lawyers “instructed him that he is not permitted to testify at this time”, and that the chair wrote on 21 July asking him to appear on 2 September 2026. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”.
+> On 12 June 2026 the chair of the House Oversight Committee asked Dershowitz to sit for a transcribed interview; he said he was happy to appear, and on 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify and that he remained eager to testify, and that a committee spokesperson said it had contacted his attorney to reschedule. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear on 20 July, that he had told it his lawyers “instructed him that he is not permitted to testify at this time”, and that the chair wrote on 21 July asking him to appear on 2 September 2026. The Guardian, in an article AOL posted on 1 September 2026, wrote that his appearance “was scheduled to take place on Wednesday”, that according to a person familiar with the matter he had not yet confirmed it, and that he told the newspaper he was “working on a date”. The committee’s majority staff report of 10 November 2026 states: “Only five days before he was scheduled to appear for his interview, Dershowitz informed the Committee that he would no longer be able to provide testimony.”
 
-Caveat that must travel with it: A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page and the committee’s letter of 21 July were not read. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of these four articles reports that an interview has taken place; the latest of them is dated 1 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.
+Caveat that must travel with it: A request to testify is not an accusation. The Crimson wrote that it was unclear what legal obligations stood in the way. The ABC News article was read as carried by AOL; ABC’s own page was not read. ABC News reported that he had told it in early June 2026: “I want it to be open. I want it to be under oath.” The committee’s letter of 21 July 2026 says his counsel notified the committee on 15 July that he “cannot now testify in Congress concerning the matters in which [the Committee] are interested”, and asserts that counsel gave no reason; it describes the request of 12 June as one for “a voluntary transcribed interview”. A letter from a committee chair states the committee’s position and is not a finding. The Guardian’s article, read as carried by AOL (its own page was not read), does not say whether the appearance took place. None of the four news articles reports that an interview has taken place; the latest of them is dated 1 September 2026. The report’s sentence is the majority’s own account (p. 18). The report was searched for his name and not read through; its chronology has no later entry about him, and it does not say whether he appeared on 2 September 2026. CNN’s articles about the committee of 10 November and 25 December 2026 do not mention him.
 
-Also rests on: crimson-2026-dershowitz-comer, guardian-2026-09-01-dershowitz-committee, abc-2026-07-21-dershowitz-committee, cnn-2026-comer-oversight-epstein-report, cnn-2026-doj-oversight-records-deadline
+Also rests on: crimson-2026-dershowitz-comer, guardian-2026-09-01-dershowitz-committee, abc-2026-07-21-dershowitz-committee, cnn-2026-comer-oversight-epstein-report, cnn-2026-doj-oversight-records-deadline, ogr-2026-06-12-dershowitz-letter, ogr-2026-07-21-dershowitz-letter, ogr-2026-11-10-majority-report
 
 - [ ] Found in the document. Page or section: ______
 - [ ] The document says no less and no more than the claim.
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (3)
+## Sentences on the site that cite this source (5)
 
 **1. /clintons-and-harvard/**
 
@@ -65,15 +65,27 @@ Also rests on: crimson-2026-dershowitz-comer, guardian-2026-09-01-dershowitz-com
 
 - [ ] Supported by the document as written.
 
-**2. /document-releases/**
+**2. /dershowitz-and-harvard/**
+
+> July 2026. On 18 July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at the interview, by then scheduled for the following Monday, that a committee spokesperson said the committee had contacted his attorney to reschedule, and that he said he remained eager to testify. The Crimson wrote that it was unclear what legal obligations stood in the way. ABC News, in an article AOL posted on 21 July 2026, reported that he did not appear on Monday 20 July, that he had told it the previous Friday that his lawyers “instructed him that he is not permitted to testify at this time”, and that he declined to give further details about the reason.
+
+- [ ] Supported by the document as written.
+
+**3. /dershowitz-and-harvard/**
+
+> July 2026 , to the Crimson and to ABC News: that his lawyers “instructed him that he is not permitted to testify at this time”, and that he remained eager to testify.
+
+- [ ] Supported by the document as written.
+
+**4. /document-releases/**
 
 > On 18 July 2026 the Crimson reported that Dershowitz said his attorneys had told him he could not legally testify at the interview, by then scheduled for the following Monday, that a committee spokesperson said the committee had contacted his attorney to reschedule, and that he said he remained eager to testify. It reported that he had said he would offer the committee documentation showing that individuals with ties to Epstein should be evaluated “case by case”, and that the full story of Epstein’s connections was “more nuanced and complex than its been presented.” It reported that his attorneys did not immediately respond to a request for comment. The Crimson wrote that it was unclear what legal obligations stood in the way.
 
 - [ ] Supported by the document as written.
 
-**3. /harvard-reviews/**
+**5. /harvard-reviews/**
 
-> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School who helped negotiate Epstein’s plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, and that he remained eager to do so. It reported that a spokesperson for the committee said the committee had contacted his attorney to reschedule. The articles cited here do not report that either man has testified (the latest of them about Professor Dershowitz is dated 1 September 2026 and is set out on the document releases page). CNN’s articles about the committee of 10 November and 25 December 2026 do not report that either has.
+> The committee’s chair, Representative James Comer, said he planned to interview Alan Dershowitz, a professor emeritus at Harvard Law School whom the Crimson describes as having helped negotiate Epstein’s plea agreement. Professor Dershowitz told the Crimson he was eager to testify. The Crimson wrote that he “has publicly offered to testify since February”, and quoted him: “I left a message saying ‘I’m anxious to testify, please get in touch with me.’” The Boston Globe reported on 16 June 2026 that the committee’s letter asked for “an in-person, videotaped transcribed interview on July 9, 2026”, and that Professor Dershowitz replied to the Globe by text message: “I volunteered and repeatedly urged them to call me,” and: “After weeks of urging, they agreed. I’m looking forward to testifying about everything I know. I did no wrong and have nothing to hide.” In July 2026 the Crimson reported that he said his attorneys had told him he could not legally testify at a scheduled interview, and that he remained eager to do so. It reported that a spokesperson for the committee said the committee had contacted his attorney to reschedule. The articles cited here do not report that either man has testified (the latest of them about Professor Dershowitz is dated 1 September 2026 and is set out on the document releases page). CNN’s articles about the committee of 10 November and 25 December 2026 do not report that either has.
 
 - [ ] Supported by the document as written.
 

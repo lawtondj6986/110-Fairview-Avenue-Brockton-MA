@@ -27,11 +27,11 @@ written to as carefully as anyone else: the letter tells them exactly how little
 | Bill Clinton | People at other institutions | [draft](clinton-bill.md) | Statements verified. Ready to review and send. |
 | Hillary Clinton | People at other institutions | [draft](clinton-hillary.md) | Statements verified. Ready to review and send. |
 | John Comaroff | Named only on the campus-safety page; no source connects them with Jeffrey Epstein | [draft](comaroff.md) | Statements verified. Ready to review and send. |
-| James Comer | Named as sources or for an official role | [draft](comer.md) | Statements verified. Ready to review and send. |
+| James Comer | Named as sources or for an official role | [draft](comer.md) | Statements not yet verified. Do not send. |
 | Council on Academic Freedom at Harvard | Institutions | [draft](council-on-academic-freedom.md) | Statements verified. Ready to review and send. |
 | Debra and Leon Black Family Foundation | Donors | [draft](debra-and-leon-black-family-foundation.md) | Statements verified. Ready to review and send. |
 | Emma Dench | Named as sources or for an official role | [draft](dench.md) | Statements verified. Ready to review and send. |
-| Alan M. Dershowitz | Current and former Harvard faculty | [draft](dershowitz.md) | Statements verified. Ready to review and send. |
+| Alan M. Dershowitz | Current and former Harvard faculty | [draft](dershowitz.md) | Statements not yet verified. Do not send. |
 | Jorge Domínguez | Named only on the campus-safety page; no source connects them with Jeffrey Epstein | [draft](dominguez.md) | Statements verified. Ready to review and send. |
 | eGenesis | Institutions | [draft](egenesis.md) | Statements verified. Ready to review and send. |
 | Jeffrey Epstein | Jeffrey Epstein | none | Deceased (2019). No letter is drafted. Consider whether the estate should be offered a reply on the U.S. Virgin Islands material. |

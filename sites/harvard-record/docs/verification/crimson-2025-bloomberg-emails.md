@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2025/9/30/epstein-harvard-emails-bloomberg/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** The Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox is second-hand: the Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. That account is used only for a budget line described alongside a 2006 email, as stated intent, and the ledger row on it is graded B2; the source does not date the budget. The article is graded A2 for what the Crimson reports itself: a statement Howard Gardner wrote to it, and that Professor Church and a University spokesperson did not respond to its requests for comment. Other emails the article relays are not set out on this site.
+**Note on this source:** The Crimson’s account of Bloomberg News reporting on emails from Epstein’s inbox is second-hand: the Crimson states that it did not directly review any of the emails, and Bloomberg’s article was not read. That account is used for a budget line described alongside a 2006 email, as stated intent, and the ledger row on it is graded B2; the source does not date the budget. The article is graded A2 for what the Crimson reports itself: a statement Howard Gardner wrote to it, and that Professor Church and a University spokesperson did not respond to its requests for comment. Other emails the article relays are not set out on this site. Also cited, from 1 January 2027, for Alan Dershowitz’s reply to the Crimson’s request for comment, which the Crimson reports itself, and, second-hand, for two phrases of his that Bloomberg reported. The uses added on 1 January 2027 were compared with the saved text, in a separate pass, that day.
 
 ## Before you start
 
@@ -18,7 +18,20 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (2)
+## Ledger claims resting on this source (3)
+
+### N-19 · Documented activity · graded A2
+
+> The Crimson reported on 13 November 2025, from the House release, that Alan Dershowitz, Epstein’s former lawyer, exchanged messages with Epstein as late as spring 2019, largely forwarded articles; Dershowitz said their personal relationship ended after the 2007 plea agreement.
+
+Caveat that must travel with it: He appears on the page only in his capacity as Epstein’s former lawyer. He told the Crimson: “Jeffrey Epstein despised me after I had made the deal,” and: “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. The same article says that Epstein was charged in July 2019 “when Dershowitz was no longer serving as his legal counsel.” Asked in September 2025 about correspondence reported by Bloomberg in which he wrote that “Jeffrey is a good person who does many good things”, he wrote in an email, as the Crimson reported: “I was his lawyer,” and: “It was my legal duty to advocate for him.” The Crimson’s articles do not date that correspondence. The Bloomberg report was not read. Acting as a person’s lawyer is not wrongdoing. The Crimson has reported that he was never charged with wrongdoing related to Epstein. No source read records any finding by Harvard concerning him. An open review is not a finding.
+
+Also rests on: crimson-2025-dershowitz-emails, crimson-2026-dershowitz-comer
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
 
 ### G-25 · Stated intent · graded B2
 
@@ -42,7 +55,7 @@ Caveat that must travel with it: His own account, as the Crimson reported it. Th
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (6)
+## Sentences on the site that cite this source (9)
 
 **1. /before-2008/**
 
@@ -50,31 +63,49 @@ Caveat that must travel with it: His own account, as the Crimson reported it. Th
 
 - [ ] Supported by the document as written.
 
-**2. /dna-genetics/**
+**2. /dershowitz-and-harvard/**
 
-> A budget line for the Personal Genome Project Not dated in the source; a related email is from 2006 Second-hand: Epstein’s stated plan, as relayed by the Crimson from Bloomberg News’s account of emails from his inbox. The Crimson wrote that an itemised budget found in his email “showed plans to spend $1 million on the project”. Neither the email nor Bloomberg’s article was read for this site, and the Crimson did not review the emails. The sources read do not say that Professor Church knew of the budget, and none reports that this sum was paid. The Crimson wrote on 30 September 2025 that Professor Church did not respond to its requests for comment for that article, and that a University spokesperson did not respond either.
+> Second-hand, as relayed by the Crimson in September and November 2025: Bloomberg reported in September 2025 private correspondence in which he referred to Epstein as “one of his close friends” and wrote that “Jeffrey is a good person who does many good things.” Bloomberg’s article was not read, and the Crimson’s articles do not date that correspondence. The Crimson reported that, asked about those words in September 2025, he wrote in an e-mail: “I was his lawyer,” and: “It was my legal duty to advocate for him.”
 
 - [ ] Supported by the document as written.
 
-**3. /dna-genetics/**
+**3. /dershowitz-and-harvard/**
 
-> The Crimson reported on 30 September 2025 on a Bloomberg News investigation of more than 18,000 emails from Epstein’s inbox. What follows is second-hand, as relayed by the Crimson from that reporting: a few weeks before his 2006 indictment Epstein wrote in an email about his plans to fund the Harvard Personal Genome Project, run by Professor George Church, and an itemised budget found in his email “showed plans to spend $1 million on the project”.
+> September 2025 , in an e-mail the Crimson reported: “I was his lawyer,” and: “It was my legal duty to advocate for him.”
 
 - [ ] Supported by the document as written.
 
 **4. /dna-genetics/**
 
+> A budget line for the Personal Genome Project Not dated in the source; a related email is from 2006 Second-hand: Epstein’s stated plan, as relayed by the Crimson from Bloomberg News’s account of emails from his inbox. The Crimson wrote that an itemised budget found in his email “showed plans to spend $1 million on the project”. Neither the email nor Bloomberg’s article was read for this site, and the Crimson did not review the emails. The sources read do not say that Professor Church knew of the budget, and none reports that this sum was paid. The Crimson wrote on 30 September 2025 that Professor Church did not respond to its requests for comment for that article, and that a University spokesperson did not respond either.
+
+- [ ] Supported by the document as written.
+
+**5. /dna-genetics/**
+
+> The Crimson reported on 30 September 2025 on a Bloomberg News investigation of more than 18,000 emails from Epstein’s inbox. What follows is second-hand, as relayed by the Crimson from that reporting: a few weeks before his 2006 indictment Epstein wrote in an email about his plans to fund the Harvard Personal Genome Project, run by Professor George Church, and an itemised budget found in his email “showed plans to spend $1 million on the project”.
+
+- [ ] Supported by the document as written.
+
+**6. /dna-genetics/**
+
 > This is stated intent, reported at second hand: Epstein’s plan, as relayed by the Crimson from Bloomberg. The sources read do not say that Professor Church knew of the budget. The Crimson states that it “did not directly review any of the emails”, and we have not read Bloomberg’s article. A plan in a budget is not a gift. No source read for this page reports that $1 million was paid to the project. STAT separately reported a donation to Professor Church’s laboratory from 2005 to 2007 without giving an amount, and the sources read do not say whether the two are related. The Crimson wrote on 30 September 2025 that Professor Church did not respond to its requests for comment for that article, and that a University spokesperson did not respond either.
 
 - [ ] Supported by the document as written.
 
-**5. /harvard-medical-school/**
+**7. /document-releases/**
+
+> Dershowitz told the Crimson that he and Epstein had not spoken in the months before Epstein’s death and that their personal relationship ended after the plea agreement. “Jeffrey Epstein despised me after I had made the deal,” he said. “Epstein and I did not get along personally after I represented him and helped get the deal.” Second-hand, as relayed by the same article: he told Axios in December 2018 that he had not recently had “any social contact” with Epstein, though he was still his legal counsel and had spoken to him “a couple of times about legal issues”, and said: “You never stop being a person’s lawyer”. The Axios article was not read. Second-hand, as relayed by the same article: Bloomberg reported in September 2025 private correspondence in which he called Epstein “one of his close friends”. Bloomberg’s article was not read, and the Crimson’s articles do not date that correspondence. The Crimson reported that, asked about those words in September 2025, he wrote in an email: “I was his lawyer,” and: “It was my legal duty to advocate for him.” The Crimson has reported that he was never charged with wrongdoing related to Epstein. How the Crimson reported that litigation between him and a claimant was settled in November 2022 is set out on the page about him .
+
+- [ ] Supported by the document as written.
+
+**8. /harvard-medical-school/**
 
 > Harvard’s 2020 report gives $686,000 as the total of Epstein’s earlier gifts in support of Professor Church’s work, in a footnote, without dates or a count of gifts. STAT, which gives the dates 2005 to 2007, gives no amount. The Crimson, relaying Bloomberg News, reported that an itemised budget found in Epstein’s email “showed plans to spend $1 million” on the Personal Genome Project; the email it describes alongside it was written a few weeks before his 2006 indictment. A plan is not a gift, and no source read reports that the sum was paid. See the DNA and genetics record .
 
 - [ ] Supported by the document as written.
 
-**6. /harvard-medical-school/ (Timeline: 2006 (date of the related email))**
+**9. /harvard-medical-school/ (Timeline: 2006 (date of the related email))**
 
 > A budget line for the Personal Genome Project. Second-hand, as relayed by the Crimson from Bloomberg News’s account of emails from Epstein’s inbox: a few weeks before his 2006 indictment Epstein wrote of plans to fund the Personal Genome Project, and an itemised budget found in his email “showed plans to spend $1 million on the project”. The Crimson did not review the emails. A plan is not a gift, and no source read reports that the sum was paid. The sources read do not say that Professor Church knew of the budget. The Crimson wrote on 30 September 2025 that he did not respond to its requests for comment for that article.
 

@@ -43,7 +43,7 @@ Also rests on: cnn-2026-comer-oversight-epstein-report
 
 **2. /document-releases/**
 
-> The sources checked do not show what the report issued by the House Oversight Committee’s chair in November 2026 says about Harvard, if anything. This site has read only press accounts of it, by CNN and NBC News; neither mentions Harvard.
+> The report issued by the House Oversight Committee’s chair in November 2026 was not read through. Its text was searched for the word Harvard and for Alan Dershowitz’s name. The passages that name Harvard, and the one entry of its chronology about the committee’s request to him, are set out on the pages about released emails , the Clintons and Alan Dershowitz . The press accounts of the report that were read, by CNN and NBC News, do not mention Harvard.
 
 - [ ] Supported by the document as written.
 

@@ -1,7 +1,7 @@
 {
-  "about": "Record of the requests made on the publisher’s date 1 January 2027 (20:07 to 20:10 UTC on 1 January 2027) to addresses on Harvard’s web hosts, for the page on the Clintons and Harvard: addresses, times, answers and SHA-256 hashes of the bytes saved. 16 requests in three parts. The saved pages themselves are not kept in the repository. An entry records what an address returned to a plain automated request on that date; it is not a statement about why. “network blocked” means the request did not leave the network the requests ran on, so the host gave no answer. No hash is kept for a refusal. src/data/harvard-pages.ts is the part of this record that the site prints. Requests made the same day to hosts that are not Harvard’s are not part of this record.",
+  "about": "Record of the requests made on the publisher’s date 1 January 2027 (20:07 to 20:10 UTC and 23:09 UTC on 1 January 2027) to addresses on Harvard’s web hosts, for the page on the Clintons and Harvard and, in the fourth part, for the page on Alan Dershowitz and Harvard: addresses, times, answers and SHA-256 hashes of the bytes saved. 20 requests in four parts. The saved pages themselves are not kept in the repository. An entry records what an address returned to a plain automated request on that date; it is not a statement about why. “network blocked” means the request did not leave the network the requests ran on, so the host gave no answer. No hash is kept for a refusal. src/data/harvard-pages.ts is the part of this record that the site prints. Requests made the same day to hosts that are not Harvard’s are not part of this record.",
   "publisher_date": "2027-01-01",
-  "method": "curl, without a login, with the user agent “HarvardPublicRecordProject-PageWatch/1.0 (independent reference site, not affiliated with Harvard University)”. Several passes ran side by side, each requesting an address once. An address that answered 403, or that did not leave the network, was not requested again in any form; no mirror or cache was sought. Addresses came from web searches made that day.",
+  "method": "curl, without a login, with the user agent “HarvardPublicRecordProject-PageWatch/1.0 (independent reference site, not affiliated with Harvard University)”. Several passes ran side by side, each requesting an address once. An address that answered 403, or that did not leave the network, was not requested again in any form; no mirror or cache was sought. Addresses of the first three parts came from web searches made that day.",
   "parts": {
     "other_names": [
       {
@@ -117,6 +117,40 @@
         "status": "returned",
         "sha256": "4de138de49f18a4bc95e31b1e54bbc1ba4c37bf72193c4d83985b22724b5a61a",
         "bytes": 114146
+      }
+    ],
+    "alan_dershowitz": [
+      {
+        "url": "https://news.harvard.edu/gazette/story/2013/10/alan-dershowitz-never-boring/",
+        "read_at_utc": "2027-01-01T23:09:26Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "5db424098aa28a709fa5c2f6653e40a225389e4ba2e62db182005133b823d8e1",
+        "bytes": 150523
+      },
+      {
+        "url": "https://hls.harvard.edu/today/dershowitz-reflects-on-50-years-at-hls/",
+        "read_at_utc": "2027-01-01T23:09:27Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "7cd28a7f62fc36a6874852ceb3a258404bdcd7a26f01988f729c102b39ead71e",
+        "bytes": 616282
+      },
+      {
+        "url": "https://hls.harvard.edu/today/emeritus-retiring-but-not-shy/",
+        "read_at_utc": "2027-01-01T23:09:29Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "687ef2f535a3cb29f2a6ff5fbba36e8ef0e57764ee3c421fe410d457d8fcda96",
+        "bytes": 610594
+      },
+      {
+        "url": "https://hls.harvard.edu/today/panelists-reflect-on-dershowitzs-50-year-career/",
+        "read_at_utc": "2027-01-01T23:09:31Z",
+        "http": "200",
+        "status": "returned",
+        "sha256": "14ccd30494c2f06a42a11af65ab4708db3865ecfe9a5e5e1ecee9bb73d6a2347",
+        "bytes": 611336
       }
     ]
   }

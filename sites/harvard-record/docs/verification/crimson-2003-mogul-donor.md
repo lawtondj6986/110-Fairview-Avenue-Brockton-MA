@@ -10,7 +10,7 @@
 **Original:** https://www.thecrimson.com/article/2003/5/1/mogul-donor-gives-harvard-more-than/  
 **Status:** checked 2026-12-22
 
-**Note on this source:** Date taken from the web address; the page as read carries no date. A profile written in 2003, before the 2006 charges, resting on friends of Epstein and on two unnamed sources; University officials did not return calls and Epstein declined to comment. One faculty member it describes is cited without her name, for Epstein’s membership of a program committee.
+**Note on this source:** Date taken from the web address; the page as read carries no date. A profile written in 2003, before the 2006 charges, resting on friends of Epstein and on two unnamed sources; University officials did not return calls and Epstein declined to comment. One faculty member it describes is cited without her name, for Epstein’s membership of a program committee. Also cited, from 1 January 2027, for what Alan Dershowitz told it about Epstein and the University, about when he and Stephen Kosslyn came to know Epstein, and about sending Epstein manuscripts before publication. The uses added on 1 January 2027 were compared with the saved text, in a separate pass, that day.
 
 ## Before you start
 
@@ -18,7 +18,7 @@
 - [ ] Title, publisher and date in the register match the document.
 - [ ] The grade is right for this kind of document (see `/methodology/`).
 
-## Ledger claims resting on this source (10)
+## Ledger claims resting on this source (11)
 
 ### B-04 · Documented activity · graded A2
 
@@ -72,7 +72,7 @@ Caveat that must travel with it: Rests on a friend of Epstein and two unnamed so
 
 > Crimson articles of February, May and June 2003 described contacts between Epstein and people at Harvard: that he and Lawrence Summers served together on the Trilateral Commission and the Council on Foreign Relations; that Henry Rosovsky said Leslie Wexner had introduced them twelve years earlier; that Stephen Kosslyn had received research money from him; that he had introduced Professor Kosslyn to Alan Dershowitz; and that Martin Nowak said there were no disadvantages to associating with him.
 
-Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes, and the 2003 articles do not say that any of these people knew of them. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity.
+Caveat that must travel with it: Statements made in 2003, three years before the 2006 charges; none is an account of his crimes, and the 2003 articles do not say that any of these people knew of them. The articles record no comment from Mr Summers or Mr Wexner. Their later statements: Professor Dershowitz said in 2018, “None of us ever, ever suspected that he had any connection with anybody underage”; Dr Kosslyn has said he was unaware and “would have had nothing to do with him”; Mr Summers has called the association “a major error of judgement”; Professor Nowak has said he had no knowledge of the crimes; Mr Wexner says he knew nothing of Epstein’s criminal activity. The May 2003 article dates Professor Dershowitz’s and Professor Kosslyn’s acquaintance with Epstein to “nearly a decade ago” and says the two came together “only recently”; it gives no year.
 
 Also rests on: crimson-2003-magnate-30m, crimson-2003-people-in-news, crimson-2018-epstein-ties, crimson-2026-hms-rating, crimson-2025-summers-emails, globe-2026-spotlight, crimson-2026-wexner-reacts
 
@@ -146,7 +146,20 @@ Also rests on: crimson-2018-epstein-ties
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (15)
+### B-53 · Stated intent · graded A2
+
+> The Crimson in May 2003 quoted Alan M. Dershowitz, then Frankfurter Professor of Law, on Epstein and the University: “He’ll benefit Harvard in a lot of ways,” and “He’s a real outsider and will challenge the current ways of thinking. He’ll have a substantial impact.”
+
+Caveat that must travel with it: A statement made in 2003, three years before the 2006 charges; it is not an account of Epstein’s crimes. He said in an interview the Crimson reported on 3 December 2018: “None of us ever, ever suspected that he had any connection with anybody underage.” The article of May 2003 reports that he said Epstein was “brilliant” and was “the only person outside of Dershowitz’s immediate family to whom he sends pre-publication manuscripts.”
+
+Also rests on: crimson-2018-epstein-ties
+
+- [ ] Found in the document. Page or section: ______
+- [ ] The document says no less and no more than the claim.
+- [ ] Figures, dates and names match exactly.
+- [ ] The evidence state is right, and not stronger than the document supports.
+
+## Sentences on the site that cite this source (19)
 
 **1. /before-2008/**
 
@@ -186,7 +199,7 @@ Also rests on: crimson-2018-epstein-ties
 
 **7. /before-2008/**
 
-> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers: “He likes Larry Summers a lot,” he said. The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above .
+> Lawrence Summers. The May 2003 article says: “Summers and Epstein serve together on the Trilateral Commission and the Council on Foreign Relations, two elite international relations organizations.” It says their friendship “began a number of years ago”, before Mr Summers became Harvard’s president, and quotes Professor Dershowitz, not Mr Summers, on what Epstein thought of him: “He likes Larry Summers a lot,” he said. “He speaks well of Larry, and I think he admires Larry’s economic thinking.” The February article says Epstein “has also befriended Summers and former Dean of the Faculty of Arts and Sciences Henry A. Rosovsky, according to Nowak.” Neither article records a comment from Mr Summers. His later statements are given above .
 
 - [ ] Supported by the document as written.
 
@@ -204,7 +217,7 @@ Also rests on: crimson-2018-epstein-ties
 
 **10. /before-2008/**
 
-> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. He later acted as one of Epstein’s lawyers; see document releases . In December 2018 he told the Crimson: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
+> Alan Dershowitz. The May article describes Professor Dershowitz as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. The article dates both men’s acquaintance with Epstein to “nearly a decade ago” and says they came together “at Epstein’s behest” and “only recently.” It does not give a year for either meeting. The same article, written three years before the 2006 charges, quotes him on Epstein and the University: “He’ll benefit Harvard in a lot of ways,” he said, and “He’s a real outsider and will challenge the current ways of thinking. He’ll have a substantial impact.” It reports that he said Epstein was “brilliant” and was “the only person outside of Dershowitz’s immediate family to whom he sends pre-publication manuscripts.” On 31 July 2006 the Crimson reported that Epstein “has hired Frankfurter Professor of Law Alan M. Dershowitz to serve in his defense”, and that Professor Dershowitz could not be reached for comment that day. On 13 September 2006 it wrote that Epstein’s “defense attorneys include Alan M. Dershowitz, the Frankfurter professor of law”. Acting as a lawyer for a client is not wrongdoing. His later legal work for Epstein is set out on the page about Alan Dershowitz and Harvard . The Crimson reported on 3 December 2018 that he said in an interview the previous Friday: “We all knew Jeffrey Epstein as somebody who was contributing to Harvard,” and “None of us ever, ever suspected that he had any connection with anybody underage.” In July 2019 the Boston Globe reported that he said Epstein “had a close connection to Harvard” and had regularly hosted private lunches and seminars in an office at One Brattle Square, that he sometimes attended, and that he described the sessions as “very intellectual, very academic.” The Globe quoted him on what followed once Epstein was charged: “Once the charges were made, certainly my relationship with him became entirely lawyer-client,” and “We never had another seminar again, or never had any connection with the Harvard people.”
 
 - [ ] Supported by the document as written.
 
@@ -226,13 +239,37 @@ Also rests on: crimson-2018-epstein-ties
 
 - [ ] Supported by the document as written.
 
-**14. /ghislaine-maxwell/**
+**14. /dershowitz-and-harvard/**
 
-> In 2003 the Crimson reported that Professor Dershowitz said he met Epstein through “mutual friends.” His response. No response to this interview is recorded in the sources read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. His statements are at document releases .
+> The May 2003 article describes him as Epstein’s friend and reports that he said he met Epstein through “mutual friends.” The February article says Epstein “brought Kosslyn together with Frankfurter Professor of Law Alan M. Dershowitz”; the May article says the two “currently jointly teach Psychology 2310”, and quotes him: “He’s very proud of the fact that he introduced us,” he said. The May article dates both men’s acquaintance with Epstein to “nearly a decade ago” and says they came together “at Epstein’s behest” and “only recently.” It does not give a year for either meeting. Stephen Kosslyn’s own statement is given on the page about those years .
 
 - [ ] Supported by the document as written.
 
-**15. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
+**15. /dershowitz-and-harvard/**
+
+> The May article quotes him on Epstein and the University: “He’ll benefit Harvard in a lot of ways,” he said, and “He’s a real outsider and will challenge the current ways of thinking. He’ll have a substantial impact.” It reports that he said Epstein was “brilliant” and was “the only person outside of Dershowitz’s immediate family to whom he sends pre-publication manuscripts.”
+
+- [ ] Supported by the document as written.
+
+**16. /dershowitz-and-harvard/**
+
+> Of the 2003 gift, the same article quotes him as saying that Epstein “was very anxious to make this donation anonymously” and that “the school put some pressure on him to do it”, words the article follows with an account of a public donation.
+
+- [ ] Supported by the document as written.
+
+**17. /dershowitz-and-harvard/**
+
+> May 2003 , to the Crimson, of Epstein: “He’ll benefit Harvard in a lot of ways,”. Three years before the 2006 charges.
+
+- [ ] Supported by the document as written.
+
+**18. /ghislaine-maxwell/**
+
+> In 2003 the Crimson reported that Professor Dershowitz said he met Epstein through “mutual friends.” His response. No response to this interview is recorded in the sources read. The Crimson has reported that he was never charged with wrongdoing related to Epstein. His statements are at document releases . What the other sources read record about him is on the page about Alan Dershowitz and Harvard .
+
+- [ ] Supported by the document as written.
+
+**19. /before-2008/ (Timeline: 1990 or 1991 (accounts differ))**
 
 > A donation for Harvard Hillel’s building. The Crimson’s accounts of this gift differ. In 2003 it wrote that Epstein and Leslie Wexner “teamed up in the early 1990s to fund the construction”, and that a plaque listed Epstein with Mr Wexner and his wife as donor of the naming gift. In 2018 it gave the year as 1990. On 12 September 2019 it reported a statement by Harvard Hillel’s executive director: Epstein “facilitated” the gift, which “was donated by the Wexners”; the only contribution on record from Epstein himself was $50,000 at a fundraising dinner in 1991; and Hillel had replaced the plaque bearing his name. That is Hillel’s own account, made from records that were not seen. Henry Rosovsky and Mr Wexner did not respond to the Crimson’s requests for comment for that article. The Crimson wrote in 2019 that Epstein was Mr Wexner’s financial adviser at the time of the gift. In 2026 it reported that Epstein arranged a $2 million donation from Mr Wexner for the building in 1991. The accounts still differ on the year.
 

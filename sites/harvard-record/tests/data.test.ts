@@ -328,7 +328,7 @@ test('record order: every record page once, the header pages among them, each wi
   assert.equal(new Set(hrefs).size, hrefs.length);
   const util = ['/', '/reference/', '/methodology/', '/about/'];
   for (const n of nav) if (!util.includes(n.href)) assert.ok(hrefs.includes(n.href), `${n.href} is in the header and not in recordOrder`);
-  for (const h of ['/before-2008/', '/donors-and-community/', '/ghislaine-maxwell/', '/clintons-and-harvard/', '/harvard-and-mit/', '/epstein-emails/']) assert.ok(hrefs.includes(h), `${h} missing`);
+  for (const h of ['/before-2008/', '/donors-and-community/', '/ghislaine-maxwell/', '/clintons-and-harvard/', '/dershowitz-and-harvard/', '/harvard-and-mit/', '/epstein-emails/']) assert.ok(hrefs.includes(h), `${h} missing`);
   const files = readdirSync(new URL('../src/pages/', import.meta.url));
   for (const n of recordOrder) { assert.ok(files.includes(`${n.href.replace(/\//g, '')}.astro`), `no page for ${n.href}`); assert.ok(n.long && n.label); }
 });
@@ -624,4 +624,101 @@ test('emails: the page says what an email is and is not, and what it leaves out'
   for (const w of held) assert.ok(!new RegExp(`\\b${w}\\b`).test(data), `a name that was left out of the index is in an entry (${w.length} letters, beginning “${w.slice(0, 2)}”)`);
   // In date order within the page: the page sorts by year and then by `order`.
   for (const e of emailEntries) assert.ok(e.year >= 1998 && e.year <= 2019, e.id);
+});
+
+test('the Dershowitz page: its rows state their limits, none is an official finding, and new sources are not marked as compared', () => {
+  const rows = claims.filter((c) => c.page === '/dershowitz-and-harvard/');
+  assert.equal(rows.length, 6);
+  for (const c of rows) {
+    assert.match(c.id, /^K-\d{2}$/, c.id);
+    assert.equal(c.topic, 'Dershowitz and Harvard', c.id);
+    assert.notEqual(c.state, 'verified', `${c.id}: no row on this page is an official finding`);
+    assert.ok(c.caveat, `${c.id}: every row on this page states its limits`);
+    for (const id of c.sources) assert.ok(sources[id], `${c.id}: cites ${id}, which is not in the register`);
+  }
+  const added = ['gazette-2013-dershowitz-never-boring', 'hls-2013-dershowitz-panels', 'crimson-2013-dershowitz-50-years', 'crimson-2025-dershowitz-hks-forum-invitation', 'crimson-2022-dershowitz-litigation-ends', 'crimson-2018-dershowitz-letter', 'hill-2026-06-10-dershowitz-transparency', 'doj-opr-2020-npa-executive-summary', 'ogr-2026-06-12-dershowitz-letter', 'ogr-2026-07-21-dershowitz-letter'];
+  // A source keeps `opened` until a separate pass sets `checked`; it never carries both.
+  for (const id of added) assert.ok(sources[id] && !(sources[id].opened && sources[id].checked), `${id}: carries both dates`);
+  // Two sources are registered under a description: no headline and no web address.
+  for (const id of ['crimson-2022-dershowitz-litigation-ends', 'crimson-2025-dershowitz-hks-forum-invitation']) {
+    assert.ok(sources[id].title.startsWith('[') && sources[id].title.endsWith(']') && !sources[id].url, `${id}: is given by description only`);
+  }
+  const page = readFileSync(new URL('../src/pages/dershowitz-and-harvard.astro', import.meta.url), 'utf8');
+  // The callout says the three things it must, before anything else on the page.
+  const callout = page.slice(page.indexOf('<Callout'), page.indexOf('</Callout>'));
+  assert.match(callout, /representation of a client is not\s+wrongdoing/);
+  assert.match(callout, /is not an allegation/);
+  assert.match(callout, /never charged with wrongdoing related to Epstein/);
+  assert.ok(page.indexOf('</Callout>') < page.indexOf('<h2'));
+  // The settlement stands with his denial and his reply in the same section, and the section names no one else.
+  const lit = page.slice(page.indexOf('id="litigation"'), page.indexOf('id="releases"')).replace(/\s+/g, ' ');
+  assert.match(lit, /I now recognize I may have made a mistake in identifying Mr\. Dershowitz\./);
+  assert.match(lit, /has from the beginning consistently denied these allegations/);
+  assert.match(lit, /I now feel totally vindicated,/);
+  assert.match(lit, /does not describe the allegation and does not name the claimant/);
+  // The Department's criticism of its own lawyers is not on this page, in his rows or in his entry.
+  const him = named.find((n) => n.name === 'Alan M. Dershowitz')!;
+  const kText = rows.map((c) => `${c.claim} ${c.caveat ?? ''}`).join(' ');
+  for (const [where, text] of [['the page', page], ['the K rows', kText], ['his entry', JSON.stringify(him)]] as const) assert.ok(!/poor judgment/.test(text), `${where} carries the Department’s words about its own lawyers`);
+  assert.ok(!him.claims.includes('B-54'));
+  // The page does not say that it, or anything on it, was checked, verified or confirmed by anyone.
+  assert.ok(!/\b(checked|verified|fact-checked|confirmed by)\b/i.test(page.replace(/<State[^>]*>/g, '')), 'the page says something was checked');
+  assert.ok(!/reviewed="/.test(page), 'the page carries a review date');
+  // Each of his statements in the list has a citation.
+  const list = page.slice(page.indexOf('id="statements"'), page.indexOf('id="not-said"'));
+  for (const li of list.split('<li>').slice(1)) assert.match(li, /<Cite id="/);
+  // The entry points at the page and at its rows.
+  assert.ok(him.pages.includes('/dershowitz-and-harvard/'));
+  for (const c of rows) assert.ok(him.claims.includes(c.id), `${c.id} is not in his entry`);
+});
+
+// The words are held as hexadecimal so that this file does not contain them. They are words that would describe
+// a claim about a person's own conduct, and three names this site does not print. The page, the rows that
+// belong to it or were written with it, the sources added for it and his entry must contain none of them, in
+// any letter case. One source title is exempt: it is a government document's own title.
+test('the Dershowitz page: the page, its rows, its new sources and his entry use none of the words that would describe an allegation', () => {
+  const words = ['73657875616c', '7365782077697468', '736578206162757365', '616275736564', '6162757365206f66', '61737361756c74', '7261706564', '2072617065', '747261666669636b', '6d696e6f7273', '6d617373616765', '76696374696d', '61636375736572', '6d6f6c657374', '70726f737469747574', '67697566667265', '76697267696e696120726f6265727473', '626f696573', '666f7263656420746f', '756e646572616765206769726c'].map((h) => Buffer.from(h, 'hex').toString('utf8'));
+  assert.equal(words.length, 20);
+  const page = readFileSync(new URL('../src/pages/dershowitz-and-harvard.astro', import.meta.url), 'utf8');
+  const texts: [string, string][] = [['the page', page]];
+  for (const c of claims.filter((x) => x.page === '/dershowitz-and-harvard/' || ['B-52', 'B-53', 'B-54', 'N-19', 'N-20', 'B-40'].includes(x.id))) texts.push([c.id, `${c.claim} ${c.caveat ?? ''} ${c.history ?? ''}`]);
+  const added = ['gazette-2013-dershowitz-never-boring', 'hls-2013-dershowitz-panels', 'crimson-2013-dershowitz-50-years', 'crimson-2025-dershowitz-hks-forum-invitation', 'crimson-2022-dershowitz-litigation-ends', 'crimson-2018-dershowitz-letter', 'hill-2026-06-10-dershowitz-transparency', 'ogr-2026-06-12-dershowitz-letter', 'ogr-2026-07-21-dershowitz-letter'];
+  for (const id of added) texts.push([id, `${sources[id].title} ${sources[id].url ?? ''} ${sources[id].note ?? ''}`]);
+  // The Justice Department summary: its note only, because its official title contains one of the words.
+  texts.push(['doj-opr-2020-npa-executive-summary', sources['doj-opr-2020-npa-executive-summary'].note ?? '']);
+  texts.push(['his entry', JSON.stringify(named.find((n) => n.name === 'Alan M. Dershowitz'))]);
+  for (const [where, text] of texts) for (const w of words) assert.ok(!text.toLowerCase().includes(w), `${where} contains a barred word (${Buffer.from(w).toString('hex')})`);
+  // The claimant is “a claimant” wherever the settlement is mentioned.
+  assert.ok(/a claimant/.test(page));
+});
+
+test('the Dershowitz page: the former U.S. Attorney is not named, the two statements of 2026 stand without comment, and three stale sentences are gone', () => {
+  // A surname held as hexadecimal: the Justice Department summary names him, and this site does not.
+  const surname = Buffer.from('61636f737461', 'hex').toString('utf8');
+  const read = (p: string) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
+  const page = read('src/pages/dershowitz-and-harvard.astro');
+  const texts: [string, string][] = [['the page', page], ['before-2008', read('src/pages/before-2008.astro')], ['document-releases', read('src/pages/document-releases.astro')]];
+  for (const c of claims.filter((x) => /^K-/.test(x.id) || ['B-52', 'B-53', 'B-54'].includes(x.id))) texts.push([c.id, `${c.claim} ${c.caveat ?? ''}`]);
+  texts.push(['the summary’s entry', JSON.stringify(sources['doj-opr-2020-npa-executive-summary'])]);
+  texts.push(['his entry', JSON.stringify(named.find((n) => n.name === 'Alan M. Dershowitz'))]);
+  for (const [where, text] of texts) assert.ok(!text.toLowerCase().includes(surname), `${where} names the former U.S. Attorney`);
+  assert.match(page, /five current or former Department lawyers “as subjects of its\s+investigation”/);
+  // The statements of 6 May and 10 June 2026 are separate dated items, and no sentence compares them.
+  const list = page.slice(page.indexOf('id="statements"'), page.indexOf('id="not-said"'));
+  assert.match(list, /<strong>6 May 2026\.<\/strong>/);
+  assert.match(list, /<strong>10 June 2026<\/strong>/);
+  assert.ok(!/different occasions|different\s+questions/.test(page), 'the page comments on two of his statements');
+  // The settlement is quoted in one section of one page.
+  const lit = page.slice(page.indexOf('id="litigation"'), page.indexOf('id="releases"'));
+  assert.equal(page.replace(/\s+/g, ' ').split('I may have made a mistake').length, 2, 'the joint statement is quoted once on the page');
+  assert.ok(lit.replace(/\s+/g, ' ').includes('I may have made a mistake'), 'and in its own section');
+  for (const f of readdirSync(new URL('../src/pages/', import.meta.url)).filter((f) => f.endsWith('.astro') && f !== 'dershowitz-and-harvard.astro')) assert.ok(!read(`src/pages/${f}`).includes('I may have made a mistake'), `${f} quotes the joint statement`);
+  // Statements that were true before the committee’s report and its letter were read.
+  assert.ok(!read('src/pages/harvard-reviews.astro').includes('We have not read the report itself.'));
+  assert.ok(!read('src/data/timelines/reviews.ts').includes('We have not read the report itself.'));
+  const rel = read('src/pages/document-releases.astro');
+  assert.ok(!rel.includes('The letter itself was not read.') && !rel.includes('This site has read only press accounts of it'));
+  // K-02 takes the grade of the verdict, and the Department’s conclusion about its own lawyers is a row of the page on the years before 2008.
+  assert.equal(claims.find((c) => c.id === 'K-02')!.grade, 'A2');
+  assert.equal(claims.find((c) => c.id === 'B-54')!.page, '/before-2008/');
 });

@@ -166,9 +166,9 @@ export const reviews: TimelineEvent[] = [
   {
     date: '10 November 2026', iso: '2026-11-10',
     title: 'House Oversight chair issues a report',
-    body: 'CNN reported that the chair of the House Oversight Committee had issued a 137-page report on its Epstein investigation. CNN’s account of the report does not mention Harvard. We have not read the report itself.',
+    body: 'CNN reported that the chair of the House Oversight Committee had issued a 137-page report on its Epstein investigation. CNN’s account of the report does not mention Harvard. The report was not read through; its one chronology entry about Professor Dershowitz’s interview is set out on the document releases page.',
     kind: 'record',
-    cites: [{ id: 'cnn-2026-comer-oversight-epstein-report' }],
+    cites: [{ id: 'cnn-2026-comer-oversight-epstein-report' }, { id: 'ogr-2026-11-10-majority-report' }],
   },
   {
     date: '27 December 2026', iso: '2026-12-27',

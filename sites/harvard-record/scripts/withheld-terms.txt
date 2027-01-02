@@ -87,3 +87,25 @@ horner
 # The words of that headline and address.
 epstein-exits
 latest epstein exits
+
+# Added 1 January 2027, with the page on Alan Dershowitz and Harvard. None of the terms below occurred anywhere in
+# the build of that day.
+
+# Crimson, 11 November 2022 (crimson-2022-dershowitz-litigation-ends): the words of the headline and of the
+# address, which describe a matter this site does not carry.
+victim-drops
+drops claims against
+
+# Crimson, 7 September 2025 (crimson-2025-dershowitz-hks-forum-invitation): the words of the headline and of the
+# address, which concern a subject outside this site’s.
+controversial-speaker
+staunch israel supporter
+forum on war in gaza
+
+# Crimson, 4 December 2018 (crimson-2018-dershowitz-letter): a piece of the address, which is not given because
+# the letter concerns matters this site does not carry.
+letter-dershowitz-misrepresention
+
+# The Hill, 31 August 2026, as carried by AOL (hill-2026-08-31-committee-testimony-sentence): a piece of the
+# address, which concerns another subject.
+frost-biden

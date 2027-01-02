@@ -33,9 +33,15 @@ Also rests on: crimson-2026-dershowitz-comer
 - [ ] Figures, dates and names match exactly.
 - [ ] The evidence state is right, and not stronger than the document supports.
 
-## Sentences on the site that cite this source (1)
+## Sentences on the site that cite this source (2)
 
-**1. /document-releases/**
+**1. /dershowitz-and-harvard/**
+
+> 6 May 2026. The New York Post reported, in an article carried by AOL about an interview on its own podcast, that he was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.” That is his own view, recorded as what he said.
+
+- [ ] Supported by the document as written.
+
+**2. /document-releases/**
 
 > The Crimson wrote on 3 May 2023 that he was one of two professors who “have said publicly they regret their association with Epstein.” That is the Crimson’s own sentence; it does not quote him or say when or where he said so. The New York Post reported on 6 May 2026, in an article carried by AOL about an interview on its own podcast, that he was asked about clients he regrets and said: “Jeffrey Epstein, obviously, I regret defending,” and: “I wish I had never met him. He was a terrible, terrible evil man, but even in that case, many of his crimes are exaggerated.” That is his own view; the recording was not checked.
 

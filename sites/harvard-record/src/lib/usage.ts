@@ -25,6 +25,7 @@ const titles: Record<string, string> = {
   '/donors-and-community/': 'Donors named, and the community response',
   '/ghislaine-maxwell/': 'What Ghislaine Maxwell said about Harvard, and why it is untested',
   '/clintons-and-harvard/': 'Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources we read show and do not show',
+  '/dershowitz-and-harvard/': 'Alan M. Dershowitz, Harvard Law School and Jeffrey Epstein: what the sources we read show and do not show',
 };
 
 export interface Usage { path: string; title: string; count: number }

@@ -93,4 +93,5 @@ export const recordOrder: { href: string; label: string; long: string }[] = [
   byHref('/comparison/'),
   { href: '/harvard-and-mit/', label: 'Harvard and MIT', long: 'Harvard and MIT named in the same source: what each source says, and what none says' },
   { href: '/clintons-and-harvard/', label: 'Clintons and Harvard', long: 'Bill and Hillary Clinton, the Clinton Foundation and Harvard: what the sources we read show and do not show' },
+  { href: '/dershowitz-and-harvard/', label: 'Dershowitz and Harvard', long: 'Alan M. Dershowitz, Harvard Law School and Jeffrey Epstein: what the sources we read show and do not show' },
 ] as { href: string; label: string; long: string }[];
